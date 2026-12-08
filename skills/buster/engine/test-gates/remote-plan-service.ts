@@ -1,6 +1,7 @@
 import { BusterRunRetention, type RunRetentionPolicy } from './run-retention.ts';
 import { BusterRunRecords, runDirectory } from './run-records.ts';
 import { BuildkitReadiness } from './buildkit-readiness.ts';
+import { browserCgroupDiagnostic } from './browser-cgroup-readiness.ts';
 import { cleanupTerminalWorkspace } from './terminal-workspace.ts';
 import crypto from 'node:crypto';
 import { spawn } from 'node:child_process';
@@ -585,7 +586,10 @@ export class BusterRemotePlanService {
     const dependency = initialized ? await this.#buildkitReadiness?.check() : undefined;
     const currentInitialized = this.bootstrapReady();
     const ready = currentInitialized && dependency?.ok !== false;
+    const browser = this.#options.allowedCapabilities.has('browser.playwright')
+      ? browserCgroupDiagnostic(this.#options.browserPlaywright?.cgroupRoot) : undefined;
     return { schemaVersion: 'buster-plan-readiness.v1', ready,
+      ...(browser ? { diagnostics: { browserCgroup: browser } } : {}),
       code: ready ? 'BUSTER_READY' : currentInitialized ? 'BUSTER_DEPENDENCY_UNAVAILABLE' : 'BUSTER_NOT_BOOTSTRAPPED' };
   }
 
@@ -787,56 +791,59 @@ export class BusterRemotePlanService {
         throw error;
       } finally { fs.rmSync(archive, { force: true }); }
       const paths = { jobRoot, repositoryRoot, workspaceRoot, artifactRoot, observabilityRoot };
-      const directCommand = this.#options.allowedCapabilities.has('command.execute')
+      // Authority is validated at admission. Only initialize capabilities granted
+      // to this plan, never every capability available on the worker.
+      const jobCapabilities = new Set(job.plan.nodes.flatMap(node => job.grants[node.id] ?? []));
+      const directCommand = jobCapabilities.has('command.execute')
         ? new DirectCommandCapabilityInvoker({
           ...(this.#options.directCommand ?? (() => { throw new Error('BUSTER_DIRECT_COMMAND_CONFIG_REQUIRED'); })()),
           workspaceRoot,
         })
         : null;
-      const containerBuild = this.#options.allowedCapabilities.has('container.build')
+      const containerBuild = jobCapabilities.has('container.build')
         ? new ContainerBuildCapabilityInvoker({
           ...(this.#options.containerBuild ?? (() => { throw new Error('BUSTER_CONTAINER_BUILD_CONFIG_REQUIRED'); })()),
           workspaceRoot,
         })
         : null;
-      const kubernetesFixture = this.#options.allowedCapabilities.has('kubernetes.fixture')
+      const kubernetesFixture = jobCapabilities.has('kubernetes.fixture')
         ? new KubernetesFixtureCapabilityInvoker({
           ...(this.#options.kubernetesFixture ?? (() => { throw new Error('BUSTER_KUBERNETES_FIXTURE_CONFIG_REQUIRED'); })()),
           workspaceRoot: jobRoot,
         })
         : null;
       if (kubernetesFixture) this.#fixtures.set(job.jobId, kubernetesFixture);
-      const tailscaleExposure = this.#options.allowedCapabilities.has('kubernetes.exposure')
+      const tailscaleExposure = jobCapabilities.has('kubernetes.exposure')
         ? new TailscaleExposureCapabilityInvoker(this.#options.tailscaleExposure
           ?? (() => { throw new Error('BUSTER_TAILSCALE_EXPOSURE_CONFIG_REQUIRED'); })())
         : null;
-      const networkHttp = this.#options.allowedCapabilities.has('network.http')
+      const networkHttp = jobCapabilities.has('network.http')
         ? new NetworkHttpCapabilityInvoker(this.#options.networkHttp
           ?? (() => { throw new Error('BUSTER_NETWORK_HTTP_CONFIG_REQUIRED'); })())
         : null;
-      const browserAxe = this.#options.allowedCapabilities.has('browser.axe')
+      const browserAxe = jobCapabilities.has('browser.axe')
         ? new BrowserAxeCapabilityInvoker(this.#options.browserAxe
           ?? (() => { throw new Error('BUSTER_BROWSER_AXE_CONFIG_REQUIRED'); })())
         : null;
-      const browserLighthouse = this.#options.allowedCapabilities.has('browser.lighthouse')
+      const browserLighthouse = jobCapabilities.has('browser.lighthouse')
         ? new BrowserLighthouseCapabilityInvoker(this.#options.browserLighthouse
           ?? (() => { throw new Error('BUSTER_BROWSER_LIGHTHOUSE_CONFIG_REQUIRED'); })())
         : null;
-      const browserVisual = this.#options.allowedCapabilities.has('browser.visual')
+      const browserVisual = jobCapabilities.has('browser.visual')
         ? new BrowserVisualCapabilityInvoker(this.#options.browserVisual
           ?? (() => { throw new Error('BUSTER_BROWSER_VISUAL_CONFIG_REQUIRED'); })())
         : null;
-      const browserPlaywright = this.#options.allowedCapabilities.has('browser.playwright')
+      const browserPlaywright = jobCapabilities.has('browser.playwright')
         ? new BrowserPlaywrightCapabilityInvoker({
           ...(this.#options.browserPlaywright ?? (() => { throw new Error('BUSTER_BROWSER_PLAYWRIGHT_CONFIG_REQUIRED'); })()),
           workspaceRoot,
         }) : null;
-      const securityScan = this.#options.allowedCapabilities.has('security.scan')
+      const securityScan = jobCapabilities.has('security.scan')
         ? new SecurityScanCapabilityInvoker({
           ...(this.#options.securityScan ?? (() => { throw new Error('BUSTER_SECURITY_SCAN_CONFIG_REQUIRED'); })()),
           workspaceRoot: jobRoot,
         }) : null;
-      const kubernetesRuntimeSecurity = this.#options.allowedCapabilities.has('kubernetes.runtime-security')
+      const kubernetesRuntimeSecurity = jobCapabilities.has('kubernetes.runtime-security')
         ? new KubernetesRuntimeSecurityCapabilityInvoker({
           ...(this.#options.kubernetesRuntimeSecurity
             ?? (() => { throw new Error('BUSTER_KUBERNETES_RUNTIME_SECURITY_CONFIG_REQUIRED'); })()),

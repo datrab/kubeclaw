@@ -161,7 +161,8 @@ const execute = async (job: RemotePlanJobV1, paths: { repositoryRoot: string; ar
   executionCounts.set(job.jobId, (executionCounts.get(job.jobId) ?? 0) + 1);
   assert.equal(fs.readFileSync(path.join(paths.repositoryRoot, 'README.md'), 'utf8'), 'remote plan source\n');
   if (job.idempotencyKey.includes('cancel')) {
-    await new Promise<void>((resolve) => signal.addEventListener('abort', () => resolve(), { once: true }));
+    // Cancellation can arrive during archive extraction, before this test executor.
+    if (!signal.aborted) await new Promise<void>((resolve) => signal.addEventListener('abort', () => resolve(), { once: true }));
     throw new Error('cancelled');
   }
   if (job.idempotencyKey.includes('evidence')) {
@@ -216,6 +217,49 @@ assert.deepEqual(await censusResponse.json(), {
   nonterminal: 0,
 }, 'census exposes only fixed aggregate counts, not job metadata');
 assert.deepEqual(await busterStore.records(), censusBefore, 'census must not mutate durable records');
+// A broken optional browser must not prevent a plan with no browser grants.
+const isolatedStore = new FileBusterPlanJobStore(path.join(temporary, 'capability-isolation-state'), {
+  recordLimits: { maximumRecords: 100, maximumBytes: 16 * 1024 * 1024, maximumRecordBytes: 8 * 1024 * 1024 },
+  maximumArchiveBytes: 1024 * 1024, maximumResultBytes: 16 * 1024 * 1024, maximumResultStoreBytes: 100 * 16 * 1024 * 1024,
+  trustedSourceAuthority: 'nova:test', sourceAttestationPublicKey,
+});
+const isolatedRegistration = { ...registration, capabilities: ['browser.playwright'] };
+const isolatedRegistry = { ...registry,
+  testProviderContracts: new Map([[provider.contractId, { ...entry, registration: isolatedRegistration }]]),
+} as unknown as RegistrySnapshot;
+let isolatedExecutions = 0;
+const isolatedService = new BusterRemotePlanService({
+  store: isolatedStore, registry: isolatedRegistry, workerRevision: 'a'.repeat(40),
+  runtimeRoot: path.join(temporary, 'capability-isolation-runs'), tarExecutable: '/usr/bin/tar',
+  maximumExtractedBytes: 1024 * 1024, allowedCapabilities: new Set(['browser.playwright']),
+  execute: async current => { isolatedExecutions += 1; return {
+    planId: current.plan.planId, runId: current.plan.runId, attempts: [], nodes: [nodeResult(current)], cleanupErrors: [],
+  }; },
+});
+await isolatedService.recover();
+try {
+  const diagnostic = await isolatedService.readiness();
+  assert.equal(diagnostic.ready, true, 'optional browser failure does not remove independent build/command service');
+  assert.deepEqual(diagnostic.diagnostics?.browserCgroup, {
+    controlsAvailable: false, code: 'BROWSER_PLAYWRIGHT_CGROUP_UNAVAILABLE',
+  });
+  const independentJob = job('dispatch:independent-of-broken-browser');
+  await isolatedService.submit(independentJob);
+  for (let index = 0; index < 200 && ['accepted', 'running'].includes((await isolatedService.status(independentJob.jobId)).state); index += 1)
+    await new Promise(resolve => setTimeout(resolve, 10));
+  assert.equal((await isolatedService.status(independentJob.jobId)).state, 'completed');
+  assert.equal(isolatedExecutions, 1);
+  const browserJob = createRemotePlanJob({ idempotencyKey: 'dispatch:broken-browser-required',
+    pipelineStageId: 'stage:test-gate', plan, sourceSnapshot, repositoryArchive: archive,
+    grants: new Map([['unit', ['browser.playwright']]]), maximumConcurrency: 1, submittedAt: '2026-08-10T01:00:00.000Z' });
+  await isolatedService.submit(browserJob);
+  for (let index = 0; index < 200 && ['accepted', 'running'].includes((await isolatedService.status(browserJob.jobId)).state); index += 1)
+    await new Promise(resolve => setTimeout(resolve, 10));
+  const browserStatus = await isolatedService.status(browserJob.jobId);
+  assert.equal(browserStatus.state, 'failed');
+  assert.match(browserStatus.error ?? '', /BUSTER_BROWSER_PLAYWRIGHT_CONFIG_REQUIRED/u);
+  assert.equal(isolatedExecutions, 1, 'required browser must fail before provider execution');
+} finally { await isolatedService.shutdown(5000); }
 const unavailableStore = new FileBusterPlanJobStore(path.join(temporary, 'unavailable-buildkit-state'), {
   recordLimits: { maximumRecords: 100, maximumBytes: 16 * 1024 * 1024, maximumRecordBytes: 8 * 1024 * 1024 },
   maximumArchiveBytes: 1024 * 1024, maximumResultBytes: 16 * 1024 * 1024, maximumResultStoreBytes: 100 * 16 * 1024 * 1024,
