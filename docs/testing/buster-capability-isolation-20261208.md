@@ -1,5 +1,12 @@
 # Buster job capability isolation — 2026-12-08
 
+Status: implemented; live deployment unverified
+Audience: maintainer, operator
+Owner: Buster runtime maintainers
+Evidence: skills/buster/engine/test-gates/remote-plan-service.ts
+Applies to: per-job capability initialization and mounted cgroup controls
+Last verified: 2026-12-08
+
 ## Root cause and correction
 
 The worker constructed every globally enabled capability invoker for each job.

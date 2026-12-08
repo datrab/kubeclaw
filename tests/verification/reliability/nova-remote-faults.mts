@@ -10,6 +10,8 @@ import { FileNovaRemotePlanStore, HttpRemotePlanTransport, NovaRemotePlanDispatc
 /** Real HTTP faults around the original durable Buster service fixture. */
 export async function checkRemoteFaults(fixture: { port: number; token: string; temporary: string;
   service: BusterRemotePlanService; job: (key: string) => RemotePlanJobV1; novaStore: (name: string) => FileNovaRemotePlanStore }) {
+  let lateAccepted!: (status: number) => void;
+  const lateSubmission = new Promise<number>(resolve => { lateAccepted = resolve; });
   let mode = 'lost-submit'; let deletes = 0; let posts = 0; let held = 0; let closed = 0;
   const proxy = http.createServer((request, response) => {
     if (request.method === 'DELETE') deletes++;
@@ -18,8 +20,11 @@ export async function checkRemoteFaults(fixture: { port: number; token: string; 
       const chunks: Buffer[] = []; request.on('data', chunk => chunks.push(chunk));
       request.on('end', () => setTimeout(() => {
         const delayed = http.request({ hostname: '127.0.0.1', port: fixture.port, method: 'POST',
-          path: request.url, headers: request.headers }, incoming => incoming.resume());
-        delayed.on('error', () => response.destroy()); delayed.end(Buffer.concat(chunks));
+          path: request.url, headers: request.headers }, incoming => {
+          incoming.once('end', () => lateAccepted(incoming.statusCode ?? 0));
+          incoming.resume();
+        });
+        delayed.on('error', () => { lateAccepted(0); response.destroy(); }); delayed.end(Buffer.concat(chunks));
       }, 750));
       return;
     }
@@ -73,6 +78,14 @@ export async function checkRemoteFaults(fixture: { port: number; token: string; 
     const lateJob = fixture.job('dispatch:cancel:deadline:late-submit');
     await assert.rejects(dispatcher(fixture.novaStore('deadline-late')).dispatch(lateJob, { timeoutMs: 600 }), /TIMEOUT:REMOTE_STATE_UNKNOWN/u);
     assert.equal(deletes, 1); assert.equal(posts, 1);
+    // The dispatch deadline proves uncertainty, not that the delayed POST has
+    // arrived. Wait for its actual acknowledgement rather than racing the timer.
+    let lateTimer: NodeJS.Timeout | undefined;
+    try {
+      const acknowledgement = await Promise.race([lateSubmission,
+        new Promise<number>(resolve => { lateTimer = setTimeout(() => resolve(0), 5000); })]);
+      assert.ok([200, 202].includes(acknowledgement), 'delayed submission must be acknowledged');
+    } finally { if (lateTimer) clearTimeout(lateTimer); }
     assert.ok(['accepted', 'running'].includes((await fixture.service.status(lateJob.jobId)).state));
     assert.equal((await fixture.novaStore('deadline-late').interruptions()).at(-1)!.remoteState, 'unknown');
     await fixture.service.cancel(lateJob.jobId);
