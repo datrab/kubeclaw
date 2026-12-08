@@ -1,5 +1,8 @@
 # Buster job capability isolation — 2026-12-08
 
+Owner: Buster runtime maintainers
+Status: implemented; live deployment unverified
+
 ## Root cause and correction
 
 The worker constructed every globally enabled capability invoker for each job.
