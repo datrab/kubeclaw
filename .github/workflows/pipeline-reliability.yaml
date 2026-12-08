@@ -227,7 +227,9 @@ jobs:
         run: npm run plugin-system:sandbox:build
       - name: Exercise recovery and remote import contracts
         if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
-        run: npm run verify:reliability:contracts
+        run: |
+          npm run verify:reliability:contracts
+          node tests/verification/contracts/check-pipeline-remote-plan-runtime.mts
       - name: Validate project compiler and installed stage contracts
         if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
         run: node tests/verification/contracts/check-project-compiler.mts
