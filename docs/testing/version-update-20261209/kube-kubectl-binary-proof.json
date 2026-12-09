@@ -1,0 +1,16 @@
+[
+  {
+    "version": "1.35.11",
+    "arch": "amd64",
+    "url": "https://dl.k8s.io/release/v1.35.11/bin/linux/amd64/kubectl",
+    "sha256": "eeddea383a302f9a633a292af1d886054c7cf152fb407f827f12bfe286dc46d6",
+    "verifiedBytes": 59130018
+  },
+  {
+    "version": "1.35.11",
+    "arch": "arm64",
+    "url": "https://dl.k8s.io/release/v1.35.11/bin/linux/arm64/kubectl",
+    "sha256": "e69973a0b8c23412f2f6bba6a91b98579a1787c4d731fb4cb5987ba273763318",
+    "verifiedBytes": 55378082
+  }
+]

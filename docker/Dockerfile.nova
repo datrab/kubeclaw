@@ -202,7 +202,10 @@ arm64) hadolint_arch="arm64"; hadolint_sha="${HADOLINT_SHA256_ARM64}"; terraform
 esac; \
 tmp="$(mktemp -d)"; \
 hadolint_file="hadolint-linux-${hadolint_arch}"; \
-curl -fsSL "https://github.com/hadolint/hadolint/releases/download/v${HADOLINT_VERSION}/${hadolint_file}" -o "$tmp/$hadolint_file"; \
+if ! curl -fsSL "https://github.com/hadolint/hadolint/releases/download/v${HADOLINT_VERSION}/${hadolint_file}" -o "$tmp/$hadolint_file"; then \
+  hadolint_file="hadolint-Linux-${hadolint_arch}"; \
+  curl -fsSL "https://github.com/hadolint/hadolint/releases/download/v${HADOLINT_VERSION}/${hadolint_file}" -o "$tmp/$hadolint_file"; \
+fi; \
 printf '%s  %s\n' "$hadolint_sha" "$tmp/$hadolint_file" | sha256sum -c -; \
 install -m 0755 "$tmp/$hadolint_file" /usr/local/bin/hadolint; \
 terraform_archive="terraform_${TERRAFORM_VERSION}_linux_${arch}.zip"; \

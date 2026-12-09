@@ -1,0 +1,182 @@
+{
+  "productCommit": "cfb15984e194f5696452684053f978045ed98831",
+  "fixtureFiles": [
+    {
+      "path": ".dockerignore",
+      "sha256": "e579dc98456825f5dcfca0266269600311a99f87abba5cbd26cc125211bf62f0"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "b7d471ec86af064fe0aae40421a154ee6e1d62e1d6792cd918e9bd21f82c2555"
+    },
+    {
+      "path": "PRODUCT_SOURCE.json",
+      "sha256": "c85d6c4cc4bf8bd2f777ce41a232c135d178f69592d4775f4dcf93018e27a0f6"
+    },
+    {
+      "path": "check-role-image.sh",
+      "sha256": "3bc5924b7a0bd2061498e7a2712d3354db11b5442f2d2f7a5bd0f54ca1fa6450"
+    },
+    {
+      "path": "contracts/agent-observability/v1/README.md",
+      "sha256": "43870ba2880cffb93ad614d321c2ae5cf366fa9083963a636292546b2187a412"
+    },
+    {
+      "path": "contracts/agent-observability/v1/package.json",
+      "sha256": "b6be0e236ff99a32a8f838d07dfd1fafed7cc241adcc3d277b9f4cc5ab3858de"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/complexity.ts",
+      "sha256": "cc1e3f8a9beaaec2d56cb04533a681b7569e2ac8a457694248249380624d6d60"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/constants.ts",
+      "sha256": "7362261fe21d18e7acdf32b266f938a740e1106a4642579e7a1b203cb8b97924"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/index.ts",
+      "sha256": "53701c60777f686a2f9da25235ad02e755e820714ca8621de795bf1a5376acb3"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/mapping.ts",
+      "sha256": "76dcb599813722b108f9f0a918c60899c019ece2484b10587b628bf72f055592"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/routing.ts",
+      "sha256": "ef7851b00d9c32b46d890ca4210f4afee6fa0ecc9796fab417b6b2c705af571d"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/types.ts",
+      "sha256": "f1b3a0dff514d59f62a8448649c444b4eb6116de6d85500bc3aa6671ea63eb96"
+    },
+    {
+      "path": "contracts/agent-observability/v1/src/validation.ts",
+      "sha256": "2e8b7c17d7deeb0cc87e4bd2b05dc8e9712372de161e7c1eeb7cc5270ad6697e"
+    },
+    {
+      "path": "contracts/agent-observability/v1/tests/validation.test.ts",
+      "sha256": "7d22329a89728d3afdc4681f221d474aa0e57668d181672d20f7ef0e5f448e41"
+    },
+    {
+      "path": "contracts/agent-observability/v1/tsconfig.build.json",
+      "sha256": "3620464cdeaff066b01e8238a0a21522c16ff0b1b155bd75ee8071e7a53c6a1f"
+    },
+    {
+      "path": "contracts/agent-observability/v1/tsconfig.json",
+      "sha256": "6f4a5fde664d67c451337d4f62c8df33e5ea4fde18367801845b2fb951d578d1"
+    },
+    {
+      "path": "docker/openclaw-tools/package-lock.json",
+      "sha256": "3d0142c43fa170f59e0d4c51f91c17f81ed47ab571f407b1abceadff50be4d72"
+    },
+    {
+      "path": "docker/openclaw-tools/package.json",
+      "sha256": "4b8c76e529badffd396e7d09539974179eb17106f3d467cf2acd5fe23ed6a552"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/.gitignore",
+      "sha256": "6a422561c8e2c996c88b744abd47737ecf65612a1fea716496425276f20329af"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/README.md",
+      "sha256": "70562cb03464e32946b91b0a166d91e8fb253c7f0df8bcf6efa749965aa8cb35"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/openclaw.plugin.json",
+      "sha256": "651bf5310a5261ee309e219453e534754e7738fdd86152e582183e3ba95ec5eb"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/package-lock.json",
+      "sha256": "f7291b26c6be0b693492f213985a50789ab4364a6cfa1a72d6bbf221ff580894"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/package.json",
+      "sha256": "70354655a0e5a243de9cdf7b8fac5941c4b56ab589a817e53a4070c08ce513c6"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/scripts/build.mjs",
+      "sha256": "82b56e00d0aa995ec786f53b8d07036622507f47101dda78a02f2f2fe13b6098"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/scripts/sync-contract.mjs",
+      "sha256": "9cf81c81f0fa85ea740e578d6a3e10bcf86c7d85dec3c1ea287f3e7bab7d9fab"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/config.ts",
+      "sha256": "1617f4937214a1b601b66d2525309a780c9202e54666a4ac3ff9135e3216297c"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/diagnostics.ts",
+      "sha256": "4957fc2f8b2dab174f7aaa7cac5ddc94ae42ea3cf83caf2b414553396a0b5719"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/hook-normalizers.ts",
+      "sha256": "58976e1ae44055663149b4cd830f593e2fdebb41705413c88f99e858722cbab0"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/hook-payloads.ts",
+      "sha256": "02a054facf3ca13ab0d875b1380c52a585362d96d5138b842f7bd026a03fcf6b"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/hook-values.ts",
+      "sha256": "7514c3213f914e60b91e5139e6c624c7c289fdc26b1351786a8ee287caeaa911"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/index.ts",
+      "sha256": "a800b92606e0c803ae51867c7625ae5610169e23b2074b54d69f58e5f0d6f3aa"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/observer-support.ts",
+      "sha256": "67444a5a791b2e408b53f3d166afce85937131890aba036b0037e42d9c78c774"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/plugin-api.ts",
+      "sha256": "848f5e17e9b474c8e7b27908d0ed65a1600cba50c4e6633c4108eb4f5bbd1581"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/redis-transport.ts",
+      "sha256": "cc49831a1ff6eef51642fd47a0e4a1d00d6ad6bb6337c09f709d7cfd5a5f46da"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/redis-writer-types.ts",
+      "sha256": "63ff685537b415cbe5a67c4b8d4ada42241ef2187fc278ec75ec403855763ac8"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/src/redis-writer.ts",
+      "sha256": "8f974830cf10d931410d6bd1f23b4782aa8988b96baba13f4172a3b9f85d4a5d"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tests/clean-build.test.mjs",
+      "sha256": "05effdf06331444e32fb1e2a9e61f23576472bda26d01c3d3fd8a361b32a430b"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tests/config.test.mjs",
+      "sha256": "998c2af388238d3481345b7e222a5687e711230b6b1783f0264ec575fdb15be7"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tests/live-function.test.ts",
+      "sha256": "7fec53a336293c6d16be794c97161b446bb0ba3af0211b4e3dfd51b5b176a45f"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tests/package-boundary.test.mjs",
+      "sha256": "d8664a4238624069f323d0b2edaa25aa5ef08b305495c2fb8a4331b93de49ed6"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tests/remediation.test.ts",
+      "sha256": "28e8a17382c6f2201662cfab581e7ea0a64d6bb1a73c508ac050490b1f249031"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tsconfig.build.json",
+      "sha256": "73727ffaf0b2791d9eecd7a37b522ce2a3a6d5980de8cb83160236289f453d29"
+    },
+    {
+      "path": "skills/common/plugins/openclaw-agent-observer/tsconfig.json",
+      "sha256": "83272a13ddc3244da44737434afdf2ef0c24aeda17ca14805f93a82e70b06cde"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "sha256": "1c070af38d935c7e23dd758d18b957f970e2e65dacca41226a5491ddea564f90"
+    }
+  ],
+  "scope": "Derived signed build fixture, including qualification-only tail and helper; final candidate CI is separate."
+}

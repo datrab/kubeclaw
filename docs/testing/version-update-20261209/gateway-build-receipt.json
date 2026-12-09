@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "schemaVersion": "nova-container-build-production-preflight.v4",
+  "suite": "build",
+  "runId": "run:container-build-preflight:40f22a56-89d7-4607-98cc-93544ff09635",
+  "jobId": "job:cb16289887220dadf4885ac47eb14c1c63e10d8e0227533564d05d0f77608505",
+  "runtimeRevision": "fbb26a21bc1df7433477c6af2cb54b2f465c6673",
+  "busterRuntimeRevision": "4e35299a4cc55550c8156b627e95d924029b7e5c",
+  "fixtureRevision": "93614ae908d999a71a8339c215e7eb56b5547961",
+  "planDigest": "sha256:afe6b37559668c7e33a87d8ff704402eb5db1b623d283892f5319cedaab8ccfa",
+  "resultDigest": "sha256:b03fc3e8dac773ac007fc1c96bdb2ec80d318c1c086691c489231f340516d3bb",
+  "decisionDigest": "sha256:25ff4f70c13637d298ffae527da1ca3f1f30bc621dc2d99c39a3a1633ce1d1cf",
+  "status": "completed",
+  "decision": "passed",
+  "evidenceDigests": [
+    "sha256:e1908d65795f4b59fc02b62974803071e5185760be7878f86184658c1ff8e295"
+  ],
+  "evidenceImported": true,
+  "runnerCleanupVerified": true,
+  "clusterCleanupNotApplicable": true,
+  "immutableImage": "registry-local.kubeclaw.svc.cluster.local:5001/kubeclaw/pipeline/kubeclaw-buster-gateway-version-probe@sha256:4f26129c21c9c4783c6d7749c8d9d54811483b90785644c88e4edc7d1591a90e",
+  "imageDigest": "sha256:4f26129c21c9c4783c6d7749c8d9d54811483b90785644c88e4edc7d1591a90e",
+  "registryPushVerified": true,
+  "manifestVerified": true,
+  "scope": "native Buster Gateway candidate Dockerfile, offline plugin install/registry and role isolation checks; not canonical release or live rollout"
+}

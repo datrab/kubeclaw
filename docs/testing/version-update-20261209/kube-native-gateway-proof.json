@@ -1,0 +1,16 @@
+{
+  "image": "registry-local.kubeclaw.svc.cluster.local:5001/kubeclaw/pipeline/kubeclaw-buster-gateway-version-probe@sha256:4f26129c21c9c4783c6d7749c8d9d54811483b90785644c88e4edc7d1591a90e",
+  "manifestVerified": true,
+  "proofLayerDigest": "sha256:2b11d5b202e5543bb971e2d82194026a2125ed383972d937d88c16fcc3ccc975",
+  "proof": {
+    "passed": true,
+    "role": "buster-gateway",
+    "openclaw": "2026.12.6",
+    "offlinePluginInstallation": true,
+    "toolIsolation": true,
+    "modelRequests": 0,
+    "scope": "native candidate Dockerfile with offline role checks; not canonical release or live rollout"
+  },
+  "productCommit": "cfb15984e194f5696452684053f978045ed98831",
+  "finalTreeQualification": false
+}

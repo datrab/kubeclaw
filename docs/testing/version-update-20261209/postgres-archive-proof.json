@@ -1,0 +1,23 @@
+[
+  {
+    "name": "postgresql-18",
+    "version": "18.6-1.pgdg12+2",
+    "url": "https://apt-archive.postgresql.org/pub/repos/apt/pool/main/p/postgresql-18/postgresql-18_18.6-1.pgdg12+2_amd64.deb",
+    "sha256": "4af50c239aaee4a5f4a8d621356b42d2343f4a1ddb5ec710eb98b2d3737103d8",
+    "verifiedBytes": 7221940
+  },
+  {
+    "name": "postgresql-client-18",
+    "version": "18.6-1.pgdg12+2",
+    "url": "https://apt-archive.postgresql.org/pub/repos/apt/pool/main/p/postgresql-18/postgresql-client-18_18.6-1.pgdg12+2_amd64.deb",
+    "sha256": "6105a64b8166ae06c2b6c681d7e600458c598151c08b0f10bf5fa25ac711d6b9",
+    "verifiedBytes": 2134056
+  },
+  {
+    "name": "libpq5",
+    "version": "18.6-1.pgdg12+2",
+    "url": "https://apt-archive.postgresql.org/pub/repos/apt/pool/main/p/postgresql-18/libpq5_18.6-1.pgdg12+2_amd64.deb",
+    "sha256": "9dc15f3f41090e632e0449693323f18c96bfd25794c439d8bcde06af6c5012f6",
+    "verifiedBytes": 265280
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "helm",
+    "version": "3.22.2",
+    "sourceUrl": "https://codeload.github.com/helm/helm/tar.gz/refs/tags/v3.22.2",
+    "sourceSha256": "2a8b5d8ae8a947e149a7fdc8fdd16e02666710c4f17e59d830e50d492f0833f8",
+    "preservedHigherPatchedRequirements": 9,
+    "checksumsVerified": true
+  },
+  {
+    "name": "gh",
+    "version": "2.106.1",
+    "sourceUrl": "https://codeload.github.com/cli/cli/tar.gz/refs/tags/v2.106.1",
+    "sourceSha256": "d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544",
+    "preservedHigherPatchedRequirements": 13,
+    "checksumsVerified": true
+  }
+]
