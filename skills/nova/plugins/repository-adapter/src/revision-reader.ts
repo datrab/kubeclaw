@@ -2,10 +2,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 import { canonicalJson, sha256Text } from '@kubeclaw/plugin-sdk';
 
-import { compareCodeUnits, directlyReferences, fullObjectId, regularFileMode, parseRevisionInventory, referenceNeedle,
-  type RevisionInventoryRecord } from './revision-parsers.ts';
-
-export type { RevisionInventoryRecord } from './revision-parsers.ts';
+import { compareCodeUnits, directlyReferences, fullObjectId, regularFileMode, parseRevisionInventory, referenceNeedle } from './revision-parsers.ts';
 
 export interface ChangedPathRecord {
   readonly path: string;

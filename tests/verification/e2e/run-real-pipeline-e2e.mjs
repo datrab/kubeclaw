@@ -816,7 +816,10 @@ export function busterSimulatorTimeoutMsForPipeline({
   return pipelineMs + (extensionMs * pauses) + (10 * 60 * 1000);
 }
 
-export const helperTimeoutMsForPipeline = busterSimulatorTimeoutMsForPipeline;
+/** Retained callable name for existing helper consumers. */
+export function helperTimeoutMsForPipeline(options) {
+  return busterSimulatorTimeoutMsForPipeline(options);
+}
 
 async function waitForChildWithTimeout(child, label, timeoutMs, {
   childOutput = null,

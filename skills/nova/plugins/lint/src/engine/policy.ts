@@ -6,7 +6,7 @@ import path from 'path';
 
 import { validateBaseline, validateRuleAdmission } from './lint-governance.ts';
 import { loadKubernetesPolicyPacks } from './kubernetes-policy-pack.ts';
-import { LintPolicyError, fail, isoDate, record, repoRelative, stringList, text } from './policy-validation.ts';
+import { fail, isoDate, record, repoRelative, stringList, text } from './policy-validation.ts';
 
 import { LINT_POLICY_SCHEMA_VERSION } from './policy-version.ts';
 const LANGUAGES = new Set(['javascript', 'typescript', 'python', 'shell', 'docker', 'helm', 'yaml', 'go', 'terraform']);
@@ -284,4 +284,4 @@ function policyDigest(policy: Record<string, any>): string {
 }
 
 
-export { LINT_POLICY_SCHEMA_VERSION, LintPolicyError, loadLintPolicy, matchesPolicyPattern, policyDigest, policyIncludesFile, selectPolicyProject, validateLintPolicy, validatePolicyTargetPaths };
+export { LINT_POLICY_SCHEMA_VERSION, loadLintPolicy, matchesPolicyPattern, policyDigest, policyIncludesFile, selectPolicyProject, validateLintPolicy, validatePolicyTargetPaths };
