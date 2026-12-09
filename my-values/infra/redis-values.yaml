@@ -2,7 +2,7 @@ image:
   registry: registry-1.docker.io
   repository: bitnami/redis
   tag: latest
-  digest: sha256:ffa455a3ad00bccc24dfde113ef55329dde687da242e9feb6ccd2b30eb93e8f3
+  digest: sha256:94663aefa4f26531c1f63dfe3d0ea175c45a6b70cd3d30323324a86d928532b0
 architecture: standalone
 # Redis contains ACK/dedup state, not disposable cache entries. Refuse writes at
 # capacity; never evict a dedup key to make room for a later stream append.
