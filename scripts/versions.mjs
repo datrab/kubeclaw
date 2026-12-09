@@ -7,7 +7,7 @@ import { checkRuntimeToolLocks } from './runtime-tool-locks.mjs';
 
 function validateVersionEntries(entries) {
     for (const [key, value] of Object.entries(entries)) {
-      if (!/^[A-Z][A-Z0-9_]+$/.test(key) || typeof value !== 'string' || !/^[a-zA-Z0-9.:/@_-]+$/.test(value))
+      if (!/^[A-Z][A-Z0-9_]+$/.test(key) || typeof value !== 'string' || !/^[a-zA-Z0-9.:/@_+-]+$/.test(value))
         throw new Error(`Invalid version field: ${key}`);
       if (key.includes('SHA256') && !/^[a-f0-9]{64}$/.test(value)) throw new Error(`Invalid checksum: ${key}`);
       if (key.endsWith('_BASE') && !/@sha256:[a-f0-9]{64}$/.test(value)) throw new Error(`Unpinned base image: ${key}`);

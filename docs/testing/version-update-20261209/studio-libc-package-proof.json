@@ -1,0 +1,11 @@
+{
+  "version": "2.41-12+deb13u6",
+  "architecture": "amd64",
+  "filename": "pool/updates/main/g/glibc/libc6_2.41-12+deb13u6_amd64.deb",
+  "sha256": "e9bb3497fa0def62266ef6300d07ce830ef52d52922352723417d3719ef87f0e",
+  "oldTrackedFileCount": 284,
+  "newTrackedFileCount": 284,
+  "oldTrackedFilesMissingFromNewPackage": [],
+  "extractedFilesMatchPackageChecksums": true,
+  "nativeAptSignatureQualification": "required in CI Docker build"
+}

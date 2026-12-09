@@ -22,6 +22,23 @@ if (patch.version !== declared.dependencies.undici || !expectedBundled || bundle
 }
 fs.rmSync('node_modules/npm/node_modules/undici', { recursive: true });
 fs.cpSync('node_modules/undici', 'node_modules/npm/node_modules/undici', { recursive: true });
+// Stay on npm's tar 7 API until upstream supports tar 8; never conceal the
+// remaining advisories. Require the exact same dependency contract as bundled.
+const tarPatch = read('node_modules/tar/package.json');
+const tarBundled = read('node_modules/npm/node_modules/tar/package.json');
+const tarTarget = tarPatch.version.split('.').map(Number);
+const tarBaseline = tarBundled.version.split('.').map(Number);
+const tarUpgrade = tarTarget[1] > tarBaseline[1] || (tarTarget[1] === tarBaseline[1] && tarTarget[2] >= tarBaseline[2]);
+const canonicalDependencies = value => JSON.stringify(Object.entries(value ?? {}).sort(([a],[b]) => a.localeCompare(b)));
+if (tarPatch.version !== declared.dependencies.tar || !/^7\.\d+\.\d+$/.test(tarPatch.version)
+  || tarBundled.version !== lock.packages?.['node_modules/npm/node_modules/tar']?.version
+  || !/^7\.\d+\.\d+$/.test(tarBundled.version) || !tarUpgrade
+  || canonicalDependencies(tarPatch.dependencies) !== canonicalDependencies(tarBundled.dependencies)) {
+  throw new Error('npm tar patch assumptions changed; review the locked replacement');
+}
+fs.rmSync('node_modules/npm/node_modules/tar', { recursive: true });
+fs.cpSync('node_modules/tar', 'node_modules/npm/node_modules/tar', { recursive: true });
+
 
 JS
 node node_modules/npm/bin/npm-cli.js --version

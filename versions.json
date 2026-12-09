@@ -66,7 +66,8 @@
     "RUNTIME_GO_BASE": "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
     "BUILDKIT_VERSION": "0.35.1",
     "ROOTLESSKIT_VERSION": "3.4.0",
-    "RUNC_VERSION": "1.6.0"
+    "RUNC_VERSION": "1.6.0",
+    "STUDIO_LIBC_VERSION": "2.41-12+deb13u6"
   },
   "imageOverrides": {
     "buster-runtime": {
@@ -387,6 +388,15 @@
         ],
         "packageName": "npm",
         "version": "12.2.3"
+      },
+      {
+        "packageFile": "docker/npm-tools/package.json",
+        "path": [
+          "dependencies",
+          "tar"
+        ],
+        "packageName": "tar",
+        "version": "7.5.24"
       },
       {
         "packageFile": "docker/npm-tools/package.json",

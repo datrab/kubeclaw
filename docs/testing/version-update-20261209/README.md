@@ -74,10 +74,22 @@ latest stable registry releases checked; pacote still declares tar ^7.4.3. Upstr
 advisories require tar 8 for these fixes. A candidate tar 8.1.5 replacement failed
 an actual npm pack round-trip (`source.once is not a function`): tar 8 returns Web
 Streams while npm/pacote use the legacy Node stream API. That replacement was
-reverted, not released or suppressed. Compatible npm pack/install now has a native
+reverted, not released or suppressed. The owned CLI uses tar7.5.24 with its unchanged dependency contract; this does not
+fix or waive the remaining tar8-only advisories. Compatible npm pack/install now has a native
 regression check in the owned installer and the actual Ops image smoke.
 
 The sanitized report is in `npm-tar-security-blocker.json`. A compatible upstream
 npm/pacote security release, or a separately implemented and qualified backport,
 is required before this candidate can receive an all-green image acceptance.
 This is not a successful Kubeclaw rollout. Production selections remain unchanged.
+
+## Distroless libc correction
+
+The current official Studio base still contains libc6 2.41-12+deb13u5. Its fixable
+CVE-2026-136270 is corrected by overlaying the same Debian package at u6 from the
+fixed signed security snapshot. No shell, package manager or extra runtime rights
+are added. Both binaries and exact dpkg control/checksum inventory come from the
+same package. Independently checked: all284 old tracked files exist in the new
+package and extracted contents match its checksums. The native Docker build must
+verify APT signatures, run the packaged Studio service and pass the security scan
+before this correction is qualified. See studio-libc-package-proof.json.
