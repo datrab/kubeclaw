@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { buildRegistry, createProductionNovaTestGate, discoverPackages, resolveTestPlan } from '@kubeclaw/nova-core';
 import { BusterRemotePlanRuntime, BusterRemotePlanService, FileBusterPlanJobStore } from '@kubeclaw/buster-engine';
+const lighthouseVersion = JSON.parse(fs.readFileSync(new URL('../../../skills/buster/engine/package.json', import.meta.url), 'utf8')).dependencies.lighthouse;
 
 const root = fs.mkdtempSync(path.join(os.tmpdir(), 'lighthouse-remote-vertical-'));
 const repository = path.join(root, 'repository'); const token = 'lighthouse-remote-vertical-token-0001';
@@ -71,7 +72,7 @@ try {
     assert.equal(executed.remote.status.state, 'completed'); assert.equal(executed.remote.decision.state, 'passed');
     const reference = executed.remote.status.result!;
     const result = JSON.parse((await service.result(executed.remote.status.jobId, reference.contentDigest, reference.sizeBytes)).toString('utf8'));
-    assert.equal(result.attempts[0].providerDetails.values.lighthouseVersion, '13.4.1');
+    assert.equal(result.attempts[0].providerDetails.values.lighthouseVersion, lighthouseVersion);
     assert.equal(result.attempts[0].evidence.some((item: any) => item.type === 'performance-report'), true);
     const imports = JSON.parse(fs.readFileSync(path.join(root, 'nova-state/imports/records/store.json'), 'utf8')).records;
     assert.equal(imports.some((record: any) => record.payload?.decision?.decisionDigest === executed.remote.decision.decisionDigest), true);

@@ -15,4 +15,4 @@ registerGoTools(registerTool);
 registerTerraformTools(registerTool);
 registerKubernetesPolicyTools(registerTool);
 
-export { buildToolRegistry, TOOL_ADAPTERS, TOOL_ADAPTERS as TOOL_REGISTRY, uniqueTypeScriptFindings } from './tool-registry-core.ts';
+export { buildToolRegistry, TOOL_ADAPTERS, TOOL_ADAPTERS as TOOL_REGISTRY } from './tool-registry-core.ts';

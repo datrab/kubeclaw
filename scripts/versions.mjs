@@ -7,7 +7,7 @@ import { checkRuntimeToolLocks } from './runtime-tool-locks.mjs';
 
 function validateVersionEntries(entries) {
     for (const [key, value] of Object.entries(entries)) {
-      if (!/^[A-Z][A-Z0-9_]+$/.test(key) || typeof value !== 'string' || !/^[a-zA-Z0-9.:/@_-]+$/.test(value))
+      if (!/^[A-Z][A-Z0-9_]+$/.test(key) || typeof value !== 'string' || !/^[a-zA-Z0-9.:/@_+-]+$/.test(value))
         throw new Error(`Invalid version field: ${key}`);
       if (key.includes('SHA256') && !/^[a-f0-9]{64}$/.test(value)) throw new Error(`Invalid checksum: ${key}`);
       if (key.endsWith('_BASE') && !/@sha256:[a-f0-9]{64}$/.test(value)) throw new Error(`Unpinned base image: ${key}`);
@@ -22,7 +22,12 @@ function versionArguments(manifest) {
   for (const key of ['OPENCLAW_BASE', 'OPENCLAW_PLUGIN_VERSION']) {
     if (Object.hasOwn(manifest.buildArgs, key)) throw new Error(`OpenClaw must have one authority: ${key}`);
   }
-  const args = { ...manifest.buildArgs,
+  // Distro packages are curated with their fixed, signed snapshot (like Alpine
+  // runtimePackages), not advertised as independently updatable tool releases.
+  const studioLibc = manifest.runtimePackages?.debian?.studio?.libc6;
+  if (!/^2\.41-\d+\+deb13u\d+$/.test(studioLibc ?? '') || Object.hasOwn(manifest.buildArgs, 'STUDIO_LIBC_VERSION'))
+    throw new Error('STUDIO_LIBC_SNAPSHOT_PACKAGE_INVALID');
+  const args = { ...manifest.buildArgs, STUDIO_LIBC_VERSION: studioLibc,
     OPENCLAW_BASE: `ghcr.io/openclaw/openclaw:${manifest.openclaw.version}@${manifest.openclaw.digest}`,
     OPENCLAW_PLUGIN_VERSION: manifest.openclaw.version };
   validateVersionEntries(args);
@@ -137,6 +142,8 @@ function bindApplicationVersions(manifest, args, replaceOne) {
     `          version: v${args.HELM_VERSION}`);
   replaceOne('.github/workflows/pipeline-reliability.yaml', /^          version: v\d+\.\d+\.\d+$/m,
     `          version: v${args.HELM_VERSION}`, 2);
+  for (const file of ['auto-promote-runtime.yaml', 'promote-runtime.yaml', 'rollback-runtime.yaml', 'native-agent-mcp.yaml'])
+    replaceOne(`.github/workflows/${file}`, /^          version: v\d+\.\d+\.\d+$/m, `          version: v${args.HELM_VERSION}`);
   for (const [shellKey, key] of [['TRIVY_VERSION', 'TRIVY_VERSION'], ['TRIVY_AMD64_SHA256', 'TRIVY_SHA256_AMD64'], ['TRIVY_ARM64_SHA256', 'TRIVY_SHA256_ARM64']])
     replaceOne('scripts/scan-runtime-images.sh', new RegExp(`^readonly ${shellKey}="[^"]+"$`, 'm'), `readonly ${shellKey}="${args[key]}"`);
 }
@@ -170,6 +177,12 @@ export function versionOutputs(root) {
     `BUILDKIT_ROOTLESS_PREFLIGHT_IMAGE="${'${BUILDKIT_ROOTLESS_PREFLIGHT_IMAGE:-'}${manifest.imageOverrides?.['buster-runtime']?.BUILDKIT_BASE ?? args.BUILDKIT_BASE}}"`);
   bindInfrastructureVersions(manifest, replaceOne);
   bindApplicationVersions(manifest, args, replaceOne);
+  const renovate = JSON.parse(read('renovate.json'));
+  const coupled = renovate.packageRules.filter(rule => rule.matchFileNames?.includes('ops/pod/kubectl-build/go.mod'));
+  const kubectl = /^v1\.(\d+)\.(\d+)$/.exec(manifest.imageOverrides['ops-pod'].KUBECTL_VERSION);
+  if (coupled.length !== 1 || !kubectl) throw new Error('OPS_KUBECTL_UPDATE_RULE_INVALID');
+  coupled[0].allowedVersions = `0.${kubectl[1]}.${kubectl[2]}`;
+  outputs.set('renovate.json', JSON.stringify(renovate, null, 2) + '\n');
   outputs.set('docker/runtime-binaries/versions.env', '# Generated from versions.json; run npm run versions:sync.\n'
     + ['GO_VERSION', 'HELM_VERSION', 'SHFMT_VERSION', 'KUBECONFORM_VERSION', 'KUBECTL_VERSION', 'TFLINT_VERSION', 'TRIVY_VERSION', 'BUILDKIT_VERSION', 'ROOTLESSKIT_VERSION', 'RUNC_VERSION']
       .map(key => `${key}=${args[key]}\n`).join(''));

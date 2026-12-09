@@ -1,134 +1,129 @@
 {
   "schemaVersion": 1,
   "openclaw": {
-    "version": "2026.11.6",
-    "digest": "sha256:65e229536a2698f0ab211c8a3d1c5c8e2685d19379d153e95f93ff76f22779cf"
+    "version": "2026.12.6",
+    "digest": "sha256:6c0395d7c81417b33d9206ae9a8cfc1554923ba1018da15a4e0dc31fb8d1389a"
   },
   "codex": {
-    "version": "0.162.0"
+    "version": "0.175.0"
   },
   "buildArgs": {
-    "ARCHVIEWER_BASE": "docker.io/library/nginx:1.30.7-alpine@sha256:caf4e1e032a20f9c3c5e28fc7f25ffd768ad8677b4975c54193075997b3a97e3",
-    "BUILDKIT_BASE": "moby/buildkit:v0.34.1-rootless@sha256:f68752a5a94acfcdad2d07867b7075601a421638e17fc5f28efc1c814d0c4f89",
-    "BUSTER_NODE_BASE": "node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c",
-    "CONTROLLER_GO_BASE": "golang:1.26.10-alpine3.24@sha256:a2012b4a1d1f9f7e9f44e0d39b805a901e856b1dd80b4e6ee4338db547050308",
+    "ARCHVIEWER_BASE": "nginx:1.30-alpine3.24@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3",
+    "BUILDKIT_BASE": "moby/buildkit:v0.35.1-rootless@sha256:7d02292556e66feea6d2d89b7ec143503b57e4f59a4efc6b7ece8547e4d3e5be",
+    "BUSTER_NODE_BASE": "node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c",
+    "CONTROLLER_GO_BASE": "golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968",
     "CONTROLLER_RUNTIME_BASE": "gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab",
-    "DEBIAN_SNAPSHOT": "20261120T000000Z",
+    "DEBIAN_SNAPSHOT": "20261209T060000Z",
     "GOCYCLO_VERSION": "v0.6.0",
-    "GOVULNCHECK_VERSION": "v1.9.0",
-    "GO_SHA256_AMD64": "65efbc80fdc1fa2cd2631cad5b481777a68e8725f34e89f50fc6ac714e379b40",
-    "GO_SHA256_ARM64": "a06e99309dbcbdca1a8ccd2282c3ee146e55930886e26b4f1193269587165f49",
-    "GO_VERSION": "1.27.3",
-    "HADOLINT_VERSION": "2.12.0",
-    "HELM_VERSION": "3.22.1",
+    "GOVULNCHECK_VERSION": "v1.10.0",
+    "GO_SHA256_AMD64": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+    "GO_SHA256_ARM64": "6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+    "GO_VERSION": "1.27.5",
+    "HADOLINT_VERSION": "2.16.1",
+    "HELM_VERSION": "3.22.2",
     "KUBECONFORM_VERSION": "0.8.0",
-    "KUBECTL_SHA256_AMD64": "c49a28f1f4efc4d475ed05f47f2ce8e563bf7bef69ed77fe1b924ea6d83b6327",
-    "KUBECTL_SHA256_ARM64": "283f1be6a46b3695b625e25030106b8ffe18bd0d3a900f5b65c259ca407f04f5",
-    "KUBECTL_VERSION": "1.35.10",
-    "KUBERNETES_JSON_SCHEMA_COMMIT": "47163ead3738a996c3e30be9691bb37b8071d9d3",
-    "MYPY_VERSION": "2.3.0",
-    "NODE_BASE": "node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c",
-    "OPS_MCP_NODE_BASE": "node:24.21.0-alpine3.24@sha256:be80f76cf40ec8e42b9bec49f60a55e0660f30af58d3e5a25530785b30ea67e2",
-    "OPS_NODE_BASE": "node:24.21.0-alpine3.24@sha256:be80f76cf40ec8e42b9bec49f60a55e0660f30af58d3e5a25530785b30ea67e2",
+    "KUBECTL_SHA256_AMD64": "eeddea383a302f9a633a292af1d886054c7cf152fb407f827f12bfe286dc46d6",
+    "KUBECTL_SHA256_ARM64": "e69973a0b8c23412f2f6bba6a91b98579a1787c4d731fb4cb5987ba273763318",
+    "KUBECTL_VERSION": "1.35.11",
+    "KUBERNETES_JSON_SCHEMA_COMMIT": "e62c03bd5a52fd34ff6ac28d083e2a300e0ae7c1",
+    "MYPY_VERSION": "2.4.1",
+    "NODE_BASE": "node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c",
+    "OPS_MCP_NODE_BASE": "node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f",
+    "OPS_NODE_BASE": "node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f",
     "PIP_AUDIT_VERSION": "2.10.1",
-    "RUFF_VERSION": "0.15.22",
-    "SEMGREP_VERSION": "1.186.0",
-    "SHFMT_SHA256_AMD64": "76e77641faa025814b77f153b29796b8e6fa2fca03e0c76a691608b86c7ea7bf",
-    "SHFMT_SHA256_ARM64": "5f2db09dae91fca848f7adbdd014632e921a383863a2ad7e0450ad3aba0c6489",
-    "SHFMT_VERSION": "3.14.1",
+    "RUFF_VERSION": "0.17.6",
+    "SEMGREP_VERSION": "1.188.0",
+    "SHFMT_SHA256_AMD64": "f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41",
+    "SHFMT_SHA256_ARM64": "80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a",
+    "SHFMT_VERSION": "3.15.0",
     "STATICCHECK_VERSION": "2026.2.2",
-    "TERRAFORM_SHA256_AMD64": "4638628058e71a55212b1c563712eac03b902128f40740f3dc8174df12135061",
-    "TERRAFORM_SHA256_ARM64": "988e950a1c23058093b0e66ab2d5fb53fc18345ecfbd5871acf51dbac9325edd",
-    "TERRAFORM_VERSION": "1.17.1",
-    "TFLINT_SHA256_AMD64": "d4c545ed2e29d6338604b586f34f544f380f70f243aa72f7b484713835eaec61",
-    "TFLINT_SHA256_ARM64": "843017c47a98be1de4d88fa038daa293770fe25cd01656c4f08b2e30d1d3b3a0",
-    "TFLINT_VERSION": "0.65.0",
-    "TRIVY_SHA256_AMD64": "c7cbe3137fb8a48a17574bede3dd6beb16742d1e9772929940fc90082c39d9c0",
-    "TRIVY_SHA256_ARM64": "e174dff2a6dba5e3ae41f8d0537a6324405bd08132497340304c6b20e0f16a1f",
-    "TRIVY_VERSION": "0.76.1",
-    "HADOLINT_SHA256_AMD64": "56de6d5e5ec427e17b74fa48d51271c7fc0d61244bf5c90e828aab8362d55010",
-    "HELM_SHA256_AMD64": "896cf63684a42a723d61c980369d6e588330927deb13676ca0d85006dd6da0ea",
-    "HADOLINT_SHA256_ARM64": "5798551bf19f33951881f15eb238f90aef023f11e7ec7e9f4c37961cb87c5df6",
-    "HELM_SHA256_ARM64": "4c29e286b279d170fa048ddfc3e4e83dcd069ca9c52102766ba672d7149e694d",
+    "TERRAFORM_SHA256_AMD64": "c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510",
+    "TERRAFORM_SHA256_ARM64": "f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db",
+    "TERRAFORM_VERSION": "1.17.3",
+    "TFLINT_SHA256_AMD64": "22be11cadc25cd02401e94c0ccc91aa63467debb8485c2a755d98f4c0a9d1e2e",
+    "TFLINT_SHA256_ARM64": "1105a0a5ddee7cdac7957a3475571a946b839192ea1bc0c722c6c4686001067e",
+    "TFLINT_VERSION": "0.66.0",
+    "TRIVY_SHA256_AMD64": "c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6",
+    "TRIVY_SHA256_ARM64": "fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595",
+    "TRIVY_VERSION": "0.77.0",
+    "HADOLINT_SHA256_AMD64": "a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244",
+    "HELM_SHA256_AMD64": "ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd",
+    "HADOLINT_SHA256_ARM64": "1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e",
+    "HELM_SHA256_ARM64": "1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d",
     "KUBECONFORM_SHA256_AMD64": "9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883",
     "KUBECONFORM_SHA256_ARM64": "1f53fc8e81258197a35e8603054162a5af1de8c5af13746c71ab680d9534ed87",
-    "GH_VERSION": "2.100.0",
-    "OPS_TOOLS_GO_BASE": "golang:1.26.10-alpine3.24@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61",
-    "GH_SOURCE_SHA256": "39d5123f08a553a6fa69e46de86c22d04d97a217e03d0e6584b66d0fea50f1fe",
-    "OPS_HELM_SOURCE_SHA256": "02a324971cb708b7d32ab751772fb765b81df6d3e93c0c3e845b3f5baaf80c65",
-    "OPS_HELM_GIT_COMMIT": "144ca65f8501953fa8b41cd1d37c7223051c85b7",
-    "OPS_NPM_TAR_VERSION": "7.5.21",
-    "OPS_NPM_BRACE_VERSION": "5.0.12",
-    "OPS_NPM_HTTP_CACHE_VERSION": "4.3.0",
-    "OPS_NPM_UNDICI_VERSION": "6.29.1",
-    "OPS_NPM_IP_VERSION": "10.3.1",
-    "STUDIO_RUNTIME_BASE": "gcr.io/distroless/nodejs24-debian13:nonroot@sha256:088a01637f22908632ba09018be2e0b516f2fa6f7869c191d29491139db43c78",
-    "RUNTIME_GO_BASE": "golang:1.27.3-bookworm@sha256:d9b6a1beb9474adc2a1ce842573639b44b2a0dd49b6669f51d3821baf9ec37c9",
-    "BUILDKIT_VERSION": "0.34.1",
-    "ROOTLESSKIT_VERSION": "3.3.0",
-    "RUNC_VERSION": "1.5.2"
+    "GH_VERSION": "2.106.1",
+    "OPS_TOOLS_GO_BASE": "golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968",
+    "GH_SOURCE_SHA256": "d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544",
+    "OPS_HELM_SOURCE_SHA256": "2a8b5d8ae8a947e149a7fdc8fdd16e02666710c4f17e59d830e50d492f0833f8",
+    "OPS_HELM_GIT_COMMIT": "408a02119ceab973b89c93f17bd2b00400dc9ae5",
+    "STUDIO_RUNTIME_BASE": "gcr.io/distroless/nodejs26-debian13:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c",
+    "RUNTIME_GO_BASE": "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+    "BUILDKIT_VERSION": "0.35.1",
+    "ROOTLESSKIT_VERSION": "3.4.0",
+    "RUNC_VERSION": "1.6.0"
   },
   "imageOverrides": {
     "buster-runtime": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z",
-      "SEMGREP_VERSION": "1.186.0"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z",
+      "SEMGREP_VERSION": "1.188.0"
     },
     "ops-pod": {
-      "KUBECTL_VERSION": "v1.34.11",
-      "HELM_VERSION": "v3.22.0"
+      "KUBECTL_VERSION": "v1.34.13",
+      "HELM_VERSION": "v3.22.2"
     },
     "prism-control": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "prism-ingestion": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "prism-worker": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "nova": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "buster-gateway": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "prism-agent": {
-      "DEBIAN_SNAPSHOT": "20261120T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     }
   },
   "infrastructure": {
-    "envoy": "envoyproxy/envoy:v1.39.0@sha256:d59f7f5fa10cff6d5892b6c5e7df5c9297ddfb2c3683e33fbfb82da24de4fa66",
-    "tailscaleOperator": "docker.io/tailscale/k8s-operator:v1.102.3@sha256:d86a8be7ad9d38714968f5d4e010ba8dad30c8f672736ef94eda9b250febeb12",
-    "tailscaleProxy": "docker.io/tailscale/tailscale:v1.102.3@sha256:8c42c4574ab066384fcb72f69e086a2ff1dd3652eb6f56856cee34bcf0d2f680",
+    "envoy": "envoyproxy/envoy:v1.40.2@sha256:8de97e654644827d62afdbf7e1d3dc9fee01a8690d410dd1c63a30dc6b6cecbb",
+    "tailscaleOperator": "docker.io/tailscale/k8s-operator:v1.106.4@sha256:0851bb0029d3bdf9f94ce94f7f407ab12a5392630effb39a7158d1b63dfcf78a",
+    "tailscaleProxy": "docker.io/tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c",
     "registryMirror": "docker.io/library/registry:2.8.3@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373",
-    "redis": "registry-1.docker.io/bitnami/redis:latest@sha256:ffa455a3ad00bccc24dfde113ef55329dde687da242e9feb6ccd2b30eb93e8f3",
-    "postgresql": "registry-1.docker.io/bitnami/postgresql:latest@sha256:65d7506622ce2649914947b698d822d56c208295ba7ee80c1b34e48b251ba0c1"
+    "redis": "registry-1.docker.io/bitnami/redis:latest@sha256:94663aefa4f26531c1f63dfe3d0ea175c45a6b70cd3d30323324a86d928532b0",
+    "postgresql": "registry-1.docker.io/bitnami/postgresql:latest@sha256:48d22550efe0811ebb3148d60d42faa2735a6d8db5caa2949620d71d9abc6e90"
   },
   "automation": {
-    "renovate": "renovate/renovate:44.65.5@sha256:4e10f76a79f1c597f427f83c788a9f5b14a6295784c4cb68307b89b0a954abce",
-    "testRegistry": "registry:3@sha256:1be55279f18a2fe1a74edf2664cac61c1bea305b7b4642dab412e7affdcb3e33",
-    "prismTestPostgres": "pgvector/pgvector:pg17@sha256:cf134a767f474095eeba57e0117be8e568e011a63f33fbf252f14c9b760f8e6f"
+    "renovate": "renovate/renovate:45.24.4@sha256:2e6cc711aa5c925582d39508e768cb4f1220c4c757a31c735780a97f801714d0",
+    "testRegistry": "registry:3@sha256:29172d09b5bc18e830ee72cb587f969766f6305b479daacab52575e1bbc27469",
+    "prismTestPostgres": "pgvector/pgvector:pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061"
   },
   "infrastructureCharts": {
     "tailscale": {
       "name": "tailscale-operator",
-      "version": "1.102.3",
-      "url": "https://pkgs.tailscale.com/helmcharts/tailscale-operator-1.102.3-1787221603-c2440014df04fdf1b67b53daa4290d7b878584cf4702f9b1b50f51ba64499a6a.tgz",
-      "sha256": "c2440014df04fdf1b67b53daa4290d7b878584cf4702f9b1b50f51ba64499a6a"
+      "version": "1.106.4",
+      "url": "https://pkgs.tailscale.com/helmcharts/tailscale-operator-1.106.4-1796365239-427394975eb10b14398db0e2930d1c0024d70ca80fb326a2a91ab4316703074a.tgz",
+      "sha256": "427394975eb10b14398db0e2930d1c0024d70ca80fb326a2a91ab4316703074a"
     },
     "redis": {
       "name": "redis",
-      "version": "28.1.0",
-      "appVersion": "8.10.1",
-      "sha256": "74bb9cfa3241fe401bd346c135427fe1e5a452483ffedf440038f0aae62ba386",
-      "url": "oci://registry-1.docker.io/bitnamicharts/redis@sha256:795df3b4dda22a86db62f511a62970fb547658b0d1349ec210783516b2e6157e"
+      "version": "28.3.20",
+      "appVersion": "8.10.5",
+      "url": "oci://registry-1.docker.io/bitnamicharts/redis@sha256:a77e79bf56f09796f5b9fc8ec19e731e67440be0888ce5c1a26352dc36e8677a",
+      "sha256": "bd5acc13c3c72db892c762983063409b3c3816567c95a2015f960b425ccb302b"
     },
     "postgresql": {
       "name": "postgresql",
-      "version": "18.11.1",
-      "appVersion": "18.6.0",
-      "sha256": "d85028c045d06707a852d58be85b025ce338d6dc92751a9db31d26c28155be5b",
-      "url": "oci://registry-1.docker.io/bitnamicharts/postgresql@sha256:4e3a4ec010437ba9a9def6306d6db0e1f687193769b51c3146e7608580744977"
+      "version": "18.12.32",
+      "appVersion": "18.7.0",
+      "url": "oci://registry-1.docker.io/bitnamicharts/postgresql@sha256:3359b5aaa83460146dbab19abed76b5b23f19e36d81a77acf0c16d6d7fc60a52",
+      "sha256": "c131034cf518e3f1337494d2de470c7e1e09940a16f86a35690d0de37e21a96c"
     }
   },
   "redisProduction": {
@@ -137,13 +132,13 @@
   },
   "monitoringCharts": {
     "prometheus": {
-      "version": "91.4.0"
+      "version": "91.9.0"
     },
     "loki": {
-      "version": "18.13.1"
+      "version": "18.17.1"
     },
     "alloy": {
-      "version": "1.12.1"
+      "version": "1.16.0"
     },
     "promtail": {
       "version": "6.17.1"
@@ -155,17 +150,17 @@
   },
   "platformCharts": {
     "spire": {
-      "version": "0.30.0"
+      "version": "0.31.1"
     },
     "spire-crds": {
-      "version": "0.6.0"
+      "version": "0.6.1"
     },
     "csi-driver-smb": {
-      "version": "1.20.0"
+      "version": "1.20.4"
     }
   },
   "litellmProduction": {
-    "image": "ghcr.io/berriai/litellm:main-latest@sha256:a79320760af8df488074ab3fbc830883856c7f952976aad00f039d3a43ffe4b2"
+    "image": "ghcr.io/berriai/litellm:v1.113.0@sha256:fa0193a7d76e0c23df25d7dc1012724a18e833267242572001a7b470f4e1c982"
   },
   "runtimePackages": {
     "alpine": {
@@ -173,8 +168,11 @@
         "brotli-libs": "1.2.1-r0",
         "curl": "8.23.0-r0",
         "libcurl": "8.23.0-r0",
-        "libexpat": "2.10.0-r0",
-        "libxslt": "1.1.43-r4"
+        "libexpat": "2.11.0-r0",
+        "libxslt": "1.1.43-r4",
+        "busybox": "1.37.0-r32",
+        "busybox-binsh": "1.37.0-r32",
+        "ssl_client": "1.37.0-r32"
       }
     },
     "pythonOverrides": {
@@ -192,7 +190,7 @@
           "trivy"
         ],
         "goModule": "github.com/containerd/containerd/v2",
-        "version": "v2.4.2"
+        "version": "v2.4.3"
       }
     ],
     "npm": [
@@ -293,7 +291,7 @@
           "dependency-cruiser"
         ],
         "packageName": "dependency-cruiser",
-        "version": "18.1.0"
+        "version": "18.9.1"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -302,7 +300,7 @@
           "eslint"
         ],
         "packageName": "eslint",
-        "version": "10.7.0"
+        "version": "10.16.0"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -320,7 +318,7 @@
           "js-yaml"
         ],
         "packageName": "js-yaml",
-        "version": "5.2.2"
+        "version": "5.5.1"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -329,7 +327,7 @@
           "jscpd"
         ],
         "packageName": "jscpd",
-        "version": "5.0.12"
+        "version": "5.4.3"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -338,7 +336,7 @@
           "knip"
         ],
         "packageName": "knip",
-        "version": "6.27.0"
+        "version": "6.54.0"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -347,7 +345,7 @@
           "typescript"
         ],
         "packageName": "typescript",
-        "version": "5.9.3"
+        "version": "6.0.3"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -356,7 +354,7 @@
           "typescript-eslint"
         ],
         "packageName": "typescript-eslint",
-        "version": "8.64.0"
+        "version": "8.75.0"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -365,7 +363,7 @@
           "uuid"
         ],
         "packageName": "uuid",
-        "version": "14.0.1"
+        "version": "14.0.3"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -374,7 +372,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "8.21.1"
+        "version": "8.23.1"
       },
       {
         "packageFile": "docker/npm-tools/package.json",
@@ -383,7 +381,16 @@
           "npm"
         ],
         "packageName": "npm",
-        "version": "12.2.1"
+        "version": "12.2.3"
+      },
+      {
+        "packageFile": "docker/npm-tools/package.json",
+        "path": [
+          "dependencies",
+          "tar"
+        ],
+        "packageName": "tar",
+        "version": "8.1.5"
       },
       {
         "packageFile": "docker/npm-tools/package.json",
@@ -392,7 +399,7 @@
           "undici"
         ],
         "packageName": "undici",
-        "version": "6.29.1"
+        "version": "6.29.2"
       },
       {
         "packageFile": "docker/openclaw-tools/package.json",
@@ -410,7 +417,7 @@
           "yaml"
         ],
         "packageName": "yaml",
-        "version": "2.8.1"
+        "version": "2.9.1"
       },
       {
         "packageFile": "package.json",
@@ -428,7 +435,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.62.1"
+        "version": "1.65.2"
       },
       {
         "packageFile": "package.json",
@@ -464,7 +471,7 @@
           "eslint"
         ],
         "packageName": "eslint",
-        "version": "10.7.0"
+        "version": "10.16.0"
       },
       {
         "packageFile": "package.json",
@@ -482,7 +489,7 @@
           "knip"
         ],
         "packageName": "knip",
-        "version": "6.27.0"
+        "version": "6.54.0"
       },
       {
         "packageFile": "package.json",
@@ -491,7 +498,7 @@
           "parse5"
         ],
         "packageName": "parse5",
-        "version": "^7.2.1"
+        "version": "^7.3.0"
       },
       {
         "packageFile": "package.json",
@@ -500,7 +507,7 @@
           "typescript"
         ],
         "packageName": "typescript",
-        "version": "5.9.3"
+        "version": "6.0.3"
       },
       {
         "packageFile": "package.json",
@@ -509,7 +516,7 @@
           "typescript-eslint"
         ],
         "packageName": "typescript-eslint",
-        "version": "8.64.0"
+        "version": "8.75.0"
       },
       {
         "packageFile": "package.json",
@@ -518,7 +525,7 @@
           "yaml"
         ],
         "packageName": "yaml",
-        "version": "2.9.0"
+        "version": "2.9.1"
       },
       {
         "packageFile": "package.json",
@@ -536,7 +543,7 @@
           "js-yaml"
         ],
         "packageName": "js-yaml",
-        "version": "4.3.2"
+        "version": "4.3.3"
       },
       {
         "packageFile": "package.json",
@@ -556,7 +563,7 @@
           "."
         ],
         "packageName": "@tiptap/html",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -575,7 +582,7 @@
           "@tiptap/core"
         ],
         "packageName": "@tiptap/core",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -584,7 +591,7 @@
           "@tiptap/extension-blockquote"
         ],
         "packageName": "@tiptap/extension-blockquote",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -593,7 +600,7 @@
           "@tiptap/extension-bold"
         ],
         "packageName": "@tiptap/extension-bold",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -602,7 +609,7 @@
           "@tiptap/extension-bubble-menu"
         ],
         "packageName": "@tiptap/extension-bubble-menu",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -611,7 +618,7 @@
           "@tiptap/extension-code"
         ],
         "packageName": "@tiptap/extension-code",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -620,7 +627,7 @@
           "@tiptap/extension-code-block"
         ],
         "packageName": "@tiptap/extension-code-block",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -629,7 +636,7 @@
           "@tiptap/extension-document"
         ],
         "packageName": "@tiptap/extension-document",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -638,7 +645,7 @@
           "@tiptap/extension-floating-menu"
         ],
         "packageName": "@tiptap/extension-floating-menu",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -647,7 +654,7 @@
           "@tiptap/extension-hard-break"
         ],
         "packageName": "@tiptap/extension-hard-break",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -656,7 +663,7 @@
           "@tiptap/extension-heading"
         ],
         "packageName": "@tiptap/extension-heading",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -665,7 +672,7 @@
           "@tiptap/extension-horizontal-rule"
         ],
         "packageName": "@tiptap/extension-horizontal-rule",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -674,7 +681,7 @@
           "@tiptap/extension-italic"
         ],
         "packageName": "@tiptap/extension-italic",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -683,7 +690,7 @@
           "@tiptap/extension-link"
         ],
         "packageName": "@tiptap/extension-link",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -692,7 +699,7 @@
           "@tiptap/extension-list"
         ],
         "packageName": "@tiptap/extension-list",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -701,7 +708,7 @@
           "@tiptap/extension-paragraph"
         ],
         "packageName": "@tiptap/extension-paragraph",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -710,7 +717,7 @@
           "@tiptap/extension-strike"
         ],
         "packageName": "@tiptap/extension-strike",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -719,7 +726,7 @@
           "@tiptap/extension-text"
         ],
         "packageName": "@tiptap/extension-text",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -728,7 +735,7 @@
           "@tiptap/extension-text-align"
         ],
         "packageName": "@tiptap/extension-text-align",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -737,7 +744,7 @@
           "@tiptap/extension-underline"
         ],
         "packageName": "@tiptap/extension-underline",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -746,7 +753,7 @@
           "@tiptap/pm"
         ],
         "packageName": "@tiptap/pm",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "package.json",
@@ -755,7 +762,7 @@
           "@tiptap/react"
         ],
         "packageName": "@tiptap/react",
-        "version": "3.32.0"
+        "version": "3.35.2"
       },
       {
         "packageFile": "scripts/docs-reader/package.json",
@@ -773,7 +780,7 @@
           "mermaid"
         ],
         "packageName": "mermaid",
-        "version": "12.2.0"
+        "version": "12.4.1"
       },
       {
         "packageFile": "scripts/docs-reader/package.json",
@@ -782,7 +789,7 @@
           "sanitize-html"
         ],
         "packageName": "sanitize-html",
-        "version": "2.18.1"
+        "version": "2.18.2"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -791,7 +798,7 @@
           "@axe-core/playwright"
         ],
         "packageName": "@axe-core/playwright",
-        "version": "^4.13.0"
+        "version": "^4.14.1"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -800,7 +807,7 @@
           "js-yaml"
         ],
         "packageName": "js-yaml",
-        "version": "^4.3.1"
+        "version": "^4.3.3"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -809,7 +816,7 @@
           "lighthouse"
         ],
         "packageName": "lighthouse",
-        "version": "13.4.1"
+        "version": "13.7.0"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -818,7 +825,7 @@
           "playwright"
         ],
         "packageName": "playwright",
-        "version": "1.62.1"
+        "version": "1.65.2"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -827,7 +834,7 @@
           "pixelmatch"
         ],
         "packageName": "pixelmatch",
-        "version": "^7.1.0"
+        "version": "^7.2.0"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -845,7 +852,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "^8.18.3"
+        "version": "^8.23.1"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -854,7 +861,7 @@
           "chrome-launcher"
         ],
         "packageName": "chrome-launcher",
-        "version": "1.2.1"
+        "version": "1.2.3"
       },
       {
         "packageFile": "skills/buster/plugins/api-flow/package.json",
@@ -863,7 +870,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "^8.18.3"
+        "version": "^8.23.1"
       },
       {
         "packageFile": "skills/buster/plugins/playwright/package.json",
@@ -872,7 +879,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.62.1"
+        "version": "1.65.2"
       },
       {
         "packageFile": "skills/common/plugin-runtime/foundation/package.json",
@@ -899,7 +906,7 @@
           "@types/node"
         ],
         "packageName": "@types/node",
-        "version": "24.13.3"
+        "version": "24.19.4"
       },
       {
         "packageFile": "skills/common/plugins/openclaw-agent-observer/package.json",
@@ -908,7 +915,7 @@
           "typescript"
         ],
         "packageName": "typescript",
-        "version": "5.9.3"
+        "version": "6.0.3"
       },
       {
         "packageFile": "skills/common/plugins/runtime-dispatch/package.json",
@@ -926,7 +933,7 @@
           "yaml"
         ],
         "packageName": "yaml",
-        "version": "2.9.0"
+        "version": "2.9.1"
       },
       {
         "packageFile": "skills/nova/plugins/review/package.json",
@@ -953,7 +960,7 @@
           "@puckeditor/core"
         ],
         "packageName": "@puckeditor/core",
-        "version": "0.23.0"
+        "version": "0.24.2"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -962,7 +969,7 @@
           "pg"
         ],
         "packageName": "pg",
-        "version": "8.16.3"
+        "version": "8.23.1"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -971,7 +978,7 @@
           "playwright"
         ],
         "packageName": "playwright",
-        "version": "1.62.1"
+        "version": "1.65.2"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -980,7 +987,7 @@
           "react"
         ],
         "packageName": "react",
-        "version": "19.2.8"
+        "version": "19.3.1"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -989,7 +996,7 @@
           "react-dom"
         ],
         "packageName": "react-dom",
-        "version": "19.2.8"
+        "version": "19.3.1"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -998,7 +1005,7 @@
           "@electric-sql/pglite"
         ],
         "packageName": "@electric-sql/pglite",
-        "version": "0.5.5"
+        "version": "0.6.3"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1007,7 +1014,7 @@
           "@electric-sql/pglite-pgvector"
         ],
         "packageName": "@electric-sql/pglite-pgvector",
-        "version": "0.0.6"
+        "version": "0.1.3"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1016,7 +1023,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.62.1"
+        "version": "1.65.2"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1025,7 +1032,7 @@
           "@types/pg"
         ],
         "packageName": "@types/pg",
-        "version": "^8.15.5"
+        "version": "^8.23.1"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1034,7 +1041,7 @@
           "@types/react"
         ],
         "packageName": "@types/react",
-        "version": "19.2.14"
+        "version": "19.3.3"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1043,7 +1050,7 @@
           "@types/react-dom"
         ],
         "packageName": "@types/react-dom",
-        "version": "19.2.3"
+        "version": "19.3.0"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1052,7 +1059,7 @@
           "@vitejs/plugin-react"
         ],
         "packageName": "@vitejs/plugin-react",
-        "version": "5.1.4"
+        "version": "5.2.0"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1061,7 +1068,7 @@
           "vite"
         ],
         "packageName": "vite",
-        "version": "7.3.7"
+        "version": "7.3.8"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1070,7 +1077,7 @@
           "@puckeditor/core"
         ],
         "packageName": "@puckeditor/core",
-        "version": "0.23.0"
+        "version": "0.24.2"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1079,7 +1086,7 @@
           "@vitejs/plugin-react"
         ],
         "packageName": "@vitejs/plugin-react",
-        "version": "5.1.4"
+        "version": "5.2.0"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1088,7 +1095,7 @@
           "react"
         ],
         "packageName": "react",
-        "version": "19.2.8"
+        "version": "19.3.1"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1097,7 +1104,7 @@
           "react-dom"
         ],
         "packageName": "react-dom",
-        "version": "19.2.8"
+        "version": "19.3.1"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1106,7 +1113,7 @@
           "vite"
         ],
         "packageName": "vite",
-        "version": "7.3.6"
+        "version": "7.3.8"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1115,7 +1122,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.55.0"
+        "version": "1.65.2"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1124,7 +1131,7 @@
           "@types/react"
         ],
         "packageName": "@types/react",
-        "version": "19.2.14"
+        "version": "19.3.3"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1133,7 +1140,7 @@
           "@types/react-dom"
         ],
         "packageName": "@types/react-dom",
-        "version": "19.2.3"
+        "version": "19.3.0"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1142,7 +1149,7 @@
           "typescript"
         ],
         "packageName": "typescript",
-        "version": "5.9.3"
+        "version": "6.0.3"
       },
       {
         "packageFile": "spikes/prism/postgres-retrieval/package.json",
@@ -1151,7 +1158,7 @@
           "pg"
         ],
         "packageName": "pg",
-        "version": "8.16.3"
+        "version": "8.23.1"
       },
       {
         "packageFile": "spikes/prism/postgres-retrieval/package.json",
@@ -1160,7 +1167,7 @@
           "@electric-sql/pglite"
         ],
         "packageName": "@electric-sql/pglite",
-        "version": "^0.5.5"
+        "version": "^0.6.3"
       },
       {
         "packageFile": "spikes/prism/postgres-retrieval/package.json",
@@ -1169,7 +1176,7 @@
           "@electric-sql/pglite-pgvector"
         ],
         "packageName": "@electric-sql/pglite-pgvector",
-        "version": "^0.0.6"
+        "version": "^0.1.3"
       },
       {
         "packageFile": "spikes/prism/preview-isolation/package.json",
@@ -1178,7 +1185,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.55.0"
+        "version": "1.65.2"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1187,7 +1194,7 @@
           "@puckeditor/core"
         ],
         "packageName": "@puckeditor/core",
-        "version": "0.23.0"
+        "version": "0.24.2"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1196,7 +1203,7 @@
           "react"
         ],
         "packageName": "react",
-        "version": "19.2.8"
+        "version": "19.3.1"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1205,7 +1212,7 @@
           "react-dom"
         ],
         "packageName": "react-dom",
-        "version": "19.2.8"
+        "version": "19.3.1"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1214,7 +1221,7 @@
           "@types/react"
         ],
         "packageName": "@types/react",
-        "version": "19.2.14"
+        "version": "19.3.3"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1223,7 +1230,7 @@
           "@types/react-dom"
         ],
         "packageName": "@types/react-dom",
-        "version": "19.2.3"
+        "version": "19.3.0"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1232,7 +1239,7 @@
           "typescript"
         ],
         "packageName": "typescript",
-        "version": "5.9.3"
+        "version": "6.0.3"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1241,7 +1248,7 @@
           "vitest"
         ],
         "packageName": "vitest",
-        "version": "4.0.18"
+        "version": "4.1.12"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1250,7 +1257,7 @@
           "@modelcontextprotocol/node"
         ],
         "packageName": "@modelcontextprotocol/node",
-        "version": "2.1.1"
+        "version": "2.1.2"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1259,7 +1266,7 @@
           "@modelcontextprotocol/server"
         ],
         "packageName": "@modelcontextprotocol/server",
-        "version": "2.3.0"
+        "version": "2.5.0"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1268,7 +1275,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "8.21.3"
+        "version": "8.23.1"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1286,7 +1293,7 @@
           "@hono/node-server"
         ],
         "packageName": "@hono/node-server",
-        "version": "2.0.12"
+        "version": "2.1.11"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1295,8 +1302,22 @@
           "hono"
         ],
         "packageName": "hono",
-        "version": "4.13.11"
+        "version": "4.13.24"
+      },
+      {
+        "packageFile": "package.json",
+        "path": [
+          "overrides",
+          "playwright-core"
+        ],
+        "packageName": "playwright-core",
+        "version": "1.65.2"
       }
-    ]
+    ],
+    "debian": {
+      "studio": {
+        "libc6": "2.41-12+deb13u6"
+      }
+    }
   }
 }

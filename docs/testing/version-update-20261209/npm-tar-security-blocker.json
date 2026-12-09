@@ -1,0 +1,182 @@
+{
+  "sourceRunId": 48272186151,
+  "sourceJobId": 148192833032,
+  "artifactId": 16268785282,
+  "findings": [
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140118",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140119",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140229",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140230",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140231",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140234",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140235",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140236",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140238",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140239",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140240",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.2",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140241",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140244",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140245",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140246",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140247",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140248",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140249",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140250",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140251",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    },
+    {
+      "target": "Node.js",
+      "id": "CVE-2026-140252",
+      "package": "tar",
+      "installed": "7.5.24",
+      "fixed": "8.0.0",
+      "severity": "HIGH"
+    }
+  ],
+  "latestStableNpm": "12.2.3",
+  "compatibleTarBranch": "7.x",
+  "testedReplacement": "8.1.5",
+  "replacementResult": "rejected: actual npm pack fails with source.once is not a function",
+  "reverted": true,
+  "gateWaived": false,
+  "advisory": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+}

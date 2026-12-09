@@ -21,7 +21,7 @@ test('the actual trusted updater runs from an isolated read-only module set with
       fs.cpSync(path.join(root, 'docker', name), path.join(repository, 'docker', name), { recursive: true });
     }
     fs.mkdirSync(path.join(trusted, 'updates'), { recursive: true });
-    for (const file of ['versions.mjs', 'infrastructure-chart-lock.mjs', 'runtime-tool-locks.mjs', 'sync-codex-lock.mjs', 'updates/refresh-versions.mjs', 'updates/upstream-fetch.mjs']) {
+    for (const file of ['versions.mjs', 'central-packages.mjs', 'infrastructure-chart-lock.mjs', 'runtime-tool-locks.mjs', 'sync-codex-lock.mjs', 'updates/refresh-versions.mjs', 'updates/upstream-fetch.mjs']) {
       const target = path.join(trusted, file);
       fs.copyFileSync(path.join(root, 'scripts', file), target); fs.chmodSync(target, 0o444);
     }
@@ -38,7 +38,7 @@ test('the actual trusted updater runs from an isolated read-only module set with
     const output = execFileSync(process.execPath, [path.join(trusted, 'updates/refresh-versions.mjs')],
       { cwd: repository, encoding: 'utf8', timeout: 30000 });
     assert.match(output, /"changed":\[\]/);
-    assert.match(output, /"inputs":4,"locks":5/);
+    assert.match(output, /"inputs":7,"locks":5/);
     assert.equal(execFileSync('git', ['status', '--porcelain'], { cwd: repository, encoding: 'utf8' }), '');
   } finally {
     if (fs.existsSync(trusted)) fs.chmodSync(trusted, 0o755);

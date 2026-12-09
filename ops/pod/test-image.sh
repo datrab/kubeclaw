@@ -23,6 +23,19 @@ assert actual == expected, (actual, expected)
 ' "$(dirname -- "${BASH_SOURCE[0]}")/../../versions.json"
     docker exec "$container" helm version --short
     docker exec "$container" npm --version
+    # Qualify the security-driven tar major upgrade through npm's real APIs.
+    docker exec -i "$container" sh -s <<'NPM_PROOF'
+set -eu
+proof=$(mktemp -d)
+trap 'rm -rf -- "$proof"' EXIT HUP INT TERM
+export npm_config_cache="$proof/cache"
+mkdir -p "$proof/source" "$proof/consumer"
+printf '%s\n' '{"name":"kubeclaw-npm-proof","version":"1.0.0","main":"index.js"}' > "$proof/source/package.json"
+printf '%s\n' 'module.exports = "verified-tar-roundtrip";' > "$proof/source/index.js"
+npm pack "$proof/source" --offline --ignore-scripts --pack-destination "$proof" >/dev/null
+npm install --prefix "$proof/consumer" "$proof/kubeclaw-npm-proof-1.0.0.tgz" --offline --ignore-scripts --no-audit --no-fund >/dev/null
+node -e 'if(require(process.argv[1]) !== "verified-tar-roundtrip") process.exit(1)' "$proof/consumer/node_modules/kubeclaw-npm-proof"
+NPM_PROOF
     docker exec -i "$container" python3 - < "$(dirname -- "${BASH_SOURCE[0]}")/test/app_server_smoke.py"
     docker exec "$container" codex remote-control pair --help >/dev/null
     docker exec "$container" codex mcp list --json | python3 -c "import json,sys; assert any(x['name']=='kubeclaw_ops' for x in json.load(sys.stdin))"

@@ -1,8 +1,5 @@
 import type { SimplificationCategory } from './echo-review-contract.ts';
-import {
-  SIMPLIFICATION_REGISTRY_VERSION,
-  type SimplificationRuleId,
-} from './review-policy-contract.ts';
+import type { SimplificationRuleId } from './review-policy-contract.ts';
 
 export interface SimplificationRuleDefinition {
   readonly id: SimplificationRuleId;
@@ -21,4 +18,3 @@ export const SIMPLIFICATION_RULE_REGISTRY = Object.freeze({
   SIM008: { id: 'SIM008', category: 'native', name: 'native platform replacement' },
 } satisfies Readonly<Record<SimplificationRuleId, SimplificationRuleDefinition>>);
 
-export const SIMPLIFICATION_RULE_REGISTRY_ID = SIMPLIFICATION_REGISTRY_VERSION;

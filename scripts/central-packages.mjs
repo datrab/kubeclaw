@@ -63,7 +63,7 @@ export function bindCentralPackages(root, manifest, read, outputs) {
   const alpine = packages.alpine?.archviewer;
   if (!alpine || !Object.keys(alpine).length) throw new Error('CENTRAL_ALPINE_PACKAGES_REQUIRED');
   for (const [name, version] of Object.entries(alpine)) {
-    if (!/^[a-z0-9-]+$/u.test(name) || !/^[\w.+-]+$/u.test(version)) throw new Error('CENTRAL_ALPINE_PACKAGE_INVALID');
+    if (!/^[a-z0-9][a-z0-9_-]*$/u.test(name) || !/^[\w.+-]+$/u.test(version)) throw new Error('CENTRAL_ALPINE_PACKAGE_INVALID');
   }
   const file = 'docker/Dockerfile.archviewer';
   const source = outputs.get(file) ?? read(file);
@@ -105,8 +105,16 @@ export function syncCentralPackageLocks(root, changed) {
       directory = path.dirname(directory);
     }
     roots.add(directory);
+    // A workspace may also be copied into an independent Docker build context.
+    // npm otherwise walks up and silently updates only the parent workspace lock.
+    if (directory !== root) {
+      const workspace = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).workspaces;
+      const patterns = Array.isArray(workspace) ? workspace : workspace?.packages ?? [];
+      if (patterns.some(pattern => path.matchesGlob(path.relative(root, directory), pattern))) roots.add(root);
+    }
   }
-  for (const cwd of roots) execFileSync('npm', ['install', '--package-lock-only', '--ignore-scripts', '--no-audit', '--no-fund'],
+  for (const cwd of roots) execFileSync('npm', ['install', '--package-lock-only', '--ignore-scripts', '--no-audit', '--no-fund',
+    ...(cwd === root ? [] : ['--workspaces=false'])],
     { cwd, stdio: 'inherit', timeout: 600000 });
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'versions.json'), 'utf8'));
   for (const item of manifest.runtimePackages.goOverrides) for (const directory of item.lockDirectories) {

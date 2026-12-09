@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { buildRegistry, createProductionNovaTestGate, discoverPackages, resolveTestPlan } from '@kubeclaw/nova-core';
 import { parseCapabilityProviders, resolveProviderCapability } from './provider-catalog.mjs';
+const lighthouseVersion = JSON.parse(fs.readFileSync(new URL('../../../skills/buster/engine/package.json', import.meta.url), 'utf8')).dependencies.lighthouse;
 
 const IMMUTABLE_IMAGE = /^(?:[A-Za-z0-9.-]+(?::[0-9]{1,5})?\/[a-z0-9]+(?:[._\/-][a-z0-9]+)*)@(sha256:[a-f0-9]{64})$/u;
 const token = process.env.BUSTER_V2_TOKEN;
@@ -99,7 +100,7 @@ try {
   const deployment = imported.remoteResult.attempts.flatMap((attempt: any) => attempt.outputs)
     .find((output: any) => output.schemaId === 'kubeclaw.kubernetes-deployment-fixture@1')?.value;
   const performance = imported.remoteResult.attempts.find((attempt: any) => attempt.nodeId === 'performance');
-  assert.equal(performance.providerDetails.values.lighthouseVersion, '13.4.1');
+  assert.equal(performance.providerDetails.values.lighthouseVersion, lighthouseVersion);
   assert.equal(performance.evidence.filter((item: any) => ['performance-report', 'performance-report-representative'].includes(item.type)).length, 3);
   assert.equal(performance.evidence.filter((item: any) => item.type === 'performance-report-representative').length, 1);
   process.stdout.write(`${JSON.stringify({ ok: true, schemaVersion: 'nova-lighthouse-production-preflight.v1', suite: 'perf', runId,
@@ -107,7 +108,7 @@ try {
     fixtureRevision: git('rev-parse', 'HEAD'), planDigest: plan.planDigest, resultDigest: result.remote.decision.resultDigest,
     decisionDigest: result.remote.decision.decisionDigest, status: result.remote.status.state, decision: result.remote.decision.state,
     evidenceDigests: imported.evidenceDigests, evidenceImported: true, runnerCleanupVerified: true,
-    cleanupVerified: false, clusterCleanupObserved: false, lighthouseVersion: '13.4.1', reportCount: 3,
+    cleanupVerified: false, clusterCleanupObserved: false, lighthouseVersion: lighthouseVersion, reportCount: 3,
     immutableImage, imageDigest: image[1],
     resources: { leaseName: deployment.leaseName, namespace: deployment.namespace, serviceName: 'lighthouse-preflight', servicePort: 80 },
     boundary: 'Nova signed source to remote Buster isolated Lighthouse provider plan', mocks: 0, emulators: 0 }, null, 2)}\n`);

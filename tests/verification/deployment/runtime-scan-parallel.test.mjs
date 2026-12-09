@@ -8,12 +8,13 @@ import { spawnSync } from 'node:child_process';
 test('runtime scan waits for concurrent workers and preserves every report after a blocking finding', t => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'parallel-image-security-'));
   t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
-  const executable = path.join(directory, 'trivy/v0.76.1/trivy');
+  const version = JSON.parse(fs.readFileSync(new URL('../../../versions.json', import.meta.url))).buildArgs.TRIVY_VERSION;
+  const executable = path.join(directory, `trivy/v${version}/trivy`);
   fs.mkdirSync(path.dirname(executable), { recursive: true });
   fs.writeFileSync(executable, `#!/usr/bin/env node
 const fs = require('node:fs');
 const a = process.argv.slice(2);
-if (a.includes('--version')) { console.log('Version: 0.76.1'); process.exit(0); }
+if (a.includes('--version')) { console.log('Version: ${version}'); process.exit(0); }
 if (a.includes('--download-db-only')) process.exit(0);
 const output = a[a.indexOf('--output') + 1];
 if (a[0] === 'convert') { fs.writeFileSync(output, 'fixture table'); process.exit(0); }

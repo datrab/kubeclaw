@@ -1,0 +1,14 @@
+{
+  "busybox": {
+    "version": "1.37.0-r32",
+    "checksum": "Q1Ka9nTpjodDZNtwcyx2biecwq7Lw="
+  },
+  "busybox-binsh": {
+    "version": "1.37.0-r32",
+    "checksum": "Q1viLH9/ClfO3oEZyBE2+wChHtF6M="
+  },
+  "ssl_client": {
+    "version": "1.37.0-r32",
+    "checksum": "Q1Fudj49vylaWnBGweFhD0ZXdEsBY="
+  }
+}

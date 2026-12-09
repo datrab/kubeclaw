@@ -9,6 +9,13 @@ const image = readReleaseScan({ reference, ...(local ? { role, localImageId } : 
 const upstream = image.findings.filter(finding => finding.deferredReason).length;
 const deferred = image.findings.filter(finding => !finding.fixed && !finding.deferredReason).length;
 console.log(`Security gate: ${image.status}; ${image.findings.length - deferred - upstream} fixable, ${deferred} without published fix, ${upstream} unchanged in retained OpenClaw (non-blocking).`);
+// Keep actionable package/version detail visible without requiring artifact access.
+const blocking = image.findings.filter(finding => finding.fixed && !finding.deferredReason);
+for (const finding of blocking.slice(0, 20)) {
+  console.log('Blocking finding: ' + JSON.stringify({id:finding.id, package:finding.package,
+    installed:finding.installed, fixed:finding.fixed, severity:finding.severity}));
+}
+if (blocking.length > 20) console.log(`${blocking.length - 20} additional blocking findings in the saved JSON report.`);
 if (image.error) console.error(image.error);
 // Preserve infrastructure failure separately from completed vulnerability scans.
 process.exitCode = image.status === 'error' ? 2 : blocksRelease(image) ? 1 : 0;

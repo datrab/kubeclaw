@@ -416,61 +416,6 @@
         "/^versions\\.json$/"
       ],
       "matchStrings": [
-        "\"OPS_NPM_TAR_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "tar",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_BRACE_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "brace-expansion",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_HTTP_CACHE_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "http-cache-semantics",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_UNDICI_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "undici",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_IP_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "ip-address",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
         "\"redisProduction\": \\{\\s*\"chartVersion\": \"(?<currentValue>[^\"\\n]+)\""
       ],
       "depNameTemplate": "registry-1.docker.io/bitnamicharts/redis",
@@ -668,7 +613,9 @@
   ],
   "minimumReleaseAge": "7 days",
   "internalChecksFilter": "strict",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "automerge": false,
   "prConcurrentLimit": 4,
   "prHourlyLimit": 2,
@@ -724,7 +671,7 @@
         "node",
         "docker.io/library/node"
       ],
-      "allowedVersions": "/^(22|24)([.-]|$)/"
+      "allowedVersions": "/^(22|24|26)([.-]|$)/"
     },
     {
       "matchManagers": [
@@ -787,7 +734,8 @@
           "**/package-lock.json",
           "package.json",
           "package-lock.json",
-          "scripts/central-packages.mjs"
+          "scripts/central-packages.mjs",
+          "renovate.json"
         ],
         "executionMode": "branch"
       }
@@ -837,7 +785,7 @@
         "k8s.io/kubectl",
         "k8s.io/metrics"
       ],
-      "allowedVersions": "0.34.11"
+      "allowedVersions": "0.34.13"
     },
     {
       "matchManagers": [

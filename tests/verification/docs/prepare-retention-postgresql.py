@@ -54,7 +54,10 @@ for package in pins['packages']:
 for package in pins['packages']:
     relative = Path(package['Filename'])
     assert not relative.is_absolute() and '..' not in relative.parts
-    request = urllib.request.Request(pins['repository'] + relative.as_posix(),
+    # The signed index remains authoritative; archived bytes must match its hash.
+    archive_repository = pins['repository'].replace('https://apt.postgresql.org/',
+                                                    'https://apt-archive.postgresql.org/')
+    request = urllib.request.Request(archive_repository + relative.as_posix(),
                                      headers={'User-Agent': 'KubeClaw native documentation fixture'})
     with urllib.request.urlopen(request, timeout=45) as response:
         body = response.read(int(package['Size']) + 1)

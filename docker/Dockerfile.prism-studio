@@ -1,6 +1,8 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG NODE_BASE=node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c
-ARG STUDIO_RUNTIME_BASE=gcr.io/distroless/nodejs24-debian13:nonroot@sha256:088a01637f22908632ba09018be2e0b516f2fa6f7869c191d29491139db43c78
+ARG NODE_BASE=node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
+ARG STUDIO_RUNTIME_BASE=gcr.io/distroless/nodejs26-debian13:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c
+FROM ${STUDIO_RUNTIME_BASE} AS studio-base
+
 FROM ${NODE_BASE} AS build
 USER root
 WORKDIR /build
@@ -8,7 +10,41 @@ COPY . /build
 RUN npm ci --include=dev --ignore-scripts --no-audit --no-fund \
  && npm run build:studio --prefix skills/prism
 
+# Refresh the same Debian libc package without adding a shell/package manager to
+# the distroless runtime. APT authenticates the fixed snapshot; files and dpkg
+# inventory come from the same package, so the scan reflects the actual binaries.
+FROM ${NODE_BASE} AS patched-libc
+# The slim build image has no CA bundle; reuse the trusted pinned runtime roots.
+COPY --from=studio-base /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+ARG DEBIAN_SNAPSHOT=20261209T060000Z
+ARG STUDIO_LIBC_VERSION=2.41-12+deb13u6
+WORKDIR /tmp/libc-package
+# Snapshot + exact package version pins the complete input; signatures stay on.
+# hadolint ignore=DL3008
+RUN printf '%s\n' \
+      'Types: deb' \
+      "URIs: https://snapshot.debian.org/archive/debian-security/${DEBIAN_SNAPSHOT}" \
+      'Suites: trixie-security' \
+      'Components: main' \
+      'Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg' \
+      > /etc/apt/sources.list.d/debian.sources \
+ && rm -f /etc/apt/sources.list \
+ && apt-get -o Acquire::Check-Valid-Until=false -o Acquire::Retries=5 -o APT::Update::Error-Mode=any update \
+ && mkdir -p /out/var/lib/dpkg/status.d /out/usr/share/kubeclaw \
+ && apt-get -o Acquire::Retries=5 download "libc6=${STUDIO_LIBC_VERSION}" \
+ && test "$(dpkg-deb -f ./libc6_*.deb Package)" = libc6 \
+ && test "$(dpkg-deb -f ./libc6_*.deb Version)" = "$STUDIO_LIBC_VERSION" \
+ && dpkg-deb -x ./libc6_*.deb /out \
+ && dpkg-deb -e ./libc6_*.deb control \
+ && cp control/control /out/var/lib/dpkg/status.d/libc6 \
+ && cp control/md5sums /out/var/lib/dpkg/status.d/libc6.md5sums \
+ && sha256sum ./libc6_*.deb > /out/usr/share/kubeclaw/libc6-package.sha256 \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /out
+RUN md5sum -c var/lib/dpkg/status.d/libc6.md5sums > /dev/null
+
 FROM ${STUDIO_RUNTIME_BASE}
+COPY --from=patched-libc /out/ /
 # Studio needs only Node, TLS roots and its static files, not distro utilities.
 # Keep uid/gid 1000 to match the existing chart and the previous node image.
 ENV PATH=/nodejs/bin:${PATH}

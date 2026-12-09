@@ -163,7 +163,7 @@ for changing values. It is not a manually copied digest/version inventory.
 | `prism-studio` / runtime | [`docker/Dockerfile.prism-studio`](../../docker/Dockerfile.prism-studio) | `.` | Prism Studio workload |
 | `prism-worker` / runtime | [`docker/Dockerfile.prism-worker`](../../docker/Dockerfile.prism-worker) | `.` | Prism Worker workload; native-host admission is separate |
 | `prism-ingestion` / runtime | [`docker/Dockerfile.prism-ingestion`](../../docker/Dockerfile.prism-ingestion) | `.` | Independent Prism ingestion workload |
-| `codex-ops` / ops | [`ops/pod/Dockerfile`](../../ops/pod/Dockerfile) | `ops/pod` | Ops workload `codex` container |
+| `codex-ops` / ops | [`ops/pod/Dockerfile`](../../ops/pod/Dockerfile) | repository root | Ops workload `codex` container |
 | `ops-mcp` / ops | [`tools/ops-mcp/Dockerfile`](../../tools/ops-mcp/Dockerfile) | `tools/ops-mcp` | Ops workload `ops-mcp` container |
 
 Use the image repositories named by their family's source receipt. Placeholder

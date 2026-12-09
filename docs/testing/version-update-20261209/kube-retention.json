@@ -1,0 +1,29 @@
+[
+  {
+    "build": "kube-gateway-build",
+    "jobId": "job:29c0d88cce869d59ed018c2e8d735fe75f4c53b17fb9a03b99df398b1589c0c9",
+    "decision": "failed",
+    "completeImport": true,
+    "cleanupErrors": [],
+    "resultHttpStatus": 410,
+    "resultDigest": "sha256:738e00f906744cd3383682f1e1d9ed77eddf52a79bef2c7c2ac0b03176e222aa"
+  },
+  {
+    "build": "kube-gateway-build-02",
+    "jobId": "job:a622f8d52c759fba02fd4b82014fc0142ca30802e178bf8d44c1aa978a7ce52a",
+    "decision": "failed",
+    "completeImport": true,
+    "cleanupErrors": [],
+    "resultHttpStatus": 410,
+    "resultDigest": "sha256:cf6e9054460aa7c0af73c2f67645b042b4f88cf077b72cf5f07b83f9a5c1ce30"
+  },
+  {
+    "build": "kube-gateway-build-03",
+    "jobId": "job:cb16289887220dadf4885ac47eb14c1c63e10d8e0227533564d05d0f77608505",
+    "decision": "passed",
+    "completeImport": true,
+    "cleanupErrors": [],
+    "resultHttpStatus": 410,
+    "resultDigest": "sha256:b03fc3e8dac773ac007fc1c96bdb2ec80d318c1c086691c489231f340516d3bb"
+  }
+]
