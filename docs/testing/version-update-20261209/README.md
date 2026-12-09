@@ -1,5 +1,9 @@
 # Supported version update — 2026-12-09
 
+Owner: Kubeclaw runtime maintainers
+Status: source update; final image acceptance and release selection tracked in PR #87
+Last verified: 2026-12-09
+
 Familyclaw was delivered first in datrab/Familyclaw#36. This is the separate
 Kubeclaw source update; source pins, qualified images, release selection and live
 rollout are different steps.
