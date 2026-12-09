@@ -40,6 +40,7 @@ test('central versions update actual build/deployment files and reject drift wit
     const npmPin = manifest.runtimePackages.npm.find(item => item.packageFile === 'package.json');
     npmPin.version = '99.2.3';
     manifest.runtimePackages.alpine.archviewer.curl = '99.2.3-r0';
+    manifest.runtimePackages.debian.studio.libc6 = '2.41-12+deb13u99';
     manifest.runtimePackages.pythonOverrides.mcp = '1.99.3';
     manifest.runtimePackages.goOverrides[0].version = 'v2.99.3';
     fs.writeFileSync(path.join(copy, 'versions.json'), JSON.stringify(manifest));
@@ -49,6 +50,7 @@ test('central versions update actual build/deployment files and reject drift wit
     assert.ok(syncVersions(copy, false).changed.includes('charts/kubeclaw/values.yaml'));
     assert.equal(JSON.parse(fs.readFileSync(path.join(copy, npmPin.packageFile), 'utf8'))[npmPin.path[0]][npmPin.path[1]], '99.2.3');
     assert.match(fs.readFileSync(path.join(copy, 'docker/Dockerfile.archviewer'), 'utf8'), /curl=99\.2\.3-r0/);
+    assert.match(fs.readFileSync(path.join(copy, 'docker/Dockerfile.prism-studio'), 'utf8'), /^ARG STUDIO_LIBC_VERSION=2\.41-12\+deb13u99$/m);
     assert.match(fs.readFileSync(path.join(copy, 'docker/python-tools/security-overrides.txt'), 'utf8'), /mcp==1\.99\.3/);
     assert.equal(JSON.parse(fs.readFileSync(path.join(copy, 'docker/python-tools/security-patch.json'), 'utf8')).replacementRequirement, 'mcp==1.99.3');
     for (const directory of manifest.runtimePackages.goOverrides[0].lockDirectories) {

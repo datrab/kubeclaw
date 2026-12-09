@@ -22,7 +22,12 @@ function versionArguments(manifest) {
   for (const key of ['OPENCLAW_BASE', 'OPENCLAW_PLUGIN_VERSION']) {
     if (Object.hasOwn(manifest.buildArgs, key)) throw new Error(`OpenClaw must have one authority: ${key}`);
   }
-  const args = { ...manifest.buildArgs,
+  // Distro packages are curated with their fixed, signed snapshot (like Alpine
+  // runtimePackages), not advertised as independently updatable tool releases.
+  const studioLibc = manifest.runtimePackages?.debian?.studio?.libc6;
+  if (!/^2\.41-\d+\+deb13u\d+$/.test(studioLibc ?? '') || Object.hasOwn(manifest.buildArgs, 'STUDIO_LIBC_VERSION'))
+    throw new Error('STUDIO_LIBC_SNAPSHOT_PACKAGE_INVALID');
+  const args = { ...manifest.buildArgs, STUDIO_LIBC_VERSION: studioLibc,
     OPENCLAW_BASE: `ghcr.io/openclaw/openclaw:${manifest.openclaw.version}@${manifest.openclaw.digest}`,
     OPENCLAW_PLUGIN_VERSION: manifest.openclaw.version };
   validateVersionEntries(args);

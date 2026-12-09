@@ -111,3 +111,12 @@ inputs were unchanged at fa4f92dcb (the source update after the rendering).
 The extra config-validation job was completely imported/acknowledged, returned410,
 and had its worker payload/run tree deleted. It is additional to the initial three
 Gateway jobs. Never treat a successful version command alone as this proof.
+
+The Studio libc version is a distro package under
+`runtimePackages.debian.studio`, curated atomically with `DEBIAN_SNAPSHOT`, like
+our centrally selected Alpine packages. It is not an independently updatable tool
+release. Renovate's deb datasource cannot currently read this security snapshot's
+xz-only package index (its gzip URL returns404), so no fictitious automatic lookup
+is claimed. Native signed APT/package-file validation and the image security scan
+qualify this pair; version projection tests cover its central propagation. Advance
+snapshot and package together for future fixes.
