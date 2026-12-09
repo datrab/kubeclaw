@@ -63,7 +63,7 @@ export function bindCentralPackages(root, manifest, read, outputs) {
   const alpine = packages.alpine?.archviewer;
   if (!alpine || !Object.keys(alpine).length) throw new Error('CENTRAL_ALPINE_PACKAGES_REQUIRED');
   for (const [name, version] of Object.entries(alpine)) {
-    if (!/^[a-z0-9-]+$/u.test(name) || !/^[\w.+-]+$/u.test(version)) throw new Error('CENTRAL_ALPINE_PACKAGE_INVALID');
+    if (!/^[a-z0-9][a-z0-9_-]*$/u.test(name) || !/^[\w.+-]+$/u.test(version)) throw new Error('CENTRAL_ALPINE_PACKAGE_INVALID');
   }
   const file = 'docker/Dockerfile.archviewer';
   const source = outputs.get(file) ?? read(file);

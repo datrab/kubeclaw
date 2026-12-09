@@ -137,6 +137,8 @@ function bindApplicationVersions(manifest, args, replaceOne) {
     `          version: v${args.HELM_VERSION}`);
   replaceOne('.github/workflows/pipeline-reliability.yaml', /^          version: v\d+\.\d+\.\d+$/m,
     `          version: v${args.HELM_VERSION}`, 2);
+  for (const file of ['auto-promote-runtime.yaml', 'promote-runtime.yaml', 'rollback-runtime.yaml', 'native-agent-mcp.yaml'])
+    replaceOne(`.github/workflows/${file}`, /^          version: v\d+\.\d+\.\d+$/m, `          version: v${args.HELM_VERSION}`);
   for (const [shellKey, key] of [['TRIVY_VERSION', 'TRIVY_VERSION'], ['TRIVY_AMD64_SHA256', 'TRIVY_SHA256_AMD64'], ['TRIVY_ARM64_SHA256', 'TRIVY_SHA256_ARM64']])
     replaceOne('scripts/scan-runtime-images.sh', new RegExp(`^readonly ${shellKey}="[^"]+"$`, 'm'), `readonly ${shellKey}="${args[key]}"`);
 }

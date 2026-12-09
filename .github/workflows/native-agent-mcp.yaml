@@ -35,7 +35,7 @@ jobs:
           node-version: 24
       - uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5.1.0
         with:
-          version: v3.22.0
+          version: v3.22.2
       - name: Install the pinned native client and test dependencies
         run: |
           version="$(node -p 'require("./versions.json").openclaw.version')"

@@ -95,7 +95,7 @@ jobs:
       - uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5.1.0
         if: inputs.family == 'runtime' && vars.GITOPS_ENABLED == 'true'
         with:
-          version: v3.18.4
+          version: v3.22.2
       - name: Prepare release selection and values
         env:
           GITHUB_TOKEN: ${{ github.token }}
