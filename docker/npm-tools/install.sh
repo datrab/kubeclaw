@@ -22,5 +22,16 @@ if (patch.version !== declared.dependencies.undici || !expectedBundled || bundle
 }
 fs.rmSync('node_modules/npm/node_modules/undici', { recursive: true });
 fs.cpSync('node_modules/undici', 'node_modules/npm/node_modules/undici', { recursive: true });
+
 JS
 node node_modules/npm/bin/npm-cli.js --version
+
+# Exercise npm's real pack and extraction paths, not just version reporting.
+proof=$(mktemp -d)
+trap 'rm -rf -- "$proof"' EXIT HUP INT TERM
+mkdir -p "$proof/source" "$proof/consumer"
+printf '%s\n' '{"name":"kubeclaw-npm-proof","version":"1.0.0","main":"index.js"}' > "$proof/source/package.json"
+printf '%s\n' 'module.exports = "verified-tar-roundtrip";' > "$proof/source/index.js"
+node node_modules/npm/bin/npm-cli.js pack "$proof/source" --offline --ignore-scripts --pack-destination "$proof" >/dev/null
+node node_modules/npm/bin/npm-cli.js install --prefix "$proof/consumer" "$proof/kubeclaw-npm-proof-1.0.0.tgz" --offline --ignore-scripts --no-audit --no-fund >/dev/null
+node -e 'if(require(process.argv[1]) !== "verified-tar-roundtrip") process.exit(1)' "$proof/consumer/node_modules/kubeclaw-npm-proof"

@@ -65,3 +65,19 @@ All three owned Buster jobs, including two failed attempts, were completely
 imported and acknowledged. Each result endpoint returned HTTP 410; exact worker
 receipts record delivery/deletion and both payload/run directories were absent.
 Only sanitized proofs and source hashes are retained here.
+
+## Remaining upstream release blocker
+
+The actual Codex Ops image builds and passes its CLI smoke, but its security scan
+reports 21 HIGH findings in npm's tar 7.5.24. npm 12.2.3 and pacote 22.0.2 are the
+latest stable registry releases checked; pacote still declares tar ^7.4.3. Upstream
+advisories require tar 8 for these fixes. A candidate tar 8.1.5 replacement failed
+an actual npm pack round-trip (`source.once is not a function`): tar 8 returns Web
+Streams while npm/pacote use the legacy Node stream API. That replacement was
+reverted, not released or suppressed. Compatible npm pack/install now has a native
+regression check in the owned installer and the actual Ops image smoke.
+
+The sanitized report is in `npm-tar-security-blocker.json`. A compatible upstream
+npm/pacote security release, or a separately implemented and qualified backport,
+is required before this candidate can receive an all-green image acceptance.
+This is not a successful Kubeclaw rollout. Production selections remain unchanged.

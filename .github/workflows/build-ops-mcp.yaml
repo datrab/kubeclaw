@@ -122,7 +122,7 @@ jobs:
           "$trivy" image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 \
             --format json --output "dist/trivy/$IMAGE_NAME.json" "$TEST_IMAGE" || scan_exit=$?
           if test -s "dist/trivy/$IMAGE_NAME.json"; then
-            jq -c '[.Results[]?.Vulnerabilities[]? | {id: .VulnerabilityID, package: .PkgName, installed: .InstalledVersion, fixed: .FixedVersion, severity: .Severity}][:20]' "dist/trivy/$IMAGE_NAME.json"
+            jq -c '[.Results[]?.Vulnerabilities[]? | {id: .VulnerabilityID, package: .PkgName, installed: .InstalledVersion, fixed: .FixedVersion, severity: .Severity}][:20]' "dist/trivy/$IMAGE_NAME.json" || echo "Unable to render scanner diagnostics; retaining scanner exit status" >&2
           fi
           exit "$scan_exit"
       - name: Upload candidate vulnerability report
