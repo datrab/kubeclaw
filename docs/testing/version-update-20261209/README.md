@@ -61,7 +61,7 @@ after checking that all declared/resolved downloads used the official npm
 registry; no global or repository policy was changed. Normal installs use the
 resulting complete lock without that override.
 
-All three owned Buster jobs, including two failed attempts, were completely
+All three initial Gateway Buster jobs, including two failed attempts, were completely
 imported and acknowledged. Each result endpoint returned HTTP 410; exact worker
 receipts record delivery/deletion and both payload/run directories were absent.
 Only sanitized proofs and source hashes are retained here.
@@ -93,3 +93,21 @@ same package. Independently checked: all284 old tracked files exist in the new
 package and extracted contents match its checksums. The native Docker build must
 verify APT signatures, run the packaged Studio service and pass the security scan
 before this correction is qualified. See studio-libc-package-proof.json.
+
+## Rendered deployment configuration acceptance
+
+A separate signed Buster build used the exact Helm3.22.2 rendering of the actual
+Nova/Buster/Prism role values and current chart, including the production registry
+binding required by the Buster sidecar. Inside native OpenClaw2026.12.6 it performed
+six real offline acpx/Discord installations, ran the product's managed-plugin
+configuration restore, and successfully validated all three effective configs.
+Networking was disabled for this stage; no model requests or live credentials were
+used. Prism's real plugin files were provided for its schema validation. This is
+configuration compatibility acceptance, not full role startup or a live rollout.
+
+The independently extracted immutable image marker, exact chart/value input hashes,
+build receipt and delivery/physical-deletion receipts are retained here. Those
+inputs were unchanged at fa4f92dcb (the source update after the rendering).
+The extra config-validation job was completely imported/acknowledged, returned410,
+and had its worker payload/run tree deleted. It is additional to the initial three
+Gateway jobs. Never treat a successful version command alone as this proof.

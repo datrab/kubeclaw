@@ -1,0 +1,11 @@
+[
+  {
+    "build": "kube-config-validation",
+    "jobId": "job:824b3b5d8680f821c1abdb76e193de6ca1269e37fd7258b9b1d59c53272d502d",
+    "decision": "passed",
+    "completeImport": true,
+    "cleanupErrors": [],
+    "resultHttpStatus": 410,
+    "resultDigest": "sha256:9c617feaf5ec20acefdd1de395f92fc6d5543e8d100b722934fed36cbe263174"
+  }
+]

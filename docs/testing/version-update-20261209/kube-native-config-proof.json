@@ -1,0 +1,338 @@
+{
+  "image": "registry-local.kubeclaw.svc.cluster.local:5001/kubeclaw/pipeline/kubeclaw-rendered-config-version-probe@sha256:4d0c5fee9031a3320112162ca475c23cc9e3fb93386c0f73672e2893acc6c3f7",
+  "imageManifestVerified": true,
+  "proofLayerSha256": "sha256:e241b703caf5169258cb4d1e9badb4954415c99068dde1f6150c8726958aa78b",
+  "proof": {
+    "openclaw": "2026.12.6",
+    "helm": "3.22.2",
+    "modelRequests": 0,
+    "results": [
+      {
+        "role": "nova",
+        "status": 0,
+        "stages": [
+          {
+            "plugin": "acpx",
+            "status": 0
+          },
+          {
+            "plugin": "discord",
+            "status": 0
+          }
+        ],
+        "restored": true,
+        "valid": true,
+        "configSha256": "07f322c412ed708e74e30cfd3708bd2bf572b5652b541150973f28d7ce4a6790"
+      },
+      {
+        "role": "buster",
+        "status": 0,
+        "stages": [
+          {
+            "plugin": "acpx",
+            "status": 0
+          },
+          {
+            "plugin": "discord",
+            "status": 0
+          }
+        ],
+        "restored": true,
+        "valid": true,
+        "configSha256": "86a4405da39cd447f8d175e4f6c29364befd04e34e560668cb766d98c0d415f2"
+      },
+      {
+        "role": "prism",
+        "status": 0,
+        "stages": [
+          {
+            "plugin": "acpx",
+            "status": 0
+          },
+          {
+            "plugin": "discord",
+            "status": 0
+          }
+        ],
+        "restored": true,
+        "valid": true,
+        "configSha256": "c50c963efeb20518836d5fa9d7ce5431507d333f4803fd29e7df2489dca1cbef"
+      }
+    ],
+    "scope": "Native schema validation of rendered product role configs; not complete runtime startup or production rollout"
+  },
+  "renderSource": {
+    "revision": "6ab96aa1368a68e93063ff49968755d9cae64f17",
+    "inputs": [
+      {
+        "path": ".dockerignore",
+        "target": ".dockerignore",
+        "sha256": "b623e453efd15b477175e977a0090e9a9236952d61395ab480bfbe4754a5d5d5"
+      },
+      {
+        "path": "charts/kubeclaw/files/restore-managed-plugin-config.mjs",
+        "target": "restore-managed-plugin-config.mjs",
+        "sha256": "5f4f670ee9aca49bc17a13265c867cd6100ed08fc28544f61e91ea566201b44f"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/README.md",
+        "target": "prism-plugin/README.md",
+        "sha256": "48eb6362bc55e2dec68324b49d66f4a3069d2c00955664e5fe48aa6c3be0db05"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/index.d.mts",
+        "target": "prism-plugin/index.d.mts",
+        "sha256": "c801d0919564a9d2342be3e45be23a63021cfae4f48b05cb6b893328cba297d0"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/index.mjs",
+        "target": "prism-plugin/index.mjs",
+        "sha256": "2a5d17c83b2b38adb6443d10d5f22ae9a65b14df59c099f391c40b5d1ff99f8e"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/index.test.mjs",
+        "target": "prism-plugin/index.test.mjs",
+        "sha256": "e0a09cd5d50ce997bf5e97df24f800d1fd27abd848a255eb59bba4a447298e7a"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/openclaw.plugin.json",
+        "target": "prism-plugin/openclaw.plugin.json",
+        "sha256": "cd4453878819a7821d1f8944a6249724ca86b576dd2225e76ccdf4c31b236746"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/package.json",
+        "target": "prism-plugin/package.json",
+        "sha256": "27f48da7e93c5506cbc7f77cb56163ceae6c6ce6659597cbbfde3f88b194dfcf"
+      },
+      {
+        "path": "charts/kubeclaw/Chart.yaml",
+        "sha256": "28937097d2b16f10918eeb0dc92fa617d932c37318a23c56040669ef9e4364f7"
+      },
+      {
+        "path": "charts/kubeclaw/files/buster-runtime-launcher.sh",
+        "sha256": "cad1a8ae8968180605b1e1159c0afca89c11e9fb7fede916c184aa759c4c806e"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/.semgrep.yml",
+        "sha256": "430adf26f8a72db1275e92061d33a2e1c66ef29199fcde647e3ac34ec51de58d"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/.tflint.hcl",
+        "sha256": "47c7d922abb5f4d1704e291c92964491dc74dae658b9278245a5341aad954b8a"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/.yamllint.yml",
+        "sha256": "32e922f3c1c45cbef3d46fe40a476460a10ee1c44794436bd8a3d3f10f62513c"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/eslint-type-evidence-config.mjs",
+        "sha256": "224c23972669a3bf2fc06cfb16a16826a5fa9ec034deceaa56b3cd0aa15b6728"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/eslint-type-evidence-generated-config.mjs",
+        "sha256": "09530ef3214cb9186fb421e38898b7421576d87942f2fdb4784a87314c9cacae"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/eslint-type-evidence-tests-config.mjs",
+        "sha256": "ad76b2e0987bc7f8f8df9480d2fc11d8e123b229293811b0f2c4871b7884e138"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/eslint.config.mjs",
+        "sha256": "688ce808afd2c7f69024ce80d8d82ba1c3642a3daeb8187863464db83b3a3670"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/jscpd-tests.json",
+        "sha256": "ad5863319bfcde746150cdd37f36664d82a84e075b0bdc341ff151a81b9838b5"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/jscpd.json",
+        "sha256": "0dc8789cd2cbf1341eed9bc43ae4991c60e80bb9825ecd843c0b6bc594fe6af9"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/knip.json",
+        "sha256": "6581b095111d186c1bb9f12a165e43e9d3731dc462cafc7638625c0a44045129"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/kubernetes-policy-pack-default.json",
+        "sha256": "3c0e2815bc1154e89fdeca2623adbc5018a4b6348f966bdec6dadf82cbc32781"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/lint-baseline.json",
+        "sha256": "de99dfe709e8779d55b1079334cea0415b661f3933cc32bd36260fb3bc393ed7"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/lint-policy.json",
+        "sha256": "0c2693aebe4d1911fa204301434068d0f75d805a22d303b336c7555ab2dfcedf"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/swarm.config.json",
+        "sha256": "e7331f631ed85b4c85ca6b4ab5fccd62a1381e40f973e441888d8aa59cb3f678"
+      },
+      {
+        "path": "charts/kubeclaw/files/config/type-evidence-eslint-plugin.mjs",
+        "sha256": "e80eaa390bc2b0887e7f9d2380f38a1f9d394ec7bfab3f268cd3643b5cc95160"
+      },
+      {
+        "path": "charts/kubeclaw/files/ops-mcp/client.mjs",
+        "sha256": "342ded4ec5e851ff03f2419dc35ae901e7da5a327027e86a78dd8a30245134f1"
+      },
+      {
+        "path": "charts/kubeclaw/files/ops-mcp/stdio.mjs",
+        "sha256": "d124f5579ee8b01ca71a59a9278aaa63de4128cd482781a1bcc8597eebac023e"
+      },
+      {
+        "path": "charts/kubeclaw/files/reset-managed-plugin-projects.mjs",
+        "sha256": "1adfc6882e9b24ed713ea2dddfad45da0106a39af4d786d91a0d94ccf50fad93"
+      },
+      {
+        "path": "charts/kubeclaw/files/restore-managed-plugin-config.mjs",
+        "sha256": "5f4f670ee9aca49bc17a13265c867cd6100ed08fc28544f61e91ea566201b44f"
+      },
+      {
+        "path": "charts/kubeclaw/files/sync-ops-mcp-config.mjs",
+        "sha256": "e6ad7b4c855850ee21ea9f998d46eeffc81e08adc75791cb51b6d670f5ffed0e"
+      },
+      {
+        "path": "charts/kubeclaw/templates/NOTES.txt",
+        "sha256": "9beb978bc26b4432f319992574860cce2fa041e5d3d5554415a59e2b6091a3cc"
+      },
+      {
+        "path": "charts/kubeclaw/templates/_demo-ready-client.tpl",
+        "sha256": "ac285eb2f3f3527bada6abc5338cf9b2d7c73b0518215281a8cbb614babe6536"
+      },
+      {
+        "path": "charts/kubeclaw/templates/_helpers.tpl",
+        "sha256": "69986722975a973479b9fb1a2c35ab1a1ecb972662e8c19dd03718ac441f5103"
+      },
+      {
+        "path": "charts/kubeclaw/templates/_registry-clients.tpl",
+        "sha256": "0774efb752167bef53b9182b037a957ac6477d559ec8c47dabf2f1b23706fcf8"
+      },
+      {
+        "path": "charts/kubeclaw/templates/_worker-trust-readiness.tpl",
+        "sha256": "f2a66ef5c8228675daa1ad16d29ffd71e298d9c65fefde19aa6588e457e4b67c"
+      },
+      {
+        "path": "charts/kubeclaw/templates/archviewer.yaml",
+        "sha256": "5a89affd7b25f63ff38a0de9bec61388927e06b5d20a7075f6af0a92d4c7cb2a"
+      },
+      {
+        "path": "charts/kubeclaw/templates/buster-api-networkpolicy.yaml",
+        "sha256": "da57bfadb0fd138c750319e07d752895f3a0df576e8ae7659c5300d0ecfa43f0"
+      },
+      {
+        "path": "charts/kubeclaw/templates/buster-namespace-controller.yaml",
+        "sha256": "50ccb0ed8bd7345e7457de6991bd1b42523101dc717dcc0fe6f8f406daa50f6b"
+      },
+      {
+        "path": "charts/kubeclaw/templates/buster-namespace-fence.yaml",
+        "sha256": "405866681db66cc38aa8b9018cfdb18bff2fd6a56137ee39632b9eebd808b62d"
+      },
+      {
+        "path": "charts/kubeclaw/templates/buster-namespace-lease-crd.yaml",
+        "sha256": "5e4fca6bb4b17ab1b394a21e54f39c5526fd57323f9e8392c3c4dbf940bf9a01"
+      },
+      {
+        "path": "charts/kubeclaw/templates/buster-runtime-pvc.yaml",
+        "sha256": "cacf352b9b0ea8daa2f7d47f59ca00256cc8997621075441a22966da0aca8279"
+      },
+      {
+        "path": "charts/kubeclaw/templates/configmap-buster-startup.yaml",
+        "sha256": "1ce84cb98bddad7462e79eb41d104e6372ac89e4921cc06743afa3211c7f5600"
+      },
+      {
+        "path": "charts/kubeclaw/templates/configmap-gateway.yaml",
+        "sha256": "96e120bc272b9d64349ef85526228e844c9da5a8e79e278abf3ee0dcf254bad1"
+      },
+      {
+        "path": "charts/kubeclaw/templates/configmap-skills.yaml",
+        "sha256": "0147b857c5c3659cfad74bf410a39e81f6187d5d1b7df2ebdb8d23c7595f7a6c"
+      },
+      {
+        "path": "charts/kubeclaw/templates/configmap-swarm-config.yaml",
+        "sha256": "f8ad0d8be50e5aef97a57523811b74b71efb8405b1872ab5ec89b11974b52999"
+      },
+      {
+        "path": "charts/kubeclaw/templates/configmap-worker-trust.yaml",
+        "sha256": "52272fd7ff4292f62ab1f4fc679473d1d520017c97d3099bb7fa84c076215a87"
+      },
+      {
+        "path": "charts/kubeclaw/templates/configmap-workspace.yaml",
+        "sha256": "0b84da5dcaa5c5a3c698f7b53b343882eeedb7cfda3275d2ee5e71fb94a2b647"
+      },
+      {
+        "path": "charts/kubeclaw/templates/demo-ready-service.yaml",
+        "sha256": "770f0e10f731ec8881c879654147fd62b12b3c549e2f88288c561101956be5f1"
+      },
+      {
+        "path": "charts/kubeclaw/templates/deployment.yaml",
+        "sha256": "7c9124d10876bb8d41d82a8957d43566dffefe08db093bcf79430eb3f1d31282"
+      },
+      {
+        "path": "charts/kubeclaw/templates/ops-mcp-client.yaml",
+        "sha256": "fd60cd1fdcd5133e1bf1275ccedb16aa8a73f1af6a69271d228f74c263e1ada8"
+      },
+      {
+        "path": "charts/kubeclaw/templates/pvc.yaml",
+        "sha256": "315dfd8674eb45996769d61323f268bbb77e33b48ee138f8dd227b8761343fa9"
+      },
+      {
+        "path": "charts/kubeclaw/templates/rbac.yaml",
+        "sha256": "953c67cadb2fd1dea1b15e3eb60c2388f5a6b31c69995e73b129c52e3b24e5b5"
+      },
+      {
+        "path": "charts/kubeclaw/templates/secret.yaml",
+        "sha256": "33a2926486d301371ffc741826079277a2a48daddbabe209d2b466f44c19a01f"
+      },
+      {
+        "path": "charts/kubeclaw/templates/service-extra-nodeports.yaml",
+        "sha256": "19a2c1d76de9c77a291036042a8d92b9c9f4df7d8b990d7e669217c98b1fcd17"
+      },
+      {
+        "path": "charts/kubeclaw/templates/service.yaml",
+        "sha256": "76a347213feffadad635311cc89fdbfb896c6a3f800e8e92528ec9efee280cc2"
+      },
+      {
+        "path": "charts/kubeclaw/templates/serviceaccount.yaml",
+        "sha256": "dc142c42b6044f9f902ad1abe45c831aacef401641fb36669b4d8d184db54ee1"
+      },
+      {
+        "path": "charts/kubeclaw/values.yaml",
+        "sha256": "e0a6baa4d023823d294eaec15adb12535233e06a2e9305c15ad5663405ff48b9"
+      },
+      {
+        "path": "my-values/buster-values.yaml",
+        "sha256": "86591838c6b6cc61038462feed0201af4aaf302e423cd8721c813634189292be"
+      },
+      {
+        "path": "my-values/nova-values.yaml",
+        "sha256": "bc728637315deeeb84fa3e176cccb4c260f4edf97958355664646f9c66810a45"
+      },
+      {
+        "path": "my-values/prism-agent-values.yaml",
+        "sha256": "d2e2cbb37613a05fb53335b3becaad6c18e2637d06ae40df2012e781d1e25524"
+      },
+      {
+        "generated": "nova.json",
+        "sha256": "07f322c412ed708e74e30cfd3708bd2bf572b5652b541150973f28d7ce4a6790"
+      },
+      {
+        "generated": "buster.json",
+        "sha256": "86a4405da39cd447f8d175e4f6c29364befd04e34e560668cb766d98c0d415f2"
+      },
+      {
+        "generated": "prism.json",
+        "sha256": "c50c963efeb20518836d5fa9d7ce5431507d333f4803fd29e7df2489dca1cbef"
+      }
+    ],
+    "helm": "3.22.2",
+    "registryBinding": {
+      "endpoint": "http://registry-local.kubeclaw.svc.cluster.local:5001",
+      "transport": "http-lab"
+    },
+    "scope": "Native OpenClaw12.6 schema validation of actual Helm role configs; not full image release or live rollout",
+    "generatedDockerignoreSha256": "3e1f009c0b7bfe7f64c3c45970343f98a5e9d3f3132a53176511260ad078d0da",
+    "generatedDockerfileSha256": "d86a5964c4509d7c3fbc02b36b8b78c5d1c66f37334032ddcc001bc0c1c8da37"
+  },
+  "inputsUnchangedAtProductRevision": "fa4f92dcb7074f787d3384f1f6085fbff01a9dcf"
+}
