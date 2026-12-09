@@ -416,61 +416,6 @@
         "/^versions\\.json$/"
       ],
       "matchStrings": [
-        "\"OPS_NPM_TAR_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "tar",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_BRACE_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "brace-expansion",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_HTTP_CACHE_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "http-cache-semantics",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_UNDICI_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "undici",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
-        "\"OPS_NPM_IP_VERSION\": \"(?<currentValue>[^\"\\n]+)\""
-      ],
-      "depNameTemplate": "ip-address",
-      "datasourceTemplate": "npm"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^versions\\.json$/"
-      ],
-      "matchStrings": [
         "\"redisProduction\": \\{\\s*\"chartVersion\": \"(?<currentValue>[^\"\\n]+)\""
       ],
       "depNameTemplate": "registry-1.docker.io/bitnamicharts/redis",

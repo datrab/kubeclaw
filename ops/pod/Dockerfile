@@ -58,21 +58,14 @@ RUN k8s_version="$(GOPROXY=off go list -f '{{.Version}}' -m k8s.io/client-go)" \
       -o /out/helm ./cmd/helm
 
 FROM ${OPS_NODE_BASE}
-ARG OPS_NPM_TAR_VERSION=8.1.5
-ARG OPS_NPM_BRACE_VERSION=5.1.4
-ARG OPS_NPM_HTTP_CACHE_VERSION=4.3.0
-ARG OPS_NPM_UNDICI_VERSION=6.29.2
-ARG OPS_NPM_IP_VERSION=10.7.7
 RUN apk upgrade --no-cache \
-    && apk add --no-cache bash ca-certificates git openssh-client jq curl python3 tini ripgrep netcat-openbsd \
-    && node -e 'const fs=require("fs"),p="/usr/local/lib/node_modules/npm/package.json",v=JSON.parse(fs.readFileSync(p));delete v.devDependencies;fs.writeFileSync(p,JSON.stringify(v));' \
-    && npm install --prefix /usr/local/lib/node_modules/npm --omit=dev --ignore-scripts --no-audit --no-fund --save-exact \
-      "tar@${OPS_NPM_TAR_VERSION}" "brace-expansion@${OPS_NPM_BRACE_VERSION}" \
-      "http-cache-semantics@${OPS_NPM_HTTP_CACHE_VERSION}" "undici@${OPS_NPM_UNDICI_VERSION}" \
-      "ip-address@${OPS_NPM_IP_VERSION}"
-COPY docker/npm-tools/apply-tar8.mjs docker/npm-tools/tar8-callers.json docker/npm-tools/verify-tar8.mjs /opt/npm-tar-migration/
-RUN node /opt/npm-tar-migration/apply-tar8.mjs /usr/local/lib/node_modules/npm \
-    && node /opt/npm-tar-migration/verify-tar8.mjs /usr/local/lib/node_modules/npm
+    && apk add --no-cache bash ca-certificates git openssh-client jq curl python3 tini ripgrep netcat-openbsd
+# Share one integrity-locked npm distribution and the same qualified tar migration.
+COPY docker/npm-tools/ /opt/kubeclaw-npm/
+RUN sh /opt/kubeclaw-npm/install.sh \
+    && rm -rf /usr/local/lib/node_modules/npm \
+    && cp -a /opt/kubeclaw-npm/node_modules/npm /usr/local/lib/node_modules/npm \
+    && npm --version
 WORKDIR /opt/codex
 COPY ops/pod/package.json ops/pod/package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force \

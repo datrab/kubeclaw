@@ -227,3 +227,41 @@ test('immutable baseline is identical for planners, authentication and both prod
   const auth = steps.findIndex(step => step.name === 'Authenticate selected receipts before retaining runtime images');
   assert.ok(install >= 0 && install < auth);
 });
+
+test('promotion scopes actual manifest changes without certifying unchanged production images', () => {
+  const job = promote.jobs['verify-proposal'];
+  const scope = job.steps.find(step => step.id === 'scope');
+  const scan = job.steps.find(step => step.name === 'Scan proposed immutable runtime images');
+  assert(promote.on.pull_request.paths.includes('releases/ops-images.json'));
+  assert.equal(scan.if, "steps.scope.outputs.runtime == 'true' || steps.scope.outputs.ops == 'true'");
+  assert.match(scan.run, /scan-runtime-images\.sh/u);
+  assert.match(scan.run, /jq -er/u);
+  for (const [changed, expected] of [
+    ['.github/workflows/promote-runtime.yaml', 'runtime=false\nops=false\n'],
+    ['releases/runtime-images.json', 'runtime=true\nops=false\n'],
+    ['releases/runtime-code.json', 'runtime=true\nops=false\n'],
+    ['releases/ops-images.json', 'runtime=false\nops=true\n'],
+  ]) {
+    const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'promotion-scope-'));
+    try {
+      const git = (...args) => execFileSync('git', args, { cwd: directory, encoding: 'utf8' }).trim();
+      git('init', '-q'); git('config', 'user.name', 'Fixture'); git('config', 'user.email', 'fixture@example.invalid');
+      fs.writeFileSync(path.join(directory, 'initial'), 'fixture'); git('add', '.'); git('commit', '-qm', 'base');
+      const base = git('rev-parse', 'HEAD');
+      fs.mkdirSync(path.dirname(path.join(directory, changed)), { recursive: true });
+      fs.writeFileSync(path.join(directory, changed), '{}'); git('add', '.'); git('commit', '-qm', 'candidate');
+      const output = path.join(directory, 'output');
+      const env = { ...process.env, BASE_SHA: base, GITHUB_OUTPUT: output };
+      execFileSync('bash', ['-c', scope.run], { cwd: directory, env });
+      assert.equal(fs.readFileSync(output, 'utf8'), expected);
+      assert.throws(() => execFileSync('bash', ['-c', scope.run], { cwd: directory, env: { ...env, BASE_SHA: 'not-a-commit' } }));
+      // Deletion must still require the release gate, not silently lose scope.
+      if (changed.startsWith('releases/')) {
+        fs.rmSync(path.join(directory, changed)); git('add', '.'); git('commit', '-qm', 'delete selection');
+        fs.writeFileSync(output, '');
+        execFileSync('bash', ['-c', scope.run], { cwd: directory, env: { ...env, BASE_SHA: git('rev-parse', 'HEAD^') } });
+        assert.equal(fs.readFileSync(output, 'utf8'), expected);
+      }
+    } finally { fs.rmSync(directory, { recursive: true, force: true }); }
+  }
+});
