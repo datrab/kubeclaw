@@ -13,7 +13,7 @@ spec:
   sources:
     - repoURL: https://spiffe.github.io/helm-charts-hardened/
       chart: spire
-      targetRevision: 0.30.0
+      targetRevision: 0.31.1
       helm:
         releaseName: spire
         skipTests: true

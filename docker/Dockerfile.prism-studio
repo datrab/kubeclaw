@@ -1,6 +1,6 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG NODE_BASE=node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c
-ARG STUDIO_RUNTIME_BASE=gcr.io/distroless/nodejs24-debian13:nonroot@sha256:088a01637f22908632ba09018be2e0b516f2fa6f7869c191d29491139db43c78
+ARG NODE_BASE=node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
+ARG STUDIO_RUNTIME_BASE=gcr.io/distroless/nodejs26-debian13:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c
 FROM ${NODE_BASE} AS build
 USER root
 WORKDIR /build

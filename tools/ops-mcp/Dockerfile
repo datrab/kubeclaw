@@ -1,7 +1,7 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG OPS_MCP_NODE_BASE=node:24.21.0-alpine3.24@sha256:be80f76cf40ec8e42b9bec49f60a55e0660f30af58d3e5a25530785b30ea67e2
+ARG OPS_MCP_NODE_BASE=node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
 
-ARG OPS_TOOLS_GO_BASE=golang:1.26.10-alpine3.24@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+ARG OPS_TOOLS_GO_BASE=golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968
 
 FROM ${OPS_TOOLS_GO_BASE} AS hubble-build
 ARG TARGETARCH=amd64

@@ -34,11 +34,11 @@ jobs:
       actions: read
       packages: read
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - run: npm ci --ignore-scripts --no-audit --no-fund
@@ -53,7 +53,7 @@ jobs:
         run: |
           mapfile -t images < <(jq -r '.images[]' releases/runtime-images.json)
           bash scripts/scan-runtime-images.sh "${images[@]}"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: proposed-runtime-scans
@@ -66,12 +66,12 @@ jobs:
       RELEASE_FAMILY: ${{ inputs.family }}
       SOURCE_RUN_ID: ${{ inputs.source_run_id }}
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - name: Verify source run
@@ -92,7 +92,7 @@ jobs:
           mkdir -p releases
           gh release download "$RELEASE_FAMILY-images-$RUN_ID-$attempt" --repo "$GITHUB_REPOSITORY" --pattern "$RELEASE_FAMILY-images.json" --dir releases --clobber
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - uses: azure/setup-helm@1a275c3b69536ee54be43f2070a358922e12c8d4 # v4
+      - uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5.1.0
         if: inputs.family == 'runtime' && vars.GITOPS_ENABLED == 'true'
         with:
           version: v3.18.4
@@ -112,7 +112,7 @@ jobs:
         run: |
           mapfile -t images < <(jq -r '.images[]' "releases/$RELEASE_FAMILY-images.json")
           bash scripts/scan-runtime-images.sh "${images[@]}"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: proposed-runtime-release
           path: releases/
@@ -130,7 +130,7 @@ jobs:
           git pull --rebase origin main
           gh auth setup-git
           git push origin HEAD:main
-      - uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         if: inputs.family != 'ops'
         id: app
         with:

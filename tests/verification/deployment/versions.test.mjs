@@ -5,6 +5,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { syncVersions, versionOutputs } from '../../../scripts/versions.mjs';
 import { syncCodexLock } from '../../../scripts/sync-codex-lock.mjs';
+import { syncCentralPackageLocks } from '../../../scripts/central-packages.mjs';
 
 const root = path.resolve(import.meta.dirname, '../../..');
 
@@ -136,4 +137,35 @@ test('version projection stays internal and Renovate retains the actual generate
   const config = JSON.parse(fs.readFileSync(path.join(root, 'renovate.json'), 'utf8'));
   const rule = config.packageRules.find(rule => rule.matchFileNames?.includes('versions.json') && rule.postUpgradeTasks);
   assert.ok(rule.postUpgradeTasks.fileFilters.includes('scripts/generated/ops-tool-versions.json'));
+});
+
+
+test('standalone Docker workspace refreshes its own lock and the parent workspace lock', () => {
+  const copy = fs.mkdtempSync(path.join(os.tmpdir(), 'kubeclaw-standalone-lock-'));
+  const previousCache = process.env.NPM_CONFIG_CACHE;
+  const write = (file, value) => {
+    fs.mkdirSync(path.dirname(path.join(copy, file)), {recursive:true});
+    fs.writeFileSync(path.join(copy, file), JSON.stringify(value));
+  };
+  try {
+    process.env.NPM_CONFIG_CACHE = path.join(copy, 'cache');
+    const parent = {name:'fixture-root', version:'1.0.0', private:true, workspaces:['packages/observer']};
+    const child = {name:'fixture-observer', version:'1.0.0', private:true};
+    write('package.json', parent);
+    write('packages/observer/package.json', {...child, version:'1.1.0'});
+    write('package-lock.json', {name:parent.name, version:parent.version, lockfileVersion:3, packages:{'':parent,
+      'node_modules/fixture-observer':{resolved:'packages/observer', link:true}, 'packages/observer':child}});
+    write('packages/observer/package-lock.json', {name:child.name, version:child.version, lockfileVersion:3, packages:{'':child}});
+    write('versions.json', {runtimePackages:{goOverrides:[]}});
+    const result = syncCentralPackageLocks(copy, ['packages/observer/package.json']);
+    assert.equal(result.npmLockRoots, 2);
+    const own = JSON.parse(fs.readFileSync(path.join(copy, 'packages/observer/package-lock.json')));
+    const shared = JSON.parse(fs.readFileSync(path.join(copy, 'package-lock.json')));
+    assert.equal(own.packages[''].version, '1.1.0');
+    assert.equal(shared.packages['packages/observer'].version, '1.1.0');
+  } finally {
+    if (previousCache === undefined) delete process.env.NPM_CONFIG_CACHE;
+    else process.env.NPM_CONFIG_CACHE = previousCache;
+    fs.rmSync(copy, {recursive:true, force:true});
+  }
 });

@@ -36,20 +36,20 @@
     "@kubeclaw/pipeline-worker-core-contract": "1.0.0",
     "@kubeclaw/prism-contracts-v1": "1.0.0",
     "@kubeclaw/worker-core": "*",
-    "@puckeditor/core": "0.23.0",
-    "pg": "8.16.3",
-    "playwright": "1.62.1",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "@puckeditor/core": "0.24.2",
+    "pg": "8.23.1",
+    "playwright": "1.65.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "0.5.5",
-    "@electric-sql/pglite-pgvector": "0.0.6",
-    "@playwright/test": "1.62.1",
-    "@types/pg": "^8.15.5",
-    "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3",
-    "@vitejs/plugin-react": "5.1.4",
-    "vite": "7.3.7"
+    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite-pgvector": "0.1.3",
+    "@playwright/test": "1.65.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "vite": "7.3.8"
   }
 }

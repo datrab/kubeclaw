@@ -98,8 +98,13 @@ if (tool === 'GO') {
   if (!/^sha256:[a-f0-9]{64}$/.test(asset?.digest)) throw new Error(`Missing published shfmt digest: ${version}/${arch}`);
   url = asset.browser_download_url; digest = asset.digest.slice(7);
 } else if (tool === 'HADOLINT') {
-  url = `https://github.com/hadolint/hadolint/releases/download/v${version}/hadolint-Linux-${arch === 'amd64' ? 'x86_64' : 'arm64'}`;
-  digest = (await text(`${url}.sha256`)).trim().split(/\s+/)[0];
+  const release = await (await get(`https://api.github.com/repos/hadolint/hadolint/releases/tags/v${version}`)).json();
+  const suffix = arch === 'amd64' ? 'x86_64' : 'arm64';
+  const asset = release.assets?.find(a => [`hadolint-linux-${suffix}`, `hadolint-Linux-${suffix}`].includes(a.name));
+  if (!asset?.browser_download_url) throw new Error(`Missing hadolint asset: ${version}/${arch}`);
+  url = asset.browser_download_url;
+  digest = /^sha256:[a-f0-9]{64}$/.test(asset.digest ?? '') ? asset.digest.slice(7)
+    : (await text(`${url}.sha256`)).trim().split(/\s+/)[0];
 } else if (tool === 'HELM') {
   url = `https://get.helm.sh/helm-v${version}-linux-${arch}.tar.gz`;
   digest = (await text(`${url}.sha256sum`)).trim().split(/\s+/)[0];

@@ -1,5 +1,5 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG NODE_BASE=node:24.22.2-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf03dcaf34dc9749addbf383b1920c
+ARG NODE_BASE=node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
 FROM ${NODE_BASE} AS build
 USER root
 WORKDIR /build
@@ -10,7 +10,7 @@ RUN npm ci --include=dev --ignore-scripts --no-audit --no-fund \
 
 FROM ${NODE_BASE}
 USER root
-ARG DEBIAN_SNAPSHOT=20261120T000000Z
+ARG DEBIAN_SNAPSHOT=20261208T000000Z
 COPY docker/upgrade-debian-snapshot.sh /tmp/upgrade-debian-snapshot.sh
 RUN sh /tmp/upgrade-debian-snapshot.sh "$DEBIAN_SNAPSHOT" \
  && rm /tmp/upgrade-debian-snapshot.sh
