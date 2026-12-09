@@ -57,7 +57,7 @@
     "GH_SOURCE_SHA256": "d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544",
     "OPS_HELM_SOURCE_SHA256": "2a8b5d8ae8a947e149a7fdc8fdd16e02666710c4f17e59d830e50d492f0833f8",
     "OPS_HELM_GIT_COMMIT": "408a02119ceab973b89c93f17bd2b00400dc9ae5",
-    "OPS_NPM_TAR_VERSION": "7.5.24",
+    "OPS_NPM_TAR_VERSION": "8.1.5",
     "OPS_NPM_BRACE_VERSION": "5.1.4",
     "OPS_NPM_HTTP_CACHE_VERSION": "4.3.0",
     "OPS_NPM_UNDICI_VERSION": "6.29.2",
@@ -395,7 +395,7 @@
           "tar"
         ],
         "packageName": "tar",
-        "version": "7.5.24"
+        "version": "8.1.5"
       },
       {
         "packageFile": "docker/npm-tools/package.json",

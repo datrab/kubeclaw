@@ -10,6 +10,7 @@ on:
       - scripts/*cilium*
       - examples/cilium/**
       - ops/pod/**
+      - docker/npm-tools/**
       - charts/ops-pod/**
       - scripts/deploy-ops-pod.sh
       - .github/workflows/build-ops-mcp.yaml
@@ -25,6 +26,7 @@ on:
       - scripts/*cilium*
       - examples/cilium/**
       - ops/pod/**
+      - docker/npm-tools/**
       - charts/ops-pod/**
       - scripts/deploy-ops-pod.sh
       - .github/workflows/build-ops-mcp.yaml
@@ -94,7 +96,7 @@ jobs:
         id: build
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
-          context: ${{ matrix.context }}
+          context: ${{ matrix.context == 'ops/pod' && '.' || matrix.context }}
           file: ${{ matrix.context }}/Dockerfile
           load: true
           push: false
@@ -198,7 +200,7 @@ jobs:
         id: publish
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
-          context: ${{ matrix.context }}
+          context: ${{ matrix.context == 'ops/pod' && '.' || matrix.context }}
           file: ${{ matrix.context }}/Dockerfile
           push: true
           tags: ${{ steps.meta.outputs.tags }}

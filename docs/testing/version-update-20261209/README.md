@@ -68,20 +68,26 @@ Only sanitized proofs and source hashes are retained here.
 
 ## Remaining upstream release blocker
 
-The actual Codex Ops image builds and passes its CLI smoke, but its security scan
-reports 21 HIGH findings in npm's tar 7.5.24. npm 12.2.3 and pacote 22.0.2 are the
-latest stable registry releases checked; pacote still declares tar ^7.4.3. Upstream
-advisories require tar 8 for these fixes. A candidate tar 8.1.5 replacement failed
-an actual npm pack round-trip (`source.once is not a function`): tar 8 returns Web
-Streams while npm/pacote use the legacy Node stream API. That replacement was
-reverted, not released or suppressed. The owned CLI uses tar7.5.24 with its unchanged dependency contract; this does not
-fix or waive the remaining tar8-only advisories. Compatible npm pack/install now has a native
-regression check in the owned installer and the actual Ops image smoke.
+The previous candidate built successfully but failed the unchanged security gate
+on 21 tar-7 advisories. A blind tar-8 replacement broke npm's Node-stream callers.
+The correction migrates all seven tar consumers in the owned npm 12.2.3 CLI to
+tar 8.1.5: pacote creation/extraction, npm content listing and staged downloads,
+libnpmdiff creation/listing, and node-gyp streamed header extraction.
 
-The sanitized report is in `npm-tar-security-blocker.json`. A compatible upstream
-npm/pacote security release, or a separately implemented and qualified backport,
-is required before this candidate can receive an all-green image acceptance.
-This is not a successful Kubeclaw rollout. Production selections remain unchanged.
+Every source file is SHA-256 bound to the integrity-locked upstream npm release;
+all source checks precede writes. Version or source drift fails the build rather
+than applying a guessed patch. The tar implementation retains its real upstream
+version. No advisory suppression or security-gate exception is added.
+
+The native verifier runs real pack/install, version diff, installed-package
+packing, staged download and checksummed node-gyp header download against a
+loopback HTTP server. Malformed input, path traversal and symlink escape are
+also checked. Both image builds execute this verifier. Codex Ops now builds with
+the repository root context to consume the same migration files as Buster;
+`docker build -f ops/pod/Dockerfile .` is its manual build command.
+
+Image security acceptance, merge and rollout are separate evidence boundaries;
+local verifier success does not establish a successful production rollout.
 
 ## Distroless libc correction
 

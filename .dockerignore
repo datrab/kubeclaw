@@ -101,3 +101,11 @@ keys.txt
 !docker/runtime-binaries/
 !docker/runtime-binaries/**
 !docker/runtime-binaries/versions.env
+
+# Codex Ops uses the same reviewed npm/tar migration as Buster.
+!ops/
+!ops/pod/
+!ops/pod/**
+ops/pod/node_modules/
+ops/pod/test/
+ops/pod/__pycache__/

@@ -11,7 +11,7 @@ WORKDIR /src
 RUN wget -O source.tar.gz "https://codeload.github.com/cli/cli/tar.gz/refs/tags/v${GH_VERSION}" \
     && printf '%s  source.tar.gz\n' "$GH_SOURCE_SHA256" | sha256sum -c - \
     && tar -xzf source.tar.gz --strip-components=1 && rm source.tar.gz
-COPY gh-build/go.mod gh-build/go.sum ./
+COPY ops/pod/gh-build/go.mod ops/pod/gh-build/go.sum ./
 # Retry bounded module transfers over HTTP/1.1 after observed proxy HTTP/2 stream failures.
 RUN attempt=1; until GODEBUG=http2client=0 timeout 180 go mod download; do \
       if [ "$attempt" -ge 3 ]; then exit 1; fi; \
@@ -25,7 +25,7 @@ ARG TARGETARCH=amd64
 ARG KUBECTL_VERSION=v1.34.13
 ENV GOTOOLCHAIN=local
 WORKDIR /src
-COPY kubectl-build/ ./
+COPY ops/pod/kubectl-build/ ./
 # Retry bounded module transfers over HTTP/1.1 after observed proxy HTTP/2 stream failures.
 RUN attempt=1; until GODEBUG=http2client=0 timeout 180 go mod download all; do \
       if [ "$attempt" -ge 3 ]; then exit 1; fi; \
@@ -46,7 +46,7 @@ WORKDIR /src
 RUN wget -O source.tar.gz "https://codeload.github.com/helm/helm/tar.gz/refs/tags/${HELM_VERSION}" \
     && printf '%s  source.tar.gz\n' "$OPS_HELM_SOURCE_SHA256" | sha256sum -c - \
     && tar -xzf source.tar.gz --strip-components=1 && rm source.tar.gz
-COPY helm-build/go.mod helm-build/go.sum ./
+COPY ops/pod/helm-build/go.mod ops/pod/helm-build/go.sum ./
 RUN attempt=1; until GODEBUG=http2client=0 timeout 180 go mod download; do \
       if [ "$attempt" -ge 3 ]; then exit 1; fi; \
       sleep "$((attempt * 5))"; attempt="$((attempt + 1))"; \
@@ -58,7 +58,7 @@ RUN k8s_version="$(GOPROXY=off go list -f '{{.Version}}' -m k8s.io/client-go)" \
       -o /out/helm ./cmd/helm
 
 FROM ${OPS_NODE_BASE}
-ARG OPS_NPM_TAR_VERSION=7.5.24
+ARG OPS_NPM_TAR_VERSION=8.1.5
 ARG OPS_NPM_BRACE_VERSION=5.1.4
 ARG OPS_NPM_HTTP_CACHE_VERSION=4.3.0
 ARG OPS_NPM_UNDICI_VERSION=6.29.2
@@ -70,8 +70,11 @@ RUN apk upgrade --no-cache \
       "tar@${OPS_NPM_TAR_VERSION}" "brace-expansion@${OPS_NPM_BRACE_VERSION}" \
       "http-cache-semantics@${OPS_NPM_HTTP_CACHE_VERSION}" "undici@${OPS_NPM_UNDICI_VERSION}" \
       "ip-address@${OPS_NPM_IP_VERSION}"
+COPY docker/npm-tools/apply-tar8.mjs docker/npm-tools/tar8-callers.json docker/npm-tools/verify-tar8.mjs /opt/npm-tar-migration/
+RUN node /opt/npm-tar-migration/apply-tar8.mjs /usr/local/lib/node_modules/npm \
+    && node /opt/npm-tar-migration/verify-tar8.mjs /usr/local/lib/node_modules/npm
 WORKDIR /opt/codex
-COPY package.json package-lock.json ./
+COPY ops/pod/package.json ops/pod/package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force \
     && ln -s /opt/codex/node_modules/.bin/codex /usr/local/bin/codex \
     && codex --version && codex remote-control --help
@@ -79,8 +82,8 @@ COPY --from=helm-build /out/helm /usr/local/bin/helm
 COPY --from=kubectl-build /out/kubectl /usr/local/bin/kubectl
 COPY --from=gh-build /out/gh /usr/local/bin/gh
 COPY --from=gh-build /src/LICENSE /usr/local/share/licenses/gh/LICENSE
-COPY kubectl-build/LICENSE /usr/local/share/licenses/kubectl/LICENSE
-COPY supervisor.py config.toml shell.sh /opt/codex/
+COPY ops/pod/kubectl-build/LICENSE /usr/local/share/licenses/kubectl/LICENSE
+COPY ops/pod/supervisor.py ops/pod/config.toml ops/pod/shell.sh /opt/codex/
 RUN mkdir -p /workspace /home/node/.codex && chown node:node /workspace /home/node/.codex
 ENV HOME=/home/node
 USER 1000:1000
