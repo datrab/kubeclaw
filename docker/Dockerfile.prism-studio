@@ -1,6 +1,8 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
 ARG NODE_BASE=node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
 ARG STUDIO_RUNTIME_BASE=gcr.io/distroless/nodejs26-debian13:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c
+FROM ${STUDIO_RUNTIME_BASE} AS studio-base
+
 FROM ${NODE_BASE} AS build
 USER root
 WORKDIR /build
@@ -12,6 +14,8 @@ RUN npm ci --include=dev --ignore-scripts --no-audit --no-fund \
 # the distroless runtime. APT authenticates the fixed snapshot; files and dpkg
 # inventory come from the same package, so the scan reflects the actual binaries.
 FROM ${NODE_BASE} AS patched-libc
+# The slim build image has no CA bundle; reuse the trusted pinned runtime roots.
+COPY --from=studio-base /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
 ARG DEBIAN_SNAPSHOT=20261209T060000Z
 ARG STUDIO_LIBC_VERSION=2.41-12+deb13u6
 WORKDIR /tmp/libc-package
