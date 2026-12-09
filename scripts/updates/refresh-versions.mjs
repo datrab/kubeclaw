@@ -100,7 +100,8 @@ if (tool === 'GO') {
 } else if (tool === 'HADOLINT') {
   const release = await (await get(`https://api.github.com/repos/hadolint/hadolint/releases/tags/v${version}`)).json();
   const suffix = arch === 'amd64' ? 'x86_64' : 'arm64';
-  const asset = release.assets?.find(a => [`hadolint-linux-${suffix}`, `hadolint-Linux-${suffix}`].includes(a.name));
+  // Admit only the exact asset naming used by the current Docker recipe.
+  const asset = release.assets?.find(a => a.name === `hadolint-linux-${suffix}`);
   if (!asset?.browser_download_url) throw new Error(`Missing hadolint asset: ${version}/${arch}`);
   url = asset.browser_download_url;
   digest = /^sha256:[a-f0-9]{64}$/.test(asset.digest ?? '') ? asset.digest.slice(7)

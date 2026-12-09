@@ -170,6 +170,12 @@ export function versionOutputs(root) {
     `BUILDKIT_ROOTLESS_PREFLIGHT_IMAGE="${'${BUILDKIT_ROOTLESS_PREFLIGHT_IMAGE:-'}${manifest.imageOverrides?.['buster-runtime']?.BUILDKIT_BASE ?? args.BUILDKIT_BASE}}"`);
   bindInfrastructureVersions(manifest, replaceOne);
   bindApplicationVersions(manifest, args, replaceOne);
+  const renovate = JSON.parse(read('renovate.json'));
+  const coupled = renovate.packageRules.filter(rule => rule.matchFileNames?.includes('ops/pod/kubectl-build/go.mod'));
+  const kubectl = /^v1\.(\d+)\.(\d+)$/.exec(manifest.imageOverrides['ops-pod'].KUBECTL_VERSION);
+  if (coupled.length !== 1 || !kubectl) throw new Error('OPS_KUBECTL_UPDATE_RULE_INVALID');
+  coupled[0].allowedVersions = `0.${kubectl[1]}.${kubectl[2]}`;
+  outputs.set('renovate.json', JSON.stringify(renovate, null, 2) + '\n');
   outputs.set('docker/runtime-binaries/versions.env', '# Generated from versions.json; run npm run versions:sync.\n'
     + ['GO_VERSION', 'HELM_VERSION', 'SHFMT_VERSION', 'KUBECONFORM_VERSION', 'KUBECTL_VERSION', 'TFLINT_VERSION', 'TRIVY_VERSION', 'BUILDKIT_VERSION', 'ROOTLESSKIT_VERSION', 'RUNC_VERSION']
       .map(key => `${key}=${args[key]}\n`).join(''));

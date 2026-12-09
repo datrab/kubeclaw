@@ -5,7 +5,7 @@ import { savedRound, pendingRound, submitRound, currentDirections, loadRoundDocu
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Puck } from "@puckeditor/core";
-import "@puckeditor/core/puck.css";
+import "@puckeditor/core/no-external.css";
 import "./studio.css";
 import type { PrismDocument, PrismNode } from "@kubeclaw/prism-contracts-v1";
 import {

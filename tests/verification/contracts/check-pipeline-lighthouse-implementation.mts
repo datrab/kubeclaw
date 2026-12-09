@@ -6,6 +6,7 @@ import path from 'node:path';
 import { buildRegistry, discoverPackages, resolveTestPlan } from '@kubeclaw/nova-core';
 import { BrowserLighthouseCapabilityInvoker, TestPlanRunner } from '@kubeclaw/buster-engine';
 import { lighthouseConnectAuthority } from '../../../skills/buster/engine/test-gates/browser-lighthouse-runtime.ts';
+const lighthouseVersion = JSON.parse(fs.readFileSync(new URL('../../../skills/buster/engine/package.json', import.meta.url), 'utf8')).dependencies.lighthouse;
 
 assert.equal(lighthouseConnectAuthority(new URL('https://example.com')), 'example.com:443');
 assert.equal(lighthouseConnectAuthority(new URL('https://example.com:8443')), 'example.com:8443');
@@ -76,6 +77,6 @@ try {
     grants: new Map([['seo', ['browser.lighthouse']]]), capabilityInvoker: capability }).run();
   assert.equal(run.nodes[0]?.outcome, 'passed', JSON.stringify(run));
   assert.equal(run.attempts[0]?.evidence.some((item) => item.type === 'performance-report'), true);
-  assert.equal(run.attempts[0]?.providerDetails?.values?.lighthouseVersion, '13.4.1');
+  assert.equal(run.attempts[0]?.providerDetails?.values?.lighthouseVersion, lighthouseVersion);
 } finally { await new Promise<void>((resolve) => server.close(() => resolve())); fs.rmSync(root, { recursive: true, force: true }); }
 console.log(JSON.stringify({ ok: true, phase: 'lighthouse-implementation', realChrome: true, realLighthouse: true, isolatedRunner: true, mocks: 0 }));

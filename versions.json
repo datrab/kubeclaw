@@ -13,7 +13,7 @@
     "BUSTER_NODE_BASE": "node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c",
     "CONTROLLER_GO_BASE": "golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968",
     "CONTROLLER_RUNTIME_BASE": "gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab",
-    "DEBIAN_SNAPSHOT": "20261208T000000Z",
+    "DEBIAN_SNAPSHOT": "20261209T060000Z",
     "GOCYCLO_VERSION": "v0.6.0",
     "GOVULNCHECK_VERSION": "v1.10.0",
     "GO_SHA256_AMD64": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
@@ -70,7 +70,7 @@
   },
   "imageOverrides": {
     "buster-runtime": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z",
+      "DEBIAN_SNAPSHOT": "20261209T060000Z",
       "SEMGREP_VERSION": "1.188.0"
     },
     "ops-pod": {
@@ -78,22 +78,22 @@
       "HELM_VERSION": "v3.22.2"
     },
     "prism-control": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "prism-ingestion": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "prism-worker": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "nova": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "buster-gateway": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     },
     "prism-agent": {
-      "DEBIAN_SNAPSHOT": "20261208T000000Z"
+      "DEBIAN_SNAPSHOT": "20261209T060000Z"
     }
   },
   "infrastructure": {

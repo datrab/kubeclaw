@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { BrowserLighthouseCapabilityInvoker } from '@kubeclaw/buster-engine';
 import { provider } from '../src/provider.js';
+const lighthouseVersion = JSON.parse(fs.readFileSync(new URL('../../../engine/package.json', import.meta.url), 'utf8')).dependencies.lighthouse;
 
 const root = fs.mkdtempSync(path.join(os.tmpdir(), 'lighthouse-provider-'));
 for (const directory of ['repository/.swarm', 'scratch', 'evidence']) fs.mkdirSync(path.join(root, directory), { recursive: true });
@@ -65,7 +66,7 @@ try {
   assert.equal(passed.outcome, 'passed');
   assert.equal(passed.evidenceFiles.length, 3);
   assert.equal(passed.evidenceFiles.filter((item: any) => item.type === 'performance-report-representative').length, 1);
-  assert.equal(passed.providerDetails.values.lighthouseVersion, '13.4.1');
+  assert.equal(passed.providerDetails.values.lighthouseVersion, lighthouseVersion);
   const failed = await provider().execute({ ...invocation, configuration: { values: {
     ...invocation.configuration.values, budget: 'impossible', runs: 3,
   } } }, context);

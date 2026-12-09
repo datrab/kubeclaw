@@ -787,7 +787,8 @@
           "**/package-lock.json",
           "package.json",
           "package-lock.json",
-          "scripts/central-packages.mjs"
+          "scripts/central-packages.mjs",
+          "renovate.json"
         ],
         "executionMode": "branch"
       }
@@ -837,7 +838,7 @@
         "k8s.io/kubectl",
         "k8s.io/metrics"
       ],
-      "allowedVersions": "0.34.11"
+      "allowedVersions": "0.34.13"
     },
     {
       "matchManagers": [
