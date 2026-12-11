@@ -1,5 +1,9 @@
 # Supported version refresh — 2026-12-11
 
+Status: qualified source; publication and live rollout tracked separately in PR #88
+Owner: Kubeclaw runtime maintainers
+Last verified: 2026-12-11
+
 Familyclaw was delivered first in datrab/Familyclaw#37 (merged 64d400a). This is the separate Kubeclaw refresh in #88. The executable/configuration source under test is 0b5254e7d753ce59e431cf3df3427ad48a6c1770. Later evidence-only commits do not change these inputs.
 
 ## Selected changes
