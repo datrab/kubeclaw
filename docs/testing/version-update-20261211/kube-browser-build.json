@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "schemaVersion": "nova-container-build-production-preflight.v4",
+  "suite": "build",
+  "runId": "run:container-build-preflight:f94f8943-c488-468b-88ad-cc9618ee5dde",
+  "jobId": "job:10f50ad3570bbe462408c4ee4ebe6b27bcdb36811f0bf4a83167232b2340be99",
+  "provider": {
+    "adapter": "buster-plan-v1",
+    "endpoint": "http://127.0.0.1:28891"
+  },
+  "runtimeRevision": "756f494f36d3e9a600eef1167b76a498e288aa47",
+  "busterRuntimeRevision": "756f494f36d3e9a600eef1167b76a498e288aa47",
+  "fixtureRevision": "aadefccb1545d3d129cfc9e02576306082ee400c",
+  "planDigest": "sha256:84b55709c6f0d40134211b32bf1e5b1555e7e21665d79e76f6371d12c32a487f",
+  "resultDigest": "sha256:cc4c9ebef76d86f4a3fb8f31e00e1cf71222009da637b8957b307eaf8001eb17",
+  "decisionDigest": "sha256:f8919ab96a006597084bda1f818997877403cabe9f409b34719470ea7304179f",
+  "status": "completed",
+  "decision": "passed",
+  "evidenceDigests": [
+    "sha256:b57b2bad2db0036f4bd7beecb2fccdf83be1773b49a7a4f2b077faa7ea36cfed"
+  ],
+  "evidenceImported": true,
+  "runnerCleanupVerified": true,
+  "clusterCleanupNotApplicable": true,
+  "immutableImage": "registry-local.kubeclaw.svc.cluster.local:5001/kubeclaw/pipeline/kubeclaw-browser-version-probe@sha256:733ca438e030f9501dffa5eb8c62f8ec5ba321c702ad19a80f36639d577fad3a",
+  "imageDigest": "sha256:733ca438e030f9501dffa5eb8c62f8ec5ba321c702ad19a80f36639d577fad3a",
+  "registryPushVerified": true,
+  "manifestVerified": true,
+  "scope": "actual browser spike suites on Node26 and locked Playwright; not live deployment"
+}

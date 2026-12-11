@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "schemaVersion": "nova-container-build-production-preflight.v4",
+  "suite": "build",
+  "runId": "run:container-build-preflight:dc0f852e-ce29-4133-b966-fd73bbba64cf",
+  "jobId": "job:fd975b11dc1d8c95bc6d2cefa6dcb3d778c90f94ff7bf657141be8930b918d8e",
+  "provider": {
+    "adapter": "buster-plan-v1",
+    "endpoint": "http://127.0.0.1:28891"
+  },
+  "runtimeRevision": "756f494f36d3e9a600eef1167b76a498e288aa47",
+  "busterRuntimeRevision": "756f494f36d3e9a600eef1167b76a498e288aa47",
+  "fixtureRevision": "515eba315c68c50f21072dd74ef7f6c618c98c85",
+  "planDigest": "sha256:570b995d5d0eae79dd3b02395511d76c632058785d48fc4fc0652ca43496a0a6",
+  "resultDigest": "sha256:8b2e20cedd6f995673db1117831d416c40624bf843b41faf7f7a42c8190c7bef",
+  "decisionDigest": "sha256:36ac50f5543c0939c5b2881d697f891c8300896ef6133bdb746ad41624d2825d",
+  "status": "completed",
+  "decision": "passed",
+  "evidenceDigests": [
+    "sha256:7ff580c29fee61da43529f22a9adccebf8263c6b4275c80e42047ee8b8708ac1"
+  ],
+  "evidenceImported": true,
+  "runnerCleanupVerified": true,
+  "clusterCleanupNotApplicable": true,
+  "immutableImage": "registry-local.kubeclaw.svc.cluster.local:5001/kubeclaw/pipeline/kubeclaw-rendered-config-version-probe@sha256:7792440e910754d354b376844e1aabe6acafb00184ee8f4bed2e0bf5e8a5087a",
+  "imageDigest": "sha256:7792440e910754d354b376844e1aabe6acafb00184ee8f4bed2e0bf5e8a5087a",
+  "registryPushVerified": true,
+  "manifestVerified": true,
+  "scope": "Native OpenClaw12.8 schema check of three actual Helm role configs with real plugin manifests; not full role image or live rollout"
+}

@@ -7,6 +7,6 @@
     "test": "node tests/live-function.test.ts && node tests/remediation.test.ts"
   },
   "devDependencies": {
-    "ws": "^8.23.1"
+    "ws": "^8.23.2"
   }
 }

@@ -1,0 +1,26 @@
+[
+  {
+    "role": "nova",
+    "canonicalHash": "889303f1664c94d64be85efdcff6f71b842bb1f089f5b69ef567e208eca89e10",
+    "testedHash": "889303f1664c94d64be85efdcff6f71b842bb1f089f5b69ef567e208eca89e10",
+    "identical": true,
+    "helm": "3.22.2",
+    "checksumVerifiedPublisherArchive": true
+  },
+  {
+    "role": "buster",
+    "canonicalHash": "22ad84e70fb280104ad28056b329475fcaaf7ba1f83e756b4debac7fe754a9a5",
+    "testedHash": "22ad84e70fb280104ad28056b329475fcaaf7ba1f83e756b4debac7fe754a9a5",
+    "identical": true,
+    "helm": "3.22.2",
+    "checksumVerifiedPublisherArchive": true
+  },
+  {
+    "role": "prism",
+    "canonicalHash": "fc1b80a129085f4d6528b633949770d4760bae599d87891f84cdc12f3408bf75",
+    "testedHash": "fc1b80a129085f4d6528b633949770d4760bae599d87891f84cdc12f3408bf75",
+    "identical": true,
+    "helm": "3.22.2",
+    "checksumVerifiedPublisherArchive": true
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "sourceCommit": "0b5254e7d753ce59e431cf3df3427ad48a6c1770",
+  "checkedAt": "2026-12-11T07:59:21.458Z",
+  "scope": "PR-source CI and image/security acceptance; not main publication or live deployment",
+  "runs": [
+    {
+      "id": 48737554473,
+      "name": "Update policy acceptance",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554473"
+    },
+    {
+      "id": 48737554412,
+      "name": "Native agent MCP",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554412"
+    },
+    {
+      "id": 48737554425,
+      "name": "Native remediation acceptance",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554425"
+    },
+    {
+      "id": 48737554383,
+      "name": "Documentation",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554383"
+    },
+    {
+      "id": 48737554439,
+      "name": "Build Ops Images",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554439"
+    },
+    {
+      "id": 48737554434,
+      "name": "Pipeline reliability",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554434"
+    },
+    {
+      "id": 48737554524,
+      "name": "Role image acceptance",
+      "conclusion": "success",
+      "url": "https://github.com/datrab/kubeclaw/actions/runs/48737554524"
+    }
+  ],
+  "runtimeImages": [
+    {
+      "id": 149821590549,
+      "name": "inputs",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935806,
+      "name": "image (prism-studio)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935827,
+      "name": "image (prism-agent)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935828,
+      "name": "image (buster-runtime)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935836,
+      "name": "image (namespace-controller)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935844,
+      "name": "image (buster-gateway)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935851,
+      "name": "image (nova)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935893,
+      "name": "image (archviewer)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935940,
+      "name": "image (prism-ingestion)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935982,
+      "name": "image (prism-control)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821935993,
+      "name": "image (prism-worker)",
+      "conclusion": "success"
+    }
+  ],
+  "opsImages": [
+    {
+      "id": 149821590829,
+      "name": "validate (kubeclaw-codex-ops, ops/pod)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821591271,
+      "name": "validate (kubeclaw-ops-mcp, tools/ops-mcp)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821592936,
+      "name": "publish",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 149821593411,
+      "name": "preserve-receipts",
+      "conclusion": "skipped"
+    }
+  ],
+  "reliability": [
+    {
+      "id": 149821589945,
+      "name": "security-reliability",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590218,
+      "name": "service-reliability",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590367,
+      "name": "Source and version contracts",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590457,
+      "name": "reliability-tests (4)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590465,
+      "name": "Stage contracts (observers)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590511,
+      "name": "prism-postgres-reliability",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590512,
+      "name": "Stage contracts (pipeline)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590526,
+      "name": "Stage contracts (review)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590556,
+      "name": "browser-reliability (axe)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590566,
+      "name": "Stage contracts (lint)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590568,
+      "name": "Production and recovery contracts",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590581,
+      "name": "browser-reliability (lighthouse)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590595,
+      "name": "native-reliability",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590602,
+      "name": "reliability-tests (3)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590702,
+      "name": "reliability-tests (1)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590709,
+      "name": "reliability-tests (2)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590728,
+      "name": "browser-reliability (playwright)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149821590731,
+      "name": "browser-reliability (visual)",
+      "conclusion": "success"
+    },
+    {
+      "id": 149823053501,
+      "name": "core-reliability",
+      "conclusion": "success"
+    }
+  ]
+}

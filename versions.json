@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "openclaw": {
-    "version": "2026.12.6",
-    "digest": "sha256:6c0395d7c81417b33d9206ae9a8cfc1554923ba1018da15a4e0dc31fb8d1389a"
+    "version": "2026.12.8",
+    "digest": "sha256:0f1dde2540c4c6fed731d0598dc544239fc4bc5c3cd55c1120f665ee5a03ceae"
   },
   "codex": {
-    "version": "0.175.0"
+    "version": "0.177.1"
   },
   "buildArgs": {
     "ARCHVIEWER_BASE": "nginx:1.30-alpine3.24@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3",
-    "BUILDKIT_BASE": "moby/buildkit:v0.35.1-rootless@sha256:7d02292556e66feea6d2d89b7ec143503b57e4f59a4efc6b7ece8547e4d3e5be",
-    "BUSTER_NODE_BASE": "node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c",
+    "BUILDKIT_BASE": "moby/buildkit:v0.35.2-rootless@sha256:0d706fe3ed5604c894881c3c2b15a15f786f90520c3e40d3954b93c03db52585",
+    "BUSTER_NODE_BASE": "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
     "CONTROLLER_GO_BASE": "golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968",
     "CONTROLLER_RUNTIME_BASE": "gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab",
     "DEBIAN_SNAPSHOT": "20261209T060000Z",
@@ -22,17 +22,17 @@
     "HADOLINT_VERSION": "2.16.1",
     "HELM_VERSION": "3.22.2",
     "KUBECONFORM_VERSION": "0.8.0",
-    "KUBECTL_SHA256_AMD64": "eeddea383a302f9a633a292af1d886054c7cf152fb407f827f12bfe286dc46d6",
-    "KUBECTL_SHA256_ARM64": "e69973a0b8c23412f2f6bba6a91b98579a1787c4d731fb4cb5987ba273763318",
-    "KUBECTL_VERSION": "1.35.11",
-    "KUBERNETES_JSON_SCHEMA_COMMIT": "e62c03bd5a52fd34ff6ac28d083e2a300e0ae7c1",
+    "KUBECTL_SHA256_AMD64": "8f92535a14b567adbda5b48f8192105ad42f53027d9b5f9edb869451809917e6",
+    "KUBECTL_SHA256_ARM64": "5b00a68918f73c03b370264504ba5d378b39493d3267130b69f29cab0e019569",
+    "KUBECTL_VERSION": "1.35.12",
+    "KUBERNETES_JSON_SCHEMA_COMMIT": "8f3a9bddccbbf525cf0ec3580f752659011e1fa8",
     "MYPY_VERSION": "2.4.1",
-    "NODE_BASE": "node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c",
-    "OPS_MCP_NODE_BASE": "node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f",
-    "OPS_NODE_BASE": "node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f",
+    "NODE_BASE": "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
+    "OPS_MCP_NODE_BASE": "node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392",
+    "OPS_NODE_BASE": "node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392",
     "PIP_AUDIT_VERSION": "2.10.1",
-    "RUFF_VERSION": "0.17.6",
-    "SEMGREP_VERSION": "1.188.0",
+    "RUFF_VERSION": "0.17.7",
+    "SEMGREP_VERSION": "1.189.0",
     "SHFMT_SHA256_AMD64": "f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41",
     "SHFMT_SHA256_ARM64": "80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a",
     "SHFMT_VERSION": "3.15.0",
@@ -52,21 +52,21 @@
     "HELM_SHA256_ARM64": "1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d",
     "KUBECONFORM_SHA256_AMD64": "9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883",
     "KUBECONFORM_SHA256_ARM64": "1f53fc8e81258197a35e8603054162a5af1de8c5af13746c71ab680d9534ed87",
-    "GH_VERSION": "2.106.1",
+    "GH_VERSION": "2.107.0",
     "OPS_TOOLS_GO_BASE": "golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968",
-    "GH_SOURCE_SHA256": "d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544",
+    "GH_SOURCE_SHA256": "ad3c9d7e9c307940753d0c7121563e33e5c1f7d5912f3a6cdba97c2cbce9b2b6",
     "OPS_HELM_SOURCE_SHA256": "2a8b5d8ae8a947e149a7fdc8fdd16e02666710c4f17e59d830e50d492f0833f8",
     "OPS_HELM_GIT_COMMIT": "408a02119ceab973b89c93f17bd2b00400dc9ae5",
     "STUDIO_RUNTIME_BASE": "gcr.io/distroless/nodejs26-debian13:nonroot@sha256:856db4bb580bcae43603aeba041fb63ed778add6d65a48a09dcdf6005a271b2c",
     "RUNTIME_GO_BASE": "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
-    "BUILDKIT_VERSION": "0.35.1",
+    "BUILDKIT_VERSION": "0.35.2",
     "ROOTLESSKIT_VERSION": "3.4.0",
     "RUNC_VERSION": "1.6.0"
   },
   "imageOverrides": {
     "buster-runtime": {
       "DEBIAN_SNAPSHOT": "20261209T060000Z",
-      "SEMGREP_VERSION": "1.188.0"
+      "SEMGREP_VERSION": "1.189.0"
     },
     "ops-pod": {
       "KUBECTL_VERSION": "v1.34.13",
@@ -100,7 +100,7 @@
     "postgresql": "registry-1.docker.io/bitnami/postgresql:latest@sha256:48d22550efe0811ebb3148d60d42faa2735a6d8db5caa2949620d71d9abc6e90"
   },
   "automation": {
-    "renovate": "renovate/renovate:45.24.4@sha256:2e6cc711aa5c925582d39508e768cb4f1220c4c757a31c735780a97f801714d0",
+    "renovate": "renovate/renovate:45.28.5@sha256:17338ec30fbcd96e7f3bd49ce8160672a9dd1ddd7b3217dd5efdad3b718d53b4",
     "testRegistry": "registry:3@sha256:29172d09b5bc18e830ee72cb587f969766f6305b479daacab52575e1bbc27469",
     "prismTestPostgres": "pgvector/pgvector:pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061"
   },
@@ -120,10 +120,10 @@
     },
     "postgresql": {
       "name": "postgresql",
-      "version": "18.12.32",
+      "version": "18.12.33",
       "appVersion": "18.7.0",
-      "url": "oci://registry-1.docker.io/bitnamicharts/postgresql@sha256:3359b5aaa83460146dbab19abed76b5b23f19e36d81a77acf0c16d6d7fc60a52",
-      "sha256": "c131034cf518e3f1337494d2de470c7e1e09940a16f86a35690d0de37e21a96c"
+      "url": "oci://registry-1.docker.io/bitnamicharts/postgresql@sha256:aea021ddbdf6c0e7de22da1d8d2d9236d125481abc26d51d486b48590ffc9f3e",
+      "sha256": "577817e572f590aa8f25de2175f3b43b2e7574810fada86e92712e92d9eff41d"
     }
   },
   "redisProduction": {
@@ -138,7 +138,7 @@
       "version": "18.17.1"
     },
     "alloy": {
-      "version": "1.16.0"
+      "version": "1.16.1"
     },
     "promtail": {
       "version": "6.17.1"
@@ -309,7 +309,7 @@
           "ioredis"
         ],
         "packageName": "ioredis",
-        "version": "5.11.1"
+        "version": "6.1.1"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -318,7 +318,7 @@
           "js-yaml"
         ],
         "packageName": "js-yaml",
-        "version": "5.5.1"
+        "version": "5.6.0"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -336,7 +336,7 @@
           "knip"
         ],
         "packageName": "knip",
-        "version": "6.54.0"
+        "version": "6.55.0"
       },
       {
         "packageFile": "docker/nova-tools/package.json",
@@ -372,7 +372,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "8.23.1"
+        "version": "8.23.2"
       },
       {
         "packageFile": "docker/npm-tools/package.json",
@@ -390,7 +390,7 @@
           "tar"
         ],
         "packageName": "tar",
-        "version": "8.1.5"
+        "version": "8.1.7"
       },
       {
         "packageFile": "docker/npm-tools/package.json",
@@ -408,7 +408,7 @@
           "ioredis"
         ],
         "packageName": "ioredis",
-        "version": "5.11.1"
+        "version": "6.1.1"
       },
       {
         "packageFile": "ops/pod/package.json",
@@ -426,7 +426,7 @@
           "entities"
         ],
         "packageName": "entities",
-        "version": "7.0.1"
+        "version": "9.0.0"
       },
       {
         "packageFile": "package.json",
@@ -435,7 +435,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "package.json",
@@ -480,7 +480,7 @@
           "json-schema-to-typescript"
         ],
         "packageName": "json-schema-to-typescript",
-        "version": "^15.0.4"
+        "version": "^16.0.0"
       },
       {
         "packageFile": "package.json",
@@ -489,7 +489,7 @@
           "knip"
         ],
         "packageName": "knip",
-        "version": "6.54.0"
+        "version": "6.55.0"
       },
       {
         "packageFile": "package.json",
@@ -498,7 +498,7 @@
           "parse5"
         ],
         "packageName": "parse5",
-        "version": "^7.3.0"
+        "version": "^8.1.1"
       },
       {
         "packageFile": "package.json",
@@ -816,7 +816,7 @@
           "lighthouse"
         ],
         "packageName": "lighthouse",
-        "version": "13.7.0"
+        "version": "13.8.0"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -825,7 +825,7 @@
           "playwright"
         ],
         "packageName": "playwright",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -834,7 +834,7 @@
           "pixelmatch"
         ],
         "packageName": "pixelmatch",
-        "version": "^7.2.0"
+        "version": "^8.0.0"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -852,7 +852,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "^8.23.1"
+        "version": "^8.23.2"
       },
       {
         "packageFile": "skills/buster/engine/package.json",
@@ -870,7 +870,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "^8.23.1"
+        "version": "^8.23.2"
       },
       {
         "packageFile": "skills/buster/plugins/playwright/package.json",
@@ -879,7 +879,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "skills/common/plugin-runtime/foundation/package.json",
@@ -906,7 +906,7 @@
           "@types/node"
         ],
         "packageName": "@types/node",
-        "version": "24.19.4"
+        "version": "24.19.5"
       },
       {
         "packageFile": "skills/common/plugins/openclaw-agent-observer/package.json",
@@ -978,7 +978,7 @@
           "playwright"
         ],
         "packageName": "playwright",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1023,7 +1023,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1059,7 +1059,7 @@
           "@vitejs/plugin-react"
         ],
         "packageName": "@vitejs/plugin-react",
-        "version": "5.2.0"
+        "version": "6.3.1"
       },
       {
         "packageFile": "skills/prism/package.json",
@@ -1068,7 +1068,7 @@
           "vite"
         ],
         "packageName": "vite",
-        "version": "7.3.8"
+        "version": "8.4.2"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1086,7 +1086,7 @@
           "@vitejs/plugin-react"
         ],
         "packageName": "@vitejs/plugin-react",
-        "version": "5.2.0"
+        "version": "6.3.1"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1113,7 +1113,7 @@
           "vite"
         ],
         "packageName": "vite",
-        "version": "7.3.8"
+        "version": "8.4.2"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1122,7 +1122,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "spikes/prism/mobile-editor/package.json",
@@ -1185,7 +1185,7 @@
           "@playwright/test"
         ],
         "packageName": "@playwright/test",
-        "version": "1.65.2"
+        "version": "1.66.0"
       },
       {
         "packageFile": "spikes/prism/puck-adapter/package.json",
@@ -1248,7 +1248,7 @@
           "vitest"
         ],
         "packageName": "vitest",
-        "version": "4.1.12"
+        "version": "5.1.2"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1275,7 +1275,7 @@
           "ws"
         ],
         "packageName": "ws",
-        "version": "8.23.1"
+        "version": "8.23.2"
       },
       {
         "packageFile": "tools/ops-mcp/package.json",
@@ -1311,7 +1311,7 @@
           "playwright-core"
         ],
         "packageName": "playwright-core",
-        "version": "1.65.2"
+        "version": "1.66.0"
       }
     ],
     "debian": {
