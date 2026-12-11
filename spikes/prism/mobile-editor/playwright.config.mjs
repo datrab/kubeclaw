@@ -4,7 +4,6 @@ export default {
   use: {
     baseURL: "http://127.0.0.1:4180",
     headless: true,
-    launchOptions: { executablePath: "/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell" },
   },
   webServer: { command: "npm run dev -- --host 127.0.0.1 --port 4180", port: 4180, reuseExistingServer: false },
   projects: [

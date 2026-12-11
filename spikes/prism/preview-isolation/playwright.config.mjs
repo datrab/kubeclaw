@@ -4,9 +4,6 @@ export default {
   use: {
     browserName: "chromium",
     headless: true,
-    launchOptions: {
-      executablePath: "/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-linux64/chrome-headless-shell",
-    },
   },
   webServer: {
     command: "node server.mjs",

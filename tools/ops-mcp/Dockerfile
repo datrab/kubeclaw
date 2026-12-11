@@ -1,5 +1,5 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG OPS_MCP_NODE_BASE=node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
+ARG OPS_MCP_NODE_BASE=node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392
 
 ARG OPS_TOOLS_GO_BASE=golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968
 

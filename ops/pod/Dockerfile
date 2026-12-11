@@ -1,11 +1,11 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG OPS_NODE_BASE=node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
+ARG OPS_NODE_BASE=node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392
 ARG OPS_TOOLS_GO_BASE=golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968
 
 FROM ${OPS_TOOLS_GO_BASE} AS gh-build
 ARG TARGETARCH=amd64
-ARG GH_VERSION=2.106.1
-ARG GH_SOURCE_SHA256=d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544
+ARG GH_VERSION=2.107.0
+ARG GH_SOURCE_SHA256=ad3c9d7e9c307940753d0c7121563e33e5c1f7d5912f3a6cdba97c2cbce9b2b6
 ENV GOTOOLCHAIN=local
 WORKDIR /src
 RUN wget -O source.tar.gz "https://codeload.github.com/cli/cli/tar.gz/refs/tags/v${GH_VERSION}" \

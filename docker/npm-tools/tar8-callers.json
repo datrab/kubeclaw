@@ -1,6 +1,6 @@
 {
   "npmVersion": "12.2.3",
-  "tarVersion": "8.1.5",
+  "tarVersion": "8.1.7",
   "patches": [
     {
       "path": "node_modules/pacote/lib/dir.js",

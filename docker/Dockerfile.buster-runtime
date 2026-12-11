@@ -1,13 +1,13 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
-ARG BUILDKIT_BASE=moby/buildkit:v0.35.1-rootless@sha256:7d02292556e66feea6d2d89b7ec143503b57e4f59a4efc6b7ece8547e4d3e5be
-ARG BUSTER_NODE_BASE=node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
+ARG BUILDKIT_BASE=moby/buildkit:v0.35.2-rootless@sha256:0d706fe3ed5604c894881c3c2b15a15f786f90520c3e40d3954b93c03db52585
+ARG BUSTER_NODE_BASE=node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f
 
 # Buster's v2 suite worker and colocated rootless image builder.
 ARG KUBECLAW_TOOLCHAIN=toolchain
 ARG RUNTIME_GO_BASE=golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
 FROM ${RUNTIME_GO_BASE} AS runtime-binaries
 ARG TARGETARCH
-ARG BUILDKIT_VERSION=0.35.1
+ARG BUILDKIT_VERSION=0.35.2
 ARG ROOTLESSKIT_VERSION=3.4.0
 ARG RUNC_VERSION=1.6.0
 WORKDIR /src
@@ -31,9 +31,9 @@ RUN sh /opt/kubeclaw-npm/install.sh \
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 ARG DEBIAN_SNAPSHOT=20261209T060000Z
 ARG TARGETARCH
-ARG KUBECTL_VERSION=1.35.11
-ARG KUBECTL_SHA256_AMD64=eeddea383a302f9a633a292af1d886054c7cf152fb407f827f12bfe286dc46d6
-ARG KUBECTL_SHA256_ARM64=e69973a0b8c23412f2f6bba6a91b98579a1787c4d731fb4cb5987ba273763318
+ARG KUBECTL_VERSION=1.35.12
+ARG KUBECTL_SHA256_AMD64=8f92535a14b567adbda5b48f8192105ad42f53027d9b5f9edb869451809917e6
+ARG KUBECTL_SHA256_ARM64=5b00a68918f73c03b370264504ba5d378b39493d3267130b69f29cab0e019569
 ARG TRIVY_VERSION=0.77.0
 ARG TRIVY_SHA256_AMD64=c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
 ARG TRIVY_SHA256_ARM64=fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595
@@ -90,10 +90,10 @@ RUN set -eux; \
 COPY --from=runtime-binaries /out/kubectl /usr/local/bin/kubectl
 COPY --from=runtime-binaries /out/trivy /usr/local/bin/trivy
 
-ARG RUFF_VERSION=0.17.6
+ARG RUFF_VERSION=0.17.7
 ARG MYPY_VERSION=2.4.1
 ARG PIP_AUDIT_VERSION=2.10.1
-ARG SEMGREP_VERSION=1.188.0
+ARG SEMGREP_VERSION=1.189.0
 # Retain Debian's security-maintained pip for pip-api, not the build wheel's
 # independent (and otherwise unpatched) vendored dependency copies.
 COPY docker/python-tools/install-patched.py docker/python-tools/security-overrides.txt docker/python-tools/security-patch.json /opt/kubeclaw-python-locks/
