@@ -638,15 +638,14 @@ assert.doesNotMatch(
   /"keepLastAssistants":|"softTrimRatio":|"hardClearRatio":|"reserveTokens":|"reserveTokensFloor":|"maxHistoryShare":/,
   'fresh configs must not emit retired context-pruning and compaction tuning keys',
 );
-assert.doesNotMatch(
-  gatewayConfig,
-  /"compaction":\s*\{[^}]*"mode":/,
-  'OpenClaw 2026.12.10 retired compaction.mode; retain the checkpoint defaults',
-);
-assert.match(
-  gatewayConfig,
-  /"compaction":\s*\{\s*"keepRecentTokens":\s*140000,[\s\S]*?"memoryFlush":\s*\{\s*"enabled":\s*true/,
-  'checkpoint migration preserves the existing recent-message budget and memory flush',
+// This static object has no Helm substitutions. Parse nested settings so a
+// retired sibling cannot hide after memoryFlush or depend on property order.
+const compactionObject = gatewayConfig.match(/"compaction":\s*(\{[\s\S]*?\n          \}),\s*"subagents":/);
+assert.ok(compactionObject, 'compaction checkpoint configuration must be explicit');
+assert.deepEqual(
+  JSON.parse(compactionObject[1]),
+  { keepRecentTokens: 140000, memoryFlush: { enabled: true } },
+  'OpenClaw 2026.12.10 checkpoint configuration preserves retention/flush without retired mode',
 );
 assert.match(
   gatewayConfig,
