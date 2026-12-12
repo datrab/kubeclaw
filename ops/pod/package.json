@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "dependencies": {
-    "@openai/codex": "0.177.1"
+    "@openai/codex": "0.177.3"
   },
   "devDependencies": {
     "yaml": "2.9.1"

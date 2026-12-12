@@ -144,7 +144,6 @@ data:
             "ttl": "2h"
           },
           "compaction": {
-            "mode": "safeguard",
             "keepRecentTokens": 140000,
             "memoryFlush": {
               "enabled": true

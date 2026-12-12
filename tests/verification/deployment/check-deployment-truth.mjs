@@ -638,6 +638,20 @@ assert.doesNotMatch(
   /"keepLastAssistants":|"softTrimRatio":|"hardClearRatio":|"reserveTokens":|"reserveTokensFloor":|"maxHistoryShare":/,
   'fresh configs must not emit retired context-pruning and compaction tuning keys',
 );
+// The compaction object is static JSON inside the Helm template. Let JSON.parse
+// find the first complete object rather than depending on layout or key order.
+const compactionStart = gatewayConfig.indexOf('"compaction":');
+assert.notEqual(compactionStart, -1, 'compaction checkpoint configuration must be explicit');
+const compactionSource = gatewayConfig.slice(compactionStart + '"compaction":'.length).trimStart();
+let compactionSettings;
+for (let end = compactionSource.indexOf('}'); end >= 0; end = compactionSource.indexOf('}', end + 1)) {
+  try { compactionSettings = JSON.parse(compactionSource.slice(0, end + 1)); break; } catch {}
+}
+assert.deepEqual(
+  compactionSettings,
+  { keepRecentTokens: 140000, memoryFlush: { enabled: true } },
+  'OpenClaw 2026.12.10 checkpoint configuration preserves retention/flush without retired mode',
+);
 assert.match(
   gatewayConfig,
   /"memory":\s*\{\s*"search":\s*\{[\s\S]*"provider":\s*"openai-compatible"[\s\S]*"baseUrl":\s*"\{\{ \.Values\.litellm\.endpoint \}\}"[\s\S]*"id":\s*"LITELLM_API_KEY"[\s\S]*"model":\s*"gemini-embedding-001"/,
