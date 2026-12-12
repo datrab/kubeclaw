@@ -638,6 +638,16 @@ assert.doesNotMatch(
   /"keepLastAssistants":|"softTrimRatio":|"hardClearRatio":|"reserveTokens":|"reserveTokensFloor":|"maxHistoryShare":/,
   'fresh configs must not emit retired context-pruning and compaction tuning keys',
 );
+assert.doesNotMatch(
+  gatewayConfig,
+  /"compaction":\s*\{[^}]*"mode":/,
+  'OpenClaw 2026.12.10 retired compaction.mode; retain the checkpoint defaults',
+);
+assert.match(
+  gatewayConfig,
+  /"compaction":\s*\{\s*"keepRecentTokens":\s*140000,[\s\S]*?"memoryFlush":\s*\{\s*"enabled":\s*true/,
+  'checkpoint migration preserves the existing recent-message budget and memory flush',
+);
 assert.match(
   gatewayConfig,
   /"memory":\s*\{\s*"search":\s*\{[\s\S]*"provider":\s*"openai-compatible"[\s\S]*"baseUrl":\s*"\{\{ \.Values\.litellm\.endpoint \}\}"[\s\S]*"id":\s*"LITELLM_API_KEY"[\s\S]*"model":\s*"gemini-embedding-001"/,
