@@ -638,12 +638,17 @@ assert.doesNotMatch(
   /"keepLastAssistants":|"softTrimRatio":|"hardClearRatio":|"reserveTokens":|"reserveTokensFloor":|"maxHistoryShare":/,
   'fresh configs must not emit retired context-pruning and compaction tuning keys',
 );
-// This static object has no Helm substitutions. Parse nested settings so a
-// retired sibling cannot hide after memoryFlush or depend on property order.
-const compactionObject = gatewayConfig.match(/"compaction":\s*(\{[\s\S]*?\n          \}),\s*"subagents":/);
-assert.ok(compactionObject, 'compaction checkpoint configuration must be explicit');
+// The compaction object is static JSON inside the Helm template. Let JSON.parse
+// find the first complete object rather than depending on layout or key order.
+const compactionStart = gatewayConfig.indexOf('"compaction":');
+assert.notEqual(compactionStart, -1, 'compaction checkpoint configuration must be explicit');
+const compactionSource = gatewayConfig.slice(compactionStart + '"compaction":'.length).trimStart();
+let compactionSettings;
+for (let end = compactionSource.indexOf('}'); end >= 0; end = compactionSource.indexOf('}', end + 1)) {
+  try { compactionSettings = JSON.parse(compactionSource.slice(0, end + 1)); break; } catch {}
+}
 assert.deepEqual(
-  JSON.parse(compactionObject[1]),
+  compactionSettings,
   { keepRecentTokens: 140000, memoryFlush: { enabled: true } },
   'OpenClaw 2026.12.10 checkpoint configuration preserves retention/flush without retired mode',
 );
