@@ -88,6 +88,8 @@ function bindInfrastructureVersions(manifest, replaceOne) {
       `chart: ${chart}\n      targetRevision: ${version}`);
   }
 
+  // Production data-plane charts/images use their separately qualified selection,
+  // never the independently refreshed infrastructureCharts candidate catalog.
   for (const name of ['redis', 'postgresql']) {
     const selected = manifest[`${name}Production`];
     const image = selected?.image?.match(/^(registry-1\.docker\.io)\/(bitnami\/(?:redis|postgresql)):([a-zA-Z0-9._-]+)@(sha256:[a-f0-9]{64})$/);
