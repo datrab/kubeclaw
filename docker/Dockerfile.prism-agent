@@ -2,7 +2,7 @@
 # Prism's OpenClaw design agent. Rendering and previews run in the separate
 # Prism services; this image contains no Nova verification toolchain.
 
-ARG OPENCLAW_BASE=ghcr.io/openclaw/openclaw:2026.12.8@sha256:0f1dde2540c4c6fed731d0598dc544239fc4bc5c3cd55c1120f665ee5a03ceae
+ARG OPENCLAW_BASE=ghcr.io/openclaw/openclaw:2026.12.10@sha256:83932ec7d86b351263a7670bc2bb15614afbbefcfde7d77dc8189e481ab73e22
 
 # hadolint ignore=DL3006
 FROM ${OPENCLAW_BASE} AS gateway-assets
@@ -29,7 +29,7 @@ RUN npm ci --include=dev --ignore-scripts --no-audit --no-fund \
 /tmp/skills/common/plugins/openclaw-agent-observer/dist \
 /out/extensions/kubeclaw-agent-observer/
 
-ARG OPENCLAW_PLUGIN_VERSION=2026.12.8
+ARG OPENCLAW_PLUGIN_VERSION=2026.12.10
 ARG TARGETARCH
 
 RUN set -eux; \
