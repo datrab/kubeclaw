@@ -1,4 +1,4 @@
-# Generated from release 36307649f0431f115cc67a7dc277a303d03b692c and byte-matched source configuration; do not edit.
+# Generated from release 55526a161c7233a5bbe0a89732514021051d11b3 and byte-matched source configuration; do not edit.
 agentRole: buster
 gateway:
   startupDoctor:
@@ -30,7 +30,7 @@ initSetup:
       memory: 8Gi
 image:
   repository: ghcr.io/datrab/kubeclaw-buster-gateway
-  digest: sha256:79e5f285fe93ac703fd25a8188047894fd859a525a7e5e9fafad6f2ae81016a8
+  digest: sha256:5de7e9222cadfd28f359c5f36e77b5bdabdbef10a352d4afccae46901061813d
   tag: ''
   pullPolicy: IfNotPresent
 imagePullSecrets:
@@ -38,13 +38,13 @@ imagePullSecrets:
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-48743029076-3/buster-36307649f0431f115cc67a7dc277a303d03b692c.tgz
-  expectedCommit: 36307649f0431f115cc67a7dc277a303d03b692c
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-48977378257-1/buster-55526a161c7233a5bbe0a89732514021051d11b3.tgz
+  expectedCommit: 55526a161c7233a5bbe0a89732514021051d11b3
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: 310a507eacf60f3c301df6c92e611991a0c70bbee22e549959e963b140666675
+  sha256: 85e6c99753db3d5bd1e018c1c1511a4e580fbe49af3fc435539f1c5b6db3e3b9
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-buster
@@ -92,7 +92,7 @@ service:
       targetPort: buster-plan
 extraContainers:
   - name: buster-v2-runtime
-    image: ghcr.io/datrab/kubeclaw-buster-runtime@sha256:57e262b604a1411e1ae42c1c79c7b036e5797d8b20c45e794602be54a368cd16
+    image: ghcr.io/datrab/kubeclaw-buster-runtime@sha256:6e99d632e6999081a56fed97bbb5d35e2dd8a5fcde456ef354c315bf0f710cd8
     imagePullPolicy: Always
     env:
       - name: BUSTER_V2_RETENTION_MODE
@@ -252,7 +252,7 @@ busterNamespaceBroker:
       - prism-test-ghcr
     image:
       repository: ghcr.io/datrab/kubeclaw-namespace-controller
-      digest: sha256:2c67975eefa5edcdf5b0eac166c49a00bb3084a1f55c14b7375e286eda9aa9d7
+      digest: sha256:3dded9923dac715adc0c49797d8b29064584fe55558eb3062d9b6d4e5882993e
       tag: ''
       pullPolicy: IfNotPresent
 resources:
