@@ -29,6 +29,8 @@ spec:
       namespace: spire-system
     - server: https://kubernetes.default.svc
       namespace: familyclaw
+    - server: https://kubernetes.default.svc
+      namespace: paperless
   clusterResourceWhitelist:
     - group: rbac.authorization.k8s.io
       kind: ClusterRole
