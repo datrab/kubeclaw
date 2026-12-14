@@ -260,3 +260,30 @@ spec:
       allowEmpty: false
     syncOptions:
       - FailOnSharedResource=true
+
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: kubeclaw-nova-gateway-access
+  namespace: argocd
+  annotations:
+    kubeclaw.io/health-mode: observed
+spec:
+  project: kubeclaw
+  source:
+    repoURL: https://github.com/datrab/kubeclaw.git
+    targetRevision: main
+    path: gitops/production/nova-gateway-access
+    directory:
+      include: resources.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: kubeclaw
+  syncPolicy:
+    automated:
+      prune: false
+      selfHeal: true
+      allowEmpty: false
+    syncOptions:
+      - FailOnSharedResource=true
