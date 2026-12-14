@@ -14,5 +14,6 @@
     "rootName": "kubeclaw",
     "bootstrapProject": "kubeclaw-bootstrap",
     "workloadProject": "kubeclaw"
-  }
+  },
+  "novaGatewayAccess": true
 }

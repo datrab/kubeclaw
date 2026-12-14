@@ -74,6 +74,28 @@ export function appendPrismControlAccess(documents, config, repository) {
   }];
 }
 
+// Preserve the private Nova Gateway access across immutable runtime promotions.
+export function appendNovaGatewayAccess(documents, config, repository) {
+  if (config.novaGatewayAccess !== true) return documents;
+  if (config.namespace !== 'kubeclaw') throw new Error('NOVA_GATEWAY_ACCESS_NAMESPACE_MISMATCH');
+  const name = `${config.naming.rootName}-nova-gateway-access`;
+  if (documents.some(document => document.kind === 'Application' && document.metadata?.name === name)) {
+    throw new Error('NOVA_GATEWAY_ACCESS_DUPLICATE');
+  }
+  return [...documents, {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'Application',
+    metadata: { name, namespace: config.argoNamespace,
+      annotations: { 'kubeclaw.io/health-mode': 'observed' } },
+    spec: {
+      project: config.naming.workloadProject,
+      source: { repoURL: repository, targetRevision: 'main',
+        path: 'gitops/production/nova-gateway-access', directory: { include: 'resources.yaml' } },
+      destination: { server: 'https://kubernetes.default.svc', namespace: config.namespace },
+      syncPolicy: { automated: { prune: false, selfHeal: true, allowEmpty: false }, syncOptions: ['FailOnSharedResource=true'] },
+    },
+  }];
+}
+
 // Keep an unchanged child's immutable path. A promotion of another role must
 // not create an Argo sync for byte-identical resources.
 export function retainUnchangedApplications(repository, documents) {
@@ -152,7 +174,7 @@ export function renderContinuousEnvironment(repository, directory, url, revision
     const rendered = execFileSync('helm', ['template', 'runtime', path.join(repository, 'charts/gitops'),
       '-n', config.argoNamespace, '-f', values], { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 });
     return { result: { ...result, documents: continuousDocuments(result, config.argoNamespace, config) },
-      files: { 'apps/applications.yaml': dump(appendPrismControlAccess(appendHouseholdApplications(repository, retainUnchangedApplications(repository, retainBaselineApplications(repository, continuousApplications(rendered, config), config, baselineDirectory)), config.argoNamespace), config, url)),
+      files: { 'apps/applications.yaml': dump(appendNovaGatewayAccess(appendPrismControlAccess(appendHouseholdApplications(repository, retainUnchangedApplications(repository, retainBaselineApplications(repository, continuousApplications(rendered, config), config, baselineDirectory)), config.argoNamespace), config, url), config, url)),
         'bootstrap.yaml': dump(continuousDocuments(result, config.argoNamespace, config)),
         'selection.json': JSON.stringify({ directory }, null, 2) + '\n' } };
   } finally { fs.rmSync(temporary, { recursive: true, force: true }); }
