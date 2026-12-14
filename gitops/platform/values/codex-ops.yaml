@@ -71,6 +71,7 @@ mcp:
         - kubeclaw
         - argocd
         - familyclaw
+        - tailscale
       namespacePrefixes:
         - test
       tools:
