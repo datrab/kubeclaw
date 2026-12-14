@@ -18,6 +18,7 @@ rbac:
     - spire-server
     - spire-system
     - familyclaw
+    - paperless
   execNamespaces:
     - kubeclaw
     - familyclaw
@@ -72,6 +73,7 @@ mcp:
         - argocd
         - familyclaw
         - tailscale
+        - paperless
       namespacePrefixes:
         - test
       tools:
