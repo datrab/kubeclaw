@@ -1,0 +1,46 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: agent-nova-gateway
+  labels:
+    app.kubernetes.io/name: kubeclaw
+    app.kubernetes.io/instance: agent-nova
+    app.kubernetes.io/component: nova
+    app.kubernetes.io/managed-by: Helm
+    kubeclaw/role: nova
+spec:
+  ingressClassName: tailscale
+  defaultBackend:
+    service:
+      name: agent-nova
+      port:
+        number: 18789
+  tls:
+  - hosts:
+    - nova-gateway
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: agent-nova-gateway
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: kubeclaw
+      app.kubernetes.io/instance: agent-nova
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: tailscale
+      podSelector:
+        matchLabels:
+          tailscale.com/managed: 'true'
+          tailscale.com/parent-resource-type: ingress
+          tailscale.com/parent-resource: agent-nova-gateway
+          tailscale.com/parent-resource-ns: kubeclaw
+    ports:
+    - port: 18789
+      protocol: TCP
