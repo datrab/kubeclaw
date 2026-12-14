@@ -38,6 +38,7 @@ spec:
           execNamespaces:
             - kubeclaw
             - familyclaw
+            - paperless
         mcp:
           monitoring:
             enabled: true
@@ -116,6 +117,13 @@ spec:
                 - namespace: familyclaw
                   allPods: true
                   allContainers: true
+                  timeoutSeconds: 30
+                  maxOutputBytes: 65536
+                - namespace: paperless
+                  podLabels:
+                    app.kubernetes.io/name: paperless-ngx
+                  containers:
+                    - paperless
                   timeoutSeconds: 30
                   maxOutputBytes: 65536
             - id: buster
