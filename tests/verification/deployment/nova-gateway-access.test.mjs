@@ -1,0 +1,33 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import yaml from 'js-yaml';
+import { appendNovaGatewayAccess } from '../../../scripts/gitops-continuous.mjs';
+const config = JSON.parse(fs.readFileSync(new URL('../../../gitops/production/config.json', import.meta.url)));
+test('Nova access survives runtime promotion without changing runtime documents', () => {
+  const source = [{ kind: 'Application', metadata: { name: 'runtime' } }];
+  const result = appendNovaGatewayAccess(source, config, 'https://github.com/datrab/kubeclaw.git');
+  assert.equal(source.length, 1);
+  assert.equal(result.length, 2);
+  assert.deepEqual(result[0], source[0]);
+  const app = result[1];
+  assert.equal(app.metadata.name, 'kubeclaw-nova-gateway-access');
+  assert.equal(app.spec.source.directory.include, 'resources.yaml');
+  assert.equal(app.spec.syncPolicy.automated.prune, false);
+  assert.throws(() => appendNovaGatewayAccess(result, config, 'repo'), /DUPLICATE/);
+  assert.throws(() => appendNovaGatewayAccess([], { ...config, namespace: 'other' }, 'repo'), /NAMESPACE_MISMATCH/);
+  assert.deepEqual(appendNovaGatewayAccess([], { ...config, novaGatewayAccess: false }, 'repo'), []);
+});
+test('access is TLS-only and permits only its exact proxy on the gateway port', () => {
+  const [ingress, policy] = yaml.loadAll(fs.readFileSync(new URL('../../../gitops/production/nova-gateway-access/resources.yaml', import.meta.url), 'utf8'));
+  assert.equal(ingress.spec.ingressClassName, 'tailscale');
+  assert.deepEqual(ingress.spec.tls, [{ hosts: ['nova-gateway'] }]);
+  assert.equal(ingress.metadata.annotations?.['tailscale.com/funnel'], undefined);
+  assert.deepEqual(ingress.spec.defaultBackend.service, { name: 'agent-nova', port: { number: 18789 } });
+  assert.equal(policy.kind, 'NetworkPolicy');
+  assert.equal(policy.spec.ingress.length, 1);
+  const peer = policy.spec.ingress[0].from[0];
+  assert.deepEqual(peer.namespaceSelector.matchLabels, { 'kubernetes.io/metadata.name': 'tailscale' });
+  assert.deepEqual(peer.podSelector.matchLabels, { 'tailscale.com/managed': 'true', 'tailscale.com/parent-resource-type': 'ingress', 'tailscale.com/parent-resource': 'agent-nova-gateway', 'tailscale.com/parent-resource-ns': 'kubeclaw' });
+  assert.deepEqual(policy.spec.ingress[0].ports, [{ port: 18789, protocol: 'TCP' }]);
+});
