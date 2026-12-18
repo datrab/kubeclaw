@@ -78,7 +78,7 @@ export function securityMarkdown(plan, { limit = Infinity } = {}) {
   const run = plan.runUrl ? `[Scan run and full report artifact](${plan.runUrl})` : 'Local scan; full reports in dist/trivy/';
   let out = `Release security scan: ${plan.generatedAt}\n\n${run}\n\nSource commit: \`${plan.commit || 'local working tree'}\`. ${plan.images.length} unique images: ${vulnerable.length} with HIGH/CRITICAL findings, ${errors.length} scan errors, ${plan.images.filter(x => x.status === 'clean').length} clean.\n\n`;
   out += 'Build inputs, CI images and selected releases are separate scopes; a clean replacement build does not update the selected release. Counts are package/advisory occurrences, not confirmed exploitable paths. No finding or scan failure is suppressed. Gate policy: HIGH/CRITICAL findings with published fixes and scan failures block releases; findings without a published fix are non-blocking and retained for monitoring. Every scan re-evaluates fix availability. Explicit upstream exception: findings proven unchanged in the pinned OpenClaw image remain non-blocking while that upstream version is retained; their full records and upstream identity remain in update-plan.json.\n\n';
-  if (upstreamDeferred) out += `**Upstream exception active:** ${upstreamDeferred} findings deferred only after matching the pinned OpenClaw baseline; not a vulnerability-free result. Full findings remain in the JSON report.\n\n`;
+  if (upstreamDeferred) out += `**Upstream exception active:** ${upstreamDeferred} upstream advisories. Exceptions require an exact retained OpenClaw match or a verified current vendor image. Fixable CISA KEV matches and unresolved identifiers remain blocking for vendor images. Evidence is in update-plan.json.\n\n`;
   if (plan.errors.length || errors.length) {
     out += '## Scan / configuration failures\n\n';
     for (const error of plan.errors) out += `- ${cell(error)}\n`;
@@ -90,25 +90,26 @@ export function securityMarkdown(plan, { limit = Infinity } = {}) {
     const upstream = image.findings.filter(v => v.deferredReason).length;
     const advisory = image.findings.filter(v => !v.fixed && !v.deferredReason).length;
     const blocking = image.findings.length - upstream - advisory;
-    const action = !blocksRelease(image) ? 'Non-blocking. Monitor upstream and rescan.'
+    const action = image.findings.some(f => f.riskReview) ? 'CISA KEV risk review required. See package details.'
+      : !blocksRelease(image) ? 'Non-blocking. Monitor upstream and rescan.'
       : image.categories.includes('Selected release')
       ? 'Fix source dependencies, build and scan, then promote the verified receipt; do not edit a release digest by hand.'
       : image.categories.includes('Build input') ? 'Update this upstream tag/digest, rebuild its consumers, and scan both the base and final images.'
         : 'Update this pinned upstream image and validate its service before rollout.';
     out += `| ${image.categories.join(', ')}; ${image.sources.map(cell).join('; ')} | \`${cell(image.reference)}\` | ${image.findings.filter(v => v.severity === 'CRITICAL').length} | ${image.findings.filter(v => v.severity === 'HIGH').length} | ${blocking} | ${advisory} | ${upstream} | ${action} |\n`;
   }
-  out += '\n## Package update details\n\nEach row retains the advisory-specific installed/fixed pair. Findings without published fixes remain visible but do not block promotion. They become blocking automatically when a later scan reports a fix. Files and package paths are preserved in `update-plan.json` and the digest-named Trivy JSON reports in the artifact.\n\n';
+  out += '\n## Package update details\n\nEach row retains the advisory-specific installed/fixed pair. Findings without published fixes remain visible but do not block promotion. A published fix blocks unless an explicit upstream exception applies. Files and package paths are preserved in `update-plan.json` and the digest-named Trivy JSON reports in the artifact.\n\n';
   let omitted = false;
   for (const image of vulnerable) {
     const grouped = new Map();
     for (const v of image.findings) {
-      const key = JSON.stringify([v.package, v.installed, v.fixed, v.severity, v.deferredReason]);
+      const key = JSON.stringify([v.package, v.installed, v.fixed, v.severity, v.deferredReason, v.riskReview]);
       const row = grouped.get(key) ?? { ...v, ids: new Set() };
       row.ids.add(v.id); grouped.set(key, row);
     }
     let section = `### ${image.sources.map(cell).join(', ')}\n\n| Package | Installed | Published fixed versions | Severity | Gate | Advisories |\n| --- | --- | --- | --- | --- | --- |\n`;
     for (const row of [...grouped.values()].sort((a,b) => a.package.localeCompare(b.package))) {
-      section += `| ${cell(row.package)} | ${cell(row.installed)} | ${cell(row.fixed || 'No published fix')} | ${row.severity} | ${row.deferredReason ? 'Upstream exception' : row.fixed ? 'Blocking' : 'Advisory'} | ${[...row.ids].sort().map(cell).join(', ')} |\n`;
+      section += `| ${cell(row.package)} | ${cell(row.installed)} | ${cell(row.fixed || 'No published fix')} | ${row.severity} | ${row.riskReview ? (row.fixed ? 'Blocking - CISA KEV' : 'Advisory - CISA KEV') : row.deferredReason === 'current-vendor-image' ? 'Advisory - current vendor image' : row.deferredReason ? 'OpenClaw exception' : row.fixed ? 'Blocking' : 'Advisory'} | ${[...row.ids].sort().map(cell).join(', ')} |\n`;
     }
     section += '\n';
     if (out.length + section.length + 700 > limit) { omitted = true; continue; }

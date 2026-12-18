@@ -1,3 +1,4 @@
+import { assessVendor } from '../../../scripts/updates/vendor-image-policy.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -142,4 +143,72 @@ test('both local Ops candidates report unfixed HIGH and CRITICAL as advisory and
     fs.writeFileSync(file,JSON.stringify(data));
     assert.equal(run(1).status,1);
   }
+});
+
+function vendorFixture() {
+  const reference = JSON.parse(fs.readFileSync('versions.json')).automation.renovate;
+  const digest = reference.split('@')[1];
+  const image = { reference, status:'vulnerable', categories:['CI / test'], sources:['versions.json:automation.renovate'],
+    findings:[{ severity:'HIGH', id:'CVE-2026-11111', package:'tar', installed:'1', fixed:'2' },
+      { severity:'CRITICAL', id:'CVE-2026-22222', package:'headers', installed:'1', fixed:null }] };
+  const get = ({ latest = digest, pinned = digest, id = 'CVE-2026-33333', age = 0 } = {}) => async url => {
+    if (url.endsWith('known_exploited_vulnerabilities.json')) return Response.json({
+      count:1, dateReleased:new Date(Date.now()-age).toISOString(), vulnerabilities:[{cveID:id}],
+    });
+    const name = url.split('/').at(-1);
+    return Response.json({name, tag_status:'active', digest:name === 'latest' ? latest : pinned});
+  };
+  return {image, get};
+}
+
+test('a verified vendor image is advisory only until the stable or pinned digest changes', async () => {
+  const {image,get} = vendorFixture();
+  const result = await assessVendor(image,get());
+  assert.equal(blocksRelease(result),false);
+  assert.equal(result.findings[0].deferredReason,'current-vendor-image');
+  assert.equal(result.findings[1].deferredReason,undefined);
+  assert.match(securityMarkdown({images:[result],errors:[]}),/Advisory - current vendor image/);
+  const different = 'sha256:' + 'b'.repeat(64);
+  for (const options of [{latest:different},{pinned:different}])
+    assert.equal(blocksRelease(await assessVendor(image,get(options))),true);
+  assert.equal(blocksRelease(image),true);
+});
+
+test('known exploitation, unknown identifiers and missing verification cannot bypass the gate', async () => {
+  const {image,get} = vendorFixture();
+  const kev = await assessVendor(image,get({id:image.findings[0].id}));
+  assert.equal(kev.findings[0].riskReview,'CISA KEV');
+  assert.equal(blocksRelease(kev),true);
+  const unknown = {...image,findings:[{...image.findings[0],id:'GHSA-test'}]};
+  assert.equal(blocksRelease(await assessVendor(unknown,get())),true);
+  for (const lookup of [get({age:8*86400000}),get({latest:'invalid'}),async () => { throw Error('offline'); }]) {
+    const failed = await assessVendor(image,lookup);
+    assert.equal(failed.status,'error');
+    assert.equal(blocksRelease(failed),true);
+  }
+});
+
+test('vendor policy never covers local builds, selected releases, other digests or scanner errors', async () => {
+  const {image,get} = vendorFixture();
+  for (const delta of [{status:'error'}, {localImageId:'sha256:'+'a'.repeat(64)},
+    {categories:['Build input']}, {categories:['Selected release']},
+    {reference:image.reference.replace(/@.*/, '@sha256:'+'a'.repeat(64))},
+    {reference:image.reference.replace('renovate/renovate','example/renovate')}]) {
+    const candidate = {...image,...delta};
+    assert.equal(await assessVendor(candidate,get()),candidate);
+    assert.equal(blocksRelease(candidate),true);
+  }
+});
+
+test('Tailscale requires agreement between chart, versioned image and digest', async () => {
+  const {image,get} = vendorFixture();
+  const reference = JSON.parse(fs.readFileSync('versions.json')).infrastructure.tailscaleOperator;
+  const [tag,digest] = reference.split(':v')[1].split('@');
+  const lookup = newer => async url => {
+    if (url.endsWith('index.yaml')) return new Response('tailscale-operator:\n  - apiVersion: v2\n    version: '+tag+'\n    appVersion: v'+tag+'\n');
+    if (url.includes('page_size')) return Response.json({results:[{name:'v'+tag},{name:newer?'v999.0.0':'unstable-v999.0.0'}]});
+    return get({pinned:digest})(url);
+  };
+  assert.equal(blocksRelease(await assessVendor({...image,reference},lookup(false))),false);
+  assert.equal(blocksRelease(await assessVendor({...image,reference},lookup(true))),true);
 });
