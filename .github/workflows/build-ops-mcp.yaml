@@ -5,6 +5,8 @@ on:
       - versions.json
       - scripts/versions.mjs
       - scripts/scan-runtime-images.sh
+      - scripts/updates/security-gate.mjs
+      - scripts/updates/security-report.mjs
       - tools/ops-mcp/**
       - my-values/infra/**
       - scripts/*cilium*
@@ -21,6 +23,8 @@ on:
       - versions.json
       - scripts/versions.mjs
       - scripts/scan-runtime-images.sh
+      - scripts/updates/security-gate.mjs
+      - scripts/updates/security-report.mjs
       - tools/ops-mcp/**
       - my-values/infra/**
       - scripts/*cilium*
@@ -117,16 +121,7 @@ jobs:
       - name: Scan the built candidate before accepting the build
         env:
           TEST_IMAGE: ${{ fromJSON(steps.meta.outputs.json).tags[0] }}
-        run: |
-          mkdir -p dist/trivy
-          trivy="$(bash scripts/scan-runtime-images.sh --executable)"
-          scan_exit=0
-          "$trivy" image --scanners vuln --severity HIGH,CRITICAL --exit-code 1 \
-            --format json --output "dist/trivy/$IMAGE_NAME.json" "$TEST_IMAGE" || scan_exit=$?
-          if test -s "dist/trivy/$IMAGE_NAME.json"; then
-            jq -c '[.Results[]?.Vulnerabilities[]? | {id: .VulnerabilityID, package: .PkgName, installed: .InstalledVersion, fixed: .FixedVersion, severity: .Severity}][:20]' "dist/trivy/$IMAGE_NAME.json" || echo "Unable to render scanner diagnostics; retaining scanner exit status" >&2
-          fi
-          exit "$scan_exit"
+        run: bash scripts/scan-runtime-images.sh --local "$IMAGE_NAME" "$TEST_IMAGE"
       - name: Upload candidate vulnerability report
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

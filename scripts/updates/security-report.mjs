@@ -85,26 +85,30 @@ export function securityMarkdown(plan, { limit = Infinity } = {}) {
     for (const image of errors) out += `- \`${cell(image.reference)}\`: ${cell(image.error)}; sources: ${image.sources.map(cell).join(', ')}\n`;
     out += '\n';
   }
-  out += '## Images to update\n\n| Scope / configuration source | Image | Critical | High | Without published fix | Action |\n| --- | --- | ---: | ---: | ---: | --- |\n';
+  out += '## Image findings and gate decisions\n\n| Scope / configuration source | Image | Critical | High | Blocking | Advisory (no fix) | Upstream exception | Action |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n';
   for (const image of vulnerable) {
-    const action = image.categories.includes('Selected release')
+    const upstream = image.findings.filter(v => v.deferredReason).length;
+    const advisory = image.findings.filter(v => !v.fixed && !v.deferredReason).length;
+    const blocking = image.findings.length - upstream - advisory;
+    const action = !blocksRelease(image) ? 'Non-blocking. Monitor upstream and rescan.'
+      : image.categories.includes('Selected release')
       ? 'Fix source dependencies, build and scan, then promote the verified receipt; do not edit a release digest by hand.'
       : image.categories.includes('Build input') ? 'Update this upstream tag/digest, rebuild its consumers, and scan both the base and final images.'
         : 'Update this pinned upstream image and validate its service before rollout.';
-    out += `| ${image.categories.join(', ')}; ${image.sources.map(cell).join('; ')} | \`${cell(image.reference)}\` | ${image.findings.filter(v => v.severity === 'CRITICAL').length} | ${image.findings.filter(v => v.severity === 'HIGH').length} | ${image.findings.filter(v => !v.fixed).length} | ${action} |\n`;
+    out += `| ${image.categories.join(', ')}; ${image.sources.map(cell).join('; ')} | \`${cell(image.reference)}\` | ${image.findings.filter(v => v.severity === 'CRITICAL').length} | ${image.findings.filter(v => v.severity === 'HIGH').length} | ${blocking} | ${advisory} | ${upstream} | ${action} |\n`;
   }
   out += '\n## Package update details\n\nEach row retains the advisory-specific installed/fixed pair. Findings without published fixes remain visible but do not block promotion. They become blocking automatically when a later scan reports a fix. Files and package paths are preserved in `update-plan.json` and the digest-named Trivy JSON reports in the artifact.\n\n';
   let omitted = false;
   for (const image of vulnerable) {
     const grouped = new Map();
     for (const v of image.findings) {
-      const key = JSON.stringify([v.package, v.installed, v.fixed, v.severity]);
+      const key = JSON.stringify([v.package, v.installed, v.fixed, v.severity, v.deferredReason]);
       const row = grouped.get(key) ?? { ...v, ids: new Set() };
       row.ids.add(v.id); grouped.set(key, row);
     }
-    let section = `### ${image.sources.map(cell).join(', ')}\n\n| Package | Installed | Published fixed versions | Severity | Advisories |\n| --- | --- | --- | --- | --- |\n`;
+    let section = `### ${image.sources.map(cell).join(', ')}\n\n| Package | Installed | Published fixed versions | Severity | Gate | Advisories |\n| --- | --- | --- | --- | --- | --- |\n`;
     for (const row of [...grouped.values()].sort((a,b) => a.package.localeCompare(b.package))) {
-      section += `| ${cell(row.package)} | ${cell(row.installed)} | ${cell(row.fixed || 'No published fix')} | ${row.severity} | ${[...row.ids].sort().map(cell).join(', ')} |\n`;
+      section += `| ${cell(row.package)} | ${cell(row.installed)} | ${cell(row.fixed || 'No published fix')} | ${row.severity} | ${row.deferredReason ? 'Upstream exception' : row.fixed ? 'Blocking' : 'Advisory'} | ${[...row.ids].sort().map(cell).join(', ')} |\n`;
     }
     section += '\n';
     if (out.length + section.length + 700 > limit) { omitted = true; continue; }

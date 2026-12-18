@@ -123,3 +123,23 @@ test('upstream exception matches exact unchanged findings and never masks owned 
   assert.equal(usesOpenclaw(`ghcr.io/datrab/kubeclaw-prism-agent@sha256:${'a'.repeat(64)}`),true);
   assert.equal(usesOpenclaw(`ghcr.io/datrab/kubeclaw-prism-worker@sha256:${'a'.repeat(64)}`),false);
 });
+
+test('both local Ops candidates report unfixed HIGH and CRITICAL as advisory and reject fixes or scan errors', t => {
+  const id = 'sha256:' + 'a'.repeat(64);
+  const {dir,file} = fixture(t, {Metadata:{ImageID:id}});
+  for (const role of ['kubeclaw-ops-mcp','kubeclaw-codex-ops']) {
+    const run = code => spawnSync(process.execPath, ['scripts/updates/security-gate.mjs','--local',role,'candidate:local',id,dir,String(code)], {encoding:'utf8'});
+    const data = JSON.parse(fs.readFileSync(file));
+    data.Results = [{Vulnerabilities:[findings[1],{...findings[0],FixedVersion:'  '}]}];
+    fs.writeFileSync(file,JSON.stringify(data));
+    const result = run(1);
+    assert.equal(result.status,0,result.stderr);
+    assert.match(result.stdout,/2 without published fix \(advisory only\)/);
+    const image = readScan({...item,localImageId:id},dir,1);
+    assert.match(securityMarkdown({images:[image],errors:[]}),/\| 0 \| 2 \| 0 \| Non-blocking/);
+    assert.equal(run(2).status,2);
+    data.Results[0].Vulnerabilities[1].FixedVersion='1.1';
+    fs.writeFileSync(file,JSON.stringify(data));
+    assert.equal(run(1).status,1);
+  }
+});
