@@ -1,3 +1,4 @@
+import { assessVendor } from './vendor-image-policy.mjs';
 import { readReleaseScan } from './upstream-security-policy.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +18,10 @@ const persist = () => writeSecurityReport({ ...plan, images: [...plan.images, ..
 persist();
 for (const item of inventory.images) {
   const result = spawnSync('bash', ['scripts/scan-runtime-images.sh', item.reference], { stdio: 'inherit', env: { ...process.env, KUBECLAW_TRIVY_REPORT_DIR: directory } });
-  plan.images.push(readReleaseScan(item, directory, result.status));
+  // Independently confirm the exception for the report. Never override a failed gate.
+  const image = readReleaseScan(item, directory, result.status);
+  const reviewed = await assessVendor(image);
+  plan.images.push(result.status !== 0 && !blocksRelease(reviewed) ? image : reviewed);
   persist();
 }
 const failed = plan.errors.length || plan.images.some(blocksRelease);

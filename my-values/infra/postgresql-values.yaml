@@ -2,7 +2,7 @@ image:
   registry: registry-1.docker.io
   repository: bitnami/postgresql
   tag: latest
-  digest: sha256:48d22550efe0811ebb3148d60d42faa2735a6d8db5caa2949620d71d9abc6e90
+  digest: sha256:ba3a722cc92ac9117df59b3253734667e805fab90b01f4df50368f7964d44567
 architecture: standalone
 auth:
   database: litellm
