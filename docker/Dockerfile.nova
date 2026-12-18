@@ -17,6 +17,12 @@ COPY docker/runtime-binaries/ /src/
 RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build \
     sh /src/build.sh helm shfmt kubeconform kubectl tflint trivy
 
+COPY docker/nova-tools/terraform/ /src/terraform/
+ARG TERRAFORM_VERSION=1.17.3
+ARG TERRAFORM_SOURCE_SHA256=ae0f7acfb79e9134081b58228c0e2b407d51c8e748c3791ba6c42fca1f3dcf4f
+RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build \
+    sh /src/terraform/build.sh
+
 FROM ${OPENCLAW_BASE} AS toolchain
 
 # Root is the declared Nova/Forge/Echo runtime mode.
@@ -192,6 +198,8 @@ COPY --from=runtime-binaries /out/kubeconform /usr/local/bin/kubeconform
 COPY --from=runtime-binaries /out/kubectl /usr/local/bin/kubectl
 COPY --from=runtime-binaries /out/tflint /usr/local/bin/tflint
 COPY --from=runtime-binaries /out/trivy /usr/local/bin/trivy
+COPY --from=runtime-binaries /out/terraform /usr/local/bin/terraform
+COPY --from=runtime-binaries /out/terraform-LICENSE /usr/local/share/doc/terraform/LICENSE
 
 RUN set -eux; \
 arch="${TARGETARCH:-$(dpkg --print-architecture)}"; \
@@ -211,12 +219,13 @@ install -m 0755 "$tmp/$hadolint_file" /usr/local/bin/hadolint; \
 terraform_archive="terraform_${TERRAFORM_VERSION}_linux_${arch}.zip"; \
 curl -fsSL "https://releases.hashicorp.com/terraform/${TERRAFORM_VERSION}/${terraform_archive}" -o "$tmp/$terraform_archive"; \
 printf '%s  %s\n' "$terraform_sha" "$tmp/$terraform_archive" | sha256sum -c -; \
-unzip -q "$tmp/$terraform_archive" -d "$tmp/terraform"; \
-install -m 0755 "$tmp/terraform/terraform" /usr/local/bin/terraform; \
+unzip -p "$tmp/$terraform_archive" LICENSE.txt > "$tmp/LICENSE.txt"; \
+test "$(sha256sum < "$tmp/LICENSE.txt")" = "$(sha256sum < /usr/local/share/doc/terraform/LICENSE)"; \
+CHECKPOINT_DISABLE=1 terraform version -json > "$tmp/version.json"; \
+test "$(node -p 'require(process.argv[1]).terraform_version' "$tmp/version.json")" = "$TERRAFORM_VERSION"; \
 rm -rf "$tmp"; \
 hadolint --version; \
 shfmt --version; \
-terraform version -json; \
 tflint --version; \
 trivy --version; \
 kubeconform -v; \

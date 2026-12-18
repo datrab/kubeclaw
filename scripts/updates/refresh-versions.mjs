@@ -151,6 +151,10 @@ for (const tool of ['GO', 'SHFMT', 'TERRAFORM', 'TFLINT', 'TRIVY', 'KUBECTL', 'H
   }
 }
 }
+if (next.buildArgs.TERRAFORM_VERSION !== before.buildArgs.TERRAFORM_VERSION) {
+  const source = await get(`https://codeload.github.com/hashicorp/terraform/tar.gz/refs/tags/v${next.buildArgs.TERRAFORM_VERSION}`);
+  next.buildArgs.TERRAFORM_SOURCE_SHA256 = sha(Buffer.from(await source.arrayBuffer()));
+}
 if (next.buildArgs.GH_VERSION !== before.buildArgs.GH_VERSION) {
   const source = await get(`https://codeload.github.com/cli/cli/tar.gz/refs/tags/v${next.buildArgs.GH_VERSION}`);
   next.buildArgs.GH_SOURCE_SHA256 = sha(Buffer.from(await source.arrayBuffer()));
