@@ -1,5 +1,6 @@
 import {
   AGENT_OBSERVABILITY_ABSOLUTE_MAX_EVENT_BYTES,
+  RAW_TYPES,
   AGENT_OBSERVABILITY_CONTROL_STREAM,
   AGENT_OBSERVABILITY_PAYLOAD_STREAM,
   AGENT_OBSERVABILITY_PAYLOAD_TOO_LARGE_REASON,
@@ -12,6 +13,7 @@ import type {
 } from './types.ts';
 
 const PAYLOAD_STREAM_EVENTS = Object.freeze([
+  ...RAW_TYPES,
   'openclaw.llm.input',
   'openclaw.llm.output',
   'openclaw.tool.started',
