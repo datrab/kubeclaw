@@ -109,7 +109,7 @@ image_source=()
 if [[ ${1:-} == --local ]]; then
   if [[ $# != 3 ]]; then echo 'Usage: --local ROLE IMAGE' >&2; exit 2; fi
   local_role="$2"
-  case "$local_role" in nova|prism-agent|buster-gateway|buster-runtime|namespace-controller|archviewer|prism-control|prism-studio|prism-worker|prism-ingestion) ;; *) exit 2 ;; esac
+  case "$local_role" in nova|prism-agent|buster-gateway|buster-runtime|namespace-controller|archviewer|prism-control|prism-studio|prism-worker|prism-ingestion|kubeclaw-ops-mcp|kubeclaw-codex-ops) ;; *) exit 2 ;; esac
   local_image_id="$(docker image inspect --format '{{.Id}}' "$3")"
   if [[ ! $local_image_id =~ ^sha256:[a-f0-9]{64}$ ]]; then exit 2; fi
   image_source=(--image-src docker)

@@ -16,7 +16,7 @@ RUN npm ci --include=dev --ignore-scripts --no-audit --no-fund \
 FROM ${NODE_BASE} AS patched-libc
 # The slim build image has no CA bundle; reuse the trusted pinned runtime roots.
 COPY --from=studio-base /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
-ARG DEBIAN_SNAPSHOT=20261209T060000Z
+ARG DEBIAN_SNAPSHOT=20261217T060000Z
 ARG STUDIO_LIBC_VERSION=2.41-12+deb13u6
 WORKDIR /tmp/libc-package
 # Snapshot + exact package version pins the complete input; signatures stay on.
