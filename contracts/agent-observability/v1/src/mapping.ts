@@ -1,6 +1,12 @@
+import { RAW_EVENT_HOOKS } from './constants.ts';
 import type { AgentObservabilityTelemetryMappingV1 } from './types.ts';
 
 export const AGENT_OBSERVABILITY_TELEMETRY_MAPPINGS = Object.freeze([
+  ...RAW_EVENT_HOOKS.map(hook => ({
+    hook, ingress_type: `openclaw.hook.${hook}` as const,
+    current_telemetry_type: null, future_telemetry_type: null,
+    promoted_by_default: false, notes: 'Passive observation only.',
+  })),
   {
     ingress_type: 'openclaw.agent.ended',
     hook: 'agent_end',

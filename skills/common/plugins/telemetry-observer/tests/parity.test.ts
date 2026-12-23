@@ -6,6 +6,8 @@ import { pathToFileURL } from 'node:url';
 const { telemetryEnvelope } = await import(pathToFileURL(path.resolve('src/observer.ts')).href);
 const manifest = JSON.parse(fs.readFileSync('plugin.json', 'utf8'));
 const subscriptions = manifest.observers[0].subscriptions;
+const schema = JSON.parse(fs.readFileSync('../../plugin-runtime/contracts/plugin-system/v2/plugin-system-v2.schema.json', 'utf8'));
+assert.deepEqual([...subscriptions].sort(), [...schema.$defs.lifecycleEvent.properties.type.enum].sort());
 for (const [index, type] of subscriptions.entries()) {
   const delivery = {
     deliveryId: `delivery:${type}`,

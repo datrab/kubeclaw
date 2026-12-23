@@ -78,11 +78,13 @@ function llmInputPayload(event: unknown): AgentObservabilityIngressPayloadV1 {
 }
 
 function llmOutputPayload(event: unknown): AgentObservabilityIngressPayloadV1 {
+  const texts = valueAt(event, 'assistantTexts');
+  const joined = Array.isArray(texts) && texts.every(text => typeof text === 'string') ? texts.join('\n') : undefined;
   return {
     hook: 'llm_output',
-    response: toJsonValue(firstValue(valueAt(event, 'response'), valueAt(event, 'output'), valueAt(event, 'assistantResponse', 'assistant_response'), valueAt(event, 'text'), valueAt(valueAt(event, 'message'), 'content'))),
-    assistant_response: stringValue(valueAt(event, 'assistantResponse', 'assistant_response', 'text')) ?? null,
-    assistant_message: toJsonValue(firstValue(valueAt(event, 'assistantMessage', 'assistant_message'), valueAt(event, 'message'))),
+    response: toJsonValue(firstValue(valueAt(event, 'response'), valueAt(event, 'output'), valueAt(event, 'assistantResponse', 'assistant_response'), valueAt(event, 'text'), valueAt(valueAt(event, 'message'), 'content'), joined)),
+    assistant_response: stringValue(valueAt(event, 'assistantResponse', 'assistant_response', 'text')) ?? joined ?? null,
+    assistant_message: toJsonValue(firstValue(valueAt(event, 'assistantMessage', 'assistant_message'), valueAt(event, 'lastAssistant'), valueAt(event, 'message'))),
     history_messages: historyMessages(valueAt(event, 'historyMessages', 'history_messages', 'history')),
     provider: provider(event) ?? null,
     model: model(event) ?? null,

@@ -30,7 +30,7 @@ test('Prism redeployment preserves repaired login selection and installs the cur
   const resources = await render('agent-prism', 'charts/kubeclaw', 'my-values/prism-agent-values.yaml');
   const initialized = JSON.parse(resources.find(r => r.kind === 'ConfigMap' && r.data?.['openclaw.json']).data['openclaw.json']);
   assert.equal(initialized.auth, undefined, 'new Prism installations must not force historical account identifiers');
-  assert.equal(initialized.agents.defaults.model.primary, 'openai/gpt-6.1-sol');
+  assert.equal(initialized.agents.defaults.model.primary, 'openai/gpt-6.3-astra');
   assert.deepEqual(initialized.agents.defaults.model.fallbacks, ['openai/gpt-6-astra']);
   const deployment = resources.find(r => r.kind === 'Deployment' && r.metadata.name === 'agent-prism');
   const shell = deployment.spec.template.spec.initContainers.flatMap(c => c.args ?? c.command ?? []).find(s => s.includes('const initializedConfigPath'));

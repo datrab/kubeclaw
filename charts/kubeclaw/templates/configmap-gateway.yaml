@@ -103,7 +103,8 @@ data:
           },
           "modelPolicy": {
             "allow": [
-              {{- if has .Values.agent.model.primary (list "openai/gpt-6-astra" "openai/gpt-6.1-sol") }}
+              {{- if has .Values.agent.model.primary (list "openai/gpt-6.3-astra" "openai/gpt-6-astra" "openai/gpt-6.1-sol") }}
+              "openai/gpt-6.3-astra",
               "openai/gpt-6-astra",
               "openai/gpt-6.1-sol",
               {{- end }}
@@ -112,7 +113,8 @@ data:
             ]
           },
           "models": {
-            {{- if has .Values.agent.model.primary (list "openai/gpt-6-astra" "openai/gpt-6.1-sol") }}
+            {{- if has .Values.agent.model.primary (list "openai/gpt-6.3-astra" "openai/gpt-6-astra" "openai/gpt-6.1-sol") }}
+            "openai/gpt-6.3-astra": { "agentRuntime": { "id": "codex" } },
             "openai/gpt-6.1-sol": {
               "agentRuntime": {
                 "id": "codex"

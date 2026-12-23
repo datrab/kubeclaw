@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "openclaw": {
-    "version": "2026.12.15",
-    "digest": "sha256:53a39786e380ae9766459d790b593905bd39744edbb736e38de6da295df2f7d2"
+    "version": "2026.12.17",
+    "digest": "sha256:8501b748d5711823652a2cd10daec7db758043f1f1ba095cbbcb103fc5953790"
   },
   "codex": {
     "version": "0.179.0"
@@ -66,7 +66,7 @@
   },
   "imageOverrides": {
     "buster-runtime": {
-      "DEBIAN_SNAPSHOT": "20261217T060000Z",
+      "DEBIAN_SNAPSHOT": "20261223T060000Z",
       "SEMGREP_VERSION": "1.189.0"
     },
     "ops-pod": {
@@ -80,10 +80,10 @@
       "DEBIAN_SNAPSHOT": "20261217T060000Z"
     },
     "prism-worker": {
-      "DEBIAN_SNAPSHOT": "20261217T060000Z"
+      "DEBIAN_SNAPSHOT": "20261223T060000Z"
     },
     "nova": {
-      "DEBIAN_SNAPSHOT": "20261217T060000Z"
+      "DEBIAN_SNAPSHOT": "20261223T060000Z"
     },
     "buster-gateway": {
       "DEBIAN_SNAPSHOT": "20261217T060000Z"

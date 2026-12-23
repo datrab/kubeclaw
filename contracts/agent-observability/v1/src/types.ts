@@ -1,5 +1,6 @@
 import type {
   AGENT_OBSERVABILITY_DIAGNOSTICS,
+  RAW_HOOKS,
   AGENT_OBSERVABILITY_HOOKS,
   AGENT_OBSERVABILITY_INGRESS_EVENT_TYPES,
 } from './constants.ts';
@@ -63,6 +64,7 @@ export interface AgentObservabilityHistoryMessageV1 {
 export interface AgentObservabilityPayloadBaseV1 {
   hook: AgentObservabilityPayloadHook;
   metadata?: Record<string, AgentObservabilityJsonValue>;
+  source_fields?: Record<string, AgentObservabilityJsonValue>;
   event_bytes?: number;
 }
 
@@ -168,6 +170,7 @@ export interface AgentObservabilitySessionPayloadV1 extends AgentObservabilityPa
 }
 
 export type AgentObservabilityIngressPayloadV1 =
+  | (AgentObservabilityPayloadBaseV1 & { hook: (typeof RAW_HOOKS)[number] })
   | AgentObservabilityLlmInputPayloadV1
   | AgentObservabilityLlmOutputPayloadV1
   | AgentObservabilityAgentEndedPayloadV1

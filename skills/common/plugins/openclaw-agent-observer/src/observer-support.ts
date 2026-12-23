@@ -47,8 +47,14 @@ export function ingressEventDedupeKey(event: AgentObservabilityIngressEventV1): 
   // A run/type is not an event identity. Without a source call identity retain
   // the event; runtime sequence dedupe is handled separately at its own boundary.
   if (event.type !== 'openclaw.llm.output' || !event.identity.model_call_id) return null;
+  // Runtime transport coordinates do not change the assistant answer.
+  const payload = { ...event.payload };
+  if (payload.source_fields) {
+    const { seq, ts, stream, ...content } = payload.source_fields;
+    payload.source_fields = Object.keys(content).length ? content : undefined;
+  }
   return createHash('sha256').update(JSON.stringify(canonical({
-    type: event.type, identity: event.identity, payload: event.payload,
+    type: event.type, identity: event.identity, payload,
   }))).digest('hex');
 }
 

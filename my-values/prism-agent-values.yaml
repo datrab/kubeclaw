@@ -55,7 +55,7 @@ commands:
 agent:
   project: prism
   model:
-    primary: openai/gpt-6.1-sol
+    primary: openai/gpt-6.3-astra
     fallbacks: [openai/gpt-6-astra]
   git:
     enabled: true

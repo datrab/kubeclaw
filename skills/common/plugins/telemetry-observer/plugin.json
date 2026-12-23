@@ -11,6 +11,10 @@
       "subscriptions": [
         "run.created",
         "run.started",
+        "run.resumed",
+        "run.paused",
+        "run.waiting",
+        "stage.scheduled",
         "run.succeeded",
         "run.failed",
         "run.blocked",

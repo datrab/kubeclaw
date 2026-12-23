@@ -1,6 +1,7 @@
 import { ingressComplexityError } from './complexity.ts';
 export { AGENT_OBSERVABILITY_MAX_JSON_DEPTH, AGENT_OBSERVABILITY_MAX_JSON_NODES } from './complexity.ts';
 import {
+  RAW_TYPES,
   AGENT_OBSERVABILITY_HOOKS,
   AGENT_OBSERVABILITY_INGRESS_EVENT_TYPES,
   AGENT_OBSERVABILITY_SCHEMA_VERSION,
@@ -14,7 +15,7 @@ import type {
   AgentObservabilityValidationResult,
 } from './types.ts';
 
-const TYPE_TO_HOOK: Record<AgentObservabilityIngressEventType, string> = Object.freeze({
+const TYPE_TO_HOOK: Record<Exclude<AgentObservabilityIngressEventType, (typeof RAW_TYPES)[number]>, string> = Object.freeze({
   'openclaw.agent.ended': 'agent_end',
   'openclaw.llm.input': 'llm_input',
   'openclaw.llm.output': 'llm_output',
@@ -204,7 +205,7 @@ const validateSubagent: PayloadValidator = (payload, errors) => {
     if (payload[field] !== undefined && payload[field] !== null && typeof payload[field] !== 'boolean') errors.push(`payload.${field} must be null or a boolean`);
   }
 };
-const validators: Record<AgentObservabilityIngressEventType, PayloadValidator> = {
+const validators: Record<keyof typeof TYPE_TO_HOOK, PayloadValidator> = {
   'openclaw.llm.input': validateLlmInput, 'openclaw.llm.output': validateLlmOutput, 'openclaw.tool.started': validateToolStarted,
   'openclaw.tool.finished': validateToolFinished, 'openclaw.agent.ended': validateAgentEnded, 'openclaw.model.started': validateModelStarted,
   'openclaw.model.ended': validateModelEnded, 'openclaw.model.usage': validateModelUsage,
@@ -214,10 +215,14 @@ const validators: Record<AgentObservabilityIngressEventType, PayloadValidator> =
 
 function validatePayload(type: AgentObservabilityIngressEventType, payload: unknown, errors: string[]): void {
   if (!isPlainObject(payload)) { errors.push('payload must be an object'); return; }
-  const expectedHook = TYPE_TO_HOOK[type];
+  const expectedHook = expectedObservationHook(type);
+  if (payload.source_fields !== undefined && (!isPlainObject(payload.source_fields) || !isJsonSafe(payload.source_fields))) {
+    errors.push('payload.source_fields must be a JSON-safe object');
+  }
   if (payload.hook !== expectedHook) errors.push(`payload.hook must be '${expectedHook}' for ${type}`);
   if (payload.metadata !== undefined && !isJsonSafe(payload.metadata)) errors.push('payload.metadata must be JSON-safe');
   optionalNumberField(payload, 'event_bytes', errors);
+  if (isRawType(type)) return;
   const validator = validators[type];
   if (validator) validator(payload, errors); else errors.push(`unsupported payload type ${type}`);
 }
@@ -258,7 +263,15 @@ export function isAgentObservabilityIngressEvent(value: unknown): value is Agent
 }
 
 export function expectedHookForIngressType(type: AgentObservabilityIngressEventType): string {
-  return TYPE_TO_HOOK[type];
+  return expectedObservationHook(type);
+}
+
+function isRawType(type: AgentObservabilityIngressEventType): type is (typeof RAW_TYPES)[number] {
+  return RAW_TYPES.some(raw => type === raw);
+}
+
+function expectedObservationHook(type: AgentObservabilityIngressEventType) {
+  return isRawType(type) ? type.slice('openclaw.hook.'.length) : TYPE_TO_HOOK[type];
 }
 
 export function knownAgentObservabilityHooks(): readonly string[] {

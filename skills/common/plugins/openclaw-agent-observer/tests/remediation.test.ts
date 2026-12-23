@@ -80,3 +80,38 @@ test('actual hook records cycle marker and reports excessive depth without a Ran
     assert.match(warnings.join('\n'), /OBSERVER_NORMALIZATION_COMPLEXITY_LIMIT/);
   } finally { await instance.stop(); }
 });
+
+test('OpenClaw model correlation, structured responses and unknown fields survive normalization', () => {
+  const event = normalizeHookEvent('model_call_ended', {
+    callId: 'c', requestId: 'r', timeToFirstByteMs: 28, failureKind: 'timeout',
+    future: { values: [0, false, null] }, hook: 'spoof', pluginConfig: { disabled: true },
+  });
+  assert.equal(event.identity.model_call_id, 'c');
+  assert.equal(event.payload.hook, 'model_call_ended');
+  assert.deepEqual(event.payload.source_fields?.future, { values: [0, false, null] });
+  assert.equal(event.payload.source_fields?.timeToFirstByteMs, 28);
+  assert.equal(event.payload.source_fields?.failureKind, 'timeout');
+  assert.equal(event.payload.source_fields?.pluginConfig, undefined);
+  const unlinked = normalizeHookEvent('after_tool_call', { callId: 'tool', result: 'ok' });
+  assert.equal(unlinked.identity.model_call_id, undefined);
+  assert.equal(unlinked.type, 'openclaw.hook.after_tool_call');
+  assert.equal(unlinked.payload.hook, 'after_tool_call');
+  assert.equal(unlinked.payload.result, 'ok');
+  const output = normalizeHookEvent('llm_output', { assistantTexts: ['one', 'two'], lastAssistant: { id: 'msg' } });
+  assert.equal(output.payload.hook, 'llm_output');
+  assert.equal(output.payload.assistant_response, 'one\ntwo');
+  assert.deepEqual(output.payload.assistant_message, { id: 'msg' });
+});
+
+test('additional passive hooks have distinct event types and retain upstream data', () => {
+  for (const hook of [
+    'run_stopped', 'subagent_progress', 'before_compaction', 'after_compaction', 'before_reset',
+    'before_model_resolve', 'before_model_request', 'tool_result_persist', 'skill_changed',
+    'before_dispatch', 'gateway_start', 'gateway_stop',
+  ] as const) {
+    const event = normalizeHookEvent(hook, { extra: 'data' });
+    assert.equal(event.type, 'openclaw.hook.' + hook);
+    assert.equal(event.payload.hook, hook);
+    assert.equal(event.payload.source_fields?.extra, 'data');
+  }
+});

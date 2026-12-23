@@ -1,4 +1,5 @@
 import {
+  RAW_HOOKS,
   AGENT_OBSERVABILITY_SCHEMA_VERSION,
   AGENT_OBSERVABILITY_SOURCE,
   assertAgentObservabilityIngressEvent,
@@ -24,9 +25,10 @@ import {
   valueAt,
   type UnknownRecord,
 } from './hook-values.ts';
+import { isDeepStrictEqual } from 'node:util';
 import { modelUsagePayload, normalizePayload } from './hook-payloads.ts';
 
-const HOOK_TO_TYPE: Record<AgentObservabilityHook, AgentObservabilityIngressEventType> = Object.freeze({
+const HOOK_TO_TYPE: Record<Exclude<AgentObservabilityHook, (typeof RAW_HOOKS)[number]>, AgentObservabilityIngressEventType> = Object.freeze({
   agent_end: 'openclaw.agent.ended',
   llm_input: 'openclaw.llm.input',
   llm_output: 'openclaw.llm.output',
@@ -130,24 +132,40 @@ function normalizeIngressEvent(
   now = new Date(),
   context?: unknown,
 ): AgentObservabilityIngressEventV1 {
+  const identity = normalizeIdentity(event, context);
+  if (type === 'openclaw.model.started' || type === 'openclaw.model.ended' || type === 'openclaw.hook.before_model_request') {
+    putIdentity(identity, 'model_call_id', firstValue(valueAt(event, 'modelCallId', 'model_call_id', 'callId'), identity.model_call_id));
+  }
+  // Preserve new upstream fields without shadowing normalized attributes or copying identical large values.
+  const fields = Object.entries(asRecord(event)).filter(([key, value]) =>
+    key !== 'pluginConfig' && value !== undefined && !isDeepStrictEqual(value, valueAt(payload, key)));
+  if (fields.length) payload.source_fields = Object.fromEntries(fields) as Record<string, AgentObservabilityJsonValue>;
+  if (!identity.tool_call_id || !identity.model_call_id) {
+    if (type === 'openclaw.tool.started') type = 'openclaw.hook.before_tool_call';
+    if (type === 'openclaw.tool.finished') type = 'openclaw.hook.after_tool_call';
+  }
   const ingressEvent = {
     v: AGENT_OBSERVABILITY_SCHEMA_VERSION,
     type,
     source: AGENT_OBSERVABILITY_SOURCE,
     ts: now.toISOString(),
-    identity: normalizeIdentity(event, context),
+    identity,
     payload: dropUndefined(payload as unknown as AgentObservabilityJsonValue),
   } as unknown as AgentObservabilityIngressEventV1;
   assertAgentObservabilityIngressEvent(ingressEvent);
   return ingressEvent;
 }
 
+function isRawHook(hook: AgentObservabilityHook): hook is (typeof RAW_HOOKS)[number] {
+  return RAW_HOOKS.some(name => name === hook);
+}
+
 export function normalizeHookEvent(hook: AgentObservabilityHook, event: unknown, now = new Date(), hookContext?: unknown): AgentObservabilityIngressEventV1 {
   event = toJsonValue(event);
   hookContext = toJsonValue(hookContext);
-  const type = HOOK_TO_TYPE[hook];
+  const type = isRawHook(hook) ? `openclaw.hook.${hook}` as const : HOOK_TO_TYPE[hook];
   if (!type) throw new Error(`unsupported OpenClaw agent observability hook: ${hook}`);
-  return normalizeIngressEvent(type, event, normalizePayload(hook, event), now, hookContext);
+  return normalizeIngressEvent(type, event, isRawHook(hook) ? { hook } : normalizePayload(hook, event), now, hookContext);
 }
 
 export function normalizeModelUsageDiagnosticEvent(event: unknown, now = new Date()): AgentObservabilityIngressEventV1 {
