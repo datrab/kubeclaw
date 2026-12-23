@@ -1,7 +1,7 @@
 # Version defaults are generated from versions.json; run npm run versions:sync.
 ARG NODE_BASE=node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f
 FROM ${NODE_BASE} AS native-launcher
-ARG DEBIAN_SNAPSHOT=20261217T060000Z
+ARG DEBIAN_SNAPSHOT=20261223T060000Z
 USER root
 RUN printf '%s\n' \
       'Types: deb' \

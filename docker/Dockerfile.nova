@@ -33,7 +33,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Anchor Debian packages to the snapshot matching the pinned OpenClaw base.
 
-ARG DEBIAN_SNAPSHOT=20261217T060000Z
+ARG DEBIAN_SNAPSHOT=20261223T060000Z
 
 RUN test -s /etc/ssl/certs/ca-certificates.crt \
 && printf '%s\n' \
