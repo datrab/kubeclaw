@@ -5,15 +5,15 @@
     "digest": "sha256:8501b748d5711823652a2cd10daec7db758043f1f1ba095cbbcb103fc5953790"
   },
   "codex": {
-    "version": "0.177.3"
+    "version": "0.179.0"
   },
   "buildArgs": {
-    "ARCHVIEWER_BASE": "nginx:1.30-alpine3.24@sha256:f0727776f9401cbf050049551a438f4a5343b007220b14c9432af54a0bb9a849",
+    "ARCHVIEWER_BASE": "nginx:1.30-alpine3.24@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce",
     "BUILDKIT_BASE": "moby/buildkit:v0.35.2-rootless@sha256:0d706fe3ed5604c894881c3c2b15a15f786f90520c3e40d3954b93c03db52585",
     "BUSTER_NODE_BASE": "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
     "CONTROLLER_GO_BASE": "golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868",
     "CONTROLLER_RUNTIME_BASE": "gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab",
-    "DEBIAN_SNAPSHOT": "20261209T060000Z",
+    "DEBIAN_SNAPSHOT": "20261217T060000Z",
     "GOCYCLO_VERSION": "v0.6.0",
     "GOVULNCHECK_VERSION": "v1.10.0",
     "GO_SHA256_AMD64": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
@@ -39,6 +39,7 @@
     "STATICCHECK_VERSION": "2026.2.2",
     "TERRAFORM_SHA256_AMD64": "c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510",
     "TERRAFORM_SHA256_ARM64": "f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db",
+    "TERRAFORM_SOURCE_SHA256": "ae0f7acfb79e9134081b58228c0e2b407d51c8e748c3791ba6c42fca1f3dcf4f",
     "TERRAFORM_VERSION": "1.17.3",
     "TFLINT_SHA256_AMD64": "22be11cadc25cd02401e94c0ccc91aa63467debb8485c2a755d98f4c0a9d1e2e",
     "TFLINT_SHA256_ARM64": "1105a0a5ddee7cdac7957a3475571a946b839192ea1bc0c722c6c4686001067e",
@@ -52,9 +53,9 @@
     "HELM_SHA256_ARM64": "1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d",
     "KUBECONFORM_SHA256_AMD64": "9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883",
     "KUBECONFORM_SHA256_ARM64": "1f53fc8e81258197a35e8603054162a5af1de8c5af13746c71ab680d9534ed87",
-    "GH_VERSION": "2.107.0",
+    "GH_VERSION": "2.108.0",
     "OPS_TOOLS_GO_BASE": "golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868",
-    "GH_SOURCE_SHA256": "ad3c9d7e9c307940753d0c7121563e33e5c1f7d5912f3a6cdba97c2cbce9b2b6",
+    "GH_SOURCE_SHA256": "930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99",
     "OPS_HELM_SOURCE_SHA256": "2a8b5d8ae8a947e149a7fdc8fdd16e02666710c4f17e59d830e50d492f0833f8",
     "OPS_HELM_GIT_COMMIT": "408a02119ceab973b89c93f17bd2b00400dc9ae5",
     "STUDIO_RUNTIME_BASE": "gcr.io/distroless/nodejs26-debian13:nonroot@sha256:98f3e55809fbef854a14bbcfc7a83e70906ff818643b60ff1c997a1c9ff49ac9",
@@ -65,7 +66,7 @@
   },
   "imageOverrides": {
     "buster-runtime": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z",
+      "DEBIAN_SNAPSHOT": "20261217T060000Z",
       "SEMGREP_VERSION": "1.189.0"
     },
     "ops-pod": {
@@ -73,43 +74,43 @@
       "HELM_VERSION": "v3.22.2"
     },
     "prism-control": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z"
+      "DEBIAN_SNAPSHOT": "20261217T060000Z"
     },
     "prism-ingestion": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z"
+      "DEBIAN_SNAPSHOT": "20261217T060000Z"
     },
     "prism-worker": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z"
+      "DEBIAN_SNAPSHOT": "20261217T060000Z"
     },
     "nova": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z"
+      "DEBIAN_SNAPSHOT": "20261217T060000Z"
     },
     "buster-gateway": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z"
+      "DEBIAN_SNAPSHOT": "20261217T060000Z"
     },
     "prism-agent": {
-      "DEBIAN_SNAPSHOT": "20261209T060000Z"
+      "DEBIAN_SNAPSHOT": "20261217T060000Z"
     }
   },
   "infrastructure": {
     "envoy": "envoyproxy/envoy:v1.40.2@sha256:8de97e654644827d62afdbf7e1d3dc9fee01a8690d410dd1c63a30dc6b6cecbb",
-    "tailscaleOperator": "docker.io/tailscale/k8s-operator:v1.106.5@sha256:bddda358922c3788b1da3d772249320fdb87e75b6955a1311ef2973e32565fce",
-    "tailscaleProxy": "docker.io/tailscale/tailscale:v1.106.5@sha256:9119cc18a8d35d208f30dab95072c4311516c05f2419bc58b6f380008d10b387",
+    "tailscaleOperator": "docker.io/tailscale/k8s-operator:v1.106.6@sha256:b19cdc26d7e66fad97a70f1c79e332702bb116a835e473705a86a3f58b995580",
+    "tailscaleProxy": "docker.io/tailscale/tailscale:v1.106.6@sha256:b6f00ab1c0a8423591e587847c58ac21f64c043fc644a161a7f85791dbd94f45",
     "registryMirror": "docker.io/library/registry:2.8.3@sha256:a3d8aaa63ed8681a604f1dea0aa03f100d5895b6a58ace528858a7b332415373",
     "redis": "registry-1.docker.io/bitnami/redis:latest@sha256:94663aefa4f26531c1f63dfe3d0ea175c45a6b70cd3d30323324a86d928532b0",
-    "postgresql": "registry-1.docker.io/bitnami/postgresql:latest@sha256:48d22550efe0811ebb3148d60d42faa2735a6d8db5caa2949620d71d9abc6e90"
+    "postgresql": "registry-1.docker.io/bitnami/postgresql:latest@sha256:ba3a722cc92ac9117df59b3253734667e805fab90b01f4df50368f7964d44567"
   },
   "automation": {
-    "renovate": "renovate/renovate:45.30.3@sha256:5dacf9cbea381b9861468c9f23198b7067ceef6d15e74c1667f7120b7ec5751f",
-    "testRegistry": "registry:3@sha256:66d78699d82f4e3d727920a71d4eea2fca96629a9179a92e3e5374c93283fdf5",
+    "renovate": "renovate/renovate:45.42.0@sha256:23c6dcaff71270894d45ed58e37ee5445b23a9d235ec1e7f470319144b074a39",
+    "testRegistry": "registry:3@sha256:5899cc96578f6bebce9d7cf8a910ced5f15b42ca5914544d2552ba8e89cfb92a",
     "prismTestPostgres": "pgvector/pgvector:pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061"
   },
   "infrastructureCharts": {
     "tailscale": {
       "name": "tailscale-operator",
-      "version": "1.106.5",
-      "url": "https://pkgs.tailscale.com/helmcharts/tailscale-operator-1.106.5-1797032090-73c70e42b97b4842a47345a19955e5fedc21930404fd88b122bb07b5970048ad.tgz",
-      "sha256": "73c70e42b97b4842a47345a19955e5fedc21930404fd88b122bb07b5970048ad"
+      "version": "1.106.6",
+      "url": "https://pkgs.tailscale.com/helmcharts/tailscale-operator-1.106.6-1797309678-7dae354b0c036482552d637c27744c4712f2fccecff457b1a2b287cfd7c3e55f.tgz",
+      "sha256": "7dae354b0c036482552d637c27744c4712f2fccecff457b1a2b287cfd7c3e55f"
     },
     "redis": {
       "name": "redis",
@@ -160,7 +161,7 @@
     }
   },
   "litellmProduction": {
-    "image": "ghcr.io/berriai/litellm:v1.113.0@sha256:fa0193a7d76e0c23df25d7dc1012724a18e833267242572001a7b470f4e1c982"
+    "image": "ghcr.io/berriai/litellm:v1.114.1@sha256:978a6546f3789c5632eed2416c3fd9e908632d7ce330ab9ba3d48fe1022029d6"
   },
   "runtimePackages": {
     "alpine": {
@@ -170,9 +171,9 @@
         "libcurl": "8.23.0-r0",
         "libexpat": "2.11.0-r0",
         "libxslt": "1.1.43-r4",
-        "busybox": "1.37.0-r32",
-        "busybox-binsh": "1.37.0-r32",
-        "ssl_client": "1.37.0-r32"
+        "busybox": "1.37.0-r35",
+        "busybox-binsh": "1.37.0-r35",
+        "ssl_client": "1.37.0-r35"
       }
     },
     "pythonOverrides": {
@@ -191,6 +192,19 @@
         ],
         "goModule": "github.com/containerd/containerd/v2",
         "version": "v2.4.3"
+      },
+      {
+        "lockDirectories": [
+          "buildkit",
+          "helm",
+          "kubectl",
+          "rootlesskit",
+          "runc",
+          "tflint",
+          "trivy"
+        ],
+        "goModule": "golang.org/x/net",
+        "version": "v0.64.0"
       }
     ],
     "npm": [

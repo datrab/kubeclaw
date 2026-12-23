@@ -1,7 +1,7 @@
 import { ingressComplexityError } from './complexity.ts';
 export { AGENT_OBSERVABILITY_MAX_JSON_DEPTH, AGENT_OBSERVABILITY_MAX_JSON_NODES } from './complexity.ts';
 import {
-  RAW_EVENT_HOOKS, RAW_TYPES,
+  RAW_TYPES,
   AGENT_OBSERVABILITY_HOOKS,
   AGENT_OBSERVABILITY_INGRESS_EVENT_TYPES,
   AGENT_OBSERVABILITY_SCHEMA_VERSION,
@@ -271,7 +271,7 @@ function isRawType(type: AgentObservabilityIngressEventType): type is (typeof RA
 }
 
 function expectedObservationHook(type: AgentObservabilityIngressEventType) {
-  return isRawType(type) ? RAW_EVENT_HOOKS[RAW_TYPES.indexOf(type)] : TYPE_TO_HOOK[type];
+  return isRawType(type) ? type.slice('openclaw.hook.'.length) : TYPE_TO_HOOK[type];
 }
 
 export function knownAgentObservabilityHooks(): readonly string[] {

@@ -701,9 +701,12 @@ for (const [label, source] of [
   assert.doesNotMatch(source, /gpt-5\.4|gpt-5\.5-pro|litellm\/gemini-(?:flash|pro)/i,
     `${label} must not retain retired reasoning model routes`);
 }
-assert.match(values, /primary:\s*"openai\/gpt-5\.6-sol"[\s\S]*fallbacks:[\s\S]*"openai\/gpt-5\.5"/,
-  'chart defaults must use GPT-5.6 Sol with GPT-5.5 fallback');
-assert.match(prismAgentValues, /primary:\s*openai\/gpt-6\.1-sol[\s\S]*fallbacks:\s*\[openai\/gpt-6-astra\]/,
+assert.match(values, /primary:\s*"openai\/gpt-6\.3-astra"[\s\S]*fallbacks:[\s\S]*"openai\/gpt-5\.5"/,
+  'chart defaults must use GPT-6.3 Astra with GPT-5.5 fallback');
+for (const source of [novaValues, busterValues]) {
+  assert.match(source, /primary:\s*"openai\/gpt-6\.3-astra"/, 'Nova and Buster must default to GPT-6.3 Astra');
+}
+assert.match(prismAgentValues, /primary:\s*openai\/gpt-6\.3-astra[\s\S]*fallbacks:\s*\[openai\/gpt-6-astra\]/,
   'Prism must retain its repaired managed OpenAI route across redeployment');
 assert.doesNotMatch(
   gatewayConfig,
@@ -964,8 +967,8 @@ if (helm.error?.code !== 'ENOENT') {
       assert.deepEqual(Object.keys(agents.entries).sort(), ['buster-diagnosis', 'main']);
       assert.equal(agents.ownership, 'explicit', 'Buster diagnosis requires explicit multi-agent ownership');
     }
-    const models = ['openai/gpt-6-astra', 'openai/gpt-6.1-sol'].includes(defaults.model.primary)
-      ? ['openai/gpt-6-astra', 'openai/gpt-6.1-sol', 'openai/gpt-5.6-sol', 'openai/gpt-5.5']
+    const models = ['openai/gpt-6.3-astra', 'openai/gpt-6-astra', 'openai/gpt-6.1-sol'].includes(defaults.model.primary)
+      ? ['openai/gpt-6.3-astra', 'openai/gpt-6-astra', 'openai/gpt-6.1-sol', 'openai/gpt-5.6-sol', 'openai/gpt-5.5']
       : ['openai/gpt-5.6-sol', 'openai/gpt-5.5'];
     assert.deepEqual(defaults.modelPolicy.allow, models,
       'fresh configs must retain approved models and allow Astra and 6.1 Sol for their managed primaries');

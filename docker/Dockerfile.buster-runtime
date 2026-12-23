@@ -12,7 +12,7 @@ ARG ROOTLESSKIT_VERSION=3.4.0
 ARG RUNC_VERSION=1.6.0
 WORKDIR /src
 COPY docker/runtime-binaries/ /src/
-ARG DEBIAN_SNAPSHOT=20261209T060000Z
+ARG DEBIAN_SNAPSHOT=20261217T060000Z
 RUN sh /src/install-seccomp.sh "$DEBIAN_SNAPSHOT"
 RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build \
     sh /src/build.sh kubectl trivy buildctl buildkitd buildkit-runc rootlesskit
@@ -29,7 +29,7 @@ RUN sh /opt/kubeclaw-npm/install.sh \
     && cp -a /opt/kubeclaw-npm/node_modules/npm /usr/local/lib/node_modules/npm \
     && npm --version
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
-ARG DEBIAN_SNAPSHOT=20261209T060000Z
+ARG DEBIAN_SNAPSHOT=20261217T060000Z
 ARG TARGETARCH
 ARG KUBECTL_VERSION=1.35.12
 ARG KUBECTL_SHA256_AMD64=8f92535a14b567adbda5b48f8192105ad42f53027d9b5f9edb869451809917e6

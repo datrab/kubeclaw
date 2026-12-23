@@ -260,7 +260,6 @@ spec:
       allowEmpty: false
     syncOptions:
       - FailOnSharedResource=true
-
 ---
 apiVersion: argoproj.io/v1alpha1
 kind: Application
