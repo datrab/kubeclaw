@@ -1,4 +1,4 @@
-# Generated from release 55526a161c7233a5bbe0a89732514021051d11b3 and byte-matched source configuration; do not edit.
+# Generated from release c3c41799f31d82befd488c9f1779ee89a7b03515 and byte-matched source configuration; do not edit.
 agentRole: buster
 gateway:
   startupDoctor:
@@ -30,7 +30,7 @@ initSetup:
       memory: 8Gi
 image:
   repository: ghcr.io/datrab/kubeclaw-buster-gateway
-  digest: sha256:5de7e9222cadfd28f359c5f36e77b5bdabdbef10a352d4afccae46901061813d
+  digest: sha256:b5b6a89ef55c0b1aa8502a73fd87837919fda96ab4c28675803ddd80f0fc7aa2
   tag: ''
   pullPolicy: IfNotPresent
 imagePullSecrets:
@@ -38,13 +38,13 @@ imagePullSecrets:
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-48977378257-1/buster-55526a161c7233a5bbe0a89732514021051d11b3.tgz
-  expectedCommit: 55526a161c7233a5bbe0a89732514021051d11b3
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51370702137-1/buster-c3c41799f31d82befd488c9f1779ee89a7b03515.tgz
+  expectedCommit: c3c41799f31d82befd488c9f1779ee89a7b03515
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: 85e6c99753db3d5bd1e018c1c1511a4e580fbe49af3fc435539f1c5b6db3e3b9
+  sha256: aa7c721727e3b655a6a2f2cd538fef662fb53352f45492258d07b44b494bdc83
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-buster
@@ -71,7 +71,7 @@ discordWebhook:
 agent:
   project: clawdeck
   model:
-    primary: openai/gpt-6.1-sol
+    primary: openai/gpt-6.3-astra
     fallbacks:
       - openai/gpt-5.6-sol
   git:
@@ -92,7 +92,7 @@ service:
       targetPort: buster-plan
 extraContainers:
   - name: buster-v2-runtime
-    image: ghcr.io/datrab/kubeclaw-buster-runtime@sha256:6e99d632e6999081a56fed97bbb5d35e2dd8a5fcde456ef354c315bf0f710cd8
+    image: ghcr.io/datrab/kubeclaw-buster-runtime@sha256:b4b5d52f159f9525b97e6d7eaac2acac9e21154f620fab49516ed1d49c277cc1
     imagePullPolicy: Always
     env:
       - name: BUSTER_V2_RETENTION_MODE
@@ -106,7 +106,7 @@ extraContainers:
             key: gatewayToken-buster
       - name: BUSTER_FIXTURE_FAILURE_DIAGNOSIS
         value: >-
-          {"targetId":"buster-diagnosis","tokenEnvironmentVariable":"BUSTER_DIAGNOSIS_GATEWAY_TOKEN","timeoutMs":120000,"readOnlyPolicyReference":"buster-ops-bearer:test-prefix-read-only-tools","target":{"endpoint":"http://127.0.0.1:18789/tools/invoke","tokenSecret":"buster-diagnosis.gateway","runtime":"subagent","agentId":"buster-diagnosis","agentRole":"buster-diagnosis","model":"openai/gpt-6.1-sol","thinking":"high","cwd":"/home/node/.openclaw/workspace","repositoryRoot":"/home/node/.openclaw/workspace","resultPathPrefix":".swarm/diagnosis-results","collectorMode":false,"terminalOnly":true}}
+          {"targetId":"buster-diagnosis","tokenEnvironmentVariable":"BUSTER_DIAGNOSIS_GATEWAY_TOKEN","timeoutMs":120000,"readOnlyPolicyReference":"buster-ops-bearer:test-prefix-read-only-tools","target":{"endpoint":"http://127.0.0.1:18789/tools/invoke","tokenSecret":"buster-diagnosis.gateway","runtime":"subagent","agentId":"buster-diagnosis","agentRole":"buster-diagnosis","model":"openai/gpt-6.3-astra","thinking":"high","cwd":"/home/node/.openclaw/workspace","repositoryRoot":"/home/node/.openclaw/workspace","resultPathPrefix":".swarm/diagnosis-results","collectorMode":false,"terminalOnly":true}}
       - name: BUSTER_V2_TOKEN
         valueFrom:
           secretKeyRef:
@@ -252,7 +252,7 @@ busterNamespaceBroker:
       - prism-test-ghcr
     image:
       repository: ghcr.io/datrab/kubeclaw-namespace-controller
-      digest: sha256:3dded9923dac715adc0c49797d8b29064584fe55558eb3062d9b6d4e5882993e
+      digest: sha256:410274d692680101b567954cf562160dacfe5356a2ad52aaf1e5a0cd68aff534
       tag: ''
       pullPolicy: IfNotPresent
 resources:

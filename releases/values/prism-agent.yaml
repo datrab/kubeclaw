@@ -1,4 +1,4 @@
-# Generated from release 55526a161c7233a5bbe0a89732514021051d11b3 and byte-matched source configuration; do not edit.
+# Generated from release c3c41799f31d82befd488c9f1779ee89a7b03515 and byte-matched source configuration; do not edit.
 agentRole: prism
 gateway:
   startupDoctor:
@@ -13,7 +13,7 @@ gateway:
         memory: 4Gi
 image:
   repository: ghcr.io/datrab/kubeclaw-prism-agent
-  digest: sha256:ba1ab28fa734ba1ac5ed72a02885f3a84f6bb7ba63df423dffed1306753bbd0e
+  digest: sha256:b1c9a526a35c1370143812740f19790e4c516ab2e718d2463d37d85de5f02f30
   tag: ''
   pullPolicy: IfNotPresent
 imagePullSecrets:
@@ -22,13 +22,13 @@ runAsRoot: false
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-48977378257-1/prism-55526a161c7233a5bbe0a89732514021051d11b3.tgz
-  expectedCommit: 55526a161c7233a5bbe0a89732514021051d11b3
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51370702137-1/prism-c3c41799f31d82befd488c9f1779ee89a7b03515.tgz
+  expectedCommit: c3c41799f31d82befd488c9f1779ee89a7b03515
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: c18e13f4108f32ecf29dc492e2c1b4164f2ad28eaf642ec42200e25821c44d8f
+  sha256: 63380c2135b204a02a7ffc86760810f7d678346482c9b059b9e91fe5a239fff3
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-prism
@@ -50,7 +50,7 @@ commands:
 agent:
   project: prism
   model:
-    primary: openai/gpt-6.1-sol
+    primary: openai/gpt-6.3-astra
     fallbacks:
       - openai/gpt-6-astra
   git:
@@ -75,7 +75,7 @@ extraEnv:
     value: https://prism-studio.tail576648.ts.net
 extraContainers:
   - name: prism-agent-bridge
-    image: ghcr.io/datrab/kubeclaw-prism-agent@sha256:ba1ab28fa734ba1ac5ed72a02885f3a84f6bb7ba63df423dffed1306753bbd0e
+    image: ghcr.io/datrab/kubeclaw-prism-agent@sha256:b1c9a526a35c1370143812740f19790e4c516ab2e718d2463d37d85de5f02f30
     imagePullPolicy: Always
     command:
       - node
