@@ -1,0 +1,42 @@
+# Install before any protected namespace exists. Keep interactive access
+# independently blocked even if another RBAC grant is introduced later.
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: platform-secrets-no-ops-bindings
+  annotations:
+    argocd.argoproj.io/sync-wave: "-3"
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [rbac.authorization.k8s.io]
+        apiVersions: [v1]
+        operations: [CREATE, UPDATE]
+        resources: [rolebindings]
+  matchConditions:
+    - name: protected-namespaces
+      expression: "request.namespace in ['platform-secrets','platform-eso','platform-tunnel']"
+  validations:
+    - expression: >-
+        request.userInfo.username != 'system:serviceaccount:kubeclaw-ops:codex-ops-mcp-namespace-access'
+      message: Dynamic Ops namespace grants are disabled here.
+    - expression: >-
+        !(object.roleRef.name in ['kubeclaw-ops-codex-ops-test-exec', 'kubeclaw-ops-codex-ops-exec'])
+      message: Ops exec roles cannot be bound here.
+    - expression: >-
+        !has(object.subjects) || !object.subjects.exists(s,
+          (s.kind == 'ServiceAccount' && has(s.namespace) && s.namespace == 'kubeclaw-ops' && s.name == 'codex-ops-mcp') ||
+          (s.kind == 'User' && s.name == 'system:serviceaccount:kubeclaw-ops:codex-ops-mcp') ||
+          (s.kind == 'Group' && s.name in ['system:serviceaccounts:kubeclaw-ops', 'system:serviceaccounts', 'system:authenticated']))
+      message: Do not grant the Ops MCP access to protected namespaces.
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: platform-secrets-no-ops-bindings
+  annotations:
+    argocd.argoproj.io/sync-wave: "-2"
+spec:
+  policyName: platform-secrets-no-ops-bindings
+  validationActions: [Deny, Audit]

@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: ps-eso
+  namespace: argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: '-1'
+spec:
+  sourceRepos:
+  - https://github.com/datrab/platform-infra.git
+  - https://charts.external-secrets.io
+  destinations:
+  - server: https://kubernetes.default.svc
+    namespace: platform-eso
+  clusterResourceWhitelist: []
+  clusterResourceBlacklist:
+  - group: '*'
+    kind: '*'
+  namespaceResourceWhitelist:
+  - group: ''
+    kind: ServiceAccount
+  - group: apps
+    kind: Deployment

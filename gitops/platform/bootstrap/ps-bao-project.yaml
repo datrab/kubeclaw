@@ -1,0 +1,31 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: ps-bao
+  namespace: argocd
+  annotations:
+    argocd.argoproj.io/sync-wave: '-1'
+spec:
+  sourceRepos:
+  - https://github.com/datrab/platform-infra.git
+  - https://openbao.github.io/openbao-helm
+  destinations:
+  - server: https://kubernetes.default.svc
+    namespace: platform-secrets
+  clusterResourceWhitelist: []
+  clusterResourceBlacklist:
+  - group: '*'
+    kind: '*'
+  namespaceResourceWhitelist:
+  - group: ''
+    kind: Service
+  - group: ''
+    kind: ServiceAccount
+  - group: ''
+    kind: ConfigMap
+  - group: apps
+    kind: StatefulSet
+  - group: policy
+    kind: PodDisruptionBudget
+  - group: networking.k8s.io
+    kind: NetworkPolicy
