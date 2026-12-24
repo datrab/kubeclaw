@@ -1,3 +1,4 @@
+import { HOST_TOOLS } from '../src/access-policy.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
@@ -16,11 +17,11 @@ test('concurrent MCP clients get distinct tool lists and cannot cross namespace 
   const clients = Object.entries(tokens).map(([id, token]) => {
     writeFileSync(join(dir, id), token);
     return { id, tokenFile: join(dir, id), namespaces: id === 'buster' ? [] : [id === 'codex' ? 'kubeclaw' : 'argocd'], namespacePrefixes: ['test'],
-      readOnly: id === 'codex', readAllNamespaces: id === 'codex', tools: id === 'codex' ? ['platform_cluster_state', 'get_pod', 'get_resource_inventory', 'get_monitoring_metrics', 'get_monitoring_alerts'] : ['get_pod'], exec: [] };
+      readOnly: id === 'codex', readAllNamespaces: id === 'codex', tools: id === 'codex' ? [...HOST_TOOLS, 'platform_cluster_state', 'get_pod', 'get_resource_inventory', 'get_monitoring_metrics', 'get_monitoring_alerts'] : ['get_pod'], exec: [] };
   });
   const policy = join(dir, 'policy'); writeFileSync(policy, JSON.stringify({ clients }));
   const child = spawn(process.execPath, [fileURLToPath(new URL('../src/server.mjs', import.meta.url))], {
-    env: { ...process.env, OPS_MCP_POLICY_FILE: policy, OPS_LOCAL_ONLY: '1', HOST: '127.0.0.1', PORT: '0',
+    env: { ...process.env, OPS_MCP_POLICY_FILE: policy, OPS_HOST_STATUS_IP: '127.0.0.1', OPS_LOCAL_ONLY: '1', HOST: '127.0.0.1', PORT: '0',
       OPS_MCP_BEARER_TOKEN: '', OPS_MCP_BEARER_TOKEN_FILE: '', OPS_ALLOWED_NAMESPACES: 'kubeclaw,argocd', OPS_ALLOWED_NAMESPACE_PREFIXES: 'test', OPS_READ_ALL_NAMESPACES: '1',
       KUBERNETES_TOKEN_FILE: join(dir, 'forbidden-api-credential') }, stdio: ['ignore', 'ignore', 'pipe'] });
   let log = '';
@@ -40,7 +41,7 @@ test('concurrent MCP clients get distinct tool lists and cannot cross namespace 
       ? JSON.parse(text.split('\n').find(x => x.startsWith('data:')).slice(5)) : JSON.parse(text);
   };
   const lists = await Promise.all(Array.from({ length: 12 }, (_, i) => call(i % 2 ? 'nova' : 'codex', 'tools/list', {})));
-  lists.forEach((list, i) => assert.deepEqual(list.result.tools.map(x => x.name).sort(), i % 2 ? ['get_pod'] : ['get_monitoring_alerts', 'get_monitoring_metrics', 'get_pod', 'get_resource_inventory', 'platform_cluster_state']));
+  lists.forEach((list, i) => assert.deepEqual(list.result.tools.map(x => x.name).sort(), i % 2 ? ['get_pod'] : [...HOST_TOOLS, 'get_monitoring_alerts', 'get_monitoring_metrics', 'get_pod', 'get_resource_inventory', 'platform_cluster_state'].sort()));
   const denied = await call('nova', 'tools/call', { name: 'get_pod', arguments: { namespace: 'kubeclaw', pod: 'private' } });
   assert.match(JSON.stringify(denied), /NAMESPACE_FORBIDDEN/);
   assert.doesNotMatch(JSON.stringify(denied), /forbidden-api-credential/);

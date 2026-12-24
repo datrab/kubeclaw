@@ -54,6 +54,10 @@ tailscale:
 # Central MCP service. Argo creates credential objects and a scoped Sync Job
 # fills them inside the cluster. Each client receives only its own credential.
 mcp:
+  hostStatus:
+    enabled: false
+    address: ""
+    clientSecret: ""
   monitoring:
     enabled: false
     namespace: monitoring

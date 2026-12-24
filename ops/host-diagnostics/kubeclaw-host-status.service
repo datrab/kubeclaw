@@ -1,0 +1,27 @@
+[Unit]
+Description=Read-only KubeClaw host snapshots over mutual TLS
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=kubeclaw-status
+Group=kubeclaw-status
+EnvironmentFile=/etc/kubeclaw-host-status/listener.env
+ExecStart=/usr/bin/python3 -I -B /opt/kubeclaw-host-status/serve.py ${LISTEN_IP}
+Restart=on-failure
+RestartSec=15s
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectControlGroups=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET
+InaccessiblePaths=-/etc/rancher -/var/lib/rancher -/run/k3s
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
