@@ -4,12 +4,12 @@ import { request } from 'node:https';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
-import { namespaceAllowed, nonSystemNamespace } from './access-policy.mjs';
+import { namespaceAllowed, nonSystemNamespace, protectedNamespace } from './access-policy.mjs';
 import { createKubeList } from './kubernetes.mjs';
 
 const dns = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/;
-const selectedNamespace = (name, config) => config.allNonSystemNamespaces === true
-  ? nonSystemNamespace(name) : namespaceAllowed(name, [], config.prefixes);
+const selectedNamespace = (name, config) => !protectedNamespace(name) && (config.allNonSystemNamespaces === true
+  ? nonSystemNamespace(name) : namespaceAllowed(name, [], config.prefixes));
 export function validateNamespaceAccess(config) {
   if (![config.namespace, config.serviceAccount].every(x => typeof x === 'string' && dns.test(x)) ||
       (config.allNonSystemNamespaces !== undefined && typeof config.allNonSystemNamespaces !== 'boolean') ||
