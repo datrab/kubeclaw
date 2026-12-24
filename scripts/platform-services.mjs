@@ -138,6 +138,46 @@ export function platformServices(versions, repository) {
       syncPolicy: {syncOptions: ['FailOnSharedResource=true', 'Prune=false']},
     },
   };
+  // A manual, pinned bootstrap. Keep cluster permissions out of infra and ps-registration.
+  const admission = ['store', 'sync', 'generator', 'runtime'].map(s => 'platform-tunnel-' + s);
+  const namespaces = ['platform-secrets', 'platform-eso', 'platform-tunnel'];
+  const named = (group, kind, names) => names.map(name => ({group, kind, name}));
+  const foundationProject = {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'AppProject',
+    metadata: {name: 'ps-foundation', namespace: 'argocd', annotations: {'argocd.argoproj.io/sync-wave': '-1'}},
+    spec: {
+      sourceRepos: [privateSource],
+      destinations: namespaces.map(namespace => ({server, namespace})),
+      namespaceResourceWhitelist: [{group: 'networking.k8s.io', kind: 'NetworkPolicy'}],
+      clusterResourceWhitelist: [
+        ...named('', 'Namespace', namespaces),
+        ...named('storage.k8s.io', 'StorageClass', ['platform-secrets-retain']),
+        ...named('rbac.authorization.k8s.io', 'ClusterRole', ['platform-bao-reviewer']),
+        ...named('rbac.authorization.k8s.io', 'ClusterRoleBinding', ['platform-bao-reviewer']),
+        ...named('apiextensions.k8s.io', 'CustomResourceDefinition', [
+          'externalsecrets.external-secrets.io', 'secretstores.external-secrets.io',
+          'generatorstates.generators.external-secrets.io',
+        ]),
+        ...named('admissionregistration.k8s.io', 'ValidatingAdmissionPolicy', admission),
+        ...named('admissionregistration.k8s.io', 'ValidatingAdmissionPolicyBinding', admission),
+      ],
+    },
+  };
+  const foundation = {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'Application',
+    metadata: {name: 'secret-foundation', namespace: 'argocd'},
+    spec: {
+      project: foundationProject.metadata.name,
+      source: {
+        repoURL: privateSource,
+        targetRevision: 'd93d3b30788b0a9f4e49ace50615d44ec16b895e',
+        path: 'gitops/secret-foundation',
+        directory: {recurse: false, include: '*.yaml'},
+      },
+      destination: {server, namespace: 'platform-secrets'},
+      syncPolicy: {syncOptions: ['FailOnSharedResource=true', 'Prune=false']},
+    },
+  };
   return [identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
-    familyclawInitializationProject, familyclawInitialization, registrationProject, secretManagement];
+    familyclawInitializationProject, familyclawInitialization, registrationProject, secretManagement, foundationProject, foundation];
 }
