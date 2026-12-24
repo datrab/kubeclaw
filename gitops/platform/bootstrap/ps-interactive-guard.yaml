@@ -1,0 +1,48 @@
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: platform-secrets-no-interactive-agents
+  annotations:
+    argocd.argoproj.io/sync-wave: '-3'
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+    - apiGroups:
+      - ''
+      apiVersions:
+      - v1
+      operations:
+      - CONNECT
+      resources:
+      - pods/exec
+      - pods/attach
+      - pods/portforward
+      - pods/proxy
+      - services/proxy
+    - apiGroups:
+      - ''
+      apiVersions:
+      - v1
+      operations:
+      - UPDATE
+      resources:
+      - pods/ephemeralcontainers
+  matchConditions:
+  - name: new-platform-namespaces
+    expression: request.namespace in ['platform-secrets','platform-eso','platform-tunnel']
+  validations:
+  - expression: '!request.userInfo.groups.exists(g, g == ''system:serviceaccounts'')'
+    message: Interactive agent sessions are disabled in platform secret namespaces.
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: platform-secrets-no-interactive-agents
+  annotations:
+    argocd.argoproj.io/sync-wave: '-2'
+spec:
+  policyName: platform-secrets-no-interactive-agents
+  validationActions:
+  - Deny
+  - Audit
