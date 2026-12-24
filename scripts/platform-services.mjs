@@ -130,7 +130,7 @@ export function platformServices(versions, repository) {
       project: registrationProject.metadata.name,
       source: {
         repoURL: privateSource,
-        targetRevision: '43534245a7746cc01200fa939b6a5457be354fcd',
+        targetRevision: '7d88c4649fbb99914d6bed3c7d31e27e50ff6c69',
         path: 'gitops/secret-management',
         directory: {recurse: false, include: 'applications.yaml'},
       },
