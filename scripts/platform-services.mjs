@@ -111,6 +111,33 @@ export function platformServices(versions, repository) {
         syncOptions: ['FailOnSharedResource=true', 'PruneLast=true']},
     },
   };
+  // Register only the manual parent. Its pinned directory contains Application definitions.
+  const privateSource = 'https://github.com/datrab/platform-infra.git';
+  const registrationProject = {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'AppProject',
+    metadata: {name: 'ps-registration', namespace: 'argocd', annotations: {'argocd.argoproj.io/sync-wave': '-1'}},
+    spec: {
+      sourceRepos: [privateSource],
+      destinations: [{server, namespace: 'argocd'}],
+      clusterResourceBlacklist: [{group: '*', kind: '*'}],
+      namespaceResourceWhitelist: [{group: 'argoproj.io', kind: 'Application'}],
+    },
+  };
+  const secretManagement = {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'Application',
+    metadata: {name: 'secret-management', namespace: 'argocd'},
+    spec: {
+      project: registrationProject.metadata.name,
+      source: {
+        repoURL: privateSource,
+        targetRevision: '43534245a7746cc01200fa939b6a5457be354fcd',
+        path: 'gitops/secret-management',
+        directory: {recurse: false, include: 'applications.yaml'},
+      },
+      destination: {server, namespace: 'argocd'},
+      syncPolicy: {syncOptions: ['FailOnSharedResource=true', 'Prune=false']},
+    },
+  };
   return [identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
-    familyclawInitializationProject, familyclawInitialization];
+    familyclawInitializationProject, familyclawInitialization, registrationProject, secretManagement];
 }
