@@ -69,6 +69,11 @@ spec:
           podSelector:
             matchLabels: {k8s-app: hubble-relay}
       ports: [{protocol: TCP, port: 4245}]
+    {{- if .Values.mcp.hostStatus.enabled }}
+    - to:
+        - ipBlock: {cidr: {{ printf "%s/32" .Values.mcp.hostStatus.address | quote }}}
+      ports: [{protocol: TCP, port: 9444}]
+    {{- end }}
     {{- if .Values.mcp.monitoring.enabled }}
     - to:
         - namespaceSelector:

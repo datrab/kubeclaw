@@ -1,6 +1,7 @@
+import { readHost } from './host-status.mjs';
 import { boundedUtf8, logObservation } from './diagnostics.mjs';
 import { getHubbleFlows } from './hubble.mjs';
-import { validNamespace, namespaceAllowed, createAccessPolicy, requestIdentity, authorizeTool, authorizeExec, audit, identityContext } from './access-policy.mjs';
+import { HOST_TOOLS, validNamespace, namespaceAllowed, createAccessPolicy, requestIdentity, authorizeTool, authorizeExec, audit, identityContext } from './access-policy.mjs';
 import { createPodExec } from './exec.mjs';
 import { readTlsPair, reloadTls } from './tls.mjs';
 import { loadOpsMcpConfig } from './config.mjs';
@@ -232,6 +233,17 @@ function buildServer() {
       }
     });
   };
+
+  if (config.policyFile && principal?.readAllNamespaces && process.env.OPS_HOST_STATUS_IP) {
+    for (const name of HOST_TOOLS) {
+      server.registerTool(name, {
+        title: name.replaceAll('_', ' '),
+        description: 'Read fixed, timestamped host diagnostics. Unknown fields are not proof of success. Storage is filesystem capacity, updates use local APT metadata.',
+        annotations: { readOnlyHint: true },
+        inputSchema: z.strictObject({}),
+      }, async (_args, extra) => jsonText(await readHost(name, process.env.OPS_HOST_STATUS_IP, extra?.signal)));
+    }
+  }
 
   {
     server.registerTool('platform_cluster_state', {

@@ -1,0 +1,23 @@
+[Unit]
+Description=Collect bounded KubeClaw node diagnostics locally
+
+[Service]
+Type=oneshot
+User=root
+Group=kubeclaw-status
+RuntimeDirectory=kubeclaw-host-status
+RuntimeDirectoryMode=0750
+RuntimeDirectoryPreserve=yes
+ExecStart=/usr/bin/python3 -I -B /opt/kubeclaw-host-status/collect.py
+TimeoutStartSec=65
+UMask=0027
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+IPAddressDeny=any
+IPAddressAllow=localhost

@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh KubeClaw host diagnostics
+
+[Timer]
+OnBootSec=15s
+OnUnitInactiveSec=60s
+AccuracySec=5s
+Persistent=false
+
+[Install]
+WantedBy=timers.target

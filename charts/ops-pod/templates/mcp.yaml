@@ -1,4 +1,14 @@
 {{- $name := printf "%s-mcp" .Release.Name -}}
+{{- $host := .Values.mcp.hostStatus -}}
+{{- if and $host.enabled (not (regexMatch "^(10|172[.](1[6-9]|2[0-9]|3[01])|192[.]168|100[.](6[4-9]|[78][0-9]|9[0-9]|1[01][0-9]|12[0-7]))[.]" $host.address)) -}}
+{{- fail "hostStatus requires a private IPv4 address" -}}
+{{- end -}}
+{{- if $host.enabled -}}
+{{- if ne (len (splitList "." $host.address)) 4 -}}{{- fail "invalid address" -}}{{- end -}}
+{{- range splitList "." $host.address -}}
+{{- if or (not (regexMatch "^(0|[1-9][0-9]?[0-9]?)$" .)) (gt (int .) 255) -}}{{- fail "invalid IPv4 octet" -}}{{- end -}}
+{{- end -}}
+{{- end -}}
 {{- $clients := list -}}
 {{- $ids := dict -}}
 {{- range .Values.mcp.clients -}}
@@ -66,6 +76,9 @@ spec:
         - name: ops-mcp
           image: {{ .Values.mcpImage | quote }}
           env:
+            {{- if $host.enabled }}
+            - {name: OPS_HOST_STATUS_IP, value: {{ $host.address | quote }}}
+            {{- end }}
             - {name: HOST, value: "0.0.0.0"}
             - {name: OPS_DEFAULT_NAMESPACE, value: {{ .Values.defaultNamespace | quote }}}
             - {name: OPS_ALLOWED_NAMESPACES, value: {{ join "," .Values.rbac.namespaces | quote }}}
@@ -86,6 +99,9 @@ spec:
             capabilities: {drop: [ALL]}
           resources: {{ toYaml .Values.resources.mcp | nindent 12 }}
           volumeMounts:
+            {{- if $host.enabled }}
+            - {name: host-status-client, mountPath: /etc/ops-host, readOnly: true}
+            {{- end }}
             - {name: kube-api, mountPath: /var/run/secrets/kubernetes.io/serviceaccount, readOnly: true}
             - {name: policy, mountPath: /etc/ops-mcp, readOnly: true}
             - {name: tls, mountPath: /etc/ops-tls, readOnly: true}
@@ -102,6 +118,16 @@ spec:
             initialDelaySeconds: 20
             periodSeconds: 20
       volumes:
+        {{- if $host.enabled }}
+        - name: host-status-client
+          secret:
+            secretName: {{ required "Dedicated host client Secret required" $host.clientSecret | quote }}
+            defaultMode: 0440
+            items:
+              - {key: ca.crt, path: ca.crt}
+              - {key: tls.crt, path: tls.crt}
+              - {key: tls.key, path: tls.key}
+        {{- end }}
         - name: policy
           configMap: {name: {{ $name }}-policy}
         - name: tls
