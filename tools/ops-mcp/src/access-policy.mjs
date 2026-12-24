@@ -15,6 +15,7 @@ const hash = v => createHash('sha256').update(v).digest();
 
 export const validNamespace = value => typeof value === 'string' && dns.test(value.toLowerCase());
 
+export const protectedNamespace = value => typeof value === 'string' && ['platform-secrets', 'platform-eso', 'platform-tunnel'].includes(value.toLowerCase());
 export const nonSystemNamespace = value => validNamespace(value) && !value.toLowerCase().startsWith('kube-');
 
 export function namespaceAllowed(namespace, namespaces = [], prefixes = []) {
@@ -100,12 +101,13 @@ export function authorizeTool(client, tool, args, argoNamespace) {
   if ((tool.startsWith('get_monitoring_') || (tool === 'get_resource_inventory' && ['persistentvolumes', 'storageclasses'].includes(args.resource))) && !client?.readAllNamespaces) throw new Error('OPS_TOOL_FORBIDDEN');
   if (!client?.tools.includes(tool) || (tool === 'platform_cluster_state' && args.resource === 'namespaces' && !client.readAllNamespaces)) throw new Error('OPS_TOOL_FORBIDDEN');
   const namespace = tool === 'list_argocd_applications' ? argoNamespace : args.namespace;
+  if (['exec_pod', 'get_pod_logs'].includes(tool) && protectedNamespace(namespace)) throw new Error('OPS_NAMESPACE_FORBIDDEN');
   const broadExec = tool === 'exec_pod' && nonSystemNamespace(namespace) && client.exec.some(grant => grant.allNonSystemNamespaces === true);
   if (namespace && !broadExec && !(tool !== 'exec_pod' && client.readAllNamespaces && validNamespace(namespace)) && !namespaceAllowed(namespace, client.namespaces, client.namespacePrefixes)) throw new Error('OPS_NAMESPACE_FORBIDDEN');
 }
 
 export function authorizeExec(client, args, pod) {
-  if (client?.readOnly) throw new Error('OPS_EXEC_TARGET_FORBIDDEN');
+  if (protectedNamespace(args.namespace) || client?.readOnly) throw new Error('OPS_EXEC_TARGET_FORBIDDEN');
   const systemPod = ['system-node-critical', 'system-cluster-critical'].includes(pod.spec?.priorityClassName) || pod.spec?.priority >= 2000000000;
   const grant = client.exec.find(grant => grant.allNonSystemNamespaces === true
     ? nonSystemNamespace(args.namespace) && !systemPod

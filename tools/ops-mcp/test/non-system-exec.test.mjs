@@ -53,3 +53,23 @@ test('namespace reconciler covers present and future workload namespaces without
     assert.throws(() => transport('POST', `/apis/rbac.authorization.k8s.io/v1/namespaces/${namespace}/rolebindings`, { metadata: { name: 'ops-exec' } }), /INVALID_NAMESPACE_ACCESS_REQUEST/);
   }
 });
+
+test('skip platform secret namespaces before any binding request and reject interactive grants', async () => {
+  const names = ['platform-secrets', 'platform-eso', 'platform-tunnel'];
+  const actor = parse();
+  const observer = parse({ ...client, tools: [...client.tools, 'get_pod_logs'] });
+  for (const namespace of names) {
+    const args = { namespace, container: 'kubeclaw' };
+    assert.throws(() => authorizeTool(observer, 'get_pod_logs', args, 'argocd'), /NAMESPACE_FORBIDDEN/);
+    assert.throws(() => authorizeTool(actor, 'exec_pod', args, 'argocd'), /NAMESPACE_FORBIDDEN/);
+    assert.throws(() => authorizeExec(actor, args, pod), /TARGET_FORBIDDEN/);
+  }
+  for (const allNonSystemNamespaces of [true, false]) {
+    const config = { namespace: 'kubeclaw-ops', serviceAccount: 'codex-ops-mcp', prefixes: ['platform'], allNonSystemNamespaces, roles: ['ops-reader', 'ops-exec'] };
+    await reconcileNamespaceAccess(config, async (method, path) => {
+      assert.equal(method, 'GET');
+      assert.ok(path.startsWith('/api/v1/namespaces?'));
+      return { items: names.map(name => ({ metadata: { name } })) };
+    });
+  }
+});
