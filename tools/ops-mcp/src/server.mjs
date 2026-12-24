@@ -1,3 +1,4 @@
+import { BRIDGE_TOOLS, callBridge } from './secret-bridge.mjs';
 import { readHost } from './host-status.mjs';
 import { boundedUtf8, logObservation } from './diagnostics.mjs';
 import { getHubbleFlows } from './hubble.mjs';
@@ -233,6 +234,17 @@ function buildServer() {
       }
     });
   };
+
+  if (config.policyFile && process.env.OPS_SECRET_BRIDGE === '1') {
+    for (const name of BRIDGE_TOOLS) {
+      server.registerTool(name, {
+        title: name.replaceAll('_', ' '),
+        description: name === 'ops_secret_apply' ? 'Reapply the approved ESO role only.' : 'Inspect the fixed tunnel integration without secret values.',
+        annotations: {readOnlyHint:name !== 'ops_secret_apply',idempotentHint:true},
+        inputSchema: z.strictObject({}),
+      }, async (_args, extra) => jsonText(await callBridge(name,extra?.signal)));
+    }
+  }
 
   if (config.policyFile && principal?.readAllNamespaces && process.env.OPS_HOST_STATUS_IP) {
     for (const name of HOST_TOOLS) {

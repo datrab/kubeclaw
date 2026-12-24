@@ -178,6 +178,30 @@ export function platformServices(versions, repository) {
       syncPolicy: {syncOptions: ['FailOnSharedResource=true', 'Prune=false']},
     },
   };
-  return [identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
+  // Register only. Operators independently approve access, network and runtime.
+  const bridgeProject = {
+    apiVersion:'argoproj.io/v1alpha1', kind:'AppProject',
+    metadata:{name:'ps-bridge', namespace:'argocd', annotations:{'argocd.argoproj.io/sync-wave':'-1'}},
+    spec:{
+      sourceRepos:[privateSource], destinations:[{server,namespace:'platform-tunnel'}],
+      clusterResourceBlacklist:[{group:'*',kind:'*'}],
+      namespaceResourceWhitelist:[
+        {group:'',kind:'ServiceAccount'}, {group:'',kind:'ConfigMap'}, {group:'apps',kind:'Deployment'},
+        {group:'rbac.authorization.k8s.io',kind:'Role'}, {group:'rbac.authorization.k8s.io',kind:'RoleBinding'},
+      ],
+    },
+  };
+  const bridgeApps = ['access','network','runtime'].map(part => ({
+    apiVersion:'argoproj.io/v1alpha1',kind:'Application',
+    metadata:{name:'ops-bridge-'+part,namespace:'argocd'},
+    spec:{
+      project:part==='network'?'ps-bao':'ps-bridge',
+      source:{repoURL:privateSource,targetRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
+        path:'bridge',directory:{recurse:false,include:part+'.yaml'}},
+      destination:{server,namespace:part==='network'?'platform-secrets':'platform-tunnel'},
+      syncPolicy:{syncOptions:['FailOnSharedResource=true','Prune=false']},
+    },
+  }));
+  return [bridgeProject, ...bridgeApps, identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
     familyclawInitializationProject, familyclawInitialization, registrationProject, secretManagement, foundationProject, foundation];
 }
