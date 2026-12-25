@@ -136,7 +136,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: '1'
     kubeclaw.dev/helm-releases: '["agent-nova"]'
-    kubeclaw.dev/immutable-bundle-path: releases/gitops/runtime-51856891168-1/nova
+    kubeclaw.dev/immutable-bundle-path: releases/gitops/runtime-51858863356-1/nova
   labels:
     kubeclaw.dev/gitops-project: kubeclaw
 spec:
@@ -144,7 +144,7 @@ spec:
   source:
     repoURL: https://github.com/datrab/kubeclaw.git
     targetRevision: main
-    path: releases/gitops/runtime-51856891168-1/nova
+    path: releases/gitops/runtime-51858863356-1/nova
     directory:
       include: resources.yaml
   destination:
