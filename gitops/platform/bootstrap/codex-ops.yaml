@@ -11,7 +11,7 @@ spec:
   project: infra
   source:
     repoURL: https://github.com/datrab/kubeclaw.git
-    targetRevision: 1917937a6431dcf2571e072dd7b3c911c80c2a8b
+    targetRevision: f24879b1dad8da5279ee0c48447607c6f157377e
     path: charts/ops-pod
     helm:
       releaseName: codex-ops
@@ -171,8 +171,8 @@ spec:
                 - get_monitoring_metrics
                 - get_monitoring_alerts
                 - get_hubble_flows
-        codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:6614850529821216422eeed4a0871beeb03a076bc2d6632e31146feebb495164
-        mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:f37caa42bd41473ec57752e7e0a0a10dfdbcd67c291cf199b180677bcc5bf8cd
+        codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:0177701d770e0675d8d9d26e49388a81244130c176e1dfee4e76168d79d9ca88
+        mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:bd906c0a1dd5478c4eaecfddd15a04dcb0f8070c50913b4b85109c3f56382fcc
   destination:
     server: https://kubernetes.default.svc
     namespace: kubeclaw-ops
