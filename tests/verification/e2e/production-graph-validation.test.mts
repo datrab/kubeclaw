@@ -83,6 +83,23 @@ test('production harness validates native module gates and rejects counter-based
       assert.equal(stage('buster-' + id).input.providerPlan.sourceStageId, 'forge-' + id);
       assert.ok(stage('forge-04-nginx').dependsOn.includes('buster-' + id));
     }
+    const integrationTask = stage('forge-04-nginx').input.task;
+    assert.match(integrationTask, /Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER/);
+    assert.ok(!integrationTask.includes(progress.run_id));
+    const page = path.join(source, 'src/index.html');
+    const originalHtml = fs.readFileSync(page, 'utf8');
+    try {
+      const composed = originalHtml.replace('<main>', '<main data-composition="content-and-assets">');
+      assert.notEqual(composed, originalHtml);
+      fs.writeFileSync(page, composed);
+      execFileSync('npm', ['run', 'verify:04-nginx'], { cwd: source, stdio: 'pipe' });
+      fs.writeFileSync(page, composed.replace('REAL_E2E_RUN_ID_PLACEHOLDER', progress.run_id));
+      const wrong = spawnSync('npm', ['run', 'verify:04-nginx'], { cwd: source, encoding: 'utf8' });
+      assert.notEqual(wrong.status, 0);
+      assert.match(wrong.stderr, /html run id placeholder/);
+    } finally {
+      fs.writeFileSync(page, originalHtml);
+    }
     const left = stage('forge-02-nginx').input.workspace;
     const right = stage('forge-03-nginx').input.workspace;
     assert.notEqual(left.workspacePath, right.workspacePath);
