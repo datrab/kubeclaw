@@ -26,3 +26,47 @@ test('single Nova pod, fixed arguments, projected output',async()=>{
   });
   assert.deepEqual(out,{run:request.run,state:'running'});
 });
+import {readFileSync,mkdtempSync,writeFileSync,mkdirSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {setTimeout as delay} from 'node:timers/promises';
+test('real subprocess boundary with stub engine, state, duplicate and stop', async t=>{
+  const dir=mkdtempSync(tmpdir()+'/nova-control-');
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const root=dir+'/'+request.run;
+  mkdirSync(root);
+  const code=readFileSync(new URL('../src/nova-command.txt',import.meta.url),'utf8')
+    .replaceAll('/home/node/.openclaw/workspace/ops-tests',dir)
+    .replaceAll('/app/skills/pipeline.ts',dir+'/engine.mjs');
+  writeFileSync(dir+'/engine.mjs',`
+    export const loadPlatformConfig=()=>({storageRoot:${JSON.stringify(root+'/state')}});
+    export const loadPipelineDefinition=()=>({});
+    export const runPipelineV2=async (p,g,runId,signal)=>{
+      await new Promise(resolve=>{const timer=setTimeout(resolve,8000);signal.addEventListener('abort',()=>{clearTimeout(timer);resolve()});});
+      return {runId,status:signal.aborted?'cancelled':'failed'};
+    };`);
+  const call=action=>{
+    const r=spawnSync(process.execPath,['--input-type=module','--eval',code,'--',action,request.run],{encoding:'utf8'});
+    assert.equal(r.status,0,r.stderr);
+    return JSON.parse(r.stdout).state;
+  };
+  assert.equal(call('status'),'unprepared');
+  const approval={run:request.run};
+  for(const name of ['pipeline.json','platform.json']){
+    writeFileSync(root+'/'+name,'{}');
+    approval[name]=createHash('sha256').update('{}').digest('hex');
+  }
+  writeFileSync(root+'/approved.json',JSON.stringify(approval));
+  assert.equal(call('status'),'prepared');
+  assert.equal(call('start'),'starting');
+  const until=async state=>{
+    for(let i=0;i<30;i++){if(call('status')===state)return;await delay(100);}
+    assert.fail(state);
+  };
+  await until('running');
+  assert.equal(call('start'),'invalid');
+  assert.equal(call('stop'),'stop_requested');
+  await until('cancelled');
+  assert.equal(call('recover'),'invalid');
+});

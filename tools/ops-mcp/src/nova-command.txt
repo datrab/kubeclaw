@@ -11,9 +11,17 @@ function read(path){
   if(fs.realpathSync(path)!==path || fs.statSync(path).size>67108864)throw Error();
   return JSON.parse(fs.readFileSync(path,'utf8'));
 }
+function born(pid){
+  if(!Number.isSafeInteger(pid)||pid<1)return null;
+  try{
+    const stat=fs.readFileSync('/proc/'+pid+'/stat','utf8');
+    const fields=stat.slice(stat.lastIndexOf(')')+2).split(' ');
+    return fields[0]==='Z'?null:fields[19];
+  }catch(e){if(e.code==='ENOENT')return null;throw e;}
+}
 function write(state){
   const temp=status+'.'+randomUUID();
-  fs.writeFileSync(temp,JSON.stringify({state,boot:process.env.HOSTNAME}),{flag:'wx',mode:0o600});
+  fs.writeFileSync(temp,JSON.stringify({state,boot:process.env.HOSTNAME,pid:process.pid,born:born(process.pid),at:Date.now()}),{flag:'wx',mode:0o600});
   fs.renameSync(temp,status);
 }
 function report(state,evidence){process.stdout.write(JSON.stringify({state,evidence}));}
@@ -29,7 +37,14 @@ async function main(){
   }
   const record=exists(status)?read(status):{state:'prepared'};
   const active=['starting','running','resuming','recovering'].includes(record.state);
-  const state=active && record.boot!==process.env.HOSTNAME?'unknown':record.state;
+  const stale=record.boot!==process.env.HOSTNAME || !record.born || born(record.pid)!==record.born;
+  const state=active && stale && Date.now()-record.at>30000?'unknown':record.state;
+  if(child)write(action==='start'?'starting':action==='resume'?'resuming':'recovering');
+  if(action==='status' && state==='prepared'){
+    const engine=await import('file:///app/skills/pipeline.ts');
+    if(engine.loadPlatformConfig(platformPath).storageRoot!==root+'/state')throw Error();
+    engine.loadPipelineDefinition(graphPath);
+  }
   if(action==='status')return report(state==='running'&&exists(stop)?'stop_requested':state);
   if(action==='stop'){
     if(state!=='running')return report('invalid');
@@ -65,7 +80,7 @@ async function main(){
   const graph=nova.loadPipelineDefinition(graphPath);
   if(!child){
     const from={start:['prepared'],resume:['waiting'],recover:['unknown']}[action];
-    if(!from?.includes(state))return report('invalid');
+    if(!from?.includes(state) || (action==='recover' && exists(stop)))return report('invalid');
     const next={start:'starting',resume:'resuming',recover:'recovering'}[action];
     const key=action==='resume'?createHash('sha256').update(String(read(signalPath).waitId)).digest('hex'):action;
     try{fs.mkdirSync(root+'/.claim-'+key);}catch{return report('busy');}
