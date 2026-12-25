@@ -22,6 +22,7 @@ import { loadPlatformConfig } from '../../../skills/common/plugin-runtime/founda
 import { canonicalJson, type ResumeSignal } from '../../../skills/common/plugin-runtime/sdk/src/index.ts';
 import { parseProductionPipelineArgs } from './production-pipeline-args.mts';
 import { parseCapabilityProviders, resolveProviderCapability } from './provider-catalog.mjs';
+import { installedNovaPlatform, validateInstalledNova } from './ops-layout.mts';
 import { writeRunLintPolicy } from './manifest-lint-production.mts';
 import { readApprovalDecisionForWait } from './approval-decision-store.mts';
 
@@ -447,7 +448,7 @@ async function main(): Promise<void> {
   );
   const platformPath = path.join(ops?.root ?? stateRoot, 'platform.json');
   const pipelinePath = path.join(ops?.root ?? stateRoot, 'pipeline.json');
-  writeJson(platformPath, {
+  const platformConfig = {
     schemaVersion: 'pipeline-platform.v2',
     installationRoots: pluginRoots,
     trustedBuiltinRoots: pluginRoots,
@@ -551,7 +552,8 @@ async function main(): Promise<void> {
     shutdownTimeoutMs: 30_000,
     orchestratorIssuerId: roles.nova,
     administrativeDecisionIssuers: [],
-  });
+  };
+  writeJson(platformPath, ops ? installedNovaPlatform(platformConfig) : platformConfig);
   const stages: Array<Record<string, unknown>> = [
     {
       id: 'architecture',
@@ -725,11 +727,20 @@ async function main(): Promise<void> {
     maxConcurrency: parallel ? 2 : 1,
     stages,
   });
+  if (ops) {
+    const validation = await validateInstalledNova(ops.root);
+    publishCandidate(ops.root, runId);
+    process.stdout.write(JSON.stringify({
+      schemaVersion: 'real-production-pipeline-validation.v2', model, graphStageCount: stages.length,
+      conditionalStageCount: stages.filter((stage) => stage.activation !== undefined).length,
+      ...validation,
+    }) + '\n');
+    return;
+  }
   const platform = loadPlatformConfig(platformPath);
   const definition = loadPipelineDefinition(pipelinePath);
   if (parsed['dry-run'] === 'true') {
     const validation = await validatePipelineRuntimeV2(platform, definition);
-    if (ops) publishCandidate(ops.root, runId);
     process.stdout.write(`${JSON.stringify({
       schemaVersion: 'real-production-pipeline-validation.v2',
       model,
