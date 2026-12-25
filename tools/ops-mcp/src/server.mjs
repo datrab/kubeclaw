@@ -1,3 +1,4 @@
+import { argoReview, podOwner } from './review.mjs';
 import { esoStatus } from './eso-status.mjs';
 import { BRIDGE_TOOLS, callBridge } from './secret-bridge.mjs';
 import { readHost } from './host-status.mjs';
@@ -76,6 +77,7 @@ function podSummary(item) {
   const readyCondition = (item?.status?.conditions ?? []).find(condition => condition?.type === 'Ready');
   return {
     ...trimObjectMetadata(item),
+    controller: podOwner(item),
     phase: item?.status?.phase ?? null,
     node: item?.spec?.nodeName ?? null,
     podIP: item?.status?.podIP ?? null,
@@ -351,6 +353,7 @@ function buildServer() {
           pageSize: limit, maxPages: 1, continueToken,
           mapItem: item => ({
             ...trimObjectMetadata(item),
+            review: argoReview(item),
             project: item?.spec?.project ?? null,
             destinationNamespace: item?.spec?.destination?.namespace ?? null,
             sync: item?.status?.sync?.status ?? 'Unknown',

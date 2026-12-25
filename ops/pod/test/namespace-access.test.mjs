@@ -54,13 +54,22 @@ test('rendered MCP scope, dynamic backend, admission guard and network edge agre
 });
 
 
-test('production Ops retains its platform read scopes and all clients receive test access', () => {
+test('production Ops retains platform reads, test access and a strictly read-only bridge', () => {
   const values = parse(readFileSync(root + 'gitops/platform/values/codex-ops.yaml', 'utf8'));
   const clients = parsePolicy(JSON.stringify({clients: values.mcp.clients.map(c => ({...c, tokenFile: '/token/'+c.id}))}), values.rbac.namespaces, ['test'], values.rbac.readAllNamespaces, values.rbac.execAllNonSystemNamespaces);
   assert.deepEqual(clients[0].namespaces, ['kubeclaw-ops', 'kubeclaw', 'argocd', 'kube-system', 'tailscale', 'spire-server', 'spire-system']);
   assert.ok(clients[0].tools.includes('list_argocd_applications'));
   assert.deepEqual(clients.find(c => c.id === 'buster').namespaces, []);
-  assert.ok(clients.every(c => c.namespacePrefixes.includes('test')));
+  const bridge = clients.find(c => c.id === 'bridge-reader');
+  assert.equal(bridge.readOnly, true);
+  assert.equal(bridge.readAllNamespaces, true);
+  assert.deepEqual(bridge.namespacePrefixes, []);
+  assert.deepEqual(bridge.exec, []);
+  assert.throws(() => authorizeTool(bridge, 'exec_pod', { namespace: 'test-future' }, 'argocd'), /TOOL_FORBIDDEN/);
+  for (const client of clients) {
+    if (client !== bridge) assert.ok(client.namespacePrefixes.includes('test'));
+    assert.doesNotThrow(() => authorizeTool(client, 'get_pod', { namespace: 'test-future' }, 'argocd'));
+  }
   const nova = clients.find(c => c.id === 'nova');
   const pod = { spec: { containers: [{ name: 'arbitrary-sidecar' }] } };
   for (const namespace of ['kubeclaw', 'familyclaw', 'test', 'testing', 'test-future']) {
