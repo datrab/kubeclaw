@@ -132,3 +132,26 @@ mcp:
           allContainers: true
           timeoutSeconds: 30
           maxOutputBytes: 65536
+    - id: bridge-reader
+      namespace: kubeclaw-ops
+      tokenSecret: ops-bridge-reader
+      podLabels:
+        app.kubernetes.io/name: ops-bridge-reader
+      readAllNamespaces: true
+      readOnly: true
+      namespaces: []
+      namespacePrefixes: []
+      exec: []
+      tools:
+        - platform_cluster_state
+        - platform_network_state
+        - list_argocd_applications
+        - namespace_overview
+        - get_pod
+        - get_events
+        - get_pod_logs
+        - get_pod_metrics
+        - get_resource_inventory
+        - get_monitoring_metrics
+        - get_monitoring_alerts
+        - get_hubble_flows

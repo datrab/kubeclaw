@@ -191,17 +191,31 @@ export function platformServices(versions, repository) {
       ],
     },
   };
-  const bridgeApps = ['access','network','runtime'].map(part => ({
+  const linkProject = {
+    apiVersion:'argoproj.io/v1alpha1', kind:'AppProject',
+    metadata:{name:'ps-ops-link',namespace:'argocd',annotations:{'argocd.argoproj.io/sync-wave':'-1'}},
+    spec:{
+      sourceRepos:[privateSource], destinations:[{server,namespace:'kubeclaw-ops'}],
+      clusterResourceBlacklist:[{group:'*',kind:'*'}],
+      namespaceResourceWhitelist:[
+        {group:'networking.k8s.io',kind:'NetworkPolicy'},
+        {group:'rbac.authorization.k8s.io',kind:'Role'},
+        {group:'rbac.authorization.k8s.io',kind:'RoleBinding'},
+      ],
+    },
+  };
+  const readerRevision = '71f0b6ce04158d8dd507f66341ed28bbb362b856';
+  const bridgeApps = ['access','network','runtime','link'].map(part => ({
     apiVersion:'argoproj.io/v1alpha1',kind:'Application',
     metadata:{name:'ops-bridge-'+part,namespace:'argocd'},
     spec:{
-      project:part==='network'?'ps-bao':'ps-bridge',
-      source:{repoURL:privateSource,targetRevision:part==='runtime'?'e0285a32dc6871e4765e230ec702a1ad73431916':'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
+      project:part==='link'?'ps-ops-link':part==='network'?'ps-bao':'ps-bridge',
+      source:{repoURL:privateSource,targetRevision:['runtime','link'].includes(part)?readerRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
         path:'bridge',directory:{recurse:false,include:part+'.yaml'}},
-      destination:{server,namespace:part==='network'?'platform-secrets':'platform-tunnel'},
+      destination:{server,namespace:part==='link'?'kubeclaw-ops':part==='network'?'platform-secrets':'platform-tunnel'},
       syncPolicy:{syncOptions:['FailOnSharedResource=true','Prune=false']},
     },
   }));
-  return [bridgeProject, ...bridgeApps, identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
+  return [bridgeProject, linkProject, ...bridgeApps, identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
     familyclawInitializationProject, familyclawInitialization, registrationProject, secretManagement, foundationProject, foundation];
 }
