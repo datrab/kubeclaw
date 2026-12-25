@@ -1,15 +1,15 @@
 # Ops diamond
 
-Nova acceptance project for an isolated backend and frontend run. The blueprint declares the four Forge tasks, dependency edges and file ownership. Project generation reuses the repository's Nginx template and prepares the run-specific .swarm files from a committed baseline. KubeClaw supplies read-only templates. Forge merges into a fresh independent local repository without any remote. Never use the KubeClaw checkout or ClawDeck as the project repository. Run offline inspection from a temporary directory outside the checkout.
+Nova acceptance project for an isolated backend and frontend run. The blueprint declares the four Forge tasks, dependency edges and file ownership. Project generation takes the reviewed commit of the separate project and prepares the run-specific .swarm files from a committed baseline. KubeClaw supplies read-only templates. Forge merges into a fresh independent local repository without any remote. Never use the KubeClaw checkout or ClawDeck as the project repository. Run offline inspection from a temporary directory outside the checkout.
 
 ## Prepare
 
 Use a clean checkout of this revision with the repository's locked dependencies and test provider catalog. The site operator supplies KUBECLAW_REGISTRY_CONFIG and an immutable REAL_E2E_DEPLOYMENT_IMAGE from the writable registry. The normal Nova and Buster configuration is required for validated preparation. No credentials belong in the repository.
 
-From the source checkout in Nova, use a unique run identifier.
+The project repository contains Projects/ops-diamond/src with the Nginx starter and blueprint.json. Update that independent checkout to the reviewed GitHub revision. From the KubeClaw checkout in Nova, pass a unique run identifier, the absolute path to the project checkout and the reviewed full Git SHA. A dirty checkout or mismatched HEAD is rejected. The generated baseline has the supplied commit as its parent.
 
 ```sh
-node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-http-001
+node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-http-001 "$PROJECT_CHECKOUT" "$PROJECT_SHA"
 ```
 
 With --seed-only the script creates an isolated project under the current working directory for offline inspection. It does not publish an Ops candidate. The normal invocation creates an independent local repository under the Nova workspace's ops-projects directory and writes a candidate under ops-tests only after installed-runtime validation. Existing run directories are never replaced.

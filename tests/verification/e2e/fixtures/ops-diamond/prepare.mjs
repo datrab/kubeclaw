@@ -7,11 +7,17 @@ import { fileURLToPath } from 'node:url';
 
 import { checkLocation, checkRepository } from './isolation.mjs';
 
-const [run, mode, ...extra] = process.argv.slice(2);
-if (!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run ?? '') || extra.length || (mode !== undefined && mode !== '--seed-only')) {
-  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> [--seed-only]');
+const [run, checkout, revision, mode, ...extra] = process.argv.slice(2);
+if (!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run ?? '') || !path.isAbsolute(checkout ?? '') ||
+    !/^[0-9a-f]{40}$/.test(revision ?? '') || extra.length || (mode !== undefined && mode !== '--seed-only')) {
+  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> <absolute-project-checkout> <commit-sha> [--seed-only]');
 }
 const root = fileURLToPath(new URL('../../../../../', import.meta.url));
+const source = fs.realpathSync(checkout);
+checkLocation(root, source);
+const read = (...args) => execFileSync('git', ['-C', source, ...args], {encoding:'utf8'}).trim();
+if (read('rev-parse','--show-toplevel') !== source || read('rev-parse','HEAD') !== revision ||
+    read('status','--porcelain') !== '') throw new Error('OPS_PROJECT_REVISION_MISMATCH');
 const e2e = path.join(root, 'tests/verification/e2e');
 const blueprint = JSON.parse(fs.readFileSync(new URL('./blueprint.json', import.meta.url), 'utf8'));
 assert.equal(blueprint.id, 'ops-diamond');
@@ -44,9 +50,6 @@ const repo = path.join(parent, run);
 fs.mkdirSync(repo, {mode:0o700});
 const project = path.join(repo, 'Projects', blueprint.id, 'src');
 const swarm = path.join(project, '.swarm');
-fs.mkdirSync(path.dirname(project), {recursive:true});
-fs.cpSync(path.join(e2e, 'fixtures/nginx-project'), project, {recursive:true});
-fs.copyFileSync(new URL('./blueprint.json', import.meta.url), path.join(project, 'blueprint.json'));
 const git = (...args) => execFileSync('git', ['-C',repo,...args], {encoding:'utf8'}).trim();
 const commit = message => {
   git('add','--force','--','Projects');
@@ -55,7 +58,16 @@ const commit = message => {
 };
 git('init','-q','-b','main');
 checkRepository(root, repo);
-progress.real_e2e.coverage_base_revision = commit('Isolated HTTP project baseline');
+// Fetch only from the operator's separate checkout. No shared objects or push remote.
+git('fetch','-q','--no-tags','--no-recurse-submodules',source,revision);
+assert.equal(git('rev-parse','FETCH_HEAD'),revision);
+if (git('ls-tree','-r','-z',revision).split('\0').some(entry => entry && !/^100(?:644|755) blob /.test(entry))) {
+  throw new Error('OPS_PROJECT_UNSUPPORTED_ENTRY');
+}
+git('checkout','-q','-B','main',revision);
+checkRepository(root, repo);
+assert.deepEqual(JSON.parse(fs.readFileSync(path.join(project,'blueprint.json'),'utf8')),blueprint);
+progress.real_e2e.coverage_base_revision = revision;
 materializeManifest(project, progress);
 writeRealE2ESwarmFiles(swarm, progress);
 fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress, null, 2)+'\n');
@@ -66,4 +78,4 @@ if (!mode) {
     '--project', blueprint.id, '--repo', repo, '--dry-run','true','--parallel-diamond','true','--ops-prepare',run],
     {cwd:root, stdio:'inherit'});
 }
-console.log(JSON.stringify({run, baseline, repo, status:mode ? 'seeded' : 'candidate', execution:false}));
+console.log(JSON.stringify({run, revision, baseline, repo, status:mode ? 'seeded' : 'candidate', execution:false}));

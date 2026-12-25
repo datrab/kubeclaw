@@ -134,7 +134,19 @@ test('production harness validates native module gates and rejects counter-based
       fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress));
     }
     const prepare = new URL('./fixtures/ops-diamond/prepare.mjs', import.meta.url).pathname;
-    const seedArgs = [prepare, 'ops-test-ci-project', '--seed-only'];
+    const checkout = path.join(root, 'project-source');
+    const projectTemplate = path.join(checkout, 'Projects/ops-diamond/src');
+    fs.cpSync(new URL('./fixtures/nginx-project', import.meta.url), projectTemplate, { recursive: true });
+    fs.copyFileSync(new URL('./fixtures/ops-diamond/blueprint.json', import.meta.url), path.join(projectTemplate, 'blueprint.json'));
+    const projectGit = (...args: string[]) => execFileSync('git', ['-C', checkout, ...args], { encoding: 'utf8' }).trim();
+    projectGit('init', '-q', '-b', 'main');
+    projectGit('add', '--force', 'Projects');
+    projectGit('-c', 'user.name=Graph', '-c', 'user.email=graph@example.invalid', 'commit', '-qm', 'Project source');
+    const revision = projectGit('rev-parse', 'HEAD');
+    const seedArgs = [prepare, 'ops-test-ci-project', checkout, revision, '--seed-only'];
+    const stale = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', checkout, '0'.repeat(40), '--seed-only'],
+      { cwd: root, encoding: 'utf8' });
+    assert.match(stale.stderr, /OPS_PROJECT_REVISION_MISMATCH/);
     const seed = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8' });
     assert.equal(seed.status, 0, seed.stderr);
     const isolated = path.join(root, 'ops-test-ci-project');
@@ -148,6 +160,10 @@ test('production harness validates native module gates and rejects counter-based
     const isolatedSource = path.join(isolated, 'Projects/ops-diamond/src');
     const seeded = JSON.parse(fs.readFileSync(path.join(isolatedSource, '.swarm/progress.json'), 'utf8'));
     assert.equal(seeded.real_e2e.http_diamond, true);
+    assert.equal(seeded.real_e2e.coverage_base_revision, revision);
+    assert.equal(execFileSync('git', ['-C', isolated, 'rev-parse', 'HEAD^'], { encoding: 'utf8' }).trim(), revision);
+    assert.equal(projectGit('status', '--porcelain'), '');
+    assert.equal(projectGit('rev-parse', 'HEAD'), revision);
     assert.equal(seeded.run_id, 'ops-test-ci-project');
     assert.match(fs.readFileSync(path.join(isolatedSource, 'k8s/deployment.yaml'), 'utf8'), /port: 18080/);
     const duplicate = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8' });
