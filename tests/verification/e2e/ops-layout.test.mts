@@ -3,7 +3,7 @@ import test from 'node:test';
 import fs from 'node:fs';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
-import { opsLayout, publishCandidate } from './ops-layout.mts';
+import { installedNovaPlatform, opsLayout, publishCandidate } from './ops-layout.mts';
 
 test('Ops dry run publishes a candidate but cannot start or replace a run', t => {
   const parent = fs.mkdtempSync(fs.realpathSync(tmpdir()) + '/ops-layout-');
@@ -35,4 +35,20 @@ test('Ops dry run publishes a candidate but cannot start or replace a run', t =>
   assert.equal(call('status'), 'prepared');
   fs.appendFileSync(root + '/pipeline.json', ' ');
   assert.equal(call('status'), 'unavailable');
+});
+
+test('Ops runtime uses bundled Nova plugins with remote Buster and no local runner', () => {
+  const local = {
+    installationRoots: ['/source/skills/buster/plugins'],
+    trustedBuiltinRoots: ['/source/skills/buster/plugins'],
+    providers: { 'command.execute': 'kubeclaw.command-runner:command', 'test.plan.execute': 'kubeclaw.remote-test-gate:plan' },
+    adapters: { 'kubeclaw.command-runner:command': {}, 'kubeclaw.remote-test-gate:plan': { authentication: 'bearer' } },
+  };
+  const projected = installedNovaPlatform(local);
+  assert.deepEqual(projected.installationRoots, ['/app/skills/plugins']);
+  assert.deepEqual(projected.trustedBuiltinRoots, projected.installationRoots);
+  assert.deepEqual(projected.providers, { 'test.plan.execute': 'kubeclaw.remote-test-gate:plan' });
+  assert.deepEqual(projected.adapters, { 'kubeclaw.remote-test-gate:plan': { authentication: 'bearer' } });
+  assert.equal(Object.keys(local.adapters).length, 2);
+  assert.throws(() => installedNovaPlatform({ ...local, providers: {} }), /REMOTE_GATE_REQUIRED/);
 });
