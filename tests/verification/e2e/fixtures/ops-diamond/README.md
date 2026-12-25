@@ -6,7 +6,11 @@ Nova acceptance project for an isolated backend and frontend run. The blueprint 
 
 Use a clean checkout of this revision with the repository's locked dependencies and test provider catalog. The site operator supplies KUBECLAW_REGISTRY_CONFIG and an immutable REAL_E2E_DEPLOYMENT_IMAGE from the writable registry. The normal Nova and Buster configuration is required for validated preparation. No credentials belong in the repository.
 
-The project repository contains Projects/ops-diamond/src with the Nginx starter and blueprint.json. Update that independent checkout to the reviewed GitHub revision. From the KubeClaw checkout in Nova, pass a unique run identifier, the absolute path to the project checkout and the reviewed full Git SHA. A dirty checkout or mismatched HEAD is rejected. The generated baseline has the supplied commit as its parent.
+The project repository contains Projects/ops-diamond/src with the Nginx starter and blueprint.json. The registered preparation reads tests/verification/e2e/registered-project.json from the reviewed pipeline release. It fetches exactly one approved GitHub revision over HTTPS into the new run repository. The URL and commit are never supplied by a caller. The credential helper is used only by Git. There is no push remote. No modification of the operator checkout is required.
+
+The Ops bridge exposes ops_pipeline_prepare with only a run ID. Preparation checks Nova's expected release against the installed bundle before fetching that exact KubeClaw revision, installing locked dependencies with lifecycle scripts disabled and invoking the registered profile. It reports candidate after checking both file hashes. It cannot grant approval or invoke a pipeline. The released profile requires a noninteractive HTTPS credential helper, a configured registry and a published digest-pinned seed.
+
+For local verification only, use an independent checkout at the reviewed revision. From the KubeClaw checkout in Nova, pass a unique run identifier, the absolute path to the project checkout and the reviewed full Git SHA. A dirty checkout or mismatched HEAD is rejected. The generated baseline has the supplied commit as its parent.
 
 ```sh
 node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-http-001 "$PROJECT_CHECKOUT" "$PROJECT_SHA"

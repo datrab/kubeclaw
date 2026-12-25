@@ -70,3 +70,23 @@ test('real subprocess boundary with stub engine, state, duplicate and stop', asy
   await until('cancelled');
   assert.equal(call('recover'),'invalid');
 });
+
+test('preparation is separate from launch and refuses to use an unverified release', async t=>{
+  const dir=mkdtempSync(tmpdir()+'/nova-prepare-');
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const program=readFileSync(new URL('../src/nova-command.txt',import.meta.url),'utf8')
+    .replaceAll('/home/node/.openclaw/workspace/ops-tests',dir)
+    .replaceAll('/runtime-config/code-bundle-manifest.json',dir+'/manifest.json');
+  const call=action=>{
+    const result=spawnSync(process.execPath,['--input-type=module','--eval',program,'--',action,request.run],{encoding:'utf8',env:{}});
+    assert.equal(result.status,0,result.stderr);
+    return JSON.parse(result.stdout).state;
+  };
+  assert.equal(call('status'),'unprepared');
+  assert.equal(call('prepare'),'preparing');
+  for(let n=0;n<40 && call('status')==='preparing';n++)await delay(50);
+  assert.equal(call('status'),'blocked_bundle');
+  assert.equal(call('prepare'),'blocked_bundle');
+  assert.equal(call('start'),'unprepared');
+  assert.throws(()=>readFileSync(dir+'/'+request.run+'/approved.json'),/ENOENT/);
+});

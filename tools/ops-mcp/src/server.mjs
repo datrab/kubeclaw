@@ -241,7 +241,7 @@ function buildServer() {
 
   if (config.policyFile && principal?.id === 'bridge-nova') {
     server.registerTool('nova_control', {
-      description: 'Operate one pre-approved Nova test in the existing Nova container.',
+      description: 'Prepare a registered candidate or operate a pre-approved Nova test in the existing Nova container.',
       inputSchema: z.strictObject({ action: z.enum(actions), run: z.string().regex(/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/) }),
       annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false },
     }, async (args,extra) => {

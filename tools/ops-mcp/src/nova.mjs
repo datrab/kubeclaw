@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs';
 
 const program = readFileSync(new URL('./nova-command.txt', import.meta.url), 'utf8');
-export const actions = ['start','status','stop','resume','recover','evidence'];
-const states = ['unprepared','prepared','starting','running','resuming','recovering','waiting','blocked','failed','succeeded','cancelled','unknown','stop_requested','busy','invalid','unavailable'];
+export const actions = ['prepare','start','status','stop','resume','recover','evidence'];
+const states = ['preparing','candidate','blocked_bundle','blocked_source','blocked_dependencies','blocked_configuration','blocked_project','blocked_validation','unprepared','prepared','starting','running','resuming','recovering','waiting','blocked','failed','succeeded','cancelled','unknown','stop_requested','busy','invalid','unavailable'];
 export async function callNova({action,run},list,exec,signal) {
   if (!actions.includes(action) || typeof run!=='string' || !/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run)) throw Error('NOVA_ARGUMENT');
   const page=await list('/api/v1/namespaces/kubeclaw/pods',{maxPages:1,pageSize:8,
