@@ -44,6 +44,7 @@ spec:
             enabled: true
           clients:
             - id: codex
+              esoDiagnostic: true
               readOnly: false
               readAllNamespaces: true
               tokenSecret: codex-ops-bearer
