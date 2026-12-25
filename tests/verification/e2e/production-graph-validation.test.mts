@@ -8,6 +8,26 @@ import path from 'node:path';
 import { spawnSync, execFileSync } from 'node:child_process';
 import { buildProgress, writeRealE2ESwarmFiles } from './real-run-workspace.mjs';
 
+import { validateDiamond } from './production-diamond.mts';
+
+test('diamond rejects serial edges, incomplete joins and overlapping ownership', () => {
+  const modules = {
+    base: { depends_on: [] },
+    left: { depends_on: ['base'], owned_paths: ['src/api'] },
+    right: { depends_on: ['base'], owned_paths: ['src/web'] },
+    zjoin: { depends_on: ['left', 'right'] },
+  };
+  validateDiamond(modules);
+  assert.throws(() => validateDiamond({ ...modules, right: { ...modules.right, depends_on: ['base', 'left'] } }), /DEPENDENCIES_INVALID/);
+  assert.throws(() => validateDiamond({ ...modules, zjoin: { depends_on: ['left'] } }), /DEPENDENCIES_INVALID/);
+  for (const file of ['src/api', 'src/api/main.js', 'src']) {
+    assert.throws(() => validateDiamond({ ...modules, right: { ...modules.right, owned_paths: [file] } }), /OWNERSHIP_OVERLAP/);
+  }
+  for (const file of ['/src/api', 'src/../api', 'src//api', './src/api']) {
+    assert.throws(() => validateDiamond({ ...modules, right: { ...modules.right, owned_paths: [file] } }), /OWNERSHIP_INVALID/);
+  }
+});
+
 // Validate the actual production graph against installed schemas; no adapters,
 // agents, model outputs or provider success results are substituted.
 test('production harness validates native module gates and rejects counter-based repair fixtures', () => {
@@ -29,8 +49,8 @@ test('production harness validates native module gates and rejects counter-based
     progress.real_e2e.coverage_base_revision = execFileSync('git', ['-C', repo, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
     writeRealE2ESwarmFiles(swarm, progress);
     fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress));
-    const run = () => spawnSync(process.execPath, [new URL('./run-v2-production-pipeline.mts', import.meta.url).pathname,
-      '--project', projectName, '--repo', repo, '--dry-run', 'true'], { encoding: 'utf8',
+    const run = (...extra: string[]) => spawnSync(process.execPath, [new URL('./run-v2-production-pipeline.mts', import.meta.url).pathname,
+      '--project', projectName, '--repo', repo, '--dry-run', 'true', ...extra], { encoding: 'utf8',
       env: { ...process.env, OPENCLAW_GATEWAY_TOKEN: 'unused-dry-run', BUSTER_V2_TOKEN: 'unused-dry-run',
         BUSTER_SOURCE_ATTESTATION_PRIVATE_KEY: 'unused-dry-run', BUSTER_GATEWAY_TOKEN: 'unused-dry-run',
         BUSTER_GATEWAY_REPOSITORY_ROOT: repo, DISCORD_WEBHOOK: 'http://127.0.0.1:9/unused',
@@ -51,6 +71,24 @@ test('production harness validates native module gates and rejects counter-based
     const modules = Object.keys(progress.modules);
     assert.deepEqual(final.input.expectedCoverage.modules.map((module: any) => module.moduleId), modules);
     assert.ok(coverageCheckStatuses(final.input.providerPlan.plan).every(check => check.state === 'ready'));
+    const parallel = run('--parallel-diamond', 'true');
+    assert.equal(parallel.status, 0, parallel.stderr + parallel.stdout);
+    const diamond = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/pipeline.json'), 'utf8'));
+    assert.equal(diamond.maxConcurrency, 2);
+    const stage = (id: string) => diamond.stages.find((s: { id: string }) => s.id === id);
+    assert.deepEqual(stage('forge-01-nginx').dependsOn, ['architecture-approval']);
+    for (const id of ['02-nginx', '03-nginx']) {
+      assert.deepEqual(stage('forge-' + id).dependsOn, ['architecture-approval', 'buster-01-nginx']);
+      assert.deepEqual(stage('buster-' + id).dependsOn, ['forge-' + id]);
+      assert.equal(stage('buster-' + id).input.providerPlan.sourceStageId, 'forge-' + id);
+      assert.ok(stage('forge-04-nginx').dependsOn.includes('buster-' + id));
+    }
+    const left = stage('forge-02-nginx').input.workspace;
+    const right = stage('forge-03-nginx').input.workspace;
+    assert.notEqual(left.workspacePath, right.workspacePath);
+    assert.notEqual(left.branch, right.branch);
+    assert.equal(left.mergeTarget, right.mergeTarget);
+    assert.equal(fs.existsSync(path.join(swarm, 'v2-runtime/runs')), false);
     const declarationPath = path.join(swarm, 'pipeline.json');
     const declaration = JSON.parse(fs.readFileSync(declarationPath, 'utf8'));
     const originalDeclaration = structuredClone(declaration);
