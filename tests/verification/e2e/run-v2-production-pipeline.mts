@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
+import { validateDiamond } from './production-diamond.mts';
 import { opsLayout, publishCandidate } from './ops-layout.mts';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -174,6 +175,11 @@ async function main(): Promise<void> {
     throw new Error('REAL_E2E_RETRY_FIXTURE_REQUIRES_COMMITTED_DEFECT');
   }
   if (moduleIds.length !== 4) throw new Error(`REAL_E2E_MODULE_TOPOLOGY_INVALID:${moduleIds.length}`);
+  const parallel = parsed['parallel-diamond'] === 'true';
+  if (parallel) {
+    if (parsed['dry-run'] !== 'true' || parsed.resume === 'true') throw new Error('DIAMOND_PREPARATION_ONLY');
+    validateDiamond(modules);
+  }
   const stateRoot = path.join(swarm, 'v2-runtime');
   const artifacts = path.join(swarm, 'artifacts', 'v2');
   const workspaces = path.join(stateRoot, 'forge-worktrees');
@@ -626,7 +632,7 @@ async function main(): Promise<void> {
       },
       execution: { maxAttempts: 2, maxRemediationCycles: 1, timeoutMs: 1_800_000 },
     });
-    previousModuleGate = `buster-${moduleId}`;
+    if (!parallel) previousModuleGate = `buster-${moduleId}`;
   }
   const reviewInput = (id: string, statement: string) => {
     const content = expectedCoverageByStage.get('final-buster')!;
@@ -716,7 +722,7 @@ async function main(): Promise<void> {
   writeJson(pipelinePath, {
     schemaVersion: 'pipeline-definition.v2',
     id: 'kubeclaw:real-production-e2e',
-    maxConcurrency: 1,
+    maxConcurrency: parallel ? 2 : 1,
     stages,
   });
   const platform = loadPlatformConfig(platformPath);
