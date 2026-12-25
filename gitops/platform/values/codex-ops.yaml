@@ -155,3 +155,15 @@ mcp:
         - get_monitoring_metrics
         - get_monitoring_alerts
         - get_hubble_flows
+    - id: bridge-nova
+      namespace: kubeclaw-ops
+      tokenSecret: ops-bridge-nova
+      podLabels:
+        app.kubernetes.io/name: ops-bridge-reader
+      readOnly: false
+      namespaces:
+        - kubeclaw
+      namespacePrefixes: []
+      exec: []
+      tools:
+        - nova_control
