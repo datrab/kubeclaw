@@ -159,9 +159,20 @@ export class NativeWorkerOwnership {
     this.#pool = new NativeWorkerResourcePool(options.cgroupRoot, options.poolLimits, options.maximumActiveScopes ?? 128);
   }
 
+  #closeForFailure(reason: string): void {
+    if (this.#closed) return;
+    this.#closed = true;
+    process.stderr.write(JSON.stringify({ event: 'native_worker_admission_failed', reason }) + '\n');
+  }
+
   isReady(): boolean {
     if (!this.#closed) {
-      try { this.#pool.verify(); } catch { this.#closed = true; }
+      try { this.#pool.verify(); } catch (error) {
+        // Never forward filesystem paths, stacks or arbitrary exception text.
+        const code = error instanceof Error ? error.message : '';
+        const known = /^WORKER_NATIVE_POOL_(?:IDENTITY_CHANGED|DOMAIN_REQUIRED|LIMIT_MISMATCH:(?:memory\.max|memory\.swap\.max|cpu\.max|pids\.max))$/u;
+        this.#closeForFailure(known.test(code) ? code : 'WORKER_NATIVE_POOL_VERIFY_FAILED');
+      }
     }
     return !this.#closed;
   }
@@ -221,7 +232,7 @@ export class NativeWorkerOwnership {
       const scope = NativeWorkerResourceScope.createReserved(this.#options.cgroupRoot, record.scopeName, requested);
       record = await this.#options.store.transition(record, 'allocated', { binding: scope.binding() });
       const lease = new NativeWorkerOwnershipLease(scope, record, this.#options, failed => {
-        if (failed) this.#closed = true;
+        if (failed) this.#closeForFailure('WORKER_NATIVE_LEASE_FINISH_FAILED');
         else { this.#leases.delete(lease); releaseCapacity(); }
       });
       this.#leases.add(lease);
@@ -233,7 +244,7 @@ export class NativeWorkerOwnership {
     } catch (error) {
       // A reservation without a committed binding can never have launched work.
       // Keep it recoverable; never reuse its name or infer completion from failure.
-      if (record?.phase === 'reserved') this.#closed = true;
+      if (record?.phase === 'reserved') this.#closeForFailure('WORKER_NATIVE_RESERVATION_FAILED');
       // Only a confirmed unused identity may return its reservation here. Once
       // allocated, the lease releases it after durable quiescence and disposal.
       if (!record || record.phase !== 'allocated') releaseCapacity();
