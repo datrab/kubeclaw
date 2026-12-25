@@ -3,18 +3,19 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "project",
+    "manifest",
     "seed"
   ],
   "properties": {
-    "project": {
-      "type": "string",
-      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,127}$"
-    },
     "seed": {
       "type": "string",
       "maxLength": 1024,
       "pattern": "@sha256:[a-f0-9]{64}$"
+    },
+    "manifest": {
+      "type": "string",
+      "maxLength": 512,
+      "pattern": "^(?:[a-zA-Z0-9_-][a-zA-Z0-9_.-]*/)*[a-zA-Z0-9_-][a-zA-Z0-9_.-]*\\.ya?ml$"
     }
   }
 }

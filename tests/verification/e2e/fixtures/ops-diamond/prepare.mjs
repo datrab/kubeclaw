@@ -19,6 +19,8 @@ process.env.REAL_E2E_HTTP_DIAMOND = '1';
 process.env.REAL_E2E_EXECUTION_BOUNDARY = 'full';
 const {buildProgress, writeRealE2ESwarmFiles, materializeManifest} = await import('../../real-run-workspace.mjs');
 const progress = buildProgress({projectName: blueprint.id, runId: run});
+// Use the existing fixture lease to allow live inspection until expiry.
+if (!mode) progress.real_e2e.kubernetes_fixture.retention_mode = 'retain';
 assert.deepEqual(Object.keys(progress.modules).sort(), blueprint.modules.map(m => m.id));
 for (const m of blueprint.modules) {
   const resolved = progress.modules[m.id];

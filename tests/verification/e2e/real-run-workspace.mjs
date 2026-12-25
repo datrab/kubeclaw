@@ -1116,7 +1116,7 @@ function instructionFiles(progress) {
     final.tests['checked-manifest'] = {
       uses: 'kubeclaw.image-manifest@1', mode: 'blocking', retries: 0,
       needs: ['container-build'], concurrencyGroup: 'manifest',
-      config: { project: progress.project, seed: fixtureConfig.image.reference },
+      config: { manifest: `${projectSrc}/k8s/deployment.yaml`, seed: fixtureConfig.image.reference },
       inputs: { image: { from: 'container-build', output: 'image' } },
     };
     final.fixtures['kubernetes-deployment'].needs.push('kubernetes-policy-security', 'image-security');

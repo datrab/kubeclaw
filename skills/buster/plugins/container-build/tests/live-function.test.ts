@@ -10,22 +10,24 @@ const manifestRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'image-manifest-'));
 try {
   const repository = path.join(manifestRoot, 'repository');
   const evidence = path.join(manifestRoot, 'evidence');
-  const folder = path.join(repository, 'Projects', 'sample', 'src', 'k8s');
+  const folder = path.join(repository, 'deploy');
   fs.mkdirSync(folder, { recursive: true });
   fs.mkdirSync(evidence);
   const seed = 'registry.test/seed@sha256:' + 'a'.repeat(64);
   const digest = 'sha256:' + 'b'.repeat(64);
   const image = { schemaVersion: 'container-image.v1', reference: 'registry.test/build@' + digest, digest };
   const manifest = path.join(folder, 'deployment.yaml');
-  const original = '        kubeclaw/e2e-target: "true"\n        - name: nginx\n          image: ' + seed + '\n';
+  const original = 'spec:\n  containers:\n    - name: web\n      image: ' + seed + '\n';
   fs.writeFileSync(manifest, original);
-  const bind = (value = image, artifactBytes = 65536) => manifestProvider().execute({
+  const bind = (value = image, artifactBytes = 65536, source = 'deploy/deployment.yaml') => manifestProvider().execute({
     workspace: { repository: 'repository', evidence: 'evidence' },
-    configuration: { values: { project: 'sample', seed } },
+    configuration: { values: { manifest: source, seed } },
     inputs: [{ name: 'image', kind: 'value', schemaId: 'kubeclaw.container-image@1', value }],
     limits: { artifactFiles: 1, artifactBytes },
   }, { workspaceRoot: manifestRoot });
   await assert.rejects(bind({ ...image, digest: 'sha256:' + 'c'.repeat(64) }), /BUILD_INVALID/);
+  await assert.rejects(bind(image, 65536, '../deployment.yaml'), /CONFIG_INVALID/);
+  await assert.rejects(bind(image, 65536, '/deploy/deployment.yaml'), /CONFIG_INVALID/);
   await assert.rejects(bind(image, 10), /MANIFEST_LIMIT/);
   fs.appendFileSync(manifest, '          image: ' + seed + '\n');
   await assert.rejects(bind(), /SEED_MISMATCH/);

@@ -4,19 +4,18 @@ const blueprint = JSON.parse(fs.readFileSync(new URL('./fixtures/ops-diamond/blu
 export const httpTasks = Object.freeze(Object.fromEntries(blueprint.modules.map(({id, task}) => [id, task])));
 
 export function httpSurface(id, base) {
-  const extra = {
-    '02-nginx': ['nginx/status.inc'],
-    '03-nginx': ['src/status.html', 'src/assets/status.js'],
-  }[id] ?? [];
-  if (!httpTasks[id]) throw new Error('HTTP_DIAMOND_UNKNOWN_MODULE');
+  const module = blueprint.modules.find(entry => entry.id === id);
+  if (!module || !base) throw new Error('HTTP_DIAMOND_UNKNOWN_MODULE');
+  const extra = module.ownedPaths.filter(file => !base.source_paths.includes(file));
+  const inherited = blueprint.modules.filter(entry => module.dependsOn.includes(entry.id))
+    .flatMap(entry => entry.provides ?? []);
   return {
     ...base,
-    role: id === '02-nginx' ? 'backend' : id === '03-nginx' ? 'frontend' : base.role,
-    source_paths: [...base.source_paths, ...extra],
+    role: module.role,
+    source_paths: [...module.ownedPaths],
     provided_surfaces: [...(base.provided_surfaces ?? []), ...extra],
-    consumed_surfaces: [...(base.consumed_surfaces ?? []),
-      ...(id === '04-nginx' ? ['nginx/status.inc', 'src/status.html', 'src/assets/status.js'] : [])],
-    summary: httpTasks[id],
+    consumed_surfaces: [...(base.consumed_surfaces ?? []), ...inherited],
+    summary: module.task,
   };
 }
 

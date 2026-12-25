@@ -20,7 +20,10 @@
         "src/content/branch-a.html",
         "nginx/status.inc"
       ],
-      "task": "Implement the backend in nginx/status.inc. Define location = /api/status with default_type application/json and return 200 JSON with exactly one key requestId set to the Nginx $request_id variable (32 lowercase hex digits). Preserve inherited headers. No static ID or request input."
+      "task": "Implement the backend in nginx/status.inc. Define location = /api/status with default_type application/json and return 200 JSON with exactly one key requestId set to the Nginx $request_id variable (32 lowercase hex digits). Preserve inherited headers. No static ID or request input.",
+      "provides": [
+        "nginx/status.inc"
+      ]
     },
     {
       "id": "03-nginx",
@@ -33,7 +36,11 @@
         "src/status.html",
         "src/assets/status.js"
       ],
-      "task": "Implement the frontend in src/status.html and src/assets/status.js. Load the external same-origin script from /assets/status.js. On page load and each click of button#refresh fetch /api/status with cache no-store, validate the successful JSON requestId as 32 lowercase hex digits and write it into output#request-id via textContent. Display a clear error for invalid responses. No inline script."
+      "task": "Implement the frontend in src/status.html and src/assets/status.js. Load the external same-origin script from /assets/status.js. On page load and each click of button#refresh fetch /api/status with cache no-store, validate the successful JSON requestId as 32 lowercase hex digits and write it into output#request-id via textContent. Display a clear error for invalid responses. No inline script.",
+      "provides": [
+        "src/status.html",
+        "src/assets/status.js"
+      ]
     },
     {
       "id": "04-nginx",

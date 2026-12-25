@@ -20,4 +20,4 @@ The generated graph is an explicit pipeline-definition.v2 graph. The native nova
 
 ## Acceptance
 
-Require real Forge changes in independent worktrees, overlapping backend and frontend execution, both Buster verdicts before integration, the exact new build digest in the policy-checked deployment artifact, two distinct request IDs displayed in the deployed browser page, Echo review, and complete observer receipts. A successful preparation or CI check is not an acceptance run.
+Require real Forge changes in independent worktrees, overlapping backend and frontend execution, both Buster verdicts before integration, the exact new build digest in the policy-checked deployment artifact, two distinct request IDs displayed in the deployed browser page, Echo review, and complete observer receipts. The live project requests the standard test namespace lease with retention until expiry (1800 seconds). Record the real namespace, service, expiry and rendered browser result before cleanup. A successful preparation or CI check is not an acceptance run.

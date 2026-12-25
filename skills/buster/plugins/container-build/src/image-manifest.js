@@ -13,13 +13,15 @@ function directory(root, relative) {
   return resolved;
 }
 
-// Only the single nginx container in the four-module fixture is supported.
+// Bind one unquoted image scalar. Kubernetes parsing and policy remain downstream.
 // Emit a new artifact. Source bytes and the checked artifact are never edited.
 export function manifestProvider() {
   return {
     async execute(invocation, context) {
-      const { project, seed } = invocation.configuration.values;
-      if (!/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,127}$/u.test(project) || !imagePattern.test(seed)) throw new Error('IMAGE_MANIFEST_CONFIG_INVALID');
+      const { manifest, seed } = invocation.configuration.values;
+      if (typeof manifest !== 'string' || manifest.length > 512 ||
+          !/^(?:[a-zA-Z0-9_-][a-zA-Z0-9_.-]*\/)*[a-zA-Z0-9_-][a-zA-Z0-9_.-]*\.ya?ml$/u.test(manifest) ||
+          typeof seed !== 'string' || !imagePattern.test(seed)) throw new Error('IMAGE_MANIFEST_CONFIG_INVALID');
       const [input] = invocation.inputs;
       const image = input?.value;
       if (invocation.inputs.length !== 1 || input?.name !== 'image' || input.kind !== 'value'
@@ -29,15 +31,16 @@ export function manifestProvider() {
       const root = fs.realpathSync(context.workspaceRoot);
       const repository = directory(root, invocation.workspace.repository);
       const evidence = directory(root, invocation.workspace.evidence);
-      const source = path.join(repository, 'Projects', project, 'src', 'k8s', 'deployment.yaml');
+      const source = path.join(repository, manifest);
       if (fs.realpathSync(source) !== source) throw new Error('IMAGE_MANIFEST_PATH_INVALID');
       const stat = fs.statSync(source);
       if (!stat.isFile() || stat.size > 65536) throw new Error('IMAGE_MANIFEST_SIZE_INVALID');
       const text = fs.readFileSync(source, 'utf8');
-      const target = '        - name: nginx\n          image: ' + seed + '\n';
-      if (text.split(target).length !== 2 || (text.match(/^\s*image:/gmu) ?? []).length !== 1
-          || !text.includes('        kubeclaw/e2e-target: "true"\n')) throw new Error('IMAGE_MANIFEST_SEED_MISMATCH');
-      const content = text.replace(target, () => target.replace(seed, image.reference));
+      const images = [...text.matchAll(/^([ \t]*(?:-[ \t]+)?image:[ \t]*)([^\r\n]*)/gmu)];
+      const target = images[0];
+      if (images.length !== 1 || !target || target[2].trimEnd() !== seed) throw new Error('IMAGE_MANIFEST_SEED_MISMATCH');
+      const start = target.index + target[1].length;
+      const content = text.slice(0, start) + image.reference + text.slice(start + seed.length);
       const size = Buffer.byteLength(content);
       if (!(invocation.limits.artifactFiles >= 1 && invocation.limits.artifactBytes >= size)) throw new Error('IMAGE_MANIFEST_LIMIT');
       const file = 'checked-deployment.yaml';
