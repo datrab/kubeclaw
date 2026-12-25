@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "commit": "85f857f4fed54bc52025ecd3925ca4e19c5cc7ff",
-  "sourceRunId": 51854446546,
+  "commit": "fe41620206b5e7240baad2761cb9c9a28cf10148",
+  "sourceRunId": 51856891168,
   "sourceRunAttempt": 1,
   "bundles": {
     "nova": {
-      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51849293150-1/nova-abd51b05423a11dc07338329c66c8a04d724fc2b.tgz",
-      "sha256": "99488dbeaaf2b7808e4fb0055d03df34cdcee1f45a73748d8a7660df09955c66",
-      "contractVersion": "v2",
-      "source": {
-        "commit": "abd51b05423a11dc07338329c66c8a04d724fc2b",
-        "sourceRunId": 51849293150,
-        "sourceRunAttempt": 1
-      }
+      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51856891168-1/nova-fe41620206b5e7240baad2761cb9c9a28cf10148.tgz",
+      "sha256": "13e93f6e82916338fc00a564c16e7f7a8fe6ff9f98c642ec715bfbc9303b3b4b",
+      "contractVersion": "v2"
     },
     "buster": {
       "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51854446546-1/buster-85f857f4fed54bc52025ecd3925ca4e19c5cc7ff.tgz",
       "sha256": "95365393d33a8236a26cc67529a277d67546e6ab4272bd9584487af27cadb6f2",
-      "contractVersion": "v2"
+      "contractVersion": "v2",
+      "source": {
+        "commit": "85f857f4fed54bc52025ecd3925ca4e19c5cc7ff",
+        "sourceRunId": 51854446546,
+        "sourceRunAttempt": 1
+      }
     },
     "prism": {
       "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51849293150-1/prism-abd51b05423a11dc07338329c66c8a04d724fc2b.tgz",
