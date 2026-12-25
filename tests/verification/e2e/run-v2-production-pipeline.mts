@@ -361,14 +361,19 @@ async function main(): Promise<void> {
       },
     },
   };
+  // Nova and Buster have different workspace volumes. Never use Buster's
+  // working directory as a local result store. Bind the response to the
+  // remote session and run, using the existing terminal-history transport.
+  const busterTarget = () => ({
+    ...runtimeTarget(busterGatewayEndpoint, busterRepositoryRoot, repo, model, thinking,
+      roles.buster, '.swarm/runtime-results', 'buster.gateway'),
+    collectorMode: false,
+    terminalOnly: true,
+  });
   const targets: Record<string, unknown> = {
     architect: runtimeTarget(gatewayEndpoint, repo, repo, model, thinking, roles.nova, '.swarm/runtime-results'),
     'echo.module-review': runtimeTarget(gatewayEndpoint, repo, repo, model, thinking, roles.echo, '.swarm/runtime-results'),
-    'buster.final': runtimeTarget(
-      busterGatewayEndpoint, busterRepositoryRoot, busterRepositoryRoot, model, thinking, roles.buster,
-      '.swarm/runtime-results', 'buster.gateway',
-      undefined, undefined,
-    ),
+    'buster.final': busterTarget(),
     'echo.final-review': runtimeTarget(gatewayEndpoint, repo, repo, model, thinking, roles.echo, '.swarm/runtime-results'),
   };
   for (const moduleId of moduleIds) {
@@ -386,18 +391,7 @@ async function main(): Promise<void> {
       roles.forge,
       workspaceResultPrefix,
     );
-    targets[`buster.${moduleId}`] = runtimeTarget(
-      busterGatewayEndpoint,
-      busterRepositoryRoot,
-      busterRepositoryRoot,
-      model,
-      thinking,
-      roles.buster,
-      '.swarm/runtime-results',
-      'buster.gateway',
-      undefined,
-      undefined,
-    );
+    targets[`buster.${moduleId}`] = busterTarget();
   }
   const pluginRoots = [
     path.join(repositoryRoot, 'skills/common/plugins'),

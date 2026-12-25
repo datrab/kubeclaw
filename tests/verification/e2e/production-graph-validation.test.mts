@@ -55,7 +55,7 @@ test('production harness validates native module gates and rejects counter-based
       '--project', projectName, '--repo', repo, '--dry-run', 'true', ...extra], { encoding: 'utf8',
       env: { ...process.env, OPENCLAW_GATEWAY_TOKEN: 'unused-dry-run', BUSTER_V2_TOKEN: 'unused-dry-run',
         BUSTER_SOURCE_ATTESTATION_PRIVATE_KEY: 'unused-dry-run', BUSTER_GATEWAY_TOKEN: 'unused-dry-run',
-        BUSTER_GATEWAY_REPOSITORY_ROOT: repo, DISCORD_WEBHOOK: 'http://127.0.0.1:9/unused',
+        BUSTER_GATEWAY_REPOSITORY_ROOT: path.join(root, 'remote-buster'), DISCORD_WEBHOOK: 'http://127.0.0.1:9/unused',
         KUBECLAW_CAPABILITY_PROVIDERS: JSON.stringify({ buster: { agentRole: 'buster', capabilities: {
           'test.plan.execute': { adapter: 'buster-plan-v1', endpoint: 'http://127.0.0.1:9' },
           'runtime.dispatch': { adapter: 'openclaw', endpoint: 'http://127.0.0.1:9' },
@@ -196,6 +196,18 @@ test('production harness validates native module gates and rejects counter-based
     const http = run('--parallel-diamond', 'true');
     assert.equal(http.status, 0, http.stderr + http.stdout);
     const httpGraph = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/pipeline.json'), 'utf8'));
+    const config = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/platform.json'), 'utf8'));
+    const targets = config.adapters['kubeclaw.runtime-dispatch:openclaw'].targets;
+    const remoteIds = Object.keys(targets).filter(id => id.startsWith('buster.'));
+    assert.equal(remoteIds.length, 5);
+    for (const id of remoteIds) {
+      assert.equal(targets[id].cwd, path.join(root, 'remote-buster'));
+      assert.equal(targets[id].repositoryRoot, repo);
+      assert.equal(targets[id].terminalOnly, true);
+      assert.equal(targets[id].collectorMode, false);
+    }
+    assert.equal(targets['forge.01-nginx'].collectorMode, true);
+    assert.equal(targets['echo.final-review'].collectorMode, true);
     const forgeInputs = httpGraph.stages.filter((s: { id: string }) => s.id.startsWith('forge-')).map((s: { input: { runId: string } }) => s.input.runId);
     assert.deepEqual(forgeInputs, Array(4).fill('ops-test-http-proof'));
     const gate = JSON.parse(fs.readFileSync(path.join(swarm, 'pipeline.json'), 'utf8')).gates['final-buster'];
