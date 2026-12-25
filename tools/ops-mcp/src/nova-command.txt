@@ -1,0 +1,92 @@
+import fs from 'node:fs';
+import {spawn} from 'node:child_process';
+import {createHash,randomUUID} from 'node:crypto';
+import {isDeepStrictEqual} from 'node:util';
+const [action,run,child]=process.argv.slice(1);
+if(!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run))process.exit(2);
+const root='/home/node/.openclaw/workspace/ops-tests/'+run;
+const status=root+'/ops-state.json', stop=root+'/stop.request';
+const exists=fs.existsSync;
+function read(path){
+  if(fs.realpathSync(path)!==path || fs.statSync(path).size>67108864)throw Error();
+  return JSON.parse(fs.readFileSync(path,'utf8'));
+}
+function write(state){
+  const temp=status+'.'+randomUUID();
+  fs.writeFileSync(temp,JSON.stringify({state,boot:process.env.HOSTNAME}),{flag:'wx',mode:0o600});
+  fs.renameSync(temp,status);
+}
+function report(state,evidence){process.stdout.write(JSON.stringify({state,evidence}));}
+async function main(){
+  if(!exists(root) || fs.realpathSync(root)!==root)return report('unprepared');
+  const platformPath=root+'/platform.json', graphPath=root+'/pipeline.json', signalPath=root+'/signal.json';
+  if(!exists(platformPath)||!exists(graphPath)||!exists(root+'/approved.json'))return report('unprepared');
+  const approval=read(root+'/approved.json');
+  if(approval.run!==run)throw Error();
+  for(const path of [platformPath,graphPath,...(action==='resume'?[signalPath]:[])]){
+    if(fs.realpathSync(path)!==path || fs.statSync(path).size>4194304 ||
+      approval[path.split('/').pop()]!==createHash('sha256').update(fs.readFileSync(path)).digest('hex'))throw Error();
+  }
+  const record=exists(status)?read(status):{state:'prepared'};
+  const active=['starting','running','resuming','recovering'].includes(record.state);
+  const state=active && record.boot!==process.env.HOSTNAME?'unknown':record.state;
+  if(action==='status')return report(state==='running'&&exists(stop)?'stop_requested':state);
+  if(action==='stop'){
+    if(state!=='running')return report('invalid');
+    try{fs.writeFileSync(stop,'',{flag:'wx'});}catch(e){if(e.code!=='EEXIST')throw e;}
+    return report('stop_requested');
+  }
+  const nova=await import('file:///app/skills/pipeline.ts');
+  const platform=nova.loadPlatformConfig(platformPath);
+  if(platform.storageRoot!==root+'/state')throw Error();
+  if(action==='evidence'){
+    const journal=platform.storageRoot+'/runs/v2-'+createHash('sha256').update(run).digest('hex');
+    const audit=nova.readPipelineAudit(journal,run);
+    const store=read(root+'/telemetry/records/store.json');
+    const events=new Map(),seen=new Set();
+    for(const {sourceRecordHash,...event} of audit.events){
+      if(!sourceRecordHash||!event.eventId||events.has(event.eventId)||event.identity.runId!==run)throw Error();
+      events.set(event.eventId,event);
+    }
+    let observed=0,unexpected=0,duplicates=0,changed=0;
+    for(const rec of store.records){
+      if(rec.stream!=='telemetry/plugin-events'||rec.owner!==run)continue;
+      const event=rec.payload.event;
+      if(rec.payload.schemaVersion!=='telemetry-envelope.v2'||event.identity.runId!==run||!event.eventId)throw Error();
+      observed++;
+      if(seen.has(event.eventId))duplicates++;
+      seen.add(event.eventId);
+      if(!events.has(event.eventId))unexpected++;
+      else if(!isDeepStrictEqual(events.get(event.eventId),event))changed++;
+    }
+    return report(state,{source:events.size,observed,unexpected,duplicates,changed,
+      missing:[...events.keys()].filter(k=>!seen.has(k)).length});
+  }
+  const graph=nova.loadPipelineDefinition(graphPath);
+  if(!child){
+    const from={start:['prepared'],resume:['waiting'],recover:['unknown']}[action];
+    if(!from?.includes(state))return report('invalid');
+    const next={start:'starting',resume:'resuming',recover:'recovering'}[action];
+    const key=action==='resume'?createHash('sha256').update(String(read(signalPath).waitId)).digest('hex'):action;
+    try{fs.mkdirSync(root+'/.claim-'+key);}catch{return report('busy');}
+    write(next);
+    const worker=spawn(process.execPath,['--input-type=module','--eval',process.execArgv[process.execArgv.indexOf('--eval')+1],'--',action,run,'worker'],
+      {detached:true,stdio:'ignore'});
+    worker.on('error',()=>write('unknown'));
+    worker.unref();
+    return report(next);
+  }
+  const controller=new AbortController();
+  let timer;
+  try{
+    if(action==='start'){
+      write('running');
+      timer=setInterval(()=>{if(exists(stop))controller.abort();},500);
+    }
+    const result=await (action==='start'?nova.runPipelineV2(platform,graph,run,controller.signal):
+      action==='resume'?nova.resumePipelineV2(platform,graph,run,read(signalPath)):
+      nova.recoverPipelineV2(platform,graph,run));
+    write(result.runId===run?result.status:'unknown');
+  }finally{clearInterval(timer);}
+}
+main().catch(()=>{if(child)write('unknown');else report('unavailable');});

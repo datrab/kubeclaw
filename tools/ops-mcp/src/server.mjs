@@ -1,3 +1,4 @@
+import { actions, callNova } from './nova.mjs';
 import { argoReview, podOwner } from './review.mjs';
 import { esoStatus } from './eso-status.mjs';
 import { BRIDGE_TOOLS, callBridge } from './secret-bridge.mjs';
@@ -237,6 +238,21 @@ function buildServer() {
       }
     });
   };
+
+  if (config.policyFile && principal?.id === 'bridge-nova') {
+    server.registerTool('nova_control', {
+      description: 'Operate one pre-approved Nova test in the existing Nova container.',
+      inputSchema: z.strictObject({ action: z.enum(actions), run: z.string().regex(/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/) }),
+      annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false },
+    }, async (args,extra) => {
+      if (activeExecs >= 4) throw Error('OPS_EXEC_BUSY');
+      activeExecs++;
+      try {
+        audit({phase:'nova-control', action:args.action, run:args.run});
+        return jsonText(await callNova(args,kubeList,execPod,extra?.signal));
+      } finally { activeExecs--; }
+    });
+  }
 
   if (config.policyFile && principal?.readAllNamespaces && principal.id === 'codex') {
     server.registerTool('get_eso_diagnostic', {
