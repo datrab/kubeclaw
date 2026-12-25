@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
 import { validateDiamond } from './production-diamond.mts';
+import { checkRepository } from './fixtures/ops-diamond/isolation.mjs';
 import { opsLayout, publishCandidate } from './ops-layout.mts';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -162,6 +163,7 @@ async function main(): Promise<void> {
   const parsed = parseProductionPipelineArgs(process.argv.slice(2));
   const projectName = parsed.project;
   const repo = path.resolve(parsed.repo ?? '');
+  if (parsed['ops-prepare'] !== undefined) checkRepository(repositoryRoot, repo);
   const model = parsed.model ?? SPARK_MODEL;
   const thinking = parsed.thinking ?? 'none';
   if (!projectName || !fs.existsSync(repo)) throw new Error('PROJECT_OR_REPOSITORY_INVALID');

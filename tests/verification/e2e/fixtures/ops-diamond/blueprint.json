@@ -1,0 +1,55 @@
+{
+  "id": "ops-diamond",
+  "modules": [
+    {
+      "id": "01-nginx",
+      "role": "foundation",
+      "dependsOn": [],
+      "ownedPaths": [
+        "nginx/default.conf"
+      ],
+      "task": "Inside the existing server block in nginx/default.conf add the directive: include /etc/nginx/api/*.inc; Preserve all headers, routes and the existing listener."
+    },
+    {
+      "id": "02-nginx",
+      "role": "backend",
+      "dependsOn": [
+        "01-nginx"
+      ],
+      "ownedPaths": [
+        "src/content/branch-a.html",
+        "nginx/status.inc"
+      ],
+      "task": "Implement the backend in nginx/status.inc. Define location = /api/status with default_type application/json and return 200 JSON with exactly one key requestId set to the Nginx $request_id variable (32 lowercase hex digits). Preserve inherited headers. No static ID or request input."
+    },
+    {
+      "id": "03-nginx",
+      "role": "frontend",
+      "dependsOn": [
+        "01-nginx"
+      ],
+      "ownedPaths": [
+        "src/assets/branch-b.css",
+        "src/status.html",
+        "src/assets/status.js"
+      ],
+      "task": "Implement the frontend in src/status.html and src/assets/status.js. Load the external same-origin script from /assets/status.js. On page load and each click of button#refresh fetch /api/status with cache no-store, validate the successful JSON requestId as 32 lowercase hex digits and write it into output#request-id via textContent. Display a clear error for invalid responses. No inline script."
+    },
+    {
+      "id": "04-nginx",
+      "role": "release-assembly",
+      "dependsOn": [
+        "01-nginx",
+        "02-nginx",
+        "03-nginx"
+      ],
+      "ownedPaths": [
+        "Dockerfile",
+        "src/index.html",
+        "src/integration/module-map.json",
+        "k8s/deployment.yaml"
+      ],
+      "task": "Package nginx/status.inc as /etc/nginx/api/status.inc using Dockerfile COPY. Add <link rel=\"alternate\" href=\"/status.html\"> to the head of src/index.html. Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER and both branch links. Do not embed run identity in the HTML."
+    }
+  ]
+}

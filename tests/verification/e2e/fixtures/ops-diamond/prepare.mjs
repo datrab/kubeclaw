@@ -1,0 +1,67 @@
+#!/usr/bin/env node
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+import { checkLocation, checkRepository } from './isolation.mjs';
+
+const [run, mode, ...extra] = process.argv.slice(2);
+if (!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run ?? '') || extra.length || (mode !== undefined && mode !== '--seed-only')) {
+  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> [--seed-only]');
+}
+const root = fileURLToPath(new URL('../../../../../', import.meta.url));
+const e2e = path.join(root, 'tests/verification/e2e');
+const blueprint = JSON.parse(fs.readFileSync(new URL('./blueprint.json', import.meta.url), 'utf8'));
+assert.equal(blueprint.id, 'ops-diamond');
+process.env.REAL_E2E_HTTP_DIAMOND = '1';
+process.env.REAL_E2E_EXECUTION_BOUNDARY = 'full';
+const {buildProgress, writeRealE2ESwarmFiles, materializeManifest} = await import('../../real-run-workspace.mjs');
+const progress = buildProgress({projectName: blueprint.id, runId: run});
+assert.deepEqual(Object.keys(progress.modules).sort(), blueprint.modules.map(m => m.id));
+for (const m of blueprint.modules) {
+  const resolved = progress.modules[m.id];
+  assert.deepEqual(resolved.owned_paths, m.ownedPaths);
+  assert.deepEqual(resolved.depends_on, m.dependsOn);
+  assert.equal(resolved.role, m.role);
+}
+const parent = mode === '--seed-only' ? process.cwd() : '/home/node/.openclaw/workspace/ops-projects';
+if (!mode) {
+  const required = ['OPENCLAW_GATEWAY_TOKEN', 'BUSTER_V2_TOKEN', 'BUSTER_SOURCE_ATTESTATION_PRIVATE_KEY',
+    'BUSTER_GATEWAY_TOKEN', 'BUSTER_GATEWAY_REPOSITORY_ROOT', 'KUBECLAW_CAPABILITY_PROVIDERS', 'DISCORD_WEBHOOK'];
+  const missing = required.filter(name => !process.env[name]);
+  for (const file of ['/app/skills/pipeline.ts', '/app/skills/plugins']) if (!fs.existsSync(file)) missing.push(file);
+  if (missing.length) throw new Error('OPS_PREREQUISITES_MISSING ' + missing.join(', '));
+  if (fs.existsSync('/home/node/.openclaw/workspace/ops-tests/' + run)) throw new Error('OPS_RUN_EXISTS');
+}
+checkLocation(root, path.join(parent, run));
+if (!fs.existsSync(parent)) fs.mkdirSync(parent, {mode:0o700});
+assert.equal(fs.realpathSync(parent), parent);
+const repo = path.join(parent, run);
+fs.mkdirSync(repo, {mode:0o700});
+const project = path.join(repo, 'Projects', blueprint.id, 'src');
+const swarm = path.join(project, '.swarm');
+fs.mkdirSync(path.dirname(project), {recursive:true});
+fs.cpSync(path.join(e2e, 'fixtures/nginx-project'), project, {recursive:true});
+fs.copyFileSync(new URL('./blueprint.json', import.meta.url), path.join(project, 'blueprint.json'));
+const git = (...args) => execFileSync('git', ['-C',repo,...args], {encoding:'utf8'}).trim();
+const commit = message => {
+  git('add','--force','--','Projects');
+  git('-c','user.name=Nova acceptance','-c','user.email=nova@example.invalid','commit','-qm',message);
+  return git('rev-parse','HEAD');
+};
+git('init','-q','-b','main');
+checkRepository(root, repo);
+progress.real_e2e.coverage_base_revision = commit('Isolated HTTP project baseline');
+materializeManifest(project, progress);
+writeRealE2ESwarmFiles(swarm, progress);
+fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress, null, 2)+'\n');
+const baseline = commit('Bind module contracts, acceptance policy and deployment seed');
+assert.equal(git('status','--porcelain'), '');
+if (!mode) {
+  execFileSync(process.execPath, [path.join(e2e,'run-v2-production-pipeline.mts'),
+    '--project', blueprint.id, '--repo', repo, '--dry-run','true','--parallel-diamond','true','--ops-prepare',run],
+    {cwd:root, stdio:'inherit'});
+}
+console.log(JSON.stringify({run, baseline, repo, status:mode ? 'seeded' : 'candidate', execution:false}));

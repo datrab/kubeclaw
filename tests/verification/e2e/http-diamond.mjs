@@ -1,10 +1,7 @@
-// Selected only when generating a fresh four-module acceptance fixture.
-export const httpTasks = Object.freeze({
-  '01-nginx': 'Inside the existing server block in nginx/default.conf add the directive: include /etc/nginx/api/*.inc; Preserve all headers, routes and the existing listener.',
-  '02-nginx': 'Implement the backend in nginx/status.inc. Define location = /api/status with default_type application/json and return 200 JSON with exactly one key requestId set to the Nginx $request_id variable (32 lowercase hex digits). Preserve inherited headers. No static ID or request input.',
-  '03-nginx': 'Implement the frontend in src/status.html and src/assets/status.js. Load the external same-origin script from /assets/status.js. On page load and each click of button#refresh fetch /api/status with cache no-store, validate the successful JSON requestId as 32 lowercase hex digits and write it into output#request-id via textContent. Display a clear error for invalid responses. No inline script.',
-  '04-nginx': 'Package nginx/status.inc as /etc/nginx/api/status.inc using Dockerfile COPY. Add <link rel="alternate" href="/status.html"> to the head of src/index.html. Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER and both branch links. Do not embed run identity in the HTML.',
-});
+import fs from 'node:fs';
+
+const blueprint = JSON.parse(fs.readFileSync(new URL('./fixtures/ops-diamond/blueprint.json', import.meta.url), 'utf8'));
+export const httpTasks = Object.freeze(Object.fromEntries(blueprint.modules.map(({id, task}) => [id, task])));
 
 export function httpSurface(id, base) {
   const extra = {

@@ -8,6 +8,7 @@ import path from 'node:path';
 import { spawnSync, execFileSync } from 'node:child_process';
 import { buildProgress, writeRealE2ESwarmFiles } from './real-run-workspace.mjs';
 
+import { checkRepository } from './fixtures/ops-diamond/isolation.mjs';
 import { validateDiamond } from './production-diamond.mts';
 
 test('diamond rejects serial edges, incomplete joins and overlapping ownership', () => {
@@ -42,7 +43,8 @@ test('production harness validates native module gates and rejects counter-based
   process.env.REAL_E2E_DEPLOYMENT_IMAGE = `registry.example.test:5443/library/nginx@sha256:${'a'.repeat(64)}`;
   try {
     fs.cpSync(new URL('./fixtures/nginx-project', import.meta.url), source, { recursive: true });
-    const progress = buildProgress({ projectName, runId: 'run:production-graph' });
+    const runId = 'run:production-graph';
+    const progress = buildProgress({ projectName, runId });
     execFileSync('git', ['init', '-q', repo]);
     execFileSync('git', ['-C', repo, 'add', '.']);
     execFileSync('git', ['-C', repo, '-c', 'user.name=Graph', '-c', 'user.email=graph@example.invalid', 'commit', '-qm', 'fixture']);
@@ -85,7 +87,7 @@ test('production harness validates native module gates and rejects counter-based
     }
     const integrationTask = stage('forge-04-nginx').input.task;
     assert.match(integrationTask, /Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER/);
-    assert.ok(!integrationTask.includes(progress.run_id));
+    assert.ok(!integrationTask.includes(runId));
     const page = path.join(source, 'src/index.html');
     const originalHtml = fs.readFileSync(page, 'utf8');
     try {
@@ -93,7 +95,7 @@ test('production harness validates native module gates and rejects counter-based
       assert.notEqual(composed, originalHtml);
       fs.writeFileSync(page, composed);
       execFileSync('npm', ['run', 'verify:04-nginx'], { cwd: source, stdio: 'pipe' });
-      fs.writeFileSync(page, composed.replace('REAL_E2E_RUN_ID_PLACEHOLDER', progress.run_id));
+      fs.writeFileSync(page, composed.replace('REAL_E2E_RUN_ID_PLACEHOLDER', runId));
       const wrong = spawnSync('npm', ['run', 'verify:04-nginx'], { cwd: source, encoding: 'utf8' });
       assert.notEqual(wrong.status, 0);
       assert.match(wrong.stderr, /html run id placeholder/);
@@ -108,7 +110,8 @@ test('production harness validates native module gates and rejects counter-based
     assert.equal(fs.existsSync(path.join(swarm, 'v2-runtime/runs')), false);
     const manifestFile = path.join(source, 'k8s/deployment.yaml');
     const template = fs.readFileSync(manifestFile, 'utf8');
-    const reference = progress.real_e2e.kubernetes_fixture.image.reference;
+    const reference = process.env.REAL_E2E_DEPLOYMENT_IMAGE;
+    assert.ok(reference);
     const manifest = template.replace('real-pipeline-e2e-nginx:verification', reference)
       .replace('    spec:\n      containers:', '        kubeclaw/e2e-target: "true"\n    spec:\n      containers:')
       .replace('      port: 80\n', '      port: 18080\n');
@@ -130,6 +133,26 @@ test('production harness validates native module gates and rejects counter-based
       fs.writeFileSync(manifestFile, template);
       fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress));
     }
+    const prepare = new URL('./fixtures/ops-diamond/prepare.mjs', import.meta.url).pathname;
+    const seedArgs = [prepare, 'ops-test-ci-project', '--seed-only'];
+    const seed = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8' });
+    assert.equal(seed.status, 0, seed.stderr);
+    const isolated = path.join(root, 'ops-test-ci-project');
+    assert.equal(execFileSync('git', ['-C', isolated, 'status', '--porcelain'], { encoding: 'utf8' }), '');
+    assert.equal(execFileSync('git', ['-C', isolated, 'remote'], { encoding: 'utf8' }), '');
+    checkRepository(repo, isolated);
+    assert.throws(() => checkRepository(repo, repo), /OPS_PROJECT_NOT_ISOLATED/);
+    execFileSync('git', ['-C', isolated, 'remote', 'add', 'origin', repo]);
+    assert.throws(() => checkRepository(repo, isolated), /OPS_PROJECT_NOT_ISOLATED/);
+    execFileSync('git', ['-C', isolated, 'remote', 'remove', 'origin']);
+    const isolatedSource = path.join(isolated, 'Projects/ops-diamond/src');
+    const seeded = JSON.parse(fs.readFileSync(path.join(isolatedSource, '.swarm/progress.json'), 'utf8'));
+    assert.equal(seeded.real_e2e.http_diamond, true);
+    assert.equal(seeded.run_id, 'ops-test-ci-project');
+    assert.match(fs.readFileSync(path.join(isolatedSource, 'k8s/deployment.yaml'), 'utf8'), /port: 18080/);
+    const duplicate = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8' });
+    assert.notEqual(duplicate.status, 0);
+    assert.match(duplicate.stderr, /EEXIST/);
     // Generate the opt-in profile in a separate process to avoid changing
     // fixture policy for the regular graph and its negative controls below.
     const generator = new URL('./real-run-workspace.mjs', import.meta.url).href;
@@ -146,6 +169,14 @@ test('production harness validates native module gates and rejects counter-based
     const http = run('--parallel-diamond', 'true');
     assert.equal(http.status, 0, http.stderr + http.stdout);
     const httpGraph = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/pipeline.json'), 'utf8'));
+    const gate = JSON.parse(fs.readFileSync(path.join(swarm, 'pipeline.json'), 'utf8')).gates['final-buster'];
+    const binding = gate.tests['checked-manifest'];
+    const deployed = gate.fixtures['kubernetes-deployment'];
+    assert.equal(binding.uses, 'kubeclaw.image-manifest@1');
+    assert.deepEqual(binding.inputs.image, { from: 'container-build', output: 'image' });
+    assert.deepEqual(binding.inputs.image, deployed.inputs.image);
+    assert.ok(deployed.needs.includes('kubernetes-policy-security'));
+    assert.deepEqual(deployed.inputs['checked-manifest'], gate.tests['kubernetes-policy-security'].inputs['checked-manifest']);
     const task = (id: string) => httpGraph.stages.find((s: { id: string }) => s.id === id).input.task;
     assert.match(task('forge-02-nginx'), /nginx\/status\.inc/);
     assert.match(task('forge-03-nginx'), /src\/assets\/status\.js/);

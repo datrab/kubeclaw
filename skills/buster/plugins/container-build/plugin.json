@@ -27,6 +27,51 @@
         "onFail": ["log"],
         "onError": ["log"]
       }
+    },
+    {
+      "id": "image-manifest",
+      "contractId": "kubeclaw.image-manifest@1",
+      "kind": "test",
+      "module": "src/image-manifest.js",
+      "export": "manifestProvider",
+      "configSchema": "schemas/image-manifest.schema.json",
+      "inputs": [
+        {
+          "name": "image",
+          "kind": "value",
+          "required": true,
+          "schemaId": "kubeclaw.container-image@1"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "artifact-1",
+          "kind": "artifact",
+          "required": true,
+          "mediaTypes": [
+            "application/vnd.kubeclaw.checked-kubernetes-yaml"
+          ]
+        }
+      ],
+      "requiredCapabilities": [],
+      "retrySafe": true,
+      "matrixFields": [],
+      "reportFormats": [],
+      "evidenceTypes": [
+        "artifact",
+        "log"
+      ],
+      "evidenceDefaults": {
+        "onPass": [
+          "artifact"
+        ],
+        "onFail": [
+          "log"
+        ],
+        "onError": [
+          "log"
+        ]
+      }
     }
   ]
 }
