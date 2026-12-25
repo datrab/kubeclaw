@@ -196,7 +196,7 @@ export function platformServices(versions, repository) {
     metadata:{name:'ops-bridge-'+part,namespace:'argocd'},
     spec:{
       project:part==='network'?'ps-bao':'ps-bridge',
-      source:{repoURL:privateSource,targetRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
+      source:{repoURL:privateSource,targetRevision:part==='runtime'?'e0285a32dc6871e4765e230ec702a1ad73431916':'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
         path:'bridge',directory:{recurse:false,include:part+'.yaml'}},
       destination:{server,namespace:part==='network'?'platform-secrets':'platform-tunnel'},
       syncPolicy:{syncOptions:['FailOnSharedResource=true','Prune=false']},
