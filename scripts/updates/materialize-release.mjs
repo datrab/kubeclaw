@@ -47,6 +47,9 @@ for (const role of family === 'ops' ? ['ops'] : ['nova', 'buster', 'prism-agent'
   }
   const output = `# Generated from release ${release.commit} and byte-matched source configuration; do not edit.\n${yaml.dump(values, { lineWidth: 120, noRefs: true })}`;
   const file = `releases/values/${role}.yaml`;
-  if (process.argv.includes('--check')) { if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== output) throw new Error(`Release values drift: ${file}`); }
-  else fs.writeFileSync(file, output);
+  if (process.argv.includes('--check')) {
+    if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== output) {
+      throw new Error(`Release values drift: ${file}. Regenerate from the selected receipt with node scripts/updates/materialize-release.mjs --family=${family}`);
+    }
+  } else fs.writeFileSync(file, output);
 }
