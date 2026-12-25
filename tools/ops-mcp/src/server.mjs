@@ -1,3 +1,4 @@
+import { esoStatus } from './eso-status.mjs';
 import { BRIDGE_TOOLS, callBridge } from './secret-bridge.mjs';
 import { readHost } from './host-status.mjs';
 import { boundedUtf8, logObservation } from './diagnostics.mjs';
@@ -234,6 +235,13 @@ function buildServer() {
       }
     });
   };
+
+  if (config.policyFile && principal?.readAllNamespaces && principal.id === 'codex') {
+    server.registerTool('get_eso_diagnostic', {
+      description: 'Latest tunnel ExternalSecret error category in the last 15 minutes. Historical, not a readiness check.',
+      inputSchema: z.strictObject({}), annotations: { readOnlyHint: true },
+    }, async () => jsonText(await esoStatus(kubeRequest)));
+  }
 
   if (config.policyFile && process.env.OPS_SECRET_BRIDGE === '1') {
     for (const name of BRIDGE_TOOLS) {

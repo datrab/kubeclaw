@@ -34,7 +34,11 @@
 {{- if not (has (lower .namespacePrefix) $.Values.rbac.namespacePrefixes) -}}{{- fail "MCP exec prefix is outside rbac.namespacePrefixes" -}}{{- end -}}
 {{- else if not (has .namespace $.Values.rbac.execNamespaces) -}}{{- fail "MCP exec grant is outside rbac.execNamespaces" -}}{{- end -}}
 {{- end -}}
-{{- $clients = append $clients (dict "id" .id "readOnly" (.readOnly | default false) "tokenFile" (printf "/var/run/ops-clients/%s/token" .id) "namespaces" .namespaces "readAllNamespaces" (.readAllNamespaces | default false) "namespacePrefixes" (.namespacePrefixes | default list) "tools" .tools "exec" .exec) -}}
+{{- $granted := .tools -}}
+{{- if and (eq .id "codex") .readAllNamespaces .esoDiagnostic -}}
+{{- $granted = append $granted "get_eso_diagnostic" | uniq -}}
+{{- end -}}
+{{- $clients = append $clients (dict "id" .id "readOnly" (.readOnly | default false) "tokenFile" (printf "/var/run/ops-clients/%s/token" .id) "namespaces" .namespaces "readAllNamespaces" (.readAllNamespaces | default false) "namespacePrefixes" (.namespacePrefixes | default list) "tools" $granted "exec" .exec) -}}
 {{- end -}}
 apiVersion: v1
 kind: ConfigMap

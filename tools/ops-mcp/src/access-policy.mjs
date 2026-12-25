@@ -7,7 +7,7 @@ import { createBearerAuthorization } from './authentication.mjs';
 export const HOST_TOOLS = Object.freeze(['get_secrets_encryption_status', 'get_host_resources', 'get_host_storage',
   'get_host_services', 'get_host_updates', 'get_host_health']);
 export const requestIdentity = new AsyncLocalStorage();
-export const READ_ONLY_TOOLS = Object.freeze([...BRIDGE_TOOLS.filter(t=>t!=='ops_secret_apply'), ...HOST_TOOLS, 'platform_cluster_state', 'platform_network_state', 'list_argocd_applications',
+export const READ_ONLY_TOOLS = Object.freeze(['get_eso_diagnostic', ...BRIDGE_TOOLS.filter(t=>t!=='ops_secret_apply'), ...HOST_TOOLS, 'platform_cluster_state', 'platform_network_state', 'list_argocd_applications',
   'namespace_overview', 'get_pod', 'get_events', 'get_pod_logs', 'get_hubble_flows', 'get_pod_metrics',
   'get_resource_inventory', 'get_monitoring_metrics', 'get_monitoring_alerts']);
 export const TOOL_NAMES = [...READ_ONLY_TOOLS, 'ops_secret_apply', 'exec_pod'];
@@ -69,7 +69,7 @@ export function createAccessPolicy(config) {
     // never enabled by the old shared bearer configuration.
     const bearer = createBearerAuthorization(config.bearer);
     return { ready: () => bearer.ready(), authenticate: header => bearer.authorized(header)
-      ? { id: 'legacy-observer', namespaces: config.namespaces, tools: TOOL_NAMES.filter(x => !BRIDGE_TOOLS.includes(x) && !HOST_TOOLS.includes(x) && x !== 'exec_pod' && (config.localOnly || !x.startsWith('platform_'))), exec: [] } : null };
+      ? { id: 'legacy-observer', namespaces: config.namespaces, tools: TOOL_NAMES.filter(x => x !== 'get_eso_diagnostic' && !BRIDGE_TOOLS.includes(x) && !HOST_TOOLS.includes(x) && x !== 'exec_pod' && (config.localOnly || !x.startsWith('platform_'))), exec: [] } : null };
   }
   if (config.bearer.file || config.bearer.token) throw new Error('Do not combine a client policy with a shared bearer');
   const load = () => {
@@ -99,6 +99,7 @@ export function createAccessPolicy(config) {
 }
 
 export function authorizeTool(client, tool, args, argoNamespace) {
+  if (tool === 'get_eso_diagnostic' && (!client?.readAllNamespaces || client.id !== 'codex')) throw Error('OPS_TOOL_FORBIDDEN');
   if (HOST_TOOLS.includes(tool) && !client?.readAllNamespaces) throw new Error('OPS_TOOL_FORBIDDEN');
   if (client?.readOnly && !READ_ONLY_TOOLS.includes(tool)) throw new Error('OPS_TOOL_FORBIDDEN');
   if (tool === 'platform_cluster_state' && args.node && !client?.readAllNamespaces) throw new Error('OPS_TOOL_FORBIDDEN');
