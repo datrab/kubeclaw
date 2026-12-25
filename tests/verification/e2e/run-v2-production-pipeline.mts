@@ -20,8 +20,10 @@ import {
 } from '../../../skills/nova/core/src/index.ts';
 import { loadPlatformConfig } from '../../../skills/common/plugin-runtime/foundation/config/platform.ts';
 import { canonicalJson, type ResumeSignal } from '../../../skills/common/plugin-runtime/sdk/src/index.ts';
+import { httpTasks } from './http-diamond.mjs';
 import { parseProductionPipelineArgs } from './production-pipeline-args.mts';
 import { parseCapabilityProviders, resolveProviderCapability } from './provider-catalog.mjs';
+import { installedNovaPlatform, validateInstalledNova } from './ops-layout.mts';
 import { writeRunLintPolicy } from './manifest-lint-production.mts';
 import { readApprovalDecisionForWait } from './approval-decision-store.mts';
 
@@ -58,9 +60,10 @@ function moduleTask(
   module: Record<string, any>,
   projectRelative: string,
   runId: string,
+  httpDiamond: boolean,
 ): string {
   const owned = Array.isArray(module.owned_paths) ? module.owned_paths : [];
-  const mutation = moduleId === '01-nginx'
+  const mutation = httpDiamond ? (httpTasks as Record<string, string>)[moduleId]! : moduleId === '01-nginx'
     ? 'Add a comment containing the run ID to nginx/default.conf without changing its serving behavior.'
     : moduleId === '02-nginx'
       ? 'Add a data-run marker containing the run ID to src/content/branch-a.html.'
@@ -73,7 +76,7 @@ function moduleTask(
     `Within that project, your owned paths are exactly: ${owned.join(', ')}.`,
     `In changedPaths, return every changed file relative to the Git repository root; prefix these project paths with ${projectRelative}/.`,
     mutation,
-    moduleId === '04-nginx' ? 'Keep run identity out of the HTML source.' : `Use run ID ${runId}.`,
+    httpDiamond || moduleId === '04-nginx' ? 'Keep run identity out of the HTML source.' : `Use run ID ${runId}.`,
     `Run: npm run verify:${moduleId} from ${projectRelative}.`,
     'Do not commit; the v2 Git capability owns commit, merge, and cleanup.',
     'Return ready_for_testing only after a real edit and the real verification command passes.',
@@ -176,6 +179,9 @@ async function main(): Promise<void> {
   }
   if (moduleIds.length !== 4) throw new Error(`REAL_E2E_MODULE_TOPOLOGY_INVALID:${moduleIds.length}`);
   const parallel = parsed['parallel-diamond'] === 'true';
+  const httpDiamond = progress.real_e2e?.http_diamond === true;
+  if (httpDiamond !== fs.existsSync(path.join(swarm, 'http-diamond.json'))) throw new Error('HTTP_DIAMOND_PROFILE_MISMATCH');
+  if (httpDiamond && (!parallel || moduleIds.join(',') !== Object.keys(httpTasks).join(','))) throw new Error('HTTP_DIAMOND_TOPOLOGY_REQUIRED');
   if (parallel) {
     if (parsed['dry-run'] !== 'true' || parsed.resume === 'true') throw new Error('DIAMOND_PREPARATION_ONLY');
     validateDiamond(modules);
@@ -447,7 +453,7 @@ async function main(): Promise<void> {
   );
   const platformPath = path.join(ops?.root ?? stateRoot, 'platform.json');
   const pipelinePath = path.join(ops?.root ?? stateRoot, 'pipeline.json');
-  writeJson(platformPath, {
+  const platformConfig = {
     schemaVersion: 'pipeline-platform.v2',
     installationRoots: pluginRoots,
     trustedBuiltinRoots: pluginRoots,
@@ -551,7 +557,8 @@ async function main(): Promise<void> {
     shutdownTimeoutMs: 30_000,
     orchestratorIssuerId: roles.nova,
     administrativeDecisionIssuers: [],
-  });
+  };
+  writeJson(platformPath, ops ? installedNovaPlatform(platformConfig) : platformConfig);
   const stages: Array<Record<string, unknown>> = [
     {
       id: 'architecture',
@@ -606,7 +613,7 @@ async function main(): Promise<void> {
         moduleId,
         attempt: 1,
         headBefore,
-        task: moduleTask(moduleId, module, projectRelative, runId),
+        task: moduleTask(moduleId, module, projectRelative, runId, httpDiamond),
         workspace: {
           repositoryRoot: repo,
           workspacePath,
@@ -725,11 +732,20 @@ async function main(): Promise<void> {
     maxConcurrency: parallel ? 2 : 1,
     stages,
   });
+  if (ops) {
+    const validation = await validateInstalledNova(ops.root);
+    publishCandidate(ops.root, runId);
+    process.stdout.write(JSON.stringify({
+      schemaVersion: 'real-production-pipeline-validation.v2', model, graphStageCount: stages.length,
+      conditionalStageCount: stages.filter((stage) => stage.activation !== undefined).length,
+      ...validation,
+    }) + '\n');
+    return;
+  }
   const platform = loadPlatformConfig(platformPath);
   const definition = loadPipelineDefinition(pipelinePath);
   if (parsed['dry-run'] === 'true') {
     const validation = await validatePipelineRuntimeV2(platform, definition);
-    if (ops) publishCandidate(ops.root, runId);
     process.stdout.write(`${JSON.stringify({
       schemaVersion: 'real-production-pipeline-validation.v2',
       model,

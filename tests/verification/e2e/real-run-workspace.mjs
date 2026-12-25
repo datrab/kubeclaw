@@ -13,6 +13,7 @@ import {
 } from './failure-scenarios.mjs';
 import { expandSwarmConfig } from './support/platform-config.ts';
 import { realE2ERegistryTarget, realE2EDeploymentImage } from './registry-target.mjs';
+import { browserProof, httpSurface, httpTasks } from './http-diamond.mjs';
 import { fixtureCoverage } from './fixture-coverage.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -128,7 +129,10 @@ function canonicalModuleIds(moduleIds) {
   return ids.length ? ids : [REAL_E2E_MODULE_ID];
 }
 
+const httpDiamond = process.env.REAL_E2E_HTTP_DIAMOND === '1';
+
 function moduleSurface(moduleId) {
+  if (httpDiamond) return httpSurface(moduleId, REAL_E2E_MODULE_SURFACES[moduleId]);
   return REAL_E2E_MODULE_SURFACES[moduleId] || Object.freeze({
     role: 'module',
     source_paths: Object.freeze(['src']),
@@ -770,6 +774,7 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
   const projectSrc = `Projects/${projectName}/src`;
   const releaseCandidateImage = realE2EDeploymentImage().reference;
   const progressModuleIds = canonicalModuleIds(moduleIds);
+  if (httpDiamond && progressModuleIds.join(',') !== REAL_E2E_SEED_MODULE_IDS.join(',')) throw new Error('HTTP_DIAMOND_REQUIRES_FOUR_MODULES');
   const contracts = buildRealE2EContractCatalog({ projectName, projectSrc, releaseCandidateImage, moduleIds: progressModuleIds });
   const modules = Object.fromEntries(progressModuleIds.map((moduleId) => [
     moduleId,
@@ -832,6 +837,7 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
       },
     },
     real_e2e: {
+      ...(httpDiamond ? { http_diamond: true } : {}),
       execution_boundary: executionBoundary,
       module_scope: [...progressModuleIds],
       kubernetes_fixture: {
@@ -1328,11 +1334,21 @@ function moduleInstructionFiles(progress) {
 }
 
 export function writeRealE2ESwarmFiles(swarmDir, progress) {
+  if (httpDiamond !== (progress.real_e2e?.http_diamond === true)) throw new Error('HTTP_DIAMOND_PROFILE_MISMATCH');
   const baseRevision = progress.real_e2e?.coverage_base_revision;
   if (typeof baseRevision !== 'string' || !/^[a-f0-9]{40}([a-f0-9]{24})?$/u.test(baseRevision)) throw new Error('REAL_E2E_COVERAGE_BASE_REQUIRED');
   // Reuse the captured baseline on resume; never silently refresh its policy.
   execFileSync('git', ['merge-base', '--is-ancestor', baseRevision, 'HEAD'], { cwd: fs.existsSync(swarmDir) ? swarmDir : path.dirname(swarmDir), stdio: 'pipe' });
-  for (const [relativePath, contents] of Object.entries({ ...instructionFiles(progress), ...moduleInstructionFiles(progress) })) {
+  const files = { ...instructionFiles(progress), ...moduleInstructionFiles(progress) };
+  if (httpDiamond) {
+    files['e2e/home.spec.ts'] += browserProof;
+    files['ARCHITECTURE.md'] += '\n## HTTP contract\n\n' + Object.values(httpTasks).join('\n\n') + '\n';
+    for (const [id, task] of Object.entries(httpTasks)) {
+      files['modules/' + id + '/FORGE.md'] += '\nRequired HTTP implementation: ' + task + '\n';
+    }
+    files['http-diamond.json'] = JSON.stringify({ schemaVersion: 'http-diamond.v1' });
+  }
+  for (const [relativePath, contents] of Object.entries(files)) {
     writeText(path.join(swarmDir, relativePath), contents);
   }
 }
@@ -1567,6 +1583,7 @@ export async function createRealE2ERunWorkspace({ mode = 'full', scenarioId = 's
   if (typeof deploymentImage !== 'string' || !/@sha256:[a-f0-9]{64}$/u.test(deploymentImage)) {
     throw new Error('real E2E workspace requires an immutable Kubernetes deployment image');
   }
+  progress.real_e2e.manifest_materialized = true;
   const deploymentManifestPath = path.join(projectSrc, 'k8s', 'deployment.yaml');
   fs.writeFileSync(deploymentManifestPath, fs.readFileSync(deploymentManifestPath, 'utf8')
     .replace('real-pipeline-e2e-nginx:verification', deploymentImage)

@@ -106,6 +106,57 @@ test('production harness validates native module gates and rejects counter-based
     assert.notEqual(left.branch, right.branch);
     assert.equal(left.mergeTarget, right.mergeTarget);
     assert.equal(fs.existsSync(path.join(swarm, 'v2-runtime/runs')), false);
+    const manifestFile = path.join(source, 'k8s/deployment.yaml');
+    const template = fs.readFileSync(manifestFile, 'utf8');
+    const reference = progress.real_e2e.kubernetes_fixture.image.reference;
+    const manifest = template.replace('real-pipeline-e2e-nginx:verification', reference)
+      .replace('    spec:\n      containers:', '        kubeclaw/e2e-target: "true"\n    spec:\n      containers:')
+      .replace('      port: 80\n', '      port: 18080\n');
+    const verifyIntegration = (yaml: string) => {
+      fs.writeFileSync(manifestFile, yaml);
+      return spawnSync(process.execPath, ['scripts/verify-fixture.mjs', '--module', '04-nginx'], { cwd: source, encoding: 'utf8' });
+    };
+    try {
+      assert.notEqual(verifyIntegration(manifest).status, 0);
+      fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify({
+        ...progress, real_e2e: { ...progress.real_e2e, manifest_materialized: true },
+      }));
+      const pinned = verifyIntegration(manifest);
+      assert.equal(pinned.status, 0, pinned.stderr);
+      assert.match(verifyIntegration(manifest.replace(reference, reference.slice(0, -1) + 'b')).stderr, /materialized image/);
+      assert.match(verifyIntegration(manifest.replace('port: 18080', 'port: 80')).stderr, /service target port/);
+      assert.match(verifyIntegration(manifest.replace('kubeclaw/e2e-target: "true"', '')).stderr, /deployment target marker/);
+    } finally {
+      fs.writeFileSync(manifestFile, template);
+      fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress));
+    }
+    // Generate the opt-in profile in a separate process to avoid changing
+    // fixture policy for the regular graph and its negative controls below.
+    const generator = new URL('./real-run-workspace.mjs', import.meta.url).href;
+    execFileSync(process.execPath, ['--input-type=module', '--eval', `
+      const {buildProgress, writeRealE2ESwarmFiles} = await import(process.argv[1]);
+      const fs = await import('node:fs');
+      const p = buildProgress({projectName:process.argv[2], runId:'ops-test-http-proof'});
+      p.real_e2e.coverage_base_revision = process.argv[3];
+      writeRealE2ESwarmFiles(process.argv[4], p);
+      fs.writeFileSync(process.argv[4] + '/progress.json', JSON.stringify(p));
+    `, generator, projectName, progress.real_e2e.coverage_base_revision, swarm], {
+      env: { ...process.env, REAL_E2E_HTTP_DIAMOND: '1' },
+    });
+    const http = run('--parallel-diamond', 'true');
+    assert.equal(http.status, 0, http.stderr + http.stdout);
+    const httpGraph = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/pipeline.json'), 'utf8'));
+    const task = (id: string) => httpGraph.stages.find((s: { id: string }) => s.id === id).input.task;
+    assert.match(task('forge-02-nginx'), /nginx\/status\.inc/);
+    assert.match(task('forge-03-nginx'), /src\/assets\/status\.js/);
+    assert.match(task('forge-04-nginx'), /COPY/);
+    assert.match(fs.readFileSync(path.join(swarm, 'e2e/home.spec.ts'), 'utf8'), /not.toEqual\(initial\)/);
+    const incomplete = spawnSync(process.execPath, ['scripts/verify-fixture.mjs', '--module', '02-nginx'], { cwd: source, encoding: 'utf8' });
+    assert.notEqual(incomplete.status, 0);
+    assert.match(incomplete.stderr, /status\.inc/);
+    fs.unlinkSync(path.join(swarm, 'http-diamond.json'));
+    writeRealE2ESwarmFiles(swarm, progress);
+    fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress));
     const declarationPath = path.join(swarm, 'pipeline.json');
     const declaration = JSON.parse(fs.readFileSync(declarationPath, 'utf8'));
     const originalDeclaration = structuredClone(declaration);

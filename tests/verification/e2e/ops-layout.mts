@@ -22,3 +22,26 @@ export function publishCandidate(root: string, run: string) {
   const candidate = { run, 'platform.json': digest('platform.json'), 'pipeline.json': digest('pipeline.json') };
   fs.writeFileSync(path.join(root, 'candidate.json'), JSON.stringify(candidate) + '\n', { flag: 'wx', mode: 0o600 });
 }
+
+export function installedNovaPlatform(config: Record<string, any>) {
+  // Buster executes the resolved plan remotely. No local command execution in Nova.
+  const providers = { ...config.providers };
+  const adapters = { ...config.adapters };
+  delete providers['command.execute'];
+  delete adapters['kubeclaw.command-runner:command'];
+  if (providers['test.plan.execute'] !== 'kubeclaw.remote-test-gate:plan') {
+    throw new Error('OPS_REMOTE_GATE_REQUIRED');
+  }
+  const roots = ['/app/skills/plugins'];
+  return { ...config, installationRoots: roots, trustedBuiltinRoots: roots, adapters, providers };
+}
+
+export async function validateInstalledNova(root: string) {
+  // Resolve the installed facade exactly as the production Ops controller does.
+  const entrypoint = 'file:///app/skills/pipeline.ts';
+  const engine = await import(entrypoint);
+  const platform = engine.loadPlatformConfig(path.join(root, 'platform.json'));
+  if (platform.storageRoot !== path.join(root, 'state')) throw new Error('OPS_STORAGE_ROOT_INVALID');
+  const graph = engine.loadPipelineDefinition(path.join(root, 'pipeline.json'));
+  return engine.validatePipelineRuntimeV2(platform, graph);
+}
