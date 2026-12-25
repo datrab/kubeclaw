@@ -130,7 +130,7 @@ export function platformServices(versions, repository) {
       project: registrationProject.metadata.name,
       source: {
         repoURL: privateSource,
-        targetRevision: '634da500d1a2dd7e90c9c74534d407614da7521e',
+        targetRevision: 'b495533259312e32fd0fb06d560f14ad492bde22',
         path: 'gitops/secret-management',
         directory: {recurse: false, include: 'applications.yaml'},
       },
@@ -210,7 +210,7 @@ export function platformServices(versions, repository) {
     metadata:{name:'ops-bridge-'+part,namespace:'argocd'},
     spec:{
       project:part==='link'?'ps-ops-link':part==='network'?'ps-bao':'ps-bridge',
-      source:{repoURL:privateSource,targetRevision:['runtime','link'].includes(part)?readerRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
+      source:{repoURL:privateSource,targetRevision:part==='runtime'?'fe004280bd449b4d47bc1f639fc4994ad763f1b6':part==='link'?readerRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
         path:'bridge',directory:{recurse:false,include:part+'.yaml'}},
       destination:{server,namespace:part==='link'?'kubeclaw-ops':part==='network'?'platform-secrets':'platform-tunnel'},
       syncPolicy:{syncOptions:['FailOnSharedResource=true','Prune=false']},
