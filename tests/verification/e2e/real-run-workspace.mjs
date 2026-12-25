@@ -12,7 +12,7 @@ import {
   validateRealE2EScenarioSetup,
 } from './failure-scenarios.mjs';
 import { expandSwarmConfig } from './support/platform-config.ts';
-import { realE2ERegistryTarget, realE2EDeploymentImage } from './registry-target.mjs';
+import { realE2ERegistryTarget, realE2EDeploymentImage, pinnedBuildInput } from './registry-target.mjs';
 import { browserProof, httpSurface, httpTasks } from './http-diamond.mjs';
 import { fixtureCoverage } from './fixture-coverage.mjs';
 
@@ -718,7 +718,7 @@ function moduleServeConfig({ moduleId, projectSrc, releaseCandidateImage }) {
     type: 'server',
     project_dir: projectSrc,
     start_cmd: 'nginx -g "daemon off;"',
-    image: releaseCandidateImage,
+    ...(httpDiamond ? {} : { image: releaseCandidateImage }),
     port: 8080,
     dockerfile: `${projectSrc}/Dockerfile`,
     build_context: projectSrc,
@@ -764,7 +764,7 @@ function buildModuleProgress({ moduleId, moduleIds, projectSrc, releaseCandidate
   };
 }
 
-export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SEED_MODULE_IDS } = {}) {
+export function buildProgress({ projectName, runId = '', sourceDockerfile = null, moduleIds = REAL_E2E_SEED_MODULE_IDS } = {}) {
   const model = e2eModel();
   const thinking = e2eThinking();
   const moduleTimeoutMinutes = e2eModuleTimeoutMinutes();
@@ -772,7 +772,8 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
   const terminalExtrasEnabled = realE2ETerminalExtrasEnabled();
   const executionBoundary = realE2EExecutionBoundary();
   const projectSrc = `Projects/${projectName}/src`;
-  const releaseCandidateImage = realE2EDeploymentImage().reference;
+  if (sourceDockerfile !== null && !httpDiamond) throw new Error('BUILD_INPUT_REQUIRES_MANIFEST_BINDING');
+  const releaseCandidateImage = sourceDockerfile === null ? realE2EDeploymentImage().reference : pinnedBuildInput(sourceDockerfile);
   const progressModuleIds = canonicalModuleIds(moduleIds);
   if (httpDiamond && progressModuleIds.join(',') !== REAL_E2E_SEED_MODULE_IDS.join(',')) throw new Error('HTTP_DIAMOND_REQUIRES_FOUR_MODULES');
   const contracts = buildRealE2EContractCatalog({ projectName, projectSrc, releaseCandidateImage, moduleIds: progressModuleIds });
@@ -1119,6 +1120,8 @@ function instructionFiles(progress) {
       config: { manifest: `${projectSrc}/k8s/deployment.yaml`, seed: fixtureConfig.image.reference },
       inputs: { image: { from: 'container-build', output: 'image' } },
     };
+    const imageInput = final.fixtures['kubernetes-deployment'].inputs.image;
+    if (imageInput.from !== 'container-build' || imageInput.output !== 'image') throw new Error('DEPLOYMENT_REQUIRES_BUILD_OUTPUT');
     final.fixtures['kubernetes-deployment'].needs.push('kubernetes-policy-security', 'image-security');
   }
   for (const moduleId of moduleIds) addApiFailure(unitPipeline.modules[moduleId], progress.modules[moduleId]);

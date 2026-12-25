@@ -137,9 +137,9 @@ test('production harness validates native module gates and rejects counter-based
     const override = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', '--registered', 'https://example.invalid'],
       { cwd: root, encoding: 'utf8' });
     assert.match(override.stderr, /OPS_PROJECT_REGISTRATION_INVALID/);
-    const missing = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', '--registered'],
+    const missingSetup = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', '--registered'],
       { cwd: root, env: {}, encoding: 'utf8' });
-    assert.match(missing.stderr, /OPS_PREREQUISITES_MISSING/);
+    assert.match(missingSetup.stderr, /OPS_PREREQUISITES_MISSING/);
     const checkout = path.join(root, 'project-source');
     const projectTemplate = path.join(checkout, 'Projects/ops-diamond/src');
     fs.cpSync(new URL('./fixtures/nginx-project', import.meta.url), projectTemplate, { recursive: true });
@@ -153,7 +153,10 @@ test('production harness validates native module gates and rejects counter-based
     const stale = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', checkout, '0'.repeat(40), '--seed-only'],
       { cwd: root, encoding: 'utf8' });
     assert.match(stale.stderr, /OPS_PROJECT_REVISION_MISMATCH/);
-    const seed = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8' });
+    const buildEnv = { ...process.env };
+    delete buildEnv.REAL_E2E_DEPLOYMENT_IMAGE;
+    delete buildEnv.KUBECLAW_REGISTRY_CONFIG;
+    const seed = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8', env: buildEnv });
     assert.equal(seed.status, 0, seed.stderr);
     const isolated = path.join(root, 'ops-test-ci-project');
     assert.equal(execFileSync('git', ['-C', isolated, 'status', '--porcelain'], { encoding: 'utf8' }), '');
@@ -170,6 +173,8 @@ test('production harness validates native module gates and rejects counter-based
     assert.equal(execFileSync('git', ['-C', isolated, 'rev-parse', 'HEAD^'], { encoding: 'utf8' }).trim(), revision);
     assert.equal(projectGit('status', '--porcelain'), '');
     assert.equal(projectGit('rev-parse', 'HEAD'), revision);
+    assert.equal(seeded.contracts.deployable_artifact.image.role, 'manifest_seed');
+    assert.equal(seeded.modules['01-nginx'].test_config.serve.image, undefined);
     assert.equal(seeded.run_id, 'ops-test-ci-project');
     assert.match(fs.readFileSync(path.join(isolatedSource, 'k8s/deployment.yaml'), 'utf8'), /port: 18080/);
     const duplicate = spawnSync(process.execPath, seedArgs, { cwd: root, encoding: 'utf8' });

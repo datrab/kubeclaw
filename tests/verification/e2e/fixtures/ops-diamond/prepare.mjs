@@ -32,23 +32,12 @@ process.env.REAL_E2E_HTTP_DIAMOND = '1';
 process.env.REAL_E2E_EXECUTION_BOUNDARY = 'full';
 const parent = mode === '--seed-only' ? process.cwd() : '/home/node/.openclaw/workspace/ops-projects';
 if (!mode) {
-  const required = ['KUBECLAW_REGISTRY_CONFIG', 'REAL_E2E_DEPLOYMENT_IMAGE', 'OPENCLAW_GATEWAY_TOKEN', 'BUSTER_V2_TOKEN', 'BUSTER_SOURCE_ATTESTATION_PRIVATE_KEY',
+  const required = ['OPENCLAW_GATEWAY_TOKEN', 'BUSTER_V2_TOKEN', 'BUSTER_SOURCE_ATTESTATION_PRIVATE_KEY',
     'BUSTER_GATEWAY_TOKEN', 'BUSTER_GATEWAY_REPOSITORY_ROOT', 'KUBECLAW_CAPABILITY_PROVIDERS', 'DISCORD_WEBHOOK'];
   const missing = required.filter(name => !process.env[name]);
   for (const file of ['/app/skills/pipeline.ts', '/app/skills/plugins']) if (!fs.existsSync(file)) missing.push(file);
   if (missing.length) throw new Error('OPS_PREREQUISITES_MISSING ' + missing.join(', '));
   if (fs.existsSync('/home/node/.openclaw/workspace/ops-tests/' + run)) throw new Error('OPS_RUN_EXISTS');
-}
-const {buildProgress, writeRealE2ESwarmFiles, materializeManifest} = await import('../../real-run-workspace.mjs');
-const progress = buildProgress({projectName: blueprint.id, runId: run});
-// Use the existing fixture lease to allow live inspection until expiry.
-if (!mode) progress.real_e2e.kubernetes_fixture.retention_mode = 'retain';
-assert.deepEqual(Object.keys(progress.modules).sort(), blueprint.modules.map(m => m.id));
-for (const m of blueprint.modules) {
-  const resolved = progress.modules[m.id];
-  assert.deepEqual(resolved.owned_paths, m.ownedPaths);
-  assert.deepEqual(resolved.depends_on, m.dependsOn);
-  assert.equal(resolved.role, m.role);
 }
 checkLocation(root, path.join(parent, run));
 if (!fs.existsSync(parent)) fs.mkdirSync(parent, {mode:0o700});
@@ -78,6 +67,30 @@ if (git('ls-tree','-r','-z',revision).split('\0').some(entry => entry && !/^100(
 git('checkout','-q','-B','main',revision);
 checkRepository(root, repo);
 assert.deepEqual(JSON.parse(fs.readFileSync(path.join(project,'blueprint.json'),'utf8')),blueprint);
+const {buildProgress, writeRealE2ESwarmFiles, materializeManifest} = await import('../../real-run-workspace.mjs');
+const { realE2ERegistryTarget } = await import('../../registry-target.mjs');
+if (!process.env.KUBECLAW_REGISTRY_CONFIG) {
+  const {parse} = await import('yaml');
+  const production = path.join(root, 'gitops/production');
+  const config = JSON.parse(fs.readFileSync(path.join(production, 'config.json'),'utf8'));
+  const overlay = fs.realpathSync(path.resolve(root, config.overlays.buster));
+  if (!overlay.startsWith(production + path.sep)) throw new Error('OPS_REGISTRY_OVERLAY_INVALID');
+  const {registry} = parse(fs.readFileSync(overlay, 'utf8')).runtimeInfrastructure;
+  process.env.KUBECLAW_REGISTRY_CONFIG = JSON.stringify({schemaVersion:'registry-clients.v1',registry});
+}
+realE2ERegistryTarget();
+// The source template is bound before policy evaluation. It is not a prebuilt release.
+const sourceDockerfile = process.env.REAL_E2E_DEPLOYMENT_IMAGE ? null : fs.readFileSync(path.join(project,'Dockerfile'),'utf8');
+const progress = buildProgress({projectName: blueprint.id, runId: run, sourceDockerfile});
+// Use the existing fixture lease to allow live inspection until expiry.
+if (!mode) progress.real_e2e.kubernetes_fixture.retention_mode = 'retain';
+assert.deepEqual(Object.keys(progress.modules).sort(), blueprint.modules.map(m => m.id));
+for (const m of blueprint.modules) {
+  const resolved = progress.modules[m.id];
+  assert.deepEqual(resolved.owned_paths, m.ownedPaths);
+  assert.deepEqual(resolved.depends_on, m.dependsOn);
+  assert.equal(resolved.role, m.role);
+}
 progress.real_e2e.coverage_base_revision = revision;
 materializeManifest(project, progress);
 writeRealE2ESwarmFiles(swarm, progress);

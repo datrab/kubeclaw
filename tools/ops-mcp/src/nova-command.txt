@@ -50,7 +50,7 @@ async function prepare(){
       if(!/^[a-f0-9]{40}$/.test(commit??'')||manifest.role!=='nova'||manifest.commit!==commit||
          manifest.schemaVersion!=='pipeline-runtime-bundle.v1')throw Error();
       phase='configuration';
-      if(!process.env.KUBECLAW_REGISTRY_CONFIG || !process.env.REAL_E2E_DEPLOYMENT_IMAGE)throw Error();
+      if(!process.env.KUBECLAW_CAPABILITY_PROVIDERS || !process.env.BUSTER_GATEWAY_REPOSITORY_ROOT)throw Error();
       phase='source';
       const cwd=fs.mkdtempSync('/tmp/nova-prepare-');
       try{
