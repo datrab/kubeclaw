@@ -61,18 +61,24 @@ async function main(){
     const events=new Map(),seen=new Set();
     for(const {sourceRecordHash,...event} of audit.events){
       if(!sourceRecordHash||!event.eventId||events.has(event.eventId)||event.identity.runId!==run)throw Error();
-      events.set(event.eventId,event);
+      events.set(event.eventId,{event,position:events.size});
     }
-    let observed=0,unexpected=0,duplicates=0,changed=0;
+    let observed=0,unexpected=0,duplicates=0,changed=0,highWater=-1;
     for(const rec of store.records){
       if(rec.stream!=='telemetry/plugin-events'||rec.owner!==run)continue;
       const event=rec.payload.event;
       if(rec.payload.schemaVersion!=='telemetry-envelope.v2'||event.identity.runId!==run||!event.eventId)throw Error();
       observed++;
-      if(seen.has(event.eventId))duplicates++;
+      const duplicate=seen.has(event.eventId);
+      if(duplicate)duplicates++;
       seen.add(event.eventId);
-      if(!events.has(event.eventId))unexpected++;
-      else if(!isDeepStrictEqual(events.get(event.eventId),event))changed++;
+      const source=events.get(event.eventId);
+      if(!source){unexpected++;continue;}
+      // Preserve the bridge's six counters. A first receipt delivered behind
+      // a later source record changes the ordered stream even if bytes match.
+      const reordered=!duplicate && source.position<highWater;
+      if(reordered || !isDeepStrictEqual(source.event,event))changed++;
+      highWater=Math.max(highWater,source.position);
     }
     return report(state,{source:events.size,observed,unexpected,duplicates,changed,
       missing:[...events.keys()].filter(k=>!seen.has(k)).length});
