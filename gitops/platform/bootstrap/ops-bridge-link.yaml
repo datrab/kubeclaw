@@ -11,7 +11,7 @@ spec:
   project: ps-ops-link
   source:
     repoURL: https://github.com/datrab/platform-infra.git
-    targetRevision: 71f0b6ce04158d8dd507f66341ed28bbb362b856
+    targetRevision: 46c85015e47b5e5c3b9e1a9537d7d1edd101fe4a
     path: bridge
     directory:
       recurse: false

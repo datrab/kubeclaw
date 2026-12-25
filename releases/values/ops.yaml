@@ -1,3 +1,3 @@
-# Generated from release f24879b1dad8da5279ee0c48447607c6f157377e and byte-matched source configuration; do not edit.
-codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:0177701d770e0675d8d9d26e49388a81244130c176e1dfee4e76168d79d9ca88
-mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:bd906c0a1dd5478c4eaecfddd15a04dcb0f8070c50913b4b85109c3f56382fcc
+# Generated from release 2e56054bb6e750648d58d0a7f068729451fa4273 and byte-matched source configuration; do not edit.
+codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:e011803dee6ec7a16eb73471661f1fbbf9d6a15f90197d2910a95c6814764f26
+mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:0342ea7a0c46b24cbaae0a9dc38f1b19033e18a5ec7290153da6446d5a300846

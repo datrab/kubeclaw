@@ -6,6 +6,13 @@
 configs:
   cm:
     application.resourceTrackingMethod: annotation
+    accounts.ops-bridge-sync: apiKey
+  rbac:
+    policy.csv: |
+      p, ops-bridge-sync, applications, get, infra/codex-ops, allow
+      p, ops-bridge-sync, applications, sync, infra/codex-ops, allow
+      p, ops-bridge-sync, applications, get, familyclaw/familyclaw, allow
+      p, ops-bridge-sync, applications, sync, familyclaw/familyclaw, allow
   params:
     server.insecure: true
 
