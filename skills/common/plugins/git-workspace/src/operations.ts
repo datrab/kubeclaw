@@ -117,10 +117,31 @@ async function workspaceOperation(ctx: GitContext, workspace: string, invocation
   throw new Error(`GIT_OPERATION_UNSUPPORTED:${request.capability}:${request.operation}`);
 }
 
+// One Nova runtime can dispatch multiple Forge stages into distinct worktrees.
+// Serialize the full merge transaction including source checks and HEAD capture.
+const mergeTails = new Map<string, Promise<void>>();
+
+async function mergeInOrder(ctx: GitContext, workspace: string, invocation: AdapterInvocation): Promise<Result> {
+  const prior = mergeTails.get(workspace);
+  let release!: () => void;
+  const tail = new Promise<void>(resolve => { release = resolve; });
+  mergeTails.set(workspace, tail);
+  try {
+    await prior;
+    if (invocation.signal.aborted) throw new Error('ADAPTER_CANCELLED');
+    if (!invocation.confidential) invocation.fence.assertCurrent();
+    return await workspaceOperation(ctx, workspace, invocation);
+  } finally {
+    release();
+    if (mergeTails.get(workspace) === tail) mergeTails.delete(workspace);
+  }
+}
+
 export async function invokeGit(ctx: GitContext, invocation: AdapterInvocation): Promise<Result> {
   const { request } = invocation;
   if (request.capability === 'git.workspace.create' && request.operation === 'create') return createWorkspace(ctx, invocation);
   if (request.capability === 'git.workspace.remove' && request.operation === 'remove') return removeWorkspace(ctx, invocation);
   const workspace = authorizedDirectory(request.resource.canonicalId, [ctx.workspaceRoot, ...ctx.roots], 'workspace');
+  if (request.capability === 'git.merge' && request.operation === 'merge') return mergeInOrder(ctx, workspace, invocation);
   return workspaceOperation(ctx, workspace, invocation);
 }
