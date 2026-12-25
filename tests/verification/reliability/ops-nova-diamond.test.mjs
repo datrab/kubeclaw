@@ -60,10 +60,25 @@ test('Ops Nova diamond dispatch and observer reconciliation', { timeout: 90000 }
     const file = 'telemetry/records/store.json';
     const store = JSON.parse(read(file));
     const index = store.records.findIndex(r=>r.owner===run && r.stream==='telemetry/plugin-events');
-    assert(index>=0);
+    const next = store.records.findIndex((r,i)=>i>index && r.owner===run && r.stream==='telemetry/plugin-events');
+    assert(index>=0 && next>index);
+    const check = () => {
+      fs.writeFileSync(path.join(root,file),JSON.stringify(store));
+      return call('evidence').evidence;
+    };
+    const swap = () => { [store.records[index],store.records[next]]=[store.records[next],store.records[index]]; };
+    swap();
+    assert.deepEqual(check(),{...observed.evidence,changed:1});
+    swap();
+    store.records.push(structuredClone(store.records[index]));
+    assert.deepEqual(check(),{...observed.evidence,observed:events.length+1,duplicates:1});
+    store.records.pop();
+    const original = store.records[index].payload.event.type;
+    store.records[index].payload.event.type = 'test.corrupted';
+    assert.deepEqual(check(),{...observed.evidence,changed:1});
+    store.records[index].payload.event.type = original;
     store.records.splice(index,1);
-    fs.writeFileSync(path.join(root,file),JSON.stringify(store));
-    assert.equal(call('evidence').evidence.missing,1);
+    assert.deepEqual(check(),{...observed.evidence,observed:events.length-1,missing:1});
   } finally {
     fs.rmSync(parent,{recursive:true,force:true});
   }

@@ -157,6 +157,7 @@
     },
     "skills/buster/plugins/container-build": {
       "entry": [
+        "src/image-manifest.js",
         "src/provider.js",
         "tests/**/*.{mjs,mts,ts}"
       ],

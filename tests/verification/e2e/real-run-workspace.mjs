@@ -13,6 +13,7 @@ import {
 } from './failure-scenarios.mjs';
 import { expandSwarmConfig } from './support/platform-config.ts';
 import { realE2ERegistryTarget, realE2EDeploymentImage } from './registry-target.mjs';
+import { browserProof, httpSurface, httpTasks } from './http-diamond.mjs';
 import { fixtureCoverage } from './fixture-coverage.mjs';
 
 const execFileAsync = promisify(execFile);
@@ -128,7 +129,10 @@ function canonicalModuleIds(moduleIds) {
   return ids.length ? ids : [REAL_E2E_MODULE_ID];
 }
 
+const httpDiamond = process.env.REAL_E2E_HTTP_DIAMOND === '1';
+
 function moduleSurface(moduleId) {
+  if (httpDiamond) return httpSurface(moduleId, REAL_E2E_MODULE_SURFACES[moduleId]);
   return REAL_E2E_MODULE_SURFACES[moduleId] || Object.freeze({
     role: 'module',
     source_paths: Object.freeze(['src']),
@@ -181,18 +185,18 @@ function buildDeployableArtifactContract({ projectName, projectSrc, releaseCandi
     authority: {
       producer: 'release-candidate-module-buster',
       consumer: 'final-buster',
-      rule: 'Only the release_candidate_module Buster owns immutable image verification; Final Buster deploys the exact checked manifest and image.',
+      rule: httpDiamond ? 'Final Buster binds the verified container-build output before policy checks. Deploy only the resulting immutable checked artifact.' : 'Only the release_candidate_module Buster owns immutable image verification; Final Buster deploys the exact checked manifest and image.',
     },
     image: {
-      role: 'release_candidate',
+      role: httpDiamond ? 'manifest_seed' : 'release_candidate',
       reference: releaseCandidateImage,
-      digest_authority: 'module-buster-build-evidence',
+      digest_authority: httpDiamond ? 'final-buster/container-build/image' : 'module-buster-build-evidence',
     },
     manifests: [
       {
         path: `${projectSrc}/k8s/deployment.yaml`,
         image_field: 'Deployment/spec/template/spec/containers[name=nginx]/image',
-        mutation_authority: 'none-checked-manifest-is-immutable',
+        mutation_authority: httpDiamond ? 'checked-manifest binds the build digest once before policy validation' : 'none-checked-manifest-is-immutable',
       },
     ],
     runtime_config_ref: REAL_E2E_CONTRACT_PATHS.runtimeConfig,
@@ -770,6 +774,7 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
   const projectSrc = `Projects/${projectName}/src`;
   const releaseCandidateImage = realE2EDeploymentImage().reference;
   const progressModuleIds = canonicalModuleIds(moduleIds);
+  if (httpDiamond && progressModuleIds.join(',') !== REAL_E2E_SEED_MODULE_IDS.join(',')) throw new Error('HTTP_DIAMOND_REQUIRES_FOUR_MODULES');
   const contracts = buildRealE2EContractCatalog({ projectName, projectSrc, releaseCandidateImage, moduleIds: progressModuleIds });
   const modules = Object.fromEntries(progressModuleIds.map((moduleId) => [
     moduleId,
@@ -784,6 +789,7 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
   ]));
   const progress = {
     project: projectName,
+    ...(runId ? { run_id: runId } : {}),
     version: 1,
     description: 'Canonical real production-like pipeline E2E verification run.',
     architecture_intent: architectureIntentForModules(progressModuleIds),
@@ -832,6 +838,7 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
       },
     },
     real_e2e: {
+      ...(httpDiamond ? { http_diamond: true } : {}),
       execution_boundary: executionBoundary,
       module_scope: [...progressModuleIds],
       kubernetes_fixture: {
@@ -1104,6 +1111,16 @@ function instructionFiles(progress) {
     scope.concurrencyLimits['api-flow'] = 1;
     apiFailureSpecs.push(flowFile);
   };
+  if (httpDiamond) {
+    const final = unitPipeline.gates['final-buster'];
+    final.tests['checked-manifest'] = {
+      uses: 'kubeclaw.image-manifest@1', mode: 'blocking', retries: 0,
+      needs: ['container-build'], concurrencyGroup: 'manifest',
+      config: { manifest: `${projectSrc}/k8s/deployment.yaml`, seed: fixtureConfig.image.reference },
+      inputs: { image: { from: 'container-build', output: 'image' } },
+    };
+    final.fixtures['kubernetes-deployment'].needs.push('kubernetes-policy-security', 'image-security');
+  }
   for (const moduleId of moduleIds) addApiFailure(unitPipeline.modules[moduleId], progress.modules[moduleId]);
   addApiFailure(unitPipeline.gates['final-buster'], progress.gates?.['final-buster']);
   const visualBaseline = JSON.parse(fs.readFileSync(path.join(FIXTURE_DIR, '.swarm/visual/baselines.json'), 'utf8'));
@@ -1258,7 +1275,7 @@ function instructionFiles(progress) {
       '# Final Buster',
       '',
       'Validate the checked Kubernetes deployment and Tailscale preview reachability. The provider plan performs HTTP checks before legacy consumer suites.',
-      'Deploy the exact digest-pinned image and checked manifest from `.swarm/contracts/deployable-artifact.json`.',
+      httpDiamond ? 'Use the final build output and the exact policy-checked artifact. The seed image is not the deployment result.' : 'Deploy the exact digest-pinned image and checked manifest from `.swarm/contracts/deployable-artifact.json`.',
       'Record the immutable image reference, manifest digest, lease name, namespace, and creation time from the fixture result.',
       'Validate app runtime inputs from `.swarm/contracts/runtime-config.json`; this fixture explicitly declares no required env/config/Secret inputs.',
       'Validate the static serving contract from `.swarm/contracts/runtime-config.json`: the app must serve the declared smoke paths and expected markers from the declared source surfaces.',
@@ -1328,11 +1345,21 @@ function moduleInstructionFiles(progress) {
 }
 
 export function writeRealE2ESwarmFiles(swarmDir, progress) {
+  if (httpDiamond !== (progress.real_e2e?.http_diamond === true)) throw new Error('HTTP_DIAMOND_PROFILE_MISMATCH');
   const baseRevision = progress.real_e2e?.coverage_base_revision;
   if (typeof baseRevision !== 'string' || !/^[a-f0-9]{40}([a-f0-9]{24})?$/u.test(baseRevision)) throw new Error('REAL_E2E_COVERAGE_BASE_REQUIRED');
   // Reuse the captured baseline on resume; never silently refresh its policy.
   execFileSync('git', ['merge-base', '--is-ancestor', baseRevision, 'HEAD'], { cwd: fs.existsSync(swarmDir) ? swarmDir : path.dirname(swarmDir), stdio: 'pipe' });
-  for (const [relativePath, contents] of Object.entries({ ...instructionFiles(progress), ...moduleInstructionFiles(progress) })) {
+  const files = { ...instructionFiles(progress), ...moduleInstructionFiles(progress) };
+  if (httpDiamond) {
+    files['e2e/home.spec.ts'] += browserProof;
+    files['ARCHITECTURE.md'] += '\n## HTTP contract\n\n' + Object.values(httpTasks).join('\n\n') + '\n';
+    for (const [id, task] of Object.entries(httpTasks)) {
+      files['modules/' + id + '/FORGE.md'] += '\nRequired HTTP implementation: ' + task + '\n';
+    }
+    files['http-diamond.json'] = JSON.stringify({ schemaVersion: 'http-diamond.v1' });
+  }
+  for (const [relativePath, contents] of Object.entries(files)) {
     writeText(path.join(swarmDir, relativePath), contents);
   }
 }
@@ -1563,16 +1590,7 @@ export async function createRealE2ERunWorkspace({ mode = 'full', scenarioId = 's
   applyRealE2EExecutionBoundary(baseProgress);
   const { progress, scenario } = applyRealE2EScenario(baseProgress, scenarioId);
   validateRealE2EContractAuthority(progress);
-  const deploymentImage = progress.real_e2e?.kubernetes_fixture?.image?.reference;
-  if (typeof deploymentImage !== 'string' || !/@sha256:[a-f0-9]{64}$/u.test(deploymentImage)) {
-    throw new Error('real E2E workspace requires an immutable Kubernetes deployment image');
-  }
-  const deploymentManifestPath = path.join(projectSrc, 'k8s', 'deployment.yaml');
-  fs.writeFileSync(deploymentManifestPath, fs.readFileSync(deploymentManifestPath, 'utf8')
-    .replace('real-pipeline-e2e-nginx:verification', deploymentImage)
-    .replace('        app.kubernetes.io/name: real-pipeline-e2e-nginx\n    spec:\n      containers:',
-      '        app.kubernetes.io/name: real-pipeline-e2e-nginx\n        kubeclaw/e2e-target: "true"\n    spec:\n      containers:')
-    .replace('      port: 80\n      targetPort: http', '      port: 18080\n      targetPort: http'));
+  materializeManifest(projectSrc, progress);
   applyRealE2EWorkspaceScenario({ projectSrc, progress, scenarioId: scenario.id });
   writeJson(path.join(swarmDir, 'progress.json'), progress);
   writeRealE2ESwarmFiles(swarmDir, progress);
@@ -1846,4 +1864,18 @@ export function summarizeWorkspace(workspace) {
     swarm_config: workspace.runConfigPath,
     git_conflict_fixture: workspace.gitConflictFixture,
   } : null;
+}
+
+export function materializeManifest(projectSrc, progress) {
+  const deploymentImage = progress.real_e2e?.kubernetes_fixture?.image?.reference;
+  if (typeof deploymentImage !== 'string' || !/@sha256:[a-f0-9]{64}$/u.test(deploymentImage)) {
+    throw new Error('real E2E workspace requires an immutable Kubernetes deployment image');
+  }
+  progress.real_e2e.manifest_materialized = true;
+  const deploymentManifestPath = path.join(projectSrc, 'k8s', 'deployment.yaml');
+  fs.writeFileSync(deploymentManifestPath, fs.readFileSync(deploymentManifestPath, 'utf8')
+    .replace('real-pipeline-e2e-nginx:verification', deploymentImage)
+    .replace('        app.kubernetes.io/name: real-pipeline-e2e-nginx\n    spec:\n      containers:',
+      '        app.kubernetes.io/name: real-pipeline-e2e-nginx\n        kubeclaw/e2e-target: "true"\n    spec:\n      containers:')
+    .replace('      port: 80\n      targetPort: http', '      port: 18080\n      targetPort: http'));
 }

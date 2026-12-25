@@ -89,14 +89,27 @@ function assertReusableManifest() {
   const deployment = yamlDocByKind(manifest, 'Deployment');
   const service = yamlDocByKind(manifest, 'Service');
   assertEqual(yamlScalar(deployment, 'metadata.name'), EXPECTED_APP, 'deployment name');
-  assertEqual(yamlScalar(deployment, 'image'), `${EXPECTED_APP}:verification`, 'reusable placeholder image');
+  const meta = fs.existsSync('.swarm/progress.json') ? JSON.parse(read('.swarm/progress.json')).real_e2e : undefined;
+  const materialized = meta?.manifest_materialized === true;
+  if (materialized) {
+    const image = meta.kubernetes_fixture?.image;
+    assertMatch(image?.reference ?? '', /@sha256:[a-f0-9]{64}$/u, 'pinned deployment reference');
+    assertEqual(image.digest, image.reference.split('@').at(-1), 'pinned deployment digest');
+    assertEqual(yamlScalar(deployment, 'image'), image.reference, 'materialized image');
+    assertContains(deployment, 'kubeclaw/e2e-target: "true"', 'deployment target marker');
+  } else {
+    assertEqual(yamlScalar(deployment, 'image'), EXPECTED_APP + ':verification', 'reusable placeholder image');
+  }
   assertMatch(deployment, /selector:\s+matchLabels:\s+app\.kubernetes\.io\/name: real-pipeline-e2e-nginx/s, 'deployment selector labels');
   assertMatch(deployment, /ports:\s+- name: http\s+containerPort: 8080/s, 'deployment named http port');
   assertMatch(deployment, /readinessProbe:\s+httpGet:\s+path: \/\s+port: http/s, 'deployment readiness probe');
   assertMatch(deployment, /livenessProbe:\s+httpGet:\s+path: \/\s+port: http/s, 'deployment liveness probe');
   assertMatch(deployment, /resources:\s+requests:\s+cpu: 10m\s+memory: 32Mi\s+limits:\s+cpu: 100m\s+memory: 128Mi/s, 'deployment resource shape');
   assertEqual(yamlScalar(service, 'metadata.name'), EXPECTED_APP, 'service name');
-  assertMatch(service, /ports:\s+- name: http\s+port: 80\s+targetPort: http/s, 'service target port');
+  const ports = materialized
+    ? /ports:\s+- name: http\s+port: 18080\s+targetPort: http/s
+    : /ports:\s+- name: http\s+port: 80\s+targetPort: http/s;
+  assertMatch(service, ports, 'service target port');
   assertNotContains(manifest, 'BusterNamespaceLease', 'module manifest preview lease ownership');
   assertNotContains(manifest, 'kind: Ingress', 'module manifest ingress ownership');
   assertNotContains(manifest, 'pods/portforward', 'module manifest port-forward ownership');
@@ -173,6 +186,34 @@ const moduleChecks = {
     check('reusable manifest structure', assertReusableManifest);
   },
 };
+
+if (fs.existsSync('.swarm/http-diamond.json')) {
+  assertEqual(JSON.parse(read('.swarm/http-diamond.json')).schemaVersion, 'http-diamond.v1', 'HTTP profile');
+  const httpChecks = {
+    '01-nginx': () => assertMatch(nginxConfig, /include\s+\/etc\/nginx\/api\/\*\.inc\s*;/, 'HTTP include'),
+    '02-nginx': () => {
+      const backend = read('nginx/status.inc');
+      assertMatch(backend, /location\s*=\s*\/api\/status\s*\{/, 'backend route');
+      assertContains(backend, 'application/json', 'backend response type');
+      assertContains(backend, '$request_id', 'backend request identity');
+      assertContains(backend, 'requestId', 'backend response field');
+    },
+    '03-nginx': () => {
+      const frontend = read('src/status.html');
+      assertMatch(frontend, /<button\b[^>]*\bid=["']refresh["']/, 'frontend refresh');
+      assertMatch(frontend, /<output\b[^>]*\bid=["']request-id["']/, 'frontend output');
+      assertContains(frontend, '/assets/status.js', 'frontend script');
+      assertContains(read('src/assets/status.js'), '/api/status', 'frontend route');
+    },
+    '04-nginx': () => {
+      assertMatch(dockerfile, /COPY\s+nginx\/status\.inc\s+\/etc\/nginx\/api\/status\.inc/, 'backend packaging');
+      assertContains(html, '<link rel="alternate" href="/status.html">', 'frontend entry');
+    },
+  };
+  for (const [id, verify] of Object.entries(httpChecks)) {
+    if (requestedModule === 'all' || requestedModule === '04-nginx' || requestedModule === id) check('HTTP ' + id, verify);
+  }
+}
 
 if (requestedModule === 'all') {
   for (const runChecks of Object.values(moduleChecks)) runChecks();

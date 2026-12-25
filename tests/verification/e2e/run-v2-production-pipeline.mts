@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
 import { validateDiamond } from './production-diamond.mts';
+import { checkRepository } from './fixtures/ops-diamond/isolation.mjs';
 import { opsLayout, publishCandidate } from './ops-layout.mts';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -20,6 +21,7 @@ import {
 } from '../../../skills/nova/core/src/index.ts';
 import { loadPlatformConfig } from '../../../skills/common/plugin-runtime/foundation/config/platform.ts';
 import { canonicalJson, type ResumeSignal } from '../../../skills/common/plugin-runtime/sdk/src/index.ts';
+import { httpTasks } from './http-diamond.mjs';
 import { parseProductionPipelineArgs } from './production-pipeline-args.mts';
 import { parseCapabilityProviders, resolveProviderCapability } from './provider-catalog.mjs';
 import { installedNovaPlatform, validateInstalledNova } from './ops-layout.mts';
@@ -59,22 +61,23 @@ function moduleTask(
   module: Record<string, any>,
   projectRelative: string,
   runId: string,
+  httpDiamond: boolean,
 ): string {
   const owned = Array.isArray(module.owned_paths) ? module.owned_paths : [];
-  const mutation = moduleId === '01-nginx'
+  const mutation = httpDiamond ? (httpTasks as Record<string, string>)[moduleId]! : moduleId === '01-nginx'
     ? 'Add a comment containing the run ID to nginx/default.conf without changing its serving behavior.'
     : moduleId === '02-nginx'
       ? 'Add a data-run marker containing the run ID to src/content/branch-a.html.'
       : moduleId === '03-nginx'
         ? 'Add a CSS comment containing the run ID to src/assets/branch-b.css.'
-        : 'Replace REAL_E2E_RUN_ID_PLACEHOLDER in src/index.html with the supplied run ID.';
+        : 'Add data-composition="content-and-assets" to the main element in src/index.html. Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER and both branch links.';
   return [
     `You are Forge for module ${moduleId} (${String(module.role ?? 'module')}).`,
     `Work only inside ${projectRelative}.`,
     `Within that project, your owned paths are exactly: ${owned.join(', ')}.`,
     `In changedPaths, return every changed file relative to the Git repository root; prefix these project paths with ${projectRelative}/.`,
     mutation,
-    `Use run ID ${runId}.`,
+    httpDiamond || moduleId === '04-nginx' ? 'Keep run identity out of the HTML source.' : `Use run ID ${runId}.`,
     `Run: npm run verify:${moduleId} from ${projectRelative}.`,
     'Do not commit; the v2 Git capability owns commit, merge, and cleanup.',
     'Return ready_for_testing only after a real edit and the real verification command passes.',
@@ -160,6 +163,7 @@ async function main(): Promise<void> {
   const parsed = parseProductionPipelineArgs(process.argv.slice(2));
   const projectName = parsed.project;
   const repo = path.resolve(parsed.repo ?? '');
+  if (parsed['ops-prepare'] !== undefined) checkRepository(repositoryRoot, repo);
   const model = parsed.model ?? SPARK_MODEL;
   const thinking = parsed.thinking ?? 'none';
   if (!projectName || !fs.existsSync(repo)) throw new Error('PROJECT_OR_REPOSITORY_INVALID');
@@ -177,6 +181,9 @@ async function main(): Promise<void> {
   }
   if (moduleIds.length !== 4) throw new Error(`REAL_E2E_MODULE_TOPOLOGY_INVALID:${moduleIds.length}`);
   const parallel = parsed['parallel-diamond'] === 'true';
+  const httpDiamond = progress.real_e2e?.http_diamond === true;
+  if (httpDiamond !== fs.existsSync(path.join(swarm, 'http-diamond.json'))) throw new Error('HTTP_DIAMOND_PROFILE_MISMATCH');
+  if (httpDiamond && (!parallel || moduleIds.join(',') !== Object.keys(httpTasks).join(','))) throw new Error('HTTP_DIAMOND_TOPOLOGY_REQUIRED');
   if (parallel) {
     if (parsed['dry-run'] !== 'true' || parsed.resume === 'true') throw new Error('DIAMOND_PREPARATION_ONLY');
     validateDiamond(modules);
@@ -608,7 +615,7 @@ async function main(): Promise<void> {
         moduleId,
         attempt: 1,
         headBefore,
-        task: moduleTask(moduleId, module, projectRelative, runId),
+        task: moduleTask(moduleId, module, projectRelative, runId, httpDiamond),
         workspace: {
           repositoryRoot: repo,
           workspacePath,

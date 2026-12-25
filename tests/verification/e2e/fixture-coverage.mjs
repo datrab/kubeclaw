@@ -1,3 +1,4 @@
+import { httpTasks } from './http-diamond.mjs';
 import { gateCoverageDigest, validatePipelineTestGateContract } from '@kubeclaw/pipeline-test-gate-contract';
 
 // Policy is authored from the actual nginx verifier and required final checks,
@@ -32,7 +33,7 @@ export function fixtureCoverage(projectId, baseRevision, modules, kind) {
   const selected = modules.map(({ moduleId, ownedPaths }) => {
     if (!moduleRequirements[moduleId]) throw new Error(`REAL_E2E_COVERAGE_MODULE_UNSUPPORTED:${moduleId}`);
     return { moduleId, ownedPaths, requirements: [
-      { id: 'module-contract', statement: moduleRequirements[moduleId] },
+      { id: 'module-contract', statement: process.env.REAL_E2E_HTTP_DIAMOND === '1' ? moduleRequirements[moduleId] + ' ' + httpTasks[moduleId] : moduleRequirements[moduleId] },
       ...(kind === 'module' ? [
         { id: 'dependency-policy', statement: 'The project dependency tree passes the declared vulnerability policy.' },
         { id: 'artifact-budget', statement: 'The project stays within the declared artifact byte budget.' },
@@ -44,7 +45,7 @@ export function fixtureCoverage(projectId, baseRevision, modules, kind) {
     requirementRefs: [{ moduleId: module.moduleId, requirementId: 'module-contract' }],
     nodeIds: [kind === 'module' ? 'unit/command' : `unit/command-${module.moduleId}`] }));
   const integrationRequirements = kind === 'cumulative'
-    ? Object.entries(finalRequirements).map(([id, statement]) => ({ id, statement })) : [];
+    ? Object.entries(finalRequirements).map(([id, statement]) => ({ id, statement: id === 'playwright' && process.env.REAL_E2E_HTTP_DIAMOND === '1' ? statement + ' The page displays two distinct backend request IDs from successive HTTP responses.' : statement })) : [];
   if (kind === 'module') {
     for (const [requirementId, nodeId] of [['dependency-policy', 'dependency-security'], ['artifact-budget', 'size-budget'], ['registry-health', 'health']]) {
       requiredChecks.push({ checkId: requirementId, requirementRefs: [{ moduleId: selected[0].moduleId, requirementId }], nodeIds: [nodeId] });
