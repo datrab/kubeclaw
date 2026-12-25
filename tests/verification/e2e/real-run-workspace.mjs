@@ -789,6 +789,7 @@ export function buildProgress({ projectName, runId = '', moduleIds = REAL_E2E_SE
   ]));
   const progress = {
     project: projectName,
+    ...(runId ? { run_id: runId } : {}),
     version: 1,
     description: 'Canonical real production-like pipeline E2E verification run.',
     architecture_intent: architectureIntentForModules(progressModuleIds),

@@ -169,6 +169,8 @@ test('production harness validates native module gates and rejects counter-based
     const http = run('--parallel-diamond', 'true');
     assert.equal(http.status, 0, http.stderr + http.stdout);
     const httpGraph = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/pipeline.json'), 'utf8'));
+    const forgeInputs = httpGraph.stages.filter((s: { id: string }) => s.id.startsWith('forge-')).map((s: { input: { runId: string } }) => s.input.runId);
+    assert.deepEqual(forgeInputs, Array(4).fill('ops-test-http-proof'));
     const gate = JSON.parse(fs.readFileSync(path.join(swarm, 'pipeline.json'), 'utf8')).gates['final-buster'];
     const binding = gate.tests['checked-manifest'];
     const deployed = gate.fixtures['kubernetes-deployment'];
