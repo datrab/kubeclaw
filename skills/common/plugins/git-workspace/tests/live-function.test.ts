@@ -286,6 +286,32 @@ try {
     }),
     /GIT_PATH_DENIED/,
   );
+  // Two real branches from one base, two simultaneous merge calls, distinct receipts.
+  const target = fs.realpathSync(repository);
+  const base = git(target, ['rev-parse', 'HEAD']);
+  const branches = ['parallel-left', 'parallel-right'];
+  const sources = await Promise.all(branches.map(async branch => {
+    const dir = path.join(workspaceRoot, branch);
+    git(target, ['worktree', 'add', '-b', branch, dir, base]);
+    fs.writeFileSync(path.join(dir, branch), branch);
+    const commit = await invoke(adapter, 'git.commit', 'commit', fs.realpathSync(dir), {
+      paths: [branch], message: branch,
+    });
+    return { sourceRef: branch, sourceRevision: commit.sourceRevision };
+  }));
+  const merge = payload => invoke(adapter, 'git.merge', 'merge', target, payload);
+  const rejected = assert.rejects(merge({ ...sources[0], sourceRevision: base }), /GIT_MERGE_SOURCE_MOVED/);
+  const [first, second] = await Promise.all(sources.map(merge));
+  await rejected;
+  assert.equal(git(target, ['rev-parse', first.sourceRevision + '^1']), base);
+  assert.equal(git(target, ['rev-parse', first.sourceRevision + '^2']), sources[0].sourceRevision);
+  assert.equal(git(target, ['rev-parse', second.sourceRevision + '^1']), first.sourceRevision);
+  assert.equal(git(target, ['rev-parse', second.sourceRevision + '^2']), sources[1].sourceRevision);
+  assert.equal(git(target, ['rev-parse', 'HEAD']), second.sourceRevision);
+  for (const branch of branches) {
+    assert.equal(fs.readFileSync(path.join(target, branch), 'utf8'), branch);
+    git(target, ['worktree', 'remove', path.join(workspaceRoot, branch)]);
+  }
 } finally {
   await adapter.shutdown();
 }
