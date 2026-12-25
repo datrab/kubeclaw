@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
+import { opsLayout, publishCandidate } from './ops-layout.mts';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -434,8 +435,12 @@ async function main(): Promise<void> {
       sourceStageId: `forge-${scope.moduleId ?? moduleIds.at(-1)}`,
       maximumConcurrency: 4, submittedAt: createdAt, timeoutMs: 2_100_000 };
   };
-  const platformPath = path.join(stateRoot, 'platform.json');
-  const pipelinePath = path.join(stateRoot, 'pipeline.json');
+  const ops = parsed['ops-prepare'] === undefined ? undefined : opsLayout(
+    '/home/node/.openclaw/workspace/ops-tests', runId, parsed.resume === 'true',
+    parsed['dry-run'] === 'true' && parsed['ops-prepare'] === runId,
+  );
+  const platformPath = path.join(ops?.root ?? stateRoot, 'platform.json');
+  const pipelinePath = path.join(ops?.root ?? stateRoot, 'pipeline.json');
   writeJson(platformPath, {
     schemaVersion: 'pipeline-platform.v2',
     installationRoots: pluginRoots,
@@ -518,7 +523,7 @@ async function main(): Promise<void> {
         },
       },
       'kubeclaw.telemetry-store:telemetry': {
-        root: path.join(stateRoot, 'telemetry'),
+        root: ops?.telemetry ?? path.join(stateRoot, 'telemetry'),
       },
       'kubeclaw.wait-store:waits': {
         root: path.join(stateRoot, 'waits'),
@@ -536,7 +541,7 @@ async function main(): Promise<void> {
       },
       'kubeclaw.telemetry-observer:telemetry': {},
     },
-    storageRoot: stateRoot,
+    storageRoot: ops?.storageRoot ?? stateRoot,
     shutdownTimeoutMs: 30_000,
     orchestratorIssuerId: roles.nova,
     administrativeDecisionIssuers: [],
@@ -718,6 +723,7 @@ async function main(): Promise<void> {
   const definition = loadPipelineDefinition(pipelinePath);
   if (parsed['dry-run'] === 'true') {
     const validation = await validatePipelineRuntimeV2(platform, definition);
+    if (ops) publishCandidate(ops.root, runId);
     process.stdout.write(`${JSON.stringify({
       schemaVersion: 'real-production-pipeline-validation.v2',
       model,
