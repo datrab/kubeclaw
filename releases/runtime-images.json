@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
+  "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
   "images": {
     "nova": "ghcr.io/datrab/kubeclaw-nova@sha256:994b87e4416ae88ec4dc178820acd6a94ef37fce21b3f9fca9cda513f511ddf9",
-    "prism-agent": "ghcr.io/datrab/kubeclaw-prism-agent@sha256:b1c9a526a35c1370143812740f19790e4c516ab2e718d2463d37d85de5f02f30",
+    "prism-agent": "ghcr.io/datrab/kubeclaw-prism-agent@sha256:e1811d69549ec0a068f1e1a125d53fd07762d29d03f40c6f592131531d32acab",
     "buster-gateway": "ghcr.io/datrab/kubeclaw-buster-gateway@sha256:b5b6a89ef55c0b1aa8502a73fd87837919fda96ab4c28675803ddd80f0fc7aa2",
-    "buster-runtime": "ghcr.io/datrab/kubeclaw-buster-runtime@sha256:b4b5d52f159f9525b97e6d7eaac2acac9e21154f620fab49516ed1d49c277cc1",
+    "buster-runtime": "ghcr.io/datrab/kubeclaw-buster-runtime@sha256:9f6cba90405ed1e24378f404ce2c63c289e4ef2349bbc57df145e6c2228b2d09",
     "namespace-controller": "ghcr.io/datrab/kubeclaw-namespace-controller@sha256:410274d692680101b567954cf562160dacfe5356a2ad52aaf1e5a0cd68aff534",
     "archviewer": "ghcr.io/datrab/kubeclaw-archviewer@sha256:012665a0cd1b842596abc8810743c35d65ddc5a2eb9f6b7a9a4cfb92a547117b",
-    "prism-control": "ghcr.io/datrab/kubeclaw-prism-control@sha256:fe4a9cefaba7d83c87f9a3035265bdb6e8fa5092fc7ba661b2f5b6daa026f0df",
-    "prism-studio": "ghcr.io/datrab/kubeclaw-prism-studio@sha256:6372048259e4c8d7c2deb3b562d398005356eacccf4aca395207538b929900b5",
-    "prism-worker": "ghcr.io/datrab/kubeclaw-prism-worker@sha256:dc838d919e50905fb2de126aeae1de7de19d26b449d16b9c935256724221f8d6",
-    "prism-ingestion": "ghcr.io/datrab/kubeclaw-prism-ingestion@sha256:b791fb8cb33869a63fcf57b1c9c36398b606e58e888b8227349a1e7ca50c1116"
+    "prism-control": "ghcr.io/datrab/kubeclaw-prism-control@sha256:e2b9c7631b732f0aeb1b9d400cd1c02bd0c67321ad36b3893e4177aa49410970",
+    "prism-studio": "ghcr.io/datrab/kubeclaw-prism-studio@sha256:cafc4d383fa759d7745eacb7c9a1d84b45e813e33462e68480a31281244cf307",
+    "prism-worker": "ghcr.io/datrab/kubeclaw-prism-worker@sha256:6df0d6a82927bc320d2aa7ac35697ca3e27e33ca759042d363d2fafe36c84673",
+    "prism-ingestion": "ghcr.io/datrab/kubeclaw-prism-ingestion@sha256:e64507a1943241565c14000ae1d7fc7ef0ee81220b2a8bb7fa5fa986a7dcaa61"
   },
-  "sourceRunId": 51370702137,
+  "sourceRunId": 51848456417,
   "sourceRunAttempt": 1,
   "imageSources": {
     "nova": {
@@ -22,8 +22,8 @@
       "sourceRunAttempt": 1
     },
     "prism-agent": {
-      "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
-      "sourceRunId": 51370702137,
+      "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
+      "sourceRunId": 51848456417,
       "sourceRunAttempt": 1
     },
     "buster-gateway": {
@@ -32,8 +32,8 @@
       "sourceRunAttempt": 1
     },
     "buster-runtime": {
-      "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
-      "sourceRunId": 51370702137,
+      "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
+      "sourceRunId": 51848456417,
       "sourceRunAttempt": 1
     },
     "namespace-controller": {
@@ -47,23 +47,23 @@
       "sourceRunAttempt": 1
     },
     "prism-control": {
-      "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
-      "sourceRunId": 51370702137,
+      "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
+      "sourceRunId": 51848456417,
       "sourceRunAttempt": 1
     },
     "prism-studio": {
-      "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
-      "sourceRunId": 51370702137,
+      "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
+      "sourceRunId": 51848456417,
       "sourceRunAttempt": 1
     },
     "prism-worker": {
-      "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
-      "sourceRunId": 51370702137,
+      "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
+      "sourceRunId": 51848456417,
       "sourceRunAttempt": 1
     },
     "prism-ingestion": {
-      "commit": "c3c41799f31d82befd488c9f1779ee89a7b03515",
-      "sourceRunId": 51370702137,
+      "commit": "ffb043551b6313d7b5b241df8d2be16e82dbc398",
+      "sourceRunId": 51848456417,
       "sourceRunAttempt": 1
     }
   }

@@ -1,4 +1,4 @@
-# Generated from release c3c41799f31d82befd488c9f1779ee89a7b03515 and byte-matched source configuration; do not edit.
+# Generated from release ffb043551b6313d7b5b241df8d2be16e82dbc398 and byte-matched source configuration; do not edit.
 agentRole: prism
 gateway:
   startupDoctor:
@@ -13,7 +13,7 @@ gateway:
         memory: 4Gi
 image:
   repository: ghcr.io/datrab/kubeclaw-prism-agent
-  digest: sha256:b1c9a526a35c1370143812740f19790e4c516ab2e718d2463d37d85de5f02f30
+  digest: sha256:e1811d69549ec0a068f1e1a125d53fd07762d29d03f40c6f592131531d32acab
   tag: ''
   pullPolicy: IfNotPresent
 imagePullSecrets:
@@ -22,13 +22,13 @@ runAsRoot: false
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51370702137-1/prism-c3c41799f31d82befd488c9f1779ee89a7b03515.tgz
-  expectedCommit: c3c41799f31d82befd488c9f1779ee89a7b03515
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51848456417-1/prism-ffb043551b6313d7b5b241df8d2be16e82dbc398.tgz
+  expectedCommit: ffb043551b6313d7b5b241df8d2be16e82dbc398
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: 63380c2135b204a02a7ffc86760810f7d678346482c9b059b9e91fe5a239fff3
+  sha256: 63f278ce41abe2b93410e3108cd77a640d4714613c0ba1421da6d270452bfc9b
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-prism
@@ -75,7 +75,7 @@ extraEnv:
     value: https://prism-studio.tail576648.ts.net
 extraContainers:
   - name: prism-agent-bridge
-    image: ghcr.io/datrab/kubeclaw-prism-agent@sha256:b1c9a526a35c1370143812740f19790e4c516ab2e718d2463d37d85de5f02f30
+    image: ghcr.io/datrab/kubeclaw-prism-agent@sha256:e1811d69549ec0a068f1e1a125d53fd07762d29d03f40c6f592131531d32acab
     imagePullPolicy: Always
     command:
       - node
