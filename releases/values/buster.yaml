@@ -1,4 +1,4 @@
-# Generated from release abd51b05423a11dc07338329c66c8a04d724fc2b and byte-matched source configuration; do not edit.
+# Generated from release 85f857f4fed54bc52025ecd3925ca4e19c5cc7ff and byte-matched source configuration; do not edit.
 agentRole: buster
 gateway:
   startupDoctor:
@@ -38,13 +38,13 @@ imagePullSecrets:
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51849293150-1/buster-abd51b05423a11dc07338329c66c8a04d724fc2b.tgz
-  expectedCommit: abd51b05423a11dc07338329c66c8a04d724fc2b
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51854446546-1/buster-85f857f4fed54bc52025ecd3925ca4e19c5cc7ff.tgz
+  expectedCommit: 85f857f4fed54bc52025ecd3925ca4e19c5cc7ff
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: 73414758398d684914d9acc381d451d9bbcbfeffbab7a9ac3d8a91add2d3c2aa
+  sha256: 95365393d33a8236a26cc67529a277d67546e6ab4272bd9584487af27cadb6f2
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-buster
@@ -92,7 +92,7 @@ service:
       targetPort: buster-plan
 extraContainers:
   - name: buster-v2-runtime
-    image: ghcr.io/datrab/kubeclaw-buster-runtime@sha256:44613cc7a9551c5c6637ea3e06e88d5d0c9529c5e901080cf2a773206e183d83
+    image: ghcr.io/datrab/kubeclaw-buster-runtime@sha256:cb174011217ef094c8743f049cfcec185502fc2db1143921b7bf3ab4ed2add1d
     imagePullPolicy: Always
     env:
       - name: BUSTER_V2_RETENTION_MODE

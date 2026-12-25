@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "commit": "abd51b05423a11dc07338329c66c8a04d724fc2b",
+  "commit": "85f857f4fed54bc52025ecd3925ca4e19c5cc7ff",
   "images": {
     "nova": "ghcr.io/datrab/kubeclaw-nova@sha256:994b87e4416ae88ec4dc178820acd6a94ef37fce21b3f9fca9cda513f511ddf9",
     "prism-agent": "ghcr.io/datrab/kubeclaw-prism-agent@sha256:54405633092739b7b4e098a7c523104d3f6f540ef4ef0a3a507f8fb51536ddf5",
     "buster-gateway": "ghcr.io/datrab/kubeclaw-buster-gateway@sha256:b5b6a89ef55c0b1aa8502a73fd87837919fda96ab4c28675803ddd80f0fc7aa2",
-    "buster-runtime": "ghcr.io/datrab/kubeclaw-buster-runtime@sha256:44613cc7a9551c5c6637ea3e06e88d5d0c9529c5e901080cf2a773206e183d83",
+    "buster-runtime": "ghcr.io/datrab/kubeclaw-buster-runtime@sha256:cb174011217ef094c8743f049cfcec185502fc2db1143921b7bf3ab4ed2add1d",
     "namespace-controller": "ghcr.io/datrab/kubeclaw-namespace-controller@sha256:410274d692680101b567954cf562160dacfe5356a2ad52aaf1e5a0cd68aff534",
     "archviewer": "ghcr.io/datrab/kubeclaw-archviewer@sha256:012665a0cd1b842596abc8810743c35d65ddc5a2eb9f6b7a9a4cfb92a547117b",
     "prism-control": "ghcr.io/datrab/kubeclaw-prism-control@sha256:8be8619452cf15396206c9096e65196ad6cf10707ccc5dce4b59aba1534b6b17",
@@ -13,7 +13,7 @@
     "prism-worker": "ghcr.io/datrab/kubeclaw-prism-worker@sha256:bf1c8e8e119535b6f8f009629d48406e65e4872b3e7e35928a42c619d9e8a0b9",
     "prism-ingestion": "ghcr.io/datrab/kubeclaw-prism-ingestion@sha256:675391eb7c8f04b78db284b24ea392ec3f271aaa94b56df6a2f50f2c7a52a0c0"
   },
-  "sourceRunId": 51849293150,
+  "sourceRunId": 51854446546,
   "sourceRunAttempt": 1,
   "imageSources": {
     "nova": {
@@ -32,8 +32,8 @@
       "sourceRunAttempt": 1
     },
     "buster-runtime": {
-      "commit": "abd51b05423a11dc07338329c66c8a04d724fc2b",
-      "sourceRunId": 51849293150,
+      "commit": "85f857f4fed54bc52025ecd3925ca4e19c5cc7ff",
+      "sourceRunId": 51854446546,
       "sourceRunAttempt": 1
     },
     "namespace-controller": {
