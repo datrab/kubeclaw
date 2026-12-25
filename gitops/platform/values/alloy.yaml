@@ -10,7 +10,7 @@ controller:
       - name: positions
         hostPath: {path: /var/lib/kubeclaw-alloy, type: DirectoryOrCreate}
       - name: promtail-positions
-        hostPath: {path: /run/promtail, type: Directory}
+        hostPath: {path: /run/promtail, type: DirectoryOrCreate}
 alloy:
   enableReporting: false
   storagePath: /var/lib/alloy
