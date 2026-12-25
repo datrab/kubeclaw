@@ -1,0 +1,32 @@
+import { readFileSync } from 'node:fs';
+
+const program = readFileSync(new URL('./nova-command.txt', import.meta.url), 'utf8');
+export const actions = ['start','status','stop','resume','recover','evidence'];
+const states = ['unprepared','prepared','starting','running','resuming','recovering','waiting','blocked','failed','succeeded','cancelled','unknown','stop_requested','busy','invalid','unavailable'];
+export async function callNova({action,run},list,exec,signal) {
+  if (!actions.includes(action) || typeof run!=='string' || !/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run)) throw Error('NOVA_ARGUMENT');
+  const page=await list('/api/v1/namespaces/kubeclaw/pods',{maxPages:1,pageSize:8,
+    params:{labelSelector:'app.kubernetes.io/instance=agent-nova,app.kubernetes.io/name=kubeclaw'}});
+  const ready=page.items.filter(p=>p.metadata?.labels?.['app.kubernetes.io/instance']==='agent-nova'
+    && p.metadata.labels['app.kubernetes.io/name']==='kubeclaw'
+    && /^agent-nova-[a-z0-9]+-[a-z0-9]+$/.test(p.metadata.name)
+    && p.metadata.namespace==='kubeclaw' && !p.metadata.deletionTimestamp
+    && p.metadata.ownerReferences?.some(o=>o.controller && o.kind==='ReplicaSet' && o.name===p.metadata.name.slice(0,p.metadata.name.lastIndexOf('-')))
+    && p.status?.conditions?.some(c=>c.type==='Ready' && c.status==='True'));
+  if(page.partial || ready.length!==1) throw Error('NOVA_TARGET_UNAVAILABLE');
+  const result=await exec({namespace:'kubeclaw',pod:ready[0].metadata.name,container:'kubeclaw',
+    command:['node','--input-type=module','--eval',program,'--',action,run],timeoutSeconds:10,maxOutputBytes:4096},signal);
+  let value;
+  try { value=JSON.parse(result.stdout); } catch { throw Error('NOVA_RESPONSE_UNKNOWN'); }
+  if(result.exitCode!==0 || !states.includes(value?.state)) throw Error('NOVA_RESPONSE_UNKNOWN');
+  const output={run,state:value.state};
+  if(action==='evidence' && value.evidence){
+    output.evidence={};
+    for(const key of ['source','observed','missing','unexpected','duplicates','changed']){
+      const n=value.evidence[key];
+      if(!Number.isSafeInteger(n)||n<0||n>10000000) throw Error('NOVA_EVIDENCE_INVALID');
+      output.evidence[key]=n;
+    }
+  }
+  return output;
+}
