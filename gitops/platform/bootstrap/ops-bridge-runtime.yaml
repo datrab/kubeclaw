@@ -11,7 +11,7 @@ spec:
   project: ps-bridge
   source:
     repoURL: https://github.com/datrab/platform-infra.git
-    targetRevision: 46c85015e47b5e5c3b9e1a9537d7d1edd101fe4a
+    targetRevision: 869bc28b0fad05e6ec60cbce3b425aa608559962
     path: bridge
     directory:
       recurse: false

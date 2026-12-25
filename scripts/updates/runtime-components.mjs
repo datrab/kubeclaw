@@ -40,6 +40,17 @@ export function validSource(source) {
     && Number.isSafeInteger(source.sourceRunId) && source.sourceRunId > 0
     && Number.isSafeInteger(source.sourceRunAttempt) && source.sourceRunAttempt > 0;
 }
+// Nova resolves the registered preparation entrypoint from the bundle's exact
+// source commit. Track its source even though it isn't copied into the image.
+export function novaPreparationInput(file) {
+  return (file.startsWith('tests/verification/e2e/') && !/\.test\.[cm]?[jt]s$/u.test(file)
+    && /\.(?:[cm]?[jt]s|json|ya?ml)$/u.test(file))
+    || file === 'scripts/registry-client-config.mjs'
+    || file === 'gitops/production/config.json'
+    || /^gitops\/production\/overlays\/buster[^/]*\.yaml$/u.test(file)
+    || file.startsWith('contracts/pipeline-test-gate/v1/suites/');
+}
+
 const cache = new Map();
 export function bundleInput(root, revision, role) {
   const key = JSON.stringify([root, revision, role]);
@@ -64,7 +75,8 @@ export function bundleInput(root, revision, role) {
     if (extension !== 'kubeclaw-agent-observer') throw new Error(`UNKNOWN_RUNTIME_EXTENSION:${extension}`);
     sources.push('skills/common/plugins/openclaw-agent-observer/', 'contracts/agent-observability/v1/');
   }
-  const predicate = file => sources.some(source => under(file, source))
+  const predicate = file => (role === 'nova' && novaPreparationInput(file))
+    || sources.some(source => under(file, source))
     || ['package.json', 'package-lock.json', 'tsconfig.base.json', 'packaging/runtime/package-ownership.json', `packaging/runtime/roles/${role}.json`,
       'scripts/package-agent-skill-bundle.sh', 'scripts/build-runtime-role-bundle.mjs', 'scripts/check-runtime-role-manifests.mjs', 'scripts/build-plugin-sandbox.mjs'].includes(file);
   cache.set(key, predicate);

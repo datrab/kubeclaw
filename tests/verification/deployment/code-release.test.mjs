@@ -1,5 +1,5 @@
 import test from 'node:test';
-import { runtimeImages } from '../../../scripts/updates/runtime-components.mjs';
+import { runtimeImages, bundleInput } from '../../../scripts/updates/runtime-components.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -10,6 +10,26 @@ import yaml from 'js-yaml';
 import { selectedCode, compatibleCode, validateCodeReceipt, selectRuntimeCodeReceipt } from '../../../scripts/updates/code-release.mjs';
 import { isImageInput, isDeploymentInput, inputDigest } from '../../../scripts/updates/runtime-inputs.mjs';
 import { selectedRelease, validateRenderedRelease } from '../../../scripts/updates/deployment-release.mjs';
+
+test('registered preparation follows the Nova bundle source without rebuilding role images', () => {
+  const root = process.cwd();
+  const head = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
+  const nova = bundleInput(root, head, 'nova');
+  const buster = bundleInput(root, head, 'buster');
+  const prism = bundleInput(root, head, 'prism');
+  for (const relative of ['registered-project.json', 'fixtures/ops-diamond/prepare.mjs',
+    'run-v2-production-pipeline.mts', 'registry-target.mjs', 'real-run-workspace.mjs']) {
+    const file = 'tests/verification/e2e/' + relative;
+    assert.equal(isDeploymentInput(file), true, file);
+    assert.equal(isImageInput(file), false, file);
+    assert.equal(nova(file), true, file);
+    assert.equal(buster(file) || prism(file), false, file);
+  }
+  for (const file of ['tests/verification/e2e/fixtures/ops-diamond/README.md',
+    'tests/verification/e2e/production-graph-validation.test.mts']) {
+    assert.equal(nova(file) || isDeploymentInput(file), false, file);
+  }
+});
 
 test('deploy bundle fields decode folded URLs and preserve overlay credential selection', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bundle-fields-'));

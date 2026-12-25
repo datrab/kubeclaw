@@ -2,7 +2,7 @@ import { retainedBaseline } from './retained-baseline.mjs';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { runtimeImages, runtimeRoles, imageInput, bundleInput, componentSource } from './runtime-components.mjs';
+import { runtimeImages, runtimeRoles, imageInput, bundleInput, novaPreparationInput, componentSource } from './runtime-components.mjs';
 
 // This is the union of actual image consumers, including the Buster runtime's
 // current COPY skills payload. It is also used by stale-rollout checks.
@@ -10,7 +10,7 @@ export function isImageInput(file) {
   return runtimeImages.some(name => imageInput(name, file));
 }
 export function isDeploymentInput(file) {
-  return isImageInput(file) || /^(?:skills\/|contracts\/|packaging\/runtime\/|charts\/(?:kubeclaw|prism)\/|my-values\/(?:nova|buster|prism-agent|prism)-values\.yaml$|gitops\/production\/(?:config\.json|overlays\/)|scripts\/(?:package-agent-skill-bundle\.sh|build-runtime-role-bundle\.mjs|deploy\.sh|gitops[^/]*\.mjs|updates\/)|\.github\/workflows\/(?:build-images|auto-promote-runtime)\.yaml$)/u.test(file);
+  return isImageInput(file) || novaPreparationInput(file) || /^(?:skills\/|contracts\/|packaging\/runtime\/|charts\/(?:kubeclaw|prism)\/|my-values\/(?:nova|buster|prism-agent|prism)-values\.yaml$|gitops\/production\/(?:config\.json|overlays\/)|scripts\/(?:package-agent-skill-bundle\.sh|build-runtime-role-bundle\.mjs|deploy\.sh|gitops[^/]*\.mjs|updates\/)|\.github\/workflows\/(?:build-images|auto-promote-runtime)\.yaml$)/u.test(file);
 }
 export function inputDigest(root, revision, predicate) {
   if (!/^[a-f0-9]{40}$/u.test(revision)) throw new Error('INPUT_REVISION_REQUIRED');
