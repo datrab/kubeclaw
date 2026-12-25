@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const imagePattern = /^[a-z0-9.-]+(?::[0-9]{1,5})?\/[a-z0-9]+(?:[._/-][a-z0-9]+)*@(sha256:[a-f0-9]{64})$/u;
+const imagePattern = /^[a-z0-9.-]+(?::[0-9]{1,5})?\/[a-z0-9]+(?:[._/-][a-z0-9]+)*(?::[A-Za-z0-9_][A-Za-z0-9_.-]{0,127})?@(sha256:[a-f0-9]{64})$/u;
 const mediaType = 'application/vnd.kubeclaw.checked-kubernetes-yaml';
 
 function directory(root, relative) {

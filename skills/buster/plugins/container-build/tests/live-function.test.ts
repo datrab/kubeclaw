@@ -13,21 +13,24 @@ try {
   const folder = path.join(repository, 'deploy');
   fs.mkdirSync(folder, { recursive: true });
   fs.mkdirSync(evidence);
-  const seed = 'registry.test/seed@sha256:' + 'a'.repeat(64);
+  const seed = 'registry.test:5443/library/nginx:1.27-alpine@sha256:' + 'a'.repeat(64);
   const digest = 'sha256:' + 'b'.repeat(64);
   const image = { schemaVersion: 'container-image.v1', reference: 'registry.test/build@' + digest, digest };
   const manifest = path.join(folder, 'deployment.yaml');
   const original = 'spec:\n  containers:\n    - name: web\n      image: ' + seed + '\n';
   fs.writeFileSync(manifest, original);
-  const bind = (value = image, artifactBytes = 65536, source = 'deploy/deployment.yaml') => manifestProvider().execute({
+  const bind = (value = image, artifactBytes = 65536, source = 'deploy/deployment.yaml', initial = seed) => manifestProvider().execute({
     workspace: { repository: 'repository', evidence: 'evidence' },
-    configuration: { values: { manifest: source, seed } },
+    configuration: { values: { manifest: source, seed: initial } },
     inputs: [{ name: 'image', kind: 'value', schemaId: 'kubeclaw.container-image@1', value }],
     limits: { artifactFiles: 1, artifactBytes },
   }, { workspaceRoot: manifestRoot });
   await assert.rejects(bind({ ...image, digest: 'sha256:' + 'c'.repeat(64) }), /BUILD_INVALID/);
   await assert.rejects(bind(image, 65536, '../deployment.yaml'), /CONFIG_INVALID/);
   await assert.rejects(bind(image, 65536, '/deploy/deployment.yaml'), /CONFIG_INVALID/);
+  for (const invalid of ['registry.test/seed:latest', seed.replace('1.27-alpine', '-bad'), seed.replace('1.27-alpine', 'a'.repeat(129))]) {
+    await assert.rejects(bind(image, 65536, 'deploy/deployment.yaml', invalid), /CONFIG_INVALID/);
+  }
   await assert.rejects(bind(image, 10), /MANIFEST_LIMIT/);
   fs.appendFileSync(manifest, '          image: ' + seed + '\n');
   await assert.rejects(bind(), /SEED_MISMATCH/);
