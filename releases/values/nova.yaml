@@ -1,4 +1,4 @@
-# Generated from release 1d08688ea8b77d7606f40dbcff5d490988fa9de2 and byte-matched source configuration; do not edit.
+# Generated from release abd51b05423a11dc07338329c66c8a04d724fc2b and byte-matched source configuration; do not edit.
 agentRole: nova
 gateway:
   startupDoctor:
@@ -29,13 +29,13 @@ imagePullSecrets:
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51848701801-1/nova-1d08688ea8b77d7606f40dbcff5d490988fa9de2.tgz
-  expectedCommit: 1d08688ea8b77d7606f40dbcff5d490988fa9de2
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-51849293150-1/nova-abd51b05423a11dc07338329c66c8a04d724fc2b.tgz
+  expectedCommit: abd51b05423a11dc07338329c66c8a04d724fc2b
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: 78c87f370ad3473c87823173a56014e533372e7d62c2db0d12a478ad2e9c0976
+  sha256: 99488dbeaaf2b7808e4fb0055d03df34cdcee1f45a73748d8a7660df09955c66
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-nova

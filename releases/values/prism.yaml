@@ -1,20 +1,20 @@
-# Generated from release 1d08688ea8b77d7606f40dbcff5d490988fa9de2 and byte-matched source configuration; do not edit.
+# Generated from release abd51b05423a11dc07338329c66c8a04d724fc2b and byte-matched source configuration; do not edit.
 images:
   control:
     repository: ghcr.io/datrab/kubeclaw-prism-control
-    digest: sha256:14e886f9a0729ce1fe846fccb131840cb0dafec828b61559cfce0d08e08f89b0
+    digest: sha256:8be8619452cf15396206c9096e65196ad6cf10707ccc5dce4b59aba1534b6b17
     pullPolicy: IfNotPresent
   studio:
     repository: ghcr.io/datrab/kubeclaw-prism-studio
-    digest: sha256:a8e09a879dfa27719850cc4dd3d10fa0fe767fbcb16b1f44353c571d23ee62dd
+    digest: sha256:f6ede684cf495ab2e39aa0fed2fe119f387002c4886858a9582b1a129e47ced4
     pullPolicy: IfNotPresent
   worker:
     repository: ghcr.io/datrab/kubeclaw-prism-worker
-    digest: sha256:75b077f87fab3fdee382ed385cb062fc4573ea3b6a427924fdf591cd39362f61
+    digest: sha256:bf1c8e8e119535b6f8f009629d48406e65e4872b3e7e35928a42c619d9e8a0b9
     pullPolicy: IfNotPresent
   ingestion:
     repository: ghcr.io/datrab/kubeclaw-prism-ingestion
-    digest: sha256:603bf1ec9a90c426a2323f143794ca917d630e250ac7ed7db58109f30f89b339
+    digest: sha256:675391eb7c8f04b78db284b24ea392ec3f271aaa94b56df6a2f50f2c7a52a0c0
     pullPolicy: IfNotPresent
 imagePullSecrets:
   - name: ghcr-secret
