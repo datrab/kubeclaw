@@ -66,14 +66,14 @@ function moduleTask(
       ? 'Add a data-run marker containing the run ID to src/content/branch-a.html.'
       : moduleId === '03-nginx'
         ? 'Add a CSS comment containing the run ID to src/assets/branch-b.css.'
-        : 'Replace REAL_E2E_RUN_ID_PLACEHOLDER in src/index.html with the supplied run ID.';
+        : 'Add data-composition="content-and-assets" to the main element in src/index.html. Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER and both branch links.';
   return [
     `You are Forge for module ${moduleId} (${String(module.role ?? 'module')}).`,
     `Work only inside ${projectRelative}.`,
     `Within that project, your owned paths are exactly: ${owned.join(', ')}.`,
     `In changedPaths, return every changed file relative to the Git repository root; prefix these project paths with ${projectRelative}/.`,
     mutation,
-    `Use run ID ${runId}.`,
+    moduleId === '04-nginx' ? 'Keep run identity out of the HTML source.' : `Use run ID ${runId}.`,
     `Run: npm run verify:${moduleId} from ${projectRelative}.`,
     'Do not commit; the v2 Git capability owns commit, merge, and cleanup.',
     'Return ready_for_testing only after a real edit and the real verification command passes.',
