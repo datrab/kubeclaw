@@ -3,8 +3,11 @@ import {spawn,execFileSync} from 'node:child_process';
 import {createHash,randomUUID} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
 const [action,run,...args]=process.argv.slice(1);
-const project=action==='prepare'?args.shift():undefined;
-if(action==='prepare' && !/^[a-z][a-z0-9-]{0,47}$/.test(project??''))process.exit(2);
+const repository=action==='prepare'?args.shift():undefined;
+const revision=action==='prepare'?args.shift():undefined;
+if(action==='prepare' && (!/^[a-zA-Z0-9-]+\/[a-z][a-z0-9-]{0,47}$/.test(repository??'') ||
+    !/^[a-f0-9]{40}$/.test(revision??'')))process.exit(2);
+const binding=JSON.stringify({repository,revision});
 const [child]=args;
 if(!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run))process.exit(2);
 const root='/home/node/.openclaw/workspace/ops-tests/'+run;
@@ -28,31 +31,17 @@ function write(state){
   fs.renameSync(temp,status);
 }
 function report(state,evidence){process.stdout.write(JSON.stringify({state,evidence}));}
-// The operator selects an ID. Only the trusted catalog can pin a source.
-// Resolve data only, never scripts or commands from the catalog.
+// Only the installed release chooses the adapter and allowed application namespace.
 function resolveProject(base){
-  const {catalog,branch}=read(base+'/registered-project.json');
-  if(!/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_-]+$/.test(catalog) || branch!=='main')throw Error();
-  const dir=fs.mkdtempSync('/tmp/nova-catalog-');
-  try{
-    const git=(...args)=>execFileSync('git',args,{cwd:dir,timeout:90000,encoding:'utf8',stdio:'pipe',
-      env:{PATH:process.env.PATH,HOME:process.env.HOME,GIT_TERMINAL_PROMPT:'0'}}).trim();
-    git('init','-q','--bare');
-    git('-c','http.followRedirects=false','-c','protocol.allow=never','-c','protocol.https.allow=always',
-      'fetch','-q','--no-tags','--no-recurse-submodules','--depth=1','https://github.com/'+catalog+'.git','refs/heads/'+branch);
-    const commit=git('rev-parse','FETCH_HEAD');
-    const file='projects/'+project+'.json';
-    if(!/^100644 blob /.test(git('ls-tree',commit,'--',file)))throw Error();
-    const entry=JSON.parse(git('show',commit+':'+file));
-    if(Object.keys(entry).sort().join(',')!=='profile,repository,revision' ||
-       entry.profile!=='http-diamond-v1' || typeof entry.repository!=='string' ||
-       !/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$/.test(entry.repository) ||
-       ['datrab/kubeclaw',catalog.toLowerCase()].includes(entry.repository.toLowerCase().replace(/\.git$/,'')) ||
-       typeof entry.revision!=='string'||!/^[a-f0-9]{40}$/.test(entry.revision))throw Error();
-    const record={project,catalogCommit:commit,...entry};
-    fs.writeFileSync(preparation+'/source.json',JSON.stringify(record),{flag:'wx',mode:0o600});
-    return record;
-  }finally{fs.rmSync(dir,{recursive:true,force:true});}
+  const policy=read(base+'/registered-project.json');
+  const [owner,project]=repository.split('/');
+  if(owner!==policy.owner || policy.profile!=='http-diamond-v1' ||
+     ['kubeclaw','platform-infra'].includes(project) ||
+     !(policy.allowedNames.includes(project) ||
+       (policy.allowedPrefix && project.startsWith(policy.allowedPrefix) && project.length>policy.allowedPrefix.length)))throw Error();
+  const record={project,repository,revision,profile:policy.profile};
+  fs.writeFileSync(preparation+'/source.json',JSON.stringify(record),{flag:'wx',mode:0o600});
+  return record;
 }
 const preparation=root+'.prepare';
 function prepState(){
@@ -89,7 +78,7 @@ async function prepare(){
         if(git('rev-parse','FETCH_HEAD')!==commit)throw Error();
         git('checkout','-q','--detach',commit);
         const base=cwd+'/tests/verification/e2e';
-        phase='configuration';
+        phase='project';
         const registration=resolveProject(base);
         const entry=base+'/fixtures/ops-diamond/prepare.mjs';
         if(fs.realpathSync(entry)!==entry)throw Error();
@@ -97,7 +86,7 @@ async function prepare(){
         execFileSync('npm',['ci','--ignore-scripts','--no-audit','--no-fund'],{cwd,timeout:300000,stdio:'ignore',
           env:{PATH:process.env.PATH,HOME:cwd,NPM_CONFIG_CACHE:cwd+'/.cache'}});
         phase='project';
-        execFileSync(process.execPath,[entry,run,'--registered',project],{cwd,timeout:240000,
+        execFileSync(process.execPath,[entry,run,'--registered',registration.project],{cwd,timeout:240000,
           input:JSON.stringify(registration),stdio:['pipe','ignore','ignore']});
         phase='validation';
         const candidate=read(root+'/candidate.json');
@@ -114,11 +103,11 @@ async function prepare(){
   }
   if(exists(root))return report('invalid');
   const current=prepState();
-  if(current)return report(exists(preparation+'/project') &&
-    fs.readFileSync(preparation+'/project','utf8')===project?current:'invalid');
+  if(current)return report(exists(preparation+'/binding.json') &&
+    fs.readFileSync(preparation+'/binding.json','utf8')===binding?current:'invalid');
   try{fs.mkdirSync(preparation,{mode:0o700});}catch{return report('busy');}
-  fs.writeFileSync(preparation+'/project',project,{flag:'wx',mode:0o600});
-  const job=spawn(process.execPath,['--input-type=module','--eval',process.execArgv[process.execArgv.indexOf('--eval')+1],'--','prepare',run,project,'worker'],{detached:true,stdio:'ignore'});
+  fs.writeFileSync(preparation+'/binding.json',binding,{flag:'wx',mode:0o600});
+  const job=spawn(process.execPath,['--input-type=module','--eval',process.execArgv[process.execArgv.indexOf('--eval')+1],'--','prepare',run,repository,revision,'worker'],{detached:true,stdio:'ignore'});
   job.on('error',()=>fs.writeFileSync(preparation+'/failed','{}',{flag:'wx'}));
   job.unref();
   return report('preparing');

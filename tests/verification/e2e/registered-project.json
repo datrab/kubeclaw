@@ -1,4 +1,8 @@
 {
-  "catalog": "datrab/platform-infra",
-  "branch": "main"
+  "owner": "datrab",
+  "allowedNames": [
+    "ops-diamond"
+  ],
+  "allowedPrefix": "familyos-app-",
+  "profile": "http-diamond-v1"
 }
