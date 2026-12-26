@@ -137,8 +137,9 @@ test('production harness validates native module gates and rejects counter-based
     const override = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', '--registered', 'https://example.invalid'],
       { cwd: root, encoding: 'utf8' });
     assert.match(override.stderr, /OPS_PROJECT_REGISTRATION_INVALID/);
-    const missingSetup = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', '--registered'],
-      { cwd: root, env: {}, encoding: 'utf8' });
+    const missingSetup = spawnSync(process.execPath, [prepare, 'ops-test-ci-project', '--registered', 'another-app'],
+      { cwd: root, env: {}, encoding: 'utf8', input: JSON.stringify({ project: 'another-app', profile: 'http-diamond-v1',
+        repository: 'example/another-app', revision: 'a'.repeat(40), catalogCommit: 'b'.repeat(40) }) });
     assert.match(missingSetup.stderr, /OPS_PREREQUISITES_MISSING/);
     const checkout = path.join(root, 'project-source');
     const projectTemplate = path.join(checkout, 'Projects/ops-diamond/src');

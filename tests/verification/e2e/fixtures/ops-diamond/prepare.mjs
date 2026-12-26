@@ -9,13 +9,20 @@ import { checkLocation, checkRepository } from './isolation.mjs';
 
 const [run, checkout, requested, mode, ...extra] = process.argv.slice(2);
 const remote = checkout === '--registered';
-const profile = remote ? JSON.parse(fs.readFileSync(new URL('../../registered-project.json', import.meta.url), 'utf8')) : null;
-if (remote && (profile.profile !== path.basename(import.meta.dirname) || requested !== undefined || !/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_.-]+$/u.test(profile.repository) ||
-    ['.', '..'].includes(profile.repository.split('/')[1]))) throw new Error('OPS_PROJECT_REGISTRATION_INVALID');
+function registration() {
+  const fail = () => { throw new Error('OPS_PROJECT_REGISTRATION_INVALID'); };
+  if (!/^[a-z][a-z0-9-]{0,47}$/.test(requested ?? '') || mode !== undefined) fail();
+  const record = JSON.parse(fs.readFileSync(0,'utf8'));
+  if (record.project !== requested || record.profile !== 'http-diamond-v1' ||
+      typeof record.repository !== 'string' || !/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$/.test(record.repository) ||
+      !/^[a-f0-9]{40}$/.test(record.catalogCommit ?? '')) fail();
+  return record;
+}
+const profile = remote ? registration() : null;
 const revision = remote ? profile.revision : requested;
 if (!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run ?? '') || (!remote && !path.isAbsolute(checkout ?? '')) ||
     !/^[0-9a-f]{40}$/.test(revision ?? '') || extra.length || (mode !== undefined && mode !== '--seed-only')) {
-  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> (--registered | <absolute-project-checkout> <commit-sha> [--seed-only])');
+  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> (--registered <project-id> | <absolute-project-checkout> <commit-sha> [--seed-only])');
 }
 const root = fileURLToPath(new URL('../../../../../', import.meta.url));
 const source = remote ? `https://github.com/${profile.repository}.git` : fs.realpathSync(checkout);
@@ -27,7 +34,7 @@ if (!remote) {
 }
 const e2e = path.join(root, 'tests/verification/e2e');
 const blueprint = JSON.parse(fs.readFileSync(new URL('./blueprint.json', import.meta.url), 'utf8'));
-assert.equal(blueprint.id, 'ops-diamond');
+if (remote) blueprint.id = profile.project;
 process.env.REAL_E2E_HTTP_DIAMOND = '1';
 process.env.REAL_E2E_EXECUTION_BOUNDARY = 'full';
 const parent = mode === '--seed-only' ? process.cwd() : '/home/node/.openclaw/workspace/ops-projects';
@@ -95,7 +102,9 @@ progress.real_e2e.coverage_base_revision = revision;
 materializeManifest(project, progress);
 writeRealE2ESwarmFiles(swarm, progress);
 fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress, null, 2)+'\n');
-const baseline = commit('Bind module contracts, acceptance policy and deployment seed');
+const baseline = commit('Bind module contracts, acceptance policy and deployment seed' +
+  (remote ? '\n\nCatalog: ' + profile.catalogCommit + '\nProject: ' + profile.project +
+    '\nSource: ' + profile.repository + '@' + revision : ''));
 assert.equal(git('status','--porcelain'), '');
 if (!mode) {
   execFileSync(process.execPath, [path.join(e2e,'run-v2-production-pipeline.mts'),
