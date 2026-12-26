@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "commit": "d9132936d1f2e241fa860c9afafdc1e0743ca02a",
+  "commit": "af9c155e37d935e98c8a1a0a78cd6c90a17f0dda",
   "images": {
-    "codex-ops": "ghcr.io/datrab/kubeclaw-codex-ops@sha256:1959a7c6412f52f48f9fcde38c2d5b2fbf5525a78795c830ff71ba6512c3e017",
-    "ops-mcp": "ghcr.io/datrab/kubeclaw-ops-mcp@sha256:bd96f1e0c7a7c62743c839aa9c6128691869625a5f7434deb8f0deb477a4ff1c"
+    "codex-ops": "ghcr.io/datrab/kubeclaw-codex-ops@sha256:259ed221b94d003343de360dafccd0ed054f3f37df209db693f6ca11a66998de",
+    "ops-mcp": "ghcr.io/datrab/kubeclaw-ops-mcp@sha256:384bbb0a97add06aca73ef9cdc379c29dfde3ba580fb2bffed4c14c0450f7376"
   },
-  "sourceRunId": 51980204019,
+  "sourceRunId": 51999360012,
   "sourceRunAttempt": 1
 }
