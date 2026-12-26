@@ -8,16 +8,7 @@ Use a clean checkout of this revision with the repository's locked dependencies 
 
 Use a new run ID for each immutable source. For example,
 `ops_pipeline_prepare({"run":"ops-test-http-003","repository":"datrab/ops-diamond","revision":"10465b805dc21785077d75f1b72c0f6e61cddc8a"})`.
-Nova applies the release policy in registered-project.json before fetching the project.
-The permitted namespace is datrab/familyos-app-<name> plus the existing datrab/ops-diamond fixture.
-The project ID is the repository basename. No catalog checkout, branch resolution or caller-supplied URL is used.
-Nova checks the fetched commit and records the repository and revision in the preparation directory and baseline.
-Use a new run ID to change the source. Only Nova's trusted adapter prepares the candidate.
-
-The http-diamond-v1 adapter accepts Projects/<id>/src with the Nginx starter and blueprint.json.
-The blueprint ID must match the key. Module definitions must match the HTTP acceptance contract.
-Other topologies require a reviewed adapter with independently defined checks. Unknown profiles fail closed.
-Disallowed projects report blocked_project. Preparation checks Nova's expected release against the installed bundle before fetching that exact KubeClaw revision, installing locked dependencies with lifecycle scripts disabled and invoking the registered profile. It reports candidate after checking both file hashes. It cannot grant approval or invoke a pipeline. The released profile requires a noninteractive HTTPS credential helper, a configured writable registry and a digest-pinned build input.
+The GitHub App installation must explicitly select the repository. Nova's local reader requests a single-repository contents-read token. The project ID comes from the unique Projects/<id>/src/blueprint.json, independently of the GitHub name. The HTTP profile still validates all four module contracts. A new source or revision requires a new run ID. No project catalog or naming prefix is required. Preparation checks Nova's expected release against the installed bundle before fetching that exact KubeClaw revision, installing locked dependencies with lifecycle scripts disabled and invoking the registered profile. It reports candidate after checking both file hashes. It cannot grant approval or invoke a pipeline. The released profile requires a noninteractive HTTPS credential helper, a configured writable registry and a digest-pinned build input.
 
 For local verification only, use an independent checkout at the reviewed revision. From the KubeClaw checkout in Nova, pass a unique run identifier, the absolute path to the project checkout and the reviewed full Git SHA. A dirty checkout or mismatched HEAD is rejected. The generated baseline has the supplied commit as its parent.
 

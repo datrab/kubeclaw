@@ -11,21 +11,20 @@ const [run, checkout, requested, mode, ...extra] = process.argv.slice(2);
 const remote = checkout === '--registered';
 function registration() {
   const fail = () => { throw new Error('OPS_PROJECT_REGISTRATION_INVALID'); };
-  if (!/^[a-z][a-z0-9-]{0,47}$/.test(requested ?? '') || mode !== undefined) fail();
+  if (!/^[a-zA-Z0-9-]{1,39}\/[a-zA-Z0-9_.-]{1,100}$/.test(requested ?? '') || mode !== undefined) fail();
   const record = JSON.parse(fs.readFileSync(0,'utf8'));
-  if (record.project !== requested || record.profile !== 'http-diamond-v1' ||
-      typeof record.repository !== 'string' || !/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$/.test(record.repository) ||
-      record.repository.split('/')[1] !== requested || typeof record.revision !== 'string') fail();
+  if (record.repository !== requested || record.profile !== 'http-diamond-v1' ||
+      typeof record.revision !== 'string') fail();
   return record;
 }
 const profile = remote ? registration() : null;
 const revision = remote ? profile.revision : requested;
 if (!/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run ?? '') || (!remote && !path.isAbsolute(checkout ?? '')) ||
     !/^[0-9a-f]{40}$/.test(revision ?? '') || extra.length || (mode !== undefined && mode !== '--seed-only')) {
-  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> (--registered <project-id> | <absolute-project-checkout> <commit-sha> [--seed-only])');
+  throw new Error('Usage: node tests/verification/e2e/fixtures/ops-diamond/prepare.mjs ops-test-<new-id> (--registered <owner/repository> | <absolute-project-checkout> <commit-sha> [--seed-only])');
 }
 const root = fileURLToPath(new URL('../../../../../', import.meta.url));
-const source = remote ? `https://github.com/${profile.repository}.git` : fs.realpathSync(checkout);
+const source = remote ? null : fs.realpathSync(checkout);
 if (!remote) {
   checkLocation(root, source);
   const read = (...args) => execFileSync('git', ['-C', source, ...args], {encoding:'utf8'}).trim();
@@ -34,7 +33,7 @@ if (!remote) {
 }
 const e2e = path.join(root, 'tests/verification/e2e');
 const blueprint = JSON.parse(fs.readFileSync(new URL('./blueprint.json', import.meta.url), 'utf8'));
-if (remote) blueprint.id = profile.project;
+
 process.env.REAL_E2E_HTTP_DIAMOND = '1';
 process.env.REAL_E2E_EXECUTION_BOUNDARY = 'full';
 const parent = mode === '--seed-only' ? process.cwd() : '/home/node/.openclaw/workspace/ops-projects';
@@ -51,8 +50,6 @@ if (!fs.existsSync(parent)) fs.mkdirSync(parent, {mode:0o700});
 assert.equal(fs.realpathSync(parent), parent);
 const repo = path.join(parent, run);
 fs.mkdirSync(repo, {mode:0o700});
-const project = path.join(repo, 'Projects', blueprint.id, 'src');
-const swarm = path.join(project, '.swarm');
 const git = (...args) => execFileSync('git', ['-C',repo,...args], {encoding:'utf8'}).trim();
 const commit = message => {
   git('add','--force','--','Projects');
@@ -63,9 +60,8 @@ git('init','-q','-b','main');
 checkRepository(root, repo);
 // Fetch the pinned commit directly, with no configured push remote or shared object database.
 if (remote) {
-  execFileSync('git', ['-C',repo,'-c','http.followRedirects=false','-c','protocol.allow=never',
-    '-c','protocol.https.allow=always','fetch','--quiet','--no-tags','--no-recurse-submodules',source,revision],
-    { timeout:90000, stdio:'pipe', env:{...process.env,GIT_TERMINAL_PROMPT:'0'} });
+  const {fetchProject}=await import('../../github-checkout.mjs');
+  await fetchProject(repo,profile.repository,revision);
 } else git('fetch','-q','--no-tags','--no-recurse-submodules',source,revision);
 assert.equal(git('rev-parse','FETCH_HEAD'),revision);
 if (git('ls-tree','-r','-z',revision).split('\0').some(entry => entry && !/^100(?:644|755) blob /.test(entry))) {
@@ -73,6 +69,14 @@ if (git('ls-tree','-r','-z',revision).split('\0').some(entry => entry && !/^100(
 }
 git('checkout','-q','-B','main',revision);
 checkRepository(root, repo);
+if (remote) {
+  const ids = fs.readdirSync(path.join(repo,'Projects'),{withFileTypes:true})
+    .filter(d=>d.isDirectory() && fs.existsSync(path.join(repo,'Projects',d.name,'src','blueprint.json')));
+  if (ids.length!==1 || !/^[a-z][a-z0-9-]{0,47}$/.test(ids[0].name)) throw Error('OPS_BLUEPRINT_AMBIGUOUS');
+  blueprint.id=ids[0].name;
+}
+const project = path.join(repo, 'Projects', blueprint.id, 'src');
+const swarm = path.join(project, '.swarm');
 assert.deepEqual(JSON.parse(fs.readFileSync(path.join(project,'blueprint.json'),'utf8')),blueprint);
 const {buildProgress, writeRealE2ESwarmFiles, materializeManifest} = await import('../../real-run-workspace.mjs');
 const { realE2ERegistryTarget } = await import('../../registry-target.mjs');
@@ -103,7 +107,7 @@ materializeManifest(project, progress);
 writeRealE2ESwarmFiles(swarm, progress);
 fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress, null, 2)+'\n');
 const baseline = commit('Bind module contracts, acceptance policy and deployment seed' +
-  (remote ? '\n\nProject: ' + profile.project +
+  (remote ? '\n\nProject: ' + blueprint.id +
     '\nSource: ' + profile.repository + '@' + revision : ''));
 assert.equal(git('status','--porcelain'), '');
 if (!mode) {

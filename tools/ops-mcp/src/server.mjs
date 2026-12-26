@@ -242,7 +242,7 @@ function buildServer() {
   if (config.policyFile && principal?.id === 'bridge-nova') {
     server.registerTool('nova_control', {
       description: 'Prepare a candidate from a permitted repository and full commit SHA or operate a pre-approved Nova test in the existing Nova container.',
-      inputSchema: z.strictObject({ action: z.enum(actions), repository: z.string().regex(/^[a-zA-Z0-9-]+\/[a-z][a-z0-9-]{0,47}$/).optional(),
+      inputSchema: z.strictObject({ action: z.enum(actions), repository: z.string().regex(/^[a-zA-Z0-9-]{1,39}\/[a-zA-Z0-9_.-]{1,100}$/).optional(),
         revision: z.string().regex(/^[a-f0-9]{40}$/).optional(), run: z.string().regex(/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/) }),
       annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false },
     }, async (args,extra) => {

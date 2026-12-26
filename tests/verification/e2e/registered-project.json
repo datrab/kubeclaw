@@ -1,8 +1,4 @@
 {
-  "owner": "datrab",
-  "allowedNames": [
-    "ops-diamond"
-  ],
-  "allowedPrefix": "familyos-app-",
+  "authorization": "github-app",
   "profile": "http-diamond-v1"
 }

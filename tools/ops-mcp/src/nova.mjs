@@ -6,7 +6,7 @@ const states = ['preparing','candidate','blocked_bundle','blocked_source','block
 export async function callNova({action,run,repository,revision},list,exec,signal) {
   if (!actions.includes(action) || typeof run!=='string' || !/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run)) throw Error('NOVA_ARGUMENT');
   if (action==='prepare'
-      ? typeof repository!=='string' || !/^[a-zA-Z0-9-]+\/[a-z][a-z0-9-]{0,47}$/.test(repository)
+      ? typeof repository!=='string' || !/^[a-zA-Z0-9-]{1,39}\/[a-zA-Z0-9_.-]{1,100}$/.test(repository)
         || typeof revision!=='string' || !/^[a-f0-9]{40}$/.test(revision)
       : repository!==undefined || revision!==undefined) throw Error('NOVA_ARGUMENT');
   const page=await list('/api/v1/namespaces/kubeclaw/pods',{maxPages:1,pageSize:8,

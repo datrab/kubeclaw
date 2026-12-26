@@ -1,0 +1,15 @@
+{{- if .Values.githubProjectReader }}
+{{- if or (ne .Values.agentRole "nova") (not .Values.serviceAccount.create) }}
+{{- fail "GitHub project reader requires Nova with its own service account" }}
+{{- end }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "kubeclaw.fullname" . }}-github-reader
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "kubeclaw.labels" . | nindent 4 }}
+data:
+  broker.mjs: |
+    {{- .Files.Get "files/github/broker.mjs" | nindent 4 }}
+{{- end }}
