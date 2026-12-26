@@ -11,7 +11,7 @@ spec:
   project: infra
   source:
     repoURL: https://github.com/datrab/kubeclaw.git
-    targetRevision: fba43c3a2a09a5e3e8d7b09c88e485c84fd38e78
+    targetRevision: d271e90a6fc8fa64229a43d292807282d468ddb8
     path: charts/ops-pod
     helm:
       releaseName: codex-ops
@@ -183,8 +183,8 @@ spec:
               exec: []
               tools:
                 - nova_control
-        codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:d807b1ed649c1ae53ab2376c58b9185ad8df631f82fbd8cc6122a5b1a13410f1
-        mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:812cb44d9ef41dab5eb75bdd8fc1e459285b54477af7b211387c191fabdb50e6
+        codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:dabcc83c4f9b8d8612033c59f5690e6e6d4dc3e7780f21220fc31f766fea3b07
+        mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:0cd33e30b0051b3a3f6b598920a3550e4c0a3a8f38e0aa671e3b89a6d89a33d5
   destination:
     server: https://kubernetes.default.svc
     namespace: kubeclaw-ops
