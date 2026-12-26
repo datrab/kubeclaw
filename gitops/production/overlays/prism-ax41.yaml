@@ -15,6 +15,8 @@ postgresql:
     requests:
       cpu: 100m
 worker:
+  # Increment only for a controlled Recreate of a fenced worker. Preserve ownership and journal state.
+  reconciliationGeneration: 1
   replicas: 1
   resources:
     requests:
