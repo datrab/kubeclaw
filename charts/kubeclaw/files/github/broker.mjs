@@ -5,7 +5,7 @@ import { readFileSync, chmodSync, rmSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const socket='/run/github-app/read.sock';
-const host='openbao.platform-secrets.svc.cluster.local';
+const host='kubernetes.default.svc';
 const github='api.github.com';
 const read=name=>readFileSync('/identity/'+name,'utf8');
 const encode=x=>Buffer.from(JSON.stringify(x)).toString('base64url');
@@ -30,13 +30,14 @@ function json(options,body) {
   });
 }
 
-async function credentials(){
-  const bao={hostname:host,port:8200,ca:read('ca.crt')};
-  const login=await json({...bao,path:'/v1/auth/kubernetes/login',headers:{'Content-Type':'application/json'}},
-    {role:'nova-github-reader',jwt:read('jwt').trim()});
-  const result=await json({...bao,path:'/v1/infra/data/github/nova-reader',
-    headers:{'X-Vault-Token':login.auth.client_token}});
-  return result.data.data;
+// Read the current ESO target on each request so rotation needs no Pod restart.
+export async function credentials(send=json,identity=read){
+  const result=await send({hostname:host,ca:identity('ca.crt'),
+    path:'/api/v1/namespaces/platform-tunnel/secrets/nova-github-reader',
+    headers:{Authorization:'Bearer '+identity('jwt').trim()}});
+  const fields=['client_id','installation_id','private_key'];
+  if(result.type!=='Opaque'||Object.keys(result.data??{}).sort().join(',')!==fields.join(','))throw Error('config');
+  return Object.fromEntries(fields.map(key=>[key,Buffer.from(result.data[key],'base64').toString('utf8')]));
 }
 
 export async function issue(repository,load=credentials,send=json){

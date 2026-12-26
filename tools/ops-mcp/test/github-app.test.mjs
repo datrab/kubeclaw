@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { generateKeyPairSync, verify } from 'node:crypto';
-import { issue } from '../../../charts/kubeclaw/files/github/broker.mjs';
+import { issue, credentials } from '../../../charts/kubeclaw/files/github/broker.mjs';
 import { fetchProject } from '../../../tests/verification/e2e/github-checkout.mjs';
 
 const {publicKey, privateKey}=generateKeyPairSync('rsa',{modulusLength:2048});
@@ -44,4 +44,20 @@ test('checkout cannot fall back to unauthenticated git, including public sources
     assert.equal(opts.env.GIT_TERMINAL_PROMPT,'0');
     assert.equal(opts.env.GIT_CONFIG_GLOBAL,'/dev/null');
   });
+});
+
+test('reader uses one named ESO target and observes rotation without caching', async()=>{
+  const identity=field=>field==='jwt'?'synthetic':'mock-ca';
+  for(const key of ['first','rotated']){
+    const send=async opts=>{
+      assert.equal(opts.hostname,'kubernetes.default.svc');
+      assert.equal(opts.path,'/api/v1/namespaces/platform-tunnel/secrets/nova-github-reader');
+      assert.equal(opts.headers.Authorization,'Bearer synthetic');
+      assert.equal(opts.ca,'mock-ca');
+      const data={client_id:'example',installation_id:'12',private_key:key};
+      return {type:'Opaque',data:Object.fromEntries(Object.entries(data).map(([k,v])=>[k,Buffer.from(v).toString('base64')]))};
+    };
+    assert.equal((await credentials(send,identity)).private_key,key);
+  }
+  await assert.rejects(credentials(async()=>({type:'Opaque',data:{}}),identity),/config/);
 });

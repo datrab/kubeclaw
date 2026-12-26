@@ -1690,9 +1690,9 @@ spec:
           projected:
             defaultMode: 288
             sources:
-              - serviceAccountToken: {audience: nova-github-reader, expirationSeconds: 600, path: jwt}
+              - serviceAccountToken: {expirationSeconds: 600, path: jwt}
               - configMap:
-                  name: nova-github-bao-ca
+                  name: kube-root-ca.crt
                   items: [{key: ca.crt, path: ca.crt}]
         {{- end }}
         {{- if .Values.opsMcp.enabled }}

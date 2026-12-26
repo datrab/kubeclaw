@@ -10,5 +10,5 @@ resources:
     cpu: '4'
     memory: 16Gi
 
-# Requires the nova-github-reader OpenBao role and public CA ConfigMap.
+# Requires the shared ESO target and its single-secret reader binding.
 githubProjectReader: true
