@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-27",
+  "updated_at": "2026-12-26",
   "source_baseline": "ad67f9bb5c75cfa8cc1b926668aec1dd0168452c",
   "purpose": "Single machine-readable authority for currently incomplete technical work. The status generator creates the reader-facing page from this file.",
   "scope": {
     "original_total": 154,
     "original_locally_verified": 141,
     "original_incomplete": 13,
-    "additional_open": 12,
+    "additional_open": 19,
     "additional_integration_locally_verified": 5,
-    "total_open": 25,
+    "total_open": 32,
     "counting_policy": "Original IDs are unchanged. GitHub #7 and later source follow-ups are separate. Pending live acceptance does not reopen a locally closed finding.",
     "additional_followups_locally_verified": 1
   },
@@ -18,7 +18,7 @@
     "in-progress": "A bounded partial implementation or analysis exists; the whole finding remains incomplete.",
     "partially-implemented": "Part of the implementation exists. The remaining work still requires code changes; complete local verification is not established."
   },
-  "verification_policy": "Reproduction steps and completion criteria describe work to perform unless a record explicitly identifies completed execution. Native and live status stay separate. Source links are commit-pinned; mutable GitHub issue state has a read date.",
+  "verification_policy": "Reproduction steps and completion criteria describe work to perform unless a record explicitly identifies completed execution. Native and live status stay separate. Source links are commit-pinned; mutable GitHub issue state has a read date. The December planning entries use P0 for the first complete run, P1 for reliable operation, P2 for architecture and automation, and P3 for longer-term optimisation. Earlier findings retain their original assessments.",
   "issues": [
     {
       "id": "PCR-BUSTER-ENGINE-001",
@@ -1518,7 +1518,7 @@
         "Nova runtime maintainers: adapter deadline consumers",
         "Platform configuration maintainers: validation and safe input range"
       ],
-      "current_state": "At revision 9d085bb20af0cc70201cc41801011b63c626301c, no maximum is enforced by the platform schema. On 2026-10-10, the original loader accepted 2147483648 and a synthetic adapter using the original normal-shutdown consumer rejected ADAPTER_SHUTDOWN_TIMEOUT after approximately 1.9 ms on Node.js v24.21.0. Node reported the overflow and 1 ms delay. The configuration references now require a stop outside 1\u20132,147,483,647 ms.",
+      "current_state": "At revision 9d085bb20af0cc70201cc41801011b63c626301c, no maximum is enforced by the platform schema. On 2026-10-10, the original loader accepted 2147483648 and a synthetic adapter using the original normal-shutdown consumer rejected ADAPTER_SHUTDOWN_TIMEOUT after approximately 1.9 ms on Node.js v24.21.0. Node reported the overflow and 1 ms delay. The configuration references now require a stop outside 1–2,147,483,647 ms.",
       "remaining_work": [
         "Runtime and platform configuration maintainers must define and enforce the supported timer input range at validation or the consumer boundary.",
         "Before consumer recreation, stop on an out-of-range value even if schema validation succeeds; retain the previous valid configuration.",
@@ -1789,6 +1789,274 @@
           "commit": "8cba013ac84537cefbaa356b19fb236c1cf05587",
           "url": "https://github.com/datrab/kubeclaw/blob/8cba013ac84537cefbaa356b19fb236c1cf05587/skills/nova/core/execution/run-decisions.ts#L97-L108",
           "scope": "Core stage.waiting and terminal recording."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-PREP-001",
+      "origin": "delivery-planning",
+      "title": "P0 Prepare projects independently of repository names",
+      "priority": "P0",
+      "severity": "high",
+      "status": "open",
+      "problem": "A project name or a fixed repository prefix cannot establish access.",
+      "impact": "Hard-coded mappings prevent reuse when applications move or change names.",
+      "current_state": "The operator reports a device login inside Nova. Its availability to the running process and Git HTTPS access remain unverified.",
+      "components": [
+        "Nova project CLI",
+        "Ops-MCP",
+        "Git workspace"
+      ],
+      "remaining_work": [
+        "Check the existing gh identity and Git transport under the Nova runtime user without exposing credentials. Resolve authorised repositories and pin each revision."
+      ],
+      "reproduction": [
+        "Prepare two authorised projects with unrelated names and one out-of-scope fixture."
+      ],
+      "acceptance_criteria": [
+        "Both valid inputs resolve to the requested revisions without a code change. The invalid input stops before checkout. Preparation alone starts no pipeline."
+      ],
+      "live_validation": "Record project, resolved SHA and preparation result in Nova. Keep the existing login transitional.",
+      "dependencies": [],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "packaging/runtime/roles/nova.json",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/packaging/runtime/roles/nova.json",
+          "scope": "Runtime integration context for this work item."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-E2E-001",
+      "origin": "delivery-planning",
+      "title": "P0 Trace one architecture review through a functional live application",
+      "priority": "P0",
+      "severity": "high",
+      "status": "open",
+      "problem": "Isolated stage results cannot establish delivery of the reviewed application.",
+      "impact": "A healthy deployment can serve the wrong revision or a broken user flow.",
+      "current_state": "0/1 complete runs evidenced at planning time.",
+      "components": [
+        "Nova",
+        "Buster",
+        "Echo",
+        "Prism",
+        "Argo CD",
+        "Observer"
+      ],
+      "remaining_work": [
+        "Agree on one observable user action and expected result during review. Carry the run ID and source revisions through parallel work, integration, checks and deployment."
+      ],
+      "reproduction": [
+        "Follow one real run from architecture review through worker results and CI to its test namespace. Exercise the reviewed action in a browser against the deployed URL."
+      ],
+      "acceptance_criteria": [
+        "Attach the review, worker results, PR and CI links, image digest, namespace, Argo revision and observed browser result to the same run. Count 1/1 only when the expected application state is visible."
+      ],
+      "live_validation": "Record timestamps and sanitised evidence. A sync, health check or mock alone leaves the count at 0/1.",
+      "dependencies": [
+        "DELIVERY-PREP-001"
+      ],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "packaging/runtime/roles/nova.json",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/packaging/runtime/roles/nova.json",
+          "scope": "Runtime integration context for this work item."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-ESO-001",
+      "origin": "delivery-planning",
+      "title": "P1 Reuse the shared External Secrets controller for scoped access",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "in-progress",
+      "problem": "Adding consumers must preserve isolation of the existing tunnel secret.",
+      "impact": "A controller per secret duplicates infrastructure and increases maintenance.",
+      "current_state": "[Infrastructure draft #9](https://github.com/datrab/platform-infra/pull/9) proposes a separate binding on the existing controller.",
+      "components": [
+        "platform-infra",
+        "OpenBao",
+        "External Secrets Operator"
+      ],
+      "remaining_work": [
+        "Define independent OpenBao roles and paths for tunnel and GitHub App. Document ownership and rotation."
+      ],
+      "reproduction": [
+        "Review both bindings and compare controller counts before and after adding the consumer."
+      ],
+      "acceptance_criteria": [
+        "Each consumer can sync only its own path. Rotation updates the intended target with no extra controller per secret."
+      ],
+      "live_validation": "Verify both sync conditions and continued tunnel availability without recording secret values.",
+      "dependencies": [],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "charts/kubeclaw/templates/deployment.yaml",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/charts/kubeclaw/templates/deployment.yaml",
+          "scope": "Runtime integration context for this work item."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-APP-001",
+      "origin": "delivery-planning",
+      "title": "P1 Move unattended checkout to a scoped GitHub App",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "in-progress",
+      "problem": "A personal device login ties unattended checkout to an operator account.",
+      "impact": "Session expiry can stop project preparation.",
+      "current_state": "[KubeClaw draft #129](https://github.com/datrab/kubeclaw/pull/129) proposes a reader. Its container boundary remains undecided.",
+      "components": [
+        "Nova",
+        "GitHub App",
+        "platform-infra"
+      ],
+      "remaining_work": [
+        "Select repositories at installation. Compare direct integration and a reader for key isolation, lifecycle and resource cost. Keep write permissions separate."
+      ],
+      "reproduction": [
+        "Check repository selection and repeat checkout after token expiry with the personal login unavailable."
+      ],
+      "acceptance_criteria": [
+        "Selected repositories can be read with renewable short-lived access. Unselected repositories and writes are denied. No private key appears in Git or logs."
+      ],
+      "live_validation": "Confirm unattended checkout after a normal rollout and document rollback.",
+      "dependencies": [
+        "DELIVERY-ESO-001"
+      ],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "charts/kubeclaw/templates/deployment.yaml",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/charts/kubeclaw/templates/deployment.yaml",
+          "scope": "Runtime integration context for this work item."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-OBS-001",
+      "origin": "delivery-planning",
+      "title": "P1 Reconcile Observer events with ClawDeck run history",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "Retries and resumed work must remain traceable to the initial request.",
+      "impact": "Missing or duplicate transitions can obscure which attempt failed.",
+      "current_state": "End-to-end agreement between the event stream and displayed history remains to be demonstrated.",
+      "components": [
+        "Observer",
+        "ClawDeck",
+        "Nova"
+      ],
+      "remaining_work": [
+        "Map run, stage and attempt IDs across consumers. Include resumed and terminal events."
+      ],
+      "reproduction": [
+        "Compare a failed attempt followed by resume and completion in native state, Observer and ClawDeck. Replay a duplicate event."
+      ],
+      "acceptance_criteria": [
+        "The request links to every attempt in order. Duplicate delivery adds no attempt and the final status matches native state."
+      ],
+      "live_validation": "Retain a redacted timeline and links for one resumed run.",
+      "dependencies": [],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "packaging/runtime/roles/nova.json",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/packaging/runtime/roles/nova.json",
+          "scope": "Runtime integration context for this work item."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-BLUEPRINT-001",
+      "origin": "delivery-planning",
+      "title": "P2 Select reusable blueprints from project requirements",
+      "priority": "P2",
+      "severity": "medium",
+      "status": "open",
+      "problem": "One example topology cannot describe every application.",
+      "impact": "New application types would require project-specific changes.",
+      "current_state": "The initial showcase is one example. Additional profiles need independent acceptance.",
+      "components": [
+        "Nova",
+        "project preparation",
+        "delivery manifests"
+      ],
+      "remaining_work": [
+        "Define versioned inputs for modules, build, deployment and functional checks. Reject ambiguous profiles explicitly."
+      ],
+      "reproduction": [
+        "Resolve a static site and an API-backed application using unrelated repository names."
+      ],
+      "acceptance_criteria": [
+        "Each produces the expected plan and checks without project-specific branches. Unsupported inputs return an actionable error before deployment."
+      ],
+      "live_validation": "Link a successful test-namespace deployment and functional result for each supported profile.",
+      "dependencies": [
+        "DELIVERY-PREP-001"
+      ],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "packaging/runtime/roles/nova.json",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/packaging/runtime/roles/nova.json",
+          "scope": "Runtime integration context for this work item."
+        }
+      ]
+    },
+    {
+      "id": "DELIVERY-COST-001",
+      "origin": "delivery-planning",
+      "title": "P3 Measure and reduce redundant runtime services",
+      "priority": "P3",
+      "severity": "low",
+      "status": "open",
+      "problem": "Extra containers or duplicate services consume limited node capacity.",
+      "impact": "Unmeasured consolidation can weaken isolation or reliability.",
+      "current_state": "No resource savings are assumed.",
+      "components": [
+        "KubeClaw Helm chart",
+        "AX41",
+        "shared services"
+      ],
+      "remaining_work": [
+        "Inventory containers, controllers and duplicate services. Record the isolation requirement for each proposed exception."
+      ],
+      "reproduction": [
+        "Compare requests, measured CPU and memory, pod counts and job latency under equivalent workloads."
+      ],
+      "acceptance_criteria": [
+        "Publish before and after measurements, retain justified isolation boundaries and document rollback for each consolidation."
+      ],
+      "live_validation": "Check runtime health and functional results after rollout. Report regressions alongside savings.",
+      "dependencies": [],
+      "evidence": {
+        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+      },
+      "sources": [
+        {
+          "path": "charts/kubeclaw/templates/deployment.yaml",
+          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/charts/kubeclaw/templates/deployment.yaml",
+          "scope": "Runtime integration context for this work item."
         }
       ]
     }
