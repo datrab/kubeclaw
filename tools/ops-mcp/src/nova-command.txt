@@ -5,7 +5,7 @@ import {isDeepStrictEqual} from 'node:util';
 const [action,run,...args]=process.argv.slice(1);
 const repository=action==='prepare'?args.shift():undefined;
 const revision=action==='prepare'?args.shift():undefined;
-if(action==='prepare' && (!/^[a-zA-Z0-9-]+\/[a-z][a-z0-9-]{0,47}$/.test(repository??'') ||
+if(action==='prepare' && (!/^[a-zA-Z0-9-]{1,39}\/[a-zA-Z0-9_.-]{1,100}$/.test(repository??'') ||
     !/^[a-f0-9]{40}$/.test(revision??'')))process.exit(2);
 const binding=JSON.stringify({repository,revision});
 const [child]=args;
@@ -34,12 +34,15 @@ function report(state,evidence){process.stdout.write(JSON.stringify({state,evide
 // Only the installed release chooses the adapter and allowed application namespace.
 function resolveProject(base){
   const policy=read(base+'/registered-project.json');
-  const [owner,project]=repository.split('/');
-  if(owner!==policy.owner || policy.profile!=='http-diamond-v1' ||
-     ['kubeclaw','platform-infra'].includes(project) ||
-     !(policy.allowedNames.includes(project) ||
-       (policy.allowedPrefix && project.startsWith(policy.allowedPrefix) && project.length>policy.allowedPrefix.length)))throw Error();
-  const record={project,repository,revision,profile:policy.profile};
+  const name=repository.split('/')[1];
+  if(policy.profile!=='http-diamond-v1'||
+     ['.','..'].includes(name)||/\.git$/i.test(name)||
+     ['datrab/kubeclaw','datrab/platform-infra'].includes(repository.toLowerCase()))throw Error();
+  const record={repository,revision,profile:policy.profile};
+  if(policy.transport==='gh'){
+    if(repository!==policy.approvedRepository)throw Error();
+    record.transport='gh';
+  }else if(policy.transport!=='github-app')throw Error();
   fs.writeFileSync(preparation+'/source.json',JSON.stringify(record),{flag:'wx',mode:0o600});
   return record;
 }
@@ -71,9 +74,9 @@ async function prepare(){
       const cwd=fs.mkdtempSync('/tmp/nova-prepare-');
       try{
         const git=(...args)=>execFileSync('git',args,{cwd,timeout:120000,encoding:'utf8',stdio:'pipe',
-          env:{PATH:process.env.PATH,HOME:process.env.HOME,GIT_TERMINAL_PROMPT:'0'}}).trim();
+          env:gitEnvironment()}).trim();
         git('init','-q');
-        git('-c','http.followRedirects=false','-c','protocol.allow=never','-c','protocol.https.allow=always',
+        git(...transport,
           'fetch','-q','--no-tags','--no-recurse-submodules','--depth=1','https://github.com/datrab/kubeclaw.git',commit);
         if(git('rev-parse','FETCH_HEAD')!==commit)throw Error();
         git('checkout','-q','--detach',commit);
@@ -86,7 +89,7 @@ async function prepare(){
         execFileSync('npm',['ci','--ignore-scripts','--no-audit','--no-fund'],{cwd,timeout:300000,stdio:'ignore',
           env:{PATH:process.env.PATH,HOME:cwd,NPM_CONFIG_CACHE:cwd+'/.cache'}});
         phase='project';
-        execFileSync(process.execPath,[entry,run,'--registered',registration.project],{cwd,timeout:240000,
+        execFileSync(process.execPath,[entry,run,'--registered',registration.repository],{cwd,timeout:240000,
           input:JSON.stringify(registration),stdio:['pipe','ignore','ignore']});
         phase='validation';
         const candidate=read(root+'/candidate.json');
@@ -112,7 +115,27 @@ async function prepare(){
   job.unref();
   return report('preparing');
 }
+function gitEnvironment(){
+  const {PATH,HOME,GH_CONFIG_DIR,XDG_CONFIG_HOME}=process.env;
+  return {PATH,HOME,GH_CONFIG_DIR,XDG_CONFIG_HOME,GH_PROMPT_DISABLED:'1',
+    GIT_TERMINAL_PROMPT:'0',GIT_CONFIG_GLOBAL:'/dev/null',GIT_CONFIG_NOSYSTEM:'1'};
+}
+const transport=['-c','http.followRedirects=false','-c','protocol.allow=never',
+  '-c','protocol.https.allow=always','-c','credential.helper=','-c','credential.helper=!gh auth git-credential'];
+function preflight(){
+  const check=(cmd,args,timeout)=>{
+    try {execFileSync(cmd,args,{cwd:'/tmp',timeout,stdio:'ignore',env:gitEnvironment(),killSignal:'SIGKILL'});return true;}
+    catch{return false;}
+  };
+  const gh=check('gh',['--version'],800);
+  const auth=gh&&check('gh',['auth','status','--hostname','github.com'],3000);
+  const https=auth&&check('git',[...transport,'ls-remote','--exit-code','https://github.com/datrab/kubeclaw.git','HEAD'],4000);
+  const checks={gh,auth,https,providers:!!process.env.KUBECLAW_CAPABILITY_PROVIDERS,
+    gatewayRoot:!!process.env.BUSTER_GATEWAY_REPOSITORY_ROOT};
+  process.stdout.write(JSON.stringify({state:Object.values(checks).every(Boolean)?'ready':'blocked',checks}));
+}
 async function main(){
+  if(action==='preflight')return preflight();
   if(action==='prepare'||action==='status'){
     const parent=root.slice(0,root.lastIndexOf('/'));
     if(action==='prepare'&&!exists(parent))fs.mkdirSync(parent,{mode:0o700});

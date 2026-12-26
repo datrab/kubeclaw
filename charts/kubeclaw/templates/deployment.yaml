@@ -24,6 +24,9 @@ spec:
         kubeclaw.dev/worker-trust: "true"
         {{- end }}
       annotations:
+        {{- if .Values.githubProjectReader }}
+        checksum/github-reader: {{ .Files.Get "files/github/broker.mjs" | sha256sum }}
+        {{- end }}
         checksum/config: {{ include (print $.Template.BasePath "/configmap-gateway.yaml") . | sha256sum }}
         checksum/ops-mcp-client: {{ include (print $.Template.BasePath "/ops-mcp-client.yaml") . | sha256sum }}
         checksum/swarm-config: {{ include (print $.Template.BasePath "/configmap-swarm-config.yaml") . | sha256sum }}
@@ -1514,6 +1517,9 @@ spec:
             - {name: ops-mcp-ca, mountPath: /var/run/ops-mcp-client/ca, readOnly: true}
             - {name: ops-mcp-client, mountPath: /opt/ops-mcp-client, readOnly: true}
             {{- end }}
+            {{- if .Values.githubProjectReader }}
+            - {name: github-socket, mountPath: /run/github-app, readOnly: true}
+            {{- end }}
             {{- with .Values.extraVolumeMounts }}
             {{- toYaml . | nindent 12 }}
             {{- end }}
@@ -1653,7 +1659,42 @@ spec:
       # ---------------------------------------------------------------
       # VOLUMES
       # ---------------------------------------------------------------
+        {{- if .Values.githubProjectReader }}
+        - name: github-project-reader
+          image: {{ include "kubeclaw.image" .Values.image | quote }}
+          command: ["node", "/reader/broker.mjs"]
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 10001
+            runAsGroup: 1000
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+            seccompProfile: {type: RuntimeDefault}
+          resources:
+            requests: {cpu: 10m, memory: 32Mi}
+            limits: {cpu: 250m, memory: 128Mi}
+          volumeMounts:
+            - {name: github-socket, mountPath: /run/github-app}
+            - {name: github-reader, mountPath: /reader, readOnly: true}
+            - {name: github-identity, mountPath: /identity, readOnly: true}
+        {{- end }}
       volumes:
+        {{- if .Values.githubProjectReader }}
+        - name: github-socket
+          emptyDir: {medium: Memory, sizeLimit: 1Mi}
+        - name: github-reader
+          configMap:
+            name: {{ include "kubeclaw.fullname" . }}-github-reader
+        - name: github-identity
+          projected:
+            defaultMode: 288
+            sources:
+              - serviceAccountToken: {expirationSeconds: 600, path: jwt}
+              - configMap:
+                  name: kube-root-ca.crt
+                  items: [{key: ca.crt, path: ca.crt}]
+        {{- end }}
         {{- if .Values.opsMcp.enabled }}
         - name: ops-mcp-token
           secret: {secretName: {{ required "opsMcp.tokenSecret is required" .Values.opsMcp.tokenSecret }}, defaultMode: 0440}

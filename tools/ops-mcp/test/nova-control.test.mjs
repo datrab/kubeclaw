@@ -93,7 +93,7 @@ test('preparation is separate from launch and refuses to use an unverified relea
 });
 
 test('prepare only accepts a repository and full SHA as separate arguments',async()=>{
-  const input={...request,action:'prepare',repository:'datrab/familyos-app-calendar',revision:'b'.repeat(40)};
+  const input={...request,action:'prepare',repository:'example/Calendar_App',revision:'b'.repeat(40)};
   for(const patch of [{action:'status'},{action:'start'},{revision:'main'},{revision:undefined},
     {repository:'../other'},{repository:'https://github.com/example/app'},{repository:undefined}])
     await assert.rejects(callNova({...input,...patch}),/NOVA_ARGUMENT/);
@@ -103,7 +103,7 @@ test('prepare only accepts a repository and full SHA as separate arguments',asyn
   });
 });
 
-test('resolve pinned applications using only release policy, without catalog access',t=>{
+test('resolve source without a name prefix before installation authorization',t=>{
   const dir=mkdtempSync(tmpdir()+'/nova-policy-test-');
   t.after(()=>rmSync(dir,{recursive:true,force:true}));
   const policy=new URL('../../../tests/verification/e2e/registered-project.json',import.meta.url);
@@ -114,14 +114,36 @@ test('resolve pinned applications using only release policy, without catalog acc
   const revision='a'.repeat(40);
   const run=repo=>spawnSync(process.execPath,['--input-type=module','--eval',program,'--','prepare',request.run,repo,revision],
     {cwd:dir,env:{},encoding:'utf8'});
-  for(const repo of ['evil/ops-diamond','datrab/kubeclaw','datrab/platform-infra','datrab/unrelated','datrab/familyos-app-'])
+  assert.notEqual(run('example/Calendar_App').status,0);
+  assert.equal(run('datrab/ops-diamond').status,0);
+  assert.equal(JSON.parse(readFileSync(dir+'/source.json')).transport,'gh');
+  rmSync(dir+'/source.json');
+  writeFileSync(dir+'/registered-project.json',JSON.stringify({profile:'http-diamond-v1',transport:'github-app'}));
+  for(const repo of ['datrab/kubeclaw','datrab/platform-infra','example/..','example/app.git'])
     assert.notEqual(run(repo).status,0);
-  for(const project of ['ops-diamond','familyos-app-calendar']){
-    const repository='datrab/'+project;
+  for(const repository of ['datrab/ops-diamond','example/Calendar_App']){
     const ok=run(repository);
     assert.equal(ok.status,0,ok.stderr);
     assert.deepEqual(JSON.parse(readFileSync(dir+'/source.json','utf8')),
-      {repository,revision,project,profile:'http-diamond-v1'});
+      {repository,revision,profile:'http-diamond-v1'});
     rmSync(dir+'/source.json');
   }
+});
+
+test('preflight reports only fixed booleans and cannot run a supplied command',async()=>{
+  const input={...request,action:'preflight'};
+  const checks={gh:true,auth:true,https:true,providers:true,gatewayRoot:false};
+  const invoke=value=>callNova(input,async()=>({items:[pod]}),async target=>{
+    assert.deepEqual(target.command.slice(-3),['--','preflight',request.run]);
+    return {exitCode:0,stdout:JSON.stringify(value)};
+  });
+  assert.deepEqual(await invoke({state:'blocked',checks:{...checks,extra:'private'}}),
+    {run:request.run,state:'blocked',checks});
+  await assert.rejects(invoke({state:'ready',checks}),/UNKNOWN/);
+  await assert.rejects(invoke({state:'blocked',checks:{...checks,auth:'false'}}),/UNKNOWN/);
+  await assert.rejects(callNova({...input,repository:'example/repo'}),/ARGUMENT/);
+  const program=readFileSync(new URL('../src/nova-command.txt',import.meta.url),'utf8');
+  const r=spawnSync(process.execPath,['--input-type=module','--eval',program,'--','preflight',request.run],
+    {env:{PATH:'/nonexistent',BUSTER_GATEWAY_REPOSITORY_ROOT:'/test'},encoding:'utf8'});
+  assert.deepEqual(JSON.parse(r.stdout),{state:'blocked',checks:{gh:false,auth:false,https:false,providers:false,gatewayRoot:true}});
 });

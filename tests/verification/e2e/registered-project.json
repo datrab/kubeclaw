@@ -1,8 +1,5 @@
 {
-  "owner": "datrab",
-  "allowedNames": [
-    "ops-diamond"
-  ],
-  "allowedPrefix": "familyos-app-",
+  "transport": "gh",
+  "approvedRepository": "datrab/ops-diamond",
   "profile": "http-diamond-v1"
 }
