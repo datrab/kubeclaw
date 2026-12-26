@@ -3,10 +3,12 @@ import { readFileSync } from 'node:fs';
 const program = readFileSync(new URL('./nova-command.txt', import.meta.url), 'utf8');
 export const actions = ['prepare','start','status','stop','resume','recover','evidence'];
 const states = ['preparing','candidate','blocked_bundle','blocked_source','blocked_dependencies','blocked_configuration','blocked_project','blocked_validation','unprepared','prepared','starting','running','resuming','recovering','waiting','blocked','failed','succeeded','cancelled','unknown','stop_requested','busy','invalid','unavailable'];
-export async function callNova({action,run,project},list,exec,signal) {
+export async function callNova({action,run,repository,revision},list,exec,signal) {
   if (!actions.includes(action) || typeof run!=='string' || !/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run)) throw Error('NOVA_ARGUMENT');
-  if (action==='prepare' ? typeof project!=='string' || !/^[a-z][a-z0-9-]{0,47}$/.test(project) : project!==undefined)
-    throw Error('NOVA_ARGUMENT');
+  if (action==='prepare'
+      ? typeof repository!=='string' || !/^[a-zA-Z0-9-]+\/[a-z][a-z0-9-]{0,47}$/.test(repository)
+        || typeof revision!=='string' || !/^[a-f0-9]{40}$/.test(revision)
+      : repository!==undefined || revision!==undefined) throw Error('NOVA_ARGUMENT');
   const page=await list('/api/v1/namespaces/kubeclaw/pods',{maxPages:1,pageSize:8,
     params:{labelSelector:'app.kubernetes.io/instance=agent-nova,app.kubernetes.io/name=kubeclaw'}});
   const ready=page.items.filter(p=>p.metadata?.labels?.['app.kubernetes.io/instance']==='agent-nova'
@@ -17,7 +19,7 @@ export async function callNova({action,run,project},list,exec,signal) {
     && p.status?.conditions?.some(c=>c.type==='Ready' && c.status==='True'));
   if(page.partial || ready.length!==1) throw Error('NOVA_TARGET_UNAVAILABLE');
   const result=await exec({namespace:'kubeclaw',pod:ready[0].metadata.name,container:'kubeclaw',
-    command:['node','--input-type=module','--eval',program,'--',action,run,...(action==='prepare'?[project]:[])],timeoutSeconds:10,maxOutputBytes:4096},signal);
+    command:['node','--input-type=module','--eval',program,'--',action,run,...(action==='prepare'?[repository,revision]:[])],timeoutSeconds:10,maxOutputBytes:4096},signal);
   let value;
   try { value=JSON.parse(result.stdout); } catch { throw Error('NOVA_RESPONSE_UNKNOWN'); }
   if(result.exitCode!==0 || !states.includes(value?.state)) throw Error('NOVA_RESPONSE_UNKNOWN');

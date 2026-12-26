@@ -15,7 +15,7 @@ function registration() {
   const record = JSON.parse(fs.readFileSync(0,'utf8'));
   if (record.project !== requested || record.profile !== 'http-diamond-v1' ||
       typeof record.repository !== 'string' || !/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$/.test(record.repository) ||
-      !/^[a-f0-9]{40}$/.test(record.catalogCommit ?? '')) fail();
+      record.repository.split('/')[1] !== requested || typeof record.revision !== 'string') fail();
   return record;
 }
 const profile = remote ? registration() : null;
@@ -103,7 +103,7 @@ materializeManifest(project, progress);
 writeRealE2ESwarmFiles(swarm, progress);
 fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress, null, 2)+'\n');
 const baseline = commit('Bind module contracts, acceptance policy and deployment seed' +
-  (remote ? '\n\nCatalog: ' + profile.catalogCommit + '\nProject: ' + profile.project +
+  (remote ? '\n\nProject: ' + profile.project +
     '\nSource: ' + profile.repository + '@' + revision : ''));
 assert.equal(git('status','--porcelain'), '');
 if (!mode) {

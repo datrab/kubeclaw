@@ -6,18 +6,18 @@ Nova acceptance project for an isolated backend and frontend run. The blueprint 
 
 Use a clean checkout of this revision with the repository's locked dependencies and test provider catalog. The registered build reads the registry contract from the production Buster overlay when KUBECLAW_REGISTRY_CONFIG is absent. The pinned Dockerfile base is a template input only. Buster must build the application, apply the resulting immutable digest before policy validation and deploy that exact artifact. An explicit REAL_E2E_DEPLOYMENT_IMAGE remains subject to registry and digest validation. The normal Nova and Buster configuration is required for validated preparation. No credentials belong in the repository.
 
-The bridge accepts a new run ID and a project ID, for example
-`ops_pipeline_prepare({"run":"ops-test-http-002","project":"ops-diamond"})`.
-Only the reviewed catalog in datrab/platform-infra on main selects a repository and exact application SHA.
-Nova needs HTTPS read access to that catalog and the selected project. Add projects/<id>.json in
-the catalog with exactly profile, repository and revision. Nova records the catalog commit and source
-in the preparation directory and baseline commit. No application code is used as the preparation entrypoint.
-Use a fresh run ID after a registration change. Keep main protected and review catalog changes.
+Use a new run ID for each immutable source. For example,
+`ops_pipeline_prepare({"run":"ops-test-http-003","repository":"datrab/ops-diamond","revision":"10465b805dc21785077d75f1b72c0f6e61cddc8a"})`.
+Nova applies the release policy in registered-project.json before fetching the project.
+The permitted namespace is datrab/familyos-app-<name> plus the existing datrab/ops-diamond fixture.
+The project ID is the repository basename. No catalog checkout, branch resolution or caller-supplied URL is used.
+Nova checks the fetched commit and records the repository and revision in the preparation directory and baseline.
+Use a new run ID to change the source. Only Nova's trusted adapter prepares the candidate.
 
 The http-diamond-v1 adapter accepts Projects/<id>/src with the Nginx starter and blueprint.json.
 The blueprint ID must match the key. Module definitions must match the HTTP acceptance contract.
 Other topologies require a reviewed adapter with independently defined checks. Unknown profiles fail closed.
-Catalog or registration errors report blocked_configuration. Preparation checks Nova's expected release against the installed bundle before fetching that exact KubeClaw revision, installing locked dependencies with lifecycle scripts disabled and invoking the registered profile. It reports candidate after checking both file hashes. It cannot grant approval or invoke a pipeline. The released profile requires a noninteractive HTTPS credential helper, a configured writable registry and a digest-pinned build input.
+Disallowed projects report blocked_project. Preparation checks Nova's expected release against the installed bundle before fetching that exact KubeClaw revision, installing locked dependencies with lifecycle scripts disabled and invoking the registered profile. It reports candidate after checking both file hashes. It cannot grant approval or invoke a pipeline. The released profile requires a noninteractive HTTPS credential helper, a configured writable registry and a digest-pinned build input.
 
 For local verification only, use an independent checkout at the reviewed revision. From the KubeClaw checkout in Nova, pass a unique run identifier, the absolute path to the project checkout and the reviewed full Git SHA. A dirty checkout or mismatched HEAD is rejected. The generated baseline has the supplied commit as its parent.
 

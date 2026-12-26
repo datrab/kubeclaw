@@ -241,8 +241,9 @@ function buildServer() {
 
   if (config.policyFile && principal?.id === 'bridge-nova') {
     server.registerTool('nova_control', {
-      description: 'Prepare a candidate by project ID or operate a pre-approved Nova test in the existing Nova container.',
-      inputSchema: z.strictObject({ action: z.enum(actions), project: z.string().regex(/^[a-z][a-z0-9-]{0,47}$/).optional(), run: z.string().regex(/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/) }),
+      description: 'Prepare a candidate from a permitted repository and full commit SHA or operate a pre-approved Nova test in the existing Nova container.',
+      inputSchema: z.strictObject({ action: z.enum(actions), repository: z.string().regex(/^[a-zA-Z0-9-]+\/[a-z][a-z0-9-]{0,47}$/).optional(),
+        revision: z.string().regex(/^[a-f0-9]{40}$/).optional(), run: z.string().regex(/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/) }),
       annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false },
     }, async (args,extra) => {
       if (activeExecs >= 4) throw Error('OPS_EXEC_BUSY');
