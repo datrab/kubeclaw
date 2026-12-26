@@ -33,6 +33,9 @@ spec:
       annotations:
         {{- if eq $name "worker" }}
         kubeclaw.dev/native-worker-role: prism
+        {{- with $.Values.worker.reconciliationGeneration }}
+        kubeclaw.dev/reconciliation-generation: {{ . | quote }}
+        {{- end }}
         kubeclaw.dev/native-worker-policy: {{ $.Values.worker.native.policyDigest | quote }}
         {{- end }}
         {{- if and (eq $name "control") $.Values.control.productDecisions.enabled }}
