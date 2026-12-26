@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { generateKeyPairSync, verify } from 'node:crypto';
 import { issue, credentials } from '../../../charts/kubeclaw/files/github/broker.mjs';
-import { fetchProject } from '../../../tests/verification/e2e/github-checkout.mjs';
+import { fetchProject, fetchApprovedProject } from '../../../tests/verification/e2e/github-checkout.mjs';
 
 const {publicKey, privateKey}=generateKeyPairSync('rsa',{modulusLength:2048});
 const load=async()=>({client_id:'example-client',installation_id:'12',private_key:privateKey});
@@ -60,4 +60,18 @@ test('reader uses one named ESO target and observes rotation without caching', a
     assert.equal((await credentials(send,identity)).private_key,key);
   }
   await assert.rejects(credentials(async()=>({type:'Opaque',data:{}}),identity),/config/);
+});
+
+test('temporary gh transport stays bound to the approved source and revision',()=>{
+  const policy={transport:'gh',approvedRepository:repo};
+  const calls=[];
+  const git=(cmd,args,options)=>calls.push({cmd,args,options});
+  for(const p of [{...policy,transport:'github-app'},{...policy,approvedRepository:'other/app'}])
+    assert.throws(()=>fetchApprovedProject('/work',repo,revision,p,git),/SOURCE_INVALID/);
+  fetchApprovedProject('/work',repo,revision,policy,git);
+  assert.deepEqual(calls.map(x=>x.cmd),['gh','git']);
+  assert.ok(calls[1].args.includes('credential.helper=!gh auth git-credential'));
+  assert.deepEqual(calls[1].args.slice(-2),['https://github.com/'+repo+'.git',revision]);
+  assert.equal(calls[1].options.env.GIT_TERMINAL_PROMPT,'0');
+  assert.equal(calls[1].options.stdio,'ignore');
 });

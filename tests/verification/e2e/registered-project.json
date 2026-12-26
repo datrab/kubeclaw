@@ -1,4 +1,5 @@
 {
-  "authorization": "github-app",
+  "transport": "gh",
+  "approvedRepository": "datrab/ops-diamond",
   "profile": "http-diamond-v1"
 }

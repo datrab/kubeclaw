@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 
 const program = readFileSync(new URL('./nova-command.txt', import.meta.url), 'utf8');
-export const actions = ['prepare','start','status','stop','resume','recover','evidence'];
+export const actions = ['preflight','prepare','start','status','stop','resume','recover','evidence'];
 const states = ['preparing','candidate','blocked_bundle','blocked_source','blocked_dependencies','blocked_configuration','blocked_project','blocked_validation','unprepared','prepared','starting','running','resuming','recovering','waiting','blocked','failed','succeeded','cancelled','unknown','stop_requested','busy','invalid','unavailable'];
 export async function callNova({action,run,repository,revision},list,exec,signal) {
   if (!actions.includes(action) || typeof run!=='string' || !/^ops-test-[a-z0-9][a-z0-9-]{0,39}$/.test(run)) throw Error('NOVA_ARGUMENT');
@@ -22,8 +22,18 @@ export async function callNova({action,run,repository,revision},list,exec,signal
     command:['node','--input-type=module','--eval',program,'--',action,run,...(action==='prepare'?[repository,revision]:[])],timeoutSeconds:10,maxOutputBytes:4096},signal);
   let value;
   try { value=JSON.parse(result.stdout); } catch { throw Error('NOVA_RESPONSE_UNKNOWN'); }
-  if(result.exitCode!==0 || !states.includes(value?.state)) throw Error('NOVA_RESPONSE_UNKNOWN');
+  if(result.exitCode!==0 || !(states.includes(value?.state)||(action==='preflight'&&value?.state==='ready'))) throw Error('NOVA_RESPONSE_UNKNOWN');
   const output={run,state:value.state};
+  if(action==='preflight'){
+    const checks={};
+    for(const key of ['gh','auth','https','providers','gatewayRoot']){
+      if(typeof value.checks?.[key]!=='boolean')throw Error('NOVA_RESPONSE_UNKNOWN');
+      checks[key]=value.checks[key];
+    }
+    const state=Object.values(checks).every(Boolean)?'ready':'blocked';
+    if(value.state!==state)throw Error('NOVA_RESPONSE_UNKNOWN');
+    return {run,state,checks};
+  }
   if(action==='evidence' && value.evidence){
     output.evidence={};
     for(const key of ['source','observed','missing','unexpected','duplicates','changed']){

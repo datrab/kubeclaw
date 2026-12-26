@@ -11,4 +11,4 @@ resources:
     memory: 16Gi
 
 # Requires the shared ESO target and its single-secret reader binding.
-githubProjectReader: true
+githubProjectReader: false

@@ -60,8 +60,11 @@ git('init','-q','-b','main');
 checkRepository(root, repo);
 // Fetch the pinned commit directly, with no configured push remote or shared object database.
 if (remote) {
-  const {fetchProject}=await import('../../github-checkout.mjs');
-  await fetchProject(repo,profile.repository,revision);
+  const {fetchProject,fetchApprovedProject}=await import('../../github-checkout.mjs');
+  const policy=JSON.parse(fs.readFileSync(path.join(e2e,'registered-project.json'),'utf8'));
+  if(policy.transport==='gh'&&profile.transport==='gh')fetchApprovedProject(repo,profile.repository,revision,policy);
+  else if(policy.transport==='github-app'&&!profile.transport)await fetchProject(repo,profile.repository,revision);
+  else throw Error('OPS_PROJECT_TRANSPORT_MISMATCH');
 } else git('fetch','-q','--no-tags','--no-recurse-submodules',source,revision);
 assert.equal(git('rev-parse','FETCH_HEAD'),revision);
 if (git('ls-tree','-r','-z',revision).split('\0').some(entry => entry && !/^100(?:644|755) blob /.test(entry))) {
