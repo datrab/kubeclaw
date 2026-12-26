@@ -1,33 +1,23 @@
 {
   "schemaVersion": 1,
-  "commit": "af9c155e37d935e98c8a1a0a78cd6c90a17f0dda",
-  "sourceRunId": 51999360011,
+  "commit": "50eb195a7729d9c759e559b61956d9300d825257",
+  "sourceRunId": 52012369645,
   "sourceRunAttempt": 1,
   "bundles": {
     "nova": {
-      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51999360011-1/nova-af9c155e37d935e98c8a1a0a78cd6c90a17f0dda.tgz",
-      "sha256": "0c0285b68064a85b17f9c35cc16d0da11b1e46babcd05db45ae120d9c0fab947",
+      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-52012369645-1/nova-50eb195a7729d9c759e559b61956d9300d825257.tgz",
+      "sha256": "6778d1fe12e2c20bd3205774f6400f925acb47069ed4980b49a0b10d33b3fd22",
       "contractVersion": "v2"
     },
     "buster": {
-      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51854446546-1/buster-85f857f4fed54bc52025ecd3925ca4e19c5cc7ff.tgz",
-      "sha256": "95365393d33a8236a26cc67529a277d67546e6ab4272bd9584487af27cadb6f2",
-      "contractVersion": "v2",
-      "source": {
-        "commit": "85f857f4fed54bc52025ecd3925ca4e19c5cc7ff",
-        "sourceRunId": 51854446546,
-        "sourceRunAttempt": 1
-      }
+      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-52012369645-1/buster-50eb195a7729d9c759e559b61956d9300d825257.tgz",
+      "sha256": "9aa9c925dfa5a5b9f476e794989f4433805d5a2a1200f7b41fc57123e8c43190",
+      "contractVersion": "v2"
     },
     "prism": {
-      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-51849293150-1/prism-abd51b05423a11dc07338329c66c8a04d724fc2b.tgz",
-      "sha256": "1201743f474173137abe1c8b0507731cde6a87893d8562b8ee020d3151268c62",
-      "contractVersion": "v2",
-      "source": {
-        "commit": "abd51b05423a11dc07338329c66c8a04d724fc2b",
-        "sourceRunId": 51849293150,
-        "sourceRunAttempt": 1
-      }
+      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-52012369645-1/prism-50eb195a7729d9c759e559b61956d9300d825257.tgz",
+      "sha256": "91389eb9d4035c19415d46ac6b593c5717b570c07447a779f83d279051d45b7f",
+      "contractVersion": "v2"
     }
   }
 }
