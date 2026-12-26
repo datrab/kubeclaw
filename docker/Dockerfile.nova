@@ -258,9 +258,31 @@ rm -rf "$schema_repo"
 RUN mkdir -p /app/skills /opt/terraform-provider-mirror
 
 # Stable tools can be supplied by a content-keyed, digest-pinned CI image.
+# Build the temporary project checkout CLI from the same locked source as Ops.
+FROM ${RUNTIME_GO_BASE} AS gh-build
+ARG TARGETARCH
+ARG GH_VERSION=2.108.0
+ARG GH_SOURCE_SHA256=930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99
+ENV GOTOOLCHAIN=local
+WORKDIR /src
+RUN curl -fsSL --retry 4 -o source.tar.gz "https://codeload.github.com/cli/cli/tar.gz/refs/tags/v${GH_VERSION}" \
+    && printf '%s  source.tar.gz\n' "$GH_SOURCE_SHA256" | sha256sum -c - \
+    && tar -xzf source.tar.gz --strip-components=1 && rm source.tar.gz
+COPY ops/pod/gh-build/go.mod ops/pod/gh-build/go.sum ./
+# Retry bounded module transfers over HTTP/1.1 after observed proxy HTTP/2 stream failures.
+RUN attempt=1; until GODEBUG=http2client=0 timeout 180 go mod download; do \
+      if [ "$attempt" -ge 3 ]; then exit 1; fi; \
+      sleep "$((attempt * 5))"; attempt="$((attempt + 1))"; \
+    done
+RUN GOPROXY=off CGO_ENABLED=0 GOOS=linux GOARCH=${TARGETARCH} go build -mod=readonly -trimpath \
+    -ldflags "-X github.com/cli/cli/v2/internal/build.Version=${GH_VERSION}" -o /out/gh ./cmd/gh
+
 # Local and PR builds retain the identical in-file toolchain by default.
 # hadolint ignore=DL3006
 FROM ${KUBECLAW_TOOLCHAIN} AS runtime
+COPY --from=gh-build /out/gh /usr/local/bin/gh
+COPY --from=gh-build /src/LICENSE /usr/local/share/licenses/gh/LICENSE
+RUN gh --version
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 ARG TARGETARCH
 

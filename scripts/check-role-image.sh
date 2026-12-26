@@ -51,6 +51,7 @@ fi
 
 if [[ "$mode" == plugins ]]; then exit 0; fi
 if [[ "$role" == nova ]]; then
+  gh --version
   shellcheck --version
   ruff --version
   # Version reporting is offline; advisory freshness is checked elsewhere.
