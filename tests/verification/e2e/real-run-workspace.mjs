@@ -764,8 +764,8 @@ function buildModuleProgress({ moduleId, moduleIds, projectSrc, releaseCandidate
   };
 }
 
-export function buildProgress({ projectName, runId = '', sourceDockerfile = null, moduleIds = REAL_E2E_SEED_MODULE_IDS } = {}) {
-  const model = e2eModel();
+export function buildProgress({ projectName, runId = '', sourceDockerfile = null, moduleIds = REAL_E2E_SEED_MODULE_IDS, opsModel } = {}) {
+  const model = opsModel ?? e2eModel();
   const thinking = e2eThinking();
   const moduleTimeoutMinutes = e2eModuleTimeoutMinutes();
   const busterGateTimeoutMinutes = e2eBusterGateTimeoutMinutes();

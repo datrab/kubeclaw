@@ -59,3 +59,20 @@ export async function validateInstalledNova(root: string) {
   const graph = engine.loadPipelineDefinition(path.join(root, 'pipeline.json'));
   return engine.validatePipelineRuntimeV2(platform, graph);
 }
+
+// Use the same operator-owned primary model for the seed and dispatch. Never
+// select a model from the application repository or silently fall back.
+export function opsModel(config: Record<string, any>, requested?: string) {
+  const defaults = config.agents?.defaults;
+  const primary = defaults?.model?.primary;
+  const allowed = defaults?.modelPolicy?.allow;
+  if (typeof primary !== 'string' || !primary.trim() || !Array.isArray(allowed) || !allowed.includes(primary)) {
+    throw new Error('OPS_PRIMARY_MODEL_NOT_ALLOWED');
+  }
+  if (requested !== undefined && requested !== primary) throw new Error('OPS_MODEL_OVERRIDE_INVALID');
+  return primary;
+}
+
+export function installedOpsModel(requested?: string) {
+  return opsModel(JSON.parse(fs.readFileSync('/home/node/.openclaw/openclaw.json', 'utf8')), requested);
+}

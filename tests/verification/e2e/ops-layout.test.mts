@@ -3,7 +3,7 @@ import test from 'node:test';
 import fs from 'node:fs';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
-import { installedNovaPlatform, opsLayout, opsRuntimePaths, publishCandidate } from './ops-layout.mts';
+import { installedNovaPlatform, opsLayout, opsModel, opsRuntimePaths, publishCandidate } from './ops-layout.mts';
 
 test('Ops dry run publishes a candidate but cannot start or replace a run', t => {
   const parent = fs.mkdtempSync(fs.realpathSync(tmpdir()) + '/ops-layout-');
@@ -78,4 +78,16 @@ test('Ops runtime writes leave review HEAD clean without hiding project files', 
   fs.writeFileSync(repo + '/Projects/sample/src/.swarm/unexpected', 'unexpected');
   assert.match(status(), /M Projects\/sample\/src\/index.html/u);
   assert.match(status(), /\?\? Projects\/sample\/src\/\.swarm\/unexpected/u);
+});
+
+test('Ops dispatch follows the installed primary and rejects stale choices', () => {
+  const defaults = { model: { primary: 'provider/current' }, modelPolicy: { allow: ['provider/current', 'provider/other'] } };
+  const config = { agents: { defaults } };
+  assert.equal(opsModel(config), 'provider/current');
+  assert.throws(() => opsModel(config, 'provider/other'), /OPS_MODEL_OVERRIDE_INVALID/u);
+  defaults.model.primary = 'provider/other';
+  assert.equal(opsModel(config), 'provider/other');
+  defaults.model.primary = 'provider/removed';
+  assert.throws(() => opsModel(config), /OPS_PRIMARY_MODEL_NOT_ALLOWED/u);
+  assert.throws(() => opsModel({}), /OPS_PRIMARY_MODEL_NOT_ALLOWED/u);
 });

@@ -24,7 +24,7 @@ import { canonicalJson, type ResumeSignal } from '../../../skills/common/plugin-
 import { httpTasks } from './http-diamond.mjs';
 import { parseProductionPipelineArgs } from './production-pipeline-args.mts';
 import { parseCapabilityProviders, resolveProviderCapability } from './provider-catalog.mjs';
-import { installedNovaPlatform, validateInstalledNova } from './ops-layout.mts';
+import { installedNovaPlatform, installedOpsModel, validateInstalledNova } from './ops-layout.mts';
 import { writeRunLintPolicy } from './manifest-lint-production.mts';
 import { readApprovalDecisionForWait } from './approval-decision-store.mts';
 
@@ -164,13 +164,16 @@ async function main(): Promise<void> {
   const projectName = parsed.project;
   const repo = path.resolve(parsed.repo ?? '');
   if (parsed['ops-prepare'] !== undefined) checkRepository(repositoryRoot, repo);
-  const model = parsed.model ?? SPARK_MODEL;
+  const model = parsed['ops-prepare'] === undefined ? (parsed.model ?? SPARK_MODEL) : installedOpsModel(parsed.model);
   const thinking = parsed.thinking ?? 'none';
   if (!projectName || !fs.existsSync(repo)) throw new Error('PROJECT_OR_REPOSITORY_INVALID');
-  if (model !== SPARK_MODEL) throw new Error(`REAL_E2E_MODEL_MUST_BE_SPARK:${model}`);
+  if (parsed['ops-prepare'] === undefined && model !== SPARK_MODEL) throw new Error(`REAL_E2E_MODEL_MUST_BE_SPARK:${model}`);
   const project = path.join(repo, 'Projects', projectName, 'src');
   const swarm = path.join(project, '.swarm');
   const progress = readJson(path.join(swarm, 'progress.json'));
+  if (parsed['ops-prepare'] !== undefined && progress.defaults?.models?.arch_validator !== model) {
+    throw new Error('OPS_SEED_MODEL_MISMATCH');
+  }
   const lintDeclaration = loadPipelineLintDeclaration(path.join(swarm, 'pipeline.json'));
   if (!lintDeclaration) throw new Error('REAL_E2E_MANIFEST_LINT_DECLARATION_MISSING');
   const runId = String(progress.run_id ?? process.env.REAL_E2E_RUN_ID ?? `real-e2e:${crypto.randomUUID()}`);

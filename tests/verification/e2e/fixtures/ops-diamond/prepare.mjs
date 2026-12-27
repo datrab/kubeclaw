@@ -100,7 +100,8 @@ if (inheritedHost !== undefined && inheritedHost !== target.host) throw Error('O
 delete process.env.KUBECLAW_LOCAL_REGISTRY;
 // The source template is bound before policy evaluation. It is not a prebuilt release.
 const sourceDockerfile = process.env.REAL_E2E_DEPLOYMENT_IMAGE ? null : fs.readFileSync(path.join(project,'Dockerfile'),'utf8');
-const progress = buildProgress({projectName: blueprint.id, runId: run, sourceDockerfile});
+const opsModel = mode ? undefined : (await import('../../ops-layout.mts')).installedOpsModel();
+const progress = buildProgress({projectName: blueprint.id, runId: run, sourceDockerfile, opsModel});
 // Use the existing fixture lease to allow live inspection until expiry.
 if (!mode) progress.real_e2e.kubernetes_fixture.retention_mode = 'retain';
 assert.deepEqual(Object.keys(progress.modules).sort(), blueprint.modules.map(m => m.id));
