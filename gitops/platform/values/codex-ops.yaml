@@ -164,6 +164,35 @@ mcp:
       namespaces:
         - kubeclaw
       namespacePrefixes: []
-      exec: []
+      exec:
+        - namespace: kubeclaw
+          podLabels:
+            app.kubernetes.io/name: kubeclaw
+            app.kubernetes.io/instance: agent-nova
+            kubeclaw/role: nova
+          containers:
+            - kubeclaw
+          timeoutSeconds: 30
+          maxOutputBytes: 65536
+        - namespace: kubeclaw
+          podLabels:
+            app.kubernetes.io/name: kubeclaw
+            app.kubernetes.io/instance: agent-buster
+            kubeclaw/role: buster
+          containers:
+            - kubeclaw
+            - buster-v2-runtime
+          timeoutSeconds: 30
+          maxOutputBytes: 65536
+        - namespace: kubeclaw
+          podLabels:
+            app.kubernetes.io/name: kubeclaw
+            app.kubernetes.io/instance: agent-prism
+            kubeclaw/role: prism
+          containers:
+            - kubeclaw
+          timeoutSeconds: 30
+          maxOutputBytes: 65536
       tools:
         - nova_control
+        - exec_pod

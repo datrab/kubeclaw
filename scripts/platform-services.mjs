@@ -210,7 +210,7 @@ export function platformServices(versions, repository) {
     metadata:{name:'ops-bridge-'+part,namespace:'argocd'},
     spec:{
       project:part==='link'?'ps-ops-link':part==='network'?'ps-bao':'ps-bridge',
-      source:{repoURL:privateSource,targetRevision:part==='runtime'?'832d842fab68376985248f28cb90a8a1990023c5':part==='link'?readerRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
+      source:{repoURL:privateSource,targetRevision:part==='runtime'?'1452a9111fdd3d9a8b2d952f6681e40d20730515':part==='link'?readerRevision:'835e9d50e8777bab7f1e2b192f9d3cecbddccd5b',
         path:'bridge',directory:{recurse:false,include:part+'.yaml'}},
       destination:{server,namespace:part==='link'?'kubeclaw-ops':part==='network'?'platform-secrets':'platform-tunnel'},
       syncPolicy:{syncOptions:['FailOnSharedResource=true','Prune=false']},
