@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "source_baseline": "ad67f9bb5c75cfa8cc1b926668aec1dd0168452c",
   "purpose": "Single machine-readable authority for currently incomplete technical work. The status generator creates the reader-facing page from this file.",
   "scope": {
     "original_total": 154,
     "original_locally_verified": 141,
     "original_incomplete": 13,
-    "additional_open": 19,
+    "additional_open": 25,
     "additional_integration_locally_verified": 5,
-    "total_open": 32,
+    "total_open": 38,
     "counting_policy": "Original IDs are unchanged. GitHub #7 and later source follow-ups are separate. Pending live acceptance does not reopen a locally closed finding.",
     "additional_followups_locally_verified": 1
   },
@@ -1880,14 +1880,15 @@
       "status": "in-progress",
       "problem": "Adding consumers must preserve isolation of the existing tunnel secret.",
       "impact": "A controller per secret duplicates infrastructure and increases maintenance.",
-      "current_state": "[Infrastructure draft #9](https://github.com/datrab/platform-infra/pull/9) proposes a separate binding on the existing controller.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. [Infrastructure #9](https://github.com/datrab/platform-infra/pull/9) prepared a separate binding. Review its target and RBAC for the shared broker before activation.",
       "components": [
         "platform-infra",
         "OpenBao",
         "External Secrets Operator"
       ],
       "remaining_work": [
-        "Define independent OpenBao roles and paths for tunnel and GitHub App. Document ownership and rotation."
+        "Define independent OpenBao roles and paths for tunnel and GitHub App. Document ownership and rotation.",
+        "Deliver the App key only to the central broker. Remove obsolete reader grants after cutover and keep the tunnel independent."
       ],
       "reproduction": [
         "Review both bindings and compare controller counts before and after adding the consumer."
@@ -1896,9 +1897,11 @@
         "Each consumer can sync only its own path. Rotation updates the intended target with no extra controller per secret."
       ],
       "live_validation": "Verify both sync conditions and continued tunnel availability without recording secret values.",
-      "dependencies": [],
+      "dependencies": [
+        "DELIVERY-E2E-001"
+      ],
       "evidence": {
-        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
       },
       "sources": [
         {
@@ -1911,39 +1914,44 @@
     {
       "id": "DELIVERY-APP-001",
       "origin": "delivery-planning",
-      "title": "P1 Move unattended checkout to a scoped GitHub App",
+      "title": "P1 Centralise GitHub App access for AX41 workloads",
       "priority": "P1",
       "severity": "medium",
       "status": "in-progress",
-      "problem": "A personal device login ties unattended checkout to an operator account.",
+      "problem": "Device logins must otherwise be maintained separately across pods and OpenClaw instances.",
       "impact": "Session expiry can stop project preparation.",
-      "current_state": "[KubeClaw draft #129](https://github.com/datrab/kubeclaw/pull/129) proposes a reader. Its container boundary remains undecided.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. [KubeClaw #129](https://github.com/datrab/kubeclaw/pull/129) prepared a Nova-local reader. The chosen design replaces that reader with one shared service for authorised AX41 workloads.",
       "components": [
-        "Nova",
+        "AX41 GitHub token broker",
         "GitHub App",
-        "platform-infra"
+        "OpenBao",
+        "Kubernetes workload identities",
+        "Git and gh clients"
       ],
       "remaining_work": [
-        "Select repositories at installation. Compare direct integration and a reader for key isolation, lifecycle and resource cost. Keep write permissions separate."
+        "Install one GitHub App on selected repositories. Use the existing ESO controller and isolate the OpenBao key in the broker. Avoid per-instance sidecars and personal logins.",
+        "Authenticate workloads using verified identities such as audience-bound Kubernetes ServiceAccount tokens. Authorise each repository and operation before issuing renewable short-lived installation tokens. Integrate both Git HTTPS and gh."
       ],
       "reproduction": [
-        "Check repository selection and repeat checkout after token expiry with the personal login unavailable."
+        "Exercise two OpenClaw instances and another authorised AX41 workload across token expiry, pod replacement and broker restart."
       ],
       "acceptance_criteria": [
-        "Selected repositories can be read with renewable short-lived access. Unselected repositories and writes are denied. No private key appears in Git or logs."
+        "Clients renew access without user interaction. Unregistered callers, unselected repositories and excess permissions are refused. No App keys reach clients. Logs and Git configuration contain no credentials."
       ],
-      "live_validation": "Confirm unattended checkout after a normal rollout and document rollback.",
+      "live_validation": "Record sanitised workload, repository, operation and expiry evidence. Verify revocation and key rotation.",
       "dependencies": [
-        "DELIVERY-ESO-001"
+        "DELIVERY-E2E-001",
+        "DELIVERY-ESO-001",
+        "DELIVERY-ROLES-001"
       ],
       "evidence": {
-        "assessment": "Operator planning record, 2026-12-26. The pinned source identifies the integration surface only. Live acceptance remains open."
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
       },
       "sources": [
         {
-          "path": "charts/kubeclaw/templates/deployment.yaml",
-          "url": "https://github.com/datrab/kubeclaw/blob/226f490151b1c72d209f5fda5c90002a5214397d/charts/kubeclaw/templates/deployment.yaml",
-          "scope": "Runtime integration context for this work item."
+          "path": "charts/kubeclaw/files/github/broker.mjs",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/charts/kubeclaw/files/github/broker.mjs",
+          "scope": "Existing implementation context for the planned migration."
         }
       ]
     },
@@ -2059,6 +2067,255 @@
           "scope": "Runtime integration context for this work item."
         }
       ]
+    },
+    {
+      "id": "DELIVERY-ROLES-001",
+      "origin": "delivery-planning",
+      "title": "P1 Define permissions for shared and separate agent identities",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "One container hosts Nova, Forge and Echo. Its ServiceAccount alone cannot distinguish the three roles.",
+      "impact": "Treating a caller-supplied role as proof would expose broader writes.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. Planned work only.",
+      "components": [
+        "Nova",
+        "Forge",
+        "Echo",
+        "Buster",
+        "Ops",
+        "Prism"
+      ],
+      "remaining_work": [
+        "Define allowed repositories and actions. Nova and Ops need read, write and PR operations. Forge develops code and must read and push development branches. Echo and Buster should publish their own results. Enable Prism read access only when needed."
+      ],
+      "reproduction": [
+        "Document the shared trust boundary. Use mediated operations or verifiable isolation for narrower rights. Check the same request under each identity."
+      ],
+      "acceptance_criteria": [
+        "Forge can push code. Nova and Ops can manage PRs. Results cannot overwrite reviewed source. Prism is disabled by default. Document any residual shared-container authority."
+      ],
+      "live_validation": "Record allowed and denied examples for every role without credentials.",
+      "dependencies": [
+        "DELIVERY-E2E-001"
+      ],
+      "sources": [
+        {
+          "path": "charts/kubeclaw/templates/deployment.yaml",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/charts/kubeclaw/templates/deployment.yaml",
+          "scope": "Existing implementation context for the planned migration."
+        }
+      ],
+      "evidence": {
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
+    },
+    {
+      "id": "DELIVERY-REFS-001",
+      "origin": "delivery-planning",
+      "title": "P1 Publish immutable test revisions to GitHub",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "Nova creates local baseline commits that a remote worker cannot fetch.",
+      "impact": "Testing a moving branch could validate different code from the reviewed revision.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. Planned work only.",
+      "components": [
+        "Nova",
+        "Forge",
+        "GitHub"
+      ],
+      "remaining_work": [
+        "Publish the baseline and development commits on temporary run-specific refs. Bind repository, commit SHA, tree, run, attempt and plan to signed dispatch metadata. Define retention for retries and cleanup."
+      ],
+      "reproduction": [
+        "Advance the branch during a test and retry the original job. Include two simultaneous development branches."
+      ],
+      "acceptance_criteria": [
+        "The job resolves exactly the reviewed commit. Missing or mismatched sources fail explicitly. Retain refs until consumers finish and prevent unintended CI loops."
+      ],
+      "live_validation": "Trace development commits through the tested SHA and PR to the deployed image.",
+      "dependencies": [
+        "DELIVERY-E2E-001",
+        "DELIVERY-APP-001"
+      ],
+      "sources": [
+        {
+          "path": "tests/verification/e2e/fixtures/ops-diamond/prepare.mjs",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/tests/verification/e2e/fixtures/ops-diamond/prepare.mjs",
+          "scope": "Existing implementation context for the planned migration."
+        }
+      ],
+      "evidence": {
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
+    },
+    {
+      "id": "DELIVERY-CACHE-001",
+      "origin": "delivery-planning",
+      "title": "P1 Fetch source into isolated Buster worktrees",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "Each remote plan currently carries a compressed repository archive.",
+      "impact": "Repeated transfers increase memory use and exclude large source trees.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. Planned work only.",
+      "components": [
+        "Buster",
+        "Git",
+        "Worker storage"
+      ],
+      "remaining_work": [
+        "Use a persistent Git object cache per worker, repository and access boundary. Fetch missing revisions and create a detached worktree per attempt. Keep credentials outside Git remotes and job directories."
+      ],
+      "reproduction": [
+        "Compare cold and warm fetches for the same SHA and a small change. Simulate cancellation, concurrent access, restart and cache eviction."
+      ],
+      "acceptance_criteria": [
+        "Verify the signed revision and tree before execution. Separate job writes. Lock cache maintenance, bound disk usage and reclaim abandoned worktrees without deleting active ones."
+      ],
+      "live_validation": "Measure transferred bytes, checkout time, cache hits and disk use across retries.",
+      "dependencies": [
+        "DELIVERY-E2E-001",
+        "DELIVERY-REFS-001"
+      ],
+      "sources": [
+        {
+          "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/skills/buster/engine/test-gates/remote-plan-service.ts",
+          "scope": "Existing implementation context for the planned migration."
+        }
+      ],
+      "evidence": {
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
+    },
+    {
+      "id": "DELIVERY-OUTPUTS-001",
+      "origin": "delivery-planning",
+      "title": "P1 Publish Echo and Buster results independently",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "Review and test outputs must be attributable to their producing attempts.",
+      "impact": "Parallel jobs can overwrite evidence or change the source under test.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. Planned work only.",
+      "components": [
+        "Echo",
+        "Buster",
+        "GitHub",
+        "Observer"
+      ],
+      "remaining_work": [
+        "Choose GitHub Checks, artifacts or a broker-mediated result branch for each output type. Bind writes to the producing run, role, attempt and tested SHA. Keep bulky reports out of source history."
+      ],
+      "reproduction": [
+        "Publish Echo and Buster outputs concurrently, retry a submission and attempt to update another job’s output."
+      ],
+      "acceptance_criteria": [
+        "Each result links to the correct revision. Retries are idempotent and cross-job writes are refused. If output-only permissions cannot be enforced directly, use a mediated publisher."
+      ],
+      "live_validation": "Open both result links from the run history and verify source integrity.",
+      "dependencies": [
+        "DELIVERY-E2E-001",
+        "DELIVERY-APP-001",
+        "DELIVERY-ROLES-001"
+      ],
+      "sources": [
+        {
+          "path": "packaging/runtime/roles/buster.json",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/packaging/runtime/roles/buster.json",
+          "scope": "Existing implementation context for the planned migration."
+        }
+      ],
+      "evidence": {
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
+    },
+    {
+      "id": "DELIVERY-PARALLEL-001",
+      "origin": "delivery-planning",
+      "title": "P1 Size parallel workers for repositories up to 10 GB",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "Cache capacity, GitHub traffic and job isolation determine usable concurrency.",
+      "impact": "Too many simultaneous fetches or worktrees can exhaust local resources.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. Planned work only.",
+      "components": [
+        "AX41",
+        "Nova",
+        "Buster",
+        "GitHub",
+        "Worker scheduler"
+      ],
+      "remaining_work": [
+        "Treat 10 GB per repository as a planning target. Distinguish Git history, checked-out size and output storage. Start with GitHub and local caches. Defer Harbor."
+      ],
+      "reproduction": [
+        "Benchmark concurrent jobs on the same and different repositories with warm and cold caches, including a small incremental change and a large working tree."
+      ],
+      "acceptance_criteria": [
+        "Define measured concurrency limits, queue backpressure, cache quotas and retry policy for GitHub throttling. Verify no collisions or leaked worktrees."
+      ],
+      "live_validation": "Record throughput, queue time, peak RAM, disk, network bytes and broker request volume against the current baseline.",
+      "dependencies": [
+        "DELIVERY-E2E-001",
+        "DELIVERY-CACHE-001",
+        "DELIVERY-OUTPUTS-001"
+      ],
+      "sources": [
+        {
+          "path": "skills/nova/core/test-gates/remote-dispatch.ts",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/skills/nova/core/test-gates/remote-dispatch.ts",
+          "scope": "Existing implementation context for the planned migration."
+        }
+      ],
+      "evidence": {
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
+    },
+    {
+      "id": "DELIVERY-CUTOVER-001",
+      "origin": "delivery-planning",
+      "title": "P1 Retire inline source archives and per-instance logins",
+      "priority": "P1",
+      "severity": "medium",
+      "status": "open",
+      "problem": "The production path currently transports Base64 archives and the pilot uses a personal login.",
+      "impact": "Removing the old path prematurely could prevent recovery or break retries.",
+      "current_state": "Deferred until DELIVERY-E2E-001 records 1/1 from architecture review through a functional browser check of the deployed application in the test namespace. Planned work only.",
+      "components": [
+        "Nova",
+        "Buster",
+        "Ops",
+        "OpenClaw",
+        "GitHub App"
+      ],
+      "remaining_work": [
+        "Stage a versioned switch from inline archives to signed Git references. Migrate eligible AX41 clients. Drain legacy jobs and document rollback before removing the old transport and personal login dependency."
+      ],
+      "reproduction": [
+        "Compare identical reviewed commits on both paths. Exercise broker unavailability, rollback and a clean pod replacement."
+      ],
+      "acceptance_criteria": [
+        "A repository exceeding the legacy archive limit succeeds without inline source bytes. No silent fallback to personal credentials. Preserve independent approval and evidence checks."
+      ],
+      "live_validation": "Repeat the full E2E after migration and attach results, performance comparison and rollback evidence before retiring legacy support.",
+      "dependencies": [
+        "DELIVERY-E2E-001",
+        "DELIVERY-PARALLEL-001"
+      ],
+      "sources": [
+        {
+          "path": "skills/nova/core/test-gates/source-snapshot.ts",
+          "url": "https://github.com/datrab/kubeclaw/blob/c7ceeb0fe4b7aae0988c3a3483e835392ed8270b/skills/nova/core/test-gates/source-snapshot.ts",
+          "scope": "Existing implementation context for the planned migration."
+        }
+      ],
+      "evidence": {
+        "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
     }
   ]
 }
