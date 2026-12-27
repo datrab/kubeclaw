@@ -12,3 +12,6 @@ resources:
 
 # Requires the shared ESO target and its single-secret reader binding.
 githubProjectReader: false
+
+# Temporary gh login. Disable before activating githubProjectReader.
+novaGhDeviceLogin: true

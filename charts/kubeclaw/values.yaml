@@ -550,6 +550,8 @@ extraVolumes: []
 
 # -- Extra volume mounts for the main kubeclaw container
 extraVolumeMounts: []
+# Reuse the Nova config PVC for gh configuration and refresh state.
+novaGhDeviceLogin: false
 
 busterRuntimePersistence:
   enabled: false

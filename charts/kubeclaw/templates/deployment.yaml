@@ -1210,6 +1210,23 @@ spec:
               else
                 echo "    Non-root init selected; persistent volumes already use fsGroup 1000."
               fi
+              {{- if .Values.novaGhDeviceLogin }}
+              {{- if or (ne .Values.agentRole "nova") (not .Values.runAsRoot) .Values.githubProjectReader }}
+              {{- fail "novaGhDeviceLogin requires root-mode Nova without the GitHub App reader" }}
+              {{- end }}
+              # Restore private permissions after volume group reconciliation.
+              (
+                set -eu
+                umask 077
+                for dir in /config/gh /config/.local /config/.local/state /config/.local/state/gh; do
+                  test ! -L "$dir" || exit 1
+                  mkdir -p "$dir" || exit 1
+                done
+                chmod 0700 /config/gh /config/.local/state/gh || exit 1
+                test ! -L /config/gh/hosts.yml || exit 1
+                if [ -f /config/gh/hosts.yml ]; then chmod 0600 /config/gh/hosts.yml; fi
+              ) || exit 1
+              {{- end }}
               echo "==> Init Complete."
               ls -la /workspace/
 
@@ -1516,6 +1533,11 @@ spec:
             - {name: ops-mcp-token, mountPath: /var/run/ops-mcp-client/token, readOnly: true}
             - {name: ops-mcp-ca, mountPath: /var/run/ops-mcp-client/ca, readOnly: true}
             - {name: ops-mcp-client, mountPath: /opt/ops-mcp-client, readOnly: true}
+            {{- end }}
+            {{- if .Values.novaGhDeviceLogin }}
+            # Use gh's default paths even in workers with a restricted environment.
+            - {name: config, subPath: gh, mountPath: /home/node/.config/gh}
+            - {name: config, subPath: .local/state/gh, mountPath: /home/node/.local/state/gh}
             {{- end }}
             {{- if .Values.githubProjectReader }}
             - {name: github-socket, mountPath: /run/github-app, readOnly: true}
