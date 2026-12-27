@@ -732,6 +732,30 @@
     {
       "id": "DELIVERY-COST-001",
       "disposition": "Open"
+    },
+    {
+      "id": "DELIVERY-ROLES-001",
+      "disposition": "Open"
+    },
+    {
+      "id": "DELIVERY-REFS-001",
+      "disposition": "Open"
+    },
+    {
+      "id": "DELIVERY-CACHE-001",
+      "disposition": "Open"
+    },
+    {
+      "id": "DELIVERY-OUTPUTS-001",
+      "disposition": "Open"
+    },
+    {
+      "id": "DELIVERY-PARALLEL-001",
+      "disposition": "Open"
+    },
+    {
+      "id": "DELIVERY-CUTOVER-001",
+      "disposition": "Open"
     }
   ]
 }
