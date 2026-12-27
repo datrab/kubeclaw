@@ -67,10 +67,13 @@ test('production Ops retains platform reads, test access and a strictly read-onl
   assert.deepEqual(bridge.exec, []);
   assert.throws(() => authorizeTool(bridge, 'exec_pod', { namespace: 'test-future' }, 'argocd'), /TOOL_FORBIDDEN/);
   const control = clients.find(c => c.id === 'bridge-nova');
-  assert.deepEqual(control.tools, ['nova_control']);
+  assert.deepEqual(control.tools, ['nova_control', 'exec_pod']);
   assert.deepEqual(control.namespaces, ['kubeclaw']);
   assert.deepEqual(control.namespacePrefixes, []);
-  assert.deepEqual(control.exec, []);
+  assert.deepEqual(control.exec.map(g=>[g.podLabels['kubeclaw/role'],g.containers]), [
+    ['nova',['kubeclaw']], ['buster',['kubeclaw','buster-v2-runtime']], ['prism',['kubeclaw']]
+  ]);
+  assert.doesNotThrow(()=>authorizeTool(control,'exec_pod',{namespace:'kubeclaw'},'argocd'));
   assert.doesNotThrow(() => authorizeTool(control, 'nova_control', {}, 'argocd'));
   assert.throws(() => authorizeTool(bridge, 'nova_control', {}, 'argocd'), /TOOL_FORBIDDEN/);
   for (const tool of ['get_pod', 'exec_pod']) {

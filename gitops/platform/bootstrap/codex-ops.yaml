@@ -11,7 +11,7 @@ spec:
   project: infra
   source:
     repoURL: https://github.com/datrab/kubeclaw.git
-    targetRevision: af9c155e37d935e98c8a1a0a78cd6c90a17f0dda
+    targetRevision: 495f1b54df729552b2a685d165874cd4ce8d8dd1
     path: charts/ops-pod
     helm:
       releaseName: codex-ops
@@ -180,11 +180,40 @@ spec:
               namespaces:
                 - kubeclaw
               namespacePrefixes: []
-              exec: []
+              exec:
+                - namespace: kubeclaw
+                  podLabels:
+                    app.kubernetes.io/name: kubeclaw
+                    app.kubernetes.io/instance: agent-nova
+                    kubeclaw/role: nova
+                  containers:
+                    - kubeclaw
+                  timeoutSeconds: 30
+                  maxOutputBytes: 65536
+                - namespace: kubeclaw
+                  podLabels:
+                    app.kubernetes.io/name: kubeclaw
+                    app.kubernetes.io/instance: agent-buster
+                    kubeclaw/role: buster
+                  containers:
+                    - kubeclaw
+                    - buster-v2-runtime
+                  timeoutSeconds: 30
+                  maxOutputBytes: 65536
+                - namespace: kubeclaw
+                  podLabels:
+                    app.kubernetes.io/name: kubeclaw
+                    app.kubernetes.io/instance: agent-prism
+                    kubeclaw/role: prism
+                  containers:
+                    - kubeclaw
+                  timeoutSeconds: 30
+                  maxOutputBytes: 65536
               tools:
                 - nova_control
-        codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:259ed221b94d003343de360dafccd0ed054f3f37df209db693f6ca11a66998de
-        mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:384bbb0a97add06aca73ef9cdc379c29dfde3ba580fb2bffed4c14c0450f7376
+                - exec_pod
+        codexImage: ghcr.io/datrab/kubeclaw-codex-ops@sha256:2d963e2b1b2a079278d1c1309f013b6bd355cec72e8bc404029dbfaafc5792ba
+        mcpImage: ghcr.io/datrab/kubeclaw-ops-mcp@sha256:acad2d6adf6205ca545632252942cbd53ed9618f0eafff7f0df41b647890552c
   destination:
     server: https://kubernetes.default.svc
     namespace: kubeclaw-ops
