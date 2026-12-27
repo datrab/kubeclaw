@@ -3,7 +3,7 @@ import test from 'node:test';
 import fs from 'node:fs';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
-import { installedNovaPlatform, opsLayout, publishCandidate } from './ops-layout.mts';
+import { installedNovaPlatform, opsLayout, opsRuntimePaths, publishCandidate } from './ops-layout.mts';
 
 test('Ops dry run publishes a candidate but cannot start or replace a run', t => {
   const parent = fs.mkdtempSync(fs.realpathSync(tmpdir()) + '/ops-layout-');
@@ -51,4 +51,31 @@ test('Ops runtime uses bundled Nova plugins with remote Buster and no local runn
   assert.deepEqual(projected.adapters, { 'kubeclaw.remote-test-gate:plan': { authentication: 'bearer' } });
   assert.equal(Object.keys(local.adapters).length, 2);
   assert.throws(() => installedNovaPlatform({ ...local, providers: {} }), /REMOTE_GATE_REQUIRED/);
+});
+
+test('Ops runtime writes leave review HEAD clean without hiding project files', t => {
+  const parent = fs.mkdtempSync(fs.realpathSync(tmpdir()) + '/ops-review-');
+  t.after(() => fs.rmSync(parent, { recursive: true, force: true }));
+  const repo = parent + '/project';
+  const git = (...args: string[]) => execFileSync('git', ['-C', repo, ...args], { encoding: 'utf8' }).trim();
+  fs.mkdirSync(repo);
+  git('init', '-q');
+  fs.mkdirSync(repo + '/Projects/sample/src/.swarm', { recursive: true });
+  const source = 'Projects/sample/src/index.html';
+  fs.writeFileSync(repo + '/' + source, 'baseline');
+  git('add', source);
+  git('-c', 'user.email=test@example.invalid', '-c', 'user.name=test', 'commit', '-qm', 'baseline');
+  const { root } = opsLayout(parent, 'ops-test-clean', false, true);
+  const paths = opsRuntimePaths(root, repo);
+  for (const dir of Object.values(paths)) {
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(dir + '/generated', 'runtime');
+  }
+  const status = () => git('status', '--porcelain=v1', '--untracked-files=all');
+  assert.equal(status(), '');
+  assert.throws(() => opsRuntimePaths(root, repo));
+  fs.appendFileSync(repo + '/' + source, 'edit');
+  fs.writeFileSync(repo + '/Projects/sample/src/.swarm/unexpected', 'unexpected');
+  assert.match(status(), /M Projects\/sample\/src\/index.html/u);
+  assert.match(status(), /\?\? Projects\/sample\/src\/\.swarm\/unexpected/u);
 });

@@ -16,6 +16,20 @@ export function opsLayout(parent: string, run: string, resume: boolean, dryRun: 
   return { root, storageRoot: path.join(root, 'state'), telemetry: path.join(root, 'telemetry') };
 }
 
+// The gateway needs repository-relative result and workspace paths. Reserve only
+// these two empty namespaces in the isolated checkout, never the project .swarm.
+export function opsRuntimePaths(root: string, repo: string) {
+  const local = path.join(repo, '.swarm');
+  const workspaces = path.join(local, 'forge-worktrees');
+  const runtimeResults = path.join(local, 'runtime-results');
+  fs.mkdirSync(local, { recursive: true, mode: 0o700 });
+  if (fs.realpathSync(local) !== local) throw new Error('OPS_RUNTIME_ROOT_INVALID');
+  for (const dir of [workspaces, runtimeResults]) fs.mkdirSync(dir, { mode: 0o700 });
+  const exclude = path.join(repo, '.git', 'info', 'exclude');
+  fs.appendFileSync(exclude, '\n/.swarm/forge-worktrees/\n/.swarm/runtime-results/\n');
+  return { workspaces, runtimeResults, stateRoot: path.join(root, 'runtime'), artifacts: path.join(root, 'artifacts') };
+}
+
 // Publish only after registry validation. This is a review candidate, never start authority.
 export function publishCandidate(root: string, run: string) {
   const digest = (name: string) => createHash('sha256').update(fs.readFileSync(path.join(root, name))).digest('hex');
