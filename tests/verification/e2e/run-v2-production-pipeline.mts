@@ -2,7 +2,7 @@
 import { coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
 import { validateDiamond } from './production-diamond.mts';
 import { checkRepository } from './fixtures/ops-diamond/isolation.mjs';
-import { opsLayout, publishCandidate } from './ops-layout.mts';
+import { opsLayout, opsRuntimePaths, publishCandidate } from './ops-layout.mts';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -188,10 +188,16 @@ async function main(): Promise<void> {
     if (parsed['dry-run'] !== 'true' || parsed.resume === 'true') throw new Error('DIAMOND_PREPARATION_ONLY');
     validateDiamond(modules);
   }
-  const stateRoot = path.join(swarm, 'v2-runtime');
-  const artifacts = path.join(swarm, 'artifacts', 'v2');
-  const workspaces = path.join(stateRoot, 'forge-worktrees');
-  const runtimeResults = path.join(repo, '.swarm', 'runtime-results');
+  const ops = parsed['ops-prepare'] === undefined ? undefined : opsLayout(
+    '/home/node/.openclaw/workspace/ops-tests', runId, parsed.resume === 'true',
+    parsed['dry-run'] === 'true' && parsed['ops-prepare'] === runId,
+  );
+  const { stateRoot, artifacts, workspaces, runtimeResults } = ops ? opsRuntimePaths(ops.root, repo) : {
+    stateRoot: path.join(swarm, 'v2-runtime'),
+    artifacts: path.join(swarm, 'artifacts', 'v2'),
+    workspaces: path.join(swarm, 'v2-runtime', 'forge-worktrees'),
+    runtimeResults: path.join(repo, '.swarm', 'runtime-results'),
+  };
   fs.mkdirSync(workspaces, { recursive: true });
   fs.mkdirSync(runtimeResults, { recursive: true });
   const lintPolicyPath = writeRunLintPolicy(repositoryRoot, stateRoot, lintDeclaration);
@@ -443,10 +449,6 @@ async function main(): Promise<void> {
       sourceStageId: `forge-${scope.moduleId ?? moduleIds.at(-1)}`,
       maximumConcurrency: 4, submittedAt: createdAt, timeoutMs: 2_100_000 };
   };
-  const ops = parsed['ops-prepare'] === undefined ? undefined : opsLayout(
-    '/home/node/.openclaw/workspace/ops-tests', runId, parsed.resume === 'true',
-    parsed['dry-run'] === 'true' && parsed['ops-prepare'] === runId,
-  );
   const platformPath = path.join(ops?.root ?? stateRoot, 'platform.json');
   const pipelinePath = path.join(ops?.root ?? stateRoot, 'pipeline.json');
   const platformConfig = {
@@ -730,6 +732,7 @@ async function main(): Promise<void> {
   });
   if (ops) {
     const validation = await validateInstalledNova(ops.root);
+    if (git(repo, 'status', '--porcelain=v1', '--untracked-files=all')) throw new Error('OPS_PREPARATION_DIRTY');
     publishCandidate(ops.root, runId);
     process.stdout.write(JSON.stringify({
       schemaVersion: 'real-production-pipeline-validation.v2', model, graphStageCount: stages.length,

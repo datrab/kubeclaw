@@ -92,7 +92,12 @@ if (!process.env.KUBECLAW_REGISTRY_CONFIG) {
   const {registry} = parse(fs.readFileSync(overlay, 'utf8')).runtimeInfrastructure;
   process.env.KUBECLAW_REGISTRY_CONFIG = JSON.stringify({schemaVersion:'registry-clients.v1',registry});
 }
-realE2ERegistryTarget();
+// Some Nova images still export the old host. Accept only an exact match
+// with the validated operator endpoint and pass only the current contract on.
+const { KUBECLAW_LOCAL_REGISTRY: inheritedHost, ...environment } = process.env;
+const target = realE2ERegistryTarget(environment);
+if (inheritedHost !== undefined && inheritedHost !== target.host) throw Error('OPS_REGISTRY_HOST_MISMATCH');
+delete process.env.KUBECLAW_LOCAL_REGISTRY;
 // The source template is bound before policy evaluation. It is not a prebuilt release.
 const sourceDockerfile = process.env.REAL_E2E_DEPLOYMENT_IMAGE ? null : fs.readFileSync(path.join(project,'Dockerfile'),'utf8');
 const progress = buildProgress({projectName: blueprint.id, runId: run, sourceDockerfile});
