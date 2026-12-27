@@ -638,6 +638,10 @@ function buildServer() {
       const result = await execPod(authorized, extra?.signal);
       audit({ phase: 'exec-exited', exitCode: result.exitCode });
       return jsonText(result);
+    } catch (error) {
+      if (principal?.id!=='bridge-nova' || !/^OPS_EXEC_[A-Z0-9_]+$/.test(error?.message??'')) throw error;
+      audit({phase:'exec-failed',reason:error.message});
+      return jsonText({namespace:args.namespace,pod:args.pod,container:args.container,transportError:error.message});
     }
     finally { activeExecs--; }
   });

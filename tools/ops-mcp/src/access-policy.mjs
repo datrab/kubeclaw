@@ -98,8 +98,23 @@ export function createAccessPolicy(config) {
   };
 }
 
+// The operator bridge can address only the three agent workloads and Buster runtime.
+function agentGrant(grant) {
+  const role=grant.podLabels?.['kubeclaw/role'];
+  return ['nova','buster','prism'].includes(role) && grant.namespace==='kubeclaw'
+    && !grant.namespacePrefix && !grant.allNonSystemNamespaces && !grant.allPods && !grant.allContainers
+    && grant.podLabels['app.kubernetes.io/name']==='kubeclaw'
+    && grant.podLabels['app.kubernetes.io/instance']==='agent-'+role
+    && Array.isArray(grant.containers) && grant.containers.length>0
+    && grant.containers.every(c=>c==='kubeclaw'||(role==='buster'&&c==='buster-v2-runtime'));
+}
+
 export function authorizeTool(client, tool, args, argoNamespace) {
-  if (tool === 'nova_control' && (client?.id !== 'bridge-nova' || !client.namespaces.includes('kubeclaw') || client.readAllNamespaces || client.exec.length)) throw Error('OPS_TOOL_FORBIDDEN');
+  if (tool === 'nova_control' || (tool==='exec_pod' && client?.id==='bridge-nova')) {
+    if (client?.id!=='bridge-nova' || client.namespaces.length!==1 || client.namespaces[0]!=='kubeclaw'
+        || client.readAllNamespaces || client.namespacePrefixes?.length || !client.exec.every(agentGrant)
+        || (tool==='exec_pod' && args.namespace!=='kubeclaw')) throw Error('OPS_TOOL_FORBIDDEN');
+  }
   if (tool === 'get_eso_diagnostic' && (!client?.readAllNamespaces || client.id !== 'codex')) throw Error('OPS_TOOL_FORBIDDEN');
   if (HOST_TOOLS.includes(tool) && !client?.readAllNamespaces) throw new Error('OPS_TOOL_FORBIDDEN');
   if (client?.readOnly && !READ_ONLY_TOOLS.includes(tool)) throw new Error('OPS_TOOL_FORBIDDEN');
@@ -115,6 +130,16 @@ export function authorizeTool(client, tool, args, argoNamespace) {
 export function authorizeExec(client, args, pod) {
   if (protectedNamespace(args.namespace) || client?.readOnly) throw new Error('OPS_EXEC_TARGET_FORBIDDEN');
   const systemPod = ['system-node-critical', 'system-cluster-critical'].includes(pod.spec?.priorityClassName) || pod.spec?.priority >= 2000000000;
+  if (client.id==='bridge-nova') {
+    const m=pod.metadata;
+    const instance=m?.labels?.['app.kubernetes.io/instance'];
+    const rs=args.pod.slice(0,args.pod.lastIndexOf('-'));
+    if (systemPod || !client.exec.every(agentGrant) || m?.namespace!=='kubeclaw' || m.name!==args.pod
+        || m.deletionTimestamp || !/^agent-(nova|buster|prism)-[a-z0-9]+-[a-z0-9]+$/.test(args.pod)
+        || !args.pod.startsWith(instance+'-')
+        || !m.ownerReferences?.some(o=>o.controller && o.kind==='ReplicaSet' && o.name===rs))
+      throw Error('OPS_EXEC_TARGET_FORBIDDEN');
+  }
   const grant = client.exec.find(grant => grant.allNonSystemNamespaces === true
     ? nonSystemNamespace(args.namespace) && !systemPod
     : grant.namespacePrefix

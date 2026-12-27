@@ -19,7 +19,7 @@ export async function callNova({action,run,repository,revision},list,exec,signal
     && p.status?.conditions?.some(c=>c.type==='Ready' && c.status==='True'));
   if(page.partial || ready.length!==1) throw Error('NOVA_TARGET_UNAVAILABLE');
   const result=await exec({namespace:'kubeclaw',pod:ready[0].metadata.name,container:'kubeclaw',
-    command:['node','--input-type=module','--eval',program,'--',action,run,...(action==='prepare'?[repository,revision]:[])],timeoutSeconds:10,maxOutputBytes:4096},signal);
+    command:['node','--input-type=module','--eval',program,'--',action,run,...(action==='prepare'?[repository,revision]:[])],timeoutSeconds:10,maxOutputBytes:action==='preflight'?65536:4096},signal);
   let value;
   try { value=JSON.parse(result.stdout); } catch { throw Error('NOVA_RESPONSE_UNKNOWN'); }
   if(result.exitCode!==0 || !(states.includes(value?.state)||(action==='preflight'&&value?.state==='ready'))) throw Error('NOVA_RESPONSE_UNKNOWN');
@@ -32,7 +32,16 @@ export async function callNova({action,run,repository,revision},list,exec,signal
     }
     const state=Object.values(checks).every(Boolean)?'ready':'blocked';
     if(value.state!==state)throw Error('NOVA_RESPONSE_UNKNOWN');
-    return {run,state,checks};
+    const probes={};
+    for (const key of ['gh','auth','https']){
+      const p=value.probes?.[key];
+      if (!p || typeof p.stdout!=='string' || typeof p.stderr!=='string' || !Array.isArray(p.command)
+          || (p.exitCode!==null && !Number.isInteger(p.exitCode)) || checks[key]!==(p.exitCode===0))
+        throw Error('NOVA_RESPONSE_UNKNOWN');
+      const {command,exitCode,stdout,stderr,signal,error}=p;
+      probes[key]={command,exitCode,stdout,stderr,signal,error};
+    }
+    return {run,state,checks,probes,pod:ready[0].metadata.name};
   }
   if(action==='evidence' && value.evidence){
     output.evidence={};

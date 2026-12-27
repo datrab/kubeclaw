@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import {spawn,execFileSync} from 'node:child_process';
+import {spawn,execFile,execFileSync} from 'node:child_process';
 import {createHash,randomUUID} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
 const [action,run,...args]=process.argv.slice(1);
@@ -122,17 +122,24 @@ function gitEnvironment(){
 }
 const transport=['-c','http.followRedirects=false','-c','protocol.allow=never',
   '-c','protocol.https.allow=always','-c','credential.helper=','-c','credential.helper=!gh auth git-credential'];
-function preflight(){
-  const check=(cmd,args,timeout)=>{
-    try {execFileSync(cmd,args,{cwd:'/tmp',timeout,stdio:'ignore',env:gitEnvironment(),killSignal:'SIGKILL'});return true;}
-    catch{return false;}
-  };
-  const gh=check('gh',['--version'],800);
-  const auth=gh&&check('gh',['auth','status','--hostname','github.com'],3000);
-  const https=auth&&check('git',[...transport,'ls-remote','--exit-code','https://github.com/datrab/kubeclaw.git','HEAD'],4000);
-  const checks={gh,auth,https,providers:!!process.env.KUBECLAW_CAPABILITY_PROVIDERS,
-    gatewayRoot:!!process.env.BUSTER_GATEWAY_REPOSITORY_ROOT};
-  process.stdout.write(JSON.stringify({state:Object.values(checks).every(Boolean)?'ready':'blocked',checks}));
+async function preflight(){
+  // No shell or synthetic login environment. Keep each command's two output streams.
+  const check=(cmd,args,timeout)=>new Promise(resolve=>{
+    execFile(cmd,args,{timeout,killSignal:'SIGKILL',maxBuffer:4096},(error,stdout,stderr)=>{
+      const exitCode=error ? (Number.isInteger(error.code)&&error.code>=0?error.code:null) : 0;
+      resolve({command:[cmd,...args],exitCode,stdout,stderr,signal:error?.signal??null,
+        error:exitCode!==null?null:error?.code==='ERR_CHILD_PROCESS_STDIO_MAXBUFFER'?'OUTPUT_LIMIT':
+          error?.killed?'TIMEOUT':String(error?.code??'EXEC_FAILED')});
+    });
+  });
+  const [gh,auth,https]=await Promise.all([
+    check('gh',['--version'],2500),
+    check('gh',['auth','status','--hostname','github.com'],7000),
+    check('git',[...transport,'ls-remote','--exit-code','https://github.com/datrab/kubeclaw.git','HEAD'],7000)
+  ]);
+  const checks={gh:gh.exitCode===0,auth:auth.exitCode===0,https:https.exitCode===0,
+    providers:!!process.env.KUBECLAW_CAPABILITY_PROVIDERS,gatewayRoot:!!process.env.BUSTER_GATEWAY_REPOSITORY_ROOT};
+  process.stdout.write(JSON.stringify({state:Object.values(checks).every(Boolean)?'ready':'blocked',checks,probes:{gh,auth,https}}));
 }
 async function main(){
   if(action==='preflight')return preflight();

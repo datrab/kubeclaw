@@ -130,20 +130,61 @@ test('resolve source without a name prefix before installation authorization',t=
   }
 });
 
-test('preflight reports only fixed booleans and cannot run a supplied command',async()=>{
+test('preflight preserves actual command results and cannot run a supplied command',async()=>{
   const input={...request,action:'preflight'};
   const checks={gh:true,auth:true,https:true,providers:true,gatewayRoot:false};
+  const probes=Object.fromEntries(['gh','auth','https'].map(key=>[key,{command:[key],exitCode:0,stdout:'  ok\n',stderr:'warning\n',signal:null,error:null}]));
   const invoke=value=>callNova(input,async()=>({items:[pod]}),async target=>{
     assert.deepEqual(target.command.slice(-3),['--','preflight',request.run]);
     return {exitCode:0,stdout:JSON.stringify(value)};
   });
-  assert.deepEqual(await invoke({state:'blocked',checks:{...checks,extra:'private'}}),
-    {run:request.run,state:'blocked',checks});
+  assert.deepEqual(await invoke({state:'blocked',checks:{...checks,extra:'private'},probes}),
+    {run:request.run,state:'blocked',checks,probes,pod:pod.metadata.name});
   await assert.rejects(invoke({state:'ready',checks}),/UNKNOWN/);
   await assert.rejects(invoke({state:'blocked',checks:{...checks,auth:'false'}}),/UNKNOWN/);
   await assert.rejects(callNova({...input,repository:'example/repo'}),/ARGUMENT/);
   const program=readFileSync(new URL('../src/nova-command.txt',import.meta.url),'utf8');
   const r=spawnSync(process.execPath,['--input-type=module','--eval',program,'--','preflight',request.run],
     {env:{PATH:'/nonexistent',BUSTER_GATEWAY_REPOSITORY_ROOT:'/test'},encoding:'utf8'});
-  assert.deepEqual(JSON.parse(r.stdout),{state:'blocked',checks:{gh:false,auth:false,https:false,providers:false,gatewayRoot:true}});
+  const actual=JSON.parse(r.stdout);
+  assert.deepEqual(actual.checks,{gh:false,auth:false,https:false,providers:false,gatewayRoot:true});
+  assert.equal(actual.probes.auth.error,'ENOENT');
+  assert.equal(actual.probes.auth.exitCode,null);
+  assert.equal(actual.probes.https.error,'ENOENT');
+});
+
+test('bridge exec is restricted to regular agent containers in kubeclaw',async()=>{
+  const {authorizeTool,authorizeExec}=await import('../src/access-policy.mjs');
+  for(const role of ['nova','buster','prism']){
+    const instance='agent-'+role;
+    const labels={'app.kubernetes.io/name':'kubeclaw','app.kubernetes.io/instance':instance,'kubeclaw/role':role};
+    const containers=role==='buster'?['kubeclaw','buster-v2-runtime']:['kubeclaw'];
+    const grant={namespace:'kubeclaw',podLabels:labels,containers,timeoutSeconds:30,maxOutputBytes:65536};
+    const principal={id:'bridge-nova',namespaces:['kubeclaw'],tools:['exec_pod','nova_control'],exec:[grant]};
+    const target={metadata:{namespace:'kubeclaw',name:instance+'-abc-def',labels,ownerReferences:[{controller:true,kind:'ReplicaSet',name:instance+'-abc'}]},
+      spec:{containers:[...containers,'worker-trust-proxy'].map(name=>({name}))}};
+    const args={namespace:'kubeclaw',pod:target.metadata.name,container:'kubeclaw',command:['false'],timeoutSeconds:30,maxOutputBytes:65536};
+    authorizeTool(principal,'nova_control',request);
+    authorizeTool(principal,'exec_pod',args);
+    for(const container of containers)assert.equal(authorizeExec(principal,{...args,container},target).container,container);
+    assert.throws(()=>authorizeExec(principal,{...args,container:'worker-trust-proxy'},target),/FORBIDDEN/);
+    assert.throws(()=>authorizeTool(principal,'exec_pod',{...args,namespace:'test-foo'}),/FORBIDDEN/);
+    assert.throws(()=>authorizeExec(principal,args,{...target,metadata:{...target.metadata,ownerReferences:[]}}),/FORBIDDEN/);
+    assert.throws(()=>authorizeTool({...principal,exec:[{...grant,allPods:true}]},'exec_pod',args),/FORBIDDEN/);
+  }
+});
+
+test('Git HTTPS actually runs after auth failure and preserves both streams and status',t=>{
+  const dir=mkdtempSync(tmpdir()+'/probe-');
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  writeFileSync(dir+'/gh','#!/bin/sh\n[ "$1" = "--version" ] && exit 0\nprintf " denied  \\n" >&2\nexit 4\n',{mode:0o700});
+  writeFileSync(dir+'/git','#!/bin/sh\nprintf "a\\tHEAD\\n"\n',{mode:0o700});
+  const program=readFileSync(new URL('../src/nova-command.txt',import.meta.url),'utf8');
+  const r=spawnSync(process.execPath,['--input-type=module','--eval',program,'--','preflight',request.run],{encoding:'utf8',env:{PATH:dir}});
+  const actual=JSON.parse(r.stdout);
+  assert.equal(actual.checks.auth,false);
+  assert.equal(actual.probes.auth.stderr,' denied  \n');
+  assert.equal(actual.probes.auth.exitCode,4);
+  assert.equal(actual.checks.https,true);
+  assert.equal(actual.probes.https.stdout,'a\tHEAD\n');
 });
