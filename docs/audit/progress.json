@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "1.7 Releaseanalyse",
-  "last_completed": "1.5 und 1.6 Gegenprüfung ergänzt",
+  "next_step": "Gegenprüfung 1.7, dann 1.8",
+  "last_completed": "1.7 Build, Auslieferung und Rückweg · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -39,7 +39,9 @@
     "phase1/3.md",
     "phase1/4.md",
     "phase1/5.md",
-    "phase1/6.md"
+    "phase1/6.md",
+    "phase1/releases.csv",
+    "phase1/7.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
