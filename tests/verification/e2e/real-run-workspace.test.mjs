@@ -1,3 +1,4 @@
+import { parseAllDocuments } from 'yaml';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -11,6 +12,7 @@ import {
   assertSafeArchitectureSeedBranches,
   assertSafeRunBranchPublish,
   architectureBranchNameForProject,
+  materializeManifest,
   buildRunConfig,
   buildProgress,
   cleanupRealE2ERunWorkspace,
@@ -1338,4 +1340,46 @@ test('namespace controller keeps credential delivery separate from preview expos
   assert.doesNotMatch(previewExposure, /credentials(?:Available|Ref)|previewCredentialsAvailable/);
   assert.match(previewExposure, /if !serviceReady \{[\s\S]*?"exposurePhase":\s+"Pending"/);
   assert.match(previewExposure, /Waiting for Service\/" \+ exposure\.ServiceName \+ " before creating Tailscale ingress/);
+});
+
+test('materialization targets the pod template even with pod security settings before containers', t => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'pod-marker-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  fs.mkdirSync(path.join(root, 'k8s'));
+  const manifest = path.join(root, 'k8s', 'deployment.yaml');
+  fs.writeFileSync(manifest, `kind: Deployment
+metadata:
+  labels:
+    app: demo
+spec:
+  template:
+    metadata:
+      labels:
+        app: demo
+    spec:
+      securityContext:
+        runAsNonRoot: true
+      containers:
+        - name: nginx
+          image: real-pipeline-e2e-nginx:verification
+---
+kind: Service
+spec:
+  ports:
+    - targetPort: http
+      port: 80
+`);
+  const reference = 'registry.example/nginx@sha256:' + 'a'.repeat(64);
+  const progress = { real_e2e: { kubernetes_fixture: { image: { reference } } } };
+  for (let i = 0; i < 2; i++) {
+    materializeManifest(root, progress);
+    const docs = parseAllDocuments(fs.readFileSync(manifest, 'utf8'));
+    assert.equal(docs.length, 2);
+    const [deployment, service] = docs.map(doc => doc.toJS());
+    assert.equal(deployment.metadata.labels['kubeclaw/e2e-target'], undefined);
+    assert.equal(deployment.spec.template.metadata.labels['kubeclaw/e2e-target'], 'true');
+    assert.equal(deployment.spec.template.spec.securityContext.runAsNonRoot, true);
+    assert.equal(deployment.spec.template.spec.containers[0].image, reference);
+    assert.equal(service.spec.ports[0].port, 18080);
+  }
 });

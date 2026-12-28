@@ -1,3 +1,4 @@
+import { parseAllDocuments } from 'yaml';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFile, execFileSync } from 'node:child_process';
@@ -1874,11 +1875,25 @@ export function materializeManifest(projectSrc, progress) {
   if (typeof deploymentImage !== 'string' || !/@sha256:[a-f0-9]{64}$/u.test(deploymentImage)) {
     throw new Error('real E2E workspace requires an immutable Kubernetes deployment image');
   }
-  progress.real_e2e.manifest_materialized = true;
   const deploymentManifestPath = path.join(projectSrc, 'k8s', 'deployment.yaml');
-  fs.writeFileSync(deploymentManifestPath, fs.readFileSync(deploymentManifestPath, 'utf8')
-    .replace('real-pipeline-e2e-nginx:verification', deploymentImage)
-    .replace('        app.kubernetes.io/name: real-pipeline-e2e-nginx\n    spec:\n      containers:',
-      '        app.kubernetes.io/name: real-pipeline-e2e-nginx\n        kubeclaw/e2e-target: "true"\n    spec:\n      containers:')
-    .replace('      port: 80\n      targetPort: http', '      port: 18080\n      targetPort: http'));
+  const docs = parseAllDocuments(fs.readFileSync(deploymentManifestPath, 'utf8'));
+  const one = kind => {
+    const matches = docs.filter(doc => doc.get('kind') === kind);
+    if (matches.length !== 1 || docs.some(doc => doc.errors.length)) {
+      throw new Error(`real E2E workspace requires one valid ${kind}`);
+    }
+    return matches[0];
+  };
+  const deployment = one('Deployment');
+  const service = one('Service');
+  const containers = deployment.getIn(['spec', 'template', 'spec', 'containers']);
+  const ports = service.getIn(['spec', 'ports']);
+  const targets = containers?.items?.filter(item => item.get('name') === 'nginx');
+  const http = ports?.items?.filter(item => item.get('targetPort') === 'http');
+  if (targets?.length !== 1 || http?.length !== 1) throw new Error('Ambiguous E2E container or service port');
+  deployment.setIn(['spec', 'template', 'metadata', 'labels', 'kubeclaw/e2e-target'], 'true');
+  if (targets[0].get('image') === 'real-pipeline-e2e-nginx:verification') targets[0].set('image', deploymentImage);
+  if (http[0].get('port') === 80) http[0].set('port', 18080);
+  fs.writeFileSync(deploymentManifestPath, docs.map(doc => doc.toString({ lineWidth: 0, directives: false })).join('---\n'));
+  progress.real_e2e.manifest_materialized = true;
 }
