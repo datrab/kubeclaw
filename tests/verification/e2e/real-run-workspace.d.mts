@@ -22,7 +22,7 @@ export function buildProgress(options?: {
   readonly moduleIds?: readonly string[];
 }): RealE2EProgress;
 
-export function writeRealE2ESwarmFiles(swarmDir: string, progress: RealE2EProgress): void;
+export function writeRealE2ESwarmFiles(swarmDir: string, progress: RealE2EProgress, visualSource?: { manifest: string; profiles: string }): void;
 
 export function createRealE2ERunWorkspace(options?: {
   readonly mode?: string;
