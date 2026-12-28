@@ -146,8 +146,8 @@ cmd/buster-namespace-controller/full-stack.go,100644,blob,24134b6d2584c41236b3e6
 cmd/buster-namespace-controller/full-stack_test.go,100644,blob,9e858ff7bd6e3db2e57d736e4d7e366870f67524,3338,72,A20,TEST,cmd/buster-namespace-controller,A20-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 cmd/buster-namespace-controller/main.go,100644,blob,4b7f4a5a5b8a487dd3429493eff9bb38ce1504b0,76970,2162,A20,CODE,cmd/buster-namespace-controller,A20-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 cmd/buster-namespace-controller/main_test.go,100644,blob,1247373d142fb96eaca374c5a86a42050a46047d,35564,847,A20,TEST,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-cmd/buster-namespace-controller/ops-mcp-rbac_test.go,100644,blob,04d3771d821f08f63e70e2ba941ea3406daee485,2502,57,A20,TEST,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-cmd/buster-namespace-controller/rbac.go,100644,blob,a210d2e321b736a99ef48ec3a5ef908e852cdb18,3814,103,A20,CODE,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+cmd/buster-namespace-controller/ops-mcp-rbac_test.go,100644,blob,ecd0f6fdb42560cb89bdf14659a59866fa5bd558,2900,68,A20,TEST,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+cmd/buster-namespace-controller/rbac.go,100644,blob,65e24ed42d3ed555333b7a19a1f8579eb227f154,4119,115,A20,CODE,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 cmd/buster-namespace-controller/remediation_test.go,100644,blob,12a3aa5878da847d93f63f47f687ce261514a50d,6168,157,A20,TEST,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 cmd/buster-namespace-controller/test-secrets-store.go,100644,blob,c3bdf1f049ae370afd8042fb2653ec7031050711,11021,264,A20,CODE,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 cmd/buster-namespace-controller/test-secrets-store_test.go,100644,blob,4d6dbc09eb81d8874b17ffc046083d3078cc17ae,10811,312,A20,TEST,cmd/buster-namespace-controller,A20-P017,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -416,7 +416,7 @@ docker/Dockerfile.prism-ingestion,100644,blob,387ef032daae5930f4d77073cc3e07dd9e
 docker/Dockerfile.prism-studio,100644,blob,6a243da1b7084f150eb3a9309d7212d02c191e44,3286,62,A19,BUILD,docker,A19-P014,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docker/Dockerfile.prism-worker,100644,blob,5bb3a6287bb9f84911e420869e157790332f319b,3049,61,A19,BUILD,docker,A19-P014,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docker/archviewer.nginx.conf,100644,blob,5fe2c14837f2130ffccb15080109f539933794a3,409,21,A19,CONFIG,docker,A19-P014,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-docker/buster-runtime-entrypoint.sh,100644,blob,3b00cc9a10186f10403f8b93b95ba309a0863332,17903,369,A19,CODE,docker,A19-P014,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docker/buster-runtime-entrypoint.sh,100644,blob,625a654ee5eac5934e3b264100afacfa50c2ae0e,17910,369,A19,CODE,docker,A19-P014,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 docker/go-tools/go.mod,100644,blob,d3ba67f18860db0a38e752155b2a2058bf5dc47b,681,22,A19,BUILD,docker/go-tools,A19-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docker/go-tools/go.sum,100644,blob,975a47b282e8b9e0ea849f82389e15bb61706712,3300,36,A19,LOCK,docker/go-tools,A19-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docker/go-tools/requirements.json,100644,blob,99dda8c8fff6c26537f8d6abdd6b85cb2f783ec8,133,6,A19,CONFIG,docker/go-tools,A19-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -478,7 +478,7 @@ docs/decisions/test-gate.md,100644,blob,d8f86844cc3a4ca0a805dd4401da6167b1ba6aa1
 docs/extend/README.md,100644,blob,31f3eb9c4a0cb2d34f952b20d2c6c9cbb6c4bb48,46537,668,A23,DOC,docs/extend,A23-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docs/extend/buster-fixture-diagnosis.md,100644,blob,c9a11b2eb565e6d6534dfd584e1e9d4f19128633,6871,111,A23,DOC,docs/extend,A23-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docs/extend/buster.md,100644,blob,bb8064867e3ebf8ff9f066e557db56248c2d210d,39819,720,A23,DOC,docs/extend,A23-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-docs/extend/contracts.md,100644,blob,58919c828a0baed688663153b7c8c925fc8ed36a,28099,459,A23,DOC,docs/extend,A23-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/contracts.md,100644,blob,58919c828a0baed688663153b7c8c925fc8ed36a,28099,459,A23,DOC,docs/extend,A23-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q016
 docs/extend/deep-guides/README.md,100644,blob,d89e23ca9b5ea2e9b23524f82f837e0944023eeb,9152,78,A23,DOC,docs/extend/deep-guides,A23-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docs/extend/deep-guides/demo-handoff.md,100644,blob,926e8d194044461b6f01001a33f432729f24510f,19804,279,A23,DOC,docs/extend/deep-guides,A23-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docs/extend/deep-guides/reports.md,100644,blob,5215373a9ca478e55c3360ead843a2bfe2f6032f,18451,270,A23,DOC,docs/extend/deep-guides,A23-P016,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -832,7 +832,7 @@ gitops/platform/values/redis.yaml,100644,blob,dc4147fd9176785b5e1afdce8223ac39c9
 gitops/platform/values/spire-crds.yaml,100644,blob,93bb5b2d4b0ee6e3b28f51246151e5d8276ed2e2,70,2,A20,CONFIG,gitops/platform/values,A20-P028,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/platform/values/spire.yaml,100644,blob,b7d7f7eb420002eee84fb4cb1dc3c86676ba2440,1332,55,A20,CONFIG,gitops/platform/values,A20-P028,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/platform/values/tailscale-operator.yaml,100644,blob,e23f6058d5378cae04ebbab58a5691511f404f05,463,21,A20,CONFIG,gitops/platform/values,A20-P028,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-gitops/production/apps/applications.yaml,100644,blob,352dd5e69800e61a56e7a293b87bcb07d9b258f4,7184,288,A20,CONFIG,gitops/production/apps,A20-P030,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+gitops/production/apps/applications.yaml,100644,blob,26cf0079c016c9f0cf54fdb5805b0a6f124adb3d,7184,288,A20,CONFIG,gitops/production/apps,A20-P030,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 gitops/production/bootstrap.yaml,100644,blob,ca8335f2d7c5bc38e30026451d7a201e93c4ff61,1235,48,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/production/config.json,100644,blob,a95a2c3bdcac82bdbd380ea7328c7b7370c4655a,572,19,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/production/household-applications.yaml,100644,blob,fee4511323444aa5a382898648377ca986c7cf6a,1793,70,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -844,7 +844,7 @@ gitops/production/overlays/nova-ax41.yaml,100644,blob,5a5b62037702925116fcba5fda
 gitops/production/overlays/prism-agent-ax41.yaml,100644,blob,c179f8631cfc818962b3e2a9f9cb4bfe4cf6a931,248,9,A20,CONFIG,gitops/production/overlays,A20-P032,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/production/overlays/prism-ax41.yaml,100644,blob,18e5a0d0c3e702016d5858fe32520ab80c3d2313,804,27,A20,CONFIG,gitops/production/overlays,A20-P032,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/production/prism-control-access/resources.yaml,100644,blob,13be3ef2de8b57d0c419b4ee576b6a1be6500808,669,22,A20,CONFIG,gitops/production/prism-control-access,A20-P033,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-gitops/production/selection.json,100644,blob,e0340eac57a191ac0b44e12fceed505791c2d407,59,3,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+gitops/production/selection.json,100644,blob,b7c8be77913b9a956cb59be4248d4313e311a966,59,3,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 go.mod,100644,blob,f6b5e6001e691343ebb1ba36e0749ae42acbb81c,43,3,A01,BUILD,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/buster-values.yaml,100644,blob,6c77844ae9212ee0c5aa2b741774fef128d01bb4,9146,281,A20,CONFIG,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/infra/argocd-tailscale-ingress.yaml,100644,blob,edc0f0a6ddeb03ca3d9456c3f2f410911283d0be,253,15,A20,CONFIG,my-values/infra,A20-P035,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -867,7 +867,7 @@ my-values/infra/registry-mirror.yaml,100644,blob,cd7cc4db102133eefb1ae0c633dc79d
 my-values/infra/spire-network-policies.yaml,100644,blob,cbf27bd855e3b88b6a1234662c4c1679f91c1c3b,3025,114,A20,CONFIG,my-values/infra,A20-P036,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/infra/spire-values.yaml,100644,blob,16e827bbed54c8c9868fe7850a79fe12b90e6a58,1407,48,A20,CONFIG,my-values/infra,A20-P036,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/infra/tailscale-operator-values.yaml,100644,blob,c40684c0b110bffc2965cc57204974fcb75a5533,931,34,A20,CONFIG,my-values/infra,A20-P036,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-my-values/nova-values.yaml,100644,blob,f6b48e85f266846d032b03347529bda1a3b646ef,10986,296,A20,CONFIG,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q006
+my-values/nova-values.yaml,100644,blob,f6b48e85f266846d032b03347529bda1a3b646ef,10986,296,A20,CONFIG,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q006 Q017
 my-values/prism-agent-values.yaml,100644,blob,9fa083c209565de2c7a56ebb59f2440f2995c782,4704,120,A20,CONFIG,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/prism-values.yaml,100644,blob,b2ab744ff370a19a1bcc144170f21776a0fc639e,1902,40,A20,CONFIG,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/setup-secrets.sh,100755,blob,bbd728ffce8574e28991762a9b56c14dd379ff1d,39555,1098,A20,CODE,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -1314,14 +1314,26 @@ releases/gitops/runtime-52328391527-1/bundle.receipt,100644,blob,7f28aa1eebef10c
 releases/gitops/runtime-52328391527-1/buster/resources.yaml,100644,blob,615b5931c941e0e90837a5caa6d921835da83f71,272315,7518,A21,RENDER,releases/gitops/runtime-52328391527-1,A21-P106,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 releases/gitops/runtime-52328391527-1/nova/resources.yaml,100644,blob,c62a4d16a03e6515940ec1782bced2d6c47819fc,224375,6116,A21,RENDER,releases/gitops/runtime-52328391527-1,A21-P106,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 releases/gitops/runtime-52328391527-1/prism/resources.yaml,100644,blob,85de4cff2d098f46a9321d1915e858ab196c6291,302816,8225,A21,RENDER,releases/gitops/runtime-52328391527-1,A21-P106,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+releases/gitops/runtime-52343900962-4/bundle.receipt,100644,blob,1d97c2a43d69713d23ea68df6ea15963a3245619,26228,866,A21,RECEIPT,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase1/delta.md BUNDLE
+releases/gitops/runtime-52343900962-4/buster/resources.yaml,100644,blob,615b5931c941e0e90837a5caa6d921835da83f71,272315,7518,A21,RENDER,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase1/delta.md BUNDLE
+releases/gitops/runtime-52343900962-4/nova/resources.yaml,100644,blob,3650ef1f52f69439d10fa2edb12b160218f4004f,224375,6116,A21,RENDER,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase1/delta.md BUNDLE
+releases/gitops/runtime-52343900962-4/prism/resources.yaml,100644,blob,85de4cff2d098f46a9321d1915e858ab196c6291,302816,8225,A21,RENDER,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase1/delta.md BUNDLE
+releases/gitops/runtime-52355495375-1/bundle.receipt,100644,blob,7183dec5288ab69f4c84ed17efc52ec8fab437f8,26228,866,A21,RECEIPT,releases/gitops/runtime-52355495375-1,A21-P122,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52355495375-1/buster/resources.yaml,100644,blob,615b5931c941e0e90837a5caa6d921835da83f71,272315,7518,A21,RENDER,releases/gitops/runtime-52355495375-1,A21-P122,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52355495375-1/nova/resources.yaml,100644,blob,93ccd57d552df141c5abe57953cf27145067edef,224375,6116,A21,RENDER,releases/gitops/runtime-52355495375-1,A21-P122,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52355495375-1/prism/resources.yaml,100644,blob,85de4cff2d098f46a9321d1915e858ab196c6291,302816,8225,A21,RENDER,releases/gitops/runtime-52355495375-1,A21-P122,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52357462678-1/bundle.receipt,100644,blob,cbc343ce32e62f70ef7fadf50078bd21ed028556,26053,861,A21,RECEIPT,releases/gitops/runtime-52357462678-1,A21-P123,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52357462678-1/buster/resources.yaml,100644,blob,ad7c582c2aff44a97f220725b858f414076055be,272315,7518,A21,RENDER,releases/gitops/runtime-52357462678-1,A21-P123,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52357462678-1/nova/resources.yaml,100644,blob,f3899ad4bbc2712c98326084f57522e34305606f,224375,6116,A21,RENDER,releases/gitops/runtime-52357462678-1,A21-P123,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
+releases/gitops/runtime-52357462678-1/prism/resources.yaml,100644,blob,85de4cff2d098f46a9321d1915e858ab196c6291,302816,8225,A21,RENDER,releases/gitops/runtime-52357462678-1,A21-P123,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
 releases/ops-images.json,100644,blob,016b3106f9295f23ea0620e8147427243ef41625,402,10,A21,CONFIG,releases,A21-P007,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-releases/runtime-code.json,100644,blob,482f67c9b1cc931fd8c884aeeefcf4374e67cdea,1314,33,A21,CONFIG,releases,A21-P007,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-releases/runtime-images.json,100644,blob,2c47863b27b67d01a644ae239d4cf158e431849d,3023,70,A21,CONFIG,releases,A21-P007,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-releases/values/buster.yaml,100644,blob,7b84996cba3f2467b5ac488c17892da041cf3ba0,8405,281,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-releases/values/nova.yaml,100644,blob,b88da66514a2e2a13e09580c2c5acb93577b3ea4,10307,345,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+releases/runtime-code.json,100644,blob,2275ef1d12998f85a3c1cd1be93965c7010d6f5f,1159,28,A21,CONFIG,releases,A21-P007,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+releases/runtime-images.json,100644,blob,6dbf967f55354443f67155f9e95d3ea8a2b886a6,3023,70,A21,CONFIG,releases,A21-P007,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+releases/values/buster.yaml,100644,blob,038f7124dfcaeeb75729f3c1ed224f384b792aee,8405,281,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+releases/values/nova.yaml,100644,blob,c99265ec4a4fb0c437e3a459c372a19b6de2bd37,10307,345,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 releases/values/ops.yaml,100644,blob,188785ffd9855d94f5da1d3340c0f04f8298c028,350,3,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-releases/values/prism-agent.yaml,100644,blob,746638c60f96c34004bb0a1cbfce767f062ba7f2,4790,159,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-releases/values/prism.yaml,100644,blob,7057e812a2284ad4b64ad030382f83b260b2f8b1,2018,80,A21,GENERATED,releases/values,A21-P005,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+releases/values/prism-agent.yaml,100644,blob,35c516b2e3388fba5953dc5a964e3d4af3670f17,4790,159,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+releases/values/prism.yaml,100644,blob,4132b7babb290af712c92bf44f5c511fd13f6479,2018,80,A21,GENERATED,releases/values,A21-P005,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 renovate.json,100644,blob,e30172a089ef433c346cd30d5083e6e2ff419ba6,24436,821,A01,CONFIG,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/README-retained-configuration-language.md,100644,blob,e1b24fc12e254ba48f0a1c108a7c4ddcfcef18cf,4075,69,A21,DOC,scripts/README,A21-P107,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/activate-native-worker-ax41.sh,100644,blob,099ef4bf5dcbee2d310ebd501a5b854fee4df5bb,6676,102,A18,CODE,scripts/activate,A18-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -1877,9 +1889,9 @@ skills/buster/engine/src/index.ts,100644,blob,79a76fe9a995875533ab0759d9f0e9df20
 skills/buster/engine/test-gates/artifacts.ts,100644,blob,efe31ff32d3f5d5940a8deed3c045f1560e6ff65,5273,112,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/engine/test-gates/browser-axe-runtime.ts,100644,blob,00b119aaa90347343593b0ce86e34929438788b6,14054,247,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/engine/test-gates/browser-cgroup-readiness.ts,100644,blob,e220e7e7eb956006f66e0626244bd2c1a9a16398,2623,46,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-skills/buster/engine/test-gates/browser-lighthouse-runtime.ts,100644,blob,037936f25bcf620a2bea319d45c72cb282cd18b0,13633,252,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+skills/buster/engine/test-gates/browser-lighthouse-runtime.ts,100644,blob,4797b03d1c8e4f114ae82f4ca8e83e41ab050e0b,13834,254,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 skills/buster/engine/test-gates/browser-playwright-runtime.ts,100644,blob,f6a2130809e73774b488ab21c0c4b5f9ab242f3b,27804,121,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-skills/buster/engine/test-gates/browser-visual-runtime.ts,100644,blob,d2d73e007ec64195f864d0ca30b51e7e48687b6a,18255,263,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+skills/buster/engine/test-gates/browser-visual-runtime.ts,100644,blob,6abeeba94af57c80ceff26f60c87aa1de317fd18,18160,263,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 skills/buster/engine/test-gates/buildkit-readiness.ts,100644,blob,6e0cf2c13eecba15ad53d0b39f32c037f1e24714,1860,44,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/engine/test-gates/composite-capability-runtime.ts,100644,blob,b69a2a3551a9b0041e1a69828adaf9a7106bf4b4,877,14,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/engine/test-gates/container-build-runtime.ts,100644,blob,a8fd538fbac77eab3f2910fcec1f87fd93444f2e,16842,280,A12,CODE,skills/buster/engine/test-gates,A12-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -2019,7 +2031,7 @@ skills/buster/plugins/playwright/README.md,100644,blob,c730182f589d634b42d22745a
 skills/buster/plugins/playwright/package.json,100644,blob,e3fe0ed4c7d21004f25a7f1a426a7213d05a838f,271,14,A13,BUILD,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/plugins/playwright/plugin.json,100644,blob,388393ca587bbc93aaadc0d9255194663dd9baaa,978,15,A13,CONFIG,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/plugins/playwright/schemas/config.schema.json,100644,blob,cc78cef3674c2bda1dbc5d3620443148a5d58c06,1251,58,A13,CONTRACT,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-skills/buster/plugins/playwright/src/provider.js,100644,blob,21658d58c73b3aecbf1474f536f3e1555dae3e4e,12626,93,A13,CODE,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+skills/buster/plugins/playwright/src/provider.js,100644,blob,64277be006950dd097e856df55f077d842520c9d,12712,94,A13,CODE,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 skills/buster/plugins/playwright/tests/fixture/playwright.config.ts,100644,blob,e8cead9d44943445d370783ddb5b793628de21ad,362,13,A13,TEST,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/plugins/playwright/tests/fixture/specs/home.spec.ts,100644,blob,171722f71b76eaadb49e31a357cac179b76df996,443,15,A13,TEST,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/plugins/playwright/tests/live-function.test.ts,100644,blob,9fcdfc4ec5948f279a375247a3cc186f40730721,9142,73,A13,TEST,skills/buster/plugins/playwright,A13-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -2858,7 +2870,7 @@ skills/nova/plugins/review/tsconfig.json,100644,blob,c9a4edcd90dd2d2d42f268d2f11
 skills/nova/project/README.md,100644,blob,2903e3df736c169c26a3aa5290839f8435cbf6b2,17982,162,A09,DOC,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/nova/project/cli.ts,100644,blob,b5f299527e43d0ec0061a56ff32d75d9743e7d92,4332,62,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/nova/project/compiler.ts,100644,blob,dbbbdf3f00cd1aa741defc95b4c453af69bab31e,14415,193,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q004
-skills/nova/project/coverage.ts,100644,blob,1d7e534f70980ed04043f01506126834c6022643,5662,68,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+skills/nova/project/coverage.ts,100644,blob,1d7e534f70980ed04043f01506126834c6022643,5662,68,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q014
 skills/nova/project/delivery-manifest.ts,100644,blob,faf84b770ad58e9761b8ab3ba523ebae6c86b9f2,1678,33,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/nova/project/demo.ts,100644,blob,19e8c3c47382a2e416634ce901839f3bf01b75bb,5223,55,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/nova/project/legacy-import-cli.ts,100644,blob,4364eb92c645a26e322bf82b6ff50b1361c8c60f,1899,30,A09,CODE,skills/nova/project,A09-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q011
@@ -3503,7 +3515,7 @@ tests/verification/e2e/durable-evidence.test.mjs,100644,blob,3b92bd68cfd3944d50e
 tests/verification/e2e/failure-scenarios.mjs,100644,blob,f029aca928fbe0bde5950c655ee896c3b56c0dbc,57623,1506,A22,TEST,tests/verification/e2e/failure,A22-P107,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/failure-scenarios.mts,100644,blob,09cd9aee7cdd9cf8cc7b578f1188037636c2809b,10457,110,A22,TEST,tests/verification/e2e/failure,A22-P107,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/fixture-coverage.mjs,100644,blob,c1c10554dd3e45148ec5ba773bdea41152cb195a,4710,62,A22,TEST,tests/verification/e2e/fixture,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tests/verification/e2e/fixture-coverage.test.mjs,100644,blob,c76b539d997a9d6275e76663a36ed369079df8b4,3610,51,A22,TEST,tests/verification/e2e/fixture,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+tests/verification/e2e/fixture-coverage.test.mjs,100644,blob,650df61095662180f71fed1db478cb645e12e169,4394,59,A22,TEST,tests/verification/e2e/fixture,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 tests/verification/e2e/fixtures/nginx-project/.swarm/browser-profiles.json,100644,blob,30208ce42c0277db0ba3a26936034a0b004ca82a,289,4,A22,FIXTURE,tests/verification/e2e/fixtures/nginx-project/.swarm,A22-P115,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/fixtures/nginx-project/.swarm/visual/baselines.json,100644,blob,3df6b3b7273486366be86ae264035035cc405e49,790,28,A22,FIXTURE,tests/verification/e2e/fixtures/nginx-project/.swarm/visual,A22-P116,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/fixtures/nginx-project/.swarm/visual/home-desktop.png,100644,blob,b992e92325585cf208c17eb6df41838126ed0adc,23727,,A22,BINARY,tests/verification/e2e/fixtures/nginx-project/.swarm/visual,A22-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -3519,7 +3531,7 @@ tests/verification/e2e/fixtures/nginx-project/src/integration/module-map.json,10
 tests/verification/e2e/fixtures/ops-diamond/README.md,100644,blob,ca33406fc9403155eb4cb4b6f50d4667d07715c8,5003,29,A22,DOC,tests/verification/e2e/fixtures/ops-diamond,A22-P124,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/fixtures/ops-diamond/blueprint.json,100644,blob,f954ac7bcefce4e18507b40878e3f622c903cfff,2263,62,A22,FIXTURE,tests/verification/e2e/fixtures/ops-diamond,A22-P124,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/fixtures/ops-diamond/isolation.mjs,100644,blob,f9c615c848f7aa8f119bf1acc558b2abad8a890d,1077,22,A22,TEST,tests/verification/e2e/fixtures/ops-diamond,A22-P124,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tests/verification/e2e/fixtures/ops-diamond/prepare.mjs,100644,blob,187ab066767b05dc6a663b15b64f89213e8b6cf7,7816,127,A22,TEST,tests/verification/e2e/fixtures/ops-diamond,A22-P124,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+tests/verification/e2e/fixtures/ops-diamond/prepare.mjs,100644,blob,e95dee7c30222f26bd0976af5bed79970c8fd1d0,8122,132,A22,TEST,tests/verification/e2e/fixtures/ops-diamond,A22-P124,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 tests/verification/e2e/github-checkout.mjs,100644,blob,bc81917dcec0462a55ad8189e778247f4ed36bd7,2777,49,A22,TEST,tests/verification/e2e/github,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/http-diamond.mjs,100644,blob,bb95d7554de436bc376c5292b5c179eb48b3d0e2,2032,43,A22,TEST,tests/verification/e2e/http,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/malformed-output-publisher.mjs,100644,blob,f9f38b5684faca883986c80a423053c1e9ca8da8,6377,166,A22,TEST,tests/verification/e2e/malformed,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -3529,7 +3541,7 @@ tests/verification/e2e/matrix-contracts.test.mts,100644,blob,f44941a88cca70aa6d9
 tests/verification/e2e/nova-a11y-production-preflight.mts,100644,blob,fb2cf21e1a7dff32a077fbe97b6b21bd3bfc4b3b,10915,158,A22,TEST,tests/verification/e2e/nova,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/nova-api-production-preflight.mts,100644,blob,04f3a7205f1da00ad62df82ef7e28baba9c5c85c,11196,162,A22,TEST,tests/verification/e2e/nova,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/nova-buildkit-production-preflight.mts,100644,blob,48055fff9bd8cbdbca1403eb6301769747680b2c,7643,129,A22,TEST,tests/verification/e2e/nova,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tests/verification/e2e/nova-e2e-production-preflight.mts,100644,blob,7941ad13f7ebdcb3808bd9102e3a23f7ad568e5e,8424,13,A22,TEST,tests/verification/e2e/nova,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+tests/verification/e2e/nova-e2e-production-preflight.mts,100644,blob,7941ad13f7ebdcb3808bd9102e3a23f7ad568e5e,8424,13,A22,TEST,tests/verification/e2e/nova,A22-P108,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,Q015
 tests/verification/e2e/nova-http-production-preflight.mts,100644,blob,19ded510df659c74da448a560085566e4815e9d4,11158,164,A22,TEST,tests/verification/e2e/nova,A22-P109,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/nova-kubernetes-fixture-production-preflight.mts,100644,blob,67847eed3c08343a5fd84ec6862990a7e18af2fa,11259,169,A22,TEST,tests/verification/e2e/nova,A22-P109,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/nova-lighthouse-production-preflight.mts,100644,blob,71aede47a6d7ff96a00258511ff45959027900fb,10628,115,A22,TEST,tests/verification/e2e/nova,A22-P109,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -3549,9 +3561,9 @@ tests/verification/e2e/provider-catalog.test.mjs,100644,blob,eb64642fe6a10b08cdc
 tests/verification/e2e/rate-limit-output.mjs,100644,blob,11e81ba8f98844476528ea496179897faa593579,872,25,A22,TEST,tests/verification/e2e/rate,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/real-run-evidence.mjs,100644,blob,6bd2695cfea2cbc97ed6e97bd8c6819fc402ec2e,26123,530,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/real-run-evidence.test.mjs,100644,blob,f841983b6e3a0c07c9dcb08e958c59113a8dff94,8329,250,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tests/verification/e2e/real-run-workspace.d.mts,100644,blob,2387ff95886191c2af9d03ec51368895972d183b,1020,35,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tests/verification/e2e/real-run-workspace.mjs,100644,blob,e44937b5ac035bf6268f114a16aed6164743cb58,94331,1884,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tests/verification/e2e/real-run-workspace.test.mjs,100644,blob,166f42420fade5efcff188fb54b7db5750059cfe,69986,1341,A22,TEST,tests/verification/e2e/real,A22-P111,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+tests/verification/e2e/real-run-workspace.d.mts,100644,blob,2c7f0edca50eb55b8c28bd46f9bb2ac212851557,1075,35,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+tests/verification/e2e/real-run-workspace.mjs,100644,blob,f5d7251c177f29355520dd5eaeab59c8068d6875,95224,1902,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
+tests/verification/e2e/real-run-workspace.test.mjs,100644,blob,e9b39a59b9cf00725eaf4a0d3b9c0e943eee86c9,71563,1385,A22,TEST,tests/verification/e2e/real,A22-P111,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase1/delta.md STALE
 tests/verification/e2e/redis-test-client.mjs,100644,blob,00f655ba51cecf5f8620732e5fb4a04348dea73b,1189,38,A22,TEST,tests/verification/e2e/redis,A22-P111,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/registered-project.json,100644,blob,a51b7bb2eee96bfd12ee5d4691db8b5d97532af6,102,5,A22,CONFIG,tests/verification/e2e/registered,A22-P111,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/e2e/registry-target.mjs,100644,blob,d9828940f1561bb377d3688abe6e24fbc7ba4d55,2148,38,A22,TEST,tests/verification/e2e/registry,A22-P111,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -3733,6 +3745,7 @@ tests/verification/reliability/operator-projection-independent.test.mjs,100644,b
 tests/verification/reliability/operator-request-projection.test.mjs,100644,blob,82203b8a512e590d1185a20ca5abc5ce03ee2d0c,17164,210,A22,TEST,tests/verification/reliability/operator,A22-P140,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/reliability/operator-retention-authority-fixture.test.mjs,100644,blob,159cef9246ca0ade920126d87d8e56334267fdf4,10647,125,A22,TEST,tests/verification/reliability/operator,A22-P140,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/reliability/ops-nova-diamond.test.mjs,100644,blob,1de7589b4b95a7baae492c75cd90c133390745bd,4906,85,A22,TEST,tests/verification/reliability/ops,A22-P140,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+tests/verification/reliability/playwright-workspace-permissions.test.mts,100644,blob,0f609f423be2ac2c6441bb9686cdb1db6c8e4635,1621,27,A22,TEST,tests/verification/reliability/playwright,A22-P147,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md NEW
 tests/verification/reliability/prism-native-startup.test.mts,100644,blob,7583748d27a3706863f68d9ebfc31ffb7aa693ba,4354,68,A22,TEST,tests/verification/reliability/prism,A22-P140,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/reliability/prism-reader-consumer.mjs,100644,blob,4502facbc63c589a5bf206097e5c07696420c9bb,1502,22,A22,TEST,tests/verification/reliability/prism,A22-P140,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tests/verification/reliability/prism-reader-fixture.mjs,100644,blob,3fe64551caee014d83a42ea90949fabce45d9085,11536,91,A22,TEST,tests/verification/reliability/prism,A22-P140,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,

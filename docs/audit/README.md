@@ -1,5 +1,7 @@
 # KubeClaw · Engineering-Audit
 
+Die aktuellen Register entsprechen vollständig [D](phase2/delta.md). 3’896 Pfade, 740 Pakete und 1’068 Einheiten. Keine Überlagerung nötig. A und die damaligen Register bleiben unter Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95 erhalten.
+
 Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in die [Gesamtarchitektur und Verantwortungsmatrix](phase1/10.md). [Übergabe](HANDOVER.md) regelt die Fortsetzung.
 
 | Analyse | Quelle |
@@ -8,7 +10,7 @@ Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in d
 | Graphen und Erweiterung | [Einstieg](phase1/1.md), [Core](phase1/2.md), [Registrierungen und Rollen](phase1/plugins.csv) |
 | Ausführung | [Agenten](phase1/3.md), [Zustand](phase1/4.md), [Qualität](phase1/5.md), [Parallelität](phase1/6.md) |
 | Betrieb | [Deployment](phase1/7.md), [Releasebelege für B](phase1/releases.csv), [Datenflüsse](phase1/8.md) |
-| Migration | [Dokumentation](phase1/9.md), [Befehle](phase1/commands.csv), [39 Vorgänge](issue-links.csv), [17 Prüfpunkte](findings.csv) |
+| Migration | [Dokumentation](phase1/9.md), [Befehle](phase1/commands.csv), [39 Vorgänge](issue-links.csv), [Prüfpunkte](findings.csv) |
 
 **Leseregel.** Die Codebelege in 1.1–1.10 gelten für [B](https://github.com/datrab/kubeclaw/tree/d976190188b6b0f7e04af690658f39ab149ceae2). Der [Nachtrag C](https://github.com/datrab/kubeclaw/tree/9ea8f9aeeac4d3cbcb771241807f98845f69ff22) beschreibt die währenddessen geänderte Auslieferung. Nur ausdrücklich datierte Beobachtungen sind Laufzeitbefunde. Pfade beziehen sich auf den Produktbaum des angegebenen Commits, nicht auf den älteren Produktcode im Audit-Branch. Keine Deployment-, Restore- oder E2E-Abnahme.
 
@@ -32,7 +34,7 @@ Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC beze
 ## So liest man die Unterlagen
 
 1. [Fortschritt](progress.json) bindet alle Zeilen an denselben Commit. [Übergabe](HANDOVER.md) legt die Reihenfolge fest.
-2. [24 Prüfgebiete](areas.csv) benennen Verantwortung, Leitfrage und fachliche Reihenfolge der Reviews. [737 Prüfpakete](packages.csv) grenzen den Lesekontext ein. Ein Paket ist keine eigene Pipeline-Stufe.
+2. [24 Prüfgebiete](areas.csv) benennen Verantwortung, Leitfrage und fachliche Reihenfolge der Reviews. [Prüfpakete](packages.csv) grenzen den Lesekontext ein. Ein Paket ist keine eigene Pipeline-Stufe.
 3. [Inventar](inventory.csv) enthält jede Datei genau einmal. Nach package filtern, scope und kind mit dem [Verfahrenskatalog](types.csv) kombinieren. Bei CSV-Import Komma und UTF-8 wählen, Pfade, Modi und IDs als Text behandeln.
 4. [Prüfkatalog](CHECKLIST.md) dient als gemeinsame Definition für jedes Paket. [Prüffragen](findings.csv) enthalten inzwischen auch den Architekturabgleich. [Issue-Verweise](issue-links.csv) verknüpfen die 39 vorhandenen Vorgänge mit dem ersten zuständigen Prüfgebiet.
 5. [Änderungen](delta.csv) enthält alle 18 Änderungen zwischen der vorigen Stichprobe e43e1e87 und dem eingefrorenen Stand, davon vier neue Dateien. Dieser Vergleich ersetzt keine vollständige Inventarisierung.
@@ -43,7 +45,7 @@ Der lokale Nova-Branch ist keine Referenz. Die Git-Objekte wurden vom GitHub-Rem
 
 Die Klassifikation erfolgt vorläufig nach Verzeichnis, Erweiterung, Dateiname und Rolle. Der primäre Bereich ist eine Zuständigkeit im Audit. Eine Zuordnung zu TEST, GENERATED, DATA oder Altbestand beweist weder Ausführung noch Entbehrlichkeit. Überprüfe sie beim ersten Lesen. Bei eingebetteten Tests, Skripten, ausführbaren Beispielen oder generiertem Code immer zusätzlich das passende Code- und Vertragsreview durchführen. Identische Blobs dürfen gemeinsam gelesen werden, ihre unterschiedlichen Einbindungsstellen bleiben einzeln nachzuweisen.
 
-## Umfang und Kontextbudget
+## Umfang und Kontextbudget in A
 
 | Modus | Pakete | Arbeitsweise |
 |---|---:|---|
@@ -83,6 +85,24 @@ packages = rows('packages.csv')
 counts = collections.Counter(r['package'] for r in files)
 assert len(counts)==len(packages)==meta['packages']
 assert counts == {p['id']:int(p['files']) for p in packages}
+for name,key,ident in [('packages','package','id'),('areas','area','area'),('types','kind','kind')]:
+    group=rows(name+'.csv')
+    assert len(group)==len(set(f[key] for f in files))==len(set(g[ident] for g in group))
+    for g in group:
+        part=[f for f in files if f[key]==g[ident]]
+        assert len(part)==int(g['files'])>0
+        for src,target in [('lines','text_lines'),('bytes','bytes')]:
+            assert sum(int(f[src] or 0) for f in part)==int(g[target])
+        if name=='packages':
+            assert all(f['area']==g['area'] for f in part)
+        elif name=='areas':
+            ps=[r for r in packages if r['area']==g['area']]
+            assert len(ps)==int(g['packages']) and sum(int(r['blocks']) for r in ps)==int(g['blocks'])
+assert sum(int(p['blocks']) for p in packages)==meta['blocks']
+assert all(any(f['path']==q['path'] and f['package']==q['package'] for f in files) for q in rows('findings.csv'))
+done={'REVIEWED','CROSS_CHECKED','VERIFIED'}
+assert sum(f['review'] in done for f in files)==meta['reviewed']
+assert sum(p['status'] in done for p in packages)==meta['reviewed_packages']
 print('OK', len(files), len(packages))
 PY
 ```

@@ -1,18 +1,12 @@
 # Übergabe · KubeClaw
 
-Zuerst progress.json lesen. Bis phase1_review die unabhängige Abnahme bestätigt, ist nur die Endprüfung mit der Bearbeitung etwaiger Beanstandungen offen. Anschliessend beginnt Phase 2 ausschliesslich nach Auftrag. Keine Produktänderung, keine Live-Starts, keine fremde Arbeitskopie verändern. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben.
+Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben. Keine Live-Starts, Produktänderungen oder Eingriffe in fremde Arbeitskopien. D ist fest. Aktuelle Register direkt nutzen. Historische Angaben unten beschreiben den Stand am Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95.
 
 ## Arbeitsstand
 
 * A = fc0d0764abbb6a3d0111676a28ee55eec8b1727d. Unveränderte Basis für inventory.csv, packages.csv, areas.csv und die obersten Grundzähler in progress.json. Die vor Phase 1 erfassten 13 Hypothesen und 39 Vorgänge stehen am Audit-Commit 1775ad05aea7629711e8eb9780487a9b55d7e500 im Original.
 * B = d976190188b6b0f7e04af690658f39ab149ceae2. Vollständiger Architekturstand aller zehn Kapitel. Siehe [Übersicht](README.md). Die unabhängigen Abschnittskontrollen wurden eingearbeitet. B umfasst 3883 Pfade, 181249352 Bytes und 3206433 Zeilen.
 * C = 9ea8f9aeeac4d3cbcb771241807f98845f69ff22. Nachtrag zur Produktion und vorgeschlagene Prüfgrundlage für Phase 2. 3887 Pfade, 182075086 Bytes, 3229158 Zeilen, 738 Pakete und 1066 geplante Einheiten. Für B nur B-Zeilen, für C zuerst B-, danach C-Zeilen aus phase1/inventory-delta.csv anhand path ersetzen bzw. hinzufügen. Modus, Typ, OID und Grösse für A, B, C gegen vollständige Bäume geprüft. Bei geänderten oder indirekt betroffenen Pfaden alte Belege als STALE behandeln, alle Inhaltsreviews bleiben OPEN. Vollständige Liste und Verbraucher in phase1/delta.md. A22-P110 hat in B 2887 Zeilen und 137073 Bytes, A22-P111 3547 und 158141. Beide bleiben STANDARD. C ergänzt A21-P121, ein BUNDLE mit vier Pfaden, 22725 Zeilen und 825734 Bytes. Nach A21-P120 und vor A22 prüfen. Die drei Renderings sind per SHA256 kontrolliert, Reproduktion aus Quellen bleibt offen.
-
-## Nächster Review nach Freigabe
-
-1. Remote-main nochmals gegen C mit git ls-tree -rzl und git diff --binary -M prüfen, Änderungen und indirekte Auswirkungen festhalten. Kein automatischer Wechsel der Basis.
-2. A01-P001 anhand der Paketspalte filtern. Acht Root-Dateien, zuerst package.json:5–24 und :164–166 mit tsconfig.base.json, versions.json und Rollenbuild aus 1.2 abgleichen. Dann übrige Paketpfade und K01–K12 vollständig protokollieren. Lockfile separat A01-P002. Weiter nach Gebiet und Paket.
-3. Für die Gegenproben Q001 bis Q017 und die Spalte remaining_check heranziehen. Besonders Q014 vor Aussage zur Abnahme beachten. Offene Fragen in progress.json sind Nachweise für spätere Reviews. Der parallele Referenzlauf bleibt eigenständig.
 
 ## Reihenfolge
 
