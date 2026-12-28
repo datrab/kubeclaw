@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "1.9 Vorgänge und Altpfade",
-  "last_completed": "1.8 Gegenprüfung ergänzt",
+  "next_step": "Gegenprüfung 1.9, dann 1.10",
+  "last_completed": "1.9 Dokumentation, Vorgänge und Migration · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -42,7 +42,9 @@
     "phase1/6.md",
     "phase1/releases.csv",
     "phase1/7.md",
-    "phase1/8.md"
+    "phase1/8.md",
+    "phase1/commands.csv",
+    "phase1/9.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
