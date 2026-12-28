@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "1.10 Konsolidierung",
-  "last_completed": "1.9 Gegenprüfung und Register",
+  "next_step": "Gegenprüfung 1.10, dann Endkontrolle",
+  "last_completed": "1.10 Gesamtarchitektur und Verantwortungen · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -45,7 +45,8 @@
     "phase1/8.md",
     "phase1/commands.csv",
     "phase1/9.md",
-    "phase1/inventory-delta.csv"
+    "phase1/inventory-delta.csv",
+    "phase1/10.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
