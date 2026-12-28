@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import test from 'node:test';
+import { captureLinuxProcessGroup } from '../src/engine/linux-process-group.ts';
 import { activate } from '../src/adapter.ts';
 import { requireRepositoryPath } from '../src/engine/paths.ts';
 import { safeExec, requireToolExecution } from '../src/engine/execution.ts';
@@ -217,3 +218,24 @@ for (const mode of ['abort', 'shutdown', 'candidate', 'git']) {
     }
   });
 }
+
+test('local procfs identifies an owned detached leader without namespace link access', {
+  skip: process.platform !== 'linux',
+}, async t => {
+  const pidList = /^NSpid:\s+(.+)$/mu.exec(fs.readFileSync('/proc/self/status', 'utf8'))?.[1];
+  if (pidList?.trim() !== String(process.pid)) return t.skip('procfs is in an ancestor namespace');
+  const child = spawn(process.execPath, ['-e', 'setTimeout(() => {}, 5000)'], { detached: true, stdio: 'ignore' });
+  const closed = new Promise(resolve => child.once('close', resolve));
+  const readlink = fs.readlinkSync;
+  const mock = t.mock.method(fs, 'readlinkSync', (file, ...args) => {
+    if (String(file) === `/proc/${child.pid}/ns/pid`) throw Object.assign(new Error('restricted'), { code: 'EACCES' });
+    return readlink(file, ...args);
+  });
+  try {
+    assert.equal(captureLinuxProcessGroup(child.pid), child.pid);
+  } finally {
+    mock.mock.restore();
+    child.kill();
+    await closed;
+  }
+});

@@ -16,8 +16,21 @@ function vanished(error: unknown): boolean {
  * outside our PID namespace; namespace-local PIDs are unsafe /proc keys. */
 export function captureLinuxProcessGroup(pid: number): number | undefined {
   const own = fs.readFileSync('/proc/self/status', 'utf8');
+  const self = ids(own, 'NSpid');
+  const depth = self.length - 1;
+  // A local procfs identifies our own detached child without a ptrace-gated
+  // namespace link. Require the exact parent, process, group and session.
+  if (depth === 0 && self[0] === process.pid) {
+    try {
+      const status = fs.readFileSync(`/proc/${pid}/status`, 'utf8');
+      if (ids(status, 'PPid')[0] === process.pid
+        && ['NSpid', 'NSpgid', 'NSsid'].every(field => {
+          const values = ids(status, field);
+          return values.length === 1 && values[0] === pid;
+        })) return pid;
+    } catch (error) { if (!vanished(error)) throw error; }
+  }
   const namespace = fs.readlinkSync('/proc/self/ns/pid');
-  const depth = ids(own, 'NSpid').length - 1;
   const children = fs.readdirSync('/proc').filter((entry) => /^\d+$/u.test(entry));
   for (const child of children) {
     let status: string;
