@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Gegenprüfung 1.7, dann 1.8",
-  "last_completed": "1.7 Build, Auslieferung und Rückweg · Entwurf",
+  "next_step": "1.8 Datenflüsse",
+  "last_completed": "1.7 Gegenprüfung und Drift C",
   "ledger": [
     "inventory.csv",
     "packages.csv",
