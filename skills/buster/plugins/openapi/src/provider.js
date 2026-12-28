@@ -188,7 +188,7 @@ function output(invocation, records, evidenceFile) {
   return { schemaVersion: 'provider-result.v1', outcome: findings.length ? 'failed' : 'passed', summary: findings.length ? `${findings.length} OpenAPI runtime check(s) failed.` : `${passed} OpenAPI operation(s) passed.`, counts: { total: records.length, passed, failed: records.length - passed, skipped: 0 }, findings, metrics: [], evidenceFiles: [{ evidenceId: 'openapi-report', type: 'test-report', file: evidenceFile, mediaType: 'application/vnd.kubeclaw.openapi-runtime+json' }], reports: [], outputs: [], exitCode: null, signal: null, providerDetails: { schemaId: 'kubeclaw.openapi-details.v1', schemaDigest: `sha256:${crypto.createHash('sha256').update('kubeclaw.openapi-details.v1').digest('hex')}`, values: { operations: records.map(({ operationId, status, durationMs }) => ({ operationId, status, durationMs })) } } };
 }
 export function provider() { return { async execute(invocation, context) {
-  const config = object(invocation.configuration.values, 'OPENAPI_CONFIG_INVALID'); const workspace = fs.realpathSync(context.workspaceRoot);
+  const config = object(invocation.configuration.values, 'OPENAPI_CONFIG_INVALID'); const workspace = path.resolve(context.workspaceRoot);
   const repositoryPath = path.resolve(workspace, invocation.workspace.repository); if (!repositoryPath.startsWith(`${workspace}${path.sep}`)) throw new Error('OPENAPI_WORKSPACE_INVALID');
   const bytes = fs.readFileSync(inside(fs.realpathSync(repositoryPath), config.specFile)); if (bytes.byteLength > 4_194_304) throw new Error('OPENAPI_FILE_TOO_LARGE');
   let spec; try { spec = JSON.parse(bytes.toString('utf8')); } catch { throw new Error('OPENAPI_FILE_INVALID'); }

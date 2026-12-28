@@ -126,7 +126,7 @@ function comparison(config) {
 function stable(value) { return crypto.createHash('sha256').update(value).digest('hex').slice(0, 16); }
 
 export function provider() { return { async execute(invocation, context) {
-  const config = object(invocation.configuration.values, 'VISUAL_CONFIG_INVALID'); const workspace = fs.realpathSync(context.workspaceRoot);
+  const config = object(invocation.configuration.values, 'VISUAL_CONFIG_INVALID'); const workspace = path.resolve(context.workspaceRoot);
   const repository = fs.realpathSync(path.resolve(workspace, invocation.workspace.repository));
   if (!repository.startsWith(`${workspace}${path.sep}`)) throw new Error('VISUAL_WORKSPACE_INVALID');
   const profileMap = profiles(repository, config.profileFile); const baselineManifest = manifest(repository, config.manifestFile, profileMap, invocation.limits);

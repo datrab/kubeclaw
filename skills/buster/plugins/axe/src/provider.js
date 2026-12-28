@@ -67,7 +67,7 @@ function severity(impact) { return impact === 'critical' ? 'critical' : impact =
 function stable(value) { return crypto.createHash('sha256').update(value).digest('hex').slice(0, 16); }
 
 export function provider() { return { async execute(invocation, context) {
-  const config = object(invocation.configuration.values, 'AXE_CONFIG_INVALID'); const workspace = fs.realpathSync(context.workspaceRoot);
+  const config = object(invocation.configuration.values, 'AXE_CONFIG_INVALID'); const workspace = path.resolve(context.workspaceRoot);
   const repository = fs.realpathSync(path.resolve(workspace, invocation.workspace.repository));
   if (!repository.startsWith(`${workspace}${path.sep}`)) throw new Error('AXE_WORKSPACE_INVALID');
   const origin = endpoint(invocation, config); const profiles = readProfiles(repository, config);

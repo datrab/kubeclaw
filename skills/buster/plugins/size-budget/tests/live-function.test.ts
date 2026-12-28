@@ -46,6 +46,28 @@ try {
   execFileSync('tar', ['--format=ustar', '-czf', gzip, '-C', source, 'assets', 'index.html']);
 
   const tarArtifact = artifact(tar, 'artifact:tar', 'application/x-tar');
+  // Match the isolated loader's grants. Reading the workspace itself must fail.
+  const isolated = context('isolated');
+  const output = path.join(workspace, 'evidence-isolated');
+  const moduleUrl = new URL('../src/provider.js', import.meta.url);
+  execFileSync(process.execPath, [
+    '--permission', '--allow-fs-read=' + path.resolve(import.meta.dirname, '..'),
+    '--allow-fs-read=' + tar, '--allow-fs-read=' + output, '--allow-fs-write=' + output,
+    '--input-type=module', '--eval', `
+      import assert from 'node:assert/strict';
+      import fs from 'node:fs';
+      const { provider } = await import(process.argv[1]);
+      const workspaceRoot = process.argv[2];
+      assert.throws(() => fs.realpathSync(workspaceRoot), { code: 'ERR_ACCESS_DENIED' });
+      const result = await provider().execute(JSON.parse(process.argv[3]), {
+        workspaceRoot, signal: new AbortController().signal, log() {},
+      });
+      assert.equal(result.outcome, 'passed');
+      assert.equal(result.providerDetails.values.totalBytes, 600);
+    `, moduleUrl.href, isolated.workspaceRoot,
+    JSON.stringify(invocation(tarArtifact, { maximumTotalBytes: 600 }, 'blocking', undefined, 'isolated')),
+  ]);
+  assert.ok(fs.existsSync(path.join(output, 'size-budget-baseline.json')));
   const passed = await provider().execute(invocation(tarArtifact, { maximumTotalBytes: 600,
     matchingFiles: [{ id: 'scripts', pattern: 'assets/*.js', maximumBytes: 300 }] }, 'blocking', undefined, 'pass'), context('pass'));
   assert.equal(passed.outcome, 'passed');

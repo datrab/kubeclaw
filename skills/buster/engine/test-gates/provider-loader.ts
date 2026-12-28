@@ -119,6 +119,7 @@ class ProviderProcessSession {
   readonly #lines: readline.Interface;
   readonly #sampleTimer: NodeJS.Timeout;
   readonly #modulePath: string;
+  readonly #workspaceRoot: string;
   #context: TestProviderExecutionContext | null = null;
   #contextAbort: (() => void) | null = null;
   #initializeResolve: ((supportsCleanup: boolean) => void) | null = null;
@@ -140,7 +141,10 @@ class ProviderProcessSession {
     const runtime = runtimePaths();
     const modulePath = canonicalModule(entry);
     this.#modulePath = modulePath;
+    // Resolve once in the launcher. Providers can read only their granted
+    // subdirectories and artifact inputs, so they cannot stat the parent.
     const workspaceRoot = fs.realpathSync(workspaceRootValue);
+    this.#workspaceRoot = workspaceRoot;
     const allowed = invocation.workspace;
     const repository = path.resolve(workspaceRoot, allowed.repository);
     const scratch = path.resolve(workspaceRoot, allowed.scratch);
@@ -202,7 +206,7 @@ class ProviderProcessSession {
     if (this.#initializeResolve) throw new Error('TEST_PROVIDER_INITIALIZE_DUPLICATE');
     const operation = new Promise<boolean>((resolve, reject) => { this.#initializeResolve = resolve; this.#initializeReject = reject; });
     if (!this.#send({ kind: 'initialize', modulePath: this.#modulePath, exportName: this.#entry.registration.entrypoint.export,
-      invocation: this.#invocation, workspaceRoot: context.workspaceRoot })) this.#fail(new Error('TEST_PROVIDER_PROCESS_CLOSED'));
+      invocation: this.#invocation, workspaceRoot: this.#workspaceRoot })) this.#fail(new Error('TEST_PROVIDER_PROCESS_CLOSED'));
     return operation;
   }
 

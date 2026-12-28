@@ -273,7 +273,7 @@ function growth(current, previous) {
 }
 
 function baselineEvidence(invocation, context, measurement, artifact) {
-  const workspace = fs.realpathSync(context.workspaceRoot);
+  const workspace = path.resolve(context.workspaceRoot);
   const evidence = fs.realpathSync(path.resolve(workspace, invocation.workspace.evidence));
   if (evidence !== workspace && !evidence.startsWith(`${workspace}${path.sep}`)) throw new Error('SIZE_BUDGET_EVIDENCE_PATH_DENIED');
   const value = {

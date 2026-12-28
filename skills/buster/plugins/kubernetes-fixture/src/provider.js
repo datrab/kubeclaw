@@ -137,7 +137,7 @@ function failureArtifact(invocation, context, evidence) {
       || bytes.length > Math.min(128 * 1024, invocation.limits.artifactBytes)) {
       return { files: [], error: 'budget-exceeded' };
     }
-    const root = fs.realpathSync(context.workspaceRoot);
+    const root = path.resolve(context.workspaceRoot);
     const directory = fs.realpathSync(path.resolve(root, invocation.workspace.evidence));
     if (directory !== root && !directory.startsWith(`${root}${path.sep}`)) return { files: [], error: 'path-denied' };
     const file = 'kubernetes-fixture-failure.json';
