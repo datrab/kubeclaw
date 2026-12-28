@@ -6,7 +6,7 @@ import { parseAllDocuments } from 'yaml';
 
 const root = fileURLToPath(new URL('../../../', import.meta.url));
 const render = (role, extra = []) => parseAllDocuments(execFileSync('helm', ['template', `agent-${role}`, root + 'charts/kubeclaw', '-n', 'kubeclaw',
-  '-f', root + `my-values/${role}-values.yaml`, ...(role === 'buster' ? ['-f', root + 'gitops/production/overlays/buster-ax41.yaml'] : []), ...extra], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 })).map(x => { assert.deepEqual(x.errors, []); return x.toJSON(); }).filter(Boolean);
+  '-f', root + (role === 'buster' ? 'releases/values/buster.yaml' : `my-values/${role}-values.yaml`), ...(role === 'buster' ? ['-f', root + 'gitops/production/overlays/buster-ax41.yaml'] : []), ...extra], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 })).map(x => { assert.deepEqual(x.errors, []); return x.toJSON(); }).filter(Boolean);
 
 test('Nova has no API token or grants and explicitly revokes old RBAC even without pruning', () => {
   for (const extra of [[], ['--set', 'serviceAccount.automount=true', '--set', 'busterNamespaceBroker.leaseClient.enabled=true', '--set', 'busterNamespaceBroker.leaseClient.verificationRead.enabled=true']]) {

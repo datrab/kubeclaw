@@ -1,3 +1,4 @@
+import {inspectGitOpsResources} from '../../../scripts/gitops-bundle.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -19,6 +20,15 @@ test('AX41 Buster uses a bounded browser child without replacing runtime image o
  const original=base.extraContainers.find(c=>c.name==='buster-v2-runtime');
  const runtime=pod.spec.containers.find(c=>c.name===original.name);
  assert.equal(runtime.image,original.image);
+ assert.equal(runtime.env.find(e=>e.name==='BUSTER_PLAYWRIGHT_JOB_IMAGE')?.value,runtime.image);
+ const proxy=docs.find(d=>d.kind==='ProxyGroup');
+ const image={apiVersion:'apps/v1',kind:'Deployment',metadata:{name:'worker'},spec:{template:{spec:{containers:[{image:runtime.image}]}}}};
+ const inspect=(p,role='buster')=>inspectGitOpsResources([p,image],'kubeclaw',role);
+ assert.equal(inspect(proxy).resources[0].namespace,'');
+ assert.throws(()=>inspect(proxy,'nova'),/GITOPS_PREVIEW_PROXY_GROUP_DENIED/u);
+ assert.throws(()=>inspect({...proxy,spec:{...proxy.spec,type:'ingress'}}),/GITOPS_PREVIEW_PROXY_GROUP_DENIED/u);
+ assert.throws(()=>inspect({...proxy,apiVersion:'other.io/v1'}),/GITOPS_PREVIEW_PROXY_GROUP_DENIED/u);
+ assert.throws(()=>inspect({...proxy,spec:{...proxy.spec,tags:['extra']}}),/GITOPS_PREVIEW_PROXY_GROUP_DENIED/u);
  assert.deepEqual(runtime.resources,overlay.busterRuntimeResources);
  assert.deepEqual(runtime.command,['/usr/bin/tini','--','/bin/sh','/etc/buster-startup/launcher.sh']);
  assert.match(pod.metadata.annotations['checksum/buster-runtime-startup'],/^[a-f0-9]{64}$/);
