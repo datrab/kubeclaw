@@ -1,6 +1,22 @@
-# KubeClaw · Audit 2026-12-28
+# KubeClaw · Engineering-Audit
 
-**Phase 0 abgeschlossen.** Vollständiges Verzeichnis des eingefrorenen Git-Baums, rechnerische Klassifikation und Prüfplanung. Die inhaltliche Abnahme der Komponenten steht aus. Nächster Schritt ist [Phase 1](HANDOVER.md).
+Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in die [Gesamtarchitektur und Verantwortungsmatrix](phase1/10.md). [Übergabe](HANDOVER.md) regelt die Fortsetzung.
+
+| Analyse | Quelle |
+|---|---|
+| Revisionen und Bestandsnachtrag | [A → B → C](phase1/delta.md) und [Inventaränderungen](phase1/inventory-delta.csv) |
+| Graphen und Erweiterung | [Einstieg](phase1/1.md), [Core](phase1/2.md), [Registrierungen und Rollen](phase1/plugins.csv) |
+| Ausführung | [Agenten](phase1/3.md), [Zustand](phase1/4.md), [Qualität](phase1/5.md), [Parallelität](phase1/6.md) |
+| Betrieb | [Deployment](phase1/7.md), [Releasebelege für B](phase1/releases.csv), [Datenflüsse](phase1/8.md) |
+| Migration | [Dokumentation](phase1/9.md), [Befehle](phase1/commands.csv), [39 Vorgänge](issue-links.csv), [17 Prüfpunkte](findings.csv) |
+
+**Leseregel.** Die Codebelege in 1.1–1.10 gelten für [B](https://github.com/datrab/kubeclaw/tree/d976190188b6b0f7e04af690658f39ab149ceae2). Der [Nachtrag C](https://github.com/datrab/kubeclaw/tree/9ea8f9aeeac4d3cbcb771241807f98845f69ff22) beschreibt die währenddessen geänderte Auslieferung. Nur ausdrücklich datierte Beobachtungen sind Laufzeitbefunde. Pfade beziehen sich auf den Produktbaum des angegebenen Commits, nicht auf den älteren Produktcode im Audit-Branch. Keine Deployment-, Restore- oder E2E-Abnahme.
+
+Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC bezeichnet eine am Code nachvollziehbare Aussage unter den genannten Bedingungen, ACTIVE_PATH einen noch eingebundenen Mechanismus und VERIFY offenen Nachweisbedarf. Prioritäten und Aufwand sind vorläufig. Verknüpfungen mit Projektvorgängen bezeichnen Prüfbezüge, keine doppelten Implementierungsaufträge. Organisatorisch bleibt der bestehende Projektkatalog massgeblich.
+
+## Archivstand Phase 0 vom 28.12.2026
+
+**Phase 0 abgeschlossen.** Vollständiges Verzeichnis des eingefrorenen Git-Baums, rechnerische Klassifikation und Prüfplanung. Die inhaltliche Abnahme der Komponenten steht aus. Die folgenden Summen beziehen sich ausschliesslich auf A.
 
 | Referenz | Wert |
 |---|---|
@@ -18,7 +34,7 @@
 1. [Fortschritt](progress.json) bindet alle Zeilen an denselben Commit. [Übergabe](HANDOVER.md) legt die Reihenfolge fest.
 2. [24 Prüfgebiete](areas.csv) benennen Verantwortung, Leitfrage und fachliche Reihenfolge der Reviews. [737 Prüfpakete](packages.csv) grenzen den Lesekontext ein. Ein Paket ist keine eigene Pipeline-Stufe.
 3. [Inventar](inventory.csv) enthält jede Datei genau einmal. Nach package filtern, scope und kind mit dem [Verfahrenskatalog](types.csv) kombinieren. Bei CSV-Import Komma und UTF-8 wählen, Pfade, Modi und IDs als Text behandeln.
-4. [Prüfkatalog](CHECKLIST.md) dient als gemeinsame Definition für jedes Paket. [Prüffragen](findings.csv) sind zu überprüfende Hinweise. [Issue-Verweise](issue-links.csv) verknüpfen die 39 vorhandenen Vorgänge mit dem ersten zuständigen Prüfgebiet.
+4. [Prüfkatalog](CHECKLIST.md) dient als gemeinsame Definition für jedes Paket. [Prüffragen](findings.csv) enthalten inzwischen auch den Architekturabgleich. [Issue-Verweise](issue-links.csv) verknüpfen die 39 vorhandenen Vorgänge mit dem ersten zuständigen Prüfgebiet.
 5. [Änderungen](delta.csv) enthält alle 18 Änderungen zwischen der vorigen Stichprobe e43e1e87 und dem eingefrorenen Stand, davon vier neue Dateien. Dieser Vergleich ersetzt keine vollständige Inventarisierung.
 
 ## Abgrenzung und Methode
