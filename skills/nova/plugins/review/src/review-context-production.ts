@@ -206,7 +206,7 @@ function productionDescriptors(
 
 export async function produceReviewContextCandidates(
   seed: readonly ReviewContextCandidate[], scope: ReviewBundleScope, revision: FrozenReviewRevision,
-  context: PluginInvocationContext,
+  context: PluginInvocationContext, ownershipGroups: readonly (readonly string[])[] = [],
 ): Promise<readonly ProductionContextDescriptor[]> {
   const paths = await revisionPaths(scope, revision, context);
   const tracked = new Set(paths);
@@ -215,6 +215,15 @@ export async function produceReviewContextCandidates(
   });
   const output = new Map<string, { reasons: ReviewContextReason[]; depth: number }>();
   const seedByPath = new Map(seed.map((item) => [item.path, item]));
+  // Coverage relates unchanged companion files to a changed module. Only
+  // hydrate tracked paths in the frozen, scoped listing, never arbitrary requests.
+  for (const group of ownershipGroups) {
+    const sourcePath = group.find(file => seedByPath.get(file)?.dependencyDepth === 0);
+    if (!sourcePath) continue;
+    for (const file of group) {
+      if (tracked.has(file) && !seedByPath.has(file)) add(output, file, { kind: 'ownership', sourcePath }, 1);
+    }
+  }
   for (const reference of await revisionReferences(seed, scope, revision, context)) {
     const source = seedByPath.get(reference.sourcePath);
     if (source) add(output, reference.path, { kind: 'direct_caller', sourcePath: source.path }, source.dependencyDepth + 1);

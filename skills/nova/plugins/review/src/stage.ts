@@ -1,3 +1,4 @@
+import { bindReviewGate } from './review-coverage.ts';
 import { resolveImplementationRevisions, sha256Text, type PluginInvocationContext, type StageResult, type WaitRequest } from '@kubeclaw/plugin-sdk';
 
 import { assertEchoContextRequestRequirements } from './echo-context-request-parser.ts';
@@ -284,6 +285,9 @@ export async function execute(input: unknown, context: PluginInvocationContext):
   }
   const parsedInput = parseReviewInput(input);
   if (!parsedInput.ok) return invalidInputResult(parsedInput.error, policy, stageConfig.reviewSemanticEncoding);
-  return runReview(parsedInput.value, stageConfig, policy, wait, context);
+  let boundInput: ReviewStageInput;
+  try { boundInput = await bindReviewGate(parsedInput.value, context); }
+  catch { return invalidInputResult('Review gate evidence could not be verified.', policy, stageConfig.reviewSemanticEncoding); }
+  return runReview(boundInput, stageConfig, policy, wait, context);
 }
 import { withRuntimeDispatchProfile } from '@kubeclaw/plugin-sdk';

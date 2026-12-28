@@ -7,7 +7,7 @@ import { canonicalJson, sha256Text, type PluginInvocationContext } from '@kubecl
 import { coverageReviewRequirements, gateCoverageDigest } from '@kubeclaw/pipeline-test-gate-contract';
 import { activate } from '../../../../common/plugins/artifact-store/src/adapter.ts';
 import { parseReviewInput } from '../src/review-stage-input.ts';
-import { assertReviewCoverage } from '../src/review-coverage.ts';
+import { assertReviewCoverage, bindReviewGate } from '../src/review-coverage.ts';
 import { snapshotReviewBundle } from '../src/review-bundle-snapshot.ts';
 import { storeReviewBundle } from '../src/review-report-storage.ts';
 
@@ -30,6 +30,12 @@ test('original review parser validates cumulative policy and stores its actual i
   const parsed = parseReviewInput(input);
   assert.equal(parsed.ok, true);
   assertReviewCoverage(parsed.value);
+  const request = { kind: 'gate-result-request', content: canonicalJson('final-test'), digest: sha256Text(canonicalJson('final-test')) };
+  const missing = { ...context, contract: { ...context.contract, artifacts: [] } };
+  await assert.rejects(bindReviewGate({ ...parsed.value, evidence: [...parsed.value.evidence, request] }, missing),
+    /REVIEW_GATE_DECISION_MISSING_OR_AMBIGUOUS/u);
+  await assert.rejects(bindReviewGate({ ...parsed.value, evidence: [{ ...request, kind: 'verified-gate-result' }] }, missing),
+    /REVIEW_GATE_RESERVED/u);
   assert.throws(() => assertReviewCoverage({ ...parsed.value, revisions: { ...parsed.value.revisions, base: 'c'.repeat(40) } }), /BASE_MISMATCH/);
   assert.throws(() => assertReviewCoverage({ ...parsed.value, scope: { allowedPrefixes: ['src/narrow'], ownershipPrefixes: ['src/narrow'] } }), /SCOPE_MISMATCH/);
   assert.throws(() => assertReviewCoverage({ ...parsed.value, requirements: [{ id: 'last-module-only', statement: 'Too narrow.' }] }), /SCOPE_MISMATCH/);
