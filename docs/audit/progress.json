@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "1.1 Einstieg und Graphen",
-  "last_completed": "1.0 Änderungsabgleich",
+  "next_step": "Gegenprüfung 1.1, dann 1.2",
+  "last_completed": "1.1 Einstieg und Graphen · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -32,7 +32,8 @@
     "findings.csv",
     "issue-links.csv",
     "delta.csv",
-    "phase1/delta.md"
+    "phase1/delta.md",
+    "phase1/1.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
