@@ -19,11 +19,11 @@
   "phase0": "COMPLETE",
   "phase1": "COMPLETE",
   "phase2": "IN_PROGRESS",
-  "reviewed": 10,
+  "reviewed": 22,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "A02-P002",
-  "last_completed": "A02-P001 REVIEWED",
+  "next_step": "A02-P003",
+  "last_completed": "A02-P002 REVIEWED",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -54,7 +54,8 @@
     "CHECKLIST.md",
     "phase2/A01-P001.md",
     "phase2/A01-P002.md",
-    "phase2/A02-P001.md"
+    "phase2/A02-P001.md",
+    "phase2/A02-P002.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -82,7 +83,7 @@
   },
   "drift_commit": "9ea8f9aeeac4d3cbcb771241807f98845f69ff22",
   "drift_tree": "d813301d067227ba053a1a7cf00c4c7de1e0d8c9",
-  "finding_records": 20,
+  "finding_records": 23,
   "phase1_inventory": {
     "base": "63dc54dc725dd14c4523e59a58efec4d864e0c95:docs/audit/inventory.csv",
     "overlay": "phase1/inventory-delta.csv",
@@ -152,7 +153,7 @@
   ],
   "phase0_commit": "fc0d0764abbb6a3d0111676a28ee55eec8b1727d",
   "phase2_delta_count": 27,
-  "reviewed_packages": 3,
+  "reviewed_packages": 4,
   "phase2_evidence": {
     "A01-P001": {
       "report": "phase2/A01-P001.md",
@@ -166,6 +167,11 @@
     },
     "A02-P001": {
       "report": "phase2/A02-P001.md",
+      "missing": "Siehe Katalog und Nachweisgrenzen",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+    },
+    "A02-P002": {
+      "report": "phase2/A02-P002.md",
       "missing": "Siehe Katalog und Nachweisgrenzen",
       "issues": "39 abgeglichen, keine Erstzuständigkeit"
     }
