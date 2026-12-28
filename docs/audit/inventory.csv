@@ -1880,7 +1880,7 @@ scripts/verify-cilium-policies.py,100755,blob,a7feb38c677a91bbed0683c392b8458457
 scripts/verify-plugin-live-capabilities.mjs,100644,blob,59e628ce9da91e373f39b3a51092283f87d93238,3031,82,A22,TEST,scripts/verify-plugin,A22-P060,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/verify-plugin-packages.mjs,100644,blob,716d3c1e17a7a04d8945a00be350c09b45dfa03f,1610,48,A22,TEST,scripts/verify-plugin,A22-P060,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/versions.mjs,100644,blob,12a8a84f04fa1937b24ac93dab83a409c97d92ef,15386,214,A21,CODE,scripts/versions,A21-P114,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-scripts/yaml-field-path.mjs,100644,blob,4e7c64414e917986961cccd1fa37199dde5859ac,2657,66,A02,CODE,scripts/yaml,A02-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/yaml-field-path.mjs,100644,blob,4e7c64414e917986961cccd1fa37199dde5859ac,2657,66,A02,CODE,scripts/yaml,A02-P001,CLASSIFIED,REVIEWED,"Serialisierung und Parsing für scripts/docs-configuration-inventory.mjs 39–40,944,1040,1292–94,1876 und docs-api-product-scope.mjs 30","node:assert/strict, JSON und String-/Zahltokens",phase2/A02-P001.md Q020
 skills/buster/engine/BOUNDARIES.md,100644,blob,1114d56fc59d2514aedc72e32a4c549d7f802da1,191,5,A12,DOC,skills/buster/engine,A12-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/engine/js-yaml.d.ts,100644,blob,70ea8568d2f418acd1eb7277d7a5adfca39b0e7c,326,5,A12,CODE,skills/buster/engine,A12-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 skills/buster/engine/package.json,100644,blob,c9d37f60552161b196ae8a61e858e2d51a19f38a,775,27,A12,BUILD,skills/buster/engine,A12-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
