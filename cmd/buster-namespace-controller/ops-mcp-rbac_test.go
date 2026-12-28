@@ -22,6 +22,17 @@ func TestOpsMCPBindingsAreExactPlatformAuthority(t *testing.T) {
 		if found := inspectNamespaceRBAC(state(valid), expected); len(found) != 0 {
 			t.Fatalf("valid MCP %s binding rejected: %v", suffix, found)
 		}
+		list := state(valid)
+		list["rolebindings"]["kind"] = "RoleBindingList"
+		delete(valid, "kind")
+		if found := inspectNamespaceRBAC(list, expected); len(found) != 0 {
+			t.Fatalf("typed list without item TypeMeta rejected: %v", found)
+		}
+		valid["kind"] = "Role"
+		if len(inspectNamespaceRBAC(list, expected)) != 1 {
+			t.Fatal("wrong explicit kind accepted")
+		}
+		valid["kind"] = "RoleBinding"
 		for _, change := range []string{"subject", "namespace", "role", "name", "extra-subject"} {
 			raw, _ := json.Marshal(valid)
 			var altered map[string]interface{}

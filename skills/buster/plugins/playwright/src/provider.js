@@ -59,7 +59,8 @@ export function assessPlaywrightReport(report, config, mode) {
 }
 
 export function provider() { return { async execute(invocation, context) {
-  const config = object(invocation.configuration.values, 'PLAYWRIGHT_CONFIG_INVALID'); const workspace = fs.realpathSync(context.workspaceRoot);
+  const config = object(invocation.configuration.values, 'PLAYWRIGHT_CONFIG_INVALID'); // The parent already canonicalized this path. Only its granted children are readable.
+  const workspace = path.resolve(context.workspaceRoot);
   const repository = inside(workspace, invocation.workspace.repository, 'PLAYWRIGHT_WORKSPACE_INVALID'); const evidence = inside(workspace, invocation.workspace.evidence, 'PLAYWRIGHT_WORKSPACE_INVALID');
   const projectDirectory = inside(repository, relative(config.projectDirectory, 'PLAYWRIGHT_PROJECT_DIRECTORY_INVALID'), 'PLAYWRIGHT_PROJECT_DIRECTORY_INVALID');
   const configFile = inside(projectDirectory, relative(config.configFile, 'PLAYWRIGHT_CONFIG_FILE_INVALID'), 'PLAYWRIGHT_CONFIG_FILE_INVALID');
