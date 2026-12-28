@@ -9,9 +9,11 @@ import { spawnSync } from 'node:child_process';
 assert.equal(process.getuid(), 0, 'Run in the Buster runtime image as root');
 const entrypoint = process.argv[2] ?? '/usr/local/bin/buster-runtime-entrypoint';
 const source = fs.readFileSync(entrypoint, 'utf8');
-const start = source.indexOf('test -d "$browser_playwright_cgroup_root"');
+const start = source.indexOf('if [ -n "$browser_playwright_cgroup_root" ]; then');
 const end = source.indexOf('# BuildKit creates the socket', start);
 assert.ok(start > 0 && end > start, 'cgroup setup boundary must be present');
+const skipped = spawnSync('sh', ['-c', 'set -eu\nbrowser_playwright_cgroup_root=""\n' + source.slice(start, end)], {encoding:'utf8'});
+assert.equal(skipped.status, 0, skipped.stderr);
 const root = fs.mkdtempSync('/tmp/buster-cgroup-ownership-');
 try {
   for (const initialOwner of [0, 1000]) {
