@@ -54,16 +54,18 @@ test('Buster controller, engine, plugin and chart edits select only their actual
   assert.deepEqual(changedImages(root, images, head), ['namespace-controller']);
   assert.deepEqual(changedBundles(root, code, head), []);
   write('skills/buster/engine/test-gates/diagnostics.ts', 'new diagnostics');
+  head = commit();
+  assert.deepEqual(changedBundles(root, code, head), ['buster']);
   write('skills/buster/plugins/kubernetes-fixture/src/provider.js', 'new provider');
   write('charts/kubeclaw/templates/buster-namespace-controller.yaml', '# new controller config');
   head = commit();
   assert.deepEqual(changedImages(root, images, head), ['buster-runtime', 'namespace-controller']);
-  assert.deepEqual(changedBundles(root, code, head), ['buster']);
+  assert.deepEqual(changedBundles(root, code, head), ['nova', 'buster']);
   // Deleting input is a change too, even after a preceding build failed.
   fs.unlinkSync(path.join(root, 'skills/buster/engine/test-gates/diagnostics.ts'));
   const afterFailure = commit();
   assert.deepEqual(changedImages(root, images, afterFailure), ['buster-runtime', 'namespace-controller']);
-  assert.deepEqual(changedBundles(root, code, afterFailure), ['buster']);
+  assert.deepEqual(changedBundles(root, code, afterFailure), ['nova', 'buster']);
 }));
 
 test('shared dependencies, packaging metadata, manual refreshes and unrelated documentation remain safe', () => fixture(({ root, write, commit, images, code }) => {
