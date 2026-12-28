@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Gegenprüfung 1.5, dann 1.6",
-  "last_completed": "1.5 Qualität und Abnahme · Entwurf",
+  "next_step": "Gegenprüfung 1.6, dann 1.7",
+  "last_completed": "1.6 Parallelität innerhalb eines Projekts · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -38,7 +38,8 @@
     "phase1/2.md",
     "phase1/3.md",
     "phase1/4.md",
-    "phase1/5.md"
+    "phase1/5.md",
+    "phase1/6.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
