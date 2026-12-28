@@ -195,7 +195,9 @@ export class BrowserLighthouseCapabilityInvoker implements TestProviderCapabilit
     const abort = () => { try { chrome?.kill(); } catch { /* Best-effort abort cleanup. */ } };
     signal.addEventListener('abort', abort, { once: true });
     try {
-      chrome = new Launcher({ userDataDir: profileDirectory, chromePath: this.#options.chromeExecutable, chromeFlags: [
+      chrome = new Launcher({ envVars: { HOME: profileDirectory, XDG_CONFIG_HOME: path.join(profileDirectory, 'config'),
+        XDG_CACHE_HOME: path.join(profileDirectory, 'cache'), PATH: '/usr/local/bin:/usr/bin:/bin' },
+        userDataDir: profileDirectory, chromePath: this.#options.chromeExecutable, chromeFlags: [
         '--headless=new', '--disable-gpu', '--disable-dev-shm-usage',
         '--force-webrtc-ip-handling-policy=disable_non_proxied_udp',
         `--proxy-server=http://127.0.0.1:${proxy.port}`, '--proxy-bypass-list=<-loopback>',

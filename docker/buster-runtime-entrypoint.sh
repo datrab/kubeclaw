@@ -267,7 +267,7 @@ fs.writeFileSync(path.join(root, 'runtime.json'), `${JSON.stringify({
   },
   networkHttp: {
     registryHealth: true,
-    allowedOrigins: exactHttpOrigins, allowedHostSuffixes: ['.svc.cluster.local', '.ts.net'], allowedPorts: [80, 443],
+    allowedOrigins: exactHttpOrigins, allowedHostSuffixes: ['.svc.cluster.local', '.ts.net'], allowedPorts: [80, 443, 18080],
     allowedMethods: ['DELETE', 'GET', 'HEAD', 'OPTIONS', 'PATCH', 'POST', 'PUT'],
     allowedRequestHeaders: ['accept', 'authorization', 'content-type', 'cookie', 'x-api-key'],
     allowWebSocket: process.env.BUSTER_NETWORK_HTTP_ALLOW_WEBSOCKET === 'true',

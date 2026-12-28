@@ -70,10 +70,15 @@ func (c *controller) expectedNamespaceRBAC(item *lease, namespace string) ([]map
 	return out, nil
 }
 
-func rbacAuthority(resource map[string]interface{}) string {
+func rbacAuthority(resource map[string]interface{}, listKind string) string {
 	// Ignore API-managed metadata; compare namespace identity and every authority field.
 	metadata := objectValue(resource["metadata"])
-	value := map[string]interface{}{"kind": resource["kind"], "namespace": metadata["namespace"], "name": metadata["name"]}
+	kind, present := resource["kind"]
+	if !present {
+		// Typed Kubernetes lists omit TypeMeta on individual objects.
+		kind = listKind
+	}
+	value := map[string]interface{}{"kind": kind, "namespace": metadata["namespace"], "name": metadata["name"]}
 	for _, key := range []string{"roleRef", "subjects", "rules", "aggregationRule"} {
 		if field, exists := resource[key]; exists {
 			value[key] = field
@@ -86,13 +91,20 @@ func rbacAuthority(resource map[string]interface{}) string {
 func inspectNamespaceRBAC(state map[string]map[string]interface{}, expected []map[string]interface{}) []interface{} {
 	allowed := map[string]bool{}
 	for _, resource := range expected {
-		allowed[rbacAuthority(resource)] = true
+		allowed[rbacAuthority(resource, "")] = true
 	}
 	findings := []interface{}{}
 	for _, kind := range []string{"roles", "rolebindings"} {
+		itemKind := "Role"
+		if kind == "rolebindings" {
+			itemKind = "RoleBinding"
+		}
+		if state[kind]["kind"] != itemKind+"List" {
+			itemKind = ""
+		}
 		for _, raw := range securityItems(state[kind]) {
 			resource := objectValue(raw)
-			if allowed[rbacAuthority(resource)] {
+			if allowed[rbacAuthority(resource, itemKind)] {
 				continue
 			}
 			name := stringValueDefault(objectValue(resource["metadata"])["name"], "unknown")

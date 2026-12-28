@@ -216,7 +216,7 @@ export class BrowserVisualCapabilityInvoker implements TestProviderCapabilityInv
           try { await page.goto(url.href, { waitUntil: 'networkidle', timeout: navigationMs }); }
           catch (error) { if (blocked.size) throw new Error('BROWSER_VISUAL_SUBRESOURCE_ORIGIN_DENIED'); throw error; }
           if (blocked.size) throw new Error('BROWSER_VISUAL_SUBRESOURCE_ORIGIN_DENIED');
-          await page.addStyleTag({ content: '*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important;caret-color:transparent!important}' });
+          // Rely on the screenshot's animation and caret controls. Inline CSS breaks strict CSP.
           const mask = item.masks.map((selector) => page.locator(selector));
           const extent = await page.evaluate(() => ({
             width: Math.max(document.documentElement.scrollWidth, document.body?.scrollWidth ?? 0),
