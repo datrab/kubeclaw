@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
-  "sourceRunId": 52343900962,
-  "sourceRunAttempt": 4,
+  "commit": "ec72a3aee0359e3c24729817406e6a8e92828392",
+  "sourceRunId": 52355495375,
+  "sourceRunAttempt": 1,
   "bundles": {
     "nova": {
-      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-52343900962-4/nova-d976190188b6b0f7e04af690658f39ab149ceae2.tgz",
-      "sha256": "10e234088c7a153fa63f772d7f139ddb73ac989c2becc76ffc54a65b8636b98a",
+      "url": "https://github.com/datrab/kubeclaw/releases/download/code-bundles-52355495375-1/nova-ec72a3aee0359e3c24729817406e6a8e92828392.tgz",
+      "sha256": "bcca3f24f2ceb06774b59a475064a3f6da3a58945b9fdd16f750a91c8a38a552",
       "contractVersion": "v2"
     },
     "buster": {
