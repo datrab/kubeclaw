@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "1.3 Agenten",
-  "last_completed": "1.1 und 1.2 Gegenprüfung ergänzt",
+  "next_step": "Gegenprüfung 1.3, dann 1.4",
+  "last_completed": "1.3 Agenten und Kommunikation · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -35,7 +35,8 @@
     "phase1/delta.md",
     "phase1/1.md",
     "phase1/plugins.csv",
-    "phase1/2.md"
+    "phase1/2.md",
+    "phase1/3.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
