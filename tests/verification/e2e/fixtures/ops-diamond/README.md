@@ -22,7 +22,7 @@ With --seed-only the script creates an isolated project under the current workin
 
 ## Review and execution
 
-The generated graph is an explicit pipeline-definition.v2 graph. The native nova-project.v2 compiler intentionally serializes its publication lane. Review the generated platform and graph and follow the existing independent Ops approval procedure. Preparation does not grant approval or start a run. Verify the approved run reports prepared before issuing one start request.
+The generated graph is an explicit pipeline-definition.v2 graph. Like the native nova-project.v2 compiler, it orders Forge stages that publish to the same approved HEAD. Backend verification and frontend implementation can overlap. Both branch verdicts are required before integration. Review the generated platform and graph and follow the existing independent Ops approval procedure. Preparation does not grant approval or start a run. Verify the approved run reports prepared before issuing one start request.
 
 ## Acceptance
 
