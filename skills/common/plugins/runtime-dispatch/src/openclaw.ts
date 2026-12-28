@@ -283,12 +283,14 @@ export async function dispatchOpenClaw(
   const serialize = selectedProfile ? portableJson : canonicalJson;
   const stableDispatchId = `${identityDomain}:attempt:${attempt}:payload:${crypto.createHash('sha256')
     .update(serialize({ dispatchId, payload: prepared.modelPayload })).digest('hex')}`;
-  const result = resultLocation(target, stableDispatchId);
+  // Terminal history binds the remote session and run. It has no result file
+  // and its worker may have a completely separate filesystem from Nova.
+  const result = target.terminalOnly ? undefined : resultLocation(target, stableDispatchId);
   assertDispatchActive(dispatchSignal);
   let identity: OpenClawSessionIdentity | undefined;
   let terminal = false;
   const label = sessionLabel(target, payload, stableDispatchId);
-  const spawning = spawnSession(context, target, token, payload, result.file, stableDispatchId, dispatchSignal);
+  const spawning = spawnSession(context, target, token, payload, result?.file ?? '', stableDispatchId, dispatchSignal);
   try {
     identity = await beforeAbort(() => spawning, dispatchSignal);
     if (identity.model && identity.model !== target.model) throw new Error('OPENCLAW_SESSION_MODEL_MISMATCH');
@@ -298,7 +300,7 @@ export async function dispatchOpenClaw(
     assertOpenClawSessionCompleted(state, target.model);
     const { sessionKey, runId } = identity;
     const resolved = await beforeAbort(() => readOpenClawResult(context, target,
-      { payload, relative: result.relative, key: sessionKey, runId, startedAt, state, token }), dispatchSignal);
+      { payload, relative: result?.relative ?? '', key: sessionKey, runId, startedAt, state, token }), dispatchSignal);
     assertDispatchActive(dispatchSignal);
     assertOpenClawOutputBudget(resolved.outputText, target,
       runtimePromptBudget(payload.runtimePromptBudget)?.maxOutputTokens);

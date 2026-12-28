@@ -56,7 +56,9 @@ test('production bridge uses ordinary native terminal history without exposing c
   await new Promise<void>(resolve => server.listen(0, '127.0.0.1', resolve));
   const endpoint = `http://127.0.0.1:${(server.address() as any).port}/tools/invoke`;
   try {
-    const agent = fixtureDiagnosisAgent(config(endpoint, root), { DIAGNOSIS_GATEWAY_TOKEN: token })!;
+    const remote = config(endpoint, root);
+    remote.target.repositoryRoot = path.join(root, '..', 'separate-nova-checkout');
+    const agent = fixtureDiagnosisAgent(remote, { DIAGNOSIS_GATEWAY_TOKEN: token })!;
     const result = await agent.diagnose({ namespace: 'test-namespace', leaseName: 'test-lease', errorCode: 'READINESS_TIMEOUT',
       failureEvidence: { pods: [] }, signal: AbortSignal.timeout(2000) });
     assert.equal((result as any).status, 'diagnosed');
@@ -66,6 +68,7 @@ test('production bridge uses ordinary native terminal history without exposing c
     const spawn = requests.find(request => request.tool === 'sessions_spawn');
     assert.ok(spawn); assert.equal(spawn.args.agentId, 'fixture-diagnosis'); assert.equal(spawn.args.collect, false); assert.equal(spawn.args.expectsCompletionMessage, false);
     assert.ok(spawn.idempotencyKey); assert.doesNotMatch(spawn.args.task, new RegExp(token));
+    assert.doesNotMatch(spawn.args.task, /separate-nova-checkout|Write the exact raw JSON result atomically/u);
     assert.match(spawn.args.task, /namespace test-namespace/);
     assert.match(spawn.args.task, /Do not repair/);
     assert.equal(requests.filter(request => request.tool === 'sessions_spawn').length, 1);
