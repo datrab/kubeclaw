@@ -198,6 +198,12 @@ spec:
           env:
             - name: KUBECLAW_NAMESPACE
               value: {{ .Release.Namespace | quote }}
+            {{- if .Values.busterPreviewEgress.enabled }}
+            - name: BUSTER_PREVIEW_GROUP
+              value: {{ .Values.busterPreviewEgress.group | quote }}
+            - name: BUSTER_PREVIEW_DOMAIN
+              value: {{ .Values.busterPreviewEgress.domain | quote }}
+            {{- end }}
             - name: BUSTER_CONTROLLER_SERVICE_ACCOUNT
               value: {{ printf "%s-namespace-controller" (include "kubeclaw.fullname" .) | quote }}
             - name: BUSTER_SECRET_ROLE_NAME

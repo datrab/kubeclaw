@@ -52,6 +52,9 @@
   {{- if or (hasPrefix "KUBECLAW_REGISTRY_" $entry.name) (has $entry.name (list "KUBECLAW_LOCAL_REGISTRY" "CONTAINER_BUILD_REGISTRY_REFERENCE" "CONTAINER_BUILD_REGISTRY_BASE_URL" "NODE_EXTRA_CA_CERTS")) -}}{{- fail (printf "%s duplicates the shared registry contract; remove it from sidecar env" $entry.name) -}}{{- end -}}
 {{- end -}}
 {{- if $registry.caFile -}}{{- $env = append $env (dict "name" "NODE_EXTRA_CA_CERTS" "value" $registry.caFile) -}}{{- end -}}
+{{- if $root.Values.busterPreviewEgress.enabled -}}
+{{- $env = append $env (dict "name" "BUSTER_PREVIEW_GROUP" "value" $root.Values.busterPreviewEgress.group) -}}
+{{- end -}}
 {{- $_ := set $container "env" (concat ($container.env | default list) $env) -}}
 {{- $_ := set $container "volumeMounts" $mounts -}}
 {{- toYaml $container -}}

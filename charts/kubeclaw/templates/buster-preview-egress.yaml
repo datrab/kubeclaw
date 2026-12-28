@@ -1,0 +1,108 @@
+{{- if .Values.busterPreviewEgress.enabled }}
+{{- $cfg := .Values.busterPreviewEgress }}
+{{- if not (and (eq .Values.agentRole "buster") .Values.busterNamespaceBroker.enabled (regexMatch "^[a-z0-9][a-z0-9-]{0,40}[a-z0-9]$" $cfg.group) (regexMatch "^[a-z0-9-]+[.]ts[.]net$" $cfg.domain)) }}
+{{- fail "Buster preview egress requires the broker, a ProxyGroup name and the exact tailnet domain" }}
+{{- end }}
+{{- $controller := printf "%s-namespace-controller" (include "kubeclaw.fullname" .) }}
+{{- $name := printf "%s-%s" $cfg.group .Release.Namespace }}
+apiVersion: tailscale.com/v1alpha1
+kind: ProxyGroup
+metadata:
+  name: {{ $cfg.group }}
+spec:
+  type: egress
+  replicas: 2
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: {{ $name }}
+  namespace: {{ .Release.Namespace }}
+rules:
+  - apiGroups: [""]
+    resources: ["services"]
+    verbs: ["create", "delete"]
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: {{ $name }}
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        resources: ["services"]
+        operations: ["CREATE", "DELETE"]
+  matchConditions:
+    - name: namespace-controller
+      expression: {{ printf "request.userInfo.username == 'system:serviceaccount:%s:%s' && request.namespace == '%s'" .Release.Namespace $controller .Release.Namespace | quote }}
+  variables:
+    - name: svc
+      expression: 'request.operation == "DELETE" ? oldObject : object'
+  validations:
+    - expression: >-
+        variables.svc.metadata.name.matches('^preview-[a-f0-9]{32}$') &&
+        variables.svc.spec.type == 'ExternalName' &&
+        variables.svc.spec.ports.size() == 1 &&
+        variables.svc.spec.ports[0].port == 443 &&
+        variables.svc.spec.ports[0].protocol == 'TCP' &&
+        variables.svc.metadata.ownerReferences.size() == 1 &&
+        variables.svc.metadata.ownerReferences[0].kind == 'BusterNamespaceLease' &&
+        variables.svc.metadata.ownerReferences[0].uid == variables.svc.metadata.labels['kubeclaw/buster-lease-uid'] &&
+        variables.svc.metadata.labels['kubeclaw/managed-by'] == 'buster-namespace-controller' &&
+        variables.svc.metadata.annotations['tailscale.com/proxy-group'] == '{{ $cfg.group }}' &&
+        variables.svc.metadata.annotations['tailscale.com/tailnet-fqdn'].endsWith('.{{ $cfg.domain }}') &&
+        (request.operation == 'DELETE' || variables.svc.spec.externalName == 'placeholder')
+      message: Only owned HTTPS preview egress Services in the configured tailnet are permitted.
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: {{ $name }}
+spec:
+  policyName: {{ $name }}
+  validationActions: [Deny]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: {{ $name }}
+  namespace: {{ .Release.Namespace }}
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: {{ $name }}
+subjects:
+  - kind: ServiceAccount
+    name: {{ $controller }}
+    namespace: {{ .Release.Namespace }}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $name }}
+  namespace: {{ .Release.Namespace }}
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/instance: {{ .Release.Name }}
+      app.kubernetes.io/component: buster
+  policyTypes: [Egress]
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: tailscale
+          podSelector:
+            matchLabels:
+              tailscale.com/managed: "true"
+              tailscale.com/parent-resource-type: proxygroup
+              tailscale.com/parent-resource: {{ $cfg.group }}
+      # The operator translates 443 to a per-target port on this dedicated group.
+      ports:
+        - protocol: TCP
+{{- end }}

@@ -266,6 +266,7 @@ fs.writeFileSync(path.join(root, 'runtime.json'), `${JSON.stringify({
     allowedHostSuffixes: ['.ts.net'], maximumExecutionMs: 900000, pollIntervalMs: 1000,
   },
   networkHttp: {
+    ...(process.env.BUSTER_PREVIEW_GROUP ? {previewNamespace: process.env.CONTROLLER_NAMESPACE} : {}),
     registryHealth: true,
     allowedOrigins: exactHttpOrigins, allowedHostSuffixes: ['.svc.cluster.local', '.ts.net'], allowedPorts: [80, 443, 18080],
     allowedMethods: ['DELETE', 'GET', 'HEAD', 'OPTIONS', 'PATCH', 'POST', 'PUT'],

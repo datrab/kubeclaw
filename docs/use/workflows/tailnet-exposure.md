@@ -238,3 +238,43 @@ OAuth identity as fixture cleanup.
 - [Ephemeral live plan uses delete/release fixtures plus blocking HTTP](https://github.com/datrab/kubeclaw/blob/4d3068465a2e202d2d5073b77e9273c308497995/tests/verification/e2e/nova-tailscale-production-preflight.mts#L119-L151).
 - [Result import and route/resource identity precede initial receipt](https://github.com/datrab/kubeclaw/blob/4d3068465a2e202d2d5073b77e9273c308497995/tests/verification/e2e/nova-tailscale-production-preflight.mts#L173-L225).
 - [Wrapper confirms cluster cleanup before retained signed receipt](https://github.com/datrab/kubeclaw/blob/24a3fa0b316160187f23b02aeac8b2c60bb6e527/scripts/deploy.sh#L2534-L2589).
+
+## AX41 preview egress
+
+Run `ops-test-http-261228-24` failed public HTTP health. On run 23 the
+controller published an Ingress, but the Buster resolver returned ENOTFOUND for
+the exact tailnet host during all three attempts. The ingress and the client
+are separate sides of the test.
+
+The AX41 overlay enables `busterPreviewEgress`. The namespace controller
+creates one HTTPS ExternalName Service per active lease in the broker namespace.
+The Service refers to one shared two-replica Tailscale egress ProxyGroup. The
+operator maps its port to a per-target port. The Buster egress policy selects
+that group's managed pods. The separate admission policy limits controller
+Service creation and deletion to owned preview routes. No operator credentials
+are copied into Buster.
+
+The controller derives the target from its owned Ingress and requires the
+requested hostname in the configured tailnet. It waits for the operator's
+TailscaleEgressSvcReady condition. Buster accepts an unexpired public fixture
+and uses the lease-derived Service for DNS lookup. The original host remains
+the HTTPS authority, SNI and certificate identity. The application response,
+including its status and content checks, is still required. A redirect, wrong
+certificate or an unavailable route must fail the check. The test only proves
+reachability from the operator proxy's tailnet identity.
+
+Before rollout verify the ProxyGroup CRD, operator tag ownership, capacity and
+the existing grants for TCP 443 from the egress identity to the preview
+identity. A missing grant needs an explicit tailnet policy decision. Do not
+expand access to the whole tailnet. Check that the release created both ready
+replicas, the scoped RoleBinding and the admission policy binding.
+
+**Acceptance** — Run two independent leases. Check different route Services
+and a shared ProxyGroup. Verify the public HTTP receipt on each, wrong-host TLS
+rejection, and that retiring either route leaves its peer usable. On release
+the controller deletes its Service using UID and version preconditions and
+waits for removal before reporting Off. The lease owner reference backs up
+cleanup on deletion. Check target retirement in the operator namespace.
+Drain active previews before disabling the overlay or removing its RBAC.
+Remove unused group resources through reviewed GitOps cleanup. The AX41
+configuration does not modify cluster DNS or the existing Nova to Argo route.

@@ -314,6 +314,9 @@ export function loadProductionBusterRemotePlanRuntime(
       ...(networkHttpSource.registryHealth === undefined ? {} : {
         registryHealth: registryHealthConfiguration(networkHttpSource.registryHealth, containerBuildSource, registryUsername, registryPassword),
       }),
+      ...(networkHttpSource.previewNamespace === undefined ? {} : {
+        previewNamespace: String(networkHttpSource.previewNamespace),
+      }),
       allowedOrigins: optionalStringArray(networkHttpSource.allowedOrigins, 'networkHttp.allowedOrigins'),
       allowedHostSuffixes: optionalStringArray(networkHttpSource.allowedHostSuffixes, 'networkHttp.allowedHostSuffixes'),
       allowedPorts: integerArray(networkHttpSource.allowedPorts, 'networkHttp.allowedPorts', 65_535),

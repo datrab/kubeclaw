@@ -64,3 +64,8 @@ runtimeInfrastructure:
   dockerHubMirror:
     endpoint: http://registry-mirror.kubeclaw.svc.cluster.local:5000
     transport: http-lab
+
+busterPreviewEgress:
+  enabled: true
+  group: buster-preview
+  domain: tail576648.ts.net

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import http from 'node:http';
 import { once } from 'node:events';
-import { NetworkHttpCapabilityInvoker } from '../../../skills/buster/engine/test-gates/network-http-runtime.ts';
+import { NetworkHttpCapabilityInvoker, previewService } from '../../../skills/buster/engine/test-gates/network-http-runtime.ts';
 
 test('suffix matching cannot contact an unrelated real HTTP service; exact origin works and redirects stop', async () => {
   let contacts = 0;
@@ -59,4 +59,20 @@ test('fixture leases reject expired authority before contact and cancel a real i
     assert.equal(contacts, 2, 'the pending request genuinely reached the server');
     assert.ok(Date.now() >= expiry, 'expiry cancelled the in-flight request');
   } finally { server.closeAllConnections(); await new Promise<void>(resolve => server.close(() => resolve())); }
+});
+
+test('preview DNS routing is bound to the exact active public fixture and lease', () => {
+  const url = new URL('https://test-a-app.unit.ts.net/');
+  const fixture = (leaseName: string, expiresAt = new Date(Date.now() + 60000).toISOString()) => [{
+    name: 'endpoint', kind: 'value' as const, schemaId: 'kubeclaw.public-endpoint-fixture@1',
+    value: { schemaVersion: 'public-endpoint-fixture.v1', provider: 'tailscale-ingress', hostname: url.hostname,
+      url: url.href, namespace: leaseName, leaseName, expiresAt },
+  }];
+  assert.equal(previewService(url, 'kubeclaw', fixture('test-a')),
+    'preview-d7ef9a39720870db13b85251d2f81938.kubeclaw.svc.cluster.local');
+  assert.notEqual(previewService(url, 'kubeclaw', fixture('test-b')), previewService(url, 'kubeclaw', fixture('test-a')));
+  assert.equal(previewService(new URL('https://other.unit.ts.net'), 'kubeclaw', fixture('test-a')), undefined);
+  assert.equal(previewService(url, undefined, fixture('test-a')), undefined);
+  assert.throws(() => previewService(url, 'kubeclaw', fixture('test-a', new Date(0).toISOString())), /EXPIRED/);
+  assert.throws(() => previewService(url, 'kubeclaw', fixture('a.b')), /IDENTITY_INVALID/);
 });

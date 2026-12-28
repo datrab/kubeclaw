@@ -384,6 +384,10 @@ serviceAccount:
 busterRuntimeStartupFix: false
 # Exact API service/backend destinations, before and after Service DNAT.
 busterApiEgress: []
+busterPreviewEgress:
+  enabled: false
+  group: buster-preview
+  domain: ""
 
 busterNamespaceBroker:
   enabled: false

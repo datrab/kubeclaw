@@ -1,6 +1,9 @@
 import { RegistryHealthAccess, type RegistryHealthOptions } from './registry-health-access.ts';
 import { fixtureOrigins, fixtureAuthoritySignal } from './fixture-authority.ts';
 import crypto from 'node:crypto';
+import https from 'node:https';
+import dns from 'node:dns';
+import { Readable } from 'node:stream';
 import WebSocket from 'ws';
 import type { ResolvedInputV1 } from '@kubeclaw/pipeline-test-gate-contract';
 import type { TestProviderCapabilityInvoker } from './runner.ts';
@@ -20,6 +23,7 @@ export interface NetworkHttpCapabilityInvokerOptions {
   readonly allowedRequestHeaders?: readonly string[];
   readonly allowWebSocket?: boolean;
   readonly registryHealth?: RegistryHealthOptions;
+  readonly previewNamespace?: string;
 }
 
 function positiveInteger(value: unknown, code: string, maximum = Number.MAX_SAFE_INTEGER): number {
@@ -147,6 +151,53 @@ async function responseBytes(response: Response, maximum: number, signal: AbortS
   return Buffer.concat(chunks, total);
 }
 
+// The destination is derived from the typed lease. Only DNS routing changes.
+export function previewService(url: URL, namespace: string | undefined, inputs: readonly ResolvedInputV1[]): string | undefined {
+  if (!namespace) return;
+  for (const input of inputs) {
+    if (input.kind !== 'value' || input.schemaId !== 'kubeclaw.public-endpoint-fixture@1') continue;
+    const value = input.value as Record<string, unknown>;
+    if (value?.provider !== 'tailscale-ingress' || typeof value.url !== 'string' || new URL(value.url).origin !== url.origin) continue;
+    const label = /^[a-z0-9](?:[-a-z0-9]{0,61}[a-z0-9])?$/u;
+    if (!fixtureOrigins([input]).has(url.origin) || url.protocol !== 'https:' || url.port || !url.hostname.endsWith('.ts.net')
+      || url.hostname !== value.hostname || !label.test(namespace) || typeof value.leaseName !== 'string'
+      || !label.test(value.leaseName) || value.leaseName !== value.namespace) throw new Error('HTTP_PREVIEW_IDENTITY_INVALID');
+    const hash = crypto.createHash('sha256').update(value.leaseName).digest('hex').slice(0, 32);
+    return `preview-${hash}.${namespace}.svc.cluster.local`;
+  }
+  return;
+}
+
+function previewRequest(url: URL, service: string, method: string, headers: Record<string, string>, signal: AbortSignal): Promise<Response> {
+  if (method !== 'GET' && method !== 'HEAD') throw new Error('HTTP_PREVIEW_METHOD_DENIED');
+  return new Promise((resolve, reject) => {
+    const req = https.request(url, {
+      method, headers: { ...headers, 'accept-encoding': 'identity' }, signal, agent: false,
+      servername: url.hostname, rejectUnauthorized: true,
+      lookup: (_name, options, done) => dns.lookup(service, options, done),
+    }, res => {
+      const status = res.statusCode ?? 0;
+      if (status < 200 || status >= 300 && status < 400) {
+        res.destroy();
+        reject(new Error(status < 200 ? 'HTTP_PREVIEW_STATUS_INVALID' : 'HTTP_RESPONSE_REDIRECT_DENIED'));
+        return;
+      }
+      const empty = method === 'HEAD' || [204, 205, 304].includes(status);
+      if (empty) res.resume();
+      const responseHeaders = new Headers();
+      for (let i = 0; i < res.rawHeaders.length; i += 2) responseHeaders.append(res.rawHeaders[i]!, res.rawHeaders[i + 1]!);
+      resolve(new Response(empty ? null : Readable.toWeb(res) as unknown as BodyInit, { status, headers: responseHeaders }));
+    });
+    req.once('error', error => {
+      const code = (error as NodeJS.ErrnoException).code ?? '';
+      const category = ['ENOTFOUND', 'EAI_AGAIN'].includes(code) ? 'DNS' :
+        /CERT|TLS|SSL/u.test(code) ? 'TLS' : 'TRANSPORT';
+      reject(new Error('HTTP_PREVIEW_' + category + '_FAILED'));
+    });
+    req.end();
+  });
+}
+
 export class NetworkHttpCapabilityInvoker implements TestProviderCapabilityInvoker {
   readonly #allowedOrigins: ReadonlySet<string>;
   readonly #allowedHostSuffixes: readonly string[];
@@ -157,9 +208,11 @@ export class NetworkHttpCapabilityInvoker implements TestProviderCapabilityInvok
   readonly #allowedMethods: ReadonlySet<string>;
   readonly #allowedRequestHeaders: ReadonlySet<string>;
   readonly #allowWebSocket: boolean;
+  readonly #previewNamespace: string | undefined;
   readonly #registryHealth: RegistryHealthAccess | undefined;
 
   constructor(options: NetworkHttpCapabilityInvokerOptions) {
+    this.#previewNamespace = options.previewNamespace;
     this.#registryHealth = options.registryHealth ? new RegistryHealthAccess(options.registryHealth) : undefined;
     this.#allowedOrigins = new Set(options.allowedOrigins.map(canonicalOrigin));
     this.#allowedHostSuffixes = Object.freeze(options.allowedHostSuffixes.map(canonicalSuffix));
@@ -242,7 +295,9 @@ export class NetworkHttpCapabilityInvoker implements TestProviderCapabilityInvok
       const body = ['GET', 'HEAD'].includes(method) ? undefined
         : requestBody(payload.body, this.#maximumRequestBytes);
       const permittedHeaders = this.#allowedRequestHeaders;
-      response = await fetch(url, { method, headers: { ...requestHeaders(payload.headers, permittedHeaders), ...registryHeaders },
+      const headers = { ...requestHeaders(payload.headers, permittedHeaders), ...registryHeaders };
+      const service = previewService(url, this.#previewNamespace, inputs ?? []);
+      response = service ? await previewRequest(url, service, method, headers, combined) : await fetch(url, { method, headers,
         ...(body === undefined ? {} : { body }), redirect: 'manual', signal: combined });
       if (response.status >= 300 && response.status < 400) throw new Error('HTTP_RESPONSE_REDIRECT_DENIED');
       const bytes = await this.#responseBytes(response, { method, maximumBytes: maximumResponseBytes,

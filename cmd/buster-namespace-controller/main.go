@@ -43,6 +43,8 @@ type controller struct {
 	testerRoleName       string
 	opsMCPNamespace      string
 	opsMCPRelease        string
+	previewGroup         string
+	previewDomain        string
 	allowedPrefixes      []string
 	defaultTTL           time.Duration
 	maxTTL               time.Duration
@@ -173,6 +175,8 @@ func newController() (*controller, error) {
 
 	ctrl.opsMCPNamespace = os.Getenv("BUSTER_OPS_MCP_NAMESPACE")
 	ctrl.opsMCPRelease = os.Getenv("BUSTER_OPS_MCP_RELEASE")
+	ctrl.previewGroup = os.Getenv("BUSTER_PREVIEW_GROUP")
+	ctrl.previewDomain = os.Getenv("BUSTER_PREVIEW_DOMAIN")
 	if ctrl.opsMCPNamespace != "" || ctrl.opsMCPRelease != "" {
 		if !regexp.MustCompile(`^[a-z0-9]([-a-z0-9]{0,61}[a-z0-9])?$`).MatchString(ctrl.opsMCPNamespace) ||
 			!regexp.MustCompile(`^[a-z0-9]([-a-z0-9]{0,61}[a-z0-9])?$`).MatchString(ctrl.opsMCPRelease) {
@@ -962,6 +966,11 @@ func (c *controller) ensureBusterE2EEgressPolicy(ctx context.Context, item *leas
 }
 
 func (c *controller) deleteBusterE2EEgressPolicy(ctx context.Context, item *lease) error {
+	if c.previewGroup != "" {
+		if _, err := c.retirePreviewRoute(ctx, item, true); err != nil {
+			return err
+		}
+	}
 	err := c.kube(ctx, http.MethodDelete,
 		"/apis/networking.k8s.io/v1/namespaces/"+c.namespace+"/networkpolicies/"+busterE2EEgressPolicyName(item),
 		map[string]interface{}{"gracePeriodSeconds": 0}, "application/json", nil)
@@ -1288,6 +1297,15 @@ func (c *controller) ensurePreviewExposure(ctx context.Context, item *lease, nam
 		return nil, err
 	}
 	if exposure == nil {
+		if c.previewGroup != "" {
+			gone, err := c.retirePreviewRoute(ctx, item, false)
+			if err != nil {
+				return nil, err
+			}
+			if !gone {
+				return exposureStatus(item, map[string]interface{}{"exposurePhase": "Pending", "previewUrl": nil, "message": "Waiting for preview egress retirement"}), nil
+			}
+		}
 		if err := c.deleteOwnedExposure(ctx, item, namespaceName, "buster-final-preview"); err != nil {
 			return nil, err
 		}
@@ -1327,6 +1345,16 @@ func (c *controller) ensurePreviewExposure(ctx context.Context, item *lease, nam
 			return nil, errors.New("Tailscale ingress returned an invalid preview URL")
 		}
 		exposureHostname = parsed.Hostname()
+		if c.previewGroup != "" {
+			ready, err := c.ensurePreviewRoute(ctx, item, exposure.Hostname, exposureHostname)
+			if err != nil {
+				return nil, err
+			}
+			if !ready {
+				previewURL = ""
+				message = "Waiting for TailscaleEgressSvcReady"
+			}
+		}
 	}
 	return exposureStatus(item, map[string]interface{}{
 		"exposurePhase":    ternaryString(previewURL != "", "Ready", "Pending"),
