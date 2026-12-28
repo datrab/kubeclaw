@@ -19,11 +19,11 @@
   "phase0": "COMPLETE",
   "phase1": "COMPLETE",
   "phase2": "IN_PROGRESS",
-  "reviewed": 40,
+  "reviewed": 49,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "A02-P005",
-  "last_completed": "A02-P004 REVIEWED",
+  "next_step": "A02-P006",
+  "last_completed": "A02-P005 REVIEWED",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -57,7 +57,8 @@
     "phase2/A02-P001.md",
     "phase2/A02-P002.md",
     "phase2/A02-P003.md",
-    "phase2/A02-P004.md"
+    "phase2/A02-P004.md",
+    "phase2/A02-P005.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -155,7 +156,7 @@
   ],
   "phase0_commit": "fc0d0764abbb6a3d0111676a28ee55eec8b1727d",
   "phase2_delta_count": 27,
-  "reviewed_packages": 6,
+  "reviewed_packages": 7,
   "phase2_evidence": {
     "A01-P001": {
       "report": "phase2/A01-P001.md",
@@ -184,6 +185,11 @@
     },
     "A02-P004": {
       "report": "phase2/A02-P004.md",
+      "missing": "Siehe Katalog und Nachweisgrenzen",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+    },
+    "A02-P005": {
+      "report": "phase2/A02-P005.md",
       "missing": "Siehe Katalog und Nachweisgrenzen",
       "issues": "39 abgeglichen, keine Erstzuständigkeit"
     }
