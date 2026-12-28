@@ -1,5 +1,5 @@
 area,responsibility,files,text_lines,bytes,packages,blocks,scope,previous,status
-A01,"Repository, Build und Paketgrenzen",9,9552,348205,2,2,"Build-Einstiege, Workspace-Grenzen und deklarierte Abhängigkeiten abgleichen",P0,OPEN
+A01,"Repository, Build und Paketgrenzen",9,9552,348205,2,2,"Build-Einstiege, Workspace-Grenzen und deklarierte Abhängigkeiten abgleichen",P0,IN_PROGRESS
 A02,Gemeinsame Hilfsfunktionen,48,10040,735605,7,7,"Doppelte Helfer, verborgene Seiteneffekte und externe Aufrufer klären",A01,OPEN
 A03,Verträge und Schemas,251,47238,1535953,28,28,"Schema, Version und Validierung bei Sender und Empfänger prüfen",A01,OPEN
 A04,"Plugin SDK, Registrierung und Adapter",124,13026,692324,28,28,"Registrierung, Autorität, Grenzen und Austauschbarkeit nachweisen",A02 A03,OPEN

@@ -11,7 +11,7 @@ path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers
 .codex/handoffs/documentation-cloud/verify-transfer.py,100644,blob,6973574370019db670af85a8457e44b91d103100,1389,23,A24,CODE,.codex/handoffs/documentation-cloud,A24-P003,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 .codex/handoffs/documentation-cloud/worktree-files.json,100644,blob,5fb614e568bc42c84ae2b08d95804e486e3baec0,3041,86,A24,CONFIG,.codex/handoffs/documentation-cloud,A24-P003,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 .codex/handoffs/documentation-cloud/worktree.patch.gz,100644,blob,05451bc431d7cc1efaf230fa091d9dd17c0b8d11,117542,,A24,ARCHIVE,.codex/handoffs/documentation-cloud,A24-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-.dockerignore,100644,blob,581a1a65fc317b5950c3063cf3bc5fbbee3a69fc,2743,111,A01,CONFIG,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+.dockerignore,100644,blob,581a1a65fc317b5950c3063cf3bc5fbbee3a69fc,2743,111,A01,CONFIG,(Root),A01-P001,CLASSIFIED,REVIEWED,Buildkontext für Docker/BuildKit,"Ausschluss ab Z3, Freigaben Z5–72 und 100ff, späte Filter",phase2/A01-P001.md Q019
 .github/action-pins.json,100644,blob,258d90547b89fe2b59f3920ac07672515fbe329c,17019,324,A21,CONFIG,.github,A21-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 .github/workflows/auto-promote-runtime.yaml,100644,blob,edf99087e4b9beb5d6a36f29567888b855fcc615,3769,79,A21,BUILD,.github/workflows,A21-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 .github/workflows/build-images.yaml,100644,blob,7475fa21a86b852dfdc1a8ee2ec15bf2248e412b,16566,385,A21,BUILD,.github/workflows,A21-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -30,10 +30,10 @@ path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers
 .github/workflows/role-images.yaml,100644,blob,9f316679e3e33df64beab3ba107213717000398a,3410,84,A21,BUILD,.github/workflows,A21-P003,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 .github/workflows/rollback-runtime.yaml,100644,blob,d1f1ca2c5c0f6d775625d6646b4fab8ea1fb4ad4,3368,64,A21,BUILD,.github/workflows,A21-P003,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 .github/workflows/update-checks.yaml,100644,blob,53b7c6ae9a96c29370b9ece2f629b914a20411c1,5849,98,A21,BUILD,.github/workflows,A21-P003,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-.gitignore,100644,blob,ae10f4b3d8e72bb13da30c679995791e2e48f56b,1032,55,A01,CONFIG,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+.gitignore,100644,blob,ae10f4b3d8e72bb13da30c679995791e2e48f56b,1032,55,A01,CONFIG,(Root),A01-P001,CLASSIFIED,REVIEWED,Git-Status und lokale Artefakte,"Git-Muster und Negationen 36–45,55",phase2/A01-P001.md
 CODE_OF_CONDUCT.md,100644,blob,beb83f10b5af346140a410c054defee9cf112b38,722,14,A23,DOC,(Root),A23-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 CONTRIBUTING.md,100644,blob,10e89d05dded4a9246e11d45ffa5a774a4eff296,1458,37,A23,DOC,(Root),A23-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-LICENSE,100644,blob,846d8bc709d3e5056764b79436b9598a1b9534e3,1063,21,A01,LICENSE,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+LICENSE,100644,blob,846d8bc709d3e5056764b79436b9598a1b9534e3,1063,21,A01,LICENSE,(Root),A01-P001,CLASSIFIED,REVIEWED,MIT-Hinweis für Weitergabe,"Copyright 2026 Davide, Beibehaltung 10–12",phase2/A01-P001.md
 README.md,100644,blob,85a3a3a9bca191505ec10241afb99278d81db34d,5745,93,A23,DOC,(Root),A23-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 SECURITY.md,100644,blob,82c2ddb7cd0bab6fe6c81a74a51d88a8c5f74ba3,1034,14,A23,DOC,(Root),A23-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 charts/gitops/Chart.yaml,100644,blob,decc663b479e936e6ca3f6a1192d90917e4e652b,113,4,A20,CONFIG,charts/gitops,A20-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -845,7 +845,7 @@ gitops/production/overlays/prism-agent-ax41.yaml,100644,blob,c179f8631cfc818962b
 gitops/production/overlays/prism-ax41.yaml,100644,blob,18e5a0d0c3e702016d5858fe32520ab80c3d2313,804,27,A20,CONFIG,gitops/production/overlays,A20-P032,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/production/prism-control-access/resources.yaml,100644,blob,13be3ef2de8b57d0c419b4ee576b6a1be6500808,669,22,A20,CONFIG,gitops/production/prism-control-access,A20-P033,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 gitops/production/selection.json,100644,blob,b7c8be77913b9a956cb59be4248d4313e311a966,59,3,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
-go.mod,100644,blob,f6b5e6001e691343ebb1ba36e0749ae42acbb81c,43,3,A01,BUILD,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+go.mod,100644,blob,f6b5e6001e691343ebb1ba36e0749ae42acbb81c,43,3,A01,BUILD,(Root),A01-P001,CLASSIFIED,REVIEWED,"Go-Modul des Controllers, docker/Dockerfile.namespace-controller 13","Go 1.22, keine require-Direktive",phase2/A01-P001.md
 my-values/buster-values.yaml,100644,blob,6c77844ae9212ee0c5aa2b741774fef128d01bb4,9146,281,A20,CONFIG,my-values,A20-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/infra/argocd-tailscale-ingress.yaml,100644,blob,edc0f0a6ddeb03ca3d9456c3f2f410911283d0be,253,15,A20,CONFIG,my-values/infra,A20-P035,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 my-values/infra/argocd-values.yaml,100644,blob,05098de4110abca2615fea5dab1688778abffece,727,23,A20,CONFIG,my-values/infra,A20-P035,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -910,7 +910,7 @@ ops/pod/test/readonly-diagnostics.test.mjs,100644,blob,8bc51cffea9828581d57d9c11
 ops/pod/test/supervisor_test.py,100644,blob,24adf0c2557192e5e496f32470f2d18b00dd6b28,3307,77,A18,TEST,ops/pod/test,A18-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 ops/pod/verify.py,100644,blob,b19aeb2f0fda04c6a6b8ce55e3309096ab90f995,1997,33,A18,CODE,ops/pod,A18-P008,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 package-lock.json,100644,blob,072e70fbf185e237c5280d78d91b8df372944e02,244199,6931,A01,LOCK,(Root),A01-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-package.json,100644,blob,f3b613605f0fdb27bb12b3c0a655596f6d77d4e2,37520,254,A01,BUILD,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+package.json,100644,blob,f3b613605f0fdb27bb12b3c0a655596f6d77d4e2,37520,254,A01,BUILD,(Root),A01-P001,CLASSIFIED,REVIEWED,"npm CLI, Workspaces, Rollenbuild und CI","18 Muster, 178 Skripte und Overrides, Lock separat",phase2/A01-P001.md Q018
 packaging/runtime/external-capabilities.json,100644,blob,f03d5ad0d75f715a12e111ad2cdb6b455b1b7314,496,19,A19,CONFIG,packaging/runtime,A19-P033,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 packaging/runtime/package-ownership.json,100644,blob,e241547f750e88ac2936a98f28666402005fe6b9,5605,81,A19,CONFIG,packaging/runtime,A19-P033,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 packaging/runtime/roles/buster.json,100644,blob,394ffa490550febd0dd6845929e6754b69833fac,1678,61,A19,CONFIG,packaging/runtime/roles,A19-P034,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -1334,7 +1334,7 @@ releases/values/nova.yaml,100644,blob,c99265ec4a4fb0c437e3a459c372a19b6de2bd37,1
 releases/values/ops.yaml,100644,blob,188785ffd9855d94f5da1d3340c0f04f8298c028,350,3,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 releases/values/prism-agent.yaml,100644,blob,35c516b2e3388fba5953dc5a964e3d4af3670f17,4790,159,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
 releases/values/prism.yaml,100644,blob,4132b7babb290af712c92bf44f5c511fd13f6479,2018,80,A21,GENERATED,releases/values,A21-P005,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,phase2/delta.md STALE
-renovate.json,100644,blob,e30172a089ef433c346cd30d5083e6e2ff419ba6,24436,821,A01,CONFIG,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+renovate.json,100644,blob,e30172a089ef433c346cd30d5083e6e2ff419ba6,24436,821,A01,CONFIG,(Root),A01-P001,CLASSIFIED,REVIEWED,"Renovate-Auswahl, update-checks.yaml 76","Manager und Paketregeln, versions.json, refresh-versions.mjs",phase2/A01-P001.md
 scripts/README-retained-configuration-language.md,100644,blob,e1b24fc12e254ba48f0a1c108a7c4ddcfcef18cf,4075,69,A21,DOC,scripts/README,A21-P107,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/activate-native-worker-ax41.sh,100644,blob,099ef4bf5dcbee2d310ebd501a5b854fee4df5bb,6676,102,A18,CODE,scripts/activate,A18-P013,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/align-spire-webhook-order.py,100644,blob,fb80f02e630f3b0f2e3383458084a4b918dc7f7f,2020,48,A21,CODE,scripts/align,A21-P107,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
@@ -3893,5 +3893,5 @@ tools/ops-mcp/test/review.test.mjs,100644,blob,931e863638507f9302e1ab5973b9d03c3
 tools/ops-mcp/test/secret-bridge.test.mjs,100644,blob,deb378a950984a036f901501729a99e3ceb76d18,947,15,A18,TEST,tools/ops-mcp/test,A18-P020,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tools/ops-mcp/test/tls-client.test.mjs,100644,blob,5c04c97f1726e18026d09cce225d43f310de88c3,9727,140,A18,TEST,tools/ops-mcp/test,A18-P020,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 tools/ops-mcp/test/tls-reload.test.mjs,100644,blob,3985bba6d3e94ce0c9f9ca219ab0cc2295e948d1,2168,35,A18,TEST,tools/ops-mcp/test,A18-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-tsconfig.base.json,100644,blob,b8659b5d162ecfd9e7f1594320eee6b7d9d6e9a6,425,19,A01,CONFIG,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-versions.json,100644,blob,d1be76d8aebe197a9b92f92c61aff373f3b7ffbf,36744,1337,A01,CONFIG,(Root),A01-P001,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+tsconfig.base.json,100644,blob,b8659b5d162ecfd9e7f1594320eee6b7d9d6e9a6,425,19,A01,CONFIG,(Root),A01-P001,CLASSIFIED,REVIEWED,TypeScript-Grundlage u.a. skills/worker/core/tsconfig.json,"NodeNext, strikte Prüfung, Node-Typen und noEmit",phase2/A01-P001.md
+versions.json,100644,blob,d1be76d8aebe197a9b92f92c61aff373f3b7ffbf,36744,1337,A01,CONFIG,(Root),A01-P001,CLASSIFIED,REVIEWED,Versionsautorität für scripts/versions.mjs und Paketgeneratoren,"Image-Pins, Overrides, Charts, Tool-Locks und npm-Feldpfade",phase2/A01-P001.md

@@ -1,5 +1,5 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-A01-P001,A01,(Root),8,2621,104006,STANDARD,1,OPEN,P0,K01-K12,,
+A01-P001,A01,(Root),8,2621,104006,STANDARD,1,REVIEWED,P0,K01-K12,phase2/A01-P001.md,A01-P002
 A01-P002,A01,Artefakte · (Root),1,6931,244199,ARTIFACT,1,OPEN,P0,K01-K12,,
 A02-P001,A02,scripts,1,66,2657,STANDARD,1,OPEN,A01,K01-K12,,
 A02-P002,A02,scripts/lib,12,2088,164984,STANDARD,1,OPEN,A01,K01-K12,,
