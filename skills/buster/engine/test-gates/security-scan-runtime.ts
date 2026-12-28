@@ -22,6 +22,15 @@ export interface SecurityScanCapabilityInvokerOptions {
 const DIGEST = /^sha256:[a-f0-9]{64}$/u;
 const IMAGE = /^([A-Za-z0-9.-]+(?::[0-9]{1,5})?\/[a-z0-9]+(?:[._/-][a-z0-9]+)*)@(sha256:[a-f0-9]{64})$/u;
 
+// REGISTRY-TLS-001: remove this anonymous lab exception after the AX41 TLS rollout.
+export function imageTransportArgs(image: string, httpRegistry: string | undefined, hasRegistryAccess: boolean): string[] {
+  if (!httpRegistry || image.split('/')[0] !== httpRegistry) return [];
+  if (httpRegistry === 'registry-local.kubeclaw.svc.cluster.local:5001' && !hasRegistryAccess && IMAGE.test(image)) {
+    return ['--insecure'];
+  }
+  throw new Error('SECURITY_SCAN_HTTP_LAB_UNSUPPORTED: configure an authenticated HTTPS registry');
+}
+
 function object(value: unknown, label: string): JsonObject {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error(`SECURITY_SCAN_REQUEST_INVALID:${label}`);
   return value as JsonObject;
@@ -199,9 +208,8 @@ export class SecurityScanCapabilityInvoker implements TestProviderCapabilityInvo
         || !this.#registryPrefixes.some((prefix) => parsed[1] === prefix || parsed[1]!.startsWith(`${prefix}/`))) {
         throw new Error('SECURITY_SCAN_IMAGE_DENIED');
       }
-      if(image.split('/')[0]===this.#unsupportedHttpRegistry)throw new Error('SECURITY_SCAN_HTTP_LAB_UNSUPPORTED: pinned scanner transport cannot be restricted to plaintext without relaxing TLS verification; configure an authenticated HTTPS registry');
       target = image;
-      args = ['image', '--image-src', 'remote', '--scanners', 'vuln', '--format', 'json', '--quiet', '--skip-db-update', '--skip-java-db-update', '--offline-scan',
+      args = ['image', '--image-src', 'remote', ...imageTransportArgs(image, this.#unsupportedHttpRegistry, Boolean(this.#registryAccess)), '--scanners', 'vuln', '--format', 'json', '--quiet', '--skip-db-update', '--skip-java-db-update', '--offline-scan',
         '--skip-version-check', '--disable-telemetry', '--timeout', `${Math.ceil(timeoutMs / 1000)}s`, image];
     } else if (operation === 'kubernetes-policy') {
       target = contained(this.#root, payload.manifestPath, 'manifestPath');
