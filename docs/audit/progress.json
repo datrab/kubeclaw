@@ -17,13 +17,13 @@
   "packages": 737,
   "blocks": 1065,
   "phase0": "COMPLETE",
-  "phase1": "IN_PROGRESS",
+  "phase1": "COMPLETE",
   "phase2": "OPEN",
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Vollständige unabhängige Wiederholungsprüfung",
-  "last_completed": "Endprüfung · Reparaturledger, Replay und Fundstellen korrigiert",
+  "next_step": "Phase 2 nach Freigabe. Main erneut gegen C abgleichen, anschliessend A01-P001 gemäss HANDOVER.md und CHECKLIST.md prüfen.",
+  "last_completed": "Phase 1 · Unabhängige Endprüfung nach Korrekturen abgeschlossen",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -62,7 +62,18 @@
   "phase7": "NOT_AUTHORISED",
   "architecture_commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
   "architecture_tree": "dc6953c84cd0df831d926edef593f40978405d4b",
-  "phase1_review": "AWAITING_INDEPENDENT_REVIEW",
+  "phase1_review": {
+    "date": "2026-12-28",
+    "audit_commit": "4abef3385a9e29f54b390f41ef82feb1510d00a3",
+    "scope": "Unabhängige Endprüfung und Wiederholungsprüfung der Anforderungen 1–9 einschliesslich 1.1–1.10, Diagramme, Quellen, Zuständigkeiten, Verträge, Engineering-Grundsätze, Register und Übergabe.",
+    "evidence": [
+      "A und B über Git-Bäume abgeglichen. Hauptbranch bei C bestätigt. Änderungsbelege, Nachtrag und Inventarüberlagerung für 3887 Pfade und 738 Pakete geprüft.",
+      "68 Registrierungen aus 48 Manifesten, 297 Renderings in 99 Bundles in B mit 206 verschiedenen Blobs und 39 Vorgangsverweise abgeglichen. Q001–Q017 auf Nachvollziehbarkeit und Status geprüft.",
+      "Korrekturen an wirksamen Promptquellen, Gateway, Diagnoserolle, Providerkatalog, Fixture-Ersetzung, Reparaturbudget, Invalidierung, Replay, Q014 und Quellen gegen Code und Renderings nachgeprüft."
+    ],
+    "limits": "Architekturabnahme. Keine vollständigen Datei- oder Paketreviews, keine Live-E2E- oder Restore-Abnahme. Die offenen Nachweise verbleiben in den Folgephasen.",
+    "result": "Phase 1 vollständig, keine Beanstandungen."
+  },
   "drift_commit": "9ea8f9aeeac4d3cbcb771241807f98845f69ff22",
   "drift_tree": "d813301d067227ba053a1a7cf00c4c7de1e0d8c9",
   "finding_records": 17,
