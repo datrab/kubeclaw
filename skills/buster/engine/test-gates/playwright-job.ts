@@ -21,7 +21,7 @@ export function jobNamespace(inputs: readonly ResolvedInputV1[], origin: string)
       new URL(origin).hostname === e.name + '.' + ns + '.svc.cluster.local') ? [ns] : [];
   });
   if (fixtures.length !== 1) throw new Error('BROWSER_PLAYWRIGHT_JOB_FIXTURE_INVALID');
-  return fixtures[0];
+  return fixtures[0]!;
 }
 
 export function suiteJob(image: string, ns: string, name: string, memory: number, timeout: number) {
@@ -67,7 +67,7 @@ async function kube(ns: string, args: string[], signal: AbortSignal, input?: Asy
   child.stderr.resume();
   const done = new Promise<void>((resolve,reject)=>{
     child.once('error',reject);
-    child.once('close',code=>code===0 ? resolve() : reject(new Error('BROWSER_PLAYWRIGHT_JOB_'+args[0].toUpperCase()+'_FAILED')));
+    child.once('close',code=>code===0 ? resolve() : reject(new Error('BROWSER_PLAYWRIGHT_JOB_'+args[0]!.toUpperCase()+'_FAILED')));
     child.stdout.on('data',(b:Buffer)=>{
       if ((length+=b.length)>limit) { child.kill(); reject(new Error('BROWSER_PLAYWRIGHT_JOB_OUTPUT_LIMIT')); }
       else chunks.push(b);

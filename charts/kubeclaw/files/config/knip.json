@@ -125,7 +125,8 @@
       "entry": [
         "src/index.ts",
         "test-gates/provider-child.mjs",
-        "test-gates/report-adapter-child.mjs"
+        "test-gates/report-adapter-child.mjs",
+        "test-gates/playwright-job-worker.ts"
       ],
       "project": [
         "**/*.{ts,mjs}"
