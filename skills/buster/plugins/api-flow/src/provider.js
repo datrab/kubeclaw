@@ -43,7 +43,7 @@ function endpoint(invocation, config) {
   if (!selected?.url) throw new Error('API_FLOW_ENDPOINT_NOT_FOUND'); return String(selected.url);
 }
 function readFlow(invocation, context, config) {
-  const workspace = fs.realpathSync(context.workspaceRoot); const repository = path.resolve(workspace, invocation.workspace.repository);
+  const workspace = path.resolve(context.workspaceRoot); const repository = path.resolve(workspace, invocation.workspace.repository);
   if (!repository.startsWith(`${workspace}${path.sep}`)) throw new Error('API_FLOW_WORKSPACE_INVALID');
   const bytes = fs.readFileSync(inside(fs.realpathSync(repository), config.flowFile, 'API_FLOW_FILE_DENIED'));
   if (bytes.byteLength > 1_048_576) throw new Error('API_FLOW_FILE_TOO_LARGE');

@@ -80,7 +80,7 @@ function id(value) { return crypto.createHash('sha256').update(value).digest('he
 function severity(gap) { return gap >= 30 ? 'critical' : gap >= 15 ? 'high' : gap >= 5 ? 'medium' : 'low'; }
 
 export function provider() { return { async execute(invocation, context) {
-  const config = object(invocation.configuration.values, 'LIGHTHOUSE_CONFIG_INVALID'); const workspace = fs.realpathSync(context.workspaceRoot);
+  const config = object(invocation.configuration.values, 'LIGHTHOUSE_CONFIG_INVALID'); const workspace = path.resolve(context.workspaceRoot);
   const repository = fs.realpathSync(path.resolve(workspace, invocation.workspace.repository));
   if (!repository.startsWith(`${workspace}${path.sep}`)) throw new Error('LIGHTHOUSE_WORKSPACE_INVALID');
   const target = endpoint(invocation, config); const resolved = settings(repository, config);

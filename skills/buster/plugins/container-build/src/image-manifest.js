@@ -28,7 +28,7 @@ export function manifestProvider() {
           || input.schemaId !== 'kubeclaw.container-image@1' || image?.schemaVersion !== 'container-image.v1'
           || typeof image.reference !== 'string' || typeof image.digest !== 'string'
           || imagePattern.exec(image.reference)?.[1] !== image.digest) throw new Error('IMAGE_MANIFEST_BUILD_INVALID');
-      const root = fs.realpathSync(context.workspaceRoot);
+      const root = path.resolve(context.workspaceRoot);
       const repository = directory(root, invocation.workspace.repository);
       const evidence = directory(root, invocation.workspace.evidence);
       const source = path.join(repository, manifest);
