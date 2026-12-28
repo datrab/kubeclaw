@@ -909,7 +909,7 @@ ops/pod/test/provision.test.mjs,100644,blob,c0ce29fb41d8d1956a5b1ac36902c92be8ce
 ops/pod/test/readonly-diagnostics.test.mjs,100644,blob,8bc51cffea9828581d57d9c112363b9f59ea5ef0,4193,57,A18,TEST,ops/pod/test,A18-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 ops/pod/test/supervisor_test.py,100644,blob,24adf0c2557192e5e496f32470f2d18b00dd6b28,3307,77,A18,TEST,ops/pod/test,A18-P012,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 ops/pod/verify.py,100644,blob,b19aeb2f0fda04c6a6b8ce55e3309096ab90f995,1997,33,A18,CODE,ops/pod,A18-P008,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-package-lock.json,100644,blob,072e70fbf185e237c5280d78d91b8df372944e02,244199,6931,A01,LOCK,(Root),A01-P002,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+package-lock.json,100644,blob,072e70fbf185e237c5280d78d91b8df372944e02,244199,6931,A01,LOCK,(Root),A01-P002,CLASSIFIED,REVIEWED,"npm erzeugt, CI und Buster installieren Rollenabhängigkeiten","Root und 65 Workspace-Manifeste, npm Registry, plattformspezifische optionale Pakete",phase2/A01-P002.md
 package.json,100644,blob,f3b613605f0fdb27bb12b3c0a655596f6d77d4e2,37520,254,A01,BUILD,(Root),A01-P001,CLASSIFIED,REVIEWED,"npm CLI, Workspaces, Rollenbuild und CI","18 Muster, 178 Skripte und Overrides, Lock separat",phase2/A01-P001.md Q018
 packaging/runtime/external-capabilities.json,100644,blob,f03d5ad0d75f715a12e111ad2cdb6b455b1b7314,496,19,A19,CONFIG,packaging/runtime,A19-P033,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 packaging/runtime/package-ownership.json,100644,blob,e241547f750e88ac2936a98f28666402005fe6b9,5605,81,A19,CONFIG,packaging/runtime,A19-P033,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
