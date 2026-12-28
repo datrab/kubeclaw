@@ -199,6 +199,15 @@ test('production harness validates native module gates and rejects counter-based
     const httpGraph = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/pipeline.json'), 'utf8'));
     const config = JSON.parse(fs.readFileSync(path.join(swarm, 'v2-runtime/platform.json'), 'utf8'));
     const targets = config.adapters['kubeclaw.runtime-dispatch:openclaw'].targets;
+    const workspaceRoot = config.adapters['kubeclaw.git-workspace:git'].workspaceRoot;
+    assert.equal(workspaceRoot, path.join(swarm, 'v2-runtime/forge-worktrees'));
+    for (const id of ['01-nginx', '02-nginx', '03-nginx', '04-nginx']) {
+      const target = targets['forge.' + id];
+      assert.equal(target.workspaceRoot, workspaceRoot);
+      assert.equal(target.cwd, repo);
+      assert.equal(target.repositoryRoot, repo);
+      assert.equal(target.resultPathPrefix, '.swarm/runtime-results');
+    }
     const remoteIds = Object.keys(targets).filter(id => id.startsWith('buster.'));
     assert.equal(remoteIds.length, 5);
     for (const id of remoteIds) {
