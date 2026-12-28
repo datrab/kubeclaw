@@ -142,7 +142,7 @@ const workspaces = {
     project: ['**/*.{ts,mjs}'],
   },
   'skills/buster/engine': {
-    entry: ['src/index.ts', 'test-gates/provider-child.mjs', 'test-gates/report-adapter-child.mjs'],
+    entry: ['src/index.ts', 'test-gates/provider-child.mjs', 'test-gates/report-adapter-child.mjs', 'test-gates/playwright-job-worker.ts'],
     project: ['**/*.{ts,mjs}'],
   },
   'skills/common/plugin-runtime/sdk': {

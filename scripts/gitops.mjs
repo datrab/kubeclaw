@@ -22,7 +22,7 @@ function inspectCommittedGroup(repository, directory, revision, group, receipt) 
   if (gitOpsDigest(bytes) !== group.manifestDigest) throw new Error('GITOPS_MANIFEST_DIGEST_MISMATCH');
   validateRenderedRelease(bytes, bytes, receipt, group.role === 'prism');
   const documents = yaml.loadAll(bytes).filter(Boolean);
-  const inspection = inspectGitOpsResources(documents, group.namespace);
+  const inspection = inspectGitOpsResources(documents, group.namespace, group.role);
   for (const field of ['resources', 'images', 'requiredSecrets']) {
     if (JSON.stringify(inspection[field]) !== JSON.stringify(group[field])) throw new Error(`GITOPS_BUNDLE_INVENTORY_MISMATCH:${field}`);
   }

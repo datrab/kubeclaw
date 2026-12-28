@@ -204,7 +204,10 @@ export function loadProductionBusterRemotePlanRuntime(
   if (allowedCapabilities.has('browser.playwright') && !browserPlaywrightSource) throw new Error('BUSTER_BROWSER_PLAYWRIGHT_CONFIG_REQUIRED');
   const browserPlaywrightCgroup = typeof browserPlaywrightSource?.cgroupRoot === 'string'
     && browserPlaywrightSource.cgroupRoot.length > 0 ? browserPlaywrightSource.cgroupRoot : undefined;
-  if (browserPlaywrightSource && !browserPlaywrightCgroup) throw new Error('BUSTER_BROWSER_PLAYWRIGHT_CGROUP_REQUIRED');
+  const jobImage = browserPlaywrightSource?.jobImage;
+  if (jobImage !== undefined && (typeof jobImage !== 'string' || !/^[a-z0-9./:_-]+@sha256:[0-9a-f]{64}$/u.test(jobImage) ||
+    !kubernetesFixtureSource || browserPlaywrightCgroup)) throw new Error('BUSTER_PLAYWRIGHT_JOB_CONFIG_INVALID');
+  if (browserPlaywrightSource && !jobImage && !browserPlaywrightCgroup) throw new Error('BUSTER_BROWSER_PLAYWRIGHT_CGROUP_REQUIRED');
   const securityScanSource = value.securityScan === undefined ? null : object(value.securityScan, 'securityScan');
   if (allowedCapabilities.has('security.scan') && !securityScanSource) throw new Error('BUSTER_SECURITY_SCAN_CONFIG_REQUIRED');
   const kubernetesRuntimeSecuritySource = value.kubernetesRuntimeSecurity === undefined
@@ -381,7 +384,9 @@ export function loadProductionBusterRemotePlanRuntime(
       maximumMemoryBytes: integer(browserPlaywrightSource.maximumMemoryBytes, 'browserPlaywright.maximumMemoryBytes'),
       maximumCpuMillis: integer(browserPlaywrightSource.maximumCpuMillis, 'browserPlaywright.maximumCpuMillis'),
       terminationGraceMs: integer(browserPlaywrightSource.terminationGraceMs, 'browserPlaywright.terminationGraceMs'),
-      cgroupRoot: path.resolve(directory, browserPlaywrightCgroup!),
+      ...(typeof jobImage === 'string'
+        ? { job: { image: jobImage, controllerNamespace: String(kubernetesFixtureSource!.controllerNamespace) } }
+        : { cgroupRoot: path.resolve(directory, browserPlaywrightCgroup!) }),
       runAsUid: integer(browserPlaywrightSource.runAsUid, 'browserPlaywright.runAsUid'),
       runAsGid: integer(browserPlaywrightSource.runAsGid, 'browserPlaywright.runAsGid'),
     } } : {}),

@@ -31,6 +31,12 @@ rules:
   - apiGroups: [""]
     resources: ["pods", "pods/log", "services", "endpoints", "configmaps", "persistentvolumeclaims", "serviceaccounts"]
     verbs: ["create", "get", "list", "watch", "delete", "patch", "update"]
+  {{- if .Values.busterPlaywrightJob }}
+  # One stdin stream per Playwright Job, only via the disposable lease RoleBinding.
+  - apiGroups: [""]
+    resources: ["pods/attach"]
+    verbs: ["create", "get"]
+  {{- end }}
   # A deployer can already project any Secret into a Pod it creates. Direct
   # read access avoids that indirect path for copied, lease-scoped credentials.
   - apiGroups: [""]

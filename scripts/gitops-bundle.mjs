@@ -10,7 +10,7 @@ import { prepareAdoptionShape } from './gitops-adoption-shape.mjs';
 export const gitOpsDigest = bytes => createHash('sha256').update(bytes).digest('hex');
 export const gitOpsName = value => typeof value === 'string' && /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/u.test(value);
 const resourceName = value => typeof value === 'string' && value.length <= 253 && value.split('.').every(gitOpsName);
-export const gitOpsClusterKinds = new Set(['ClusterRole', 'ClusterRoleBinding', 'CustomResourceDefinition', 'ValidatingAdmissionPolicy', 'ValidatingAdmissionPolicyBinding']);
+export const gitOpsClusterKinds = new Set(['ClusterRole', 'ClusterRoleBinding', 'CustomResourceDefinition', 'ValidatingAdmissionPolicy', 'ValidatingAdmissionPolicyBinding', 'ProxyGroup']);
 const namespaced = new Set(['ConfigMap', 'CronJob', 'Deployment', 'Ingress', 'Job', 'NetworkPolicy', 'PersistentVolumeClaim',
   'PodDisruptionBudget', 'Role', 'RoleBinding', 'Service', 'ServiceAccount', 'StatefulSet', 'CiliumNetworkPolicy']);
 
@@ -48,7 +48,7 @@ function inspectPodReferences(value, secret, images) {
   for (const volume of value.volumes ?? []) inspectVolumeSecrets(volume, secret);
 }
 
-export function inspectGitOpsResources(documents, namespace) {
+export function inspectGitOpsResources(documents, namespace, role) {
   const resources = [], secrets = new Map(), images = new Set();
   const secret = (name, key) => {
     if (!resourceName(name) || (key !== undefined && (typeof key !== 'string' || !/^[A-Za-z0-9._-]+$/u.test(key)))) throw new Error('GITOPS_SECRET_REFERENCE_INVALID');
@@ -62,6 +62,11 @@ export function inspectGitOpsResources(documents, namespace) {
   };
   for (const document of documents) {
     const scope = resourceScope(document, namespace);
+    if (document.kind === 'ProxyGroup' && (role !== 'buster' || document.apiVersion !== 'tailscale.com/v1alpha1'
+        || document.metadata.name !== 'buster-preview' || document.spec?.type !== 'egress' || document.spec.replicas !== 2
+        || Object.keys(document.spec).some(key => !['type', 'replicas'].includes(key)))) {
+      throw new Error('GITOPS_PREVIEW_PROXY_GROUP_DENIED');
+    }
     if (scope) document.metadata.namespace = scope;
     resources.push({ apiVersion: document.apiVersion, kind: document.kind, namespace: scope, name: document.metadata.name });
     visit(document);
@@ -80,7 +85,7 @@ function renderGroup(root, relative, role, namespace, prismNamespace, environmen
     cwd: root, env: { ...environment, NAMESPACE: namespace, PRISM_NAMESPACE: prismNamespace },
     encoding: 'utf8', maxBuffer: 32 * 1024 * 1024, timeout: 120000, stdio: ['ignore', 'pipe', 'pipe'],
   });
-  const documents = prepareAdoptionShape(yaml.loadAll(rendered).filter(Boolean)), inspected = inspectGitOpsResources(documents, destination);
+  const documents = prepareAdoptionShape(yaml.loadAll(rendered).filter(Boolean)), inspected = inspectGitOpsResources(documents, destination, role);
   for (const document of documents) document.metadata.labels = { ...document.metadata.labels, 'kubeclaw.dev/gitops-owner': name };
   const manifest = documents.map(document => yaml.dump(document, { noRefs: true, lineWidth: 120 })).join('---\n');
   return { manifest, group: { role, name, namespace: destination, helmReleases, path: `${relative}/${role}`,

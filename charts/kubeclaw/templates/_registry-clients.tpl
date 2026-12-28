@@ -52,6 +52,12 @@
   {{- if or (hasPrefix "KUBECLAW_REGISTRY_" $entry.name) (has $entry.name (list "KUBECLAW_LOCAL_REGISTRY" "CONTAINER_BUILD_REGISTRY_REFERENCE" "CONTAINER_BUILD_REGISTRY_BASE_URL" "NODE_EXTRA_CA_CERTS")) -}}{{- fail (printf "%s duplicates the shared registry contract; remove it from sidecar env" $entry.name) -}}{{- end -}}
 {{- end -}}
 {{- if $registry.caFile -}}{{- $env = append $env (dict "name" "NODE_EXTRA_CA_CERTS" "value" $registry.caFile) -}}{{- end -}}
+{{- if $root.Values.busterPlaywrightJob -}}
+{{- if not (and $root.Values.busterNamespaceBroker.enabled (regexMatch "^.+@sha256:[0-9a-f]{64}$" $container.image)) -}}
+{{- fail "Playwright Jobs require the namespace broker and an immutable Buster image" -}}
+{{- end -}}
+{{- $env = append $env (dict "name" "BUSTER_PLAYWRIGHT_JOB_IMAGE" "value" $container.image) -}}
+{{- end -}}
 {{- if $root.Values.busterPreviewEgress.enabled -}}
 {{- $env = append $env (dict "name" "BUSTER_PREVIEW_GROUP" "value" $root.Values.busterPreviewEgress.group) -}}
 {{- end -}}

@@ -10,7 +10,7 @@ import { parseAllDocuments } from 'yaml';
 const root = fileURLToPath(new URL('../../../', import.meta.url));
 const sync = path.join(root, 'charts/kubeclaw/files/sync-ops-mcp-config.mjs');
 const render = (role, enabled) => parseAllDocuments(execFileSync('helm', ['template', `agent-${role}`, path.join(root, 'charts/kubeclaw'),
-  '-f', path.join(root, `my-values/${role}-values.yaml`),
+  '-f', path.join(root, role === 'buster' ? 'releases/values/buster.yaml' : `my-values/${role}-values.yaml`),
   ...(role === 'buster' ? ['-f', path.join(root, 'gitops/production/overlays/buster-ax41.yaml')] : []),
   '--set', `opsMcp.enabled=${enabled}`], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 })).map(x => x.toJSON()).filter(Boolean);
 

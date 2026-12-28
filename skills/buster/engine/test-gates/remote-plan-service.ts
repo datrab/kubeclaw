@@ -586,7 +586,7 @@ export class BusterRemotePlanService {
     const dependency = initialized ? await this.#buildkitReadiness?.check() : undefined;
     const currentInitialized = this.bootstrapReady();
     const ready = currentInitialized && dependency?.ok !== false;
-    const browser = this.#options.allowedCapabilities.has('browser.playwright')
+    const browser = !this.#options.browserPlaywright?.job && this.#options.allowedCapabilities.has('browser.playwright')
       ? browserCgroupDiagnostic(this.#options.browserPlaywright?.cgroupRoot) : undefined;
     return { schemaVersion: 'buster-plan-readiness.v1', ready,
       ...(browser ? { diagnostics: { browserCgroup: browser } } : {}),
