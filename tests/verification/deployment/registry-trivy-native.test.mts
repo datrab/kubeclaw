@@ -6,7 +6,19 @@ import path from 'node:path';
 import https from 'node:https';
 import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
-import {SecurityScanCapabilityInvoker} from '../../../skills/buster/engine/test-gates/security-scan-runtime.ts';
+import {SecurityScanCapabilityInvoker, imageTransportArgs} from '../../../skills/buster/engine/test-gates/security-scan-runtime.ts';
+
+test('only the anonymous AX41 lab image scan may relax transport for a pinned digest', () => {
+ const host = 'registry-local.kubeclaw.svc.cluster.local:5001';
+ const image = host + '/kubeclaw/pipeline/demo@sha256:' + 'a'.repeat(64);
+ assert.deepEqual(imageTransportArgs(image, host, false), ['--insecure']);
+ assert.deepEqual(imageTransportArgs(image, undefined, true), []);
+ assert.deepEqual(imageTransportArgs('example.org/repo:latest', host, false), []);
+ assert.throws(() => imageTransportArgs(image, host, true), /SECURITY_SCAN_HTTP_LAB_UNSUPPORTED/u);
+ assert.throws(() => imageTransportArgs(host + '/demo:latest', host, false), /SECURITY_SCAN_HTTP_LAB_UNSUPPORTED/u);
+ const other = host.replace(':5001', ':5002');
+ assert.throws(() => imageTransportArgs(image.replace(host, other), other, false), /SECURITY_SCAN_HTTP_LAB_UNSUPPORTED/u);
+});
 
 const digest=(value:Buffer)=>'sha256:'+createHash('sha256').update(value).digest('hex');
 test('original scanner and pinned native Trivy pull an authenticated TLS OCI image with scoped Docker credentials',async()=>{

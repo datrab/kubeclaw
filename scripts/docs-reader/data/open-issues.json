@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "source_baseline": "ad67f9bb5c75cfa8cc1b926668aec1dd0168452c",
   "purpose": "Single machine-readable authority for currently incomplete technical work. The status generator creates the reader-facing page from this file.",
   "scope": {
     "original_total": 154,
     "original_locally_verified": 141,
     "original_incomplete": 13,
-    "additional_open": 25,
+    "additional_open": 26,
     "additional_integration_locally_verified": 5,
-    "total_open": 38,
+    "total_open": 39,
     "counting_policy": "Original IDs are unchanged. GitHub #7 and later source follow-ups are separate. Pending live acceptance does not reopen a locally closed finding.",
     "additional_followups_locally_verified": 1
   },
@@ -2315,6 +2315,44 @@
       ],
       "evidence": {
         "assessment": "Planning decision dated 2026-12-27. Existing preparation does not establish rollout or live acceptance."
+      }
+    },
+    {
+      "id": "REGISTRY-TLS-001",
+      "origin": "delivery-planning",
+      "title": "Restore mandatory HTTPS for AX41 Trivy image scans",
+      "severity": "high",
+      "status": "open",
+      "components": [
+        "Buster",
+        "registry-local",
+        "k3s"
+      ],
+      "problem": "AX41 uses anonymous HTTP. The temporary exception permits Trivy --insecure for this internal registry.",
+      "impact": "Transport and server identity are unverified for this invocation, including redirects.",
+      "current_state": "Run ops-test-http-261228-17 blocked before the image scan. The exception retains digest matching and the vulnerability gate.",
+      "remaining_work": [
+        "Provision authenticated TLS and trusted registry access for BuildKit, Buster, Trivy and k3s. Verify node pulls.",
+        "Remove the AX41 exception and --insecure. Reactivate SECURITY_SCAN_HTTP_LAB_UNSUPPORTED for all HTTP registries, including registry-local. Update tests and registry documentation."
+      ],
+      "reproduction": [
+        "Select the AX41 HTTP lab endpoint and request a scan of a digest-pinned test image."
+      ],
+      "acceptance_criteria": [
+        "The former AX41 HTTP endpoint is rejected before Trivy starts. Invalid certificates and unauthorized pulls fail.",
+        "An authenticated HTTPS scan passes without --insecure and the test pod pulls the scanned digest."
+      ],
+      "live_validation": "Attach the negative checks and a complete test namespace E2E with a verified live app.",
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "skills/buster/engine/test-gates/security-scan-runtime.ts",
+          "url": "https://github.com/datrab/kubeclaw/blob/e43e1e874995f414832508b774c53354fef6a059/skills/buster/engine/test-gates/security-scan-runtime.ts",
+          "scope": "Original unconditional HTTP rejection."
+        }
+      ],
+      "evidence": {
+        "assessment": "Operator authorized the temporary internal exception on 2026-12-28. TLS restoration remains open."
       }
     }
   ]

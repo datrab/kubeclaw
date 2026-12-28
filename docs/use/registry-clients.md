@@ -45,8 +45,8 @@ interface; credentials are not written into runtime JSON or BuildKit TOML.
 
 The native Trivy image scanner receives a temporary, mode-0600 Docker credential
 file scoped to the exact configured registry host and removes it after the scan.
-The scanner receives the same private CA through its `--cacert` option; it never
-uses global username/password variables or disables HTTPS verification. Existing
+The scanner receives the same private CA through its `--cacert` option; authenticated scans never
+use global username/password variables or disable HTTPS verification. Existing
 database freshness checks and disabled database updates remain in force.
 
 An anonymous HTTP registry is available only by explicitly selecting
@@ -57,11 +57,13 @@ service, with no server TLS/auth. Deploy tooling applies it only when
 configure clients or expose a node endpoint. It does not remove an existing
 registry when false. The lab manifest is a template rendered with an explicit storage class and capacity
 (see the maintenance procedure below). It still supplies no server TLS/auth.
-No NodePort is introduced. Image security scans against this HTTP lab registry
-fail explicitly with `SECURITY_SCAN_HTTP_LAB_UNSUPPORTED`: the pinned scanner
-flag also relaxes TLS verification, so the client does not silently enable it.
-The full lab image pipeline is therefore unsupported; use authenticated HTTPS
-for the complete configured image path.
+No NodePort is introduced. HTTP image scans fail with `SECURITY_SCAN_HTTP_LAB_UNSUPPORTED`
+except for the temporary AX41 exception tracked by REGISTRY-TLS-001.
+Only anonymous, digest-pinned images in the allowed prefixes of
+`registry-local.kubeclaw.svc.cluster.local:5001` configured as HTTP receive
+Trivy's per-process `--insecure`. This permits plaintext and disables certificate
+verification for that invocation, including redirects. The image scan remains
+mandatory. Restore the HTTP rejection when authenticated TLS is operational.
 
 ## Docker Hub mirror
 
