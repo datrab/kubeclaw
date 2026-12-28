@@ -1,0 +1,11 @@
+revision,change,path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+B,M,tests/verification/e2e/real-run-workspace.mjs,100644,blob,b405b253976e177784ae93c9d020ee56ab233f7f,95106,1899,A22,TEST,tests/verification/e2e/real,A22-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md STALE
+B,M,tests/verification/e2e/real-run-workspace.test.mjs,100644,blob,e9b39a59b9cf00725eaf4a0d3b9c0e943eee86c9,71563,1385,A22,TEST,tests/verification/e2e/real,A22-P111,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md STALE
+C,M,gitops/production/apps/applications.yaml,100644,blob,377b4ca11c10a49938c0773fdae72992c4682922,7184,288,A20,CONFIG,gitops/production/apps,A20-P030,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md STALE
+C,M,gitops/production/selection.json,100644,blob,20247929a81caf96dbc5c22fd30913e1b175648b,59,3,A20,CONFIG,gitops/production,A20-P029,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md STALE
+C,A,releases/gitops/runtime-52343900962-4/bundle.receipt,100644,blob,1d97c2a43d69713d23ea68df6ea15963a3245619,26228,866,A21,GENERATED,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md BUNDLE
+C,A,releases/gitops/runtime-52343900962-4/buster/resources.yaml,100644,blob,615b5931c941e0e90837a5caa6d921835da83f71,272315,7518,A21,GENERATED,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md BUNDLE
+C,A,releases/gitops/runtime-52343900962-4/nova/resources.yaml,100644,blob,3650ef1f52f69439d10fa2edb12b160218f4004f,224375,6116,A21,GENERATED,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md BUNDLE
+C,A,releases/gitops/runtime-52343900962-4/prism/resources.yaml,100644,blob,85de4cff2d098f46a9321d1915e858ab196c6291,302816,8225,A21,GENERATED,releases/gitops/runtime-52343900962-4,A21-P121,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md BUNDLE
+C,M,releases/runtime-code.json,100644,blob,e48c87898473d8d2d4dd89b016391d9e807f234d,1314,33,A21,CONFIG,releases,A21-P007,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md STALE
+C,M,releases/values/nova.yaml,100644,blob,78e7b11afbbcce1701e81df798a1495434e07f78,10307,345,A21,GENERATED,releases/values,A21-P004,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,delta.md STALE

@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Gegenprüfung 1.9, dann 1.10",
-  "last_completed": "1.9 Dokumentation, Vorgänge und Migration · Entwurf",
+  "next_step": "1.10 Konsolidierung",
+  "last_completed": "1.9 Gegenprüfung und Register",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -44,7 +44,8 @@
     "phase1/7.md",
     "phase1/8.md",
     "phase1/commands.csv",
-    "phase1/9.md"
+    "phase1/9.md",
+    "phase1/inventory-delta.csv"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -58,5 +59,23 @@
   "phase7": "NOT_AUTHORISED",
   "architecture_commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
   "architecture_tree": "dc6953c84cd0df831d926edef593f40978405d4b",
-  "phase1_review": "PENDING"
+  "phase1_review": "PENDING",
+  "drift_commit": "9ea8f9aeeac4d3cbcb771241807f98845f69ff22",
+  "drift_tree": "d813301d067227ba053a1a7cf00c4c7de1e0d8c9",
+  "finding_records": 17,
+  "phase1_inventory": {
+    "base": "inventory.csv",
+    "overlay": "phase1/inventory-delta.csv",
+    "B": 3883,
+    "C": 3887,
+    "packages_C": 738,
+    "fully_reviewed": 0
+  },
+  "open_questions": [
+    "Reale Modellkontexte und Rechte",
+    "Q014 Laufgegenprobe",
+    "Recovery und Restore",
+    "Rollbackfenster und Verbraucher",
+    "39 definitive Vorgangsbewertungen"
+  ]
 }
