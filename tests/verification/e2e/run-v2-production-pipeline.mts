@@ -591,15 +591,21 @@ async function main(): Promise<void> {
       execution: { maxAttempts: 2, maxRemediationCycles: 0, timeoutMs: 60_000 },
     },
   ];
-  let previousModuleGate: string | undefined;
+  let previousModule: string | undefined;
   for (const moduleId of moduleIds) {
     const module = modules[moduleId]!;
     const dependencyTests = (module.depends_on as string[]).map((id) => `buster-${id}`);
     const workspacePath = path.join(workspaces, moduleId);
+    // Each Forge stage publishes to the same HEAD and consumes the preceding
+    // approved revision. Independent branches can overlap their Buster checks
+    // with the next implementation, but cannot publish from a stale parent.
+    if (previousModule && !dependencyTests.includes(`buster-${previousModule}`)) {
+      dependencyTests.push(`${parallel ? 'forge' : 'buster'}-${previousModule}`);
+    }
     stages.push({
       id: `forge-${moduleId}`,
       type: 'kubeclaw.agent.implementation',
-      dependsOn: [...new Set(['architecture-approval', ...dependencyTests, ...(previousModuleGate ? [previousModuleGate] : [])])],
+      dependsOn: [...new Set(['architecture-approval', ...dependencyTests])],
       config: { agent: `forge.${moduleId}`, agentRole: roles.forge },
       input: {
         runId,
@@ -632,7 +638,7 @@ async function main(): Promise<void> {
       },
       execution: { maxAttempts: 2, maxRemediationCycles: 1, timeoutMs: 1_800_000 },
     });
-    if (!parallel) previousModuleGate = `buster-${moduleId}`;
+    previousModule = moduleId;
   }
   const reviewInput = (id: string, statement: string) => {
     const content = expectedCoverageByStage.get('final-buster')!;

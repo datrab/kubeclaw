@@ -80,7 +80,9 @@ test('production harness validates native module gates and rejects counter-based
     const stage = (id: string) => diamond.stages.find((s: { id: string }) => s.id === id);
     assert.deepEqual(stage('forge-01-nginx').dependsOn, ['architecture-approval']);
     for (const id of ['02-nginx', '03-nginx']) {
-      assert.deepEqual(stage('forge-' + id).dependsOn, ['architecture-approval', 'buster-01-nginx']);
+      const dependencies = ['architecture-approval', 'buster-01-nginx'];
+      if (id === '03-nginx') dependencies.push('forge-02-nginx');
+      assert.deepEqual(stage('forge-' + id).dependsOn, dependencies);
       assert.deepEqual(stage('buster-' + id).dependsOn, ['forge-' + id]);
       assert.equal(stage('buster-' + id).input.providerPlan.sourceStageId, 'forge-' + id);
       assert.ok(stage('forge-04-nginx').dependsOn.includes('buster-' + id));
