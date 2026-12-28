@@ -1,0 +1,25 @@
+area,responsibility,files,text_lines,bytes,packages,blocks,scope,previous,status
+A01,"Repository, Build und Paketgrenzen",9,9552,348205,2,2,"Build-Einstiege, Workspace-Grenzen und deklarierte Abhängigkeiten abgleichen",P0,OPEN
+A02,Gemeinsame Hilfsfunktionen,48,10040,735605,7,7,"Doppelte Helfer, verborgene Seiteneffekte und externe Aufrufer klären",A01,OPEN
+A03,Verträge und Schemas,251,47238,1535953,28,28,"Schema, Version und Validierung bei Sender und Empfänger prüfen",A01,OPEN
+A04,"Plugin SDK, Registrierung und Adapter",124,13026,692324,28,28,"Registrierung, Autorität, Grenzen und Austauschbarkeit nachweisen",A02 A03,OPEN
+A05,Worker Core,41,3843,193510,7,7,"Job-Identität, Ausführung, Abbruch und Ressourcenbegrenzung prüfen",A03 A04,OPEN
+A06,Nova Core und Einstieg,7,264,10883,3,3,"Einstieg, Zuständigkeit, geladene Konfiguration und Lebenszyklus verfolgen",A03 A04 A05,OPEN
+A07,"Zustand, Journal und Recovery",50,3759,179553,6,6,"Crash, Wiederaufnahme, Konsistenz und doppelte Effekte prüfen",A06,OPEN
+A08,Scheduler und Ausführung,26,2270,161265,3,3,"Bereitschaft, Reihenfolge, Limits und konkurrierende Aktionen prüfen",A05 A07,OPEN
+A09,Projektplanung und Compiler,117,7283,383195,15,15,Anforderungen bis zum erzeugten Graphen und Dateibesitz verfolgen,A06 A08,OPEN
+A10,Forge und Arbeitskopien,40,2643,137667,5,5,"Arbeitskopie, Quellbindung, Reparatur und Veröffentlichung prüfen",A04 A09,OPEN
+A11,Echo und Reviews,201,26084,1270903,19,19,"Belege, Scope und Entscheidungsbefugnis der Reviews prüfen",A09 A10,OPEN
+A12,Buster Engine und Test-Gates,108,14268,800621,15,15,"Planbindung, Ausführung, Bewertung und Fehlerrouting prüfen",A03 A05 A09,OPEN
+A13,Testprovider und Suites,135,7384,456131,18,18,"Testknoten, Fixtures, Leerlauf und Aussagekraft je Provider prüfen",A12,OPEN
+A14,Lint und Regelwerke,89,9061,384418,10,10,"Regelwirkung, Baseline, Fehlalarme und Gate-Folgen messen",A04 A09,OPEN
+A15,Prism,215,14796,911073,30,30,"Designverträge, Übergabe und Projektisolation prüfen",A03 A04,OPEN
+A16,Agentenkontext und Dispatch,40,3765,191889,5,5,"Auftragsfelder je Rolle bei Erstversuch, Retry und Blockade abgleichen",A04 A06,OPEN
+A17,Telemetrie und Observability,100,6988,332035,14,14,"Ereignisse, Korrelation, Datenlücken und sichere Ausgabe prüfen",A03 A06,OPEN
+A18,Ops und operative Schnittstellen,106,10044,645750,21,21,"Betriebsaktionen, Rechte, Nachweise und Fehlerzustände prüfen",A04 A06,OPEN
+A19,"Container, Runtime und Packaging",66,18976,1268078,34,34,Build-Eingaben und tatsächlich ausgelieferte Runtime abgleichen,A01 A04,OPEN
+A20,"Kubernetes, Helm und GitOps",211,24798,973939,36,36,"Wertevorrang, Render-Ergebnis, Betriebsgrenzen und Rückweg prüfen",A18 A19,OPEN
+A21,"CI, Releases und Deployment",541,2245631,82864515,120,130,"Quellrevision bis zur Freigabe, Artefakten und Rücknahme verfolgen",A19 A20,OPEN
+A22,Tests und Verifikation,847,106287,8436768,157,160,Abdeckung und Gegenproben auch für alternative Fehlerpfade nachweisen,A09 A10 A11 A12 A13 A14 A21,OPEN
+A23,Dokumentation und Beispiele,457,602851,70775299,133,447,"Behauptungen, Beispiele, Defaults und Befehle am Code prüfen",A01 A09 A21 A22,OPEN
+A24,Altbestände und Experimente,54,15523,7557421,21,22,"Heutige Verbraucher, Migrationsrest und Entfernungskriterium belegen",A01 A22 A23,OPEN

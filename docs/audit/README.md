@@ -1,0 +1,73 @@
+# KubeClaw · Audit 2026-12-28
+
+**Phase 0 abgeschlossen.** Vollständiges Verzeichnis des eingefrorenen Git-Baums, rechnerische Klassifikation und Prüfplanung. Die inhaltliche Abnahme der Komponenten steht aus. Nächster Schritt ist [Phase 1](HANDOVER.md).
+
+| Referenz | Wert |
+|---|---|
+| Quelle | [datrab/kubeclaw · main beim Start](https://github.com/datrab/kubeclaw/commit/fc0d0764abbb6a3d0111676a28ee55eec8b1727d) |
+| Commit | `fc0d0764abbb6a3d0111676a28ee55eec8b1727d` |
+| Root-Tree | `106deccde554eb5e028942f8e25958bf4cee2e88` |
+| Git-Pfade | 3’883, davon 3’713 unterschiedliche Blob-IDs |
+| Grösse pro Pfad aufsummiert | 181’247’000 Bytes, 3’206’374 physische Textzeilen |
+| Text und Binär | 3’862 Texte, 21 Binärdateien inklusive 19 Archiven |
+| Sonderfälle | Keine Submodule, Symlinks oder LFS-Zeiger erkannt. Keine Ausschlüsse. |
+| Prüfstand | 3’883 klassifiziert, 0 in dieser Runde inhaltlich abgenommen |
+
+## So liest man die Unterlagen
+
+1. [Fortschritt](progress.json) bindet alle Zeilen an denselben Commit. [Übergabe](HANDOVER.md) legt die Reihenfolge fest.
+2. [24 Prüfgebiete](areas.csv) benennen Verantwortung, Leitfrage und fachliche Reihenfolge der Reviews. [737 Prüfpakete](packages.csv) grenzen den Lesekontext ein. Ein Paket ist keine eigene Pipeline-Stufe.
+3. [Inventar](inventory.csv) enthält jede Datei genau einmal. Nach package filtern, scope und kind mit dem [Verfahrenskatalog](types.csv) kombinieren. Bei CSV-Import Komma und UTF-8 wählen, Pfade, Modi und IDs als Text behandeln.
+4. [Prüfkatalog](CHECKLIST.md) dient als gemeinsame Definition für jedes Paket. [Prüffragen](findings.csv) sind zu überprüfende Hinweise. [Issue-Verweise](issue-links.csv) verknüpfen die 39 vorhandenen Vorgänge mit dem ersten zuständigen Prüfgebiet.
+5. [Änderungen](delta.csv) enthält alle 18 Änderungen zwischen der vorigen Stichprobe e43e1e87 und dem eingefrorenen Stand, davon vier neue Dateien. Dieser Vergleich ersetzt keine vollständige Inventarisierung.
+
+## Abgrenzung und Methode
+
+Der lokale Nova-Branch ist keine Referenz. Die Git-Objekte wurden vom GitHub-Remote ohne Checkout nachgeladen. Quelle ist der vollständige, NUL-getrennte, rekursive Git-Baum des Commits einschliesslich versteckter Pfade. Die Audit-Unterlagen auf dem gesonderten Branch entstanden danach und gehören nicht zum eingefrorenen Produktstand. Dateinamen, Modus und Blob-ID dienen der Identifikation. Die Dateigrösse stammt aus Git. Für Zeilenzahlen wurde jeder Blob gelesen. Ein NUL-Byte kennzeichnet Binärdaten. Gezählt wurden LF plus eine etwaige letzte Zeile ohne LF. LFS-Prüfung über den v1-Zeigerkopf. Mehrfach referenzierte Blobs zählen je Pfad. Archive werden nicht als zusätzliche Repositorypfade entpackt.
+
+Die Klassifikation erfolgt vorläufig nach Verzeichnis, Erweiterung, Dateiname und Rolle. Der primäre Bereich ist eine Zuständigkeit im Audit. Eine Zuordnung zu TEST, GENERATED, DATA oder Altbestand beweist weder Ausführung noch Entbehrlichkeit. Überprüfe sie beim ersten Lesen. Bei eingebetteten Tests, Skripten, ausführbaren Beispielen oder generiertem Code immer zusätzlich das passende Code- und Vertragsreview durchführen. Identische Blobs dürfen gemeinsam gelesen werden, ihre unterschiedlichen Einbindungsstellen bleiben einzeln nachzuweisen.
+
+## Umfang und Kontextbudget
+
+| Modus | Pakete | Arbeitsweise |
+|---|---:|---|
+| STANDARD | 565 | Maximal 12 Pfade, 4’000 Zeilen und 180’000 Bytes je Paket. Bei komplexem Kontrollfluss früher teilen. |
+| SLICE | 31 | Grosse Einzeldateien mit insgesamt 359 geplanten Blöcken. Zuerst Struktur und Grenzen ermitteln. Abschnittsweise lesen und Bereiche lückenlos quittieren. |
+| BUNDLE | 99 | Je ein GitOps-Release mit Receipt und drei Renderings. Aussteller, Quellbindung und Verbraucher prüfen. Renderings maschinell reproduzieren, Unterschiede einzeln bewerten. |
+| ARTIFACT | 42 | Archive, Binärdateien, Lockfiles und vermutete Generatorausgaben getrennt über Herkunft, Inhalt, Verbraucher und Reproduktion prüfen. |
+
+Die 297 Renderings alleine umfassen 2’124’726 Zeilen. Allein die Prüftypen CODE und TEST umfassen 358’324 Zeilen. Diese Zahlen sind keine Messung produktiver Codezeilen. Für grosse Einzeldateien gilt als Startwert das Maximum aus aufgerundeten Zeilen / 4’000 und aufgerundeten Bytes / 180’000. Bei langen Zeilen nach strukturellen Schlüsseln oder Bytebereichen weiterteilen. Bereiche mit Grenzen, offener Fortsetzung und Nachweis festhalten. Gleiche Arbeit nicht mehrfach an Modelle schicken.
+
+**Aufwandsschätzung.** 1’065 geplante Einheiten inklusive der Abschnitte und Artefaktprüfungen. Als grobe Planannahme ergeben 924 Standard- und Abschnittseinheiten zu 10–30 Minuten sowie 141 Bundle- und Artefaktprüfungen zu 3–15 Minuten rund 161–497 Stunden sequenzielle Bearbeitungszeit. Das ist eine Szenariorechnung ohne Wartezeiten, vertiefte Nachtests, Querschnittsprüfung oder Umbau. Keine gemessene Laufzeit oder Kostenzusage. Nach zehn unterschiedlichen Paketen Aufwand, Tokens und Anteil maschineller Kontrollen neu schätzen. Bei hohem Maschinenanteil sind die Einheiten keine separaten Modellaufrufe.
+
+## Unabhängig nachprüfen
+
+In einem Checkout mit dem Referenzcommit aus dem Projektstamm ausführen. Der folgende Abgleich ist lesend und benötigt Python 3. Er vergleicht die vollständigen Pfade einschliesslich Modus, Typ, Grösse und Git-ID, danach die Paketzuordnung.
+
+```bash
+python3 - <<'PY'
+import csv, json, subprocess, pathlib, collections
+root = pathlib.Path('docs/audit')
+meta = json.loads((root/'progress.json').read_text())
+def git(*args):
+    return subprocess.check_output(['git', *args])
+def rows(name):
+    with (root/name).open(encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f))
+rev = meta['commit']
+assert git('rev-parse', rev+'^{tree}').decode().strip() == meta['tree']
+tree = {}
+for rec in git('ls-tree','--full-tree','-r','-l','-z',rev).split(b'\0')[:-1]:
+    head,path = rec.decode().split('\t',1)
+    tree[path] = head.split()
+files = rows('inventory.csv')
+actual = {r['path']:[r[k] for k in ('mode','object','oid','bytes')] for r in files}
+assert len(actual)==len(files)==meta['files'] and actual == tree
+packages = rows('packages.csv')
+counts = collections.Counter(r['package'] for r in files)
+assert len(counts)==len(packages)==meta['packages']
+assert counts == {p['id']:int(p['files']) for p in packages}
+print('OK', len(files), len(packages))
+PY
+```
+

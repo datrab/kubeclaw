@@ -1,0 +1,16 @@
+kind,files,text_lines,bytes,procedure
+ARCHIVE,19,0,10809130,"Herkunft, Inhaltsverzeichnis, Version und Verwendung prüfen"
+BINARY,2,0,27221,"Format, Herkunft, Identität und Verbraucher verifizieren"
+LOCK,28,29226,1563699,Auflösung und Reproduzierbarkeit prüfen
+RENDER,297,2124726,77434025,"Erzeuger und Freigabebezug klären, neu rendern und vergleichen"
+RECEIPT,99,82747,2506236,"Aussage, Referenzen und Gültigkeit prüfen"
+GENERATED,11,4718,974461,Erzeuger belegen und Ausgabe reproduzieren
+DOC,327,158673,39076839,Vollständig gegen aktiven Code und Konfiguration lesen
+FIXTURE,89,8808,915407,"Testdaten auf Verbraucher, Realismus und Soll abgleichen"
+CONTRACT,296,45980,1025298,"Sender, Empfänger, Validierung und Version abgleichen"
+TEST,1072,128639,8035394,"Vollständig lesen, Assertions und negative Kontrolle prüfen"
+CODE,1088,229685,15776306,"Vollständig lesen, Ein- und Ausgänge sowie Fehlerpfade prüfen"
+BUILD,134,6492,320825,"Build, Eingaben, Version und Reproduzierbarkeit prüfen"
+CONFIG,389,41093,1603119,"Wertevorrang, Ladepfad und effektive Wirkung prüfen"
+DATA,28,345136,21153850,"Format, Quelle und Verbraucher belegen"
+LICENSE,4,451,25190,Herkunft und Zuordnung prüfen
