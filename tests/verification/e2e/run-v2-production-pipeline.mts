@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
+import { gateCoverageDigest, coverageReviewPrefixes, coverageReviewRequirements, validatePipelineTestGateContract, type GateCoverageV1 } from '@kubeclaw/pipeline-test-gate-contract';
 import { validateDiamond } from './production-diamond.mts';
 import { checkRepository } from './fixtures/ops-diamond/isolation.mjs';
 import { opsLayout, opsRuntimePaths, publishCandidate } from './ops-layout.mts';
@@ -308,7 +308,7 @@ async function main(): Promise<void> {
     'kubeclaw.review:review': {
       'runtime.dispatch': runtimeGrants,
       'git.repository.read': { allowedPrefixes: ['.'] },
-      'artifacts.read': { allowedNamespaces: ['kubeclaw.review', 'kubeclaw.implementation-agent'] },
+      'artifacts.read': { allowedNamespaces: ['kubeclaw.review', 'kubeclaw.implementation-agent', 'kubeclaw.buster-quality-gate'] },
       'artifacts.write': artifact('kubeclaw.review'),
     },
     'kubeclaw.lint:full': {
@@ -641,11 +641,20 @@ async function main(): Promise<void> {
     previousModule = moduleId;
   }
   const reviewInput = (id: string, statement: string) => {
-    const content = expectedCoverageByStage.get('final-buster')!;
+    const final = expectedCoverageByStage.get('final-buster')!;
+    // Before deployment only source requirements are decidable. The final
+    // review retains the full policy and binds the actual deployment verdict.
+    const { policyDigest: _digest, ...base } = final;
+    const source = { ...base, integrationRequirements: [], requiredChecks: base.requiredChecks
+      .map(check => ({ ...check, requirementRefs: check.requirementRefs.filter(ref => ref.moduleId !== null) }))
+      .filter(check => check.requirementRefs.length > 0) };
+    const content = id === 'module-review' ? { ...source, policyDigest: gateCoverageDigest(source) } : final;
+    const evidence = (kind: string, value: unknown) => ({ kind, content: value,
+      digest: `sha256:${crypto.createHash('sha256').update(canonicalJson(value)).digest('hex')}` });
     return { task: { id, statement }, revisions: { sourceStageId: `forge-${moduleIds.at(-1)}`, base: content.baseRevision },
       scope: { allowedPrefixes: coverageReviewPrefixes(content), ownershipPrefixes: coverageReviewPrefixes(content) },
       requirements: coverageReviewRequirements(content),
-      evidence: [{ kind: 'gate-coverage', digest: `sha256:${crypto.createHash('sha256').update(canonicalJson(content)).digest('hex')}`, content }], contextCandidates: [] };
+      evidence: [evidence('gate-coverage', content), ...(id === 'final-review' ? [evidence('gate-result-request', 'final-buster')] : [])], contextCandidates: [] };
   };
   const busterStages = moduleIds.map((moduleId) => `buster-${moduleId}`);
   stages.push(
@@ -655,7 +664,7 @@ async function main(): Promise<void> {
       type: 'kubeclaw.decision.review',
       dependsOn: busterStages,
       config: { agent: 'echo.module-review' },
-      input: reviewInput('module-review', 'Review the merged module source against every declared requirement.'),
+      input: reviewInput('module-review', 'Review the integrated source against every module contract. Deployment checks follow in the final gate. Only request additional paths listed as omitted in the review bundle.'),
       execution: { maxAttempts: 1, maxRemediationCycles: 0, timeoutMs: 1_200_000 },
     },
     {
@@ -709,7 +718,7 @@ async function main(): Promise<void> {
       type: 'kubeclaw.decision.review',
       dependsOn: ['final-buster'],
       config: { agent: 'echo.final-review' },
-      input: reviewInput('final-review', 'Review the release candidate source and all declared requirements after final provider verification.'),
+      input: reviewInput('final-review', 'Review the source and all declared requirements. Match the verified gate results to the coverage checks for this exact revision. Only request additional paths listed as omitted in the review bundle.'),
       execution: { maxAttempts: 1, maxRemediationCycles: 0, timeoutMs: 1_200_000 },
     },
     {

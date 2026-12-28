@@ -87,6 +87,11 @@ test('production harness validates native module gates and rejects counter-based
       assert.equal(stage('buster-' + id).input.providerPlan.sourceStageId, 'forge-' + id);
       assert.ok(stage('forge-04-nginx').dependsOn.includes('buster-' + id));
     }
+    const modulesReview = stage('module-review').input;
+    const deploymentReview = stage('final-review').input;
+    assert.deepEqual(modulesReview.requirements, deploymentReview.requirements.filter((item: any) => item.id.startsWith('module:')));
+    assert.deepEqual(deploymentReview.evidence[0].content, stage('final-buster').input.expectedCoverage);
+    assert.equal(deploymentReview.evidence[1].content, 'final-buster');
     const integrationTask = stage('forge-04-nginx').input.task;
     assert.match(integrationTask, /Preserve the literal REAL_E2E_RUN_ID_PLACEHOLDER/);
     assert.ok(!integrationTask.includes(runId));

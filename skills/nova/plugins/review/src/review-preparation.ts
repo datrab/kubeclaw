@@ -77,14 +77,14 @@ function missingChangedPaths(
 
 async function reviewCandidates(
   input: ReviewStageInput, repository: PreparedReview['repository'], revision: FrozenReviewRevision,
-  policy: ResolvedReviewPolicy, context: PluginInvocationContext,
+  policy: ResolvedReviewPolicy, context: PluginInvocationContext, ownership: readonly (readonly string[])[],
 ): Promise<readonly unknown[]> {
   try {
     const descriptors = [...input.contextCandidates];
     const changed = new Set(repository.scope.changedPaths.map(({ path }) => path));
     let hydrated = await hydrateReviewContextCandidates(descriptors, repository.scope, revision, policy, context);
     for (let depth = 1; depth <= policy.policy.limits.maxDependencyDepth; depth += 1) {
-      const produced = await produceReviewContextCandidates(hydrated, repository.scope, revision, context);
+      const produced = await produceReviewContextCandidates(hydrated, repository.scope, revision, context, ownership);
       const next = produced.filter((item) => item.dependencyDepth === depth && !changed.has(item.path));
       const merged = mergeReviewContextDescriptors(descriptors, next, repository.scope);
       if (!merged.changed) break;
@@ -116,13 +116,13 @@ export async function prepareReview(
   reviewSemanticEncoding?: ReviewSemanticEncoding,
 ): Promise<PreparedReview> {
   assertVerifiedReviewPolicy(policy, reviewSemanticEncoding);
-  assertReviewCoverage(input);
+  const ownership = assertReviewCoverage(input)?.modules.map(module => module.ownedPaths) ?? [];
   const revision = await freezeReviewRevision(context);
   if (input.revisions.head !== undefined && revision.head !== input.revisions.head) {
     throw new ReviewRepositoryProofError('REVIEW_CANDIDATE_CHANGED');
   }
   const repository = await readChangedScope(input.revisions.base, revision, input.scope.allowedPrefixes, context);
-  const candidates = await reviewCandidates(input, repository, revision, policy, context);
+  const candidates = await reviewCandidates(input, repository, revision, policy, context, ownership);
   const initial = initialSelection(candidates, repository.scope, policy);
   const missing = missingChangedPaths(repository.scope, initial);
   if (missing.length > 0) throw new ReviewPreparationLimitError(`changed context was not selected: ${missing.join(', ')}`);
