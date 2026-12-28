@@ -61,3 +61,6 @@ runtimeInfrastructure:
   registry:
     endpoint: http://registry-local.kubeclaw.svc.cluster.local:5001
     transport: http-lab
+  dockerHubMirror:
+    endpoint: http://registry-mirror.kubeclaw.svc.cluster.local:5000
+    transport: http-lab
