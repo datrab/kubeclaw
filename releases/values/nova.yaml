@@ -29,13 +29,13 @@ imagePullSecrets:
 codeBundle:
   enabled: true
   archiveUrl: >-
-    https://github.com/datrab/kubeclaw/releases/download/code-bundles-52245807817-1/nova-52d48a8425c876a919c57697805b16a7531d6592.tgz
-  expectedCommit: 52d48a8425c876a919c57697805b16a7531d6592
+    https://github.com/datrab/kubeclaw/releases/download/code-bundles-52257878486-1/nova-ce61fb09de90b734b933a2b2aa99f5e728c6e610.tgz
+  expectedCommit: ce61fb09de90b734b933a2b2aa99f5e728c6e610
   contractVersion: v2
   auth:
     existingSecret: github-bundle-reader
     existingSecretKey: token
-  sha256: f5a912219e14380713fabae2133ebd9c3a93ed0088cc32b1d3abfd645b5d931f
+  sha256: a0780c60387105d304ed83566920d2a28c9efafa5ef2785e9a01bffe39122937
 auth:
   existingSecret: openclaw-shared-secrets
   existingSecretKey: gatewayToken-nova
