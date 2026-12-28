@@ -386,20 +386,12 @@ async function main(): Promise<void> {
     'echo.final-review': runtimeTarget(gatewayEndpoint, repo, repo, model, thinking, roles.echo, '.swarm/runtime-results'),
   };
   for (const moduleId of moduleIds) {
-    const workspacePath = path.join(workspaces, moduleId);
-    const workspaceResultPrefix = path.relative(
-      repo,
-      path.join(workspacePath, '.swarm', 'runtime-results'),
-    ).split(path.sep).join('/');
-    targets[`forge.${moduleId}`] = runtimeTarget(
-      gatewayEndpoint,
-      workspacePath,
-      repo,
-      model,
-      thinking,
-      roles.forge,
-      workspaceResultPrefix,
-    );
+    // Git allocates a generation-specific worktree per attempt. Dispatch resolves
+    // its owner-checked workspace reference and interprets the result prefix there.
+    targets[`forge.${moduleId}`] = {
+      ...runtimeTarget(gatewayEndpoint, repo, repo, model, thinking, roles.forge, '.swarm/runtime-results'),
+      workspaceRoot: workspaces,
+    };
     targets[`buster.${moduleId}`] = busterTarget();
   }
   const pluginRoots = [
