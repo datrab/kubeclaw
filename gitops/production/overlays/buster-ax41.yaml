@@ -1,5 +1,6 @@
 # Initial AX41 Pod sizing; not a full-pipeline or capacity acceptance result.
-# Browser tasks use the separately reserved 1.5 CPU / 8 GiB host pool.
+# Playwright executes inside the fixture lease. Keep the host pool during migration.
+busterPlaywrightJob: true
 # Keep volume references aligned with the selected Buster base values.
 nodeSelector:
   kubernetes.io/hostname: ax41-production

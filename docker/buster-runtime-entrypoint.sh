@@ -52,7 +52,10 @@ runtime_config_root="${BUSTER_PLAN_CONFIG_ROOT:-/tmp/buster-plan-config}"
 kube_service_account_root="${BUSTER_KUBERNETES_SERVICE_ACCOUNT_ROOT:-/var/run/buster-worker/kubernetes}"
 plan_state_dir="${BUSTER_PLAN_STATE_DIR:-/var/lib/buster-v2/plan-jobs}"
 plan_run_dir="${BUSTER_PLAN_RUN_DIR:-/var/lib/buster-v2/runs}"
-browser_playwright_cgroup_root="${BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT:?BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT is required}"
+browser_playwright_cgroup_root=""
+if [ -z "${BUSTER_PLAYWRIGHT_JOB_IMAGE:-}" ]; then
+  browser_playwright_cgroup_root="${BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT:?BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT is required}"
+fi
 
 cleanup() {
   if [ -n "$worker_pid" ]; then
@@ -74,6 +77,7 @@ until buildctl --addr "$socket" debug workers >/dev/null 2>&1; do
   sleep 1
 done
 
+if [ -n "$browser_playwright_cgroup_root" ]; then
 # The pod mounts one dedicated cgroup v2 subtree. The worker never receives
 # the host cgroup root. Production browser execution cannot use sampled
 # accounting because short-lived descendants could escape a sample.
@@ -106,6 +110,7 @@ for controller in pids memory cpu; do
     || { echo "required browser cgroup controller is not delegated: $controller" >&2; exit 1; }
 done
 chown builder:builder "$browser_playwright_cgroup_root/cgroup.procs" "$browser_playwright_cgroup_root/cgroup.subtree_control" "$browser_playwright_cgroup_root"
+fi
 
 # BuildKit creates the socket as the non-root builder. Apply its shared-group
 # permissions as that owner; the restricted supervisor intentionally does not
@@ -319,7 +324,9 @@ fs.writeFileSync(path.join(root, 'runtime.json'), `${JSON.stringify({
     maximumMemoryBytes: 4294967296,
     maximumCpuMillis: 900000,
     terminationGraceMs: 5000,
-    cgroupRoot: process.env.BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT,
+    ...(process.env.BUSTER_PLAYWRIGHT_JOB_IMAGE
+      ? { jobImage: process.env.BUSTER_PLAYWRIGHT_JOB_IMAGE }
+      : { cgroupRoot: process.env.BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT }),
     runAsUid: 1001,
     runAsGid: 1000,
   },

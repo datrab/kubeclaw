@@ -300,3 +300,9 @@ The runtime integration was checked against containerd's
 [2.2 CRI spec construction](https://github.com/containerd/containerd/blob/v2.2.0/internal/cri/server/container_create.go),
 [NRI configuration defaults](https://github.com/containerd/containerd/blob/v2.2.0/internal/nri/config.go),
 and NRI's pinned [namespace adjustment implementation](https://github.com/containerd/nri/blob/a2eea2bc19ada59eafdb1237a4720ef8ab11e5b1/pkg/api/adjustment.go).
+
+## AX41 Playwright Jobs
+
+With `busterPlaywrightJob` enabled, Buster validates the fixture and live lease, then starts one Job per suite in that lease. The Job uses the Buster image digest, an ephemeral work volume and a non-root identity. The deployer can attach in leased namespaces. No service account token, host cgroup mount or Git credentials enter the Job. Buster streams the selected project over stdin and checks the authenticated result, report and Job completion. Each stream has a fresh key so Kubernetes logs contain ciphertext. The standard test provider still evaluates assertions and artifacts.
+
+The kubelet owns the cgroup. The runner reads its CPU, memory and PID counters, applies a per-UID process limit and keeps the existing exact-origin sandbox. Cancellation triggers foreground deletion. The active deadline and TTL bound orphan lifetime. A failed Job never invokes a host retry. Keep the existing host pool until remaining consumers have passed migration acceptance. Validate image availability, stream size, quota headroom and cleanup on each target cluster.

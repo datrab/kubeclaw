@@ -569,3 +569,5 @@ opsMcp:
   url: https://codex-ops-mcp.kubeclaw-ops.svc:8080/mcp
   tokenSecret: nova-ops-bearer
   caConfigMap: ops-mcp-ca
+
+busterPlaywrightJob: false
