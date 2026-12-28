@@ -17,13 +17,13 @@
   "packages": 737,
   "blocks": 1065,
   "phase0": "COMPLETE",
-  "phase1": "OPEN",
+  "phase1": "IN_PROGRESS",
   "phase2": "OPEN",
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Phase 1, Einstieg und Auftragsgraph gemäss HANDOVER.md",
-  "last_completed": "Phase 0 · Inventar, Klassifikation und Prüfplanung",
+  "next_step": "1.1 Einstieg und Graphen",
+  "last_completed": "1.0 Änderungsabgleich",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -31,7 +31,8 @@
     "types.csv",
     "findings.csv",
     "issue-links.csv",
-    "delta.csv"
+    "delta.csv",
+    "phase1/delta.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -42,5 +43,8 @@
   "phase4": "OPEN",
   "phase5": "OPEN",
   "phase6": "OPEN",
-  "phase7": "NOT_AUTHORISED"
+  "phase7": "NOT_AUTHORISED",
+  "architecture_commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
+  "architecture_tree": "dc6953c84cd0df831d926edef593f40978405d4b",
+  "phase1_review": "PENDING"
 }
