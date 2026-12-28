@@ -22,8 +22,8 @@
   "reviewed": 57,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Unabhängige Abschlussprüfung A01/A02 vor A03",
-  "last_completed": "A02-P007 REVIEWED",
+  "next_step": "Nach unabhängiger Kontrolle und neuem Auftrag A03-P001 auf D. Zuerst Remote-Differenz prüfen.",
+  "last_completed": "A02-P007 und Registerabgleich A01/A02 auf D",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -65,7 +65,6 @@
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
   "existing_issues": 39,
-  "hypotheses": 17,
   "classification": "3896/3896",
   "phase3": "OPEN",
   "phase4": "OPEN",
@@ -95,7 +94,8 @@
     "B": 3883,
     "C": 3887,
     "packages_C": 738,
-    "fully_reviewed": 0
+    "fully_reviewed": 0,
+    "hypotheses": 17
   },
   "open_questions": [
     "Reale Modellkontexte und Rechte",
@@ -162,48 +162,92 @@
   "phase2_evidence": {
     "A01-P001": {
       "report": "phase2/A01-P001.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A01-P001.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K06",
+        "K08"
+      ]
     },
     "A01-P002": {
       "report": "phase2/A01-P002.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A01-P002.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K07",
+        "K08"
+      ]
     },
     "A02-P001": {
       "report": "phase2/A02-P001.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P001.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": []
     },
     "A02-P002": {
       "report": "phase2/A02-P002.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P002.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K09"
+      ]
     },
     "A02-P003": {
       "report": "phase2/A02-P003.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P003.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K09",
+        "K12"
+      ]
     },
     "A02-P004": {
       "report": "phase2/A02-P004.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P004.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K06",
+        "K09"
+      ]
     },
     "A02-P005": {
       "report": "phase2/A02-P005.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P005.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K11"
+      ]
     },
     "A02-P006": {
       "report": "phase2/A02-P006.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P006.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K09"
+      ]
     },
     "A02-P007": {
       "report": "phase2/A02-P007.md",
-      "missing": "Siehe Katalog und Nachweisgrenzen",
-      "issues": "39 abgeglichen, keine Erstzuständigkeit"
+      "missing": "Siehe phase2/A02-P007.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "issues": "39 abgeglichen, keine Erstzuständigkeit",
+      "blocked": [
+        "K09",
+        "K10"
+      ]
     }
+  },
+  "phase2_scope": "A01–A02 REVIEWED",
+  "phase2_area_heads": {
+    "A01": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "A02": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "reviewed_blocks": 9,
+  "reviewed_lines": 19592,
+  "reviewed_bytes": 1083810,
+  "criteria_counts": {
+    "PASS": 66,
+    "FINDING": 27,
+    "BLOCKED": 13,
+    "N/A": 2
   }
 }

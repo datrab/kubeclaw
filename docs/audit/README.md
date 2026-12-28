@@ -16,6 +16,14 @@ Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in d
 
 Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC bezeichnet eine am Code nachvollziehbare Aussage unter den genannten Bedingungen, ACTIVE_PATH einen noch eingebundenen Mechanismus und VERIFY offenen Nachweisbedarf. Prioritäten und Aufwand sind vorläufig. Verknüpfungen mit Projektvorgängen bezeichnen Prüfbezüge, keine doppelten Implementierungsaufträge. Organisatorisch bleibt der bestehende Projektkatalog massgeblich.
 
+## Fachreviews auf D
+
+[A01-P001](phase2/A01-P001.md) · [A01-P002](phase2/A01-P002.md)
+
+[A02-P001](phase2/A02-P001.md) · [A02-P002](phase2/A02-P002.md) · [A02-P003](phase2/A02-P003.md) · [A02-P004](phase2/A02-P004.md) · [A02-P005](phase2/A02-P005.md) · [A02-P006](phase2/A02-P006.md) · [A02-P007](phase2/A02-P007.md)
+
+Die Prüffälle und Nachweisgrenzen stehen beim Paket. Die folgenden historischen Summen sind keine aktuellen Fortschrittszähler.
+
 ## Archivstand Phase 0 vom 28.12.2026
 
 **Phase 0 abgeschlossen.** Vollständiges Verzeichnis des eingefrorenen Git-Baums, rechnerische Klassifikation und Prüfplanung. Die inhaltliche Abnahme der Komponenten steht aus. Die folgenden Summen beziehen sich ausschliesslich auf A.
@@ -60,7 +68,7 @@ Die 297 Renderings alleine umfassen 2’124’726 Zeilen. Allein die Prüftypen 
 
 ## Unabhängig nachprüfen
 
-In einem Checkout mit dem Referenzcommit aus dem Projektstamm ausführen. Der folgende Abgleich ist lesend und benötigt Python 3. Er vergleicht die vollständigen Pfade einschliesslich Modus, Typ, Grösse und Git-ID, danach die Paketzuordnung.
+Im Audit-Checkout mit lokal vorhandenem Git-Objekt D vom Projektstamm aus ausführen. Der folgende Abgleich ist lesend und benötigt Python 3. Er vergleicht die vollständigen Pfade einschliesslich Modus, Typ, Grösse und Git-ID, danach die Paketzuordnung.
 
 ```bash
 python3 - <<'PY'
@@ -103,7 +111,29 @@ assert all(any(f['path']==q['path'] and f['package']==q['package'] for f in file
 done={'REVIEWED','CROSS_CHECKED','VERIFIED'}
 assert sum(f['review'] in done for f in files)==meta['reviewed']
 assert sum(p['status'] in done for p in packages)==meta['reviewed_packages']
-print('OK', len(files), len(packages))
+import re
+assert meta['verified']==sum(f['review']=='VERIFIED' for f in files)
+assert meta['finding_records']==len(set(q['id'] for q in rows('findings.csv')))==len(rows('findings.csv'))
+assert meta['existing_issues']==len(set(i['issue_id'] for i in rows('issue-links.csv')))==len(rows('issue-links.csv'))
+assert all((root/p).is_file() for p in meta['ledger'])
+results=collections.Counter()
+for p in packages:
+    part=[f for f in files if f['package']==p['id']]
+    if p['status'] not in done: continue
+    report=(root/p['evidence']).read_text()
+    assert rev in report and p['id'] in report
+    states=re.findall(r'^- (K[0-9]{2}) (PASS|FINDING|BLOCKED|N/A) .+',report,re.M)
+    assert [k for k,v in states]==['K%02d'%i for i in range(1,13)]
+    assert [k for k,v in states if v=='BLOCKED']==meta['phase2_evidence'][p['id']]['blocked']
+    results.update(v for k,v in states)
+    for f in part:
+        assert f['review'] in done and f['path'] in report and f['oid'] in report
+        assert p['evidence'] in f['evidence']
+assert dict(results)==meta['criteria_counts']
+for key,field in [('reviewed_bytes','bytes'),('reviewed_lines','lines')]:
+    assert meta[key]==sum(int(f[field] or 0) for f in files if f['review'] in done)
+assert meta['reviewed_blocks']==sum(int(p['blocks']) for p in packages if p['status'] in done)
+print('OK', len(files), len(packages), results)
 PY
 ```
 
