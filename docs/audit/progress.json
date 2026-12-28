@@ -22,8 +22,8 @@
   "reviewed": 0,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "1.8 Datenflüsse",
-  "last_completed": "1.7 Gegenprüfung und Drift C",
+  "next_step": "Gegenprüfung 1.8, dann 1.9",
+  "last_completed": "1.8 Datenflüsse und Beobachtbarkeit · Entwurf",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -41,7 +41,8 @@
     "phase1/5.md",
     "phase1/6.md",
     "phase1/releases.csv",
-    "phase1/7.md"
+    "phase1/7.md",
+    "phase1/8.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
