@@ -113,7 +113,12 @@ for (const m of blueprint.modules) {
 }
 progress.real_e2e.coverage_base_revision = revision;
 materializeManifest(project, progress);
-writeRealE2ESwarmFiles(swarm, progress);
+// Bind the project's reviewed browser pair to the same revision as its application.
+const visualRoot = revision + ':Projects/' + blueprint.id + '/src/.swarm/';
+writeRealE2ESwarmFiles(swarm, progress, {
+  manifest: git('show', visualRoot + 'visual/baselines.json') + '\n',
+  profiles: git('show', visualRoot + 'browser-profiles.json') + '\n',
+});
 fs.writeFileSync(path.join(swarm, 'progress.json'), JSON.stringify(progress, null, 2)+'\n');
 const baseline = commit('Bind module contracts, acceptance policy and deployment seed' +
   (remote ? '\n\nProject: ' + blueprint.id +

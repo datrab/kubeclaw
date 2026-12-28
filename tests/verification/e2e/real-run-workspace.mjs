@@ -931,7 +931,7 @@ export function buildProgress({ projectName, runId = '', sourceDockerfile = null
   return progress;
 }
 
-function instructionFiles(progress) {
+function instructionFiles(progress, visualSource) {
   const registryOrigin = realE2ERegistryTarget().origin;
   const contracts = progress?.contracts || {};
   const projectSrc = `Projects/${progress.project}/src`;
@@ -1127,7 +1127,7 @@ function instructionFiles(progress) {
   }
   for (const moduleId of moduleIds) addApiFailure(unitPipeline.modules[moduleId], progress.modules[moduleId]);
   addApiFailure(unitPipeline.gates['final-buster'], progress.gates?.['final-buster']);
-  const visualBaseline = JSON.parse(fs.readFileSync(path.join(FIXTURE_DIR, '.swarm/visual/baselines.json'), 'utf8'));
+  const visualBaseline = JSON.parse(visualSource.manifest);
   visualBaseline.entries = visualBaseline.entries.map((entry) => ({ ...entry, baselineFile: `${projectSrc}/${entry.baselineFile}` }));
   const files = {
     'pipeline.json': `${JSON.stringify(unitPipeline, null, 2)}\n`,
@@ -1150,7 +1150,7 @@ function instructionFiles(progress) {
       budgets: { fixture: { minimumScore: 50, maximumLcpMs: 5000, maximumCls: 0.25,
         maximumTbtMs: 1000 } },
     }, null, 2)}\n`,
-    'browser-profiles.json': fs.readFileSync(path.join(FIXTURE_DIR, '.swarm/browser-profiles.json'), 'utf8'),
+    'browser-profiles.json': visualSource.profiles,
     'visual/baselines.json': `${JSON.stringify(visualBaseline, null, 2)}\n`,
     'playwright.config.ts': [
       "import { defineConfig } from '@playwright/test';",
@@ -1348,13 +1348,16 @@ function moduleInstructionFiles(progress) {
   return files;
 }
 
-export function writeRealE2ESwarmFiles(swarmDir, progress) {
+export function writeRealE2ESwarmFiles(swarmDir, progress, visualSource = {
+  manifest: fs.readFileSync(path.join(FIXTURE_DIR, '.swarm/visual/baselines.json'), 'utf8'),
+  profiles: fs.readFileSync(path.join(FIXTURE_DIR, '.swarm/browser-profiles.json'), 'utf8'),
+}) {
   if (httpDiamond !== (progress.real_e2e?.http_diamond === true)) throw new Error('HTTP_DIAMOND_PROFILE_MISMATCH');
   const baseRevision = progress.real_e2e?.coverage_base_revision;
   if (typeof baseRevision !== 'string' || !/^[a-f0-9]{40}([a-f0-9]{24})?$/u.test(baseRevision)) throw new Error('REAL_E2E_COVERAGE_BASE_REQUIRED');
   // Reuse the captured baseline on resume; never silently refresh its policy.
   execFileSync('git', ['merge-base', '--is-ancestor', baseRevision, 'HEAD'], { cwd: fs.existsSync(swarmDir) ? swarmDir : path.dirname(swarmDir), stdio: 'pipe' });
-  const files = { ...instructionFiles(progress), ...moduleInstructionFiles(progress) };
+  const files = { ...instructionFiles(progress, visualSource), ...moduleInstructionFiles(progress) };
   if (httpDiamond) {
     files['e2e/home.spec.ts'] += browserProof;
     files['ARCHITECTURE.md'] += '\n## HTTP contract\n\n' + Object.values(httpTasks).join('\n\n') + '\n';
