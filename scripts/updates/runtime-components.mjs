@@ -43,7 +43,10 @@ export function validSource(source) {
 // Nova resolves the registered preparation entrypoint from the bundle's exact
 // source commit. Track its source even though it isn't copied into the image.
 export function novaPreparationInput(file) {
-  return (file.startsWith('tests/verification/e2e/') && !/\.test\.[cm]?[jt]s$/u.test(file)
+  // Nova compiles plans from this checkout's complete Buster provider registry.
+  // Buster verifies the registry snapshot digest before accepting any plan.
+  return file.startsWith('skills/buster/plugins/')
+    || (file.startsWith('tests/verification/e2e/') && !/\.test\.[cm]?[jt]s$/u.test(file)
     && /\.(?:[cm]?[jt]s|json|ya?ml)$/u.test(file))
     || file === 'scripts/registry-client-config.mjs'
     || file === 'gitops/production/config.json'
