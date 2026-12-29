@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+IFR-21-001,in-progress,A19,VERIFY,Phase 2 S2 A19-P015 AC1 und AC2 bestätigen Quittung und Upgradefolge. Dockerfile.nova 7–24 und 195–202 bindet Quellen und Werkzeuge.,Zwei frische Builds derselben Revision mit unabhängigen Caches und SBOM-Vergleich bleiben offen. Lokal kein Imagebuilder.
