@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+DELIVERY-PARALLEL-001,open,A08,VERIFY,N/core/test-gates/remote-dispatch.ts:27 und Ressourcen in 1.6 begrenzen Transport und Ausführung.,"A08-P002 · Zwei offene Versuche, keine Lastmessung. 10-GB-Transport und Jobkosten separat messen."
