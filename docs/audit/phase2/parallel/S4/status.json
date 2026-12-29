@@ -215,11 +215,11 @@
     },
     {
       "id": "A05-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A06-P002",
@@ -383,51 +383,51 @@
     },
     {
       "id": "A15-P001",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A15-P003",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A15-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A15-P005",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A15-P006",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A15-P029",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A16-P005",
@@ -503,59 +503,59 @@
     },
     {
       "id": "A19-P002",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A19-P003",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A19-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A19-P010",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A19-P016",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A19-P023",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A19-P026",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04"
+      "remaining": "Bericht und Kontrolle"
     },
     {
       "id": "A20-P002",
@@ -1318,7 +1318,7 @@
       "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
     }
   ],
-  "state": "WARTET",
+  "state": "IN_PROGRESS",
   "last_heads_before_status": {
     "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
@@ -1351,16 +1351,12 @@
       "11848624bd4dab2b6903a260135ec206788a4315",
       "6c98881b844f0f30d3ffaffa0c1e115f75394910",
       "ba4df918039f621360a1d15befafb32fc6c619fe",
-      "d0a63c61c2b9e6588ae0d1fa18f2b07517faee8e",
-      "1ac53ec4a50136a538ae1adefd1b506f335219c0"
+      "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+      "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
     ],
     "A03": {
       "out": {
-        "A03-P006": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P001": [
+        "A03-P005": [
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
         ],
@@ -1368,17 +1364,21 @@
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
         ],
-        "A03-P003": [
-          1,
-          "718abf25ab44f26f1d350228e351917662062b14"
-        ],
-        "A03-P005": [
+        "A03-P001": [
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
         ],
         "A03-P017": [
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P006": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P003": [
+          1,
+          "718abf25ab44f26f1d350228e351917662062b14"
         ],
         "A03-P011": [
           2,
@@ -1392,27 +1392,31 @@
           2,
           "15dcff68f441d98dff926f72ce721ccac87df9f9"
         ],
-        "A03-P012": [
-          2,
-          "de85b65e52852314b144c18a08eb4b5c64a60502"
-        ],
-        "A03-P010": [
-          2,
-          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
-        ],
         "A03-P007": [
           2,
           "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P013": [
-          2,
-          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
         ],
         "A03-P008": [
           2,
           "121020fe3f082011a459bc2ecc636ac8d3ead035"
         ],
-        "A03-P014": [
+        "A03-P010": [
+          2,
+          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
+        ],
+        "A03-P013": [
+          2,
+          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
+        ],
+        "A03-P012": [
+          2,
+          "de85b65e52852314b144c18a08eb4b5c64a60502"
+        ],
+        "A03-P015": [
+          3,
+          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
+        ],
+        "A03-P002": [
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
@@ -1424,11 +1428,7 @@
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
-        "A03-P015": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P002": [
+        "A03-P014": [
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
@@ -1448,19 +1448,19 @@
           4,
           "7676074e8d28c9ef8eae91433296d678ad7457cf"
         ],
-        "A03-P026": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ],
-        "A03-P025": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ],
         "A03-P028": [
           5,
           "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
         ],
         "A03-P027": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ],
+        "A03-P026": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ],
+        "A03-P025": [
           5,
           "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
         ],
@@ -1476,44 +1476,36 @@
       "A01",
       "A02"
     ],
-    "result": "A03 28/28. A04 23/28. Alle fünf fehlenden A04-Nachweise bei S5 PENDING_REVIEW. Keine Folgefreigabe.",
+    "result": "56/56 bestätigt auf D. Abstammung, unveränderte Berichte, OIDs und K01–12 kontrolliert.",
     "A04": {
       "out": {
-        "A04-P023": [
-          1,
-          "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
-        ],
-        "A04-P012": [
-          1,
-          "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
-        ],
         "A04-P014": [
           1,
           "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
-        ],
-        "A04-P011": [
-          1,
-          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
         ],
         "A04-P003": [
           1,
           "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
         ],
+        "A04-P011": [
+          1,
+          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
+        ],
+        "A04-P012": [
+          1,
+          "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
+        ],
+        "A04-P023": [
+          1,
+          "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
+        ],
         "A04-P020": [
           1,
           "bfa8afbb28320f20241e094df829a998a927f5a2"
         ],
-        "A04-P010": [
+        "A04-P019": [
           2,
-          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
-        ],
-        "A04-P018": [
-          2,
-          "13addb197880bd271c3fb2b7c852543bd6198794"
-        ],
-        "A04-P024": [
-          2,
-          "8000aa54a47e5af2039db6dec90725110e63855a"
+          "fe4311a93240864d368a476303d1c6cb01007ba5"
         ],
         "A04-P026": [
           2,
@@ -1523,9 +1515,25 @@
           2,
           "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
         ],
-        "A04-P019": [
+        "A04-P024": [
           2,
-          "fe4311a93240864d368a476303d1c6cb01007ba5"
+          "8000aa54a47e5af2039db6dec90725110e63855a"
+        ],
+        "A04-P018": [
+          2,
+          "13addb197880bd271c3fb2b7c852543bd6198794"
+        ],
+        "A04-P010": [
+          2,
+          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
+        ],
+        "A04-P015": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P027": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
         "A04-P005": [
           3,
@@ -1535,25 +1543,25 @@
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
-        "A04-P006": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
         "A04-P028": [
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
-        "A04-P027": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P015": [
+        "A04-P006": [
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
         "A04-P008": [
           4,
           "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
+        ],
+        "A04-P013": [
+          4,
+          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+        ],
+        "A04-P002": [
+          4,
+          "42a679a3611f00371fa37d01447e3e38e06db891"
         ],
         "A04-P004": [
           4,
@@ -1563,23 +1571,29 @@
           4,
           "b87b56f60b11e81478116df6d17b8fec55c6551a"
         ],
-        "A04-P002": [
-          4,
-          "42a679a3611f00371fa37d01447e3e38e06db891"
+        "A04-P001": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
         ],
-        "A04-P013": [
-          4,
-          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+        "A04-P016": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P025": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P007": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P017": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
         ]
       },
       "bad": [],
-      "missing": [
-        "A04-P001",
-        "A04-P007",
-        "A04-P016",
-        "A04-P017",
-        "A04-P025"
-      ]
+      "missing": []
     },
     "required_areas": {
       "A03": [
@@ -1680,13 +1694,7 @@
     },
     "missing_by_area": {
       "A03": [],
-      "A04": [
-        "A04-P001",
-        "A04-P007",
-        "A04-P016",
-        "A04-P017",
-        "A04-P025"
-      ],
+      "A04": [],
       "A05": [
         "A05-P001",
         "A05-P002",
