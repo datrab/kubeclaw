@@ -467,19 +467,55 @@
     },
     {
       "id": "A19-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P001.md",
+      "evidence_commit": "76a75a7ffdb0e03c963063b511d6025edee6ed98",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Mit verfügbarer Go-Prüfsummendatenbank und Proxy erneut die vollständige resolveGo-Sequenz in frischer Kopie ausführen, beide Lockdateien vergleichen und Dockerfile.nova:159–170 prüfen. IFR-21-001 bleibt für zwei saubere Images und SBOM offen.",
+      "original_commit": "76a75a7ffdb0e03c963063b511d6025edee6ed98",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A19-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P013.md",
+      "evidence_commit": "0a506ca83d707688ed67cec5339d4aa96a12ac2e",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Alle Modularchive mit stabiler Proxy-Verbindung oder vorgewärmtem, separat verifiziertem Cache bereitstellen. Zweimal getrennt build.sh trivy ausführen, beide Lockdateien auf Bytegleichheit, trivy --version und die SBOM je Zielarchitektur prüfen (IFR-21-001).",
+      "original_commit": "0a506ca83d707688ed67cec5339d4aa96a12ac2e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A19-P018",
@@ -567,11 +603,27 @@
     },
     {
       "id": "A19-P034",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P034.md",
+      "evidence_commit": "050f132fe20959ed6fb28132f12581ff3ac28a65",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Aktivierte Plugins, Mounts und Rollenauswahl je ausgeliefertem Bundle separat über Receipt und Deployment prüfen. Die historische Auslieferung in Phase 1.7 betrifft B. Keine Live- oder Grant-Prüfung.",
+      "original_commit": "050f132fe20959ed6fb28132f12581ff3ac28a65",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A20-P003",
@@ -1369,14 +1421,14 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 15,
-    "files": 61,
-    "lines": 11630,
-    "bytes": 736007,
+    "packages": 18,
+    "files": 66,
+    "lines": 14227,
+    "bytes": 971487,
     "criteria": {
-      "PASS": 134,
-      "FINDING": 39,
-      "BLOCKED": 4,
+      "PASS": 167,
+      "FINDING": 40,
+      "BLOCKED": 6,
       "N/A": 3
     },
     "findings": 19
@@ -2508,14 +2560,14 @@
       "findings": 1
     },
     "A19": {
-      "packages": 3,
-      "files": 4,
-      "lines": 226,
-      "bytes": 11923,
+      "packages": 6,
+      "files": 9,
+      "lines": 2823,
+      "bytes": 247403,
       "criteria": {
-        "PASS": 33,
-        "BLOCKED": 2,
-        "FINDING": 1
+        "PASS": 66,
+        "BLOCKED": 4,
+        "FINDING": 2
       },
       "findings": 1
     }
