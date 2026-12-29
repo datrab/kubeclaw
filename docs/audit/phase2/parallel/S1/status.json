@@ -737,59 +737,95 @@
     },
     {
       "id": "A20-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P007.md",
+      "evidence_commit": "0e1d08d607171cdec1d293e957fd431e61328221",
+      "review": null,
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P008.md",
+      "evidence_commit": "310120457e3902d060800117f88877e69713c96e",
+      "review": null,
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P012",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P012.md",
+      "evidence_commit": "f2ce0c2c8a81e3e37276a71aa9627d8bc2b1cc53",
+      "review": null,
+      "blocked": [],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P014.md",
+      "evidence_commit": "3247c9b733641500d8a1db995cb091dcdff86dd1",
+      "review": null,
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P019",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P019.md",
+      "evidence_commit": "ef47d3d000c2d5d9fe9d2db8cbb29ce9cbc9eedc",
+      "review": null,
+      "blocked": [
+        "K08",
+        "K09"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P027",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P027.md",
+      "evidence_commit": "f64880bfe27f95ad807a38add762c30dfa615c0a",
+      "review": null,
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P028",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P028.md",
+      "evidence_commit": "7a2e699e2d6978056c8015c07a40bb6e8312e7dc",
+      "review": null,
+      "blocked": [
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K11"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P033",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A20-P033.md",
+      "evidence_commit": "a6e3a1aad625cadbc97658d087f8a4bd87edeaeb",
+      "review": null,
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A21-P001",
@@ -1401,30 +1437,31 @@
       "review": null
     }
   ],
-  "next": "A20-P007 / P008 und unabhängige Gruppen P012/014/033, P019/027/028",
+  "next": "Unabhängige Schlussprüfung der acht A20-Pakete, danach HALT",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
-    "S1 A07/A16/A17/A18 · 23 BLOCKED. Executor offline (HTTP 502). Wiederaufnahme je AC im Bericht. Kein Live- oder Produktnachweis durch V8-Teilproben."
+    "S1 A07/A16/A17/A18 · 23 BLOCKED. Executor offline (HTTP 502). Wiederaufnahme je AC im Bericht. Kein Live- oder Produktnachweis durch V8-Teilproben.",
+    "A20 · Executor nach lokalen Läufen offline. Offene Wiederholungen und technische Grenzen in den Berichten. Kein Deployment, keine Produktänderung."
   ],
   "supplement": {
     "commit": "bb08c380764099e92c85bfad614eff01f3df8a8e",
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 191,
-    "packages": 36,
-    "lines": 20644,
-    "bytes": 1110804,
+    "files": 235,
+    "packages": 44,
+    "lines": 25274,
+    "bytes": 1307718,
     "criteria": {
-      "PASS": 182,
-      "FINDING": 102,
-      "BLOCKED": 122,
+      "PASS": 231,
+      "FINDING": 136,
+      "BLOCKED": 135,
       "N/A": 26
     },
-    "findings": 43
+    "findings": 60
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -3255,6 +3292,110 @@
         "FINDING": 4,
         "N/A": 0
       }
+    },
+    "A20-P007": {
+      "files": 12,
+      "lines": 2765,
+      "bytes": 129514,
+      "packages": 1,
+      "findings": 4,
+      "criteria": {
+        "PASS": 3,
+        "FINDING": 7,
+        "BLOCKED": 2,
+        "N/A": 0
+      }
+    },
+    "A20-P008": {
+      "files": 3,
+      "lines": 68,
+      "bytes": 2064,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 6,
+        "FINDING": 5,
+        "BLOCKED": 1,
+        "N/A": 0
+      }
+    },
+    "A20-P012": {
+      "files": 1,
+      "lines": 191,
+      "bytes": 9246,
+      "packages": 1,
+      "findings": 1,
+      "criteria": {
+        "PASS": 9,
+        "FINDING": 3,
+        "BLOCKED": 0,
+        "N/A": 0
+      }
+    },
+    "A20-P014": {
+      "files": 3,
+      "lines": 288,
+      "bytes": 16219,
+      "packages": 1,
+      "findings": 3,
+      "criteria": {
+        "PASS": 7,
+        "FINDING": 4,
+        "BLOCKED": 1,
+        "N/A": 0
+      }
+    },
+    "A20-P019": {
+      "files": 12,
+      "lines": 693,
+      "bytes": 23404,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 7,
+        "FINDING": 3,
+        "BLOCKED": 2,
+        "N/A": 0
+      }
+    },
+    "A20-P027": {
+      "files": 1,
+      "lines": 53,
+      "bytes": 1150,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 5,
+        "FINDING": 6,
+        "BLOCKED": 1,
+        "N/A": 0
+      }
+    },
+    "A20-P028": {
+      "files": 11,
+      "lines": 550,
+      "bytes": 14648,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 4,
+        "FINDING": 3,
+        "BLOCKED": 5,
+        "N/A": 0
+      }
+    },
+    "A20-P033": {
+      "files": 1,
+      "lines": 22,
+      "bytes": 669,
+      "packages": 1,
+      "findings": 1,
+      "criteria": {
+        "PASS": 8,
+        "FINDING": 3,
+        "BLOCKED": 1,
+        "N/A": 0
+      }
     }
   },
   "counts_scope": "Dokumentierte Pakete einschliesslich PENDING_REVIEW. Freigabestand je Paket separat.",
@@ -3282,6 +3423,29 @@
       "A20-P027",
       "A20-P028",
       "A20-P033"
-    ]
+    ],
+    "final_heads": {
+      "audit/p2-7c07daa1-s2": "102b147561812eae2d7594ab80c2abf355997622",
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/p2-7c07daa1-s1": "0e1d08d607171cdec1d293e957fd431e61328221",
+      "audit/p2-7c07daa1-s5": "689328c59e99df7ce0532e4d3a0e8e9e03cfddeb",
+      "audit/p2-7c07daa1-s4": "153effa3436b319c931a0ad9e469aa44f2a22926",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "audit/p2-7c07daa1-s3": "5f3fcaafd60eed53d0d7513182e60d00546948f2"
+    },
+    "recheck": "A18 und A19 weiter exakt 55/55. Alle Nachbarn ohne Divergenz fortgeschritten. S4 fünf A18-Belegreferenzen neu an 5659fb60a87b23e5d545c916eef1c4a78312c7ee, einzeln auf Abstammung, unveränderte Blobs und Review geprüft. P013 neuer Nachtrag zum Node-26-Importtest ändert keine D-Helmaussage. Sonstige Vorgängerberichte und Belegzuordnungen unverändert."
+  },
+  "counts_A20": {
+    "files": 44,
+    "packages": 8,
+    "lines": 4630,
+    "bytes": 196914,
+    "findings": 17,
+    "criteria": {
+      "PASS": 49,
+      "FINDING": 34,
+      "BLOCKED": 13,
+      "N/A": 0
+    }
   }
 }
