@@ -1156,59 +1156,187 @@
     },
     {
       "id": "A20-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P004.md",
+      "evidence_commit": "640d11a25d18e016a91c7818648c5427ceb3ed69",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A20-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P016.md",
+      "evidence_commit": "e593eed942fa56a5da9e59e23df649ec74fb5f7d",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A20-P020",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P020.md",
+      "evidence_commit": "1d0536d22a7fcad5e580f4bf386ded718d5f220f",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A20-P022",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P022.md",
+      "evidence_commit": "b418b93017a29953abe935648fa9c1c2f2b870dc",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A20-P025",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P025.md",
+      "evidence_commit": "9900ef0d7b2c40ba72ce93ef0670e28ea48b3311",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A20-P026",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P026.md",
+      "evidence_commit": "329f4a72b4a3e1d9f9a00051d67ee147895bd7fa",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A20-P034",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A20-P034.md",
+      "evidence_commit": "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac",
       "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P002",
@@ -1820,15 +1948,15 @@
     }
   ],
   "counts": {
-    "files": 221,
-    "lines": 25366,
-    "bytes": 1200021,
-    "packages": 33,
-    "findings": 58,
+    "files": 257,
+    "lines": 31643,
+    "bytes": 1424211,
+    "packages": 40,
+    "findings": 70,
     "criteria": {
-      "PASS": 197,
-      "FINDING": 120,
-      "BLOCKED": 69,
+      "PASS": 233,
+      "FINDING": 151,
+      "BLOCKED": 86,
       "N/A": 10
     }
   },
@@ -2549,15 +2677,15 @@
       }
     },
     "A20": {
-      "files": 0,
-      "lines": 0,
-      "bytes": 0,
-      "packages": 0,
-      "findings": 0,
+      "files": 36,
+      "lines": 6277,
+      "bytes": 224190,
+      "packages": 7,
+      "findings": 12,
       "criteria": {
-        "PASS": 0,
-        "FINDING": 0,
-        "BLOCKED": 0,
+        "PASS": 36,
+        "FINDING": 31,
+        "BLOCKED": 17,
         "N/A": 0
       }
     }
@@ -4301,9 +4429,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "next": "A20-P004",
-  "resume": "A20 am jeweiligen Beleg prüfen. Keine Produktänderungen.",
+  "resume": "Nur sieben A20-Pakete am jeweiligen evidence_commit unabhängig mit D prüfen. K01–12, 36 Dateien, 6277 Zeilen, Register und Proben einschliesslich P016 CAS, P034 und Plattform-Render. Beanstandungen erneut bestätigen lassen. Danach Status sichern und anhalten.",
   "history_R4": {
     "current_section": {
       "files": 54,
@@ -4420,20 +4548,75 @@
     "verified": "A01/A02 zentral REVIEWED, K08 A01-P001 bleibt separat S1. Alle fünf Stränge ab 7c07daa1 auf D. 176 eindeutige CROSS_CHECKED, review.commit = evidence_commit, result bestätigt, Vorfahr und git diff --quiet bis zur jeweiligen Spitze pro Bericht. A03/04/05/06/07/15/16/17/18/19 vollständig 28/28/7/3/6/30/5/14/21/34. A08 verlangt A05+A07, A20 A18+A19. Keine entscheidungsrelevante Abweichung. D→E separat, betroffen values.yaml und main.go (Preview/Playwright)."
   },
   "current_section": {
-    "files": 12,
-    "lines": 1001,
-    "bytes": 74413,
-    "packages": 1,
-    "findings": 2,
+    "files": 48,
+    "lines": 7278,
+    "bytes": 298603,
+    "packages": 8,
+    "findings": 14,
     "criteria": {
-      "PASS": 6,
-      "FINDING": 5,
-      "BLOCKED": 1,
+      "PASS": 42,
+      "FINDING": 36,
+      "BLOCKED": 18,
       "N/A": 0
     },
     "ids": [
-      "A08-P002"
+      "A08-P002",
+      "A20-P004",
+      "A20-P016",
+      "A20-P020",
+      "A20-P022",
+      "A20-P025",
+      "A20-P026",
+      "A20-P034"
     ],
-    "confirmed": 1
+    "confirmed": 1,
+    "heads_before_status": [
+      [
+        "main",
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "Update production Argo applications"
+      ],
+      [
+        "audit/phase-0-fc0d0764",
+        "7c07daa1c9af1c3225fdb651c5def62c90726156",
+        "docs(audit): verify phase 2.2.1 evidence and record remaining CI depen"
+      ],
+      [
+        "audit/p2-7c07daa1-s1",
+        "3247c9b733641500d8a1db995cb091dcdff86dd1",
+        "S1 A20-P014 – Prism-Identitäten, Dienste und Workloads auf D, Gegenprü"
+      ],
+      [
+        "audit/p2-7c07daa1-s2",
+        "102b147561812eae2d7594ab80c2abf355997622",
+        "audit(S2): sieben A20-Pakete unabhängig bestätigt, Stopp nach Auftrag"
+      ],
+      [
+        "audit/p2-7c07daa1-s3",
+        "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
+        "S3 · A20-P036 · Speicher, Registry und Identitätsdienste"
+      ],
+      [
+        "audit/p2-7c07daa1-s4",
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "S4 · Ausführungsreihenfolge und Retry präzisiert · zehn Vorgänge abgeg"
+      ],
+      [
+        "audit/p2-7c07daa1-s5",
+        "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac",
+        "S5 · A20-P034 · Rollen und Standort-Overlays"
+      ]
+    ],
+    "predecessors": "Seit Start S1–3 Fortschritt ohne Änderung der 176 Vorgängerberichte und ihrer Zuordnungen in diesen Strängen. S4 zehn Bestätigungen auf 5659fb60a87b23e5d545c916eef1c4a78312c7ee, alle CROSS_CHECKED, gültiger Vorfahr ohne nachfolgende Berichtsänderung bis 6f35f054. Nur A18-P013 ergänzt, bestätigt A08-P002 F02 zur Node-26-Importgrenze. Bei Konsolidierung zusammenführen. main und Basis unverändert.",
+    "review_limit": "Vor Executor-Ausfall unabhängig wiederholte Teilproben zu Go, Helm, Nova, LiteLLM und Generator. Kein unabhängiges Urteil am A20-Beleg. Wiederholte Reaktivierung des Prüfers fehlgeschlagen (CCA). P016 aus Ergebnissen und D rekonstruiert. CSV REVIEWED bezeichnet die Erstprüfung. counts umfasst auch PENDING_REVIEW. 33 CROSS_CHECKED, 7 PENDING_REVIEW, 92 OPEN."
+  },
+  "review_summary": {
+    "A08-P002": {
+      "reviewer": "independent S5 review",
+      "commit": "90508b2088bb14d36980b9f79ec5cb53d9dbb264",
+      "result": "CROSS_CHECKED",
+      "scope": "Unabhängig am Beleg. 12 D-OIDs, K01–12, Register, AC1/3 und Fan-in, zweite Lauf-ID und Wiedererwerb. AC2 Node 26.15.0 2/23 und 21 Aktivierungsfehler, AC4 Marker 24.24.0 gegen nextTick vor Import bei 26.15.0 bestätigt. Keine vollständige 24er-Suite, unbeschränkte Abbrüche, echte Adapter- oder 10-GB-Last wiederholt."
+    },
+    "A20": "Vor Executor-Ausfall unabhängig wiederholte Teilproben zu Go, Helm, Nova, LiteLLM und Generator. Kein unabhängiges Urteil am A20-Beleg. Wiederholte Reaktivierung des Prüfers fehlgeschlagen (CCA). P016 aus Ergebnissen und D rekonstruiert. CSV REVIEWED bezeichnet die Erstprüfung. counts umfasst auch PENDING_REVIEW. 33 CROSS_CHECKED, 7 PENDING_REVIEW, 92 OPEN."
   }
 }
