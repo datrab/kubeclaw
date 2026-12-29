@@ -33,7 +33,7 @@
       "id": "A03-P003",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A03-P003.md",
-      "evidence_commit": "9f2bb8e8b16ddc93b888d860dadad670c7cc9b34",
+      "evidence_commit": "718abf25ab44f26f1d350228e351917662062b14",
       "review": null,
       "blocked": [],
       "remaining": "AC33-C/D, tsc und externe Leser"
@@ -1141,5 +1141,100 @@
     },
     "findings": 5
   },
-  "state": "PENDING_REVIEW"
+  "state": "PENDING_REVIEW",
+  "gate": {
+    "heads": {
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "audit/p2-7c07daa1-s1": "718abf25ab44f26f1d350228e351917662062b14",
+      "audit/p2-7c07daa1-s2": "342307c4de2be8a739bb23e9e2d7c84e326904b6",
+      "audit/p2-7c07daa1-s3": "1d17346af48ddf355a3bae88b4600af2f6432a8f",
+      "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
+      "audit/p2-7c07daa1-s5": "b64f0cfb72bbc565312890e3ec3a508a8b952118"
+    },
+    "required": [
+      "A03-P001",
+      "A03-P002",
+      "A03-P003",
+      "A03-P004",
+      "A03-P005",
+      "A03-P006",
+      "A03-P007",
+      "A03-P008",
+      "A03-P009",
+      "A03-P010",
+      "A03-P011",
+      "A03-P012",
+      "A03-P013",
+      "A03-P014",
+      "A03-P015",
+      "A03-P016",
+      "A03-P017",
+      "A03-P018",
+      "A03-P019",
+      "A03-P020",
+      "A03-P021",
+      "A03-P022",
+      "A03-P023",
+      "A03-P024",
+      "A03-P025",
+      "A03-P026",
+      "A03-P027",
+      "A03-P028"
+    ],
+    "other_confirmed": {
+      "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
+      "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+      "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
+      "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
+      "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+      "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+      "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+      "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+      "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+    },
+    "pending": {
+      "S2": [
+        "A03-P011",
+        "A03-P012",
+        "A03-P013"
+      ],
+      "S3": [
+        "A03-P002",
+        "A03-P014",
+        "A03-P015",
+        "A03-P018",
+        "A03-P019"
+      ],
+      "S4": [],
+      "S5": [
+        "A03-P024",
+        "A03-P025",
+        "A03-P026",
+        "A03-P027",
+        "A03-P028"
+      ]
+    },
+    "unverified": [],
+    "missing": [
+      "A03-P002",
+      "A03-P011",
+      "A03-P012",
+      "A03-P013",
+      "A03-P014",
+      "A03-P015",
+      "A03-P018",
+      "A03-P019",
+      "A03-P024",
+      "A03-P025",
+      "A03-P026",
+      "A03-P027",
+      "A03-P028"
+    ],
+    "duplicates": [],
+    "unassigned": [],
+    "prerequisites": "A04 requires A02 REVIEWED + A03. A03 not centrally reviewed. Missing lists concern other branches. S1 evidence in packages.",
+    "next": "A04-P003 erst nach vollständiger Bestätigung. Sämtliche späteren S1-Gebiete hängen transitiv von A03 ab."
+  },
+  "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung."
 }
