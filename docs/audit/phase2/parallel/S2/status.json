@@ -3,215 +3,135 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A07-P002",
+  "next": "A03-P004",
   "packages": [
     {
       "id": "A03-P004",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P004.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "15dcff68f441d98dff926f72ce721ccac87df9f9",
-        "result": "CROSS_CHECKED",
-        "scope": "Ohne Beanstandung. K01–12 (8 PASS/4 FINDING), 5 OIDs/521 Zeilen, F01/02, Verbraucher. AC1–5 wiederholt, TS 0, 6/6, v2/v3, Selektor und Mixed-Revision. Kein Forge-/Journal-/Live-Lauf oder npm ci. Reale Häufigkeit offen."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "15dcff68f441d98dff926f72ce721ccac87df9f9"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P007",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P007.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-        "result": "CROSS_CHECKED",
-        "scope": "Nach Korrektur bestätigt. K01–12 je 8 PASS/4 FINDING. P007 und P008 zusammen 24 OIDs/581 Zeilen, Zuständigkeiten, CSV, 14 eindeutige Schemapaare und Verweise stimmen. AC-E/R/S/C/V/T wiederholt, keine Browser-, Deployment-, npm-ci- oder echte Provider-Ausführung jenseits lokaler Eingabeprüfung."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "121020fe3f082011a459bc2ecc636ac8d3ead035"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P008",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P008.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-        "result": "CROSS_CHECKED",
-        "scope": "Nach Korrektur bestätigt. K01–12 je 8 PASS/4 FINDING. P007 und P008 zusammen 24 OIDs/581 Zeilen, Zuständigkeiten, CSV, 14 eindeutige Schemapaare und Verweise stimmen. AC-E/R/S/C/V/T wiederholt, keine Browser-, Deployment-, npm-ci- oder echte Provider-Ausführung jenseits lokaler Eingabeprüfung."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "121020fe3f082011a459bc2ecc636ac8d3ead035"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P009",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P009.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt. K01–12 (7 PASS/5 FINDING), 12 OIDs/2766 Zeilen, Q003/Q005/F01. AC09-A–D wiederholt inkl. EPERM bei fsync und separater 3 Wire-Verträge. Kein Linux-Store, npm ci, Cluster oder Live-Provider. P010-F01 im Register vorab enthalten, separat zu prüfen."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P010",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P010.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt. 12 OIDs/400 Zeilen K01–12 9 PASS/3 FINDING. F01 eindeutig. AC10-A/B/C inkl. Doppelpfad, sechs Leervorlagen und Security-Pflichtport wiederholt, keine Produkt-Provider/Cluster- oder realen Scans."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "e9c658c6de4079a4d9d93dcb453dd6963886d202"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P011",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P011.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt. K01–12 8 PASS/3 FINDING/1 N/A, 2 OIDs/15 Zeilen, Register. AC11-A/B/C wiederholt inklusive TS2591 → 0 → TS2353, Originaltest, Kontrollkopie, Grenzwerte, Abbruch vor browser.visual. Keine echte Capture, npm ci oder Live-Systeme."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P012",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P012.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "de85b65e52852314b144c18a08eb4b5c64a60502",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt, 12 OIDs/3143 Zeilen, K01–K12 9 PASS/3 FINDING, F01 und F02. AC12-A–E wiederholt inkl. Generator-Drift und Bytes, 96 Definitionen, V2 CPU-bytes, V3 2049/13 Tasks und 0, Recovery, 3/3 Reservierungen. Kein echtes cgroup v2 (ENOENT bestätigt), Cluster oder npm ci."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "de85b65e52852314b144c18a08eb4b5c64a60502"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A03-P013",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A03-P013.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt. K01–12 9 PASS/3 FINDING, 5 OIDs/753 Zeilen und F01. AC13-A–F wiederholt, 12 Definitionen, 5 Zustände, 5 Events/2 Logs, 7/7 CPU, 2/3 native, reale Cgroup ENOENT unverändert. 7000 statt 2000 ms in v1 und +5000 ms in v2/v3 akzeptiert. Keine echte Kernel-, Crash-, verteilte Vertrauens- oder npm-ci-Prüfung."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A04-P010",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A04-P010.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
-        "result": "CROSS_CHECKED",
-        "scope": "1 OID/3 Zeilen, 7 PASS/2 FINDING/3 N/A, F01 und tatsächliche Implementierungs-/Checkpoint-Pfade geprüft. AC10-A/B/C wiederholt, inkl. EPERM bei fsync, Ablehnungen und Map-Retry. Keine physischen Recovery-/Lock- oder Live-Prüfungen."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A04-P018",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A04-P018.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "13addb197880bd271c3fb2b7c852543bd6198794",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt, 3 OIDs/88 Zeilen 7 PASS/5 FINDING. AC18-A/B wiederholt, 20× TS2591, 1× TS2322, --types node 0, 14 gleiche Deklarationen und Journal-EPERM. Kein Linux-Store oder npm ci."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "13addb197880bd271c3fb2b7c852543bd6198794"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A04-P019",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A04-P019.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "fe4311a93240864d368a476303d1c6cb01007ba5",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt, 12 OIDs/743 Zeilen, K01–12 8 PASS/4 FINDING. AC19-A–D und AC19-R wiederholt einschliesslich zweiter abgewiesener Genehmigung mit vorgeladenem Checkpoint, 64 Stellen, Snapshot v3/v4, Effektkonflikt und Sortierung. AC19-E bestätigt 3/4 Cache, EPERM Hardlink und fsync, tiktoken fehlt, isolierter SDK/Foundation-Vergleich grün. Kein dauerhaftes Linux-Replay, kein echtes Forge-Backend."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "fe4311a93240864d368a476303d1c6cb01007ba5"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A04-P021",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A04-P021.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt. 1/1 Blob, 30 Zeilen, 10 PASS/1 FINDING/1 N/A. AC21-A–D wiederholt. Originaltest grün, Sollwert via node:crypto identisch, abweichende 3 scheitert in Zeile 5, beide toJSON-Zähler 0. F01 P3 schlüssig, keine weiteren Locales."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A04-P024",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A04-P024.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "8000aa54a47e5af2039db6dec90725110e63855a",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt, 4 OIDs/144 Zeilen, 8 PASS/3 FINDING/1 BLOCKED. AC24-A–E Einzelprozess, Kommentar, 1000 Ticks, Environment und Long-Path-Fehler COMMAND_OUTPUT_LIMIT_EXCEEDED wiederholt (cwd im 128-Byte-Output). Beide vollständigen Linux-Prozessgruppentests nicht gestartet, /proc fehlt, keine Freigabe für Cleanup."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "8000aa54a47e5af2039db6dec90725110e63855a"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A04-P026",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A04-P026.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
-        "result": "CROSS_CHECKED",
-        "scope": "Bestätigt, 11 OIDs/376 Zeilen, 8 PASS/3 FINDING/1 BLOCKED K10. AC01–04 und AC05 Teilproben inkl. Loopback-EACCES und 9 In-Memory-RESP-Fälle reproduziert. Kein nativer Redis/XRANGE, TCP-Erfolg, TLS oder npm ci."
-      },
-      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
-      "evidence_commit": "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A05-P001",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A05-P001.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "9e3a18ff67291723d4774b9533efe8c949842907",
-        "result": "CROSS_CHECKED",
-        "scope": "1 Blob, 93 Zeilen, 8’639 Bytes, 12 PASS bezogen auf Lock. AC5 93/93 h1 und Negativkontrolle, AC6 Verify und tidy -diff 0 unabhängig. AC7 beide Autorenartefakte unabhängig nachgerechnet, je 8660221 Bytes und identischer SHA256 12204f7b…a8a39. AC8 Race selbst ebenfalls 4/5 und 6 Launcher-Subtests grün, main_test.go:173 NATIVE_NRI_POLICY_NOT_TRUSTED. Ohne Wiederholung der Builds, externen Auflösung, Root-Fall oder NRI-Installation. Kein Laufzeiturteil."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "9e3a18ff67291723d4774b9533efe8c949842907"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A05-P002",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A05-P002.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "58215c81d8298b22806674ca22859994131f8074",
-        "result": "CROSS_CHECKED",
-        "scope": "3/22, 12 PASS. AC1 29 und ERR_PACKAGE_PATH_NOT_EXPORTED, AC2 5 Fortschritte/2 Logs, AC3 statisch 33/33. TSC ohne Endurteil, keine Hosttests. Nur Paketbeleg, keine Gebietsfreigabe. Später tsc -p skills/worker/core --pretty false --listFiles Exit 0 und genau 33 Worker-Core-Einträge bestätigt."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "58215c81d8298b22806674ca22859994131f8074"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A07-P002",
@@ -359,81 +279,51 @@
     },
     {
       "id": "A15-P002",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A15-P002.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56",
-        "result": "CROSS_CHECKED",
-        "scope": "5/5 OIDs, 212 Zeilen, K01–12 alle PASS, Register geprüft. AC1 Bestand 3/3 grün, AC2 dokumentierte Übergabe und beide Ablehnungen in V8 nach TS-Typentfernung, AC3 je 3/3 Ziele. Kein Studio-Build, Root-Import ohne Playwright, Browser, Live-Provider oder vollständige Baseline wiederholt. Ergänzend AC2 unverändert in Node bestätigt."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A15-P008",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A15-P008.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "7950e652d2ec2164e7eed9ff4745b10ace1a020d",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–12 alle PASS, 2/2 OIDs, 205 Zeilen, Register, Abnehmer Engine und Storage. Domain 12/12, AC2 Ergebnis ABC, zwei identische Ausgaben, AC3 doppelte ID und leerer Batch zurückgewiesen, Quelle jeweils unverändert. Kein domain-storage/PGlite-Restore, Browser oder Live-Lauf."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A15-P014",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A15-P014.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9",
-        "result": "CROSS_CHECKED",
-        "scope": "1 OID/90 Zeilen, K01–12 7 PASS/5 FINDING. AC1/2/4 Originalprojektor mit echtem Validator wiederholt, 1/0.5/0.25, Konflikt, Widerruf, 2 vs 1.9997. F01/02 und DOC-AP04-PREFERENCE-001 mit Entscheidung und Snapshot abgeglichen. AC3 DB und Live nicht wiederholt, Quality Teil der P028-Tests."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A15-P016",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A15-P016.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60",
-        "result": "CROSS_CHECKED",
-        "scope": "12/12 D-OIDs, 306 Zeilen, 9 PASS/3 FINDING, F01/F02 und Altvorgänge zugeordnet. AC16-B/C wiederholt (fetch-Ersatz, Claims 1→2 trotz stop, 2,1 Mio Zeichen ohne Signal, 409), Prompt-, Session- und Chatgrenzen. AC16-D/E/F statisch einschliesslich fehlendem capabilityProfile in CRD und artifact.architectureDigest im Notification-Test. AC16-A, pg-Doppel, YAML-Rendering, Notification-Lauf nicht separat wiederholt. Keine echte Datenbank, Gateway-, Cluster- oder HTTP-Freigabe."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A15-P023",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A15-P023.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b",
-        "result": "CROSS_CHECKED",
-        "scope": "12/888, 7 PASS/4 FINDING/1 BLOCKED. AC23-B wiederholt mit ignoriertem Grid-Label, Typwechsel, Kindtext, Revision, Blatt und HTTP-Fehlern. K09 Wachstumsrisiko ohne Latenzfreigabe. AC23-A Browser, SSR, Vite nicht separat wiederholt. Nur Paketbeleg, keine Gebietsfreigabe."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A15-P028",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A15-P028.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
-        "result": "CROSS_CHECKED",
-        "scope": "9 PASS/3 FINDING mit verifizierten Test-OIDs. Katalog 9+1 und CSV korrigiert, AC28-D 77 grün und zwei Dateifehler, AC28-B Filter 7/7 sowie AC28-C Objektkopie und ENOENT bestätigt, kein nativer SQL-Restore. AC28-E selbst wiederholt, session-chat 4/4 (12286 ms), storage 4/4 (7310 ms), Exit 0/0. Alle 83 Fälle unabhängig über mehrere Läufe erfolgreich. Kein grüner Einzelgesamtlauf."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A16-P003",
@@ -501,94 +391,59 @@
     },
     {
       "id": "A19-P005",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P005.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-        "result": "CROSS_CHECKED",
-        "scope": "11 PASS/1 BLOCKED K09. Alle 5 Regenerat-OIDs und vollständigen Mengen, 836 Sätze nur in D, 0 neu oder abweichend, 502 Pinpaare und tidy-Zeilen aus den Diffs bestätigt. 610/544 Paare aus den JSON-Protokollen geprüft. Kubectl ohne Cluster mit --client v1.35.12 und unbekannter Option 1 bestätigt. AC4 Buildpfade zuvor mit protokolliertem go positiv und negativ geprüft. Keine Wiederholung nativer Builds, kalter Auflösung, externer Quellen. Kein Herkunfts-, Durchsatz- oder Imageurteil."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A19-P009",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P009.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
-        "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 34 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe. Nachprüfung 267d7c0d: Modullogs und --version 3.4.0+dev bzw. v3.15.0 bestätigt. Nova-Tools identische D-Dateien, Installationslog 170 und depcruise/knip/jscpd unabhängig 18.9.1/6.55.0/5.4.3. Kein erneuter Bau, npm ci oder Kaltstart. Aktuell 11 PASS/1 BLOCKED K09."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A19-P011",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P011.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
-        "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 6 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe. Nachprüfung 267d7c0d: Modullogs und --version 3.4.0+dev bzw. v3.15.0 bestätigt. Nova-Tools identische D-Dateien, Installationslog 170 und depcruise/knip/jscpd unabhängig 18.9.1/6.55.0/5.4.3. Kein erneuter Bau, npm ci oder Kaltstart. Aktuell 11 PASS/1 BLOCKED K09."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A19-P012",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P012.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-        "result": "CROSS_CHECKED",
-        "scope": "11 PASS/1 BLOCKED K09. Alle 5 Regenerat-OIDs und vollständigen Mengen, 836 Sätze nur in D, 0 neu oder abweichend, 502 Pinpaare und tidy-Zeilen aus den Diffs bestätigt. 610/544 Paare aus den JSON-Protokollen geprüft. Kubectl ohne Cluster mit --client v1.35.12 und unbekannter Option 1 bestätigt. AC4 Buildpfade zuvor mit protokolliertem go positiv und negativ geprüft. Keine Wiederholung nativer Builds, kalter Auflösung, externer Quellen. Kein Herkunfts-, Durchsatz- oder Imageurteil."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A19-P015",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P015.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d",
-        "result": "CROSS_CHECKED",
-        "scope": "2 D-OIDs/47 Zeilen, K01–12 12 PASS, Register und beide Prism-Dockerfiles geprüft. AC1 Bestand 1/1 sowie 12/12 Digest- und Änderungsproben. AC2 isoliert mit Fake apt und Scratch-Quellen 20260315T000000Z, HTTP→HTTPS und Aufräumen, Update-, Install- und Upgrade-Abbruch je Exit 32 bestätigt. Kein echtes APT, SBOM, Doppelbuild, Native-Wheel-Test oder Resolverlauf. IFR-21-001 offen."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A19-P017",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P017.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
-        "result": "CROSS_CHECKED",
-        "scope": "1/19, 11 PASS/1 BLOCKED. AC1 alle zwölf dreifach gebunden, ajv/ws einzeln erkannt, AC2 131 identische/88 fehlende Cache-Archive. Kein npm ci oder CLI-Lauf. Nur Paketbeleg, keine Gebietsfreigabe. Nachprüfung 267d7c0d: Modullogs und --version 3.4.0+dev bzw. v3.15.0 bestätigt. Nova-Tools identische D-Dateien, Installationslog 170 und depcruise/knip/jscpd unabhängig 18.9.1/6.55.0/5.4.3. Kein erneuter Bau, npm ci oder Kaltstart. Aktuell 12 PASS."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A19-P027",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S2/A19-P027.md",
-      "review": {
-        "reviewer": "kontrolle",
-        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-        "result": "CROSS_CHECKED",
-        "scope": "11 PASS/1 BLOCKED K09. Alle 5 Regenerat-OIDs und vollständigen Mengen, 836 Sätze nur in D, 0 neu oder abweichend, 502 Pinpaare und tidy-Zeilen aus den Diffs bestätigt. 610/544 Paare aus den JSON-Protokollen geprüft. Kubectl ohne Cluster mit --client v1.35.12 und unbekannter Option 1 bestätigt. AC4 Buildpfade zuvor mit protokolliertem go positiv und negativ geprüft. Keine Wiederholung nativer Builds, kalter Auflösung, externer Quellen. Kein Herkunfts-, Durchsatz- oder Imageurteil."
-      },
-      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
+      "review": null,
+      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
+      "evidence_commit": null
     },
     {
       "id": "A20-P001",
@@ -1378,42 +1233,22 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 29,
-    "files": 161,
-    "lines": 16231,
-    "bytes": 879646,
-    "blocks": 29,
-    "new_findings": 25,
-    "existing": [
-      "Q003",
-      "Q005"
-    ],
-    "cross_checked": 29,
+    "reviewed": 0,
+    "files": 0,
+    "lines": 0,
+    "bytes": 0,
+    "blocks": 0,
+    "new_findings": 0,
+    "existing": [],
+    "cross_checked": 0,
     "criteria": {
-      "PASS": 273,
-      "FINDING": 62,
-      "BLOCKED": 8,
-      "N/A": 5
+      "PASS": 0,
+      "FINDING": 0,
+      "BLOCKED": 0,
+      "N/A": 0
     }
   },
-  "review_summary": {
-    "A03": {
-      "commit": "a92180e0ddebf74d2105d7323c44903b30c5bf4a",
-      "result": "CROSS_CHECKED",
-      "scope": "Ohne Beanstandung. Alle 8 Berichte bytegleich zu geprüften Commits, 72 D-Blobs/8 Einheiten/8’179 Zeilen/289’758 Bytes, 96 K-Werte 66 PASS, 29 FINDING, 1 begründetes N/A, 0 BLOCKED. CSV-Originalspalten, IDs, OIDs, Paketgrenzen, Verweise und Commitbindung geprüft, 10 neue + Q003/Q005, alle 153 Auftrags-IDs/821 Dateien zugeordnet, 145 OPEN. P010-F01 aufgelöst, P007/8 korrigiert. Kritische AC-Wiederholungen gemäss Einzelurteilen. Windows fsync EPERM und cgroup ENOENT bleiben technische Grenzen. Kein npm ci, Linux-Store, echter Crash, Live-Cluster, Browser- oder Forge-Lauf. Keine Gesamtfreigabe."
-    },
-    "A04": {
-      "commit": "1b86db3ea04304e8259f6b7acf385c66815ba757",
-      "result": "CROSS_CHECKED",
-      "scope": "CROSS_CHECKED ohne Beanstandung an 1b86db3ea04304e8259f6b7acf385c66815ba757. Alle 14 Berichte unverändert und an Einzelbelege gebunden. Drei Register bytegleich 74c84aa6, Spalten, OIDs, Pfade und Verweise geprüft (P026-F02 ausdrücklich via F01/F02). A04 S2 6/6, 32 Dateien, 1’384 Zeilen, 70’818 Bytes, 9 neue Befunde, 72 K mit 48 PASS/18 FINDING/2 BLOCKED/4 N/A. Gesamt 14 von 153, 104 von 821, 9’563 Zeilen/360’576 Bytes, 19 neue + Q003/Q005, 168 K mit 114/47/2/5, 139 OPEN. Fehlmengen und Abhängigkeiten gegen zentrale Register sowie A04 an fünf fixierten Spitzen geprüft, genau 22 A04 ausstehend, kein weiteres eigenes Gebiet frei. WARTET gerechtfertigt. AC-Wiederholungen gemäss Einzelurteilen. Kein npm ci, dauerhafter Linux-Replay/Crash, /proc-Prozessgruppen, cgroup, nativer Redis/TCP-Erfolg/TLS, Live-Forge/Cluster/Browser oder weitere Locales. Keine technische Gesamtfreigabe."
-    },
-    "A05_A15_A19": {
-      "commit": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
-      "reviewer": "kontrolle",
-      "result": "CROSS_CHECKED",
-      "scope": "8e048cd08afa00bf56598a56f64178c3dc8c08ae CROSS_CHECKED ohne Beanstandung für die S2-Lieferung. Alle 29 Berichte und Nachtrag bytegleich zu geprüften Belegen. Einzelcommit, Review, Status, Original-CSV-Spalten, Paketgrenzen, D-OIDs und Verweise geprüft. 56/56 eindeutige Vorgänger nach S5-Neubewertung auch unabhängig mit Beleg- und Spitzenblobs bestätigt. Neu 15 Pakete, 57 Dateien, 6’668 Zeilen, 519’070 Bytes. A05 24 PASS, A15 56 PASS/15 FINDING/1 BLOCKED, A19 79 PASS/5 BLOCKED. Gesamt 29/153 Pakete, 161/821 Dateien, 16’231 Zeilen, 879’646 Bytes, 348 K mit 273 PASS/62 FINDING/8 BLOCKED/5 N/A. 25 neue Befunde plus Q003/Q005, 124 OPEN. Wiederholt gemäss Einzelurteilen einschliesslich NRI 93/93, Race 4/5 ohne Root-Fall, 33 TS-Dateien, Prism 83 Fälle über mehrere Läufe, Präferenz-, Claim-, Adapter- und Katalogproben, Prozessgruppen, Lock-, CLI- und Fake-Go-Proben. Fünf Go-Regenerate als echte Teilmengen mit 836 zusätzlichen D-Sätzen bestätigt. Nicht eigenständig wiederholt wurden vollständige native Builds, Kaltauflösung, npm ci, Browser/SSR, vollständige Wiederherstellung, nativer Redis, Image/SBOM, Cluster und echte Gateway-/Forge-Läufe. Agent-Bridge offen. K09 keine Leistungsfreigabe. Kein Gesamt- oder Betriebsurteil."
-    }
-  },
+  "review_summary": {},
   "gate": {
     "A03": {
       "area": "A03",
@@ -2403,8 +2238,8 @@
       "A23"
     ]
   },
-  "state": "WARTET",
-  "resume": "Alle fünf Stränge und die zentralen Spitzen neu lesen, fehlende Vorgänger und unveränderte Prüfurteile abgleichen. A07-P002, A07-P006, A16-P003 sowie die S2-Pakete A17 und A18 nach vollständiger Bestätigung aller drei A06-Pakete prüfen. Vorher jedes sonst unabhängig freigegebene Gebiet nach previous und depends_on berücksichtigen. Keine technische Gesamtfreigabe.",
+  "state": "IN_PROGRESS",
+  "resume": "R2 laufend. Originalbelege am historischen Commit. Register mit letztem konsolidiertem Stand bis zur erneuten unabhängigen Bestätigung. Neue Bewertungen gehen dem historischen Text vor.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -3455,5 +3290,35 @@
     "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
   },
   "recheck_required": [],
-  "scope_note": "Paketurteile und K-Werte sind getrennt. Nur eigener Umfang. Nachträge zu Linux und Beleggrenzen in Nachtrag-Linux.md. S5-Neubewertung abgeschlossen. Alle unveränderten Einzelberichte beziehen sich auf ihren jeweiligen Prüfzeitpunkt."
+  "scope_note": "Paketurteile und K-Werte sind getrennt. Nur eigener Umfang. Nachträge zu Linux und Beleggrenzen in Nachtrag-Linux.md. S5-Neubewertung abgeschlossen. Alle unveränderten Einzelberichte beziehen sich auf ihren jeweiligen Prüfzeitpunkt.",
+  "historical_review": {
+    "head": "2d14a160922d04e8042367e531e5a6d3a261875c",
+    "counts": {
+      "assigned": 153,
+      "files_assigned": 821,
+      "reviewed": 29,
+      "files": 161,
+      "lines": 16231,
+      "bytes": 879646,
+      "blocks": 29,
+      "new_findings": 25,
+      "existing": [
+        "Q003",
+        "Q005"
+      ],
+      "cross_checked": 29,
+      "criteria": {
+        "PASS": 273,
+        "FINDING": 62,
+        "BLOCKED": 8,
+        "N/A": 5
+      }
+    },
+    "reference": "status.json und Paketberichte an diesem Commit bleiben historische Belege und sind für R2 keine Freigabe."
+  },
+  "engineering_review": {
+    "scope": "R2 für alle 29 S2-Pakete und 348 Kriterien aus 2d14a160. Keine Übernahme eines früheren Urteils ohne Prüfung.",
+    "standard": "DT-Labs Engineering. PASS verlangt positiven Nachweis der konkreten Aussage auf D einschliesslich beobachtbarer Wirkung, Gegenprobe oder vollständigem Strukturabgleich. Keine Laufzeitbehauptung aus blossem Vorhandensein. Diagnose, Wiederanlauf, Isolation und Kosten gesondert beurteilen. Unbelegte relevante Wirkung BLOCKED mit konkreter Wiederaufnahme. Abweichung FINDING mit Ursache und Wirkung. N/A nur bei sachlicher Nichtanwendbarkeit.",
+    "architecture": "Aufgabe, Verbraucher, Folgen des Entfalls, Alternativen, Doppelungen, Aufwand, Jobs, Abnahme und Rückweg. KEEP ist ebenso begründungspflichtig wie Ersatz oder Entfernung."
+  }
 }
