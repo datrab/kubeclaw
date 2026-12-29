@@ -28,3 +28,40 @@ Die folgende Bewertung ist ein Vorschlag. Es wurde kein Job ausgerollt. Ein Proz
 | A19-P005/009/011/012/015/017/027 · Einzelheiten und Alternativen in den sieben R2-Berichten. Die Arbeitskopien belegen konkrete lokale Eingaben, keine Identität zweier ausgelieferter Images. | Bindung im Build erhalten. Rollenspezifische Images gegen ein gemeinsames Image vergleichen, bevor ein zusätzlicher Imagezweig gepflegt wird. Compiler und Paketauflösung nicht je Auftrag duplizieren. | Gleiche Abnahmefälle, Fehlerdiagnosen, Erneuerungskosten, Download- und Startzeit sowie Rollback pro Digest vergleichen. Der frühere Digest bleibt der Rückweg. |
 
 Bei allen Optionen bleiben die bestehende Rechtevergabe, der Umgang mit unbestätigten Ergebnissen und die Wiederherstellung über Prozessgrenzen eigenständige Abnahmepunkte. Ein KEEP bezieht sich nur auf die genannte Funktion und ist keine unveränderte Freigabe ihrer Fehlerpfade.
+
+
+## Vergleich mit der ersten Bewertung
+
+Die Zellen zeigen die Anzahl der Kriterien vor und nach der Neubewertung. Die letzte Spalte nennt jede geänderte Einstufung. Die Begründung steht im jeweiligen Paketbericht.
+
+| Paket | PASS | FINDING | BLOCKED | N/A | Änderung |
+|---|---:|---:|---:|---:|---|
+| [A03-P004](A03-P004.md) | 8 → 7 | 4 → 4 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A03-P007](A03-P007.md) | 8 → 7 | 4 → 4 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A03-P008](A03-P008.md) | 8 → 7 | 4 → 4 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A03-P009](A03-P009.md) | 7 → 6 | 5 → 6 | 0 → 0 | 0 → 0 | K09 PASS → FINDING |
+| [A03-P010](A03-P010.md) | 9 → 9 | 3 → 3 | 0 → 0 | 0 → 0 | unverändert |
+| [A03-P011](A03-P011.md) | 8 → 7 | 3 → 3 | 0 → 1 | 1 → 1 | K09 PASS → BLOCKED |
+| [A03-P012](A03-P012.md) | 9 → 8 | 3 → 3 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A03-P013](A03-P013.md) | 9 → 8 | 3 → 4 | 0 → 0 | 0 → 0 | K05 PASS → FINDING |
+| [A04-P010](A04-P010.md) | 7 → 7 | 2 → 2 | 0 → 0 | 3 → 3 | unverändert |
+| [A04-P018](A04-P018.md) | 7 → 5 | 5 → 5 | 0 → 1 | 0 → 1 | K08 PASS → N/A, K09 PASS → BLOCKED |
+| [A04-P019](A04-P019.md) | 8 → 6 | 4 → 5 | 0 → 1 | 0 → 0 | K05 PASS → FINDING, K09 PASS → BLOCKED |
+| [A04-P021](A04-P021.md) | 10 → 9 | 1 → 2 | 0 → 0 | 1 → 1 | K05 PASS → FINDING |
+| [A04-P024](A04-P024.md) | 8 → 8 | 3 → 4 | 1 → 0 | 0 → 0 | K10 BLOCKED → FINDING |
+| [A04-P026](A04-P026.md) | 8 → 6 | 3 → 6 | 1 → 0 | 0 → 0 | K04 PASS → FINDING, K08 PASS → FINDING, K09 PASS → FINDING, K10 BLOCKED → PASS |
+| [A05-P001](A05-P001.md) | 12 → 11 | 0 → 0 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A05-P002](A05-P002.md) | 12 → 11 | 0 → 0 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A15-P002](A15-P002.md) | 12 → 10 | 0 → 0 | 0 → 1 | 0 → 1 | K06 PASS → N/A, K09 PASS → BLOCKED |
+| [A15-P008](A15-P008.md) | 12 → 11 | 0 → 0 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A15-P014](A15-P014.md) | 7 → 6 | 5 → 5 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A15-P016](A15-P016.md) | 9 → 7 | 3 → 5 | 0 → 0 | 0 → 0 | K07 PASS → FINDING, K08 PASS → FINDING |
+| [A15-P023](A15-P023.md) | 7 → 5 | 4 → 4 | 1 → 3 | 0 → 0 | K08 PASS → BLOCKED, K09 PASS → BLOCKED |
+| [A15-P028](A15-P028.md) | 9 → 9 | 3 → 3 | 0 → 0 | 0 → 0 | unverändert |
+| [A19-P005](A19-P005.md) | 11 → 10 | 0 → 1 | 1 → 1 | 0 → 0 | K07 PASS → FINDING |
+| [A19-P009](A19-P009.md) | 11 → 10 | 0 → 1 | 1 → 1 | 0 → 0 | K07 PASS → FINDING |
+| [A19-P011](A19-P011.md) | 11 → 10 | 0 → 1 | 1 → 1 | 0 → 0 | K07 PASS → FINDING |
+| [A19-P012](A19-P012.md) | 11 → 10 | 0 → 1 | 1 → 1 | 0 → 0 | K07 PASS → FINDING |
+| [A19-P015](A19-P015.md) | 12 → 6 | 0 → 4 | 0 → 2 | 0 → 0 | K02 PASS → FINDING, K07 PASS → FINDING, K08 PASS → BLOCKED, K09 PASS → BLOCKED, K11 PASS → FINDING, K12 PASS → FINDING |
+| [A19-P017](A19-P017.md) | 12 → 11 | 0 → 0 | 0 → 1 | 0 → 0 | K09 PASS → BLOCKED |
+| [A19-P027](A19-P027.md) | 11 → 10 | 0 → 1 | 1 → 1 | 0 → 0 | K07 PASS → FINDING |

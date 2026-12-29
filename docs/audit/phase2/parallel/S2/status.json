@@ -809,10 +809,15 @@
     },
     {
       "id": "A19-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P005.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-Dateien und 3673 Zeilen der fünf Pakete, alle Kriterien, fünf negative Pinlogs und F01 abgeglichen. buildkit und tflint go-list und Z. 66 sowie shfmt Fehlpfad eigenständig geprüft. Keine neue vollständige Binärprüfung. buildkitd ohne Ergebnis, buildctl und tflint ohne nachgewiesene Binaries. K10/11 nur aktive Lock-Bindung."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
       "criteria": [
         "PASS",
@@ -831,10 +836,15 @@
     },
     {
       "id": "A19-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P009.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-Dateien und 3673 Zeilen der fünf Pakete, alle Kriterien, fünf negative Pinlogs und F01 abgeglichen. buildkit und tflint go-list und Z. 66 sowie shfmt Fehlpfad eigenständig geprüft. Keine neue vollständige Binärprüfung. buildkitd ohne Ergebnis, buildctl und tflint ohne nachgewiesene Binaries. K10/11 nur aktive Lock-Bindung."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
       "criteria": [
         "PASS",
@@ -853,10 +863,15 @@
     },
     {
       "id": "A19-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P011.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-Dateien und 3673 Zeilen der fünf Pakete, alle Kriterien, fünf negative Pinlogs und F01 abgeglichen. buildkit und tflint go-list und Z. 66 sowie shfmt Fehlpfad eigenständig geprüft. Keine neue vollständige Binärprüfung. buildkitd ohne Ergebnis, buildctl und tflint ohne nachgewiesene Binaries. K10/11 nur aktive Lock-Bindung."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
       "criteria": [
         "PASS",
@@ -875,10 +890,15 @@
     },
     {
       "id": "A19-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P012.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-Dateien und 3673 Zeilen der fünf Pakete, alle Kriterien, fünf negative Pinlogs und F01 abgeglichen. buildkit und tflint go-list und Z. 66 sowie shfmt Fehlpfad eigenständig geprüft. Keine neue vollständige Binärprüfung. buildkitd ohne Ergebnis, buildctl und tflint ohne nachgewiesene Binaries. K10/11 nur aktive Lock-Bindung."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
       "criteria": [
         "PASS",
@@ -951,10 +971,15 @@
     },
     {
       "id": "A19-P027",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P027.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-Dateien und 3673 Zeilen der fünf Pakete, alle Kriterien, fünf negative Pinlogs und F01 abgeglichen. buildkit und tflint go-list und Z. 66 sowie shfmt Fehlpfad eigenständig geprüft. Keine neue vollständige Binärprüfung. buildkitd ohne Ergebnis, buildctl und tflint ohne nachgewiesene Binaries. K10/11 nur aktive Lock-Bindung."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
       "criteria": [
         "PASS",
@@ -1759,21 +1784,21 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 24,
-    "files": 155,
-    "lines": 12558,
-    "bytes": 542640,
-    "blocks": 24,
-    "new_findings": 30,
+    "reviewed": 29,
+    "files": 161,
+    "lines": 16231,
+    "bytes": 879646,
+    "blocks": 29,
+    "new_findings": 31,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 24,
+    "cross_checked": 29,
     "criteria": {
-      "PASS": 187,
-      "FINDING": 76,
-      "BLOCKED": 18,
+      "PASS": 237,
+      "FINDING": 81,
+      "BLOCKED": 23,
       "N/A": 7
     }
   },
