@@ -378,10 +378,15 @@
     },
     {
       "id": "A15-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P010.md",
       "evidence_commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A15"
+      },
       "remaining": "Erreichbarkeit, tatsächliche Publikation und Präferenzentscheid DOC-AP04-PREFERENCE-001",
       "original_commit": "09ab1771e96490d57dec3d1102d07188a57db321",
       "criteria": [
@@ -402,10 +407,15 @@
     },
     {
       "id": "A15-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P019.md",
       "evidence_commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A15"
+      },
       "remaining": "K10 AC19-N delegierter Testpool und produktionsgleiche Datenbank. Probe-Methode vereinheitlichen.",
       "original_commit": "d0fda46b440394da3437ccd8a69c8e66a3cc669c",
       "criteria": [
@@ -428,10 +438,15 @@
     },
     {
       "id": "A15-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P020.md",
       "evidence_commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A15"
+      },
       "remaining": "IFR-26-001 vollständige Wiederherstellung im separaten Dienst und native Rollenfolge laut S5-A15-P021-F01",
       "original_commit": "805201d3e1f43a08ab53efbccc7fe550ed3a3cf9",
       "criteria": [
@@ -454,10 +469,15 @@
     },
     {
       "id": "A15-P024",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P024.md",
       "evidence_commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A15"
+      },
       "remaining": "Reale Control-Sitzung, Ingress und physische Geräte nicht geprüft.",
       "original_commit": "d0c9dacaf60f9f00a04fcb420a53cdcfe20db398",
       "criteria": [
@@ -478,10 +498,15 @@
     },
     {
       "id": "A15-P025",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P025.md",
       "evidence_commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A15"
+      },
       "remaining": "Nachfolger nach Abschluss des Vorgängers, tatsächliche Gateway-Zulassung, Image und Live-Verkabelung bleiben getrennte Abnahmen.",
       "original_commit": "57094333fa19bcb6cf2a5a313830c82ddc9d6c9e",
       "criteria": [
@@ -502,10 +527,15 @@
     },
     {
       "id": "A15-P026",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P026.md",
       "evidence_commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A15"
+      },
       "remaining": "Kein Live-E2E und kein Controller-Erfolg. Die lokalen Tests prüfen Teilverträge. Reale Nova-Benachrichtigung samt Wait-ID bleibt Gegenstand von PRISM-NOVA-NOTIFICATION-001.",
       "original_commit": "6323a529ef77b4c6aa8a85b9532334fe6c643b6f",
       "criteria": [
@@ -1615,9 +1645,9 @@
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "audit/p2-7c07daa1-s2": "1c6158d93d7ab7320bb9bcf515c19f5761149955",
-      "audit/p2-7c07daa1-s3": "d0c9dacaf60f9f00a04fcb420a53cdcfe20db398",
-      "audit/p2-7c07daa1-s4": "b5697ed173407f1698fb3644a021d20f979e54f2",
+      "audit/p2-7c07daa1-s2": "267d7c0d34ccae3548c9a051d80765bed584fec6",
+      "audit/p2-7c07daa1-s3": "db158ae1c7ec8cde1e40f118c5f2929ea27961d1",
+      "audit/p2-7c07daa1-s4": "9065cf266561cb2742166361e6365347db2a78eb",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
@@ -1903,20 +1933,8 @@
         "commit": "709da8653f2e3c75b7f29f15aa72af68487f3684"
       },
       {
-        "id": "A19-P009",
-        "commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
-      },
-      {
-        "id": "A19-P011",
-        "commit": "9260d01b853147e43a6c98b0188cd9808439446f"
-      },
-      {
         "id": "A19-P012",
         "commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
-      },
-      {
-        "id": "A19-P017",
-        "commit": "da577b40282f9c981b12205871c83305880d18be"
       },
       {
         "id": "A19-P027",
@@ -2019,16 +2037,8 @@
         "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
       },
       {
-        "id": "A05-P001",
-        "commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
-      },
-      {
         "id": "A05-P002",
         "commit": "58215c81d8298b22806674ca22859994131f8074"
-      },
-      {
-        "id": "A15-P028",
-        "commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
       },
       {
         "id": "A03-P002",
@@ -2105,12 +2115,38 @@
       {
         "id": "A19-P034",
         "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A15-P010",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P019",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P020",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P024",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P025",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P026",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
       }
     ],
     "missing_by_area": {
       "A03": [],
       "A04": [],
-      "A05": [],
+      "A05": [
+        "A05-P001"
+      ],
       "A06": [
         "A06-P001",
         "A06-P002",
@@ -2224,12 +2260,7 @@
         "A14-P010"
       ],
       "A15": [
-        "A15-P010",
-        "A15-P019",
-        "A15-P020",
-        "A15-P024",
-        "A15-P025",
-        "A15-P026"
+        "A15-P028"
       ],
       "A16": [
         "A16-P001",
@@ -2277,7 +2308,11 @@
         "A18-P020",
         "A18-P021"
       ],
-      "A19": [],
+      "A19": [
+        "A19-P009",
+        "A19-P011",
+        "A19-P017"
+      ],
       "A20": [
         "A20-P001",
         "A20-P002",
@@ -2830,11 +2865,9 @@
         "A23"
       ]
     },
-    "next": "A06-P003",
+    "next": "A07-P001",
     "resume": "Alle previous und depends_on gegen vollständige Sollmenge auf D und aktuelle Belegcommits prüfen. Unabhängige Gebiete berücksichtigen.",
-    "available": [
-      "A06-P003"
-    ]
+    "available": []
   },
   "state": "IN_PROGRESS",
   "by_area": {
@@ -2927,5 +2960,6 @@
     "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden.",
     "resolution": "S5 f996a9c2a6fa06aa037223be8a0cf1311dd576d1 hat alle 23 Pakete neu bestätigt. 23 geänderte Berichte mit neuen Belegen abgeglichen. Die Querverweise S5-A05-P005-F01, S5-A15-P013-F01, S5-A15-P021-F01 und S5-A15-P027-F01 betreffen weiterhin dieselben Sachverhalte. A03 und A04 wieder je 28/28."
   },
-  "review_summary_A05": "A05-P006 CROSS_CHECKED ohne Beanstandung für 7b6cdae89693058af192c2cb75047c01649e715e, Status 8938d5bb1bca895fad5852818b0188378b134de8. Alle 9 D-OIDs, 979 Zeilen, 50’200 Bytes, Register, Verweise und 12 Kriterien bestätigt (9 PASS, 2 FINDING, K10 BLOCKED), ein P2. Unabhängige Kapazitätsprobe: 493-Byte-Reservierung bei 500-Byte-Grenze bleibt nach fehlgeschlagenem allocated bestehen, 4096 erlaubt Bindung. Reservierung, doppelte Freigabe und exakte Phasengrenze geprüft. AC05-W vollständig wiederholt, 26/38 bestanden, 10 fehlgeschlagen, 2 abgebrochen, keine Skips. Gegenüber dem Erstprüfer 5/10 Deadline und 6/7 Terminal unter wechselnder Last, kein stabiler Leistungsnachweis. AC05-P nicht separat wiederholt für unendliches Promise, Proxy, Ergebnisfelder und echten Node-Prozess mit synthetischen Zählern. Kein AC05-N, keine echte cgroup-v2-Zuordnung, keine produktive Wiederaufnahme oder Freigabe."
+  "review_summary_A05": "A05-P006 CROSS_CHECKED ohne Beanstandung für 7b6cdae89693058af192c2cb75047c01649e715e, Status 8938d5bb1bca895fad5852818b0188378b134de8. Alle 9 D-OIDs, 979 Zeilen, 50’200 Bytes, Register, Verweise und 12 Kriterien bestätigt (9 PASS, 2 FINDING, K10 BLOCKED), ein P2. Unabhängige Kapazitätsprobe: 493-Byte-Reservierung bei 500-Byte-Grenze bleibt nach fehlgeschlagenem allocated bestehen, 4096 erlaubt Bindung. Reservierung, doppelte Freigabe und exakte Phasengrenze geprüft. AC05-W vollständig wiederholt, 26/38 bestanden, 10 fehlgeschlagen, 2 abgebrochen, keine Skips. Gegenüber dem Erstprüfer 5/10 Deadline und 6/7 Terminal unter wechselnder Last, kein stabiler Leistungsnachweis. AC05-P nicht separat wiederholt für unendliches Promise, Proxy, Ergebnisfelder und echten Node-Prozess mit synthetischen Zählern. Kein AC05-N, keine echte cgroup-v2-Zuordnung, keine produktive Wiederaufnahme oder Freigabe.",
+  "review_summary_A15": "A15 CROSS_CHECKED für a15deac411f20f1ddf63da6476de81d1ec84aac1, Zuordnung 30991baa5d90aac0c86b7eb8fdb0c8dc8f449ea7 (nur status.json). 6/6 Pakete, 43/43 D-Blobs, 2910 Zeilen, 194555 Bytes, 72 Kriterien 55 PASS, 15 FINDING, K10 P019+P020 BLOCKED, 7 P2. AC20-T2 48/44 und AC26-T2 53/49 bestätigt, F02 und K04 stimmen. Selbst wiederholt P010 5 Recovery-Varianten, 5 Qualitätstests und Score-Tage 0/90/180. P019 POST /ready 2→3, 0 Ausführungen, 1 Shutdown nach Connection:close-Retry, echte Worker-Readiness PG19 2/2 mit Abbruch, Frist und Rollback. P020 isoliertes PG19, 19 Migrationen, vector als real[]-Domain, Receipt-Konflikt, Revision/Artefakt, Drift ohne source_content_digest trotz Migration, AC20-T2 48/48 Ausführungen. P024 GET/PUT/PATCH/DELETE/POST auf zwei Endpunkten, nur Projekt-POST gezählt. Chromium über gebautem dist, needs_nova, Iframe-Paging und 403 bestanden, POST-Mutation rot, PUT und PATCH grün nach PATCH-Retry. P025 falsche Claim-Route trotzdem grün. P026 Original und geänderter Digest trotz Ungleichheit grün nach Retry, ungültiges Format abgewiesen, Doppelregistrierung bestätigt. Logs P025 39/P026 49 verschiedene erfolgreiche Fälle. Nicht selbst wiederholt kompletter Browserlauf/Build, cgroup, alle Servicefälle, verlängerte Fristen, native pgvector-Rollen, vollständiger Restore (PGlite-Dump abgebrochen), P025 bridge-admission/job-http/package/process/reconciliation/revision-client/control-decisions und P026 config/directions/design-round-client. Kein reales Gateway, Live-Image, Ingress oder Produktionsfreigabe."
 }
