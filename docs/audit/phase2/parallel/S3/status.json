@@ -79,49 +79,55 @@
       "id": "A04-P005",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P005.md",
-      "evidence_commit": "5833dbfcba78ad20b593537c72450e518926d9a0",
+      "evidence_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "5833dbfcba78ad20b593537c72450e518926d9a0"
     },
     {
       "id": "A04-P006",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P006.md",
-      "evidence_commit": null,
+      "evidence_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
     },
     {
       "id": "A04-P009",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P009.md",
-      "evidence_commit": "828c0d660768670b229ed44c04d9c5e1ebaaa9af",
+      "evidence_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "828c0d660768670b229ed44c04d9c5e1ebaaa9af"
     },
     {
       "id": "A04-P015",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P015.md",
-      "evidence_commit": "0fc896e41cf73a6e8a72e372ec5f79fe6824d885",
+      "evidence_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "0fc896e41cf73a6e8a72e372ec5f79fe6824d885"
     },
     {
       "id": "A04-P027",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P027.md",
-      "evidence_commit": "63ad07d0e769ba4487fbb2f8d9631a10e3d8dd7a",
+      "evidence_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "63ad07d0e769ba4487fbb2f8d9631a10e3d8dd7a"
     },
     {
       "id": "A04-P028",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P028.md",
-      "evidence_commit": "0681257282b0ab012d698d6f9e7d392b2af25af3",
+      "evidence_commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "0681257282b0ab012d698d6f9e7d392b2af25af3"
     },
     {
       "id": "A05-P006",
@@ -1255,16 +1261,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 5,
-    "files": 35,
-    "lines": 8922,
-    "bytes": 498716,
+    "packages": 11,
+    "files": 56,
+    "lines": 11168,
+    "bytes": 716989,
     "criteria": {
-      "PASS": 44,
-      "FINDING": 15,
-      "N/A": 1
+      "PASS": 92,
+      "FINDING": 35,
+      "BLOCKED": 2,
+      "N/A": 3
     },
-    "findings": 7
+    "findings": 17
   },
   "review_summary": "CROSS_CHECKED für A03-P002, P014, P015, P018 und P019 am Belegcommit 73795c9c0860a48fa1951bd908dfe66efd0b9435. Statuscommit adb417fc82e930c5d080fd38b1973b9b0baadb01 ändert ausschliesslich status.json. Keine Beanstandungen an der Lieferung.\n\nAlle 35 D-Blobs gegen GitHub und Inventar geprüft, 8’922 Zeilen, 498’716 Bytes. Alle 60 Kriterien geprüft, 44 PASS, 15 FINDING, 1 N/A. Sieben Befunde, davon sechs reproduziert und einer statisch bestätigt. Register, Verweise, Zähler und Zuweisung von 152 Paketen mit 768 Dateien stimmen.\n\nWiederholt wurden Prism-Generierung einschliesslich Ajv 8.20.0, Deklarations- und Fehlerfall, 19 Validatoren, Vertrags- und Renderer-Tests, Pakettypprüfung, Digest, Archivgrenzen, alle drei Prism-Vertragsabweichungen, Telemetrie mit und ohne Alias, 122 Schemas, 145 Pflichtfeldentfernungen, 132 Manifestprüfungen, 4’848 Vektoren, 4’793 TypeScript-Einträge, Snapshot, Logger, Drift und Kollision.\n\nArchivsuite nativ 1/5 wegen fsync EPERM, mit Speicher- und Locale-Doppel 4/5 wegen da statt da-DK. Nicht separat wiederholt wurden die vollständige Locale-Matrix über direkte Fixture-Aufrufe, die isolierte Link-Probe, die Integrationstypprüfung, der isolierte fast-uri-Test und der frühere gofmt-Vollnachweis. Go-Rundlauf, vollständige npm-Installation, Browser und Livebetrieb bleiben unbelegt. Keine technische Gesamtfreigabe.",
   "gate": {
@@ -2214,5 +2221,34 @@
     "next": "A04-P005",
     "resume": "A03 vollständig abgeglichen. A04 fachlich offen."
   },
-  "state": "IN_PROGRESS"
+  "state": "IN_PROGRESS",
+  "by_area": {
+    "A03": {
+      "assigned": 152,
+      "assigned_files": 768,
+      "packages": 5,
+      "files": 35,
+      "lines": 8922,
+      "bytes": 498716,
+      "criteria": {
+        "PASS": 44,
+        "FINDING": 15,
+        "N/A": 1
+      },
+      "findings": 7
+    },
+    "A04": {
+      "files": 21,
+      "lines": 2246,
+      "bytes": 218273,
+      "criteria": {
+        "PASS": 48,
+        "FINDING": 20,
+        "BLOCKED": 2,
+        "N/A": 2
+      },
+      "findings": 10,
+      "packages": 6
+    }
+  }
 }
