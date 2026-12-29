@@ -15,3 +15,4 @@ A19-P020,A19,docker/openclaw-tools,1,8,129,STANDARD,1,REVIEWED,A01 A04,K01-K12,p
 A19-P025,A19,docker/runtime-binaries/helm,1,121,5934,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S3/A19-P025.md,Gegenprüfung siehe status.json
 A19-P018,A19,docker/nova-tools/terraform,2,97,5860,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S3/A19-P018.md,Gegenprüfung siehe status.json
 A19-P013,A19,Artefakte · docker/runtime-binaries/trivy,1,2408,227822,ARTIFACT,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S3/A19-P013.md,Gegenprüfung siehe status.json
+A19-P001,A19,Artefakte · docker/go-tools,1,36,3300,ARTIFACT,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S3/A19-P001.md,Gegenprüfung siehe status.json
