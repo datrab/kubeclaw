@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A17-P006",
+  "next": null,
   "packages": [
     {
       "id": "A03-P002",
@@ -774,11 +774,16 @@
     },
     {
       "id": "A17-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A17-P006.md",
-      "evidence_commit": "750f7537f4041147edd08333e40ae1bf134f3f8b",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "2b25411e2049af6e63ad2bfc092c1d4074d76289",
+      "review": {
+        "reviewer": "review",
+        "commit": "2b25411e2049af6e63ad2bfc092c1d4074d76289",
+        "result": "CROSS_CHECKED",
+        "scope": "22 Dateien/1217 Zeilen/46442 Bytes, 13 PASS, 23 FINDING, 8 Befunde. Alle 36 Kriterien, D-OIDs, CSV, Übergaben, Nenner und Querverweise geprüft. Unabhängig V8 mit D-Methoden ohne Typen und Doubles. P006 Parity 14, nach Entfernen run.cancelled 13 ohne Fehler, Fallback 307/256, Ziel fehlt/gesetzt/suppressed 0/1/0. P010 Parity 31/31, Live-Testkörper samt Sinkfehler, Drain mit 3→0 und LIMIT 0→0 bei 5 gleichen Requests/4×1000 angefordert. P013 A→B zeigt A, frisch B, imported→already-imported, Duplikat/Final/Node/Expiry geprüft, 100/400/1600. engine-run:65 und engine-runtime:94 Ergebnisverzicht bestätigt. Keine eigenen vollständigen Node-/Build-, HTTP-, Disk-, ClawDeck-, Retirement- oder Recovery-Läufe wegen Executor-Abbruch. Kein Job- oder Live-Nachweis."
+      },
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
         "FINDING",
@@ -797,11 +802,16 @@
     },
     {
       "id": "A17-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A17-P010.md",
-      "evidence_commit": "a4882a2f6540056fbf3d9e8d7b7b914e9d1cd1e7",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "2b25411e2049af6e63ad2bfc092c1d4074d76289",
+      "review": {
+        "reviewer": "review",
+        "commit": "2b25411e2049af6e63ad2bfc092c1d4074d76289",
+        "result": "CROSS_CHECKED",
+        "scope": "22 Dateien/1217 Zeilen/46442 Bytes, 13 PASS, 23 FINDING, 8 Befunde. Alle 36 Kriterien, D-OIDs, CSV, Übergaben, Nenner und Querverweise geprüft. Unabhängig V8 mit D-Methoden ohne Typen und Doubles. P006 Parity 14, nach Entfernen run.cancelled 13 ohne Fehler, Fallback 307/256, Ziel fehlt/gesetzt/suppressed 0/1/0. P010 Parity 31/31, Live-Testkörper samt Sinkfehler, Drain mit 3→0 und LIMIT 0→0 bei 5 gleichen Requests/4×1000 angefordert. P013 A→B zeigt A, frisch B, imported→already-imported, Duplikat/Final/Node/Expiry geprüft, 100/400/1600. engine-run:65 und engine-runtime:94 Ergebnisverzicht bestätigt. Keine eigenen vollständigen Node-/Build-, HTTP-, Disk-, ClawDeck-, Retirement- oder Recovery-Läufe wegen Executor-Abbruch. Kein Job- oder Live-Nachweis."
+      },
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
         "PASS",
@@ -820,11 +830,16 @@
     },
     {
       "id": "A17-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A17-P013.md",
-      "evidence_commit": "adfc114a8bdf3e625e7fc976c13a6f56229640bf",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "2b25411e2049af6e63ad2bfc092c1d4074d76289",
+      "review": {
+        "reviewer": "review",
+        "commit": "2b25411e2049af6e63ad2bfc092c1d4074d76289",
+        "result": "CROSS_CHECKED",
+        "scope": "22 Dateien/1217 Zeilen/46442 Bytes, 13 PASS, 23 FINDING, 8 Befunde. Alle 36 Kriterien, D-OIDs, CSV, Übergaben, Nenner und Querverweise geprüft. Unabhängig V8 mit D-Methoden ohne Typen und Doubles. P006 Parity 14, nach Entfernen run.cancelled 13 ohne Fehler, Fallback 307/256, Ziel fehlt/gesetzt/suppressed 0/1/0. P010 Parity 31/31, Live-Testkörper samt Sinkfehler, Drain mit 3→0 und LIMIT 0→0 bei 5 gleichen Requests/4×1000 angefordert. P013 A→B zeigt A, frisch B, imported→already-imported, Duplikat/Final/Node/Expiry geprüft, 100/400/1600. engine-run:65 und engine-runtime:94 Ergebnisverzicht bestätigt. Keine eigenen vollständigen Node-/Build-, HTTP-, Disk-, ClawDeck-, Retirement- oder Recovery-Läufe wegen Executor-Abbruch. Kein Job- oder Live-Nachweis."
+      },
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
         "PASS",
@@ -843,35 +858,124 @@
     },
     {
       "id": "A18-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A18-P008.md",
+      "evidence_commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "review": {
+        "reviewer": "review",
+        "commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+        "result": "CROSS_CHECKED",
+        "scope": "25 Dateien, 1405 Zeilen, 81410 Bytes. Alle 48 K, 19 PASS/23 FINDING/6 BLOCKED, 8 Befunde. Alle vier CSV abgeglichen. In Summe 35 Pakete, 182 Dateien, 50 Befunde, 6 Issue-Zeilen. V8 D unabhängig. 8+2 ARG gegen Versionen inkl. Drift, npm-Locks, 174 Modulpaare mit 348 Belegen, entfernte client-go-Zeile erkannt. JS-Smoke L9–20 mit Fetch-Doppel akzeptiert Fremdnamen. JSON/SSE-Zuordnung, zusätzlicher Apply im synthetischen Log grün, zwei Hubble-Testkörper, 900000/900001 ms, zweimal 3 Hubble-Abfragen mit Spawn-Doppel je 2 timeout+cli_failed und 1 Ablehnung. 30 Testdefinitionen und Querverweise gegen D. Vor Ausfall autorenseitige 30/30 und 22/22 in Logs gesehen. Keine unabhängig abgeschlossenen vollständigen Node-/Python-/Helm-/Go-/Docker-/Clusterläufe, keine Wiederholung vollständiger Releasebundle-Auswertung. Keine technische Freigabe."
+      },
+      "remaining": "K06",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ]
     },
     {
       "id": "A18-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A18-P010.md",
+      "evidence_commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "review": {
+        "reviewer": "review",
+        "commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+        "result": "CROSS_CHECKED",
+        "scope": "25 Dateien, 1405 Zeilen, 81410 Bytes. Alle 48 K, 19 PASS/23 FINDING/6 BLOCKED, 8 Befunde. Alle vier CSV abgeglichen. In Summe 35 Pakete, 182 Dateien, 50 Befunde, 6 Issue-Zeilen. V8 D unabhängig. 8+2 ARG gegen Versionen inkl. Drift, npm-Locks, 174 Modulpaare mit 348 Belegen, entfernte client-go-Zeile erkannt. JS-Smoke L9–20 mit Fetch-Doppel akzeptiert Fremdnamen. JSON/SSE-Zuordnung, zusätzlicher Apply im synthetischen Log grün, zwei Hubble-Testkörper, 900000/900001 ms, zweimal 3 Hubble-Abfragen mit Spawn-Doppel je 2 timeout+cli_failed und 1 Ablehnung. 30 Testdefinitionen und Querverweise gegen D. Vor Ausfall autorenseitige 30/30 und 22/22 in Logs gesehen. Keine unabhängig abgeschlossenen vollständigen Node-/Python-/Helm-/Go-/Docker-/Clusterläufe, keine Wiederholung vollständiger Releasebundle-Auswertung. Keine technische Freigabe."
+      },
+      "remaining": "K06 K09 K11",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A18-P015",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A18-P015.md",
+      "evidence_commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "review": {
+        "reviewer": "review",
+        "commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+        "result": "CROSS_CHECKED",
+        "scope": "25 Dateien, 1405 Zeilen, 81410 Bytes. Alle 48 K, 19 PASS/23 FINDING/6 BLOCKED, 8 Befunde. Alle vier CSV abgeglichen. In Summe 35 Pakete, 182 Dateien, 50 Befunde, 6 Issue-Zeilen. V8 D unabhängig. 8+2 ARG gegen Versionen inkl. Drift, npm-Locks, 174 Modulpaare mit 348 Belegen, entfernte client-go-Zeile erkannt. JS-Smoke L9–20 mit Fetch-Doppel akzeptiert Fremdnamen. JSON/SSE-Zuordnung, zusätzlicher Apply im synthetischen Log grün, zwei Hubble-Testkörper, 900000/900001 ms, zweimal 3 Hubble-Abfragen mit Spawn-Doppel je 2 timeout+cli_failed und 1 Ablehnung. 30 Testdefinitionen und Querverweise gegen D. Vor Ausfall autorenseitige 30/30 und 22/22 in Logs gesehen. Keine unabhängig abgeschlossenen vollständigen Node-/Python-/Helm-/Go-/Docker-/Clusterläufe, keine Wiederholung vollständiger Releasebundle-Auswertung. Keine technische Freigabe."
+      },
+      "remaining": "K06 K08",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ]
     },
     {
       "id": "A18-P019",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A18-P019.md",
+      "evidence_commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "review": {
+        "reviewer": "review",
+        "commit": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+        "result": "CROSS_CHECKED",
+        "scope": "25 Dateien, 1405 Zeilen, 81410 Bytes. Alle 48 K, 19 PASS/23 FINDING/6 BLOCKED, 8 Befunde. Alle vier CSV abgeglichen. In Summe 35 Pakete, 182 Dateien, 50 Befunde, 6 Issue-Zeilen. V8 D unabhängig. 8+2 ARG gegen Versionen inkl. Drift, npm-Locks, 174 Modulpaare mit 348 Belegen, entfernte client-go-Zeile erkannt. JS-Smoke L9–20 mit Fetch-Doppel akzeptiert Fremdnamen. JSON/SSE-Zuordnung, zusätzlicher Apply im synthetischen Log grün, zwei Hubble-Testkörper, 900000/900001 ms, zweimal 3 Hubble-Abfragen mit Spawn-Doppel je 2 timeout+cli_failed und 1 Ablehnung. 30 Testdefinitionen und Querverweise gegen D. Vor Ausfall autorenseitige 30/30 und 22/22 in Logs gesehen. Keine unabhängig abgeschlossenen vollständigen Node-/Python-/Helm-/Go-/Docker-/Clusterläufe, keine Wiederholung vollständiger Releasebundle-Auswertung. Keine technische Freigabe."
+      },
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P001",
@@ -1896,17 +2000,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 31,
-    "files": 157,
-    "lines": 20911,
-    "bytes": 1332360,
+    "packages": 35,
+    "files": 182,
+    "lines": 22316,
+    "bytes": 1413770,
     "criteria": {
-      "PASS": 198,
-      "FINDING": 119,
-      "BLOCKED": 46,
+      "PASS": 217,
+      "FINDING": 142,
+      "BLOCKED": 52,
       "N/A": 9
     },
-    "findings": 42
+    "findings": 50
   },
   "gate": {
     "heads": {
@@ -2008,9 +2112,31 @@
       "A04-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
       "A05-P005": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
       "A06-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-    }
+    },
+    "recheck": "Zwischen Start und letztem HEAD-Abgleich keine Veränderung an A03–A06-Berichten oder zugeordneten Belegcommits. main und gemeinsamer Branch identisch. Reihenfolge last_heads wie heads.",
+    "delivery": {
+      "packages": 9,
+      "files": 59,
+      "lines": 3722,
+      "bytes": 171077,
+      "criteria": {
+        "PASS": 41,
+        "FINDING": 58,
+        "BLOCKED": 9
+      },
+      "findings": 21
+    },
+    "last_heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "935aabfb999822e7ad3c19be669336a9ca9acd49",
+      "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+      "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "574ac1cb2920f9483e538732a2ff92d82d369b06",
+      "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+    ]
   },
-  "state": "IN_PROGRESS",
+  "state": "WARTET",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -2117,6 +2243,18 @@
       "criteria": {
         "PASS": 13,
         "FINDING": 23
+      },
+      "findings": 8
+    },
+    "A18": {
+      "packages": 4,
+      "files": 25,
+      "lines": 1405,
+      "bytes": 81410,
+      "criteria": {
+        "PASS": 19,
+        "FINDING": 23,
+        "BLOCKED": 6
       },
       "findings": 8
     }
@@ -3386,5 +3524,6 @@
       "BLOCKED → PASS": 2
     }
   },
-  "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review."
+  "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review.",
+  "stop": "Auftragsgrenze A07 A16 A17 A18. Keine weiteren Gebiete begonnen. Keine technische Freigabe."
 }
