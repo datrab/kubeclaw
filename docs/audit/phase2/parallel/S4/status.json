@@ -71,43 +71,113 @@
     },
     {
       "id": "A04-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P002.md",
+      "evidence_commit": "42a679a3611f00371fa37d01447e3e38e06db891",
       "review": null,
-      "remaining": "Abschluss und Gegenprüfung"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "BLOCKED",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P004.md",
+      "evidence_commit": "6fc465a83bc1e62ba354873c69398b56999c1faa",
       "review": null,
-      "remaining": "Abschluss und Gegenprüfung"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P008.md",
+      "evidence_commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
       "review": null,
-      "remaining": "Abschluss und Gegenprüfung"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P013.md",
+      "evidence_commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
       "review": null,
-      "remaining": "Abschluss und Gegenprüfung"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A04-P022",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P022.md",
+      "evidence_commit": "b87b56f60b11e81478116df6d17b8fec55c6551a",
       "review": null,
-      "remaining": "Abschluss und Gegenprüfung"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "N/A",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A05-P004",
@@ -1214,7 +1284,7 @@
       "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
     }
   ],
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "last_heads_before_status": {
     "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
