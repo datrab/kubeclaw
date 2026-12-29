@@ -36,3 +36,4 @@ A18-P015,A18,tools/ops-mcp,3,92,4269,STANDARD,1,REVIEWED,A04 A06,K01-K12,phase2/
 A18-P019,A18,tools/ops-mcp/test,12,704,47228,STANDARD,1,REVIEWED,A04 A06,K01-K12,phase2/parallel/S3/A18-P019.md,Gegenprüfung siehe status.json
 A08-P003,A08,skills/nova/core/execution,2,227,17256,STANDARD,1,REVIEWED,A05 A07,K01-K12,phase2/parallel/S3/A08-P003.md,Gegenprüfung siehe status.json
 A20-P018,A20,gitops/platform,2,308,22332,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S3/A20-P018.md,Gegenprüfung siehe status.json
+A20-P015,A20,cmd/buster-namespace-controller,12,2818,123293,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S3/A20-P015.md,Gegenprüfung siehe status.json
