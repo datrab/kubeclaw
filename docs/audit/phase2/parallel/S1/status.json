@@ -222,19 +222,39 @@
     },
     {
       "id": "A05-P003",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A05-P003.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC53-A 29/27/20, beide Fehler wiederholt. Aliasprobe durch Prüfer Exit 137, Quellabgleich. NRI-Renderer wiederholt, 4/5 Originaltests und Zusatzprobe per Log geprüft. 67 Pins/861 Hashes, Plattformdateien, Wheel gegen Ablehnungslog abgeglichen. shfmt --version und -d wiederholt. Keine Hostausführung, Neuinstallation oder Neubauten. Nachlauf AC53-C erfolgreich, 30 Namen, alle alten Referenzen gleich, A/B verschieden, noSuchDigest abgewiesen."
+      },
+      "evidence_commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "remaining": "Grenzen der AC-Nachweise im Bericht",
+      "blocked": []
     },
     {
       "id": "A05-P007",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A05-P007.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC53-A 29/27/20, beide Fehler wiederholt. Aliasprobe durch Prüfer Exit 137, Quellabgleich. NRI-Renderer wiederholt, 4/5 Originaltests und Zusatzprobe per Log geprüft. 67 Pins/861 Hashes, Plattformdateien, Wheel gegen Ablehnungslog abgeglichen. shfmt --version und -d wiederholt. Keine Hostausführung, Neuinstallation oder Neubauten."
+      },
+      "evidence_commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05, K06, K07, K08, K09, K10, K12",
+      "blocked": [
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K12"
+      ]
     },
     {
       "id": "A07-P003",
@@ -560,11 +580,22 @@
     },
     {
       "id": "A19-P022",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A19-P022.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC53-A 29/27/20, beide Fehler wiederholt. Aliasprobe durch Prüfer Exit 137, Quellabgleich. NRI-Renderer wiederholt, 4/5 Originaltests und Zusatzprobe per Log geprüft. 67 Pins/861 Hashes, Plattformdateien, Wheel gegen Ablehnungslog abgeglichen. shfmt --version und -d wiederholt. Keine Hostausführung, Neuinstallation oder Neubauten."
+      },
+      "evidence_commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K04, K05, K09, K11",
+      "blocked": [
+        "K04",
+        "K05",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A19-P028",
@@ -576,11 +607,20 @@
     },
     {
       "id": "A19-P030",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A19-P030.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC53-A 29/27/20, beide Fehler wiederholt. Aliasprobe durch Prüfer Exit 137, Quellabgleich. NRI-Renderer wiederholt, 4/5 Originaltests und Zusatzprobe per Log geprüft. 67 Pins/861 Hashes, Plattformdateien, Wheel gegen Ablehnungslog abgeglichen. shfmt --version und -d wiederholt. Keine Hostausführung, Neuinstallation oder Neubauten."
+      },
+      "evidence_commit": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05, K09",
+      "blocked": [
+        "K05",
+        "K09"
+      ]
     },
     {
       "id": "A19-P031",
@@ -1284,15 +1324,15 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 121,
-    "packages": 20,
-    "lines": 13788,
-    "bytes": 705139,
+    "files": 127,
+    "packages": 24,
+    "lines": 15183,
+    "bytes": 797308,
     "criteria": {
-      "PASS": 94,
+      "PASS": 125,
       "FINDING": 59,
-      "BLOCKED": 72,
-      "N/A": 15
+      "BLOCKED": 85,
+      "N/A": 19
     },
     "findings": 21
   },
@@ -2526,15 +2566,15 @@
     "findings": 5
   },
   "counts_A05": {
-    "files": 0,
-    "packages": 0,
-    "lines": 0,
-    "bytes": 0,
+    "files": 4,
+    "packages": 2,
+    "lines": 453,
+    "bytes": 17114,
     "criteria": {
-      "PASS": 0,
+      "PASS": 14,
       "FINDING": 0,
-      "BLOCKED": 0,
-      "N/A": 0
+      "BLOCKED": 7,
+      "N/A": 3
     },
     "findings": 0
   },
@@ -2552,15 +2592,15 @@
     "findings": 9
   },
   "counts_A19": {
-    "files": 14,
-    "packages": 2,
-    "lines": 1512,
-    "bytes": 79120,
+    "files": 16,
+    "packages": 4,
+    "lines": 2454,
+    "bytes": 154175,
     "criteria": {
-      "PASS": 12,
+      "PASS": 29,
       "FINDING": 4,
-      "BLOCKED": 7,
-      "N/A": 1
+      "BLOCKED": 13,
+      "N/A": 2
     },
     "findings": 2
   }
