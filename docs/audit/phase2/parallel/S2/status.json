@@ -12,7 +12,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "15dcff68f441d98dff926f72ce721ccac87df9f9",
-        "result": "Ohne Beanstandung. K01–12 (8 PASS/4 FINDING), 5 OIDs/521 Zeilen, F01/02, Verbraucher. AC1–5 wiederholt, TS 0, 6/6, v2/v3, Selektor und Mixed-Revision. Kein Forge-/Journal-/Live-Lauf oder npm ci. Reale Häufigkeit offen."
+        "result": "CROSS_CHECKED",
+        "scope": "Ohne Beanstandung. K01–12 (8 PASS/4 FINDING), 5 OIDs/521 Zeilen, F01/02, Verbraucher. AC1–5 wiederholt, TS 0, 6/6, v2/v3, Selektor und Mixed-Revision. Kein Forge-/Journal-/Live-Lauf oder npm ci. Reale Häufigkeit offen."
       },
       "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "15dcff68f441d98dff926f72ce721ccac87df9f9"
@@ -24,7 +25,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-        "result": "Nach Korrektur bestätigt. K01–12 je 8 PASS/4 FINDING. P007 und P008 zusammen 24 OIDs/581 Zeilen, Zuständigkeiten, CSV, 14 eindeutige Schemapaare und Verweise stimmen. AC-E/R/S/C/V/T wiederholt, keine Browser-, Deployment-, npm-ci- oder echte Provider-Ausführung jenseits lokaler Eingabeprüfung."
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Korrektur bestätigt. K01–12 je 8 PASS/4 FINDING. P007 und P008 zusammen 24 OIDs/581 Zeilen, Zuständigkeiten, CSV, 14 eindeutige Schemapaare und Verweise stimmen. AC-E/R/S/C/V/T wiederholt, keine Browser-, Deployment-, npm-ci- oder echte Provider-Ausführung jenseits lokaler Eingabeprüfung."
       },
       "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "121020fe3f082011a459bc2ecc636ac8d3ead035"
@@ -36,7 +38,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-        "result": "Nach Korrektur bestätigt. K01–12 je 8 PASS/4 FINDING. P007 und P008 zusammen 24 OIDs/581 Zeilen, Zuständigkeiten, CSV, 14 eindeutige Schemapaare und Verweise stimmen. AC-E/R/S/C/V/T wiederholt, keine Browser-, Deployment-, npm-ci- oder echte Provider-Ausführung jenseits lokaler Eingabeprüfung."
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Korrektur bestätigt. K01–12 je 8 PASS/4 FINDING. P007 und P008 zusammen 24 OIDs/581 Zeilen, Zuständigkeiten, CSV, 14 eindeutige Schemapaare und Verweise stimmen. AC-E/R/S/C/V/T wiederholt, keine Browser-, Deployment-, npm-ci- oder echte Provider-Ausführung jenseits lokaler Eingabeprüfung."
       },
       "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "121020fe3f082011a459bc2ecc636ac8d3ead035"
@@ -48,7 +51,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
-        "result": "Bestätigt. K01–12 (7 PASS/5 FINDING), 12 OIDs/2766 Zeilen, Q003/Q005/F01. AC09-A–D wiederholt inkl. EPERM bei fsync und separater 3 Wire-Verträge. Kein Linux-Store, npm ci, Cluster oder Live-Provider. P010-F01 im Register vorab enthalten, separat zu prüfen."
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt. K01–12 (7 PASS/5 FINDING), 12 OIDs/2766 Zeilen, Q003/Q005/F01. AC09-A–D wiederholt inkl. EPERM bei fsync und separater 3 Wire-Verträge. Kein Linux-Store, npm ci, Cluster oder Live-Provider. P010-F01 im Register vorab enthalten, separat zu prüfen."
       },
       "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
@@ -60,17 +64,23 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-        "result": "Bestätigt. 12 OIDs/400 Zeilen K01–12 9 PASS/3 FINDING. F01 eindeutig. AC10-A/B/C inkl. Doppelpfad, sechs Leervorlagen und Security-Pflichtport wiederholt, keine Produkt-Provider/Cluster- oder realen Scans."
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt. 12 OIDs/400 Zeilen K01–12 9 PASS/3 FINDING. F01 eindeutig. AC10-A/B/C inkl. Doppelpfad, sechs Leervorlagen und Security-Pflichtport wiederholt, keine Produkt-Provider/Cluster- oder realen Scans."
       },
       "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "e9c658c6de4079a4d9d93dcb453dd6963886d202"
     },
     {
       "id": "A03-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P011.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung, Grenzen siehe Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt. K01–12 8 PASS/3 FINDING/1 N/A, 2 OIDs/15 Zeilen, Register. AC11-A/B/C wiederholt inklusive TS2591 → 0 → TS2353, Originaltest, Kontrollkopie, Grenzwerte, Abbruch vor browser.visual. Keine echte Capture, npm ci oder Live-Systeme."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
     },
     {
@@ -83,7 +93,7 @@
     },
     {
       "id": "A03-P013",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "review": null,
       "remaining": "K01–K12 und Gegenprüfung",
