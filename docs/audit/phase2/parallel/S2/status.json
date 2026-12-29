@@ -439,18 +439,32 @@
     },
     {
       "id": "A07-P002",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A07-P002.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A07",
-      "evidence_commit": null
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "f3b2a2d66d1b34c68519973242d09da29626dfe9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A07-P006",
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A07",
+      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
       "evidence_commit": null
     },
     {
@@ -745,26 +759,59 @@
     },
     {
       "id": "A16-P003",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A16",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A16-P003.md",
+      "review": {
+        "commit": "f4f10fd451940d6bbce268f2001f0715acc3ec61",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "scope": "K01–K12, 5 Dateien, 291 Zeilen, 12193 Bytes, OIDs, vier Register, F01–03 und DELIVERY-ROLES-001. AC2, AC3 und AC5 mit typbereinigten Originalfunktionen in V8 wiederholt, UTF-8-Länge separat, gewöhnliche Daten ohne Proxies. AC1 und AC4 nach Abbruch der Arbeitsumgebung anhand von Quellen, Tests und Zuordnung geprüft. Kein erneuter Build, Bundle- oder Gateway-Lauf."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "f4f10fd451940d6bbce268f2001f0715acc3ec61",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A17-P002",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A17-P002.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A17",
-      "evidence_commit": null
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "0b6ad06917a2528ce27c2cf438328756374551a5",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A17-P005",
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A17",
+      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
       "evidence_commit": null
     },
     {
@@ -772,23 +819,37 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A17",
+      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
       "evidence_commit": null
     },
     {
       "id": "A18-P004",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A18-P004.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A18",
-      "evidence_commit": null
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "6e4396ce9c6ead10102204dfc2fd5f977509acf0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "BLOCKED",
+        "N/A",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ]
     },
     {
       "id": "A18-P005",
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A18",
+      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
       "evidence_commit": null
     },
     {
@@ -796,7 +857,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A18",
+      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
       "evidence_commit": null
     },
     {
@@ -804,7 +865,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A18",
+      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
       "evidence_commit": null
     },
     {
@@ -1784,23 +1845,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 29,
-    "files": 161,
-    "lines": 16231,
-    "bytes": 879646,
-    "blocks": 29,
-    "new_findings": 31,
+    "reviewed": 33,
+    "files": 177,
+    "lines": 17264,
+    "bytes": 941580,
+    "blocks": 33,
+    "new_findings": 38,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 29,
+    "cross_checked": 30,
     "criteria": {
-      "PASS": 237,
-      "FINDING": 81,
-      "BLOCKED": 23,
-      "N/A": 7
-    }
+      "PASS": 260,
+      "FINDING": 95,
+      "BLOCKED": 31,
+      "N/A": 10
+    },
+    "pending_review": 3
   },
   "review_summary": {
     "R2": {
@@ -1811,6 +1873,1449 @@
     }
   },
   "gate": {
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "c26e248e00930834ec49c932e29055711248d6d2",
+      "edca84fbadf64f9daba8652f51657cf9b50c030c",
+      "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+      "56a2bbc0b106000cd403208f58000618961ce3aa",
+      "15be9100baa37e12ec362be0176fd721bf578a34"
+    ],
+    "order": "main, zentral, S1–5",
+    "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "proof": "A01 und A02 zentral REVIEWED. A03–06 28+28+7+3 = 66 eindeutige Soll-IDs. Review.commit = evidence_commit, result CROSS_CHECKED, Prüfer vorhanden, je 12 verschiedene Commit/Head-Vergleiche insgesamt, kein berichtsrelevanter Diff. S4 verweist für A05-P001 auf a8183abe. Q038 separat S1.",
+    "evidence": {
+      "A03-P001": [
+        1,
+        "35172db571da0169b6f9589049a714d4d71be6e7"
+      ],
+      "A03-P003": [
+        1,
+        "35172db571da0169b6f9589049a714d4d71be6e7"
+      ],
+      "A03-P005": [
+        1,
+        "35172db571da0169b6f9589049a714d4d71be6e7"
+      ],
+      "A03-P006": [
+        1,
+        "35172db571da0169b6f9589049a714d4d71be6e7"
+      ],
+      "A03-P016": [
+        1,
+        "35172db571da0169b6f9589049a714d4d71be6e7"
+      ],
+      "A03-P017": [
+        1,
+        "35172db571da0169b6f9589049a714d4d71be6e7"
+      ],
+      "A04-P003": [
+        1,
+        "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      ],
+      "A04-P011": [
+        1,
+        "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      ],
+      "A04-P012": [
+        1,
+        "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      ],
+      "A04-P014": [
+        1,
+        "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      ],
+      "A04-P020": [
+        1,
+        "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      ],
+      "A04-P023": [
+        1,
+        "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      ],
+      "A05-P003": [
+        1,
+        "86ee08b6cdfa2bb664005be658536393b46f66e4"
+      ],
+      "A05-P007": [
+        1,
+        "86ee08b6cdfa2bb664005be658536393b46f66e4"
+      ],
+      "A03-P004": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A03-P007": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A03-P008": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A03-P009": [
+        2,
+        "1258a475c7eb3636859427a414eb319d59bf7d5f"
+      ],
+      "A03-P010": [
+        2,
+        "1258a475c7eb3636859427a414eb319d59bf7d5f"
+      ],
+      "A03-P011": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A03-P012": [
+        2,
+        "1258a475c7eb3636859427a414eb319d59bf7d5f"
+      ],
+      "A03-P013": [
+        2,
+        "1258a475c7eb3636859427a414eb319d59bf7d5f"
+      ],
+      "A04-P010": [
+        2,
+        "5a501169b15fa53183ac615bb7ae4f712c669190"
+      ],
+      "A04-P018": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A04-P019": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A04-P021": [
+        2,
+        "5a501169b15fa53183ac615bb7ae4f712c669190"
+      ],
+      "A04-P024": [
+        2,
+        "5a501169b15fa53183ac615bb7ae4f712c669190"
+      ],
+      "A04-P026": [
+        2,
+        "414db61509a66d429e8574af53c3899646d3f7ad"
+      ],
+      "A05-P001": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A05-P002": [
+        2,
+        "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+      ],
+      "A03-P002": [
+        3,
+        "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+      ],
+      "A03-P014": [
+        3,
+        "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+      ],
+      "A03-P015": [
+        3,
+        "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+      ],
+      "A03-P018": [
+        3,
+        "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+      ],
+      "A03-P019": [
+        3,
+        "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+      ],
+      "A04-P005": [
+        3,
+        "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      ],
+      "A04-P006": [
+        3,
+        "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      ],
+      "A04-P009": [
+        3,
+        "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      ],
+      "A04-P015": [
+        3,
+        "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      ],
+      "A04-P027": [
+        3,
+        "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      ],
+      "A04-P028": [
+        3,
+        "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      ],
+      "A05-P006": [
+        3,
+        "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+      ],
+      "A06-P003": [
+        3,
+        "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+      ],
+      "A03-P020": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A03-P021": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A03-P022": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A03-P023": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A04-P002": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A04-P004": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A04-P008": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A04-P013": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A04-P022": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A05-P004": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A06-P002": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f"
+      ],
+      "A03-P024": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A03-P025": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A03-P026": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A03-P027": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A03-P028": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A04-P001": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A04-P007": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A04-P016": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A04-P017": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A04-P025": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A05-P005": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ],
+      "A06-P001": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      ]
+    }
+  },
+  "drift": {
+    "observed": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "comparison": "D → 09a8fe8d 39 geänderte Pfade, kein direkter Treffer in 161 Dateien A03–05, A15, A19. A01-P001/K08 bei S1."
+  },
+  "questions": [
+    "A03-P004: Zwischenstände oder erneute Prüfung gegen den Endstand?",
+    "A03-P009: Pflichtfall mit completed/skipped und Fehlerrouting in A12 prüfen.",
+    "A04-P019: Workspace und Wiederöffnung nach blocked in Nova/Forge verfolgen.",
+    "Redis lokal mit Server bestätigt. cgroup-Zähler, Hostbetrieb und Kosten unter messbarer Last separat nachweisen. Browserisolation und Bedienung laut A15-P023 offen.",
+    "A15-P014 Verfall fachlich entscheiden und Zeitnormalisierung prüfen. A15-P016 Claim nach stop und Toolgrenzen. A15-P028 Prozessenden von Storage und Session-Chat getrennt auflösen.",
+    "A19 buildctl, buildkitd und tflint ohne Binärnachweis. Messbudgets und SBOM-Vergleich bleiben offen."
+  ],
+  "dependencies": {
+    "A03": [],
+    "A04": [
+      "A03"
+    ],
+    "A05": [
+      "A03",
+      "A04"
+    ],
+    "A07": [
+      "A06"
+    ],
+    "A09": [
+      "A06",
+      "A08"
+    ],
+    "A10": [
+      "A04",
+      "A09"
+    ],
+    "A11": [
+      "A09",
+      "A10"
+    ],
+    "A12": [
+      "A03",
+      "A05",
+      "A09"
+    ],
+    "A13": [
+      "A12"
+    ],
+    "A14": [
+      "A04",
+      "A09"
+    ],
+    "A15": [
+      "A03",
+      "A04"
+    ],
+    "A16": [
+      "A04",
+      "A06"
+    ],
+    "A17": [
+      "A03",
+      "A06"
+    ],
+    "A18": [
+      "A04",
+      "A06"
+    ],
+    "A19": [
+      "A04"
+    ],
+    "A20": [
+      "A18",
+      "A19"
+    ],
+    "A21": [
+      "A19",
+      "A20"
+    ],
+    "A22": [
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A21"
+    ],
+    "A23": [
+      "A09",
+      "A21",
+      "A22"
+    ],
+    "A24": [
+      "A22",
+      "A23"
+    ]
+  },
+  "state": "IN_PROGRESS",
+  "resume": "Nur die vier beauftragten Gebiete. Zuerst offene Gegenprüfungen und technische Nachweise nach Executor-Ausfall erneut prüfen.",
+  "gate_initial": {
+    "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
+    "A03": 28,
+    "A04": 28
+  },
+  "gate_interim": {
+    "commit": "919b587f11bcfb431c7d927a3d675036ba89de86",
+    "reason": "S5 Neubewertung bei 85bcd8dc, je fünf vorübergehend zurückgezogen. Erneut vollständig geprüft."
+  },
+  "missing_by_area": {
+    "A07": {},
+    "A09": {
+      "A08": [
+        "A08-P001",
+        "A08-P002",
+        "A08-P003"
+      ]
+    },
+    "A10": {
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ]
+    },
+    "A11": {
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ],
+      "A10": [
+        "A10-P001",
+        "A10-P002",
+        "A10-P003",
+        "A10-P004",
+        "A10-P005"
+      ]
+    },
+    "A12": {
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ]
+    },
+    "A13": {
+      "A12": [
+        "A12-P001",
+        "A12-P002",
+        "A12-P003",
+        "A12-P004",
+        "A12-P005",
+        "A12-P006",
+        "A12-P007",
+        "A12-P008",
+        "A12-P009",
+        "A12-P010",
+        "A12-P011",
+        "A12-P012",
+        "A12-P013",
+        "A12-P014",
+        "A12-P015"
+      ]
+    },
+    "A14": {
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ]
+    },
+    "A16": {},
+    "A17": {},
+    "A18": {},
+    "A20": {
+      "A18": [
+        "A18-P001",
+        "A18-P002",
+        "A18-P003",
+        "A18-P004",
+        "A18-P005",
+        "A18-P006",
+        "A18-P007",
+        "A18-P008",
+        "A18-P009",
+        "A18-P010",
+        "A18-P011",
+        "A18-P012",
+        "A18-P013",
+        "A18-P014",
+        "A18-P015",
+        "A18-P016",
+        "A18-P017",
+        "A18-P018",
+        "A18-P019",
+        "A18-P020",
+        "A18-P021"
+      ],
+      "A19": [
+        "A19-P008",
+        "A19-P028",
+        "A19-P031"
+      ]
+    },
+    "A21": {
+      "A19": [
+        "A19-P008",
+        "A19-P028",
+        "A19-P031"
+      ],
+      "A20": [
+        "A20-P001",
+        "A20-P002",
+        "A20-P003",
+        "A20-P004",
+        "A20-P005",
+        "A20-P006",
+        "A20-P007",
+        "A20-P008",
+        "A20-P009",
+        "A20-P010",
+        "A20-P011",
+        "A20-P012",
+        "A20-P013",
+        "A20-P014",
+        "A20-P015",
+        "A20-P016",
+        "A20-P017",
+        "A20-P018",
+        "A20-P019",
+        "A20-P020",
+        "A20-P021",
+        "A20-P022",
+        "A20-P023",
+        "A20-P024",
+        "A20-P025",
+        "A20-P026",
+        "A20-P027",
+        "A20-P028",
+        "A20-P029",
+        "A20-P030",
+        "A20-P031",
+        "A20-P032",
+        "A20-P033",
+        "A20-P034",
+        "A20-P035",
+        "A20-P036"
+      ]
+    },
+    "A22": {
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ],
+      "A10": [
+        "A10-P001",
+        "A10-P002",
+        "A10-P003",
+        "A10-P004",
+        "A10-P005"
+      ],
+      "A11": [
+        "A11-P001",
+        "A11-P002",
+        "A11-P003",
+        "A11-P004",
+        "A11-P005",
+        "A11-P006",
+        "A11-P007",
+        "A11-P008",
+        "A11-P009",
+        "A11-P010",
+        "A11-P011",
+        "A11-P012",
+        "A11-P013",
+        "A11-P014",
+        "A11-P015",
+        "A11-P016",
+        "A11-P017",
+        "A11-P018",
+        "A11-P019"
+      ],
+      "A12": [
+        "A12-P001",
+        "A12-P002",
+        "A12-P003",
+        "A12-P004",
+        "A12-P005",
+        "A12-P006",
+        "A12-P007",
+        "A12-P008",
+        "A12-P009",
+        "A12-P010",
+        "A12-P011",
+        "A12-P012",
+        "A12-P013",
+        "A12-P014",
+        "A12-P015"
+      ],
+      "A13": [
+        "A13-P001",
+        "A13-P002",
+        "A13-P003",
+        "A13-P004",
+        "A13-P005",
+        "A13-P006",
+        "A13-P007",
+        "A13-P008",
+        "A13-P009",
+        "A13-P010",
+        "A13-P011",
+        "A13-P012",
+        "A13-P013",
+        "A13-P014",
+        "A13-P015",
+        "A13-P016",
+        "A13-P017",
+        "A13-P018"
+      ],
+      "A14": [
+        "A14-P001",
+        "A14-P002",
+        "A14-P003",
+        "A14-P004",
+        "A14-P005",
+        "A14-P006",
+        "A14-P007",
+        "A14-P008",
+        "A14-P009",
+        "A14-P010"
+      ],
+      "A21": [
+        "A21-P001",
+        "A21-P002",
+        "A21-P003",
+        "A21-P004",
+        "A21-P005",
+        "A21-P006",
+        "A21-P007",
+        "A21-P008",
+        "A21-P009",
+        "A21-P010",
+        "A21-P011",
+        "A21-P012",
+        "A21-P013",
+        "A21-P014",
+        "A21-P015",
+        "A21-P016",
+        "A21-P017",
+        "A21-P018",
+        "A21-P019",
+        "A21-P020",
+        "A21-P021",
+        "A21-P022",
+        "A21-P023",
+        "A21-P024",
+        "A21-P025",
+        "A21-P026",
+        "A21-P027",
+        "A21-P028",
+        "A21-P029",
+        "A21-P030",
+        "A21-P031",
+        "A21-P032",
+        "A21-P033",
+        "A21-P034",
+        "A21-P035",
+        "A21-P036",
+        "A21-P037",
+        "A21-P038",
+        "A21-P039",
+        "A21-P040",
+        "A21-P041",
+        "A21-P042",
+        "A21-P043",
+        "A21-P044",
+        "A21-P045",
+        "A21-P046",
+        "A21-P047",
+        "A21-P048",
+        "A21-P049",
+        "A21-P050",
+        "A21-P051",
+        "A21-P052",
+        "A21-P053",
+        "A21-P054",
+        "A21-P055",
+        "A21-P056",
+        "A21-P057",
+        "A21-P058",
+        "A21-P059",
+        "A21-P060",
+        "A21-P061",
+        "A21-P062",
+        "A21-P063",
+        "A21-P064",
+        "A21-P065",
+        "A21-P066",
+        "A21-P067",
+        "A21-P068",
+        "A21-P069",
+        "A21-P070",
+        "A21-P071",
+        "A21-P072",
+        "A21-P073",
+        "A21-P074",
+        "A21-P075",
+        "A21-P076",
+        "A21-P077",
+        "A21-P078",
+        "A21-P079",
+        "A21-P080",
+        "A21-P081",
+        "A21-P082",
+        "A21-P083",
+        "A21-P084",
+        "A21-P085",
+        "A21-P086",
+        "A21-P087",
+        "A21-P088",
+        "A21-P089",
+        "A21-P090",
+        "A21-P091",
+        "A21-P092",
+        "A21-P093",
+        "A21-P094",
+        "A21-P095",
+        "A21-P096",
+        "A21-P097",
+        "A21-P098",
+        "A21-P099",
+        "A21-P100",
+        "A21-P101",
+        "A21-P102",
+        "A21-P103",
+        "A21-P104",
+        "A21-P105",
+        "A21-P106",
+        "A21-P107",
+        "A21-P108",
+        "A21-P109",
+        "A21-P110",
+        "A21-P111",
+        "A21-P112",
+        "A21-P113",
+        "A21-P114",
+        "A21-P115",
+        "A21-P116",
+        "A21-P117",
+        "A21-P118",
+        "A21-P119",
+        "A21-P120",
+        "A21-P121",
+        "A21-P122",
+        "A21-P123"
+      ]
+    },
+    "A23": {
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ],
+      "A21": [
+        "A21-P001",
+        "A21-P002",
+        "A21-P003",
+        "A21-P004",
+        "A21-P005",
+        "A21-P006",
+        "A21-P007",
+        "A21-P008",
+        "A21-P009",
+        "A21-P010",
+        "A21-P011",
+        "A21-P012",
+        "A21-P013",
+        "A21-P014",
+        "A21-P015",
+        "A21-P016",
+        "A21-P017",
+        "A21-P018",
+        "A21-P019",
+        "A21-P020",
+        "A21-P021",
+        "A21-P022",
+        "A21-P023",
+        "A21-P024",
+        "A21-P025",
+        "A21-P026",
+        "A21-P027",
+        "A21-P028",
+        "A21-P029",
+        "A21-P030",
+        "A21-P031",
+        "A21-P032",
+        "A21-P033",
+        "A21-P034",
+        "A21-P035",
+        "A21-P036",
+        "A21-P037",
+        "A21-P038",
+        "A21-P039",
+        "A21-P040",
+        "A21-P041",
+        "A21-P042",
+        "A21-P043",
+        "A21-P044",
+        "A21-P045",
+        "A21-P046",
+        "A21-P047",
+        "A21-P048",
+        "A21-P049",
+        "A21-P050",
+        "A21-P051",
+        "A21-P052",
+        "A21-P053",
+        "A21-P054",
+        "A21-P055",
+        "A21-P056",
+        "A21-P057",
+        "A21-P058",
+        "A21-P059",
+        "A21-P060",
+        "A21-P061",
+        "A21-P062",
+        "A21-P063",
+        "A21-P064",
+        "A21-P065",
+        "A21-P066",
+        "A21-P067",
+        "A21-P068",
+        "A21-P069",
+        "A21-P070",
+        "A21-P071",
+        "A21-P072",
+        "A21-P073",
+        "A21-P074",
+        "A21-P075",
+        "A21-P076",
+        "A21-P077",
+        "A21-P078",
+        "A21-P079",
+        "A21-P080",
+        "A21-P081",
+        "A21-P082",
+        "A21-P083",
+        "A21-P084",
+        "A21-P085",
+        "A21-P086",
+        "A21-P087",
+        "A21-P088",
+        "A21-P089",
+        "A21-P090",
+        "A21-P091",
+        "A21-P092",
+        "A21-P093",
+        "A21-P094",
+        "A21-P095",
+        "A21-P096",
+        "A21-P097",
+        "A21-P098",
+        "A21-P099",
+        "A21-P100",
+        "A21-P101",
+        "A21-P102",
+        "A21-P103",
+        "A21-P104",
+        "A21-P105",
+        "A21-P106",
+        "A21-P107",
+        "A21-P108",
+        "A21-P109",
+        "A21-P110",
+        "A21-P111",
+        "A21-P112",
+        "A21-P113",
+        "A21-P114",
+        "A21-P115",
+        "A21-P116",
+        "A21-P117",
+        "A21-P118",
+        "A21-P119",
+        "A21-P120",
+        "A21-P121",
+        "A21-P122",
+        "A21-P123"
+      ],
+      "A22": [
+        "A22-P001",
+        "A22-P002",
+        "A22-P003",
+        "A22-P004",
+        "A22-P005",
+        "A22-P006",
+        "A22-P007",
+        "A22-P008",
+        "A22-P009",
+        "A22-P010",
+        "A22-P011",
+        "A22-P012",
+        "A22-P013",
+        "A22-P014",
+        "A22-P015",
+        "A22-P016",
+        "A22-P017",
+        "A22-P018",
+        "A22-P019",
+        "A22-P020",
+        "A22-P021",
+        "A22-P022",
+        "A22-P023",
+        "A22-P024",
+        "A22-P025",
+        "A22-P026",
+        "A22-P027",
+        "A22-P028",
+        "A22-P029",
+        "A22-P030",
+        "A22-P031",
+        "A22-P032",
+        "A22-P033",
+        "A22-P034",
+        "A22-P035",
+        "A22-P036",
+        "A22-P037",
+        "A22-P038",
+        "A22-P039",
+        "A22-P040",
+        "A22-P041",
+        "A22-P042",
+        "A22-P043",
+        "A22-P044",
+        "A22-P045",
+        "A22-P046",
+        "A22-P047",
+        "A22-P048",
+        "A22-P049",
+        "A22-P050",
+        "A22-P051",
+        "A22-P052",
+        "A22-P053",
+        "A22-P054",
+        "A22-P055",
+        "A22-P056",
+        "A22-P057",
+        "A22-P058",
+        "A22-P059",
+        "A22-P060",
+        "A22-P061",
+        "A22-P062",
+        "A22-P063",
+        "A22-P064",
+        "A22-P065",
+        "A22-P066",
+        "A22-P067",
+        "A22-P068",
+        "A22-P069",
+        "A22-P070",
+        "A22-P071",
+        "A22-P072",
+        "A22-P073",
+        "A22-P074",
+        "A22-P075",
+        "A22-P076",
+        "A22-P077",
+        "A22-P078",
+        "A22-P079",
+        "A22-P080",
+        "A22-P081",
+        "A22-P082",
+        "A22-P083",
+        "A22-P084",
+        "A22-P085",
+        "A22-P086",
+        "A22-P087",
+        "A22-P088",
+        "A22-P089",
+        "A22-P090",
+        "A22-P091",
+        "A22-P092",
+        "A22-P093",
+        "A22-P094",
+        "A22-P095",
+        "A22-P096",
+        "A22-P097",
+        "A22-P098",
+        "A22-P099",
+        "A22-P100",
+        "A22-P101",
+        "A22-P102",
+        "A22-P103",
+        "A22-P104",
+        "A22-P105",
+        "A22-P106",
+        "A22-P107",
+        "A22-P108",
+        "A22-P109",
+        "A22-P110",
+        "A22-P111",
+        "A22-P112",
+        "A22-P113",
+        "A22-P114",
+        "A22-P115",
+        "A22-P116",
+        "A22-P117",
+        "A22-P118",
+        "A22-P119",
+        "A22-P120",
+        "A22-P121",
+        "A22-P122",
+        "A22-P123",
+        "A22-P124",
+        "A22-P125",
+        "A22-P126",
+        "A22-P127",
+        "A22-P128",
+        "A22-P129",
+        "A22-P130",
+        "A22-P131",
+        "A22-P132",
+        "A22-P133",
+        "A22-P134",
+        "A22-P135",
+        "A22-P136",
+        "A22-P137",
+        "A22-P138",
+        "A22-P139",
+        "A22-P140",
+        "A22-P141",
+        "A22-P142",
+        "A22-P143",
+        "A22-P144",
+        "A22-P145",
+        "A22-P146",
+        "A22-P147",
+        "A22-P148",
+        "A22-P149",
+        "A22-P150",
+        "A22-P151",
+        "A22-P152",
+        "A22-P153",
+        "A22-P154",
+        "A22-P155",
+        "A22-P156",
+        "A22-P157"
+      ]
+    },
+    "A24": {
+      "A22": [
+        "A22-P001",
+        "A22-P002",
+        "A22-P003",
+        "A22-P004",
+        "A22-P005",
+        "A22-P006",
+        "A22-P007",
+        "A22-P008",
+        "A22-P009",
+        "A22-P010",
+        "A22-P011",
+        "A22-P012",
+        "A22-P013",
+        "A22-P014",
+        "A22-P015",
+        "A22-P016",
+        "A22-P017",
+        "A22-P018",
+        "A22-P019",
+        "A22-P020",
+        "A22-P021",
+        "A22-P022",
+        "A22-P023",
+        "A22-P024",
+        "A22-P025",
+        "A22-P026",
+        "A22-P027",
+        "A22-P028",
+        "A22-P029",
+        "A22-P030",
+        "A22-P031",
+        "A22-P032",
+        "A22-P033",
+        "A22-P034",
+        "A22-P035",
+        "A22-P036",
+        "A22-P037",
+        "A22-P038",
+        "A22-P039",
+        "A22-P040",
+        "A22-P041",
+        "A22-P042",
+        "A22-P043",
+        "A22-P044",
+        "A22-P045",
+        "A22-P046",
+        "A22-P047",
+        "A22-P048",
+        "A22-P049",
+        "A22-P050",
+        "A22-P051",
+        "A22-P052",
+        "A22-P053",
+        "A22-P054",
+        "A22-P055",
+        "A22-P056",
+        "A22-P057",
+        "A22-P058",
+        "A22-P059",
+        "A22-P060",
+        "A22-P061",
+        "A22-P062",
+        "A22-P063",
+        "A22-P064",
+        "A22-P065",
+        "A22-P066",
+        "A22-P067",
+        "A22-P068",
+        "A22-P069",
+        "A22-P070",
+        "A22-P071",
+        "A22-P072",
+        "A22-P073",
+        "A22-P074",
+        "A22-P075",
+        "A22-P076",
+        "A22-P077",
+        "A22-P078",
+        "A22-P079",
+        "A22-P080",
+        "A22-P081",
+        "A22-P082",
+        "A22-P083",
+        "A22-P084",
+        "A22-P085",
+        "A22-P086",
+        "A22-P087",
+        "A22-P088",
+        "A22-P089",
+        "A22-P090",
+        "A22-P091",
+        "A22-P092",
+        "A22-P093",
+        "A22-P094",
+        "A22-P095",
+        "A22-P096",
+        "A22-P097",
+        "A22-P098",
+        "A22-P099",
+        "A22-P100",
+        "A22-P101",
+        "A22-P102",
+        "A22-P103",
+        "A22-P104",
+        "A22-P105",
+        "A22-P106",
+        "A22-P107",
+        "A22-P108",
+        "A22-P109",
+        "A22-P110",
+        "A22-P111",
+        "A22-P112",
+        "A22-P113",
+        "A22-P114",
+        "A22-P115",
+        "A22-P116",
+        "A22-P117",
+        "A22-P118",
+        "A22-P119",
+        "A22-P120",
+        "A22-P121",
+        "A22-P122",
+        "A22-P123",
+        "A22-P124",
+        "A22-P125",
+        "A22-P126",
+        "A22-P127",
+        "A22-P128",
+        "A22-P129",
+        "A22-P130",
+        "A22-P131",
+        "A22-P132",
+        "A22-P133",
+        "A22-P134",
+        "A22-P135",
+        "A22-P136",
+        "A22-P137",
+        "A22-P138",
+        "A22-P139",
+        "A22-P140",
+        "A22-P141",
+        "A22-P142",
+        "A22-P143",
+        "A22-P144",
+        "A22-P145",
+        "A22-P146",
+        "A22-P147",
+        "A22-P148",
+        "A22-P149",
+        "A22-P150",
+        "A22-P151",
+        "A22-P152",
+        "A22-P153",
+        "A22-P154",
+        "A22-P155",
+        "A22-P156",
+        "A22-P157"
+      ],
+      "A23": [
+        "A23-P001",
+        "A23-P002",
+        "A23-P003",
+        "A23-P004",
+        "A23-P005",
+        "A23-P006",
+        "A23-P007",
+        "A23-P008",
+        "A23-P009",
+        "A23-P010",
+        "A23-P011",
+        "A23-P012",
+        "A23-P013",
+        "A23-P014",
+        "A23-P015",
+        "A23-P016",
+        "A23-P017",
+        "A23-P018",
+        "A23-P019",
+        "A23-P020",
+        "A23-P021",
+        "A23-P022",
+        "A23-P023",
+        "A23-P024",
+        "A23-P025",
+        "A23-P026",
+        "A23-P027",
+        "A23-P028",
+        "A23-P029",
+        "A23-P030",
+        "A23-P031",
+        "A23-P032",
+        "A23-P033",
+        "A23-P034",
+        "A23-P035",
+        "A23-P036",
+        "A23-P037",
+        "A23-P038",
+        "A23-P039",
+        "A23-P040",
+        "A23-P041",
+        "A23-P042",
+        "A23-P043",
+        "A23-P044",
+        "A23-P045",
+        "A23-P046",
+        "A23-P047",
+        "A23-P048",
+        "A23-P049",
+        "A23-P050",
+        "A23-P051",
+        "A23-P052",
+        "A23-P053",
+        "A23-P054",
+        "A23-P055",
+        "A23-P056",
+        "A23-P057",
+        "A23-P058",
+        "A23-P059",
+        "A23-P060",
+        "A23-P061",
+        "A23-P062",
+        "A23-P063",
+        "A23-P064",
+        "A23-P065",
+        "A23-P066",
+        "A23-P067",
+        "A23-P068",
+        "A23-P069",
+        "A23-P070",
+        "A23-P071",
+        "A23-P072",
+        "A23-P073",
+        "A23-P074",
+        "A23-P075",
+        "A23-P076",
+        "A23-P077",
+        "A23-P078",
+        "A23-P079",
+        "A23-P080",
+        "A23-P081",
+        "A23-P082",
+        "A23-P083",
+        "A23-P084",
+        "A23-P085",
+        "A23-P086",
+        "A23-P087",
+        "A23-P088",
+        "A23-P089",
+        "A23-P090",
+        "A23-P091",
+        "A23-P092",
+        "A23-P093",
+        "A23-P094",
+        "A23-P095",
+        "A23-P096",
+        "A23-P097",
+        "A23-P098",
+        "A23-P099",
+        "A23-P100",
+        "A23-P101",
+        "A23-P102",
+        "A23-P103",
+        "A23-P104",
+        "A23-P105",
+        "A23-P106",
+        "A23-P107",
+        "A23-P108",
+        "A23-P109",
+        "A23-P110",
+        "A23-P111",
+        "A23-P112",
+        "A23-P113",
+        "A23-P114",
+        "A23-P115",
+        "A23-P116",
+        "A23-P117",
+        "A23-P118",
+        "A23-P119",
+        "A23-P120",
+        "A23-P121",
+        "A23-P122",
+        "A23-P123",
+        "A23-P124",
+        "A23-P125",
+        "A23-P126",
+        "A23-P127",
+        "A23-P128",
+        "A23-P129",
+        "A23-P130",
+        "A23-P131",
+        "A23-P132",
+        "A23-P133"
+      ]
+    }
+  },
+  "addendum": {
+    "report": "docs/audit/phase2/parallel/S2/Nachtrag-Linux.md",
+    "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
+    "reviewer": "kontrolle",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle fünf Modulauflösungen, Differenzen und Korrekturen. A04-P024 AC24-D 0/0 unabhängig bestätigt, A04-Zähler historisch unverändert. Kein nativer Redis-, Datenbank- oder Agent-Bridge-Lauf des Nachtrags wiederholt."
+  },
+  "last_heads_before_status": [
+    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "c26e248e00930834ec49c932e29055711248d6d2",
+    "0b6ad06917a2528ce27c2cf438328756374551a5",
+    "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+    "56a2bbc0b106000cd403208f58000618961ce3aa",
+    "15be9100baa37e12ec362be0176fd721bf578a34"
+  ],
+  "recheck_required": [],
+  "scope_note": "R2 bleibt für die ersten 29 Pakete gültig. Ergänzung nur S2 A07, A16, A17, A18 auf D. REVIEWED in CSV bezeichnet die Inhaltsprüfung. Unabhängige Urteile und Belegstände hier. Keine technische Freigabe.",
+  "historical_review": {
+    "head": "2d14a160922d04e8042367e531e5a6d3a261875c",
+    "counts": {
+      "assigned": 153,
+      "files_assigned": 821,
+      "reviewed": 29,
+      "files": 161,
+      "lines": 16231,
+      "bytes": 879646,
+      "blocks": 29,
+      "new_findings": 25,
+      "existing": [
+        "Q003",
+        "Q005"
+      ],
+      "cross_checked": 29,
+      "criteria": {
+        "PASS": 273,
+        "FINDING": 62,
+        "BLOCKED": 8,
+        "N/A": 5
+      }
+    },
+    "reference": "status.json und Paketberichte an diesem Commit bleiben historische Belege und sind für R2 keine Freigabe."
+  },
+  "engineering_review": {
+    "scope": "R2 für alle 29 S2-Pakete und 348 Kriterien aus 2d14a160. Keine Übernahme eines früheren Urteils ohne Prüfung.",
+    "standard": "DT-Labs Engineering. PASS verlangt positiven Nachweis der konkreten Aussage auf D einschliesslich beobachtbarer Wirkung, Gegenprobe oder vollständigem Strukturabgleich. Keine Laufzeitbehauptung aus blossem Vorhandensein. Diagnose, Wiederanlauf, Isolation und Kosten gesondert beurteilen. Unbelegte relevante Wirkung BLOCKED mit konkreter Wiederaufnahme. Abweichung FINDING mit Ursache und Wirkung. N/A nur bei sachlicher Nichtanwendbarkeit.",
+    "architecture": "Aufgabe, Verbraucher, Folgen des Entfalls, Alternativen, Doppelungen, Aufwand, Jobs, Abnahme und Rückweg. KEEP ist ebenso begründungspflichtig wie Ersatz oder Entfernung."
+  },
+  "gate_R2": {
     "A03": {
       "area": "A03",
       "heads": {
@@ -2698,112 +4203,7 @@
       "unassigned": []
     }
   },
-  "drift": {
-    "observed": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "comparison": "D → 09a8fe8d 39 geänderte Pfade, kein direkter Treffer in 161 Dateien A03–05, A15, A19. A01-P001/K08 bei S1."
-  },
-  "questions": [
-    "A03-P004: Zwischenstände oder erneute Prüfung gegen den Endstand?",
-    "A03-P009: Pflichtfall mit completed/skipped und Fehlerrouting in A12 prüfen.",
-    "A04-P019: Workspace und Wiederöffnung nach blocked in Nova/Forge verfolgen.",
-    "Redis lokal mit Server bestätigt. cgroup-Zähler, Hostbetrieb und Kosten unter messbarer Last separat nachweisen. Browserisolation und Bedienung laut A15-P023 offen.",
-    "A15-P014 Verfall fachlich entscheiden und Zeitnormalisierung prüfen. A15-P016 Claim nach stop und Toolgrenzen. A15-P028 Prozessenden von Storage und Session-Chat getrennt auflösen.",
-    "A19 buildctl, buildkitd und tflint ohne Binärnachweis. Messbudgets und SBOM-Vergleich bleiben offen."
-  ],
-  "dependencies": {
-    "A03": [],
-    "A04": [
-      "A03"
-    ],
-    "A05": [
-      "A03",
-      "A04"
-    ],
-    "A07": [
-      "A06"
-    ],
-    "A09": [
-      "A06",
-      "A08"
-    ],
-    "A10": [
-      "A04",
-      "A09"
-    ],
-    "A11": [
-      "A09",
-      "A10"
-    ],
-    "A12": [
-      "A03",
-      "A05",
-      "A09"
-    ],
-    "A13": [
-      "A12"
-    ],
-    "A14": [
-      "A04",
-      "A09"
-    ],
-    "A15": [
-      "A03",
-      "A04"
-    ],
-    "A16": [
-      "A04",
-      "A06"
-    ],
-    "A17": [
-      "A03",
-      "A06"
-    ],
-    "A18": [
-      "A04",
-      "A06"
-    ],
-    "A19": [
-      "A04"
-    ],
-    "A20": [
-      "A18",
-      "A19"
-    ],
-    "A21": [
-      "A19",
-      "A20"
-    ],
-    "A22": [
-      "A09",
-      "A10",
-      "A11",
-      "A12",
-      "A13",
-      "A14",
-      "A21"
-    ],
-    "A23": [
-      "A09",
-      "A21",
-      "A22"
-    ],
-    "A24": [
-      "A22",
-      "A23"
-    ]
-  },
-  "state": "WARTET",
-  "resume": "R2 mit 29 Paketprüfungen. Vor Fortsetzung alle fünf Branches und Vorgänger erneut abgleichen. A06-P002 bei S4 benötigt erneute Übergabe nach bestätigtem S2 A05-P001. Bei Freigabe mit A07-P002 und allen unabhängigen Gebieten fortfahren.",
-  "gate_initial": {
-    "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
-    "A03": 28,
-    "A04": 28
-  },
-  "gate_interim": {
-    "commit": "919b587f11bcfb431c7d927a3d675036ba89de86",
-    "reason": "S5 Neubewertung bei 85bcd8dc, je fünf vorübergehend zurückgezogen. Erneut vollständig geprüft."
-  },
-  "missing_by_area": {
+  "missing_R2": {
     "A07": {
       "A06": [
         "A06-P002"
@@ -3832,52 +5232,5 @@
       ]
     }
   },
-  "addendum": {
-    "report": "docs/audit/phase2/parallel/S2/Nachtrag-Linux.md",
-    "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-    "reviewer": "kontrolle",
-    "result": "CROSS_CHECKED",
-    "scope": "Alle fünf Modulauflösungen, Differenzen und Korrekturen. A04-P024 AC24-D 0/0 unabhängig bestätigt, A04-Zähler historisch unverändert. Kein nativer Redis-, Datenbank- oder Agent-Bridge-Lauf des Nachtrags wiederholt."
-  },
-  "last_heads_before_status": {
-    "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
-    "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
-    "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
-    "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
-    "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-    "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
-  },
-  "recheck_required": [],
-  "scope_note": "S2 auf D. Kreuzprüfung ist ein Urteil zum Prüfbeleg. Keine Gesamtfreigabe. Für die aktuellen Kriterien und Grenzen gelten R2 und DT-Labs-R2.md.",
-  "historical_review": {
-    "head": "2d14a160922d04e8042367e531e5a6d3a261875c",
-    "counts": {
-      "assigned": 153,
-      "files_assigned": 821,
-      "reviewed": 29,
-      "files": 161,
-      "lines": 16231,
-      "bytes": 879646,
-      "blocks": 29,
-      "new_findings": 25,
-      "existing": [
-        "Q003",
-        "Q005"
-      ],
-      "cross_checked": 29,
-      "criteria": {
-        "PASS": 273,
-        "FINDING": 62,
-        "BLOCKED": 8,
-        "N/A": 5
-      }
-    },
-    "reference": "status.json und Paketberichte an diesem Commit bleiben historische Belege und sind für R2 keine Freigabe."
-  },
-  "engineering_review": {
-    "scope": "R2 für alle 29 S2-Pakete und 348 Kriterien aus 2d14a160. Keine Übernahme eines früheren Urteils ohne Prüfung.",
-    "standard": "DT-Labs Engineering. PASS verlangt positiven Nachweis der konkreten Aussage auf D einschliesslich beobachtbarer Wirkung, Gegenprobe oder vollständigem Strukturabgleich. Keine Laufzeitbehauptung aus blossem Vorhandensein. Diagnose, Wiederanlauf, Isolation und Kosten gesondert beurteilen. Unbelegte relevante Wirkung BLOCKED mit konkreter Wiederaufnahme. Abweichung FINDING mit Ursache und Wirkung. N/A nur bei sachlicher Nichtanwendbarkeit.",
-    "architecture": "Aufgabe, Verbraucher, Folgen des Entfalls, Alternativen, Doppelungen, Aufwand, Jobs, Abnahme und Rückweg. KEEP ist ebenso begründungspflichtig wie Ersatz oder Entfernung."
-  }
+  "drift_current": "D → E 39 Pfade, direkt A18-P012 agent-authority.test.mjs und native-mcp.test.mjs. D-Urteil gilt nicht für E. Buster-Overlay, Controller, Job- und Releasepfade separat. Weiterer Abgleich siehe last_heads_before_status."
 }
