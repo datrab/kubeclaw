@@ -554,17 +554,19 @@
     },
     {
       "id": "A18-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A18-P016.md",
+      "evidence_commit": "1ebf4419f3c0e0a47765988d8321d37cc26c624a",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P017",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A18-P017.md",
+      "evidence_commit": "11e1ed6c9e720ee40643e2c969b569d39da76fc9",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A19-P008",
@@ -1374,17 +1376,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 175,
-    "packages": 34,
-    "lines": 19351,
-    "bytes": 1035561,
+    "files": 191,
+    "packages": 36,
+    "lines": 20644,
+    "bytes": 1110804,
     "criteria": {
-      "PASS": 173,
-      "FINDING": 95,
-      "BLOCKED": 115,
-      "N/A": 25
+      "PASS": 182,
+      "FINDING": 102,
+      "BLOCKED": 122,
+      "N/A": 26
     },
-    "findings": 38
+    "findings": 43
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -3178,6 +3180,32 @@
         "BLOCKED": 5,
         "FINDING": 2,
         "N/A": 1
+      }
+    },
+    "A18-P016": {
+      "files": 4,
+      "lines": 387,
+      "bytes": 20066,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 3,
+        "BLOCKED": 5,
+        "FINDING": 3,
+        "N/A": 1
+      }
+    },
+    "A18-P017": {
+      "files": 12,
+      "lines": 906,
+      "bytes": 55177,
+      "packages": 1,
+      "findings": 3,
+      "criteria": {
+        "PASS": 6,
+        "BLOCKED": 2,
+        "FINDING": 4,
+        "N/A": 0
       }
     }
   },
