@@ -11,7 +11,7 @@
     "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
     "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
   },
-  "next_package": "Gegenprüfung",
+  "next_package": "A06-P002",
   "packages": [
     {
       "id": "A03-P020",
@@ -406,11 +406,16 @@
     },
     {
       "id": "A15-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P001.md",
       "evidence_commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -424,15 +429,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A15-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P003.md",
       "evidence_commit": "abbc1085094f35caecb4589f57578b11c8072cbc",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "abbc1085094f35caecb4589f57578b11c8072cbc",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -446,15 +457,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A15-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P004.md",
       "evidence_commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -468,15 +485,23 @@
         "BLOCKED",
         "FINDING",
         "PASS"
+      ],
+      "blocked": [
+        "K10"
       ]
     },
     {
       "id": "A15-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P005.md",
       "evidence_commit": "15435773580413d75fb4754d7cfab7238b1910e1",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "15435773580413d75fb4754d7cfab7238b1910e1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -490,15 +515,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A15-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P006.md",
       "evidence_commit": "dd6da62a03275355382fec8b3d32b721f9d31e25",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -512,15 +543,23 @@
         "BLOCKED",
         "FINDING",
         "PASS"
+      ],
+      "blocked": [
+        "K10"
       ]
     },
     {
       "id": "A15-P029",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P029.md",
       "evidence_commit": "ff24e568efe5228c529958a16422d9e1b111469e",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "ff24e568efe5228c529958a16422d9e1b111469e",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -534,6 +573,13 @@
         "BLOCKED",
         "BLOCKED",
         "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09",
+        "K10",
+        "K11"
       ]
     },
     {
@@ -1579,16 +1625,16 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 17,
-    "open": 130,
-    "checked_files": 88,
-    "lines": 26388,
-    "bytes": 709479,
+    "cross_checked": 23,
+    "open": 124,
+    "checked_files": 132,
+    "lines": 29078,
+    "bytes": 896112,
     "criteria": {
-      "PASS": 158,
-      "FINDING": 18,
-      "N/A": 24,
-      "BLOCKED": 4
+      "PASS": 217,
+      "FINDING": 23,
+      "N/A": 25,
+      "BLOCKED": 11
     }
   },
   "gate": {
@@ -3536,10 +3582,11 @@
     "report": "docs/audit/phase2/parallel/S4/A04-Linux.md",
     "status": "CROSS_CHECKED",
     "reviewer": "independent S4 review",
-    "result": "A04-Linux 62a30381 bestätigt als Nachtrag, K10 FINDING empfohlen. Linux durable-delivery.mts erfolgreich, drei weitere Tests im Wiederholungslauf noch offen, Primärlogs 4× Exit 0. issue-links e749222c mit sechs Einträgen gegen Quellen bestätigt. Keine Beanstandung.",
+    "result": "A04-Linux 62a30381 bestätigt als Nachtrag, K10 FINDING empfohlen. Linux durable-delivery.mts erfolgreich, drei weitere Tests im Wiederholungslauf noch offen, Primärlogs 4× Exit 0. issue-links e749222c mit sechs Einträgen gegen Quellen bestätigt. Keine Beanstandung. Linux A04 durable-attempts.mts ebenfalls wiederholt, Exit 0.",
     "issue_links_commit": "e749222cba184d1662ae22e1fa329809f37d8bfc",
     "counts": "Nachtrag separat, ursprünglicher K-Stand bleibt am Belegcommit erhalten."
   },
   "review_A05": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen.",
-  "review_A19": "Gesamturteil A19 CROSS_CHECKED für alle 7 zugewiesenen Pakete an den unveränderten evidence_commits des Stands 949b48a66648939102d16fa69f23a4643f25e616. 11 Dateien, 5’306 Zeilen, 186’235 Bytes. 77 PASS, 6 N/A, 1 FINDING. CSV und Zähler korrekt. Wiederholt direkte Versions-/Lockbindung aller npm-Einträge, Integritätsstruktur, Modul-/Summenzählung, 73 runc-Zusatzzeilen nach Bericht, 10-Pin-Generierung, Terraform-Widerspruch. Keine eigenen npm-Installationen, Netzwerkauflösung, nativen Builds, Binär- oder Imagetests. runc-Binärabnahme und Versionsaufrufe staticcheck/govulncheck offen."
+  "review_A19": "Gesamturteil A19 CROSS_CHECKED für alle 7 zugewiesenen Pakete an den unveränderten evidence_commits des Stands 949b48a66648939102d16fa69f23a4643f25e616. 11 Dateien, 5’306 Zeilen, 186’235 Bytes. 77 PASS, 6 N/A, 1 FINDING. CSV und Zähler korrekt. Wiederholt direkte Versions-/Lockbindung aller npm-Einträge, Integritätsstruktur, Modul-/Summenzählung, 73 runc-Zusatzzeilen nach Bericht, 10-Pin-Generierung, Terraform-Widerspruch. Keine eigenen npm-Installationen, Netzwerkauflösung, nativen Builds, Binär- oder Imagetests. runc-Binärabnahme und Versionsaufrufe staticcheck/govulncheck offen.",
+  "review_A15": "Abschlussurteil A15 CROSS_CHECKED alle sechs evidence_commits des Stands da58a323a1e960f667165713d2a747261e2b362b einschliesslich P029 ff24e568. 44 Dateien, 2’690 Zeilen, 186’633 Bytes. 59 PASS, 1 N/A, 5 FINDING, 7 BLOCKED. CSV und K-Zähler korrekt. Wiederholt isolierte JS-Regeln für Wait-Aussteller, Parserdefaults, Status-Projektion, 180-Tage-Halbierung, gebrochenes Limit, Fixture-Kreuztausch 2×39 Bytes. Chart, Pool, Postgres-Aufrufer an D geprüft. Keine eigene vollständige DB-, HTTP-, Helm-, Archiv-, PGlite- oder Kernel-Suite. Keine Beanstandung."
 }
