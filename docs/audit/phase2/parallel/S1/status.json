@@ -6,10 +6,15 @@
   "packages": [
     {
       "id": "A03-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P001.md",
       "evidence_commit": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Umformatierung zeichenidentisch geprüft, README 12/12, Proben am Originalcommit, keine erneute Ausführung. Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. AC31-L beide Versionsschlüssel, Negativvariante und synthetischer h1 separat in PowerShell bestätigt. Kein Go-Download, verify, geänderter Lock oder fixturecheck."
+      },
       "remaining": "AC31-G",
       "original_commit": "4fc234b4c5fa7e6952a7078232b54a803273d2e3",
       "previous_review": {
@@ -17,21 +22,33 @@
         "commit": "4fc234b4c5fa7e6952a7078232b54a803273d2e3",
         "result": "CROSS_CHECKED",
         "scope": "Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. AC31-L beide Versionsschlüssel, Negativvariante und synthetischer h1 separat in PowerShell bestätigt. Kein Go-Download, verify, geänderter Lock oder fixturecheck."
-      }
+      },
+      "blocked": [
+        "K08",
+        "K10",
+        "K11"
+      ]
     },
     {
       "id": "A03-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A03-P003.md",
+      "evidence_commit": "9f2bb8e8b16ddc93b888d860dadad670c7cc9b34",
+      "review": null,
+      "blocked": [],
+      "remaining": "AC33-C/D, tsc und externe Leser"
     },
     {
       "id": "A03-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P005.md",
       "evidence_commit": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Umformatierung zeichenidentisch geprüft, README 12/12, Proben am Originalcommit, keine erneute Ausführung. Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. A22-P087 25 Assertions bis Go ENOENT, 2 Fixtures, 19 Auslassungen, Sekunden 59/60/61, Go 1.24 statisch, einseitige Relation bestätigt. Ajv-Bundle mit zusätzlichem LF. Kein Go oder exakter npm-Lock."
+      },
       "remaining": "AC35-A/C",
       "original_commit": "a1f3b3d0378a5c9c4bdb03eeddc42c4bc9ef148d",
       "previous_review": {
@@ -39,14 +56,22 @@
         "commit": "a1f3b3d0378a5c9c4bdb03eeddc42c4bc9ef148d",
         "result": "CROSS_CHECKED",
         "scope": "Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. A22-P087 25 Assertions bis Go ENOENT, 2 Fixtures, 19 Auslassungen, Sekunden 59/60/61, Go 1.24 statisch, einseitige Relation bestätigt. Ajv-Bundle mit zusätzlichem LF. Kein Go oder exakter npm-Lock."
-      }
+      },
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A03-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P006.md",
       "evidence_commit": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Umformatierung zeichenidentisch geprüft, README 12/12, Proben am Originalcommit, keine erneute Ausführung. Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. AC36-A–D wiederholt. 8 Korrelationen, partial akzeptiert, complete abgelehnt. 100/1000/3000 gültig 0,70/10,46/65,74 ms. Delivery, Attempts, Replay, Projektion, Sicht und Reconciler. Kein Go oder exakter npm-Lock."
+      },
       "remaining": "AC36-A/C",
       "original_commit": "4da7faeaa852172770e208941cdc9debc08eaf1a",
       "previous_review": {
@@ -54,14 +79,22 @@
         "commit": "4da7faeaa852172770e208941cdc9debc08eaf1a",
         "result": "CROSS_CHECKED",
         "scope": "Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. AC36-A–D wiederholt. 8 Korrelationen, partial akzeptiert, complete abgelehnt. 100/1000/3000 gültig 0,70/10,46/65,74 ms. Delivery, Attempts, Replay, Projektion, Sicht und Reconciler. Kein Go oder exakter npm-Lock."
-      }
+      },
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A03-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P016.md",
       "evidence_commit": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Umformatierung zeichenidentisch geprüft, README 12/12, Proben am Originalcommit, keine erneute Ausführung. Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. AC16-C markierte Kollision wiederholt. Siehe telemetry_review."
+      },
       "remaining": "AC16-D",
       "original_commit": "a43adb5986846c08113155c7dc1cbb230844b502",
       "previous_review": {
@@ -69,14 +102,22 @@
         "commit": "a43adb5986846c08113155c7dc1cbb230844b502",
         "result": "CROSS_CHECKED",
         "scope": "Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. AC16-C markierte Kollision wiederholt. Siehe telemetry_review."
-      }
+      },
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A03-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P017.md",
       "evidence_commit": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "result": "CROSS_CHECKED",
+        "scope": "Nach Umformatierung zeichenidentisch geprüft, README 12/12, Proben am Originalcommit, keine erneute Ausführung. Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. 62/61 Suffix und Producer-Abweichung bestätigt. Siehe telemetry_review."
+      },
       "remaining": "AC17-D",
       "original_commit": "04900ca742c7ceb8e78993d5cea7a37bd2994fbc",
       "previous_review": {
@@ -84,7 +125,10 @@
         "commit": "04900ca742c7ceb8e78993d5cea7a37bd2994fbc",
         "result": "CROSS_CHECKED",
         "scope": "Sollmenge, Originale D, OIDs, K01–K12, Zähler, Verweise. 62/61 Suffix und Producer-Abweichung bestätigt. Siehe telemetry_review."
-      }
+      },
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A04-P003",
@@ -1074,7 +1118,7 @@
       "review": null
     }
   ],
-  "next": "A03-P003",
+  "next": "A04-P003",
   "questions": [
     "AC11-R",
     "Go und TS-Roundtrips"
@@ -1083,5 +1127,19 @@
   "supplement": {
     "commit": "bb08c380764099e92c85bfad614eff01f3df8a8e",
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
-  }
+  },
+  "counts": {
+    "files": 38,
+    "packages": 6,
+    "lines": 6640,
+    "bytes": 346825,
+    "criteria": {
+      "PASS": 38,
+      "N/A": 8,
+      "BLOCKED": 7,
+      "FINDING": 19
+    },
+    "findings": 5
+  },
+  "state": "PENDING_REVIEW"
 }
