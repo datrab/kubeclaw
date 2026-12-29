@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A15-P026",
+  "next": "A07-P001",
   "packages": [
     {
       "id": "A03-P002",
@@ -694,11 +694,16 @@
     },
     {
       "id": "A15-P026",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A15-P026.md",
       "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
-      "review": null,
-      "remaining": "Geänderte Registerzeile F02 nochmals abgleichen",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
+      "remaining": "Grenzen und Empfehlungen siehe Bericht. Register F02 bestätigt.",
       "criteria": [
         "PASS",
         "PASS",
@@ -781,10 +786,15 @@
     },
     {
       "id": "A19-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P001.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "K07, K09, K12",
       "criteria": [
         "PASS",
@@ -808,10 +818,15 @@
     },
     {
       "id": "A19-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P013.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "K06, K08, K09, K10, K11, K12",
       "criteria": [
         "PASS",
@@ -838,10 +853,15 @@
     },
     {
       "id": "A19-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P018.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "K06, K08, K09, K10, K11",
       "criteria": [
         "PASS",
@@ -867,10 +887,15 @@
     },
     {
       "id": "A19-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P019.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "K09",
       "criteria": [
         "PASS",
@@ -892,10 +917,15 @@
     },
     {
       "id": "A19-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P020.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "K07, K08, K09, K11",
       "criteria": [
         "PASS",
@@ -920,10 +950,15 @@
     },
     {
       "id": "A19-P025",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P025.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "K06, K08, K09, K10, K11, K12",
       "criteria": [
         "PASS",
@@ -950,10 +985,15 @@
     },
     {
       "id": "A19-P034",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P034.md",
       "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Register und Abschlussabgleich siehe reassessment.reviews[5f3eb26da5dd1bd5754ec5b901b33e031badad35]"
+      },
       "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
@@ -1783,14 +1823,38 @@
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "audit/p2-7c07daa1-s2": "159a372099e06c39ce98bf2cac8cd0bf2bf218fa",
-      "audit/p2-7c07daa1-s3": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "audit/p2-7c07daa1-s1": "b0b31de6580eb080cc67b8046a106c5fa1e86269",
+      "audit/p2-7c07daa1-s2": "e0b70c6908b13e82254e6ae8289d0484169b7bb1",
+      "audit/p2-7c07daa1-s3": "5e18780360ea552355dbd7387b08113c62eecd91",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
     "checked": [
+      {
+        "id": "A03-P001",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+      },
+      {
+        "id": "A03-P003",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+      },
+      {
+        "id": "A03-P005",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+      },
+      {
+        "id": "A03-P006",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+      },
+      {
+        "id": "A03-P016",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+      },
+      {
+        "id": "A03-P017",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+      },
       {
         "id": "A03-P020",
         "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
@@ -1836,6 +1900,10 @@
         "commit": "42a679a3611f00371fa37d01447e3e38e06db891"
       },
       {
+        "id": "A04-P003",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      },
+      {
         "id": "A04-P004",
         "commit": "6fc465a83bc1e62ba354873c69398b56999c1faa"
       },
@@ -1852,8 +1920,20 @@
         "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
       },
       {
+        "id": "A04-P011",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      },
+      {
+        "id": "A04-P012",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+      },
+      {
         "id": "A04-P013",
         "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+      },
+      {
+        "id": "A04-P014",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
       },
       {
         "id": "A04-P016",
@@ -1864,8 +1944,8 @@
         "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
-        "id": "A04-P018",
-        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
+        "id": "A04-P020",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
       },
       {
         "id": "A04-P021",
@@ -1874,6 +1954,10 @@
       {
         "id": "A04-P022",
         "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a"
+      },
+      {
+        "id": "A04-P023",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
       },
       {
         "id": "A04-P024",
@@ -1920,8 +2004,20 @@
         "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25"
       },
       {
+        "id": "A15-P007",
+        "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
+      },
+      {
+        "id": "A15-P009",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
+      },
+      {
         "id": "A15-P011",
         "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      },
+      {
+        "id": "A15-P012",
+        "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
       },
       {
         "id": "A15-P013",
@@ -1930,6 +2026,14 @@
       {
         "id": "A15-P015",
         "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      },
+      {
+        "id": "A15-P017",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
+      },
+      {
+        "id": "A15-P018",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
       },
       {
         "id": "A15-P021",
@@ -1946,6 +2050,10 @@
       {
         "id": "A15-P029",
         "commit": "ff24e568efe5228c529958a16422d9e1b111469e"
+      },
+      {
+        "id": "A15-P030",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
       },
       {
         "id": "A19-P002",
@@ -1970,6 +2078,10 @@
       {
         "id": "A19-P010",
         "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
+      },
+      {
+        "id": "A19-P014",
+        "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
       },
       {
         "id": "A19-P016",
@@ -1998,6 +2110,10 @@
       {
         "id": "A19-P032",
         "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      },
+      {
+        "id": "A19-P033",
+        "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
       },
       {
         "id": "A03-P002",
@@ -2070,33 +2186,54 @@
       {
         "id": "A15-P025",
         "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+      },
+      {
+        "id": "A15-P026",
+        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+      },
+      {
+        "id": "A19-P001",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+      },
+      {
+        "id": "A19-P013",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+      },
+      {
+        "id": "A19-P018",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+      },
+      {
+        "id": "A19-P019",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+      },
+      {
+        "id": "A19-P020",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+      },
+      {
+        "id": "A19-P025",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+      },
+      {
+        "id": "A19-P034",
+        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
       }
     ],
     "missing_by_area": {
       "A03": [
-        "A03-P001",
-        "A03-P003",
         "A03-P004",
-        "A03-P005",
-        "A03-P006",
         "A03-P007",
         "A03-P008",
         "A03-P009",
         "A03-P010",
         "A03-P011",
         "A03-P012",
-        "A03-P013",
-        "A03-P016",
-        "A03-P017"
+        "A03-P013"
       ],
       "A04": [
-        "A04-P003",
-        "A04-P011",
-        "A04-P012",
-        "A04-P014",
-        "A04-P019",
-        "A04-P020",
-        "A04-P023"
+        "A04-P018",
+        "A04-P019"
       ],
       "A05": [
         "A05-P001",
@@ -2216,18 +2353,11 @@
       ],
       "A15": [
         "A15-P002",
-        "A15-P007",
         "A15-P008",
-        "A15-P009",
-        "A15-P012",
         "A15-P014",
         "A15-P016",
-        "A15-P017",
-        "A15-P018",
         "A15-P023",
-        "A15-P026",
-        "A15-P028",
-        "A15-P030"
+        "A15-P028"
       ],
       "A16": [
         "A16-P001",
@@ -2276,27 +2406,18 @@
         "A18-P021"
       ],
       "A19": [
-        "A19-P001",
         "A19-P005",
         "A19-P008",
         "A19-P009",
         "A19-P011",
         "A19-P012",
-        "A19-P013",
-        "A19-P014",
         "A19-P015",
         "A19-P017",
-        "A19-P018",
-        "A19-P019",
-        "A19-P020",
         "A19-P022",
-        "A19-P025",
         "A19-P027",
         "A19-P028",
         "A19-P030",
-        "A19-P031",
-        "A19-P033",
-        "A19-P034"
+        "A19-P031"
       ],
       "A20": [
         "A20-P001",
@@ -2850,8 +2971,8 @@
         "A23"
       ]
     },
-    "next": "A15-P026",
-    "resume": "DT-Labs-Neubewertung vor weiterer Gebietsfreigabe. Alle sieben Spitzen, Nachträge, Urteile, Soll-IDs und Belegcommits erneut prüfen. Exakte Lücken in missing_by_area. Nach A06 auch A16, A17 und A18 prüfen.",
+    "next": "A07-P001",
+    "resume": "Alle sieben Spitzen und die vollständige Sollmenge mit den aktuellen Belegcommits und unabhängigen Urteilen vergleichen. Fehlende Vorgänger siehe missing_by_area, auch transitiv. Nach Abschluss von A03 bis A06 zunächst A07-P001 und parallel zulässige A16, A17 und A18 prüfen. Alle weiteren unabhängigen Gebiete abgleichen.",
     "available": [],
     "open_by_area": {
       "A07": [
@@ -2925,7 +3046,7 @@
       ]
     }
   },
-  "state": "IN_PROGRESS",
+  "state": "WARTET",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -3003,26 +3124,41 @@
     }
   },
   "gate_notice": {
-    "initial_heads": {
-      "S1": "11848624bd4dab2b6903a260135ec206788a4315",
-      "S2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
-      "S3": "ba4df918039f621360a1d15befafb32fc6c619fe",
-      "S4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
-      "S5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
+    "history": {
+      "initial_heads": {
+        "S1": "11848624bd4dab2b6903a260135ec206788a4315",
+        "S2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+        "S3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+        "S4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+        "S5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
+      },
+      "start": "A03 28/28 und A04 28/28 vor Aufnahme in 13e7a8d4837c00f09ed26ea40489cc83f2a08b44. Kontrolliert wurden 731 eindeutige Zuweisungen, Commit-Abstammung, unveränderte Bericht-Blobs, OID-Verweise und K01–K12 sowie identische Prüfcommits.",
+      "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden.",
+      "resolution": "S5 f996a9c2a6fa06aa037223be8a0cf1311dd576d1 hat alle 23 Pakete neu bestätigt. 23 geänderte Berichte mit neuen Belegen abgeglichen. Die Querverweise S5-A05-P005-F01, S5-A15-P013-F01, S5-A15-P021-F01 und S5-A15-P027-F01 betreffen weiterhin dieselben Sachverhalte. A03 und A04 wieder je 28/28.",
+      "A06": "Start nach A05 7/7 in 8945f4f193a1cfc08d470323ca9d0fd63ecb5a72. Bei Nachprüfung auf S2 267d7c0d34ccae3548c9a051d80765bed584fec6 wichen die Berichte A05-P001, A15-P028, A19-P009, A19-P011 und A19-P017 vom jeweils geprüften Blob ab. Lokale CROSS_CHECKED-Ergebnisse sind Paketprüfungen und keine Gebietsfreigabe. Noch nicht bestätigte Nachträge am letzten Abgleich sind A05-P001, A15-P028, A19-P009, A19-P011, A19-P017."
     },
-    "start": "A03 28/28 und A04 28/28 vor Aufnahme in 13e7a8d4837c00f09ed26ea40489cc83f2a08b44. Kontrolliert wurden 731 eindeutige Zuweisungen, Commit-Abstammung, unveränderte Bericht-Blobs, OID-Verweise und K01–K12 sowie identische Prüfcommits.",
-    "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden.",
-    "resolution": "S5 f996a9c2a6fa06aa037223be8a0cf1311dd576d1 hat alle 23 Pakete neu bestätigt. 23 geänderte Berichte mit neuen Belegen abgeglichen. Die Querverweise S5-A05-P005-F01, S5-A15-P013-F01, S5-A15-P021-F01 und S5-A15-P027-F01 betreffen weiterhin dieselben Sachverhalte. A03 und A04 wieder je 28/28.",
-    "A06": "Start nach A05 7/7 in 8945f4f193a1cfc08d470323ca9d0fd63ecb5a72. Bei Nachprüfung auf S2 267d7c0d34ccae3548c9a051d80765bed584fec6 wichen die Berichte A05-P001, A15-P028, A19-P009, A19-P011 und A19-P017 vom jeweils geprüften Blob ab. Lokale CROSS_CHECKED-Ergebnisse sind Paketprüfungen und keine Gebietsfreigabe. Noch nicht bestätigte Nachträge am letzten Abgleich sind A05-P001, A15-P028, A19-P009, A19-P011, A19-P017."
+    "current": "Die früheren 28/28-Angaben gelten nur für den damaligen Stand. Neue Nachbarprüfungen laufen. Massgeblich sind gate.heads und missing_by_area. Eigene Neubewertung bereits geprüfter Pakete, keine neue Gebietsfreigabe."
   },
   "reassessment": {
     "baseline": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
-    "scope": "DT-Labs Engineering, 26 Pakete, 312 Kriterien. Bis Neubeurteilung bleiben frühere Zähler historisch. Paketurteile gelten nur für unveränderte Belegcommits. Eine Vorgängerfreigabe ist separat zu prüfen.",
+    "scope": "DT-Labs Engineering auf D, 26 Pakete und 312 Kriterien. Alle Einzelurteile beziehen sich auf die dokumentierten Wirkungen und Grenzen. Job-Entscheidungen sind Vorschläge.",
     "reviews": {
       "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36": "CROSS_CHECKED A05-P006 und A06-P003 an 95c7acff9981c35a6ef91b46ebf7ae00fbf33b36 mit korrigierter Zuordnung 226f895fd980468ded58a58a705dac02cc9a4feb (nur Status). Sollmenge D, Originalquellen, Querverweise, Register, 10 OIDs, 1104 Z/56417 B und 24 K geprüft, 14 PASS/8 FINDING/2 BLOCKED, zwei P2. AC05-B Reserve zweimal identisch, 520 B → Fehler und reserved, 4096 → allocated nach Wiederöffnung. AC05-W2 eigener Lauf 33/38, beide SIGKILL grün, vier Host-/Kernelgrenzen und zusätzlich direkter Claim EXPIRED statt WINDOW_INSUFFICIENT. Keine stabile Fristaussage. AC06-E/T nach lokaler Linkkorrektur 126 Symbole, 63/63 identische Referenzen, tiefer Import/Mutation abgelehnt, 0 ungültig, 5000 und 2147483647 erfolgreich, 2147483648 Warnung und Timeout nach 1,46 ms bei einem Shutdown. Keine Wiederholung von AC05-P/X im Einzelnen, Gesamt-Typecheck, nativer Pool oder Livepfad. DT-Abwägungen und Grenzen stimmig.",
       "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61": "CROSS_CHECKED A03-P002/P014/P015/P018/P019 auf c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61, Zuordnung 1e57adb048a79baf3dbc15ac5c9cf3110e0e5dfa nur Status. 35/35 D-Blobs, 8922 Z/498716 B, 60 K = 29 PASS, 23 FINDING, 4 BLOCKED, 4 N/A. Sieben Befunde, Register und DT-Abwägungen geprüft. Generator erneut f27d2829, Vertragsfixtures grün. node.duplicate mit Seed title/copy, ohne Seed spätes JSON_VALUE_INVALID. Doppelte ID nur hinten akzeptiert, fremde ID beidseits abgelehnt. Array horizontal passiert und rendert column statt row. Telemetrie-Snapshot nach Entfernen von extensions und Metadaten gleich, eingebettet additionalProperties=false. fast-uri behält ../envelope.schema.json. Keine Wiederholung aller 19 Einzelvalidatoren, AC-DT-Ingest, der Archiv-/Locale-Matrix, TS-/Go-Rundläufe oder aller Schemafälle. Native Archivserie 4/5 bleibt Teilbeleg, keine Budget- oder Loggerfreigabe.",
       "de674790e0633028d6ff40bc02f67e216e8b142e": "CROSS_CHECKED A15-P010/P019/P020/P024/P025/P026 auf de674790e0633028d6ff40bc02f67e216e8b142e mit 18fa0de44fc2f1893e6dcfecb27ee5bf0d8e3001 nur Status. 43 D-OIDs, 2910 Z/194555 B, 72 K = 43 PASS, 23 FINDING, 6 BLOCKED, 7 eigene P2. Register, Querverweise und DT-Abwägungen geprüft. Recovery-Ziel fehlt → ready, leer → blocked. Readiness POST erhöht DB-Abfragen, /health bleibt ohne. Studio-Doppel nur POST /v1/projects gezählt, PUT/PATCH/DELETE und Session nicht. Startup mit /dtcheck-false bleibt grün. Digest mit 64 c weicht ab, Provider-Assertion grün in isolierter generate/evaluate/publish-Kette ohne DB. PGlite-Lauf mit zwei Control-Dateien und Digestmutation selbst dreimal auf Dateiebene gescheitert. AC25-T3-Log 17 Erfolge und 3 Dateifehler bestätigt. Kein stabiler Gesamtlauf. Keine eigene Wiederholung vollständiger Browser-, SQL-Restore-, PGlite-, Worker-Pool- oder Live-Serien. Historische Einzelbelege auf D nur für konkret beobachtete Wirkungen berücksichtigt.",
-      "c70c6397fed03c2e9d1dda4f66a98ce98df39798": "CROSS_CHECKED A04-P005/P006/P009/P015/P027/P028 auf c70c6397fed03c2e9d1dda4f66a98ce98df39798, Zuordnung 41a7e0ed7c488750beadfa550d2818538c51c681 nur Status. P005-Nachtrag behebt die Beanstandung. 21 D-OIDs, 2246 Z/218273 B, 72 K = 41 PASS, 21 FINDING, 6 BLOCKED, 4 N/A. 10 Befunde, Register und DT-Kriterien geprüft. Fehlendes cc → Exit 1 ohne Ausgabe, TS6 mit --skipLibCheck --types node reproduziert TS5011 und mit rootDir src beide JS-Dateien. Nicht exportierte Funktion ohne Parserdiagnose, stale Workspace bis Schlüsselwechsel. procfs-Doppel liefert bei Uhr 101/100 noch true bzw. false, erneuter Aufruf Timeout. Resolver mit Testwert und Ablehnungen grün, Pfad zweimal gelesen. Rollenauslassung, Dublette und Fremdrolle abgelehnt. Keine vollständige Wiederholung Compiler-, Parser- und Linux-Serien, Rollenimages oder Korrelation am laufenden Cluster. Pipe und Leistungsgrenzen bleiben offen."
+      "c70c6397fed03c2e9d1dda4f66a98ce98df39798": "CROSS_CHECKED A04-P005/P006/P009/P015/P027/P028 auf c70c6397fed03c2e9d1dda4f66a98ce98df39798, Zuordnung 41a7e0ed7c488750beadfa550d2818538c51c681 nur Status. P005-Nachtrag behebt die Beanstandung. 21 D-OIDs, 2246 Z/218273 B, 72 K = 41 PASS, 21 FINDING, 6 BLOCKED, 4 N/A. 10 Befunde, Register und DT-Kriterien geprüft. Fehlendes cc → Exit 1 ohne Ausgabe, TS6 mit --skipLibCheck --types node reproduziert TS5011 und mit rootDir src beide JS-Dateien. Nicht exportierte Funktion ohne Parserdiagnose, stale Workspace bis Schlüsselwechsel. procfs-Doppel liefert bei Uhr 101/100 noch true bzw. false, erneuter Aufruf Timeout. Resolver mit Testwert und Ablehnungen grün, Pfad zweimal gelesen. Rollenauslassung, Dublette und Fremdrolle abgelehnt. Keine vollständige Wiederholung Compiler-, Parser- und Linux-Serien, Rollenimages oder Korrelation am laufenden Cluster. Pipe und Leistungsgrenzen bleiben offen.",
+      "5f3eb26da5dd1bd5754ec5b901b33e031badad35": "CROSS_CHECKED A19-P001/P013/P018/P019/P020/P025/P034 auf 5f3eb26da5dd1bd5754ec5b901b33e031badad35 mit Zuordnung 5e18780360ea552355dbd7387b08113c62eecd91 nur Status. 14 D-OIDs, 3412 Z/274732 B, 84 K = 49 PASS, 9 FINDING, 25 BLOCKED, 1 N/A. AC19-G unabhängig Go 1.27.5 gegen Pin 1.27.4 für Helm, Trivy und Terraform dreimal Exit 1, je 0 Bytes stdout/stderr. Lockpaare 18/1164/282, neun Negativmutationen verweigert, AC01-C beide Hashes gleich. Terraform-Patch beide Ziele gleich und Doppelanwendung abgewiesen. npmguard Drift abgewiesen, nach Rücknahme angewandt, Node 26.15.0 verify-tar8 auf eigener staged-Kopie mit prefer_offline erfolgreich. ioredis 6.1.1 Konstruktor wait, ohne NODE_PATH MODULE_NOT_FOUND. Rollen 3/48, fremde, doppelte, unbekannte und fehlende Auswahl abgewiesen, execute /missing trotzdem akzeptiert. Keine Wiederholung kompletter Downloads, Neubauten der Images, SBOM, Cluster-/Live- oder Lastnachweise. A15-P026 nochmals CROSS_CHECKED unverändert auf de674790e0633028d6ff40bc02f67e216e8b142e mit korrigiertem Register an 5f3eb26da5dd1bd5754ec5b901b33e031badad35. F02 jetzt 16 Felder einschliesslich REPRODUCED und K04/K05/K09. Abschlussabgleich aller Berichte an 5e18780360ea552355dbd7387b08113c62eecd91 gegen jeweilige Prüfcommits bytegleich, 26 Paket-IDs, 123 Dateien/18594 Z/1242693 B, 29 eindeutige S3-IDs inkl. Querverweise. 312 K = 176 PASS, 84 FINDING, 43 BLOCKED, 9 N/A. Einzeldaten, Gebietszähler, Restgrenzen, DT-Abwägungen und alle drei CSV konsistent. Die Paketbestätigung ist keine technische oder strangübergreifende Freigabe."
+    },
+    "transitions": {
+      "PASS → FINDING": 23,
+      "PASS → PASS": 174,
+      "FINDING → FINDING": 60,
+      "PASS → BLOCKED": 36,
+      "N/A → N/A": 3,
+      "PASS → N/A": 6,
+      "BLOCKED → FINDING": 1,
+      "BLOCKED → BLOCKED": 7,
+      "BLOCKED → PASS": 2
     }
   }
 }
