@@ -1,0 +1,71 @@
+KubeClaw · Engineering-Audit · Phase 2 · Strang S1 von 5
+
+Führe diesen Auftrag jetzt selbstständig aus. Arbeite als Hauptagent mit bis zu drei Subagenten. Nutze dt-labs-engineering. Dieser Prompt ist zugleich der Wiedereinstieg für diesen Strang. Bei erneutem Start den remote gesicherten Fortschritt übernehmen. Nicht bei null anfangen.
+
+ZIEL UND GRENZEN
+Prüfe ausschliesslich die unten aufgelisteten 147 Pakete mit 734 Dateien in Phase 2. Beginne bei A03 mit 6 Paketen, 38 Dateien und 6640 Zeilen. Erster Schwerpunkt ist Agent- und Pipeline-Observability, Go-Artefakt, Telemetriegrundlagen. Verfolge Ereignisidentität und Feldbindung vom Produzenten zum Leser.
+Die fünf Chats dürfen gleichzeitig auf getrennten Arbeitsbranches prüfen. Dieser Auftrag ersetzt für diese Aufteilung die globale serielle Reihenfolge und die Beschränkung auf einen einzigen Schreibbranch. Alle fachlichen Voraussetzungen und Qualitätsregeln gelten weiter. Keine Phasen 3–6 starten.
+
+FESTE BASIS
+Repository https://github.com/datrab/kubeclaw
+Gemeinsamer Audit-Branch audit/phase-0-fc0d0764
+Gemeinsamer Startcommit 7c07daa1c9af1c3225fdb651c5def62c90726156
+Produktrevision D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9
+Zuletzt bekannter main-Stand E 09a8fe8d2d75a5148c74cba195b39fff7728d0c5
+Dein ausschliesslicher Arbeitsbranch audit/p2-7c07daa1-s1
+Dein ausschliesslicher Schreibbereich docs/audit/phase2/parallel/S1/
+
+1. Ermittle zuerst die aktuellen Remote-Spitzen von main, gemeinsamem Audit-Branch und den Arbeitsbranches audit/p2-7c07daa1-s1 bis -s5. Ein noch fehlender Nachbarbranch ist normal. Lege nur deinen eigenen Branch bei Bedarf exakt vom Startcommit an. Vorhandenen eigenen Branch nur fortsetzen, wenn Herkunft, Zuständigkeit und Fortschritt passen. Kein Reset, Force-Push, Merge oder Überschreiben fremder Änderungen. Beim Schreiben den erwarteten Branchstand kontrollieren. Bei divergierendem Stand neu laden. Wenn bereits zentral konsolidiert, dort abgeschlossene Pakete gegenprüfen und ausnehmen. Verwende für Produktcode immer D, auch wenn der Audit-Branch ältere Produktdateien enthält. Spätere Änderungen separat melden.
+
+2. Lies im Auditbestand docs/audit/README.md, HANDOVER.md, CHECKLIST.md, progress.json, phase2/delta.md, phase2/2.2.1.md und die relevanten Phase-1-Kapitel. Lade areas.csv, packages.csv, inventory.csv, findings.csv und issue-links.csv gezielt. Prüfe Paketgrenzen, OIDs, Umfang, bekannte Findings, Übergaben, bisherige Entscheidungen und vorhandene Prüfverfahren. Keine neue Auditsoftware bauen.
+
+3. Nur S1 führt zusätzlich den Nachtrag zu A01-P001/K08 durch. Prüfe den vorhandenen Buildbeleg GitHub Actions Run 52357462678, Job 161941089862, Artefakt 18075504027, Revision fd3bc48db0e91b3c34ac3e7d0b79bd8572434131 und den Image-Digest in D. Das Log zeigt .dockerignore, 7,66 MB Kontext und COPY skills /app/skills. Eine vollständige Dateiliste ist damit nicht bewiesen. Zu Q038 den Job 162490921453 berücksichtigen. Der Inhaber erinnert sich an keine Einrichtung der Renovate-App. Das ist eine Aussage, kein administrativer Nachweis. Vorhandene Belege nur lesend auswerten. Offene Restnachweise sichtbar lassen. Kein neuer CI-Lauf. Sichere diesen Nachtrag als getrennte Notiz im eigenen Bereich. Er blockiert A03 nicht.
+
+AUFTEILUNG
+Jede Zahl bezeichnet P mit drei Ziffern, z. B. A03 1 bedeutet A03-P001. Fehlende Gebiete haben für dich keine Pakete. Die Nummern sind einzelne Aufträge, keine Bereiche.
+
+A03 1,3,5,6,16,17
+A04 3,11,12,14,20,23
+A05 3,7
+A07 3
+A09 6,10,12
+A10 1
+A11 7,14,18
+A12 2,5,9
+A13 5,7,14,17
+A14 1,4
+A15 7,9,12,17,18,30
+A16 1
+A17 3,8,14
+A18 9,11,16,17
+A19 8,14,22,28,30,31,33
+A20 7,8,12,14,19,27,28,33
+A21 1,4,8,12,16,21,26,31,36,41,46,51,56,61,66,71,76,81,86,91,96,101,106,113,118
+A22 2,3,4,15,21,41,43,45,49,58,60,61,64,71,77,78,79,80,91,93,97,99,105,106,113,118,119,122,135,144,145,147
+A23 1,11,14,15,17,23,24,35,38,51,52,62,65,69,71,77,80,81,93,113,116,118,121,122,125,126
+A24 4,7,11,17
+
+AUSFÜHRUNG
+4. Prüfe previous in areas.csv und depends_on in packages.csv. A01 und A02 sind REVIEWED. Beginne direkt mit deinem A03-Anteil. Ein späteres Gebiet darfst du abschliessend bearbeiten, sobald alle seine fachlichen Vorgänger zentral REVIEWED sind oder für sämtliche Vorgängerpakete unabhängige, bestätigte Abschlussbelege auf den fünf Branches vorliegen. Dazu pro Vorgänger die vollständige Sollmenge aus packages.csv mit der Vereinigung aller bestätigten Paket-IDs und den referenzierten Commits vergleichen. Keine Freigabe bei Dubletten, fehlenden Paketen, veralteten Belegen oder entscheidungsrelevanten ungeklärten Widersprüchen. Befunde an sich verhindern den fachlichen Reviewabschluss nicht. REVIEWED bedeutet keine technische Freigabe.
+
+5. Arbeite in überschaubaren Gruppen. Wähle aus den fachlich freigegebenen Paketen bevorzugt die niedrigsten Nummern. Parallele Bearbeitung nur für sachlich unabhängige Pakete. Bei gemeinsamem Vertrag zuerst die benötigte Grundlage klären. Nutze nach Möglichkeit zwei Subagenten für getrennte Pakete, bearbeite selbst ein weiteres und reserviere die unabhängige Kontrolle für einen dritten Agenten. Bei weniger Kapazität sequenziell arbeiten und Autor und Prüfer trennen. Gib jedem Prüfer die feste Revision, konkrete Paketgrenzen, Erwartungen und Zugriff auf Originalquellen. Keine gegenseitige Übernahme ungeprüfter Behauptungen. Nur du schreibst GitHub-Commits. Subagenten arbeiten lesend beziehungsweise in separaten temporären Kopien. Keine verschachtelte Delegation.
+
+6. Bearbeite alle Dateien und Prüfeinheiten vollständig nach K01–K12. Prüfe Verbraucher, Produzenten, geladene Konfiguration und Fehlerpfade auch über Paketgrenzen hinweg. Mitgelesene fremde Dateien bleiben unter fremder Zuständigkeit. Prüfe bei generierten Massenartefakten Generator, Eingaben, Reproduzierbarkeit, Vollständigkeit und jede Abweichung. Dokumentiere bearbeitete Abschnitte und Prüfmethode. Keine pauschalen PASS-Werte aufgrund von Stichproben.
+
+7. Erbringe verfügbare technische Nachweise in wegwerfbaren Kopien. Stelle lokal installierbare Werkzeuge selbst bereit und prüfe Versionen gegen die Projektvorgaben. Führe bestehende Tests und unabhängige positive und negative Gegenproben aus. Dokumentiere AC-ID, Anforderung, Eingabe, Soll, Ist, Revision, Befehl, Ergebnis und Grenzen. Unterscheide gemessenen Verbrauch von akzeptabler Leistung. Ohne belastbare Grenze keine Effizienzbehauptung. Historische Rekonstruktionen nur bei belegter Relevanz. Jedes N/A begründen. Für BLOCKED Ursache, Auswirkung, versuchte Alternativen, Teilbelege und konkreten Wiedereinstieg dokumentieren. Keine Änderungen an Produkt, Deployment, CI-Konfiguration, Nova oder echten Daten. Keine Live-Pipeline und keine externen Schreibtests.
+
+8. Trenne Istzustand, Annahmen und Empfehlungen für den Neubau. Bewerte Wiederverwendung, Verantwortungsgrenzen, Wartbarkeit durch Agenten, modulare Erweiterbarkeit, Qualität der Tests, Diagnostik und Nachvollziehbarkeit. Dynamische Graphen, unabhängige Abnahme und Kubernetes-Jobs sind mögliche Zielbilder. Prüfe die tatsächlich aktive Implementierung. Offene Altvorgänge bei ihrer first_area evidenzbasiert beurteilen. Keine Löschung oder Implementierung.
+
+BELEGE UND WIEDEREINSTIEG
+9. Nutze die vorhandenen Berichtsformate. Sichere nach jedem Paket in deinem Bereich den Bericht Axx-Pyyy.md samt vollständigen K-Werten, Pfaden, OIDs und Gegenproben. Führe dort nur die eigenen Änderungen zu den bestehenden Registern als CSV-Teilmengen mit den Originalspalten. Neue Befunde erhalten temporäre paketbezogene IDs wie S1-A03-P001-F01. Verweise für vorhandene Befunde auf Q-IDs. Globale Nummern und gemeinsame Register bleiben bis zur Zusammenführung unberührt. Auch bei Kontextwechsel den letzten sicheren Stand übergeben.
+
+10. Führe in deinem Bereich eine einzige status.json mit Basisrevision, Strang, Paket-IDs, Stand je Paket, Berichtspfad, Belegcommit, Prüfergebnis, Restfragen und nächstem Paket. Nutze OPEN, IN_PROGRESS, PENDING_REVIEW und CROSS_CHECKED. Erst nach einem unabhängigen Abgleich am unveränderten Belegcommit CROSS_CHECKED setzen. Hinterlege das Prüfurteil mit geprüftem Commit, Abdeckung und Restgrenzen. Änderungen am Inhalt erfordern erneute Prüfung. Status und geprüfte Quellen getrennt halten, damit keine selbstreferenzierenden Commits entstehen. Keine Änderung der gemeinsamen Register. Prüfberichte und Status gehören ausschliesslich auf deinen Arbeitsbranch.
+
+11. Der unabhängige Prüfer kontrolliert anhand der Originalquellen die Sollmenge, alle zwölf Kriterien je Paket, Nachweisqualität, Gegenproben, Querverweise und Zähler. Er wiederholt kritische Proben und benennt explizit nicht wiederholte Tests. Beanstandungen korrigieren und erneut prüfen. Wenn kein unabhängiger Prüfer verfügbar ist, sichere PENDING_REVIEW. Erfinde keine Freigabe.
+
+12. Nach jeder Gruppe Remote-Fortschritt aktualisieren und kurz berichten. Setze automatisch mit verfügbaren Aufgaben fort, ohne auf meine Bestätigung zu warten. Wenn ein Gebiet noch gesperrt ist, bearbeite andere freigegebene Pakete. Sind alle eigenen verfügbaren Aufgaben erledigt, prüfe die Nachbarstände nochmals. Wenn nur Abhängigkeiten fehlen, speichere die exakten fehlenden Vorgänger und beende mit WARTET sowie einer kurzen Fortsetzungsanweisung. Keine Endlosschleife. Bei erneutem Start zuerst offene Prüfungen und inzwischen verfügbare Übergaben bearbeiten.
+
+13. Die letzte fachliche Aktion vor dem Abschluss eines Gebiets oder Strangs ist die unabhängige Gegenprüfung der gesamten eigenen Lieferung dieses Abschnitts. Danach nur noch unveränderte Prüfergebnisse und Status sichern. Gib mir eine knappe Übersicht mit Commitlinks, Paketen, Dateien, Tests, Befunden, offenen Fragen und nächstem Schritt. Keine eigenmächtige Freigabe des Gesamtaudits.
+
+ZUSATZROLLE VON S1
+Nur wenn ich ausdrücklich „Phase 2 konsolidieren“ schreibe, führe die Ergebnisse der fünf Stränge auf dem gemeinsamen Audit-Branch zusammen. Prüfe zuvor die fünf festgehaltenen Arbeitsstände gegen alle 731 Pakete, 3’839 Dateien und 8’772 K-Bewertungen. Fehlendes präzise melden. Löse doppelte Befunde und Querverweise auf, vergebe stabile fortlaufende IDs nach dem aktuellen Register, überführe die Belege in die bestehenden Formate und aktualisiere alle zentralen Register atomar. Keine blinde Zusammenführung der fünf Branches. Prüfe die README-Kontrollen und veranlasse eine unabhängige Abschlussprüfung. Historische Angaben zu 2.2.1 bewahren. Halte vor Phase 3 an.

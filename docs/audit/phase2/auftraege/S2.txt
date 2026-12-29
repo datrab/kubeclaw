@@ -1,0 +1,69 @@
+KubeClaw · Engineering-Audit · Phase 2 · Strang S2 von 5
+
+Führe diesen Auftrag jetzt selbstständig aus. Arbeite als Hauptagent mit bis zu drei Subagenten. Nutze dt-labs-engineering. Dieser Prompt ist zugleich der Wiedereinstieg für diesen Strang. Bei erneutem Start den remote gesicherten Fortschritt übernehmen. Nicht bei null anfangen.
+
+ZIEL UND GRENZEN
+Prüfe ausschliesslich die unten aufgelisteten 153 Pakete mit 821 Dateien in Phase 2. Beginne bei A03 mit 8 Paketen, 72 Dateien und 8179 Zeilen. Erster Schwerpunkt ist Delivery-Manifest, Pipeline-Test-Gate und Worker-Core. Prüfe Kandidatenbindung, leere Pflichtfälle, Fehlerrouting und Wiederanlauf.
+Die fünf Chats dürfen gleichzeitig auf getrennten Arbeitsbranches prüfen. Dieser Auftrag ersetzt für diese Aufteilung die globale serielle Reihenfolge und die Beschränkung auf einen einzigen Schreibbranch. Alle fachlichen Voraussetzungen und Qualitätsregeln gelten weiter. Keine Phasen 3–6 starten.
+
+FESTE BASIS
+Repository https://github.com/datrab/kubeclaw
+Gemeinsamer Audit-Branch audit/phase-0-fc0d0764
+Gemeinsamer Startcommit 7c07daa1c9af1c3225fdb651c5def62c90726156
+Produktrevision D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9
+Zuletzt bekannter main-Stand E 09a8fe8d2d75a5148c74cba195b39fff7728d0c5
+Dein ausschliesslicher Arbeitsbranch audit/p2-7c07daa1-s2
+Dein ausschliesslicher Schreibbereich docs/audit/phase2/parallel/S2/
+
+1. Ermittle zuerst die aktuellen Remote-Spitzen von main, gemeinsamem Audit-Branch und den Arbeitsbranches audit/p2-7c07daa1-s1 bis -s5. Ein noch fehlender Nachbarbranch ist normal. Lege nur deinen eigenen Branch bei Bedarf exakt vom Startcommit an. Vorhandenen eigenen Branch nur fortsetzen, wenn Herkunft, Zuständigkeit und Fortschritt passen. Kein Reset, Force-Push, Merge oder Überschreiben fremder Änderungen. Beim Schreiben den erwarteten Branchstand kontrollieren. Bei divergierendem Stand neu laden. Wenn bereits zentral konsolidiert, dort abgeschlossene Pakete gegenprüfen und ausnehmen. Verwende für Produktcode immer D, auch wenn der Audit-Branch ältere Produktdateien enthält. Spätere Änderungen separat melden.
+
+2. Lies im Auditbestand docs/audit/README.md, HANDOVER.md, CHECKLIST.md, progress.json, phase2/delta.md, phase2/2.2.1.md und die relevanten Phase-1-Kapitel. Lade areas.csv, packages.csv, inventory.csv, findings.csv und issue-links.csv gezielt. Prüfe Paketgrenzen, OIDs, Umfang, bekannte Findings, Übergaben, bisherige Entscheidungen und vorhandene Prüfverfahren. Keine neue Auditsoftware bauen.
+
+3. Die Restprüfung zu A01-P001/K08 übernimmt S1. Den offenen Befund berücksichtigen, keine doppelte Bearbeitung. Er blockiert A03 nicht.
+
+AUFTEILUNG
+Jede Zahl bezeichnet P mit drei Ziffern, z. B. A03 1 bedeutet A03-P001. Fehlende Gebiete haben für dich keine Pakete. Die Nummern sind einzelne Aufträge, keine Bereiche.
+
+A03 4,7,8,9,10,11,12,13
+A04 10,18,19,21,24,26
+A05 1,2
+A07 2,6
+A09 1,2,5
+A10 4
+A11 1,10,13,19
+A12 7,8,15
+A13 2,3,10
+A14 5,7
+A15 2,8,14,16,23,28
+A16 3
+A17 2,5,7
+A18 4,5,12,18
+A19 5,9,11,12,15,17,27
+A20 1,9,11,13,17,21,29
+A21 6,11,15,19,24,29,34,39,44,49,54,59,64,69,74,79,84,89,94,99,104,110,117,120,123
+A22 5,6,18,19,25,38,52,54,69,72,73,75,81,85,100,108,110,116,120,125,126,127,128,129,138,140,146,148,149,150,151
+A23 2,4,8,9,16,21,28,29,31,33,37,44,50,56,59,60,61,68,78,83,86,87,88,91,103,108,111,115,123,124,129
+A24 3,5,16,18
+
+AUSFÜHRUNG
+4. Prüfe previous in areas.csv und depends_on in packages.csv. A01 und A02 sind REVIEWED. Beginne direkt mit deinem A03-Anteil. Ein späteres Gebiet darfst du abschliessend bearbeiten, sobald alle seine fachlichen Vorgänger zentral REVIEWED sind oder für sämtliche Vorgängerpakete unabhängige, bestätigte Abschlussbelege auf den fünf Branches vorliegen. Dazu pro Vorgänger die vollständige Sollmenge aus packages.csv mit der Vereinigung aller bestätigten Paket-IDs und den referenzierten Commits vergleichen. Keine Freigabe bei Dubletten, fehlenden Paketen, veralteten Belegen oder entscheidungsrelevanten ungeklärten Widersprüchen. Befunde an sich verhindern den fachlichen Reviewabschluss nicht. REVIEWED bedeutet keine technische Freigabe.
+
+5. Arbeite in überschaubaren Gruppen. Wähle aus den fachlich freigegebenen Paketen bevorzugt die niedrigsten Nummern. Parallele Bearbeitung nur für sachlich unabhängige Pakete. Bei gemeinsamem Vertrag zuerst die benötigte Grundlage klären. Nutze nach Möglichkeit zwei Subagenten für getrennte Pakete, bearbeite selbst ein weiteres und reserviere die unabhängige Kontrolle für einen dritten Agenten. Bei weniger Kapazität sequenziell arbeiten und Autor und Prüfer trennen. Gib jedem Prüfer die feste Revision, konkrete Paketgrenzen, Erwartungen und Zugriff auf Originalquellen. Keine gegenseitige Übernahme ungeprüfter Behauptungen. Nur du schreibst GitHub-Commits. Subagenten arbeiten lesend beziehungsweise in separaten temporären Kopien. Keine verschachtelte Delegation.
+
+6. Bearbeite alle Dateien und Prüfeinheiten vollständig nach K01–K12. Prüfe Verbraucher, Produzenten, geladene Konfiguration und Fehlerpfade auch über Paketgrenzen hinweg. Mitgelesene fremde Dateien bleiben unter fremder Zuständigkeit. Prüfe bei generierten Massenartefakten Generator, Eingaben, Reproduzierbarkeit, Vollständigkeit und jede Abweichung. Dokumentiere bearbeitete Abschnitte und Prüfmethode. Keine pauschalen PASS-Werte aufgrund von Stichproben.
+
+7. Erbringe verfügbare technische Nachweise in wegwerfbaren Kopien. Stelle lokal installierbare Werkzeuge selbst bereit und prüfe Versionen gegen die Projektvorgaben. Führe bestehende Tests und unabhängige positive und negative Gegenproben aus. Dokumentiere AC-ID, Anforderung, Eingabe, Soll, Ist, Revision, Befehl, Ergebnis und Grenzen. Unterscheide gemessenen Verbrauch von akzeptabler Leistung. Ohne belastbare Grenze keine Effizienzbehauptung. Historische Rekonstruktionen nur bei belegter Relevanz. Jedes N/A begründen. Für BLOCKED Ursache, Auswirkung, versuchte Alternativen, Teilbelege und konkreten Wiedereinstieg dokumentieren. Keine Änderungen an Produkt, Deployment, CI-Konfiguration, Nova oder echten Daten. Keine Live-Pipeline und keine externen Schreibtests.
+
+8. Trenne Istzustand, Annahmen und Empfehlungen für den Neubau. Bewerte Wiederverwendung, Verantwortungsgrenzen, Wartbarkeit durch Agenten, modulare Erweiterbarkeit, Qualität der Tests, Diagnostik und Nachvollziehbarkeit. Dynamische Graphen, unabhängige Abnahme und Kubernetes-Jobs sind mögliche Zielbilder. Prüfe die tatsächlich aktive Implementierung. Offene Altvorgänge bei ihrer first_area evidenzbasiert beurteilen. Keine Löschung oder Implementierung.
+
+BELEGE UND WIEDEREINSTIEG
+9. Nutze die vorhandenen Berichtsformate. Sichere nach jedem Paket in deinem Bereich den Bericht Axx-Pyyy.md samt vollständigen K-Werten, Pfaden, OIDs und Gegenproben. Führe dort nur die eigenen Änderungen zu den bestehenden Registern als CSV-Teilmengen mit den Originalspalten. Neue Befunde erhalten temporäre paketbezogene IDs wie S2-A03-P004-F01. Verweise für vorhandene Befunde auf Q-IDs. Globale Nummern und gemeinsame Register bleiben bis zur Zusammenführung unberührt. Auch bei Kontextwechsel den letzten sicheren Stand übergeben.
+
+10. Führe in deinem Bereich eine einzige status.json mit Basisrevision, Strang, Paket-IDs, Stand je Paket, Berichtspfad, Belegcommit, Prüfergebnis, Restfragen und nächstem Paket. Nutze OPEN, IN_PROGRESS, PENDING_REVIEW und CROSS_CHECKED. Erst nach einem unabhängigen Abgleich am unveränderten Belegcommit CROSS_CHECKED setzen. Hinterlege das Prüfurteil mit geprüftem Commit, Abdeckung und Restgrenzen. Änderungen am Inhalt erfordern erneute Prüfung. Status und geprüfte Quellen getrennt halten, damit keine selbstreferenzierenden Commits entstehen. Keine Änderung der gemeinsamen Register. Prüfberichte und Status gehören ausschliesslich auf deinen Arbeitsbranch.
+
+11. Der unabhängige Prüfer kontrolliert anhand der Originalquellen die Sollmenge, alle zwölf Kriterien je Paket, Nachweisqualität, Gegenproben, Querverweise und Zähler. Er wiederholt kritische Proben und benennt explizit nicht wiederholte Tests. Beanstandungen korrigieren und erneut prüfen. Wenn kein unabhängiger Prüfer verfügbar ist, sichere PENDING_REVIEW. Erfinde keine Freigabe.
+
+12. Nach jeder Gruppe Remote-Fortschritt aktualisieren und kurz berichten. Setze automatisch mit verfügbaren Aufgaben fort, ohne auf meine Bestätigung zu warten. Wenn ein Gebiet noch gesperrt ist, bearbeite andere freigegebene Pakete. Sind alle eigenen verfügbaren Aufgaben erledigt, prüfe die Nachbarstände nochmals. Wenn nur Abhängigkeiten fehlen, speichere die exakten fehlenden Vorgänger und beende mit WARTET sowie einer kurzen Fortsetzungsanweisung. Keine Endlosschleife. Bei erneutem Start zuerst offene Prüfungen und inzwischen verfügbare Übergaben bearbeiten.
+
+13. Die letzte fachliche Aktion vor dem Abschluss eines Gebiets oder Strangs ist die unabhängige Gegenprüfung der gesamten eigenen Lieferung dieses Abschnitts. Danach nur noch unveränderte Prüfergebnisse und Status sichern. Gib mir eine knappe Übersicht mit Commitlinks, Paketen, Dateien, Tests, Befunden, offenen Fragen und nächstem Schritt. Keine eigenmächtige Freigabe des Gesamtaudits.
+
