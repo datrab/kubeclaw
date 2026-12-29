@@ -171,10 +171,15 @@
     },
     {
       "id": "A05-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A05-P006.md",
       "evidence_commit": "7b6cdae89693058af192c2cb75047c01649e715e",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "7b6cdae89693058af192c2cb75047c01649e715e",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A05"
+      },
       "remaining": "AC05-N, langfristige Kapazität und Wiederanlauf auf einem delegierten Pool.",
       "original_commit": "7b6cdae89693058af192c2cb75047c01649e715e",
       "criteria": [
@@ -1586,10 +1591,10 @@
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "audit/p2-7c07daa1-s2": "59ca6b4d21f1fec9d2d5cf44cbfd933ab93c698c",
-      "audit/p2-7c07daa1-s3": "cdfcf45f295fd7e353fb67794fee65eec1c2245f",
-      "audit/p2-7c07daa1-s4": "5af2b502c13bf249941d2cd260c785b458bdbc36",
-      "audit/p2-7c07daa1-s5": "b10266f1285d0a3bd66b08b67c79ef154d481e6e"
+      "audit/p2-7c07daa1-s2": "aa4dc88ed0beb3dabdc8753fe703effee18b1d6c",
+      "audit/p2-7c07daa1-s3": "8938d5bb1bca895fad5852818b0188378b134de8",
+      "audit/p2-7c07daa1-s4": "b5697ed173407f1698fb3644a021d20f979e54f2",
+      "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
     "checked": [
@@ -1738,10 +1743,6 @@
         "commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d"
       },
       {
-        "id": "A05-P004",
-        "commit": "64a8109d43e55f7d27ba1d6b13501286a255c517"
-      },
-      {
         "id": "A05-P003",
         "commit": "aa472be94d92ef77a6d14333e7300168527ad789"
       },
@@ -1862,6 +1863,142 @@
         "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
       },
       {
+        "id": "A05-P002",
+        "commit": "58215c81d8298b22806674ca22859994131f8074"
+      },
+      {
+        "id": "A15-P014",
+        "commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
+      },
+      {
+        "id": "A15-P016",
+        "commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
+      },
+      {
+        "id": "A15-P023",
+        "commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
+      },
+      {
+        "id": "A19-P005",
+        "commit": "709da8653f2e3c75b7f29f15aa72af68487f3684"
+      },
+      {
+        "id": "A19-P009",
+        "commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
+      },
+      {
+        "id": "A19-P011",
+        "commit": "9260d01b853147e43a6c98b0188cd9808439446f"
+      },
+      {
+        "id": "A19-P012",
+        "commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
+      },
+      {
+        "id": "A19-P017",
+        "commit": "da577b40282f9c981b12205871c83305880d18be"
+      },
+      {
+        "id": "A19-P027",
+        "commit": "df96cd5799392fe05a2964a00226e5efcf016603"
+      },
+      {
+        "id": "A05-P004",
+        "commit": "e8616d625e9b6ad016ee24690b221c2b071dba88"
+      },
+      {
+        "id": "A03-P024",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A03-P025",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A03-P026",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A03-P027",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A03-P028",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A04-P001",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A04-P007",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A04-P016",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A04-P017",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A04-P025",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A05-P005",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A15-P011",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A15-P013",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A15-P015",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A15-P021",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A15-P022",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A15-P027",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A19-P006",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A19-P007",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A19-P021",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A19-P024",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A19-P029",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
+        "id": "A19-P032",
+        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+      },
+      {
         "id": "A03-P002",
         "commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435"
       },
@@ -1932,28 +2069,17 @@
       {
         "id": "A19-P034",
         "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A05-P006",
+        "commit": "7b6cdae89693058af192c2cb75047c01649e715e"
       }
     ],
     "missing_by_area": {
-      "A03": [
-        "A03-P024",
-        "A03-P025",
-        "A03-P026",
-        "A03-P027",
-        "A03-P028"
-      ],
-      "A04": [
-        "A04-P001",
-        "A04-P007",
-        "A04-P016",
-        "A04-P017",
-        "A04-P025"
-      ],
+      "A03": [],
+      "A04": [],
       "A05": [
-        "A05-P001",
-        "A05-P002",
-        "A05-P005",
-        "A05-P006"
+        "A05-P001"
       ],
       "A06": [
         "A06-P001",
@@ -2069,20 +2195,11 @@
       ],
       "A15": [
         "A15-P010",
-        "A15-P011",
-        "A15-P013",
-        "A15-P014",
-        "A15-P015",
-        "A15-P016",
         "A15-P019",
         "A15-P020",
-        "A15-P021",
-        "A15-P022",
-        "A15-P023",
         "A15-P024",
         "A15-P025",
         "A15-P026",
-        "A15-P027",
         "A15-P028"
       ],
       "A16": [
@@ -2131,20 +2248,7 @@
         "A18-P020",
         "A18-P021"
       ],
-      "A19": [
-        "A19-P005",
-        "A19-P006",
-        "A19-P007",
-        "A19-P009",
-        "A19-P011",
-        "A19-P012",
-        "A19-P017",
-        "A19-P021",
-        "A19-P024",
-        "A19-P027",
-        "A19-P029",
-        "A19-P032"
-      ],
+      "A19": [],
       "A20": [
         "A20-P001",
         "A20-P002",
@@ -2778,6 +2882,8 @@
       "S5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
     },
     "start": "A03 28/28 und A04 28/28 vor Aufnahme in 13e7a8d4837c00f09ed26ea40489cc83f2a08b44. Kontrolliert wurden 731 eindeutige Zuweisungen, Commit-Abstammung, unveränderte Bericht-Blobs, OID-Verweise und K01–K12 sowie identische Prüfcommits.",
-    "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden."
-  }
+    "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden.",
+    "resolution": "S5 f996a9c2a6fa06aa037223be8a0cf1311dd576d1 hat alle 23 Pakete neu bestätigt. 23 geänderte Berichte mit neuen Belegen abgeglichen. Die Querverweise S5-A05-P005-F01, S5-A15-P013-F01, S5-A15-P021-F01 und S5-A15-P027-F01 betreffen weiterhin dieselben Sachverhalte. A03 und A04 wieder je 28/28."
+  },
+  "review_summary_A05": "A05-P006 CROSS_CHECKED ohne Beanstandung für 7b6cdae89693058af192c2cb75047c01649e715e, Status 8938d5bb1bca895fad5852818b0188378b134de8. Alle 9 D-OIDs, 979 Zeilen, 50’200 Bytes, Register, Verweise und 12 Kriterien bestätigt (9 PASS, 2 FINDING, K10 BLOCKED), ein P2. Unabhängige Kapazitätsprobe: 493-Byte-Reservierung bei 500-Byte-Grenze bleibt nach fehlgeschlagenem allocated bestehen, 4096 erlaubt Bindung. Reservierung, doppelte Freigabe und exakte Phasengrenze geprüft. AC05-W vollständig wiederholt, 26/38 bestanden, 10 fehlgeschlagen, 2 abgebrochen, keine Skips. Gegenüber dem Erstprüfer 5/10 Deadline und 6/7 Terminal unter wechselnder Last, kein stabiler Leistungsnachweis. AC05-P nicht separat wiederholt für unendliches Promise, Proxy, Ergebnisfelder und echten Node-Prozess mit synthetischen Zählern. Kein AC05-N, keine echte cgroup-v2-Zuordnung, keine produktive Wiederaufnahme oder Freigabe."
 }
