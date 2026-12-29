@@ -6,329 +6,91 @@
   "packages": [
     {
       "id": "A03-P024",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P024.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A03-P025",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P025.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "PASS",
-        "FINDING",
-        "PASS",
-        "FINDING",
-        "FINDING"
-      ],
-      "blocked": []
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A03-P026",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P026.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "PASS",
-        "BLOCKED",
-        "PASS",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A03-P027",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P027.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "FINDING",
-        "BLOCKED",
-        "PASS",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A03-P028",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P028.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "FINDING",
-        "FINDING"
-      ],
-      "blocked": []
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A04-P001",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A04-P001.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "N/A",
-        "N/A",
-        "BLOCKED",
-        "N/A",
-        "PASS",
-        "PASS",
-        "PASS"
-      ],
-      "blocked": [
-        "K08"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A04-P007",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A04-P007.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "N/A",
-        "FINDING",
-        "N/A",
-        "BLOCKED",
-        "PASS",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A04-P016",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A04-P016.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A04-P017",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A04-P017.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "PASS",
-        "BLOCKED",
-        "PASS",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A04-P025",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A04-P025.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "FINDING",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "PASS",
-        "FINDING",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "FINDING",
-        "FINDING"
-      ],
-      "blocked": []
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A05-P005",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A05-P005.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A06-P001",
@@ -484,189 +246,51 @@
     },
     {
       "id": "A15-P011",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A15-P011.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "BLOCKED",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K07",
-        "K08",
-        "K09",
-        "K10",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A15-P013",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A15-P013.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "PASS",
-        "N/A",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": []
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A15-P015",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A15-P015.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A15-P021",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A15-P021.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "FINDING",
-        "FINDING",
-        "FINDING"
-      ],
-      "blocked": [
-        "K06",
-        "K07",
-        "K09"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A15-P022",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A15-P022.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "FINDING",
-        "FINDING",
-        "FINDING",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "FINDING",
-        "FINDING"
-      ],
-      "blocked": [
-        "K08",
-        "K10"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A15-P027",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A15-P027.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A16-P004",
@@ -726,201 +350,51 @@
     },
     {
       "id": "A19-P006",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A19-P006.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A19-P007",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A19-P007.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A19-P021",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A19-P021.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "PASS",
-        "BLOCKED",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A19-P024",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A19-P024.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A19-P029",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A19-P029.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A19-P032",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A19-P032.md",
-      "review": {
-        "reviewer": "review_again",
-        "result": "CROSS_CHECKED",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-        "scope": "K01–K12 und Nachprüfung R2, siehe review_summary"
-      },
-      "evidence_commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-      "questions": "Restnachweise und technische Grenzen gemäss Bericht R2. Keine technische Gesamtfreigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "BLOCKED",
-        "PASS",
-        "BLOCKED",
-        "PASS"
-      ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K09",
-        "K11"
-      ]
+      "review": null,
+      "evidence_commit": null,
+      "questions": "R3 Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P004",
@@ -1587,22 +1061,12 @@
       "questions": "Fehlende Vorgänger siehe missing_by_area.A24"
     }
   ],
-  "next": "A06-P001",
+  "next": "A03-P024",
   "counts": {
-    "files": 152,
-    "lines": 18342,
-    "bytes": 747822,
-    "packages": 23,
-    "findings": 33,
-    "criteria": {
-      "PASS": 161,
-      "FINDING": 62,
-      "BLOCKED": 47,
-      "N/A": 6
-    }
+    "packages": 0
   },
   "state": "PENDING_REVIEW",
-  "resume": "R3 Gegenprüfung und Nachtrag der aktuellen Abhängigkeiten ausstehend.",
+  "resume": "R3 zur Gegenprüfung. Historische Resultate siehe history_R2.",
   "missing_by_area": {
     "A06": {
       "previous": [
@@ -3420,83 +2884,101 @@
       }
     }
   },
-  "by_area": {
-    "A03": {
-      "files": 58,
-      "lines": 8812,
-      "bytes": 166164,
-      "packages": 5,
-      "findings": 11,
-      "criteria": {
-        "PASS": 35,
-        "FINDING": 22,
-        "BLOCKED": 3,
-        "N/A": 0
-      }
-    },
-    "A04": {
-      "files": 27,
-      "lines": 2225,
-      "bytes": 94678,
-      "packages": 5,
-      "findings": 7,
-      "criteria": {
-        "PASS": 37,
-        "FINDING": 14,
-        "BLOCKED": 4,
-        "N/A": 5
-      }
-    },
-    "A05": {
-      "files": 12,
-      "lines": 680,
-      "bytes": 33642,
-      "packages": 1,
-      "findings": 1,
-      "criteria": {
-        "PASS": 7,
-        "FINDING": 2,
-        "BLOCKED": 3,
-        "N/A": 0
-      }
-    },
-    "A15": {
-      "files": 42,
-      "lines": 3136,
-      "bytes": 184139,
-      "packages": 6,
-      "findings": 12,
-      "criteria": {
-        "PASS": 40,
-        "FINDING": 18,
-        "BLOCKED": 13,
-        "N/A": 1
-      }
-    },
-    "A19": {
-      "files": 13,
-      "lines": 3489,
-      "bytes": 269199,
-      "packages": 6,
-      "findings": 2,
-      "criteria": {
-        "PASS": 42,
-        "FINDING": 6,
-        "BLOCKED": 24,
-        "N/A": 0
-      }
-    }
-  },
-  "review_summary": {
-    "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
-    "reviewer": "review_again",
-    "result": "CROSS_CHECKED",
-    "scope": "Alle 23 Berichte an ccafee18. 152 D-Pfade und OIDs, 276 K01–12, 33 eindeutige verknüpfte Befunde. Korrektur der Migration nach erneuter unabhängiger Kontrolle bestätigt. Wiederholt: Schema-Teilproben, TS-Eingaben, Digest, Boundary, Worker-Backpressure, Options, Mapper, completeRound, migrate, Go-Summen, Python-Locks und ZIP-F01.",
-    "limitations": "Kein eigener neuer Ajv-/pip-Lauf des Prüfers, keine vollständigen Go-, DB-, Browser-, Container-, HTTP-, cgroup- oder Produktionsnachweise. Historische Nachweise im ausgewiesenen Umfang mitbewertet. Keine technische Freigabe."
-  },
+  "by_area": {},
+  "review_summary": null,
   "next_checks": [
     "A19-P021 zusätzliche Teilproben vor einer späteren Aufwertung unabhängig wiederholen. Zwei Common-Installationen zu je 37 Paketen und Vergleich laut Fachautor erfolgreich. Semgrep-Nova und Buster weiterhin offen. Keine Wertungsänderung.",
     "A19 Buildskript zusätzlich mit Go-Ersatz und Originalsummen an sechs Zielen kontrolliert, noch keine Kompilierung. Kein Einbezug als technischer PASS.",
     "Zusatzlauf Python 3.11 mit synthetischen Wheels und richtigem Hash laut Fachautor zweimal erfolgreich, pip check erfolgreich. Keine vollständige Installation von Semgrep-Nova oder Buster bestätigt. Keine Aufwertung."
-  ]
+  ],
+  "history_R2": {
+    "head": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
+    "counts": {
+      "files": 152,
+      "lines": 18342,
+      "bytes": 747822,
+      "packages": 23,
+      "findings": 33,
+      "criteria": {
+        "PASS": 161,
+        "FINDING": 62,
+        "BLOCKED": 47,
+        "N/A": 6
+      }
+    },
+    "review_summary": {
+      "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018",
+      "reviewer": "review_again",
+      "result": "CROSS_CHECKED",
+      "scope": "Alle 23 Berichte an ccafee18. 152 D-Pfade und OIDs, 276 K01–12, 33 eindeutige verknüpfte Befunde. Korrektur der Migration nach erneuter unabhängiger Kontrolle bestätigt. Wiederholt: Schema-Teilproben, TS-Eingaben, Digest, Boundary, Worker-Backpressure, Options, Mapper, completeRound, migrate, Go-Summen, Python-Locks und ZIP-F01.",
+      "limitations": "Kein eigener neuer Ajv-/pip-Lauf des Prüfers, keine vollständigen Go-, DB-, Browser-, Container-, HTTP-, cgroup- oder Produktionsnachweise. Historische Nachweise im ausgewiesenen Umfang mitbewertet. Keine technische Freigabe."
+    },
+    "by_area": {
+      "A03": {
+        "files": 58,
+        "lines": 8812,
+        "bytes": 166164,
+        "packages": 5,
+        "findings": 11,
+        "criteria": {
+          "PASS": 35,
+          "FINDING": 22,
+          "BLOCKED": 3,
+          "N/A": 0
+        }
+      },
+      "A04": {
+        "files": 27,
+        "lines": 2225,
+        "bytes": 94678,
+        "packages": 5,
+        "findings": 7,
+        "criteria": {
+          "PASS": 37,
+          "FINDING": 14,
+          "BLOCKED": 4,
+          "N/A": 5
+        }
+      },
+      "A05": {
+        "files": 12,
+        "lines": 680,
+        "bytes": 33642,
+        "packages": 1,
+        "findings": 1,
+        "criteria": {
+          "PASS": 7,
+          "FINDING": 2,
+          "BLOCKED": 3,
+          "N/A": 0
+        }
+      },
+      "A15": {
+        "files": 42,
+        "lines": 3136,
+        "bytes": 184139,
+        "packages": 6,
+        "findings": 12,
+        "criteria": {
+          "PASS": 40,
+          "FINDING": 18,
+          "BLOCKED": 13,
+          "N/A": 1
+        }
+      },
+      "A19": {
+        "files": 13,
+        "lines": 3489,
+        "bytes": 269199,
+        "packages": 6,
+        "findings": 2,
+        "criteria": {
+          "PASS": 42,
+          "FINDING": 6,
+          "BLOCKED": 24,
+          "N/A": 0
+        }
+      }
+    }
+  }
 }
