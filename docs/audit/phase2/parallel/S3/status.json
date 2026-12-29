@@ -202,10 +202,15 @@
     },
     {
       "id": "A06-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A06-P003.md",
       "evidence_commit": "5e4460e9ea3c653e521144e563cd275d5e7dad9f",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "5e4460e9ea3c653e521144e563cd275d5e7dad9f",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A06"
+      },
       "remaining": "NOVA-PLATFORM-TIMEOUT-RANGE-001 ist reproduziert. Betriebswerte und spätere Entscheidung über die Obergrenze bleiben offen.",
       "original_commit": "5e4460e9ea3c653e521144e563cd275d5e7dad9f",
       "criteria": [
@@ -1646,8 +1651,8 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
       "audit/p2-7c07daa1-s2": "267d7c0d34ccae3548c9a051d80765bed584fec6",
-      "audit/p2-7c07daa1-s3": "db158ae1c7ec8cde1e40f118c5f2929ea27961d1",
-      "audit/p2-7c07daa1-s4": "9065cf266561cb2742166361e6365347db2a78eb",
+      "audit/p2-7c07daa1-s3": "3f3338277dfbecd68195ea369a07daa0c151a261",
+      "audit/p2-7c07daa1-s4": "01db24abc1b077147560a117a1f21579f42c3269",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
@@ -2089,6 +2094,30 @@
         "commit": "7b6cdae89693058af192c2cb75047c01649e715e"
       },
       {
+        "id": "A15-P010",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P019",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P020",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P024",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P025",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
+        "id": "A15-P026",
+        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+      },
+      {
         "id": "A19-P001",
         "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
       },
@@ -2117,28 +2146,8 @@
         "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
       },
       {
-        "id": "A15-P010",
-        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-      },
-      {
-        "id": "A15-P019",
-        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-      },
-      {
-        "id": "A15-P020",
-        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-      },
-      {
-        "id": "A15-P024",
-        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-      },
-      {
-        "id": "A15-P025",
-        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-      },
-      {
-        "id": "A15-P026",
-        "commit": "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+        "id": "A06-P003",
+        "commit": "5e4460e9ea3c653e521144e563cd275d5e7dad9f"
       }
     ],
     "missing_by_area": {
@@ -2149,8 +2158,7 @@
       ],
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ],
       "A07": [
         "A07-P001",
@@ -2961,5 +2969,6 @@
     "resolution": "S5 f996a9c2a6fa06aa037223be8a0cf1311dd576d1 hat alle 23 Pakete neu bestätigt. 23 geänderte Berichte mit neuen Belegen abgeglichen. Die Querverweise S5-A05-P005-F01, S5-A15-P013-F01, S5-A15-P021-F01 und S5-A15-P027-F01 betreffen weiterhin dieselben Sachverhalte. A03 und A04 wieder je 28/28."
   },
   "review_summary_A05": "A05-P006 CROSS_CHECKED ohne Beanstandung für 7b6cdae89693058af192c2cb75047c01649e715e, Status 8938d5bb1bca895fad5852818b0188378b134de8. Alle 9 D-OIDs, 979 Zeilen, 50’200 Bytes, Register, Verweise und 12 Kriterien bestätigt (9 PASS, 2 FINDING, K10 BLOCKED), ein P2. Unabhängige Kapazitätsprobe: 493-Byte-Reservierung bei 500-Byte-Grenze bleibt nach fehlgeschlagenem allocated bestehen, 4096 erlaubt Bindung. Reservierung, doppelte Freigabe und exakte Phasengrenze geprüft. AC05-W vollständig wiederholt, 26/38 bestanden, 10 fehlgeschlagen, 2 abgebrochen, keine Skips. Gegenüber dem Erstprüfer 5/10 Deadline und 6/7 Terminal unter wechselnder Last, kein stabiler Leistungsnachweis. AC05-P nicht separat wiederholt für unendliches Promise, Proxy, Ergebnisfelder und echten Node-Prozess mit synthetischen Zählern. Kein AC05-N, keine echte cgroup-v2-Zuordnung, keine produktive Wiederaufnahme oder Freigabe.",
-  "review_summary_A15": "A15 CROSS_CHECKED für a15deac411f20f1ddf63da6476de81d1ec84aac1, Zuordnung 30991baa5d90aac0c86b7eb8fdb0c8dc8f449ea7 (nur status.json). 6/6 Pakete, 43/43 D-Blobs, 2910 Zeilen, 194555 Bytes, 72 Kriterien 55 PASS, 15 FINDING, K10 P019+P020 BLOCKED, 7 P2. AC20-T2 48/44 und AC26-T2 53/49 bestätigt, F02 und K04 stimmen. Selbst wiederholt P010 5 Recovery-Varianten, 5 Qualitätstests und Score-Tage 0/90/180. P019 POST /ready 2→3, 0 Ausführungen, 1 Shutdown nach Connection:close-Retry, echte Worker-Readiness PG19 2/2 mit Abbruch, Frist und Rollback. P020 isoliertes PG19, 19 Migrationen, vector als real[]-Domain, Receipt-Konflikt, Revision/Artefakt, Drift ohne source_content_digest trotz Migration, AC20-T2 48/48 Ausführungen. P024 GET/PUT/PATCH/DELETE/POST auf zwei Endpunkten, nur Projekt-POST gezählt. Chromium über gebautem dist, needs_nova, Iframe-Paging und 403 bestanden, POST-Mutation rot, PUT und PATCH grün nach PATCH-Retry. P025 falsche Claim-Route trotzdem grün. P026 Original und geänderter Digest trotz Ungleichheit grün nach Retry, ungültiges Format abgewiesen, Doppelregistrierung bestätigt. Logs P025 39/P026 49 verschiedene erfolgreiche Fälle. Nicht selbst wiederholt kompletter Browserlauf/Build, cgroup, alle Servicefälle, verlängerte Fristen, native pgvector-Rollen, vollständiger Restore (PGlite-Dump abgebrochen), P025 bridge-admission/job-http/package/process/reconciliation/revision-client/control-decisions und P026 config/directions/design-round-client. Kein reales Gateway, Live-Image, Ingress oder Produktionsfreigabe."
+  "review_summary_A15": "A15 CROSS_CHECKED für a15deac411f20f1ddf63da6476de81d1ec84aac1, Zuordnung 30991baa5d90aac0c86b7eb8fdb0c8dc8f449ea7 (nur status.json). 6/6 Pakete, 43/43 D-Blobs, 2910 Zeilen, 194555 Bytes, 72 Kriterien 55 PASS, 15 FINDING, K10 P019+P020 BLOCKED, 7 P2. AC20-T2 48/44 und AC26-T2 53/49 bestätigt, F02 und K04 stimmen. Selbst wiederholt P010 5 Recovery-Varianten, 5 Qualitätstests und Score-Tage 0/90/180. P019 POST /ready 2→3, 0 Ausführungen, 1 Shutdown nach Connection:close-Retry, echte Worker-Readiness PG19 2/2 mit Abbruch, Frist und Rollback. P020 isoliertes PG19, 19 Migrationen, vector als real[]-Domain, Receipt-Konflikt, Revision/Artefakt, Drift ohne source_content_digest trotz Migration, AC20-T2 48/48 Ausführungen. P024 GET/PUT/PATCH/DELETE/POST auf zwei Endpunkten, nur Projekt-POST gezählt. Chromium über gebautem dist, needs_nova, Iframe-Paging und 403 bestanden, POST-Mutation rot, PUT und PATCH grün nach PATCH-Retry. P025 falsche Claim-Route trotzdem grün. P026 Original und geänderter Digest trotz Ungleichheit grün nach Retry, ungültiges Format abgewiesen, Doppelregistrierung bestätigt. Logs P025 39/P026 49 verschiedene erfolgreiche Fälle. Nicht selbst wiederholt kompletter Browserlauf/Build, cgroup, alle Servicefälle, verlängerte Fristen, native pgvector-Rollen, vollständiger Restore (PGlite-Dump abgebrochen), P025 bridge-admission/job-http/package/process/reconciliation/revision-client/control-decisions und P026 config/directions/design-round-client. Kein reales Gateway, Live-Image, Ingress oder Produktionsfreigabe.",
+  "review_summary_A06": "A06-P003 CROSS_CHECKED für 5e4460e9ea3c653e521144e563cd275d5e7dad9f, Zuordnung db158ae1c7ec8cde1e40f118c5f2929ea27961d1 (nur status.json). 1/1 Datei 125 Z 6217 Bytes OID 8b3c87c44e6f06a8ac9bedfbdca2133ffcca7016, K01–12 7 PASS/5 FINDING, 1 P2. AC06-E unabhängig TS6.0.3 AST 63 Wert-/63 reine Typexporte, 38 Modulpfade, alle 126 Deklarationen aufgelöst, 0 semantische Fehler dieser Datei, alle 63 Laufzeitreferenzen pipeline.ts identisch, Registry frisch leer eingefroren, Mutation TypeError, tiefer Import abgelehnt. CLI-Aufrufer und engine-runtime.ts geprüft. AC06-T eigener 80-ms-Adapter mit Starter-Doppel, 0/1.5 ungültig, 1 akzeptiert, 2147483647 Erfolg nach 83 ms, 2147483648 TimeoutOverflowWarning → 1 ms und Abbruch nach 5,2 ms, 200 Erfolg. Zusätzlich ac6.mjs mit angepassten Pfaden im eigenen Verzeichnis nachgespielt, Promise-Identität, ein Shutdown, 5000/2147483647 41,5/40,6 ms, 2147483648 ADAPTER_SHUTDOWN_TIMEOUT nach 1,9 ms. Keine vollständige Grenztestsuite, Projekt-Typecheck, Live-CLI/Pipeline, OS-Isolation oder Betriebskonfiguration geprüft."
 }
