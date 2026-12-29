@@ -1,0 +1,7 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A03-P001,A03,Artefakte · contracts/pipeline-observability/v1/go,1,2,261,ARTIFACT,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P001.md,A03-P003
+A03-P003,A03,contracts/agent-observability/v1,12,955,41572,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P003.md,A03-P005
+A03-P005,A03,contracts/pipeline-observability/v1,12,677,34740,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P005.md,A03-P006
+A03-P006,A03,contracts/pipeline-observability/v1,1,30,6344,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P006.md,A03-P016
+A03-P016,A03,contracts/telemetry/v1,7,2125,130960,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P016.md,A03-P017
+A03-P017,A03,contracts/telemetry/v1,5,2851,132948,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P017.md,A04-P003 nach A03
