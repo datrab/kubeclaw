@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A04-P005",
+  "next": "A04-P006",
   "packages": [
     {
       "id": "A03-P002",
@@ -77,11 +77,11 @@
     },
     {
       "id": "A04-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A04-P005.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "K01–K12, Tests und unabhängige Prüfung"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
     {
       "id": "A04-P006",
@@ -119,7 +119,7 @@
       "id": "A04-P028",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P028.md",
-      "evidence_commit": null,
+      "evidence_commit": "0681257282b0ab012d698d6f9e7d392b2af25af3",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
