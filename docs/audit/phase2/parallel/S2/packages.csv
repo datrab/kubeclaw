@@ -42,3 +42,4 @@ A20-P001,A20,charts/gitops,2,13,331,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/p
 A20-P011,A20,charts/prism,4,683,19032,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S2/A20-P011.md,Gegenprüfung gemäss status.json
 A20-P009,A20,charts/ops-pod,2,121,4096,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S2/A20-P009.md,Gegenprüfung gemäss status.json
 A20-P013,A20,charts/prism/templates,12,1005,56252,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S2/A20-P013.md,Gegenprüfung gemäss status.json
+A20-P017,A20,cmd/buster-namespace-controller,9,2103,83766,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S2/A20-P017.md,Gegenprüfung gemäss status.json
