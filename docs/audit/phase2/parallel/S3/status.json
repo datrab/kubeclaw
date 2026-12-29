@@ -105,10 +105,15 @@
     },
     {
       "id": "A05-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A05-P006.md",
       "evidence_commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[95c7acff9981c35a6ef91b46ebf7ae00fbf33b36]"
+      },
       "remaining": "K08, K10",
       "criteria": [
         "PASS",
@@ -131,10 +136,15 @@
     },
     {
       "id": "A06-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A06-P003.md",
       "evidence_commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[95c7acff9981c35a6ef91b46ebf7ae00fbf33b36]"
+      },
       "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
@@ -1495,7 +1505,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
       "audit/p2-7c07daa1-s2": "2d14a160922d04e8042367e531e5a6d3a261875c",
-      "audit/p2-7c07daa1-s3": "45b67eae2f89a1c021839974885cf379fe3d1d63",
+      "audit/p2-7c07daa1-s3": "226f895fd980468ded58a58a705dac02cc9a4feb",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
@@ -1908,6 +1918,14 @@
       {
         "id": "A19-P033",
         "commit": "c27b23d83f78ad85e6639e597e5a155132d6e389"
+      },
+      {
+        "id": "A05-P006",
+        "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+      },
+      {
+        "id": "A06-P003",
+        "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
       }
     ],
     "missing_by_area": {
@@ -1926,13 +1944,10 @@
         "A04-P027",
         "A04-P028"
       ],
-      "A05": [
-        "A05-P006"
-      ],
+      "A05": [],
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ],
       "A07": [
         "A07-P001",
@@ -2822,6 +2837,8 @@
   "reassessment": {
     "baseline": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
     "scope": "DT-Labs Engineering, 26 Pakete, 312 Kriterien. Bis Neubeurteilung bleiben frühere Zähler historisch. Paketurteile gelten nur für unveränderte Belegcommits. Eine Vorgängerfreigabe ist separat zu prüfen.",
-    "reviews": {}
+    "reviews": {
+      "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36": "CROSS_CHECKED A05-P006 und A06-P003 an 95c7acff9981c35a6ef91b46ebf7ae00fbf33b36 mit korrigierter Zuordnung 226f895fd980468ded58a58a705dac02cc9a4feb (nur Status). Sollmenge D, Originalquellen, Querverweise, Register, 10 OIDs, 1104 Z/56417 B und 24 K geprüft, 14 PASS/8 FINDING/2 BLOCKED, zwei P2. AC05-B Reserve zweimal identisch, 520 B → Fehler und reserved, 4096 → allocated nach Wiederöffnung. AC05-W2 eigener Lauf 33/38, beide SIGKILL grün, vier Host-/Kernelgrenzen und zusätzlich direkter Claim EXPIRED statt WINDOW_INSUFFICIENT. Keine stabile Fristaussage. AC06-E/T nach lokaler Linkkorrektur 126 Symbole, 63/63 identische Referenzen, tiefer Import/Mutation abgelehnt, 0 ungültig, 5000 und 2147483647 erfolgreich, 2147483648 Warnung und Timeout nach 1,46 ms bei einem Shutdown. Keine Wiederholung von AC05-P/X im Einzelnen, Gesamt-Typecheck, nativer Pool oder Livepfad. DT-Abwägungen und Grenzen stimmig."
+    }
   }
 }
