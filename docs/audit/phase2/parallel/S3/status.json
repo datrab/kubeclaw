@@ -171,11 +171,11 @@
     },
     {
       "id": "A05-P006",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A06-P003",
@@ -339,51 +339,51 @@
     },
     {
       "id": "A15-P010",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A15-P019",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A15-P020",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A15-P024",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A15-P025",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A15-P026",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A16-P002",
@@ -451,59 +451,59 @@
     },
     {
       "id": "A19-P001",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P013",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P018",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P019",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P020",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P025",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P034",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
     },
     {
       "id": "A20-P003",
@@ -1320,9 +1320,9 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
       "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
-      "audit/p2-7c07daa1-s3": "8feba6a75254d86b14348e6858c19bd469d5d11e",
-      "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
-      "audit/p2-7c07daa1-s5": "1ac53ec4a50136a538ae1adefd1b506f335219c0"
+      "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+      "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+      "audit/p2-7c07daa1-s5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
     "checked": [
@@ -1431,42 +1431,6 @@
         "commit": "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
       },
       {
-        "id": "A03-P020",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P021",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P022",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P023",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P024",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P025",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P026",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P027",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P028",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
         "id": "A03-P002",
         "commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435"
       },
@@ -1509,28 +1473,144 @@
       {
         "id": "A04-P028",
         "commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+      },
+      {
+        "id": "A03-P020",
+        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+      },
+      {
+        "id": "A03-P021",
+        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+      },
+      {
+        "id": "A03-P022",
+        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+      },
+      {
+        "id": "A03-P023",
+        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+      },
+      {
+        "id": "A04-P002",
+        "commit": "42a679a3611f00371fa37d01447e3e38e06db891"
+      },
+      {
+        "id": "A04-P004",
+        "commit": "6fc465a83bc1e62ba354873c69398b56999c1faa"
+      },
+      {
+        "id": "A04-P008",
+        "commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
+      },
+      {
+        "id": "A04-P013",
+        "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+      },
+      {
+        "id": "A04-P022",
+        "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a"
+      },
+      {
+        "id": "A03-P024",
+        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+      },
+      {
+        "id": "A03-P025",
+        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+      },
+      {
+        "id": "A03-P026",
+        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+      },
+      {
+        "id": "A03-P027",
+        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+      },
+      {
+        "id": "A03-P028",
+        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+      },
+      {
+        "id": "A04-P001",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      },
+      {
+        "id": "A04-P007",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      },
+      {
+        "id": "A04-P016",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      },
+      {
+        "id": "A04-P017",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      },
+      {
+        "id": "A04-P025",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      },
+      {
+        "id": "A05-P005",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A15-P011",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A15-P013",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A15-P015",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A15-P021",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A15-P022",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A15-P027",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A19-P006",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      },
+      {
+        "id": "A19-P007",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      },
+      {
+        "id": "A19-P021",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      },
+      {
+        "id": "A19-P024",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      },
+      {
+        "id": "A19-P029",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      },
+      {
+        "id": "A19-P032",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
       }
     ],
     "missing_by_area": {
       "A03": [],
-      "A04": [
-        "A04-P001",
-        "A04-P002",
-        "A04-P004",
-        "A04-P007",
-        "A04-P008",
-        "A04-P013",
-        "A04-P016",
-        "A04-P017",
-        "A04-P022",
-        "A04-P025"
-      ],
+      "A04": [],
       "A05": [
         "A05-P001",
         "A05-P002",
         "A05-P003",
         "A05-P004",
-        "A05-P005",
         "A05-P006",
         "A05-P007"
       ],
@@ -1657,23 +1737,17 @@
         "A15-P008",
         "A15-P009",
         "A15-P010",
-        "A15-P011",
         "A15-P012",
-        "A15-P013",
         "A15-P014",
-        "A15-P015",
         "A15-P016",
         "A15-P017",
         "A15-P018",
         "A15-P019",
         "A15-P020",
-        "A15-P021",
-        "A15-P022",
         "A15-P023",
         "A15-P024",
         "A15-P025",
         "A15-P026",
-        "A15-P027",
         "A15-P028",
         "A15-P029",
         "A15-P030"
@@ -1730,8 +1804,6 @@
         "A19-P003",
         "A19-P004",
         "A19-P005",
-        "A19-P006",
-        "A19-P007",
         "A19-P008",
         "A19-P009",
         "A19-P010",
@@ -1745,18 +1817,14 @@
         "A19-P018",
         "A19-P019",
         "A19-P020",
-        "A19-P021",
         "A19-P022",
         "A19-P023",
-        "A19-P024",
         "A19-P025",
         "A19-P026",
         "A19-P027",
         "A19-P028",
-        "A19-P029",
         "A19-P030",
         "A19-P031",
-        "A19-P032",
         "A19-P033",
         "A19-P034"
       ],
@@ -2313,9 +2381,25 @@
       ]
     },
     "next": "A05-P006",
-    "resume": "Spitzen, zentrale Register und unabhängige Urteile neu abgleichen. A05-P006 erst bei 28/28 A04 auf D oder zentral REVIEWED. Übrige Gebiete direkt oder transitiv gesperrt."
+    "resume": "Alle previous und depends_on gegen vollständige Sollmenge auf D und aktuelle Belegcommits prüfen. Unabhängige Gebiete berücksichtigen.",
+    "available": [
+      "A05-P006",
+      "A15-P010",
+      "A15-P019",
+      "A15-P020",
+      "A15-P024",
+      "A15-P025",
+      "A15-P026",
+      "A19-P001",
+      "A19-P013",
+      "A19-P018",
+      "A19-P019",
+      "A19-P020",
+      "A19-P025",
+      "A19-P034"
+    ]
   },
-  "state": "WARTET",
+  "state": "IN_PROGRESS",
   "by_area": {
     "A03": {
       "assigned": 152,
