@@ -1,0 +1,1193 @@
+{
+  "strand": "S4",
+  "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+  "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "observed": {
+    "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "audit/p2-7c07daa1-s1": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "audit/p2-7c07daa1-s2": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "audit/p2-7c07daa1-s3": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
+    "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
+  },
+  "next_package": "A03-P020",
+  "packages": [
+    {
+      "id": "A03-P020",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Belege und unabhängige Prüfung"
+    },
+    {
+      "id": "A03-P021",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Belege und unabhängige Prüfung"
+    },
+    {
+      "id": "A03-P022",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Belege und unabhängige Prüfung"
+    },
+    {
+      "id": "A03-P023",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Belege und unabhängige Prüfung"
+    },
+    {
+      "id": "A04-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A04-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A04-P008",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A04-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A04-P022",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A05-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A06-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A07-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A08-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A09-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A09-P008",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A09-P011",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A10-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A11-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A11-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A11-P008",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A11-P015",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A12-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A12-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A12-P014",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A13-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A13-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A13-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A13-P018",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A14-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A14-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A15-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A15-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A15-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A15-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A15-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A15-P029",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A16-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A17-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A17-P011",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A17-P012",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A18-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A18-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A18-P007",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A18-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A18-P021",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P004",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P016",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P023",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A19-P026",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P023",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P024",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A20-P031",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P007",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P014",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P018",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P023",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P028",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P033",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P038",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P043",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P048",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P053",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P058",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P063",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P068",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P073",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P078",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P083",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P088",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P093",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P098",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P103",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P111",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P119",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A21-P122",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P007",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P014",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P020",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P031",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P032",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P033",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P036",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P044",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P046",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P050",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P056",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P062",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P066",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P067",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P068",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P087",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P092",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P101",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P102",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P107",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P112",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P123",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P130",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P132",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P133",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P136",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P142",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P154",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A22-P156",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P007",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P019",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P022",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P026",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P040",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P045",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P046",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P053",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P054",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P063",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P067",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P076",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P090",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P096",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P097",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P098",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P099",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P100",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P102",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P105",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P109",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P110",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P112",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P127",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P131",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A23-P133",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A24-P012",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A24-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A24-P014",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    },
+    {
+      "id": "A24-P020",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger gemäss packages.csv"
+    }
+  ]
+}
