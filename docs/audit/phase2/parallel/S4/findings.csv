@@ -1,0 +1,2 @@
+id,priority,package,path,source,subject,impact,verification,recommendation,estimate,status,root_cause,check,dependency,issue_id,evidence
+S4-A03-P020-F01,P2,A03-P020,contracts/telemetry/v1/events/agent.tool.finished.schema.json,ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9,Diskrete Mengen lassen Bruchteile zu,Fachlich unmögliche Bytegrössen bei Wiederverwendung,AC-P020-C 0 und 0.5,Mengenbereich vor Migration klären,S,REPRODUCED,number ohne Ganzzahlanforderung,K11,A03-P025,,phase2/parallel/S4/A03-P020.md

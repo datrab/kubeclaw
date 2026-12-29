@@ -1,0 +1,2 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A03-P020,A03,contracts/telemetry/v1,12,3736,59486,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S4/A03-P020.md,Gegenprüfung gemäss status.json
