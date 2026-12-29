@@ -103,17 +103,17 @@
       "id": "A04-P015",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P015.md",
-      "evidence_commit": null,
+      "evidence_commit": "0fc896e41cf73a6e8a72e372ec5f79fe6824d885",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
     {
       "id": "A04-P027",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A04-P027.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "K01–K12, Tests und unabhängige Prüfung"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
     {
       "id": "A04-P028",
