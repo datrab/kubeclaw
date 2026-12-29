@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A07-P002",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -439,9 +439,15 @@
     },
     {
       "id": "A07-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A07-P002.md",
-      "review": null,
+      "review": {
+        "commit": "f3b2a2d66d1b34c68519973242d09da29626dfe9",
+        "result": "CROSS_CHECKED",
+        "reviewer": "events",
+        "author": "state",
+        "scope": "14 D-Blobs, 927 Zeilen, 44378 Bytes, Register, fünf Findings und 24 Kriterien. V8 mit Typentfernung und Doubles wiederholt. P002 Defaults, Wiederholung, Konflikt, Nachbarpräfix und Punktsegment, Abbruch während Read und Vorabbruch, unbekannte Hülle. P006 Recovery ohne Quittung bzw. ohne Attempt-Ende und Gegenfälle, RAC/RC/CR/RRAC/RACCC gegen RA/RAF sowie Leerstring-Retry. Nicht wiederholt Node, tsc, flock, SIGKILL, Skalierung, Snapshot, Live, Report, Signalversuch und kompletter SDK-Codec."
+      },
       "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
       "evidence_commit": "f3b2a2d66d1b34c68519973242d09da29626dfe9",
       "criteria": [
@@ -461,11 +467,31 @@
     },
     {
       "id": "A07-P006",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A07-P006.md",
+      "review": {
+        "commit": "72d6ed414e54d71743883d6d3a8e106d95c5c375",
+        "result": "CROSS_CHECKED",
+        "reviewer": "events",
+        "author": "state",
+        "scope": "14 D-Blobs, 927 Zeilen, 44378 Bytes, Register, fünf Findings und 24 Kriterien. V8 mit Typentfernung und Doubles wiederholt. P002 Defaults, Wiederholung, Konflikt, Nachbarpräfix und Punktsegment, Abbruch während Read und Vorabbruch, unbekannte Hülle. P006 Recovery ohne Quittung bzw. ohne Attempt-Ende und Gegenfälle, RAC/RC/CR/RRAC/RACCC gegen RA/RAF sowie Leerstring-Retry. Nicht wiederholt Node, tsc, flock, SIGKILL, Skalierung, Snapshot, Live, Report, Signalversuch und kompletter SDK-Codec."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "72d6ed414e54d71743883d6d3a8e106d95c5c375",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A09-P001",
@@ -765,6 +791,7 @@
         "commit": "f4f10fd451940d6bbce268f2001f0715acc3ec61",
         "result": "CROSS_CHECKED",
         "reviewer": "review",
+        "author": "events",
         "scope": "K01–K12, 5 Dateien, 291 Zeilen, 12193 Bytes, OIDs, vier Register, F01–03 und DELIVERY-ROLES-001. AC2, AC3 und AC5 mit typbereinigten Originalfunktionen in V8 wiederholt, UTF-8-Länge separat, gewöhnliche Daten ohne Proxies. AC1 und AC4 nach Abbruch der Arbeitsumgebung anhand von Quellen, Tests und Zuordnung geprüft. Kein erneuter Build, Bundle- oder Gateway-Lauf."
       },
       "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
@@ -786,9 +813,15 @@
     },
     {
       "id": "A17-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A17-P002.md",
-      "review": null,
+      "review": {
+        "commit": "0b6ad06917a2528ce27c2cf438328756374551a5",
+        "result": "CROSS_CHECKED",
+        "reviewer": "root",
+        "author": "events",
+        "scope": "Fachautor events. Hauptagent hat die gelieferten Texte für GitHub formatiert, Belegtabellen und CSV eingetragen und danach als fachlich getrennter Prüfer die unveränderten Commits kontrolliert. Separater Agent review nach Executor-Ausfall nicht erneut startbar. 22 D-Blobs und OIDs, 947 Zeilen, 36 Kriterien, 6 Findings, Register und Querverweise gegen D. V8-Wiederholung P002 Nullwurzel und 33 Stores, falscher Head und identische Apply-Diagnose für ENOENT/EACCES. P005 beide Manifestlisten 12/5, Redigierung, 1001 → 1000, für beide Observer E1 fünfmal, E2 nie, E3 einmal, zweiter Drain erschöpft. P007 Originalfunktionen nach Typentfernung, ASCII und SDK-Double. Innerer Run, fehlende Tokenzähler, 13 Eingänge mit 12 Zustellungen, Emit-Fehler ohne verbleibenden Queue-Eintrag, Grenzen 1/2, 5 ms Drain-Timeout und Nachlauf bestätigt. Offen bleiben echte Persistenz, Prozessabbruch, Berechtigungsintegration und Host. Keine Wiederholung von Node-, Build-, Originaljournal-, Live- oder vollständigen Integrationstests. Keine unabhängige Zweitredaktion der CSV."
+      },
       "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
       "evidence_commit": "0b6ad06917a2528ce27c2cf438328756374551a5",
       "criteria": [
@@ -808,25 +841,71 @@
     },
     {
       "id": "A17-P005",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A17-P005.md",
+      "review": {
+        "commit": "3c183e00a91085a8aa32d9416037d3eaee334870",
+        "result": "CROSS_CHECKED",
+        "reviewer": "root",
+        "author": "events",
+        "scope": "Fachautor events. Hauptagent hat die gelieferten Texte für GitHub formatiert, Belegtabellen und CSV eingetragen und danach als fachlich getrennter Prüfer die unveränderten Commits kontrolliert. Separater Agent review nach Executor-Ausfall nicht erneut startbar. 22 D-Blobs und OIDs, 947 Zeilen, 36 Kriterien, 6 Findings, Register und Querverweise gegen D. V8-Wiederholung P002 Nullwurzel und 33 Stores, falscher Head und identische Apply-Diagnose für ENOENT/EACCES. P005 beide Manifestlisten 12/5, Redigierung, 1001 → 1000, für beide Observer E1 fünfmal, E2 nie, E3 einmal, zweiter Drain erschöpft. P007 Originalfunktionen nach Typentfernung, ASCII und SDK-Double. Innerer Run, fehlende Tokenzähler, 13 Eingänge mit 12 Zustellungen, Emit-Fehler ohne verbleibenden Queue-Eintrag, Grenzen 1/2, 5 ms Drain-Timeout und Nachlauf bestätigt. Offen bleiben echte Persistenz, Prozessabbruch, Berechtigungsintegration und Host. Keine Wiederholung von Node-, Build-, Originaljournal-, Live- oder vollständigen Integrationstests. Keine unabhängige Zweitredaktion der CSV."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "3c183e00a91085a8aa32d9416037d3eaee334870",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A17-P007",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A17-P007.md",
+      "review": {
+        "commit": "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
+        "result": "CROSS_CHECKED",
+        "reviewer": "root",
+        "author": "events",
+        "scope": "Fachautor events. Hauptagent hat die gelieferten Texte für GitHub formatiert, Belegtabellen und CSV eingetragen und danach als fachlich getrennter Prüfer die unveränderten Commits kontrolliert. Separater Agent review nach Executor-Ausfall nicht erneut startbar. 22 D-Blobs und OIDs, 947 Zeilen, 36 Kriterien, 6 Findings, Register und Querverweise gegen D. V8-Wiederholung P002 Nullwurzel und 33 Stores, falscher Head und identische Apply-Diagnose für ENOENT/EACCES. P005 beide Manifestlisten 12/5, Redigierung, 1001 → 1000, für beide Observer E1 fünfmal, E2 nie, E3 einmal, zweiter Drain erschöpft. P007 Originalfunktionen nach Typentfernung, ASCII und SDK-Double. Innerer Run, fehlende Tokenzähler, 13 Eingänge mit 12 Zustellungen, Emit-Fehler ohne verbleibenden Queue-Eintrag, Grenzen 1/2, 5 ms Drain-Timeout und Nachlauf bestätigt. Offen bleiben echte Persistenz, Prozessabbruch, Berechtigungsintegration und Host. Keine Wiederholung von Node-, Build-, Originaljournal-, Live- oder vollständigen Integrationstests. Keine unabhängige Zweitredaktion der CSV."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A18-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A18-P004.md",
-      "review": null,
+      "review": {
+        "commit": "6e4396ce9c6ead10102204dfc2fd5f977509acf0",
+        "result": "CROSS_CHECKED",
+        "reviewer": "events",
+        "author": "root",
+        "scope": "19 D-Blobs und OIDs, 2396 Zeilen, 5 Findings, 48 Kriterien. P004 K01 drei direkt importierte Module mit fünf Go-Paketimporten, AC2 ausgeführter Minorfall v1.35.13, allgemeines 1.35.12 bereits ohne erforderliches v. Wiederholt in V8 P004 85 Paare, 278 Schlüssel, 114 Pfade, 165 Metadaten, acht k8s.io-Pins, gezielte metrics-Lücke. P005 vier Pins plus zwei Overrides, 8 SRI-Formate und Kanten. P012 22 Node- und sechs Supervisor-Fälle abgeglichen, AC4 beide Fehler und Erfolg bestätigt. P018 Nova-Ziel 0/1/2, fehlende und ungültige Evidenz, Zähler ab/ba/aa/ac/leer, Argo ohne Daten/0/21, StorageClass-Auslassung, Konfiguration 0/1/2 und TLS-Double 1/0/2/2 mit genau einem Wechsel. Pagination und Dokumentationsgrenzen bestätigt. Nicht wiederholt native Go-, Node-, npm-, Cachebyte-, Helm-, CLI-, Python-, Socket-, HTTPS-, Zertifikat-, Container- und Clusterläufe."
+      },
       "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
       "evidence_commit": "6e4396ce9c6ead10102204dfc2fd5f977509acf0",
       "criteria": [
@@ -846,27 +925,87 @@
     },
     {
       "id": "A18-P005",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A18-P005.md",
+      "review": {
+        "commit": "0163d9be4fcac470b5249755b245f87a90b7dbb2",
+        "result": "CROSS_CHECKED",
+        "reviewer": "events",
+        "author": "root",
+        "scope": "19 D-Blobs und OIDs, 2396 Zeilen, 5 Findings, 48 Kriterien. P004 K01 drei direkt importierte Module mit fünf Go-Paketimporten, AC2 ausgeführter Minorfall v1.35.13, allgemeines 1.35.12 bereits ohne erforderliches v. Wiederholt in V8 P004 85 Paare, 278 Schlüssel, 114 Pfade, 165 Metadaten, acht k8s.io-Pins, gezielte metrics-Lücke. P005 vier Pins plus zwei Overrides, 8 SRI-Formate und Kanten. P012 22 Node- und sechs Supervisor-Fälle abgeglichen, AC4 beide Fehler und Erfolg bestätigt. P018 Nova-Ziel 0/1/2, fehlende und ungültige Evidenz, Zähler ab/ba/aa/ac/leer, Argo ohne Daten/0/21, StorageClass-Auslassung, Konfiguration 0/1/2 und TLS-Double 1/0/2/2 mit genau einem Wechsel. Pagination und Dokumentationsgrenzen bestätigt. Nicht wiederholt native Go-, Node-, npm-, Cachebyte-, Helm-, CLI-, Python-, Socket-, HTTPS-, Zertifikat-, Container- und Clusterläufe."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "0163d9be4fcac470b5249755b245f87a90b7dbb2",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ]
     },
     {
       "id": "A18-P012",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A18-P012.md",
+      "review": {
+        "commit": "6bae7f0a95f8940ee364dbea8b21625a4ce050c5",
+        "result": "CROSS_CHECKED",
+        "reviewer": "events",
+        "author": "root",
+        "scope": "19 D-Blobs und OIDs, 2396 Zeilen, 5 Findings, 48 Kriterien. P004 K01 drei direkt importierte Module mit fünf Go-Paketimporten, AC2 ausgeführter Minorfall v1.35.13, allgemeines 1.35.12 bereits ohne erforderliches v. Wiederholt in V8 P004 85 Paare, 278 Schlüssel, 114 Pfade, 165 Metadaten, acht k8s.io-Pins, gezielte metrics-Lücke. P005 vier Pins plus zwei Overrides, 8 SRI-Formate und Kanten. P012 22 Node- und sechs Supervisor-Fälle abgeglichen, AC4 beide Fehler und Erfolg bestätigt. P018 Nova-Ziel 0/1/2, fehlende und ungültige Evidenz, Zähler ab/ba/aa/ac/leer, Argo ohne Daten/0/21, StorageClass-Auslassung, Konfiguration 0/1/2 und TLS-Double 1/0/2/2 mit genau einem Wechsel. Pagination und Dokumentationsgrenzen bestätigt. Nicht wiederholt native Go-, Node-, npm-, Cachebyte-, Helm-, CLI-, Python-, Socket-, HTTPS-, Zertifikat-, Container- und Clusterläufe."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "6bae7f0a95f8940ee364dbea8b21625a4ce050c5",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ]
     },
     {
       "id": "A18-P018",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger bestätigt. In Bearbeitung.",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A18-P018.md",
+      "review": {
+        "commit": "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+        "result": "CROSS_CHECKED",
+        "reviewer": "events",
+        "author": "root",
+        "scope": "19 D-Blobs und OIDs, 2396 Zeilen, 5 Findings, 48 Kriterien. P004 K01 drei direkt importierte Module mit fünf Go-Paketimporten, AC2 ausgeführter Minorfall v1.35.13, allgemeines 1.35.12 bereits ohne erforderliches v. Wiederholt in V8 P004 85 Paare, 278 Schlüssel, 114 Pfade, 165 Metadaten, acht k8s.io-Pins, gezielte metrics-Lücke. P005 vier Pins plus zwei Overrides, 8 SRI-Formate und Kanten. P012 22 Node- und sechs Supervisor-Fälle abgeglichen, AC4 beide Fehler und Erfolg bestätigt. P018 Nova-Ziel 0/1/2, fehlende und ungültige Evidenz, Zähler ab/ba/aa/ac/leer, Argo ohne Daten/0/21, StorageClass-Auslassung, Konfiguration 0/1/2 und TLS-Double 1/0/2/2 mit genau einem Wechsel. Pagination und Dokumentationsgrenzen bestätigt. Nicht wiederholt native Go-, Node-, npm-, Cachebyte-, Helm-, CLI-, Python-, Socket-, HTTPS-, Zertifikat-, Container- und Clusterläufe."
+      },
+      "remaining": "Vorgänger bestätigt. Restgrenzen und AC-Wiedereinstieg im Bericht.",
+      "evidence_commit": "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A19-P005",
@@ -1845,24 +1984,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 33,
-    "files": 177,
-    "lines": 17264,
-    "bytes": 941580,
-    "blocks": 33,
-    "new_findings": 38,
+    "reviewed": 39,
+    "files": 221,
+    "lines": 20792,
+    "bytes": 1122705,
+    "blocks": 39,
+    "new_findings": 50,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 30,
+    "cross_checked": 39,
     "criteria": {
-      "PASS": 260,
-      "FINDING": 95,
-      "BLOCKED": 31,
-      "N/A": 10
+      "PASS": 300,
+      "FINDING": 118,
+      "BLOCKED": 39,
+      "N/A": 11
     },
-    "pending_review": 3
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -1870,6 +2009,37 @@
       "reviewer": "kontrolle",
       "result": "CROSS_CHECKED",
       "scope": "Alle 29 Berichte unverändert gegenüber den einzeln gegengeprüften Belegcommits, review.commit und evidence_commit sowie Kriterien stimmen je Paket. D und B, 161/161 OIDs, 16231 Zeilen, 879646 Bytes, 29 Blöcke, 348 K-Werte 237 PASS/81 FINDING/23 BLOCKED/7 N/A. DT-Labs-R2.md 29 Vergleichszeilen, 39 Änderungen gegenüber 273/62/8/5 einzeln nachgerechnet. Vier CSV mit Originalbreiten, 161/29/33/6 eindeutige Schlüssel, 31 S2-Befunde plus Q003/Q005, lokale F-Kurzverweise aufgelöst, zwei A19-Verbraucher gegen D, sechs Issue-IDs/Status/Gebiet gegen B bestätigt. 124 weitere Pakete OPEN. Eigenständig wiederholt u.a. Manifest, Ajv, skipped, Grenze 1024/1025, Resource-Einheit, Redis 3/3, native Race in User-Namespace, echte Bridge gegen lokalen Dienst, Puck, Go-Pin, CLI und 12 Drifts. Keine vollständigen neuen Sammel-, Browser-, Provider-, Forge-, Cluster-, Image-/APT-, Go-Binär- oder pg_restore-Läufe. PGlite dump/load und A05-tsc beim Prüfer 137, Autorenläufe geprüft. buildkitd ohne Ergebnis. Historisches Gate nicht als aktuelle Nachbarfreigabe gewertet. Keine technische Gesamtfreigabe."
+    },
+    "current": {
+      "basis": "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
+      "packages": {
+        "A16-P003": "f4f10fd451940d6bbce268f2001f0715acc3ec61",
+        "A18-P004": "6e4396ce9c6ead10102204dfc2fd5f977509acf0",
+        "A07-P002": "f3b2a2d66d1b34c68519973242d09da29626dfe9",
+        "A17-P002": "0b6ad06917a2528ce27c2cf438328756374551a5",
+        "A07-P006": "72d6ed414e54d71743883d6d3a8e106d95c5c375",
+        "A18-P005": "0163d9be4fcac470b5249755b245f87a90b7dbb2",
+        "A18-P012": "6bae7f0a95f8940ee364dbea8b21625a4ce050c5",
+        "A18-P018": "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+        "A17-P005": "3c183e00a91085a8aa32d9416037d3eaee334870",
+        "A17-P007": "dc6a32b7b9f25914d95da33cae798f354f8c48d7"
+      },
+      "scope": "S2 A07, A16, A17, A18. Alle 66 Vorgänger bei Abschluss noch identisch bestätigt. Bei anderen Gebieten gilt der historische Abhängigkeitsstand bis zum nächsten Neuabgleich.",
+      "counts": {
+        "packages": 10,
+        "files": 60,
+        "lines": 4561,
+        "bytes": 243059,
+        "blocks": 10,
+        "findings": 19,
+        "criteria": {
+          "PASS": 63,
+          "FINDING": 37,
+          "BLOCKED": 16,
+          "N/A": 4
+        }
+      },
+      "limits": "CROSS_CHECKED bewertet den fachlichen Review einschliesslich offener Nachweise. Executor offline während der Testläufe. Keine Live- oder Produktänderung."
     }
   },
   "gate": {
@@ -1884,7 +2054,7 @@
     ],
     "order": "main, zentral, S1–5",
     "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "proof": "A01 und A02 zentral REVIEWED. A03–06 28+28+7+3 = 66 eindeutige Soll-IDs. Review.commit = evidence_commit, result CROSS_CHECKED, Prüfer vorhanden, je 12 verschiedene Commit/Head-Vergleiche insgesamt, kein berichtsrelevanter Diff. S4 verweist für A05-P001 auf a8183abe. Q038 separat S1.",
+    "proof": "A01 und A02 zentral REVIEWED. A03–06 28+28+7+3 = 66 eindeutige Soll-IDs. Review.commit = evidence_commit, result CROSS_CHECKED, Prüfer vorhanden, 12 verschiedene Commit/Head-Vergleiche insgesamt, kein berichtsrelevanter Diff. S4 verweist für A05-P001 auf a8183abe. Q038 separat S1.",
     "evidence": {
       "A03-P001": [
         1,
@@ -2162,7 +2332,11 @@
     "A04-P019: Workspace und Wiederöffnung nach blocked in Nova/Forge verfolgen.",
     "Redis lokal mit Server bestätigt. cgroup-Zähler, Hostbetrieb und Kosten unter messbarer Last separat nachweisen. Browserisolation und Bedienung laut A15-P023 offen.",
     "A15-P014 Verfall fachlich entscheiden und Zeitnormalisierung prüfen. A15-P016 Claim nach stop und Toolgrenzen. A15-P028 Prozessenden von Storage und Session-Chat getrennt auflösen.",
-    "A19 buildctl, buildkitd und tflint ohne Binärnachweis. Messbudgets und SBOM-Vergleich bleiben offen."
+    "A19 buildctl, buildkitd und tflint ohne Binärnachweis. Messbudgets und SBOM-Vergleich bleiben offen.",
+    "A07 Receipt nach unterbrochenem Append und echte Wiederholung mit Node 26.15.0 offen.",
+    "A16 Externe Nutzer und effektive Rollenrechte kontrollieren.",
+    "A17 Hostzustellung, Replay, dauerhaften Cursor und Archivlesbarkeit nachweisen.",
+    "A18 Linux mit AF_UNIX, Go-Archivprüfung, HTTPS-Fehler und Image-Reproduktion nachholen."
   ],
   "dependencies": {
     "A03": [],
@@ -2246,8 +2420,8 @@
       "A23"
     ]
   },
-  "state": "IN_PROGRESS",
-  "resume": "Nur die vier beauftragten Gebiete. Zuerst offene Gegenprüfungen und technische Nachweise nach Executor-Ausfall erneut prüfen.",
+  "state": "SCOPE_COMPLETE",
+  "resume": "Stopp nach vier Gebieten. Kein Folgegebiet beauftragt. Bei neuem Auftrag zuerst offene Laufnachweise erneut prüfen.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -3277,11 +3451,11 @@
   "last_heads_before_status": [
     "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "c26e248e00930834ec49c932e29055711248d6d2",
-    "0b6ad06917a2528ce27c2cf438328756374551a5",
-    "f7ddba4300e34f59f668a9f893614dc4e06658e5",
-    "56a2bbc0b106000cd403208f58000618961ce3aa",
-    "15be9100baa37e12ec362be0176fd721bf578a34"
+    "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
+    "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
+    "89461540d2d685c5088cc105ca5c2c8d3a10576c",
+    "841f742de99b0d96167a3a85900bb2de3c5857af",
+    "926349967999b3e41ff3ead4ee059367d42e4597"
   ],
   "recheck_required": [],
   "scope_note": "R2 bleibt für die ersten 29 Pakete gültig. Ergänzung nur S2 A07, A16, A17, A18 auf D. REVIEWED in CSV bezeichnet die Inhaltsprüfung. Unabhängige Urteile und Belegstände hier. Keine technische Freigabe.",
