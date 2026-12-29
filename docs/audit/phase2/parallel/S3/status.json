@@ -155,61 +155,151 @@
     },
     {
       "id": "A04-P005",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P005.md",
-      "evidence_commit": null,
+      "evidence_commit": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K05, K09",
       "blocked": [
-        "K10"
+        "K05",
+        "K09"
+      ],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
       ]
     },
     {
       "id": "A04-P006",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P006.md",
-      "evidence_commit": null,
+      "evidence_commit": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
-      "blocked": []
+      "remaining": "K09",
+      "blocked": [
+        "K09"
+      ],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A04-P009",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P009.md",
-      "evidence_commit": null,
+      "evidence_commit": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
-      "blocked": []
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
+      "blocked": [],
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A04-P015",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P015.md",
-      "evidence_commit": null,
+      "evidence_commit": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K10, K11",
       "blocked": [
-        "K10"
+        "K10",
+        "K11"
+      ],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS"
       ]
     },
     {
       "id": "A04-P027",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P027.md",
-      "evidence_commit": null,
+      "evidence_commit": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
-      "blocked": []
+      "remaining": "K09",
+      "blocked": [
+        "K09"
+      ],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P028",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A04-P028.md",
-      "evidence_commit": null,
+      "evidence_commit": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
-      "blocked": []
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
+      "blocked": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A05-P006",
@@ -1636,10 +1726,10 @@
     "lines": 18594,
     "bytes": 1242693,
     "criteria": {
-      "PASS": 210,
-      "FINDING": 77,
-      "BLOCKED": 19,
-      "N/A": 6
+      "PASS": 203,
+      "FINDING": 78,
+      "BLOCKED": 23,
+      "N/A": 8
     },
     "findings": 28
   },
@@ -1647,70 +1737,14 @@
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "audit/p2-7c07daa1-s2": "2d14a160922d04e8042367e531e5a6d3a261875c",
-      "audit/p2-7c07daa1-s3": "332aa03742ceab0ea7f2acd7f02f58b81c76c1e7",
+      "audit/p2-7c07daa1-s1": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "audit/p2-7c07daa1-s2": "159a372099e06c39ce98bf2cac8cd0bf2bf218fa",
+      "audit/p2-7c07daa1-s3": "572cf27712ea644e848b1c5c4ff7969422e0bca6",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-      "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
+      "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
     "checked": [
-      {
-        "id": "A03-P001",
-        "commit": "552e97e827c19ff52a5090ec62e0921506586d69"
-      },
-      {
-        "id": "A03-P003",
-        "commit": "718abf25ab44f26f1d350228e351917662062b14"
-      },
-      {
-        "id": "A03-P004",
-        "commit": "15dcff68f441d98dff926f72ce721ccac87df9f9"
-      },
-      {
-        "id": "A03-P005",
-        "commit": "552e97e827c19ff52a5090ec62e0921506586d69"
-      },
-      {
-        "id": "A03-P006",
-        "commit": "552e97e827c19ff52a5090ec62e0921506586d69"
-      },
-      {
-        "id": "A03-P007",
-        "commit": "121020fe3f082011a459bc2ecc636ac8d3ead035"
-      },
-      {
-        "id": "A03-P008",
-        "commit": "121020fe3f082011a459bc2ecc636ac8d3ead035"
-      },
-      {
-        "id": "A03-P009",
-        "commit": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
-      },
-      {
-        "id": "A03-P010",
-        "commit": "e9c658c6de4079a4d9d93dcb453dd6963886d202"
-      },
-      {
-        "id": "A03-P011",
-        "commit": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
-      },
-      {
-        "id": "A03-P012",
-        "commit": "de85b65e52852314b144c18a08eb4b5c64a60502"
-      },
-      {
-        "id": "A03-P013",
-        "commit": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
-      },
-      {
-        "id": "A03-P016",
-        "commit": "552e97e827c19ff52a5090ec62e0921506586d69"
-      },
-      {
-        "id": "A03-P017",
-        "commit": "552e97e827c19ff52a5090ec62e0921506586d69"
-      },
       {
         "id": "A03-P020",
         "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
@@ -1729,35 +1763,31 @@
       },
       {
         "id": "A03-P024",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A03-P025",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A03-P026",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A03-P027",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A03-P028",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A04-P001",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A04-P002",
         "commit": "42a679a3611f00371fa37d01447e3e38e06db891"
-      },
-      {
-        "id": "A04-P003",
-        "commit": "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
       },
       {
         "id": "A04-P004",
@@ -1765,7 +1795,7 @@
       },
       {
         "id": "A04-P007",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A04-P008",
@@ -1773,79 +1803,43 @@
       },
       {
         "id": "A04-P010",
-        "commit": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
-      },
-      {
-        "id": "A04-P011",
-        "commit": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
-      },
-      {
-        "id": "A04-P012",
-        "commit": "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
+        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
       },
       {
         "id": "A04-P013",
         "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0"
       },
       {
-        "id": "A04-P014",
-        "commit": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
-      },
-      {
         "id": "A04-P016",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A04-P017",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A04-P018",
-        "commit": "13addb197880bd271c3fb2b7c852543bd6198794"
-      },
-      {
-        "id": "A04-P019",
-        "commit": "fe4311a93240864d368a476303d1c6cb01007ba5"
-      },
-      {
-        "id": "A04-P020",
-        "commit": "bfa8afbb28320f20241e094df829a998a927f5a2"
+        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
       },
       {
         "id": "A04-P021",
-        "commit": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
+        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
       },
       {
         "id": "A04-P022",
         "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a"
       },
       {
-        "id": "A04-P023",
-        "commit": "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
-      },
-      {
         "id": "A04-P024",
-        "commit": "8000aa54a47e5af2039db6dec90725110e63855a"
+        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
       },
       {
         "id": "A04-P025",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A04-P026",
-        "commit": "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
-      },
-      {
-        "id": "A05-P001",
-        "commit": "9e3a18ff67291723d4774b9533efe8c949842907"
-      },
-      {
-        "id": "A05-P002",
-        "commit": "58215c81d8298b22806674ca22859994131f8074"
-      },
-      {
-        "id": "A05-P003",
-        "commit": "aa472be94d92ef77a6d14333e7300168527ad789"
+        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
       },
       {
         "id": "A05-P004",
@@ -1853,19 +1847,15 @@
       },
       {
         "id": "A05-P005",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
-        "id": "A05-P007",
-        "commit": "735ad1a96556c8244b3193a79d58265029f17f69"
+        "id": "A06-P001",
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P001",
         "commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
-      },
-      {
-        "id": "A15-P002",
-        "commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
       },
       {
         "id": "A15-P003",
@@ -1884,76 +1874,32 @@
         "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25"
       },
       {
-        "id": "A15-P007",
-        "commit": "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90"
-      },
-      {
-        "id": "A15-P008",
-        "commit": "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
-      },
-      {
-        "id": "A15-P009",
-        "commit": "2ec8a71e1fd3a911461fd23b6479ceeb119a9758"
-      },
-      {
         "id": "A15-P011",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A15-P012",
-        "commit": "334fe0012f943441205b0e37e80695a651442c97"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P013",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A15-P014",
-        "commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P015",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A15-P016",
-        "commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
-      },
-      {
-        "id": "A15-P017",
-        "commit": "e0860aec4a033e81acda6d720c9a42c1bafc9569"
-      },
-      {
-        "id": "A15-P018",
-        "commit": "970c9a0a01c62bed51e6383923357a274e178f48"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P021",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P022",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A15-P023",
-        "commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P027",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A15-P028",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A15-P029",
         "commit": "ff24e568efe5228c529958a16422d9e1b111469e"
-      },
-      {
-        "id": "A15-P030",
-        "commit": "3ddc23b00dc9635b548616166f3b8cb3a09ce499"
       },
       {
         "id": "A19-P002",
@@ -1968,60 +1914,24 @@
         "commit": "8a76c706cb3410cfc01b22118192afe42868e51c"
       },
       {
-        "id": "A19-P005",
-        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
-      },
-      {
         "id": "A19-P006",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A19-P007",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A19-P008",
-        "commit": "2534e7bbd56406d507ffe6d404c587971441f776"
-      },
-      {
-        "id": "A19-P009",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A19-P010",
         "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
       },
       {
-        "id": "A19-P011",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
-      },
-      {
-        "id": "A19-P012",
-        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
-      },
-      {
-        "id": "A19-P014",
-        "commit": "9c0bb37ba25c817ae039cf544e17029744571970"
-      },
-      {
-        "id": "A19-P015",
-        "commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d"
-      },
-      {
         "id": "A19-P016",
         "commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8"
       },
       {
-        "id": "A19-P017",
-        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
-      },
-      {
         "id": "A19-P021",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A19-P022",
-        "commit": "aee7f45a8d39b5afabde4fb6cb14fc6934183304"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A19-P023",
@@ -2029,39 +1939,19 @@
       },
       {
         "id": "A19-P024",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A19-P026",
         "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
       },
       {
-        "id": "A19-P027",
-        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
-      },
-      {
-        "id": "A19-P028",
-        "commit": "31b02ac6f432758877a2da6761bcd317f5231088"
-      },
-      {
         "id": "A19-P029",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A19-P030",
-        "commit": "75472b1f650ecfb9705389d47aad52fc6839b3e0"
-      },
-      {
-        "id": "A19-P031",
-        "commit": "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A19-P032",
-        "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
-      },
-      {
-        "id": "A19-P033",
-        "commit": "c27b23d83f78ad85e6639e597e5a155132d6e389"
+        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
       },
       {
         "id": "A03-P002",
@@ -2117,18 +2007,44 @@
       }
     ],
     "missing_by_area": {
-      "A03": [],
+      "A03": [
+        "A03-P001",
+        "A03-P003",
+        "A03-P004",
+        "A03-P005",
+        "A03-P006",
+        "A03-P007",
+        "A03-P008",
+        "A03-P009",
+        "A03-P010",
+        "A03-P011",
+        "A03-P012",
+        "A03-P013",
+        "A03-P016",
+        "A03-P017"
+      ],
       "A04": [
+        "A04-P003",
         "A04-P005",
         "A04-P006",
         "A04-P009",
+        "A04-P011",
+        "A04-P012",
+        "A04-P014",
         "A04-P015",
+        "A04-P019",
+        "A04-P020",
+        "A04-P023",
         "A04-P027",
         "A04-P028"
       ],
-      "A05": [],
+      "A05": [
+        "A05-P001",
+        "A05-P002",
+        "A05-P003",
+        "A05-P007"
+      ],
       "A06": [
-        "A06-P001",
         "A06-P002"
       ],
       "A07": [
@@ -2238,7 +2154,20 @@
         "A14-P009",
         "A14-P010"
       ],
-      "A15": [],
+      "A15": [
+        "A15-P002",
+        "A15-P007",
+        "A15-P008",
+        "A15-P009",
+        "A15-P012",
+        "A15-P014",
+        "A15-P016",
+        "A15-P017",
+        "A15-P018",
+        "A15-P023",
+        "A15-P028",
+        "A15-P030"
+      ],
       "A16": [
         "A16-P001",
         "A16-P002",
@@ -2287,11 +2216,25 @@
       ],
       "A19": [
         "A19-P001",
+        "A19-P005",
+        "A19-P008",
+        "A19-P009",
+        "A19-P011",
+        "A19-P012",
         "A19-P013",
+        "A19-P014",
+        "A19-P015",
+        "A19-P017",
         "A19-P018",
         "A19-P019",
         "A19-P020",
+        "A19-P022",
         "A19-P025",
+        "A19-P027",
+        "A19-P028",
+        "A19-P030",
+        "A19-P031",
+        "A19-P033",
         "A19-P034"
       ],
       "A20": [
@@ -2870,6 +2813,7 @@
         "A10"
       ],
       "A12": [
+        "A03",
         "A05",
         "A09"
       ],
@@ -2885,6 +2829,7 @@
         "A06"
       ],
       "A17": [
+        "A03",
         "A06"
       ],
       "A18": [
@@ -2939,10 +2884,10 @@
       "lines": 2246,
       "bytes": 218273,
       "criteria": {
-        "PASS": 48,
-        "FINDING": 20,
-        "BLOCKED": 2,
-        "N/A": 2
+        "PASS": 41,
+        "FINDING": 21,
+        "BLOCKED": 6,
+        "N/A": 4
       },
       "findings": 10,
       "packages": 6
