@@ -514,58 +514,93 @@
     },
     {
       "id": "A17-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A17-P003.md",
       "evidence_commit": "7c581f83343c74ba4de8f62fef30fa8cda62f440",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "7c581f83343c74ba4de8f62fef30fa8cda62f440",
+        "scope": "Gesamtprüfung 8919c30fd28450e26f3c9c88dc6316f1fd4568e6. 18 Dateien, K01–12, 12 PASS, 17 FINDING, 6 BLOCKED, 1 N/A. Alle sechs Befunde, OIDs, Querverweis S5-A03-P028-F03 AC-R2-Ajv, Register und Zähler bestätigt. V8-Wiederholung P014 mit Original-Drain und Recovery, Testsenke und Speicherjournal. required offline wirft und erschöpft Budget. Leerer Fehler a zweimal failed, b/c completed, Checkpoints a,b,c, delivered 3 failures [], danach 0. Erfolgreicher Neuaufbau ohne Checkpoints meldet erneut 3 ohne Aufruf. P008 Originalteile bestätigen enabled typo false, Abo true und RPC true bei writer 0, Identität direct vor ctx. P003 Liste 132 und Drift bestätigt. Keine Wiederholung von Vollgenerator, gofmt, Ajv, Build, Gateway, Redis, echten Journalen, ClawDeck oder Retirement."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A17-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A17-P008.md",
       "evidence_commit": "f997e2fb5f67aa01a1732a9945b1b38734d92b1e",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "f997e2fb5f67aa01a1732a9945b1b38734d92b1e",
+        "scope": "Gesamtprüfung 8919c30fd28450e26f3c9c88dc6316f1fd4568e6. 18 Dateien, K01–12, 12 PASS, 17 FINDING, 6 BLOCKED, 1 N/A. Alle sechs Befunde, OIDs, Querverweis S5-A03-P028-F03 AC-R2-Ajv, Register und Zähler bestätigt. V8-Wiederholung P014 mit Original-Drain und Recovery, Testsenke und Speicherjournal. required offline wirft und erschöpft Budget. Leerer Fehler a zweimal failed, b/c completed, Checkpoints a,b,c, delivered 3 failures [], danach 0. Erfolgreicher Neuaufbau ohne Checkpoints meldet erneut 3 ohne Aufruf. P008 Originalteile bestätigen enabled typo false, Abo true und RPC true bei writer 0, Identität direct vor ctx. P003 Liste 132 und Drift bestätigt. Keine Wiederholung von Vollgenerator, gofmt, Ajv, Build, Gateway, Redis, echten Journalen, ClawDeck oder Retirement."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A17-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A17-P014.md",
       "evidence_commit": "8f4fdf83c2dbf2d88bf5de0ebb205a90c453d18f",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "8f4fdf83c2dbf2d88bf5de0ebb205a90c453d18f",
+        "scope": "Gesamtprüfung 8919c30fd28450e26f3c9c88dc6316f1fd4568e6. 18 Dateien, K01–12, 12 PASS, 17 FINDING, 6 BLOCKED, 1 N/A. Alle sechs Befunde, OIDs, Querverweis S5-A03-P028-F03 AC-R2-Ajv, Register und Zähler bestätigt. V8-Wiederholung P014 mit Original-Drain und Recovery, Testsenke und Speicherjournal. required offline wirft und erschöpft Budget. Leerer Fehler a zweimal failed, b/c completed, Checkpoints a,b,c, delivered 3 failures [], danach 0. Erfolgreicher Neuaufbau ohne Checkpoints meldet erneut 3 ohne Aufruf. P008 Originalteile bestätigen enabled typo false, Abo true und RPC true bei writer 0, Identität direct vor ctx. P003 Liste 132 und Drift bestätigt. Keine Wiederholung von Vollgenerator, gofmt, Ajv, Build, Gateway, Redis, echten Journalen, ClawDeck oder Retirement."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A18-P009.md",
       "evidence_commit": "209a289599a357c69a5bbc4d764e62614d4d525c",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "209a289599a357c69a5bbc4d764e62614d4d525c",
+        "scope": "Gesamtprüfung 935aabfb999822e7ad3c19be669336a9ca9acd49. 23 Dateien, 16 PASS, 15 FINDING, 14 BLOCKED, 3 N/A, 10 Befunde. P009 Direktvergleich cli/cli v2.108.0 go.mod und go.sum bytegleich, 58+110 Anforderungen vollständig, Smoke und Pins bestätigt. P011 beide Upstream-Blobs, 85 Zip-Einträge, acht Pins und Abweichung im Modell geprüft. P016 Cilium-Original, alle 141 Zip-Einträge, Hubble-Window und Klassifizierung wiederholt. P017 createKubeList 23 vollständig vs 20 partial Cursor 20, Original-Node-Projektion 250m/25% vs null bei partiell, Mengen und Ablehnung ungültiger Menge wiederholt. Kein erneuter Archivdownload, Compiler-, MVS-, Shell-, Image-, CLI-, Socket-, RBAC-, TLS-, Cluster-, Node-Integrations- oder POST-Timeout-Test."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A18-P011.md",
       "evidence_commit": "07dbeacd26c47aa694b10684de6d9f26e56a90ed",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "07dbeacd26c47aa694b10684de6d9f26e56a90ed",
+        "scope": "Gesamtprüfung 935aabfb999822e7ad3c19be669336a9ca9acd49. 23 Dateien, 16 PASS, 15 FINDING, 14 BLOCKED, 3 N/A, 10 Befunde. P009 Direktvergleich cli/cli v2.108.0 go.mod und go.sum bytegleich, 58+110 Anforderungen vollständig, Smoke und Pins bestätigt. P011 beide Upstream-Blobs, 85 Zip-Einträge, acht Pins und Abweichung im Modell geprüft. P016 Cilium-Original, alle 141 Zip-Einträge, Hubble-Window und Klassifizierung wiederholt. P017 createKubeList 23 vollständig vs 20 partial Cursor 20, Original-Node-Projektion 250m/25% vs null bei partiell, Mengen und Ablehnung ungültiger Menge wiederholt. Kein erneuter Archivdownload, Compiler-, MVS-, Shell-, Image-, CLI-, Socket-, RBAC-, TLS-, Cluster-, Node-Integrations- oder POST-Timeout-Test."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A18-P016.md",
       "evidence_commit": "1ebf4419f3c0e0a47765988d8321d37cc26c624a",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "1ebf4419f3c0e0a47765988d8321d37cc26c624a",
+        "scope": "Gesamtprüfung 935aabfb999822e7ad3c19be669336a9ca9acd49. 23 Dateien, 16 PASS, 15 FINDING, 14 BLOCKED, 3 N/A, 10 Befunde. P009 Direktvergleich cli/cli v2.108.0 go.mod und go.sum bytegleich, 58+110 Anforderungen vollständig, Smoke und Pins bestätigt. P011 beide Upstream-Blobs, 85 Zip-Einträge, acht Pins und Abweichung im Modell geprüft. P016 Cilium-Original, alle 141 Zip-Einträge, Hubble-Window und Klassifizierung wiederholt. P017 createKubeList 23 vollständig vs 20 partial Cursor 20, Original-Node-Projektion 250m/25% vs null bei partiell, Mengen und Ablehnung ungültiger Menge wiederholt. Kein erneuter Archivdownload, Compiler-, MVS-, Shell-, Image-, CLI-, Socket-, RBAC-, TLS-, Cluster-, Node-Integrations- oder POST-Timeout-Test."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A18-P017.md",
       "evidence_commit": "11e1ed6c9e720ee40643e2c969b569d39da76fc9",
-      "review": null,
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "11e1ed6c9e720ee40643e2c969b569d39da76fc9",
+        "scope": "Gesamtprüfung 935aabfb999822e7ad3c19be669336a9ca9acd49. 23 Dateien, 16 PASS, 15 FINDING, 14 BLOCKED, 3 N/A, 10 Befunde. P009 Direktvergleich cli/cli v2.108.0 go.mod und go.sum bytegleich, 58+110 Anforderungen vollständig, Smoke und Pins bestätigt. P011 beide Upstream-Blobs, 85 Zip-Einträge, acht Pins und Abweichung im Modell geprüft. P016 Cilium-Original, alle 141 Zip-Einträge, Hubble-Window und Klassifizierung wiederholt. P017 createKubeList 23 vollständig vs 20 partial Cursor 20, Original-Node-Projektion 250m/25% vs null bei partiell, Mengen und Ablehnung ungültiger Menge wiederholt. Kein erneuter Archivdownload, Compiler-, MVS-, Shell-, Image-, CLI-, Socket-, RBAC-, TLS-, Cluster-, Node-Integrations- oder POST-Timeout-Test."
+      },
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
@@ -1366,10 +1401,11 @@
       "review": null
     }
   ],
-  "next": "A17-P003",
+  "next": "HALT nach A07/A16/A17/A18 gemäss Auftrag. Keine weiteren Pakete oder Konsolidierung.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
-    "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv."
+    "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
+    "S1 A07/A16/A17/A18 · 23 BLOCKED. Executor offline (HTTP 502). Wiederaufnahme je AC im Bericht. Kein Live- oder Produktnachweis durch V8-Teilproben."
   ],
   "supplement": {
     "commit": "bb08c380764099e92c85bfad614eff01f3df8a8e",
@@ -1388,7 +1424,7 @@
     },
     "findings": 43
   },
-  "state": "IN_PROGRESS",
+  "state": "HALT",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -2771,7 +2807,19 @@
       "A05-P005": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
       "A06-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
     },
-    "drift": "D → E 39 Pfade, keine der 61 Paketdateien, Änderungen u.a. Buster-Jobs, Chart, Ops-Tests und Releases bleiben ausserhalb D."
+    "drift": "D → E 39 Pfade, keine der 61 Paketdateien, Änderungen u.a. Buster-Jobs, Chart, Ops-Tests und Releases bleiben ausserhalb D.",
+    "recheck": {
+      "refs": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "7c07daa1c9af1c3225fdb651c5def62c90726156",
+        "935aabfb999822e7ad3c19be669336a9ca9acd49",
+        "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+        "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+        "574ac1cb2920f9483e538732a2ff92d82d369b06",
+        "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+      ],
+      "result": "Keine Änderung der 66 Vorgängerberichte und ihrer Commitzuordnung. Gemeinsame Basis und main unverändert."
+    }
   },
   "history_gate_27": {
     "state": "WARTET",
@@ -3209,5 +3257,11 @@
       }
     }
   },
-  "counts_scope": "Dokumentierte Pakete einschliesslich PENDING_REVIEW. Freigabestand je Paket separat."
+  "counts_scope": "Dokumentierte Pakete einschliesslich PENDING_REVIEW. Freigabestand je Paket separat.",
+  "final_review_07_16_17_18": {
+    "reviewer": "kontrolle",
+    "commit": "935aabfb999822e7ad3c19be669336a9ca9acd49",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle neun Berichte unverändert zu ihren Belegcommits, 61 OIDs, 4885 Zeilen, 269915 Bytes, 108 K = 38 PASS, 43 FINDING, 23 BLOCKED, 4 N/A. 22 neue Befunde und 6 Altverweise. CSV-Register 36/191/43/12 eindeutige IDs mit korrekten Spalten, Pfad-/Befundzuordnung bestätigt. Gesamt 20644 Zeilen, 1110804 Bytes, 182/102/122/26. Keine technische Freigabe."
+  }
 }
