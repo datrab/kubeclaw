@@ -839,10 +839,15 @@
     },
     {
       "id": "A18-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A18-P003.md",
       "evidence_commit": "350fef51958eb5daad06aeb8c24a844b0660be68",
-      "review": null,
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "350fef51958eb5daad06aeb8c24a844b0660be68",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. K04 korrigiert und erneut geprüft. GitHub-Originaltag v3.22.2, zehn Moduländerungen, 484/14/260, alle 174 Paare, negative Einzelentfernung, Duplikate und Minor 35/37 bestätigt. Keine zweite Extraktion, Go-Installation oder Builds."
+      },
       "questions": "K07, K08, K09, K10, K11 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -868,10 +873,15 @@
     },
     {
       "id": "A18-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A18-P014.md",
       "evidence_commit": "3023979d721569006ded86bd8724b0ebafa2ce24",
-      "review": null,
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "3023979d721569006ded86bd8724b0ebafa2ce24",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. Telegram/Paperless-Quellen und Aufrufer geprüft. V8 AC-FAM-1 einschliesslich marker bestätigt. Keine Python- oder Live-Läufe wiederholt."
+      },
       "questions": "K08, K09, K10 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -895,10 +905,15 @@
     },
     {
       "id": "A18-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A18-P020.md",
       "evidence_commit": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
-      "review": null,
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. CI-Filter und Testgrenzen geprüft. AC-MCP-2 positive, negative und fehlende Zähler in V8 wiederholt, sechs node-resources und zwei review Fälle mit Testdoubles (53+8 Assertions). Keine vollständigen Node-, Python- oder Live-Läufe wiederholt."
+      },
       "questions": "K03, K09 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -4250,9 +4265,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "PENDING_REVIEW",
-  "next": "A18-P003",
-  "resume": "Zuerst unabhängige Gegenprüfung abschliessen. Nach den acht Paketen anhalten.",
+  "state": "STOPPED",
+  "next": null,
+  "resume": "Auftragsgrenze erreicht. Keine weiteren Gebiete ohne neuen Auftrag. Offene Nachweise gemäss Paketberichten.",
   "dependency_check": {
     "heads_main_audit_S1_S5": [
       "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
@@ -4302,8 +4317,16 @@
       "574ac1cb2920f9483e538732a2ff92d82d369b06",
       "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
     ],
-    "confirmed": 5,
+    "confirmed": 8,
     "drift": "D→E 39 Pfade, keine direkte Paketänderung. Buster-Jobs und Releases bei Versionswechsel separat prüfen.",
-    "limits": "Executor offline. Teilprüfungen in V8 und per GitHub, offene Laufproben im jeweiligen Bericht. Keine Produktänderung."
+    "limits": "Executor offline. Teilprüfungen in V8 und per GitHub, offene Laufproben im jeweiligen Bericht. Keine Produktänderung.",
+    "review_summary": {
+      "reviewer": "independent S5 review",
+      "commit": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
+      "result": "CROSS_CHECKED",
+      "scope": "Alle acht Berichte unverändert gegenüber geprüftem Commit je Paket, 54 D-OIDs, 5988 Z, 377010 B, 96 Kriterien 32 PASS / 43 FINDING / 19 BLOCKED / 2 N/A. 21 Befunde (10 P2 und 11 P3). Registerkopf korrekt, alte Zeilen unverändert, keine doppelten Schlüssel. S5 neu 32 Pakete, 209 Pfade, 24365 Z, 1125608 B, 56 Befunde, über alle 32 Berichte 191 PASS / 115 FINDING / 68 BLOCKED / 10 N/A.",
+      "limitations": "Nicht wiederholte Prüfungen siehe jeweiliges review.scope. Keine Produktfreigabe."
+    },
+    "predecessors": "Status und Belegzuordnung aller 66 Vorgänger unverändert, 66 Vorgängerberichte und acht eigene Berichte am jeweiligen Commit mit den angegebenen Spitzen blobgleich."
   }
 }
