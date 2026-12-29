@@ -399,59 +399,62 @@
     },
     {
       "id": "A15-P010",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P010.md",
-      "evidence_commit": null,
+      "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K09",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
+        "FINDING",
         "FINDING",
         "PASS",
         "FINDING",
         "PASS",
-        "PASS",
+        "BLOCKED",
         "PASS",
         "FINDING",
-        "PASS"
+        "FINDING"
       ],
-      "blocked": []
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A15-P019",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P019.md",
-      "evidence_commit": null,
+      "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K08, K10",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "FINDING",
-        "PASS",
-        "PASS",
         "PASS",
         "PASS",
         "PASS",
         "BLOCKED",
+        "PASS",
+        "BLOCKED",
         "FINDING",
-        "PASS"
+        "FINDING"
       ],
       "blocked": [
+        "K08",
         "K10"
       ]
     },
     {
       "id": "A15-P020",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P020.md",
-      "evidence_commit": null,
+      "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K09, K10",
       "criteria": [
         "PASS",
         "PASS",
@@ -461,78 +464,81 @@
         "FINDING",
         "FINDING",
         "FINDING",
-        "PASS",
+        "BLOCKED",
         "BLOCKED",
         "PASS",
         "PASS"
       ],
       "blocked": [
+        "K09",
         "K10"
       ]
     },
     {
       "id": "A15-P024",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P024.md",
-      "evidence_commit": null,
+      "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K09",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
+        "FINDING",
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS",
+        "BLOCKED",
         "FINDING",
         "PASS",
         "PASS"
       ],
-      "blocked": []
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A15-P025",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P025.md",
-      "evidence_commit": null,
+      "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "FINDING",
         "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
         "FINDING"
       ],
       "blocked": []
     },
     {
       "id": "A15-P026",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P026.md",
-      "evidence_commit": null,
+      "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "FINDING",
+        "FINDING",
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS",
+        "FINDING",
         "FINDING",
         "FINDING",
         "FINDING"
@@ -1575,9 +1581,9 @@
     "lines": 18594,
     "bytes": 1242693,
     "criteria": {
-      "PASS": 222,
-      "FINDING": 69,
-      "BLOCKED": 15,
+      "PASS": 210,
+      "FINDING": 77,
+      "BLOCKED": 19,
       "N/A": 6
     },
     "findings": 28
@@ -1588,7 +1594,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
       "audit/p2-7c07daa1-s2": "2d14a160922d04e8042367e531e5a6d3a261875c",
-      "audit/p2-7c07daa1-s3": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+      "audit/p2-7c07daa1-s3": "de674790e0633028d6ff40bc02f67e216e8b142e",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
@@ -2863,9 +2869,9 @@
       "lines": 2910,
       "bytes": 194555,
       "criteria": {
-        "PASS": 55,
-        "FINDING": 15,
-        "BLOCKED": 2
+        "PASS": 43,
+        "FINDING": 23,
+        "BLOCKED": 6
       },
       "findings": 7
     },
