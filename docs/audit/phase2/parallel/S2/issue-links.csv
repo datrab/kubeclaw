@@ -8,3 +8,4 @@ PRISM-NOVA-NOTIFICATION-001,open,A15,VERIFY,AC16-F prüft Meldung mit artifact.a
 DELIVERY-ROLES-001,open,A16,VERIFY,"Gemeinsames Gateway und agentId in E:109,207–254 (1.3).","S2 A16-P003 AC5 und Rollenabgleich. Gleiche agentId, unterschiedliche Rollen und teils Gateway. Isolierte positive und verweigerte Operation je Rolle noch offen."
 DOC-AP08-EFFECT-RECONCILIATION-002,open,A07,VERIFY,A07-P002 AC2-D zeigt offene Abbruchgrenze bei state.append.,Receipt-Import und Wiederanlauf je Adapter nach Verlust der Quittung prüfen.
 PCR-OBS-002,partially-implemented,A17,VERIFY,A17-P002 AC1–2 bestätigen blockierten Gesamtplan.,Persistierte Quittung und Archivlesbarkeit je Store belegen.
+IFR-28-001,open,A18,VERIFY,A18-P012 AC2 zeigt unabhängiges Rendering mit Ersatzdigests.,Neubau und Wiederherstellung beider Images ohne laufenden Ops-Pod belegen.
