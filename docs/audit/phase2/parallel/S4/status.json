@@ -11,7 +11,7 @@
     "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
     "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
   },
-  "next_package": "Gegenprüfung",
+  "next_package": "A06-P002",
   "packages": [
     {
       "id": "A03-P020",
@@ -249,8 +249,13 @@
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A06-P002.md",
       "evidence_commit": "58b62f1532f2f184034a80ddd32dc393d9dea484",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "58b62f1532f2f184034a80ddd32dc393d9dea484",
+        "result": "PENDING_REVIEW",
+        "scope": "Fachlich bestätigt. Nur Vorgängerprüfung ausstehend, siehe review_A06."
+      },
+      "remaining": "S2 A05-P001 neuer Bericht benötigt aktualisierte unabhängige Bestätigung. Danach unveränderten S4-Beleg und Übergabe prüfen.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -312,7 +317,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A09"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09"
     },
     {
       "id": "A11-P004",
@@ -408,7 +413,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A09"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09"
     },
     {
       "id": "A14-P006",
@@ -416,7 +421,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A09"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09"
     },
     {
       "id": "A15-P001",
@@ -602,7 +607,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A06"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
     },
     {
       "id": "A17-P001",
@@ -634,7 +639,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A06"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
     },
     {
       "id": "A18-P006",
@@ -642,7 +647,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A06"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
     },
     {
       "id": "A18-P007",
@@ -650,7 +655,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A06"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
     },
     {
       "id": "A18-P013",
@@ -658,7 +663,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A06"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
     },
     {
       "id": "A18-P021",
@@ -666,7 +671,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A04 A06"
+      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
     },
     {
       "id": "A19-P002",
@@ -1625,22 +1630,22 @@
       "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
     }
   ],
-  "state": "IN_PROGRESS",
-  "last_heads_before_status": {
-    "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "audit/p2-7c07daa1-s1": "37c5ae3419580ecf8d7847616411533958918db3",
-    "audit/p2-7c07daa1-s2": "3b8635bf3ee2b431cb8730ea01944c923ad80645",
-    "audit/p2-7c07daa1-s3": "1aa4c13f236ef651b1d6097fa3d88f58d73915a6",
-    "audit/p2-7c07daa1-s4": "1669a77318768f02472744b03d3285e16e51165c",
-    "audit/p2-7c07daa1-s5": "7c07daa1c9af1c3225fdb651c5def62c90726156"
-  },
+  "state": "WARTET",
+  "last_heads_before_status": [
+    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "80b0ea824bd1ba4793614891dccfeffa93bf1183",
+    "267d7c0d34ccae3548c9a051d80765bed584fec6",
+    "3f3338277dfbecd68195ea369a07daa0c151a261",
+    "01db24abc1b077147560a117a1f21579f42c3269",
+    "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
+  ],
   "review_summary": "A03 siehe history_A03. Alle weiteren Urteile je Bereich unter review_Axx.",
   "counts": {
     "assigned": 147,
     "files": 789,
     "cross_checked": 23,
-    "open": 124,
+    "open": 123,
     "checked_files": 132,
     "lines": 29078,
     "bytes": 896112,
@@ -1649,16 +1654,17 @@
       "FINDING": 25,
       "N/A": 25,
       "BLOCKED": 11
-    }
+    },
+    "pending_review": 1
   },
   "gate": {
     "heads": [
       "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "1c6158d93d7ab7320bb9bcf515c19f5761149955",
-      "8945f4f193a1cfc08d470323ca9d0fd63ecb5a72",
-      "b5697ed173407f1698fb3644a021d20f979e54f2",
+      "267d7c0d34ccae3548c9a051d80765bed584fec6",
+      "3f3338277dfbecd68195ea369a07daa0c151a261",
+      "01db24abc1b077147560a117a1f21579f42c3269",
       "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     ],
     "A03": {
@@ -1667,15 +1673,11 @@
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
         ],
-        "A03-P005": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P001": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
         "A03-P006": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P005": [
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
         ],
@@ -1683,9 +1685,33 @@
           1,
           "552e97e827c19ff52a5090ec62e0921506586d69"
         ],
+        "A03-P001": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
         "A03-P003": [
           1,
           "718abf25ab44f26f1d350228e351917662062b14"
+        ],
+        "A03-P008": [
+          2,
+          "121020fe3f082011a459bc2ecc636ac8d3ead035"
+        ],
+        "A03-P007": [
+          2,
+          "121020fe3f082011a459bc2ecc636ac8d3ead035"
+        ],
+        "A03-P010": [
+          2,
+          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
+        ],
+        "A03-P013": [
+          2,
+          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
+        ],
+        "A03-P009": [
+          2,
+          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
         ],
         "A03-P004": [
           2,
@@ -1695,39 +1721,19 @@
           2,
           "de85b65e52852314b144c18a08eb4b5c64a60502"
         ],
-        "A03-P009": [
-          2,
-          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
-        ],
-        "A03-P007": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P008": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
         "A03-P011": [
           2,
           "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
-        ],
-        "A03-P013": [
-          2,
-          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
-        ],
-        "A03-P010": [
-          2,
-          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
         ],
         "A03-P018": [
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
-        "A03-P014": [
+        "A03-P002": [
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
-        "A03-P002": [
+        "A03-P014": [
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
@@ -1739,7 +1745,11 @@
           3,
           "73795c9c0860a48fa1951bd908dfe66efd0b9435"
         ],
-        "A03-P022": [
+        "A03-P021": [
+          4,
+          "7676074e8d28c9ef8eae91433296d678ad7457cf"
+        ],
+        "A03-P020": [
           4,
           "7676074e8d28c9ef8eae91433296d678ad7457cf"
         ],
@@ -1747,11 +1757,7 @@
           4,
           "7676074e8d28c9ef8eae91433296d678ad7457cf"
         ],
-        "A03-P021": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P020": [
+        "A03-P022": [
           4,
           "7676074e8d28c9ef8eae91433296d678ad7457cf"
         ],
@@ -1763,7 +1769,7 @@
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A03-P028": [
+        "A03-P027": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
@@ -1771,36 +1777,29 @@
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A03-P027": [
+        "A03-P028": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ]
       },
       "bad": [],
-      "missing": []
+      "missing": [],
+      "stale": {}
     },
     "central_reviewed": [
       "A01",
       "A02"
     ],
-    "result": "A03 und A04 je 28/28. A05 7/7 und A19 34/34. Übergabe S5 erneut bestätigt. A06-P002 verfügbar.",
+    "result": "A03 28/28, A04 28/28, A05 6/7, A06 0/3, A15 29/30, A19 31/34. Unveränderte unabhängige Belege. Geänderte Berichte ohne neues Urteil siehe stale. Alle offenen Pakete über previous und depends_on geprüft. A20 benötigt zusätzlich A18.",
     "A04": {
       "out": {
-        "A04-P014": [
-          1,
-          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
-        ],
         "A04-P012": [
           1,
           "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
         ],
-        "A04-P011": [
+        "A04-P014": [
           1,
-          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
-        ],
-        "A04-P003": [
-          1,
-          "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
+          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
         ],
         "A04-P020": [
           1,
@@ -1810,31 +1809,39 @@
           1,
           "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
         ],
-        "A04-P010": [
-          2,
-          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
+        "A04-P011": [
+          1,
+          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
         ],
-        "A04-P024": [
-          2,
-          "8000aa54a47e5af2039db6dec90725110e63855a"
-        ],
-        "A04-P019": [
-          2,
-          "fe4311a93240864d368a476303d1c6cb01007ba5"
-        ],
-        "A04-P018": [
-          2,
-          "13addb197880bd271c3fb2b7c852543bd6198794"
+        "A04-P003": [
+          1,
+          "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
         ],
         "A04-P026": [
           2,
           "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
         ],
+        "A04-P010": [
+          2,
+          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
+        ],
+        "A04-P018": [
+          2,
+          "13addb197880bd271c3fb2b7c852543bd6198794"
+        ],
         "A04-P021": [
           2,
           "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
         ],
-        "A04-P027": [
+        "A04-P019": [
+          2,
+          "fe4311a93240864d368a476303d1c6cb01007ba5"
+        ],
+        "A04-P024": [
+          2,
+          "8000aa54a47e5af2039db6dec90725110e63855a"
+        ],
+        "A04-P028": [
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
@@ -1842,7 +1849,11 @@
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
-        "A04-P005": [
+        "A04-P015": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P027": [
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
@@ -1850,21 +1861,21 @@
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
-        "A04-P028": [
+        "A04-P005": [
           3,
           "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
         ],
-        "A04-P015": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P013": [
+        "A04-P008": [
           4,
-          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+          "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
         ],
         "A04-P004": [
           4,
           "6fc465a83bc1e62ba354873c69398b56999c1faa"
+        ],
+        "A04-P013": [
+          4,
+          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
         ],
         "A04-P002": [
           4,
@@ -1874,11 +1885,7 @@
           4,
           "b87b56f60b11e81478116df6d17b8fec55c6551a"
         ],
-        "A04-P008": [
-          4,
-          "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
-        ],
-        "A04-P007": [
+        "A04-P001": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
@@ -1886,7 +1893,7 @@
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A04-P017": [
+        "A04-P007": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
@@ -1894,13 +1901,14 @@
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A04-P001": [
+        "A04-P017": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ]
       },
       "bad": [],
-      "missing": []
+      "missing": [],
+      "stale": {}
     },
     "required_areas": {
       "A03": [
@@ -2002,7 +2010,9 @@
     "missing_by_area": {
       "A03": [],
       "A04": [],
-      "A05": [],
+      "A05": [
+        "A05-P001"
+      ],
       "A06": [
         "A06-P001",
         "A06-P002",
@@ -2116,12 +2126,7 @@
         "A14-P010"
       ],
       "A15": [
-        "A15-P010",
-        "A15-P019",
-        "A15-P020",
-        "A15-P024",
-        "A15-P025",
-        "A15-P026"
+        "A15-P028"
       ],
       "A16": [
         "A16-P001",
@@ -2169,7 +2174,11 @@
         "A18-P020",
         "A18-P021"
       ],
-      "A19": [],
+      "A19": [
+        "A19-P009",
+        "A19-P011",
+        "A19-P017"
+      ],
       "A20": [
         "A20-P001",
         "A20-P002",
@@ -2626,22 +2635,41 @@
         "A23-P131",
         "A23-P132",
         "A23-P133"
+      ],
+      "A24": [
+        "A24-P001",
+        "A24-P002",
+        "A24-P003",
+        "A24-P004",
+        "A24-P005",
+        "A24-P006",
+        "A24-P007",
+        "A24-P008",
+        "A24-P009",
+        "A24-P010",
+        "A24-P011",
+        "A24-P012",
+        "A24-P013",
+        "A24-P014",
+        "A24-P015",
+        "A24-P016",
+        "A24-P017",
+        "A24-P018",
+        "A24-P019",
+        "A24-P020",
+        "A24-P021"
       ]
     },
-    "resume": "Aktuelle Remote-Spitzen, Commitzugehörigkeit, OIDs, K01–12 und unveränderte Berichte auf D kontrollieren. Bei vollständigem A04 A05-P004 sowie A15 und A19 bearbeiten.",
+    "resume": "Spitzen und geänderte Belege neu prüfen. Zuerst A05 bestätigen, danach unabhängiges Urteil A06-P002 am unveränderten Stand übernehmen. Nach vollständigem A06 mit A07-P004, A16, A17 und A18 fortfahren. Anschliessend alle freigegebenen Pakete prüfen.",
     "A05": {
       "out": {
-        "A05-P003": [
-          1,
-          "aa472be94d92ef77a6d14333e7300168527ad789"
-        ],
         "A05-P007": [
           1,
           "735ad1a96556c8244b3193a79d58265029f17f69"
         ],
-        "A05-P001": [
-          2,
-          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+        "A05-P003": [
+          1,
+          "aa472be94d92ef77a6d14333e7300168527ad789"
         ],
         "A05-P002": [
           2,
@@ -2660,42 +2688,62 @@
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ]
       },
-      "bad": [],
-      "missing": []
+      "bad": [
+        [
+          "A05-P001",
+          true,
+          false,
+          true,
+          0
+        ]
+      ],
+      "missing": [
+        "A05-P001"
+      ],
+      "stale": {
+        "A05-P001": [
+          2,
+          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+        ]
+      }
     },
     "A15": {
       "out": {
-        "A15-P009": [
+        "A15-P017": [
           1,
-          "2ec8a71e1fd3a911461fd23b6479ceeb119a9758"
+          "e0860aec4a033e81acda6d720c9a42c1bafc9569"
         ],
         "A15-P018": [
           1,
           "970c9a0a01c62bed51e6383923357a274e178f48"
         ],
-        "A15-P017": [
+        "A15-P009": [
           1,
-          "e0860aec4a033e81acda6d720c9a42c1bafc9569"
-        ],
-        "A15-P030": [
-          1,
-          "3ddc23b00dc9635b548616166f3b8cb3a09ce499"
-        ],
-        "A15-P012": [
-          1,
-          "334fe0012f943441205b0e37e80695a651442c97"
+          "2ec8a71e1fd3a911461fd23b6479ceeb119a9758"
         ],
         "A15-P007": [
           1,
           "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90"
         ],
-        "A15-P002": [
-          2,
-          "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
+        "A15-P012": [
+          1,
+          "334fe0012f943441205b0e37e80695a651442c97"
+        ],
+        "A15-P030": [
+          1,
+          "3ddc23b00dc9635b548616166f3b8cb3a09ce499"
         ],
         "A15-P016": [
           2,
           "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
+        ],
+        "A15-P008": [
+          2,
+          "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
+        ],
+        "A15-P002": [
+          2,
+          "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
         ],
         "A15-P014": [
           2,
@@ -2705,21 +2753,45 @@
           2,
           "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
         ],
-        "A15-P008": [
-          2,
-          "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
+        "A15-P024": [
+          3,
+          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
         ],
-        "A15-P028": [
-          2,
-          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+        "A15-P010": [
+          3,
+          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
         ],
-        "A15-P006": [
+        "A15-P025": [
+          3,
+          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+        ],
+        "A15-P026": [
+          3,
+          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+        ],
+        "A15-P019": [
+          3,
+          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+        ],
+        "A15-P020": [
+          3,
+          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
+        ],
+        "A15-P001": [
           4,
-          "dd6da62a03275355382fec8b3d32b721f9d31e25"
+          "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
         ],
         "A15-P029": [
           4,
           "ff24e568efe5228c529958a16422d9e1b111469e"
+        ],
+        "A15-P004": [
+          4,
+          "bf086aae6ae09b6d88316efa8b392a12b3d08960"
+        ],
+        "A15-P006": [
+          4,
+          "dd6da62a03275355382fec8b3d32b721f9d31e25"
         ],
         "A15-P005": [
           4,
@@ -2729,13 +2801,13 @@
           4,
           "abbc1085094f35caecb4589f57578b11c8072cbc"
         ],
-        "A15-P004": [
-          4,
-          "bf086aae6ae09b6d88316efa8b392a12b3d08960"
+        "A15-P027": [
+          5,
+          "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A15-P001": [
-          4,
-          "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
+        "A15-P021": [
+          5,
+          "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
         "A15-P022": [
           5,
@@ -2745,47 +2817,36 @@
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A15-P015": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P027": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
         "A15-P013": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
-        "A15-P021": [
+        "A15-P015": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ]
       },
-      "bad": [],
+      "bad": [
+        [
+          "A15-P028",
+          true,
+          false,
+          true,
+          0
+        ]
+      ],
       "missing": [
-        "A15-P010",
-        "A15-P019",
-        "A15-P020",
-        "A15-P024",
-        "A15-P025",
-        "A15-P026"
-      ]
+        "A15-P028"
+      ],
+      "stale": {
+        "A15-P028": [
+          2,
+          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+        ]
+      }
     },
     "A19": {
       "out": {
-        "A19-P028": [
-          1,
-          "31b02ac6f432758877a2da6761bcd317f5231088"
-        ],
-        "A19-P008": [
-          1,
-          "2534e7bbd56406d507ffe6d404c587971441f776"
-        ],
-        "A19-P022": [
-          1,
-          "aee7f45a8d39b5afabde4fb6cb14fc6934183304"
-        ],
         "A19-P030": [
           1,
           "75472b1f650ecfb9705389d47aad52fc6839b3e0"
@@ -2793,6 +2854,10 @@
         "A19-P014": [
           1,
           "9c0bb37ba25c817ae039cf544e17029744571970"
+        ],
+        "A19-P008": [
+          1,
+          "2534e7bbd56406d507ffe6d404c587971441f776"
         ],
         "A19-P031": [
           1,
@@ -2802,51 +2867,31 @@
           1,
           "c27b23d83f78ad85e6639e597e5a155132d6e389"
         ],
-        "A19-P009": [
-          2,
-          "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
+        "A19-P022": [
+          1,
+          "aee7f45a8d39b5afabde4fb6cb14fc6934183304"
         ],
-        "A19-P011": [
-          2,
-          "9260d01b853147e43a6c98b0188cd9808439446f"
-        ],
-        "A19-P017": [
-          2,
-          "da577b40282f9c981b12205871c83305880d18be"
-        ],
-        "A19-P005": [
-          2,
-          "709da8653f2e3c75b7f29f15aa72af68487f3684"
-        ],
-        "A19-P015": [
-          2,
-          "f88b7777f015c5f1437a28f7238ef32d43084b6d"
-        ],
-        "A19-P012": [
-          2,
-          "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
+        "A19-P028": [
+          1,
+          "31b02ac6f432758877a2da6761bcd317f5231088"
         ],
         "A19-P027": [
           2,
           "df96cd5799392fe05a2964a00226e5efcf016603"
         ],
-        "A19-P013": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
+        "A19-P005": [
+          2,
+          "709da8653f2e3c75b7f29f15aa72af68487f3684"
         ],
-        "A19-P019": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
+        "A19-P012": [
+          2,
+          "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
         ],
-        "A19-P020": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
+        "A19-P015": [
+          2,
+          "f88b7777f015c5f1437a28f7238ef32d43084b6d"
         ],
-        "A19-P025": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P001": [
+        "A19-P034": [
           3,
           "d5860c3dcfeeae3366680c44925af683bf469046"
         ],
@@ -2854,13 +2899,25 @@
           3,
           "d5860c3dcfeeae3366680c44925af683bf469046"
         ],
-        "A19-P034": [
+        "A19-P025": [
           3,
           "d5860c3dcfeeae3366680c44925af683bf469046"
         ],
-        "A19-P004": [
-          4,
-          "8a76c706cb3410cfc01b22118192afe42868e51c"
+        "A19-P020": [
+          3,
+          "d5860c3dcfeeae3366680c44925af683bf469046"
+        ],
+        "A19-P019": [
+          3,
+          "d5860c3dcfeeae3366680c44925af683bf469046"
+        ],
+        "A19-P001": [
+          3,
+          "d5860c3dcfeeae3366680c44925af683bf469046"
+        ],
+        "A19-P013": [
+          3,
+          "d5860c3dcfeeae3366680c44925af683bf469046"
         ],
         "A19-P016": [
           4,
@@ -2870,21 +2927,37 @@
           4,
           "2aa5358d212fad185e7d8f43616959a2e2c430fc"
         ],
-        "A19-P002": [
-          4,
-          "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
-        ],
         "A19-P010": [
           4,
           "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
+        ],
+        "A19-P023": [
+          4,
+          "5ae69f1523bda367449f428e1f0ee789804f07a9"
         ],
         "A19-P026": [
           4,
           "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
         ],
-        "A19-P023": [
+        "A19-P004": [
           4,
-          "5ae69f1523bda367449f428e1f0ee789804f07a9"
+          "8a76c706cb3410cfc01b22118192afe42868e51c"
+        ],
+        "A19-P002": [
+          4,
+          "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
+        ],
+        "A19-P007": [
+          5,
+          "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        ],
+        "A19-P024": [
+          5,
+          "ccafee1871297312cfa1db06555d3fd3d9ced018"
+        ],
+        "A19-P029": [
+          5,
+          "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ],
         "A19-P032": [
           5,
@@ -2897,22 +2970,60 @@
         "A19-P021": [
           5,
           "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P029": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P007": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P024": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
         ]
       },
+      "bad": [
+        [
+          "A19-P009",
+          true,
+          false,
+          true,
+          0
+        ],
+        [
+          "A19-P017",
+          true,
+          false,
+          true,
+          0
+        ],
+        [
+          "A19-P011",
+          true,
+          false,
+          true,
+          0
+        ]
+      ],
+      "missing": [
+        "A19-P009",
+        "A19-P011",
+        "A19-P017"
+      ],
+      "stale": {
+        "A19-P009": [
+          2,
+          "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
+        ],
+        "A19-P017": [
+          2,
+          "da577b40282f9c981b12205871c83305880d18be"
+        ],
+        "A19-P011": [
+          2,
+          "9260d01b853147e43a6c98b0188cd9808439446f"
+        ]
+      }
+    },
+    "A06": {
+      "out": {},
       "bad": [],
-      "missing": []
+      "missing": [
+        "A06-P001",
+        "A06-P002",
+        "A06-P003"
+      ],
+      "stale": {}
     }
   },
   "history_A03": {
@@ -5392,5 +5503,6 @@
       "bad": [],
       "missing": []
     }
-  }
+  },
+  "review_A06": "Gesamturteil A06-P002 58b62f1532f2f184034a80ddd32dc393d9dea484 fachlich bestätigt, unter Gate-Vorbehalt PENDING_REVIEW. Bericht identisch am 01db24ab, 3/3 vollständige OIDs, 104 Zeilen, 3890 Bytes, 5 PASS, 7 FINDING, 3 Befunde. CSV inklusive issue-links cf06998b korrekt. Plattformtest, alle 17 CLI-Zweige mit Engine-Doppel, Timerüberlauf (2^31 → 1 ms, gemessen 0,43 ms) und echte Audit-Pipe (401984/524797 Byte bei Exit 0) wiederholt. Verlangsamte Pipe, echte Pipeline und vollständige Workspace-Installation nicht wiederholt. Am S2-Einstieg 1c6158d9 A05-P001 gleich Beleg 7a80bb5d, an 267d7c0d34ccae3548c9a051d80765bed584fec6 weiter geändert und ungeprüft. Vor CROSS_CHECKED neues S2-Urteil samt unverändertem Bericht abgleichen."
 }
