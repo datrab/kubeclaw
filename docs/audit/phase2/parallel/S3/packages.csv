@@ -1,3 +1,4 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
 A03-P002,A03,Artefakte · contracts/prism/v1/src,2,25,273896,ARTIFACT,1,REVIEWED,A01,K01-K12,phase2/parallel/S3/A03-P002.md,Gegenprüfung siehe status.json
 A03-P018,A03,contracts/telemetry/v1,5,2697,65780,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S3/A03-P018.md,Gegenprüfung siehe status.json
+A03-P019,A03,contracts/telemetry/v1,11,3840,76053,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S3/A03-P019.md,Gegenprüfung siehe status.json
