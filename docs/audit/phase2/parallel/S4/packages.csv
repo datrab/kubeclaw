@@ -39,3 +39,4 @@ A08-P001,A08,skills/nova/core/execution,12,1042,69596,STANDARD,1,REVIEWED,A05 A0
 A20-P010,A20,charts/ops-pod/templates,9,905,34780,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S4/A20-P010.md,Gegenprüfung gemäss status.json
 A20-P006,A20,charts/kubeclaw/templates,12,1559,70207,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S4/A20-P006.md,Gegenprüfung gemäss status.json
 A20-P024,A20,gitops/platform/familyclaw-repository,3,197,6926,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S4/A20-P024.md,Gegenprüfung gemäss status.json
+A20-P031,A20,gitops/production/nova-gateway-access,2,73,2524,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S4/A20-P031.md,Gegenprüfung gemäss status.json
