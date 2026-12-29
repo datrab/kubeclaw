@@ -392,11 +392,26 @@
     },
     {
       "id": "A07-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A07-P001.md",
+      "evidence_commit": "0acc17d8a46c2c702bc20afe36c537ec0c09732a",
       "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A08-P003",
@@ -3239,7 +3254,7 @@
         }
       }
     },
-    "current": "S3 Folgelos auf D. A01/A02 zentral REVIEWED. A03 28/28, A04 28/28, A05 7/7 und A06 3/3 ohne Doppelung. Alle Berichte am bestätigten Commit gelesen und per Compare bis zur Strangspitze unverändert. A01-P001/K08 bei S1. E ändert Buster, Releasepfade und benachbarte Ops-Tests, keine der 58 zugewiesenen Dateien."
+    "current": "S3 Folgelos auf D. A01/A02 zentral REVIEWED. A03 28/28, A04 28/28, A05 7/7 und A06 3/3 ohne Doppelung. Alle Berichte am bestätigten Commit gelesen und per Compare bis zur Strangspitze unverändert. A01-P001/K08 bei S1. E ändert Buster, Releasepfade und benachbarte Ops-Tests, keine der 59 zugewiesenen Dateien. Korrektur der ersten issue-links-Teilmenge. Falsch übernommene A12-Zeile durch DOC-AP08-EFFECT-RECONCILIATION-002 ersetzt."
   },
   "reassessment": {
     "baseline": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
