@@ -11,7 +11,7 @@
     "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
     "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
   },
-  "next_package": "A05-P004",
+  "next_package": "A15-P029",
   "packages": [
     {
       "id": "A03-P020",
@@ -215,11 +215,25 @@
     },
     {
       "id": "A05-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
+      "evidence_commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A06-P002",
@@ -427,11 +441,25 @@
     },
     {
       "id": "A15-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A15-P004.md",
+      "evidence_commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A15-P005",
@@ -457,11 +485,25 @@
     },
     {
       "id": "A15-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A15-P006.md",
+      "evidence_commit": "dd6da62a03275355382fec8b3d32b721f9d31e25",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A15-P029",
@@ -567,11 +609,25 @@
     },
     {
       "id": "A19-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P003.md",
+      "evidence_commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P004",
@@ -613,11 +669,25 @@
     },
     {
       "id": "A19-P023",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P023.md",
+      "evidence_commit": "5ae69f1523bda367449f428e1f0ee789804f07a9",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A19-P026",
