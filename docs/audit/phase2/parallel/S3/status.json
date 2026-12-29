@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A15-P024",
+  "next": "A06-P003",
   "packages": [
     {
       "id": "A03-P002",
@@ -202,11 +202,11 @@
     },
     {
       "id": "A06-P003",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Prüfung Nova-Einstieg und Gegenprüfung"
     },
     {
       "id": "A07-P001",
@@ -438,11 +438,27 @@
     },
     {
       "id": "A15-P024",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A15-P024.md",
+      "evidence_commit": "d0c9dacaf60f9f00a04fcb420a53cdcfe20db398",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Reale Control-Sitzung, Ingress und physische Geräte nicht geprüft.",
+      "original_commit": "d0c9dacaf60f9f00a04fcb420a53cdcfe20db398",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A15-P025",
@@ -1573,17 +1589,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 24,
-    "files": 119,
-    "lines": 18295,
-    "bytes": 1224675,
+    "packages": 25,
+    "files": 122,
+    "lines": 18469,
+    "bytes": 1236476,
     "criteria": {
-      "PASS": 217,
-      "FINDING": 52,
+      "PASS": 228,
+      "FINDING": 53,
       "BLOCKED": 16,
       "N/A": 3
     },
-    "findings": 25
+    "findings": 26
   },
   "review_summary": "CROSS_CHECKED für A03-P002, P014, P015, P018 und P019 am Belegcommit 73795c9c0860a48fa1951bd908dfe66efd0b9435. Statuscommit adb417fc82e930c5d080fd38b1973b9b0baadb01 ändert ausschliesslich status.json. Keine Beanstandungen an der Lieferung.\n\nAlle 35 D-Blobs gegen GitHub und Inventar geprüft, 8’922 Zeilen, 498’716 Bytes. Alle 60 Kriterien geprüft, 44 PASS, 15 FINDING, 1 N/A. Sieben Befunde, davon sechs reproduziert und einer statisch bestätigt. Register, Verweise, Zähler und Zuweisung von 152 Paketen mit 768 Dateien stimmen.\n\nWiederholt wurden Prism-Generierung einschliesslich Ajv 8.20.0, Deklarations- und Fehlerfall, 19 Validatoren, Vertrags- und Renderer-Tests, Pakettypprüfung, Digest, Archivgrenzen, alle drei Prism-Vertragsabweichungen, Telemetrie mit und ohne Alias, 122 Schemas, 145 Pflichtfeldentfernungen, 132 Manifestprüfungen, 4’848 Vektoren, 4’793 TypeScript-Einträge, Snapshot, Logger, Drift und Kollision.\n\nArchivsuite nativ 1/5 wegen fsync EPERM, mit Speicher- und Locale-Doppel 4/5 wegen da statt da-DK. Nicht separat wiederholt wurden die vollständige Locale-Matrix über direkte Fixture-Aufrufe, die isolierte Link-Probe, die Integrationstypprüfung, der isolierte fast-uri-Test und der frühere gofmt-Vollnachweis. Go-Rundlauf, vollständige npm-Installation, Browser und Livebetrieb bleiben unbelegt. Keine technische Gesamtfreigabe.",
   "gate": {
@@ -1591,8 +1607,8 @@
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "audit/p2-7c07daa1-s2": "aa4dc88ed0beb3dabdc8753fe703effee18b1d6c",
-      "audit/p2-7c07daa1-s3": "8938d5bb1bca895fad5852818b0188378b134de8",
+      "audit/p2-7c07daa1-s2": "1c6158d93d7ab7320bb9bcf515c19f5761149955",
+      "audit/p2-7c07daa1-s3": "d0c9dacaf60f9f00a04fcb420a53cdcfe20db398",
       "audit/p2-7c07daa1-s4": "b5697ed173407f1698fb3644a021d20f979e54f2",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
@@ -1863,10 +1879,6 @@
         "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
       },
       {
-        "id": "A05-P002",
-        "commit": "58215c81d8298b22806674ca22859994131f8074"
-      },
-      {
         "id": "A15-P014",
         "commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
       },
@@ -1999,6 +2011,18 @@
         "commit": "ccafee1871297312cfa1db06555d3fd3d9ced018"
       },
       {
+        "id": "A05-P001",
+        "commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+      },
+      {
+        "id": "A05-P002",
+        "commit": "58215c81d8298b22806674ca22859994131f8074"
+      },
+      {
+        "id": "A15-P028",
+        "commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+      },
+      {
         "id": "A03-P002",
         "commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435"
       },
@@ -2043,6 +2067,10 @@
         "commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
       },
       {
+        "id": "A05-P006",
+        "commit": "7b6cdae89693058af192c2cb75047c01649e715e"
+      },
+      {
         "id": "A19-P001",
         "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
       },
@@ -2069,18 +2097,12 @@
       {
         "id": "A19-P034",
         "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
-      },
-      {
-        "id": "A05-P006",
-        "commit": "7b6cdae89693058af192c2cb75047c01649e715e"
       }
     ],
     "missing_by_area": {
       "A03": [],
       "A04": [],
-      "A05": [
-        "A05-P001"
-      ],
+      "A05": [],
       "A06": [
         "A06-P001",
         "A06-P002",
@@ -2199,8 +2221,7 @@
         "A15-P020",
         "A15-P024",
         "A15-P025",
-        "A15-P026",
-        "A15-P028"
+        "A15-P026"
       ],
       "A16": [
         "A16-P001",
@@ -2803,7 +2824,9 @@
     },
     "next": "A06-P003",
     "resume": "Alle previous und depends_on gegen vollständige Sollmenge auf D und aktuelle Belegcommits prüfen. Unabhängige Gebiete berücksichtigen.",
-    "available": []
+    "available": [
+      "A06-P003"
+    ]
   },
   "state": "IN_PROGRESS",
   "by_area": {
@@ -2835,16 +2858,16 @@
       "packages": 6
     },
     "A15": {
-      "packages": 5,
-      "files": 40,
-      "lines": 2736,
-      "bytes": 182754,
+      "packages": 6,
+      "files": 43,
+      "lines": 2910,
+      "bytes": 194555,
       "criteria": {
-        "PASS": 40,
-        "FINDING": 12,
+        "PASS": 51,
+        "FINDING": 13,
         "BLOCKED": 8
       },
-      "findings": 5
+      "findings": 6
     },
     "A19": {
       "packages": 7,
