@@ -362,12 +362,12 @@
       "report": "docs/audit/phase2/parallel/S2/A04-P026.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+        "commit": "414db61509a66d429e8574af53c3899646d3f7ad",
         "result": "CROSS_CHECKED",
-        "scope": "11/376 K 7 PASS 5 FINDING. AC26-R1 Redis 8.0.2 native 3/3 ohne geänderte Assertions mit Auswahlimport und AC26-R2 verspätete Resolverrückgabe trotz Abort/Shutdown selbst reproduziert, ADAPTER_CANCELLED erst nach Freigabe. Kein Redis-Neustart, Failover, TLS oder produktiver Resolver."
+        "scope": "D-Blobs und Kriterien erneut geprüft. K08 F02 synthetischer Marker, Zieltrennung getrennt bewertet."
       },
       "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
-      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "evidence_commit": "414db61509a66d429e8574af53c3899646d3f7ad",
       "criteria": [
         "PASS",
         "FINDING",
@@ -376,7 +376,7 @@
         "FINDING",
         "PASS",
         "FINDING",
-        "PASS",
+        "FINDING",
         "FINDING",
         "PASS",
         "PASS",
@@ -385,10 +385,15 @@
     },
     {
       "id": "A05-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A05-P001.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "4 D-Blobs, isoliertes Go -race selbst wiederholt, 29 Exporte und tiefer Import bestätigt. tsc im Reviewer-R2-Lauf 137, früherer Prüflauf und Autorenlauf für 33 Pfade nachvollzogen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -407,10 +412,15 @@
     },
     {
       "id": "A05-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A05-P002.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "4 D-Blobs, isoliertes Go -race selbst wiederholt, 29 Exporte und tiefer Import bestätigt. tsc im Reviewer-R2-Lauf 137, früherer Prüflauf und Autorenlauf für 33 Pfade nachvollzogen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -573,10 +583,15 @@
     },
     {
       "id": "A15-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P002.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+        "result": "CROSS_CHECKED",
+        "scope": "44 D-Blobs, Kriterien und Gegenproben. HTTP, Claims, Tooldaten, Puck und Store selbst geprüft. PGlite dump/load im Review 137, Autorenlauf, 35/35 und 83/83 sowie Browserprotokolle nachvollzogen. K08 P016 Marker, P023 Isolation offen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
       "criteria": [
         "PASS",
@@ -595,10 +610,15 @@
     },
     {
       "id": "A15-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P008.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+        "result": "CROSS_CHECKED",
+        "scope": "44 D-Blobs, Kriterien und Gegenproben. HTTP, Claims, Tooldaten, Puck und Store selbst geprüft. PGlite dump/load im Review 137, Autorenlauf, 35/35 und 83/83 sowie Browserprotokolle nachvollzogen. K08 P016 Marker, P023 Isolation offen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
       "criteria": [
         "PASS",
@@ -617,10 +637,15 @@
     },
     {
       "id": "A15-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P014.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+        "result": "CROSS_CHECKED",
+        "scope": "44 D-Blobs, Kriterien und Gegenproben. HTTP, Claims, Tooldaten, Puck und Store selbst geprüft. PGlite dump/load im Review 137, Autorenlauf, 35/35 und 83/83 sowie Browserprotokolle nachvollzogen. K08 P016 Marker, P023 Isolation offen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
       "criteria": [
         "PASS",
@@ -639,11 +664,16 @@
     },
     {
       "id": "A15-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P016.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
-      "evidence_commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "414db61509a66d429e8574af53c3899646d3f7ad",
+        "result": "CROSS_CHECKED",
+        "scope": "44 D-Blobs, Kriterien und Gegenproben. HTTP, Claims, Tooldaten, Puck und Store selbst geprüft. PGlite dump/load im Review 137, Autorenlauf, 35/35 und 83/83 sowie Browserprotokolle nachvollzogen. K08 P016 Marker, P023 Isolation offen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
+      "evidence_commit": "414db61509a66d429e8574af53c3899646d3f7ad",
       "criteria": [
         "PASS",
         "PASS",
@@ -652,7 +682,7 @@
         "PASS",
         "FINDING",
         "FINDING",
-        "PASS",
+        "FINDING",
         "FINDING",
         "PASS",
         "FINDING",
@@ -661,11 +691,16 @@
     },
     {
       "id": "A15-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P023.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
-      "evidence_commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "414db61509a66d429e8574af53c3899646d3f7ad",
+        "result": "CROSS_CHECKED",
+        "scope": "44 D-Blobs, Kriterien und Gegenproben. HTTP, Claims, Tooldaten, Puck und Store selbst geprüft. PGlite dump/load im Review 137, Autorenlauf, 35/35 und 83/83 sowie Browserprotokolle nachvollzogen. K08 P016 Marker, P023 Isolation offen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
+      "evidence_commit": "414db61509a66d429e8574af53c3899646d3f7ad",
       "criteria": [
         "PASS",
         "PASS",
@@ -674,7 +709,7 @@
         "FINDING",
         "PASS",
         "FINDING",
-        "PASS",
+        "BLOCKED",
         "BLOCKED",
         "BLOCKED",
         "FINDING",
@@ -683,10 +718,15 @@
     },
     {
       "id": "A15-P028",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P028.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+        "result": "CROSS_CHECKED",
+        "scope": "44 D-Blobs, Kriterien und Gegenproben. HTTP, Claims, Tooldaten, Puck und Store selbst geprüft. PGlite dump/load im Review 137, Autorenlauf, 35/35 und 83/83 sowie Browserprotokolle nachvollzogen. K08 P016 Marker, P023 Isolation offen."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "c0b7ea1c2ac052d51bea76710894a563b5881aff",
       "criteria": [
         "PASS",
@@ -769,42 +809,103 @@
     },
     {
       "id": "A19-P005",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P005.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P009",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P009.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P011",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P011.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P012",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P012.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P015.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "7256a51f557fcc7223d85463951cc26563cfc727",
+        "result": "CROSS_CHECKED",
+        "scope": "Zwölf einzelne Mutationen, Originaltest und Fake-APT wiederholt. CLI separat geprüft. Keine echte Installation."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "7256a51f557fcc7223d85463951cc26563cfc727",
       "criteria": [
         "PASS",
@@ -823,10 +924,15 @@
     },
     {
       "id": "A19-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P017.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "7256a51f557fcc7223d85463951cc26563cfc727",
+        "result": "CROSS_CHECKED",
+        "scope": "Zwölf einzelne Mutationen, Originaltest und Fake-APT wiederholt. CLI separat geprüft. Keine echte Installation."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "7256a51f557fcc7223d85463951cc26563cfc727",
       "criteria": [
         "PASS",
@@ -845,11 +951,25 @@
     },
     {
       "id": "A19-P027",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P027.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A20-P001",
@@ -1639,22 +1759,22 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 14,
-    "files": 104,
-    "lines": 9563,
-    "bytes": 360576,
-    "blocks": 14,
-    "new_findings": 21,
+    "reviewed": 24,
+    "files": 155,
+    "lines": 12558,
+    "bytes": 542640,
+    "blocks": 24,
+    "new_findings": 30,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 14,
+    "cross_checked": 24,
     "criteria": {
-      "PASS": 101,
-      "FINDING": 54,
-      "BLOCKED": 7,
-      "N/A": 6
+      "PASS": 187,
+      "FINDING": 76,
+      "BLOCKED": 18,
+      "N/A": 7
     }
   },
   "review_summary": {},
