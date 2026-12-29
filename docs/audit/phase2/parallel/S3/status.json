@@ -405,19 +405,59 @@
     },
     {
       "id": "A15-P025",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A15-P025.md",
+      "evidence_commit": "57094333fa19bcb6cf2a5a313830c82ddc9d6c9e",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "AC25-T mit stabiler PGlite- und Prozesslaufzeit wiederholen. Nachfolger nach Abschluss des Vorgängers, tatsächliche Gateway-Zulassung, Image und Live-Verkabelung bleiben getrennte Abnahmen.",
+      "original_commit": "57094333fa19bcb6cf2a5a313830c82ddc9d6c9e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K07",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A15-P026",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A15-P026.md",
+      "evidence_commit": "6323a529ef77b4c6aa8a85b9532334fe6c643b6f",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "AC26-T mit vollständigem Datenbanklauf wiederholen. Kein Live-E2E und kein Controller-Erfolg. Die lokalen Tests prüfen Teilverträge. Reale Nova-Benachrichtigung samt Wait-ID bleibt Gegenstand von PRISM-NOVA-NOTIFICATION-001.",
+      "original_commit": "6323a529ef77b4c6aa8a85b9532334fe6c643b6f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ]
     },
     {
       "id": "A16-P002",
@@ -1492,28 +1532,28 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 20,
-    "files": 74,
-    "lines": 15090,
-    "bytes": 1011691,
+    "packages": 22,
+    "files": 98,
+    "lines": 16755,
+    "bytes": 1144640,
     "criteria": {
-      "PASS": 186,
-      "FINDING": 43,
-      "BLOCKED": 8,
+      "PASS": 200,
+      "FINDING": 47,
+      "BLOCKED": 14,
       "N/A": 3
     },
-    "findings": 21
+    "findings": 23
   },
   "review_summary": "CROSS_CHECKED für A03-P002, P014, P015, P018 und P019 am Belegcommit 73795c9c0860a48fa1951bd908dfe66efd0b9435. Statuscommit adb417fc82e930c5d080fd38b1973b9b0baadb01 ändert ausschliesslich status.json. Keine Beanstandungen an der Lieferung.\n\nAlle 35 D-Blobs gegen GitHub und Inventar geprüft, 8’922 Zeilen, 498’716 Bytes. Alle 60 Kriterien geprüft, 44 PASS, 15 FINDING, 1 N/A. Sieben Befunde, davon sechs reproduziert und einer statisch bestätigt. Register, Verweise, Zähler und Zuweisung von 152 Paketen mit 768 Dateien stimmen.\n\nWiederholt wurden Prism-Generierung einschliesslich Ajv 8.20.0, Deklarations- und Fehlerfall, 19 Validatoren, Vertrags- und Renderer-Tests, Pakettypprüfung, Digest, Archivgrenzen, alle drei Prism-Vertragsabweichungen, Telemetrie mit und ohne Alias, 122 Schemas, 145 Pflichtfeldentfernungen, 132 Manifestprüfungen, 4’848 Vektoren, 4’793 TypeScript-Einträge, Snapshot, Logger, Drift und Kollision.\n\nArchivsuite nativ 1/5 wegen fsync EPERM, mit Speicher- und Locale-Doppel 4/5 wegen da statt da-DK. Nicht separat wiederholt wurden die vollständige Locale-Matrix über direkte Fixture-Aufrufe, die isolierte Link-Probe, die Integrationstypprüfung, der isolierte fast-uri-Test und der frühere gofmt-Vollnachweis. Go-Rundlauf, vollständige npm-Installation, Browser und Livebetrieb bleiben unbelegt. Keine technische Gesamtfreigabe.",
   "gate": {
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "e0860aec4a033e81acda6d720c9a42c1bafc9569",
-      "audit/p2-7c07daa1-s2": "ce4885e752316205990aa1a5730a9ceec029825c",
-      "audit/p2-7c07daa1-s3": "61d54d61f6bc9e230801fb839d01bc729d00bbea",
-      "audit/p2-7c07daa1-s4": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
-      "audit/p2-7c07daa1-s5": "70a243dbd0d5d33c4e4e056de2e0b429192f2daa"
+      "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
+      "audit/p2-7c07daa1-s2": "59ca6b4d21f1fec9d2d5cf44cbfd933ab93c698c",
+      "audit/p2-7c07daa1-s3": "cdfcf45f295fd7e353fb67794fee65eec1c2245f",
+      "audit/p2-7c07daa1-s4": "5af2b502c13bf249941d2cd260c785b458bdbc36",
+      "audit/p2-7c07daa1-s5": "b10266f1285d0a3bd66b08b67c79ef154d481e6e"
     },
     "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
     "checked": [
@@ -1658,104 +1698,132 @@
         "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a"
       },
       {
-        "id": "A03-P024",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P025",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P026",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P027",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A03-P028",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-      },
-      {
-        "id": "A04-P001",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
-      },
-      {
-        "id": "A04-P007",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
-      },
-      {
-        "id": "A04-P016",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
-      },
-      {
-        "id": "A04-P017",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
-      },
-      {
-        "id": "A04-P025",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
-      },
-      {
-        "id": "A05-P005",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A15-P011",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A15-P013",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A15-P015",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A15-P021",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A15-P022",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A15-P027",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
-      },
-      {
-        "id": "A19-P006",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-      },
-      {
-        "id": "A19-P007",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-      },
-      {
-        "id": "A19-P021",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-      },
-      {
-        "id": "A19-P024",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-      },
-      {
-        "id": "A19-P029",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-      },
-      {
-        "id": "A19-P032",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-      },
-      {
         "id": "A19-P015",
         "commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d"
       },
       {
         "id": "A05-P004",
         "commit": "64a8109d43e55f7d27ba1d6b13501286a255c517"
+      },
+      {
+        "id": "A05-P003",
+        "commit": "aa472be94d92ef77a6d14333e7300168527ad789"
+      },
+      {
+        "id": "A05-P007",
+        "commit": "735ad1a96556c8244b3193a79d58265029f17f69"
+      },
+      {
+        "id": "A15-P007",
+        "commit": "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90"
+      },
+      {
+        "id": "A15-P009",
+        "commit": "2ec8a71e1fd3a911461fd23b6479ceeb119a9758"
+      },
+      {
+        "id": "A15-P012",
+        "commit": "334fe0012f943441205b0e37e80695a651442c97"
+      },
+      {
+        "id": "A15-P017",
+        "commit": "e0860aec4a033e81acda6d720c9a42c1bafc9569"
+      },
+      {
+        "id": "A15-P018",
+        "commit": "970c9a0a01c62bed51e6383923357a274e178f48"
+      },
+      {
+        "id": "A15-P030",
+        "commit": "3ddc23b00dc9635b548616166f3b8cb3a09ce499"
+      },
+      {
+        "id": "A19-P008",
+        "commit": "2534e7bbd56406d507ffe6d404c587971441f776"
+      },
+      {
+        "id": "A19-P014",
+        "commit": "9c0bb37ba25c817ae039cf544e17029744571970"
+      },
+      {
+        "id": "A19-P022",
+        "commit": "aee7f45a8d39b5afabde4fb6cb14fc6934183304"
+      },
+      {
+        "id": "A19-P028",
+        "commit": "31b02ac6f432758877a2da6761bcd317f5231088"
+      },
+      {
+        "id": "A19-P030",
+        "commit": "75472b1f650ecfb9705389d47aad52fc6839b3e0"
+      },
+      {
+        "id": "A19-P031",
+        "commit": "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b"
+      },
+      {
+        "id": "A19-P033",
+        "commit": "c27b23d83f78ad85e6639e597e5a155132d6e389"
+      },
+      {
+        "id": "A15-P002",
+        "commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
+      },
+      {
+        "id": "A15-P008",
+        "commit": "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
+      },
+      {
+        "id": "A15-P001",
+        "commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
+      },
+      {
+        "id": "A15-P003",
+        "commit": "abbc1085094f35caecb4589f57578b11c8072cbc"
+      },
+      {
+        "id": "A15-P004",
+        "commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960"
+      },
+      {
+        "id": "A15-P005",
+        "commit": "15435773580413d75fb4754d7cfab7238b1910e1"
+      },
+      {
+        "id": "A15-P006",
+        "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25"
+      },
+      {
+        "id": "A15-P029",
+        "commit": "ff24e568efe5228c529958a16422d9e1b111469e"
+      },
+      {
+        "id": "A19-P002",
+        "commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
+      },
+      {
+        "id": "A19-P003",
+        "commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc"
+      },
+      {
+        "id": "A19-P004",
+        "commit": "8a76c706cb3410cfc01b22118192afe42868e51c"
+      },
+      {
+        "id": "A19-P010",
+        "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
+      },
+      {
+        "id": "A19-P016",
+        "commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8"
+      },
+      {
+        "id": "A19-P023",
+        "commit": "5ae69f1523bda367449f428e1f0ee789804f07a9"
+      },
+      {
+        "id": "A19-P026",
+        "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
       },
       {
         "id": "A03-P002",
@@ -1831,14 +1899,25 @@
       }
     ],
     "missing_by_area": {
-      "A03": [],
-      "A04": [],
+      "A03": [
+        "A03-P024",
+        "A03-P025",
+        "A03-P026",
+        "A03-P027",
+        "A03-P028"
+      ],
+      "A04": [
+        "A04-P001",
+        "A04-P007",
+        "A04-P016",
+        "A04-P017",
+        "A04-P025"
+      ],
       "A05": [
         "A05-P001",
         "A05-P002",
-        "A05-P003",
-        "A05-P006",
-        "A05-P007"
+        "A05-P005",
+        "A05-P006"
       ],
       "A06": [
         "A06-P001",
@@ -1953,30 +2032,22 @@
         "A14-P010"
       ],
       "A15": [
-        "A15-P001",
-        "A15-P002",
-        "A15-P003",
-        "A15-P004",
-        "A15-P005",
-        "A15-P006",
-        "A15-P007",
-        "A15-P008",
-        "A15-P009",
         "A15-P010",
-        "A15-P012",
+        "A15-P011",
+        "A15-P013",
         "A15-P014",
+        "A15-P015",
         "A15-P016",
-        "A15-P017",
-        "A15-P018",
         "A15-P019",
         "A15-P020",
+        "A15-P021",
+        "A15-P022",
         "A15-P023",
         "A15-P024",
         "A15-P025",
         "A15-P026",
-        "A15-P028",
-        "A15-P029",
-        "A15-P030"
+        "A15-P027",
+        "A15-P028"
       ],
       "A16": [
         "A16-P001",
@@ -2025,26 +2096,18 @@
         "A18-P021"
       ],
       "A19": [
-        "A19-P002",
-        "A19-P003",
-        "A19-P004",
         "A19-P005",
-        "A19-P008",
+        "A19-P006",
+        "A19-P007",
         "A19-P009",
-        "A19-P010",
         "A19-P011",
         "A19-P012",
-        "A19-P014",
-        "A19-P016",
         "A19-P017",
-        "A19-P022",
-        "A19-P023",
-        "A19-P026",
+        "A19-P021",
+        "A19-P024",
         "A19-P027",
-        "A19-P028",
-        "A19-P030",
-        "A19-P031",
-        "A19-P033"
+        "A19-P029",
+        "A19-P032"
       ],
       "A20": [
         "A20-P001",
@@ -2632,16 +2695,16 @@
       "packages": 6
     },
     "A15": {
-      "packages": 2,
-      "files": 4,
-      "lines": 510,
-      "bytes": 19970,
+      "packages": 4,
+      "files": 28,
+      "lines": 2175,
+      "bytes": 152919,
       "criteria": {
-        "PASS": 18,
-        "FINDING": 5,
-        "BLOCKED": 1
+        "PASS": 32,
+        "FINDING": 9,
+        "BLOCKED": 7
       },
-      "findings": 2
+      "findings": 4
     },
     "A19": {
       "packages": 7,
@@ -2657,5 +2720,16 @@
     }
   },
   "review_summary_A04": "Gesamturteil CROSS_CHECKED ohne Beanstandung für unveränderten Belegcommit c1eac0effbee9df29d5ec4b1e30fe24b58e5a438, Zuordnung in 8feba6a75254d86b14348e6858c19bd469d5d11e. A04-P005/006/009/015/027/028, Soll gegen Originale D, alle Pfade und 21 OIDs, 2246 Zeilen, 218273 Bytes, Register und Querverweise, 72 Kriterien (48 PASS, 20 FINDING, 2 BLOCKED P005/P015 K10, 2 begründete N/A P028), zehn Befunde (2 P1, 8 P2). A03 28 eindeutige Status-/Prüfcommitpaare konsistent. Eigene Kopien 1035 lokale Kern-Hashes, 48/53 Original- und 36/37 portable Tests, Collector-Teil, 68/23 ohne Diagnose, CLI/AP08-Fehler, cc fehlt + Doppel 0/7, Wrapper api-flow-Abbruch und isoliert TS5011/rootDir, Inventar stale→49/68/1011→Markdown-Drift und Reparatur, Export-/Import-/Cacheproben, 33 Selbstimporte + fehlendes Schema (5 ENOENT), Typprüfungen, Command-Runner-Grenztest, procfs-Doppel inkl. 251 ms, Resolver-Tests inkl. Doppelpfad, Schema/Coordinator, Nova-Rollen 48/49, fehlend/doppelt, Ops-Layouteinzeltest wiederholt. Nicht wiederholt AC15-L echte Kind-/Pipeversuche und Einzelprobe runProcessInput, Vorzustand ohne Observer-Sync sowie Build mit Test-Platzhaltern, Lastmessung nicht exakt repliziert. Kein npm ci, Renderer-Gesamttest, Linux/procfs/cc, Live- oder Deploymentnachweis. Keine Produktfreigabe.",
-  "review_summary_A19": "A19 CROSS_CHECKED ohne Beanstandung für d5860c3dcfeeae3366680c44925af683bf469046, Zuordnung 61d54d61f6bc9e230801fb839d01bc729d00bbea. P001/013/018/019/020/025/034 gegen D, alle 14 Original-OIDs, 3’412 Zeilen, 274’732 Bytes, Register und Verweise, 84 Kriterien (76 PASS, 3 FINDING, 5 BLOCKED jeweils K10 P001/013/018/019/025), zwei neue P2 und bestehender S3-A04-P028-F01. Wiederholt: Locktest inkl. acht Driftfälle, 36/2408/590 Go-Summenzeilen und 10/395/113 Anforderungen samt Duplikat/Kürzung/Entfernung, Terraform-Archivhash und Patch vorwärts/rückwärts samt Ablehnung bei Wiederholung, npm-Versionen und alle sieben installierten Verbraucher mit zwölf Transformationen und Abbruch am letzten Pfad, ioredis Offline-Installation mit identischem Inventarhash, NODE_PATH positiv/negativ. Alle 48 Pluginmanifeste, drei Rollen, drei fehlerhafte Auswahlen, 17/11/9 Bedarfsmengen, Originalchecker, Duplikat und nicht exportiertes execute-Ziel (trotzdem ok=true) bestätigt. Nicht wiederholt: Go-Neugenerierung, externe Downloads und Kompilate, npm-Gesamtlauf inkl. Pack/Diff/Node 26 und Abbruchzeiten, ioredis-Onlinebezug, vollständige Bundle-, Image-, SBOM- und Deploymentproben. IFR-21-001 bleibt offen. Keine Produktfreigabe."
+  "review_summary_A19": "A19 CROSS_CHECKED ohne Beanstandung für d5860c3dcfeeae3366680c44925af683bf469046, Zuordnung 61d54d61f6bc9e230801fb839d01bc729d00bbea. P001/013/018/019/020/025/034 gegen D, alle 14 Original-OIDs, 3’412 Zeilen, 274’732 Bytes, Register und Verweise, 84 Kriterien (76 PASS, 3 FINDING, 5 BLOCKED jeweils K10 P001/013/018/019/025), zwei neue P2 und bestehender S3-A04-P028-F01. Wiederholt: Locktest inkl. acht Driftfälle, 36/2408/590 Go-Summenzeilen und 10/395/113 Anforderungen samt Duplikat/Kürzung/Entfernung, Terraform-Archivhash und Patch vorwärts/rückwärts samt Ablehnung bei Wiederholung, npm-Versionen und alle sieben installierten Verbraucher mit zwölf Transformationen und Abbruch am letzten Pfad, ioredis Offline-Installation mit identischem Inventarhash, NODE_PATH positiv/negativ. Alle 48 Pluginmanifeste, drei Rollen, drei fehlerhafte Auswahlen, 17/11/9 Bedarfsmengen, Originalchecker, Duplikat und nicht exportiertes execute-Ziel (trotzdem ok=true) bestätigt. Nicht wiederholt: Go-Neugenerierung, externe Downloads und Kompilate, npm-Gesamtlauf inkl. Pack/Diff/Node 26 und Abbruchzeiten, ioredis-Onlinebezug, vollständige Bundle-, Image-, SBOM- und Deploymentproben. IFR-21-001 bleibt offen. Keine Produktfreigabe.",
+  "gate_notice": {
+    "initial_heads": {
+      "S1": "11848624bd4dab2b6903a260135ec206788a4315",
+      "S2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+      "S3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+      "S4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+      "S5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
+    },
+    "start": "A03 28/28 und A04 28/28 vor Aufnahme in 13e7a8d4837c00f09ed26ea40489cc83f2a08b44. Kontrolliert wurden 731 eindeutige Zuweisungen, Commit-Abstammung, unveränderte Bericht-Blobs, OID-Verweise und K01–K12 sowie identische Prüfcommits.",
+    "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden."
+  }
 }
