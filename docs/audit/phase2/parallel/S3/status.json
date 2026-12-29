@@ -420,11 +420,28 @@
     },
     {
       "id": "A08-P003",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A08-P003.md",
+      "evidence_commit": "ffc289ed17b278959d7561546c7660ed1b345b5a",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A09-P003",
@@ -1206,59 +1223,187 @@
     },
     {
       "id": "A20-P003",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P003.md",
+      "evidence_commit": "5f3fcaafd60eed53d0d7513182e60d00546948f2",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K09"
+      ]
     },
     {
       "id": "A20-P015",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P015.md",
+      "evidence_commit": "32f0d5d3519443bb8e1ead5e93f7756e9d0ff6f8",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING"
+      ],
+      "blocked": [
+        "K11"
+      ]
     },
     {
       "id": "A20-P018",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P018.md",
+      "evidence_commit": "71a4dfbc6cb9ef733d6de50f6919f44941d1ea9a",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A20-P030",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P030.md",
+      "evidence_commit": "5f3fcaafd60eed53d0d7513182e60d00546948f2",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A20-P032",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P032.md",
+      "evidence_commit": "13987249db802880cfbb1ac424b93756cf504fdb",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09",
+        "K10"
+      ]
     },
     {
       "id": "A20-P035",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P035.md",
+      "evidence_commit": "7e5001228ccf6d48f807624f206d436ec2d66524",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A20-P036",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A20-P036.md",
+      "evidence_commit": "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K07",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P003",
@@ -2000,66 +2145,60 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 35,
-    "files": 182,
-    "lines": 22316,
-    "bytes": 1413770,
+    "packages": 43,
+    "files": 225,
+    "lines": 27639,
+    "bytes": 1635077,
     "criteria": {
-      "PASS": 217,
-      "FINDING": 142,
-      "BLOCKED": 52,
+      "PASS": 258,
+      "FINDING": 180,
+      "BLOCKED": 69,
       "N/A": 9
     },
-    "findings": 50
+    "findings": 64
   },
   "gate": {
     "heads": {
+      "audit/p2-7c07daa1-s2": "102b147561812eae2d7594ab80c2abf355997622",
+      "audit/p2-7c07daa1-s4": "153effa3436b319c931a0ad9e469aa44f2a22926",
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "c26e248e00930834ec49c932e29055711248d6d2",
-      "audit/p2-7c07daa1-s2": "edca84fbadf64f9daba8652f51657cf9b50c030c",
-      "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
-      "audit/p2-7c07daa1-s4": "56a2bbc0b106000cd403208f58000618961ce3aa",
-      "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
+      "audit/p2-7c07daa1-s5": "689328c59e99df7ce0532e4d3a0e8e9e03cfddeb",
+      "audit/p2-7c07daa1-s1": "982aa89004a96bfd421bddcf356561bf423368e2",
+      "audit/p2-7c07daa1-s3": "13987249db802880cfbb1ac424b93756cf504fdb",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156"
     },
-    "scope": [
-      "A07-P001",
-      "A16-P002",
-      "A17-P006",
-      "A17-P010",
-      "A17-P013",
-      "A18-P008",
-      "A18-P010",
-      "A18-P015",
-      "A18-P019"
-    ],
+    "scope": "A08 A20, nur die acht beauftragten S3-Pakete. Einschliesslich transitiver Vorgänger.",
     "dependencies": {
       "A07": "A06",
       "A16": "A04 A06",
       "A17": "A03 A06",
       "A18": "A04 A06"
     },
-    "missing_by_area": {
-      "A03": [],
-      "A04": [],
-      "A05": [],
-      "A06": []
-    },
+    "missing_by_area": {},
     "checked": {
-      "A03-P001": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "A03-P003": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "A03-P005": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "A03-P006": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "A03-P016": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "A03-P017": "35172db571da0169b6f9589049a714d4d71be6e7",
-      "A04-P003": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
-      "A04-P011": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
-      "A04-P012": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
-      "A04-P014": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
-      "A04-P020": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
-      "A04-P023": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
-      "A05-P003": "86ee08b6cdfa2bb664005be658536393b46f66e4",
-      "A05-P007": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A03-P024": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P026": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P027": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P028": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P007": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P016": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P017": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A05-P005": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A06-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A07-P005": "5c12855cb83d7eb8deb21928759ca6fecb450de5",
+      "A18-P002": "a95685525c8197f64f7ca1947c100bbf25aabb99",
+      "A18-P003": "350fef51958eb5daad06aeb8c24a844b0660be68",
+      "A18-P014": "3023979d721569006ded86bd8724b0ebafa2ce24",
+      "A18-P020": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
+      "A19-P006": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A19-P007": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A19-P021": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A19-P024": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A19-P029": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A19-P032": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
       "A03-P004": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "A03-P007": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "A03-P008": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
@@ -2076,6 +2215,69 @@
       "A04-P026": "414db61509a66d429e8574af53c3899646d3f7ad",
       "A05-P001": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "A05-P002": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A07-P002": "f3b2a2d66d1b34c68519973242d09da29626dfe9",
+      "A07-P006": "72d6ed414e54d71743883d6d3a8e106d95c5c375",
+      "A18-P004": "6e4396ce9c6ead10102204dfc2fd5f977509acf0",
+      "A18-P005": "0163d9be4fcac470b5249755b245f87a90b7dbb2",
+      "A18-P012": "6bae7f0a95f8940ee364dbea8b21625a4ce050c5",
+      "A18-P018": "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+      "A19-P005": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "A19-P009": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "A19-P011": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "A19-P012": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "A19-P015": "7256a51f557fcc7223d85463951cc26563cfc727",
+      "A19-P017": "7256a51f557fcc7223d85463951cc26563cfc727",
+      "A19-P027": "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+      "A03-P020": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P021": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P023": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P008": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P013": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A05-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A06-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A07-P004": "5659fb60a87b23e5d545c916eef1c4a78312c7ee",
+      "A18-P001": "5659fb60a87b23e5d545c916eef1c4a78312c7ee",
+      "A18-P006": "5659fb60a87b23e5d545c916eef1c4a78312c7ee",
+      "A18-P007": "5659fb60a87b23e5d545c916eef1c4a78312c7ee",
+      "A18-P013": "5659fb60a87b23e5d545c916eef1c4a78312c7ee",
+      "A18-P021": "5659fb60a87b23e5d545c916eef1c4a78312c7ee",
+      "A19-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A19-P003": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A19-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A19-P010": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A19-P016": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A19-P023": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A19-P026": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P001": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P003": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P005": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P006": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P016": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P017": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A04-P003": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P011": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P012": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P014": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P020": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P023": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A05-P003": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A05-P007": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A07-P003": "91ec408db940d0b024642d55f6a7680ebb8e81e9",
+      "A18-P009": "209a289599a357c69a5bbc4d764e62614d4d525c",
+      "A18-P011": "07dbeacd26c47aa694b10684de6d9f26e56a90ed",
+      "A18-P016": "1ebf4419f3c0e0a47765988d8321d37cc26c624a",
+      "A18-P017": "11e1ed6c9e720ee40643e2c969b569d39da76fc9",
+      "A19-P008": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+      "A19-P014": "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+      "A19-P022": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A19-P028": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+      "A19-P030": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A19-P031": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+      "A19-P033": "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
       "A03-P002": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "A03-P014": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "A03-P015": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
@@ -2089,54 +2291,31 @@
       "A04-P028": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
       "A05-P006": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
       "A06-P003": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
-      "A03-P020": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A03-P021": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A03-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A03-P023": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A04-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A04-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A04-P008": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A04-P013": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A04-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A05-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A06-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
-      "A03-P024": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A03-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A03-P026": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A03-P027": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A03-P028": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A04-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A04-P007": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A04-P016": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A04-P017": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A04-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A05-P005": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-      "A06-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+      "A07-P001": "6dc877bb83154de8a4ba65517145a70ac0716a7c",
+      "A18-P008": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "A18-P010": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "A18-P015": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "A18-P019": "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "A19-P001": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "A19-P013": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "A19-P018": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "A19-P019": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "A19-P020": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "A19-P025": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "A19-P034": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
     },
-    "recheck": "Zwischen Start und letztem HEAD-Abgleich keine Veränderung an A03–A06-Berichten oder zugeordneten Belegcommits. main und gemeinsamer Branch identisch. Reihenfolge last_heads wie heads.",
-    "delivery": {
-      "packages": 9,
-      "files": 59,
-      "lines": 3722,
-      "bytes": 171077,
-      "criteria": {
-        "PASS": 41,
-        "FINDING": 58,
-        "BLOCKED": 9
-      },
-      "findings": 21
-    },
-    "last_heads": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "935aabfb999822e7ad3c19be669336a9ca9acd49",
-      "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
-      "72e4e10444d6699f1ae418623a8a7b943d5afc38",
-      "574ac1cb2920f9483e538732a2ff92d82d369b06",
-      "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
-    ]
+    "recheck": "A03 28, A04 28, A05 7, A06 3, A07 6, A18 21, A19 34. 127 eindeutige IDs. Abstammung und Berichtsblobs gegen Belegcommit geprüft. Nachtrag S4 A18-P013 erst ab 7384052 bestätigt. Vor Schlussprüfung erneuter Status- und Compare-Abgleich, keine Abweichungen.",
+    "last_heads": {
+      "audit/p2-7c07daa1-s2": "102b147561812eae2d7594ab80c2abf355997622",
+      "audit/p2-7c07daa1-s4": "153effa3436b319c931a0ad9e469aa44f2a22926",
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/p2-7c07daa1-s5": "689328c59e99df7ce0532e4d3a0e8e9e03cfddeb",
+      "audit/p2-7c07daa1-s1": "982aa89004a96bfd421bddcf356561bf423368e2",
+      "audit/p2-7c07daa1-s3": "13987249db802880cfbb1ac424b93756cf504fdb",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156"
+    }
   },
-  "state": "WARTET",
+  "state": "PENDING_REVIEW",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -2257,6 +2436,30 @@
         "BLOCKED": 6
       },
       "findings": 8
+    },
+    "A08": {
+      "packages": 1,
+      "files": 2,
+      "lines": 227,
+      "bytes": 17256,
+      "criteria": {
+        "PASS": 3,
+        "FINDING": 8,
+        "BLOCKED": 1
+      },
+      "findings": 3
+    },
+    "A20": {
+      "packages": 7,
+      "files": 41,
+      "lines": 5096,
+      "bytes": 204051,
+      "criteria": {
+        "FINDING": 30,
+        "PASS": 38,
+        "BLOCKED": 16
+      },
+      "findings": 11
     }
   },
   "gate_notice": {
@@ -3498,9 +3701,133 @@
             "A23"
           ]
         }
+      },
+      "previous_07_16_17_18": {
+        "heads": {
+          "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "audit/p2-7c07daa1-s1": "c26e248e00930834ec49c932e29055711248d6d2",
+          "audit/p2-7c07daa1-s2": "edca84fbadf64f9daba8652f51657cf9b50c030c",
+          "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+          "audit/p2-7c07daa1-s4": "56a2bbc0b106000cd403208f58000618961ce3aa",
+          "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
+        },
+        "scope": [
+          "A07-P001",
+          "A16-P002",
+          "A17-P006",
+          "A17-P010",
+          "A17-P013",
+          "A18-P008",
+          "A18-P010",
+          "A18-P015",
+          "A18-P019"
+        ],
+        "dependencies": {
+          "A07": "A06",
+          "A16": "A04 A06",
+          "A17": "A03 A06",
+          "A18": "A04 A06"
+        },
+        "missing_by_area": {
+          "A03": [],
+          "A04": [],
+          "A05": [],
+          "A06": []
+        },
+        "checked": {
+          "A03-P001": "35172db571da0169b6f9589049a714d4d71be6e7",
+          "A03-P003": "35172db571da0169b6f9589049a714d4d71be6e7",
+          "A03-P005": "35172db571da0169b6f9589049a714d4d71be6e7",
+          "A03-P006": "35172db571da0169b6f9589049a714d4d71be6e7",
+          "A03-P016": "35172db571da0169b6f9589049a714d4d71be6e7",
+          "A03-P017": "35172db571da0169b6f9589049a714d4d71be6e7",
+          "A04-P003": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "A04-P011": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "A04-P012": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "A04-P014": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "A04-P020": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "A04-P023": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "A05-P003": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+          "A05-P007": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+          "A03-P004": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A03-P007": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A03-P008": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A03-P009": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "A03-P010": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "A03-P011": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A03-P012": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "A03-P013": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "A04-P010": "5a501169b15fa53183ac615bb7ae4f712c669190",
+          "A04-P018": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A04-P019": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A04-P021": "5a501169b15fa53183ac615bb7ae4f712c669190",
+          "A04-P024": "5a501169b15fa53183ac615bb7ae4f712c669190",
+          "A04-P026": "414db61509a66d429e8574af53c3899646d3f7ad",
+          "A05-P001": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A05-P002": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "A03-P002": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "A03-P014": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "A03-P015": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "A03-P018": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "A03-P019": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "A04-P005": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "A04-P006": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "A04-P009": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "A04-P015": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "A04-P027": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "A04-P028": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "A05-P006": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+          "A06-P003": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+          "A03-P020": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A03-P021": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A03-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A03-P023": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A04-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A04-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A04-P008": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A04-P013": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A04-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A05-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A06-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+          "A03-P024": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A03-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A03-P026": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A03-P027": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A03-P028": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A04-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A04-P007": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A04-P016": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A04-P017": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A04-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A05-P005": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "A06-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        },
+        "recheck": "Zwischen Start und letztem HEAD-Abgleich keine Veränderung an A03–A06-Berichten oder zugeordneten Belegcommits. main und gemeinsamer Branch identisch. Reihenfolge last_heads wie heads.",
+        "delivery": {
+          "packages": 9,
+          "files": 59,
+          "lines": 3722,
+          "bytes": 171077,
+          "criteria": {
+            "PASS": 41,
+            "FINDING": 58,
+            "BLOCKED": 9
+          },
+          "findings": 21
+        },
+        "last_heads": [
+          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "935aabfb999822e7ad3c19be669336a9ca9acd49",
+          "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+          "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+          "574ac1cb2920f9483e538732a2ff92d82d369b06",
+          "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+        ]
       }
     },
-    "current": "S3 Folgelos auf D. A01/A02 zentral REVIEWED. A03 28/28, A04 28/28, A05 7/7 und A06 3/3 ohne Doppelung. Alle Berichte am bestätigten Commit gelesen und per Compare bis zur Strangspitze unverändert. A01-P001/K08 bei S1. E ändert Buster, Releasepfade und benachbarte Ops-Tests, keine der 59 zugewiesenen Dateien. Korrektur der ersten issue-links-Teilmenge. Falsch übernommene A12-Zeile durch DOC-AP08-EFFECT-RECONCILIATION-002 ersetzt."
+    "current": "A08 und A20 auf D. A01/A02 zentral REVIEWED. A01-P001/K08 verbleibt bei S1. E 09a8fe8d ändert u.a. apps/applications.yaml und buster-ax41.yaml, getrennt von D bewertet."
   },
   "reassessment": {
     "baseline": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
@@ -3525,5 +3852,17 @@
     }
   },
   "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review.",
-  "stop": "Auftragsgrenze A07 A16 A17 A18. Keine weiteren Gebiete begonnen. Keine technische Freigabe."
+  "stop": "Auftragsgrenze A08-P003 und A20-P003/015/018/030/032/035/036. Keine weiteren Pakete beginnen.",
+  "scope_A08_A20": {
+    "packages": 8,
+    "files": 43,
+    "lines": 5323,
+    "bytes": 221307,
+    "criteria": {
+      "PASS": 41,
+      "FINDING": 38,
+      "BLOCKED": 17
+    },
+    "findings": 14
+  }
 }
