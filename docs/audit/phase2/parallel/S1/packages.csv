@@ -5,3 +5,9 @@ A03-P005,A03,contracts/pipeline-observability/v1,12,677,34740,STANDARD,1,REVIEWE
 A03-P006,A03,contracts/pipeline-observability/v1,1,30,6344,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P006.md,A03-P016
 A03-P016,A03,contracts/telemetry/v1,7,2125,130960,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P016.md,A03-P017
 A03-P017,A03,contracts/telemetry/v1,5,2851,132948,STANDARD,1,REVIEWED,A01,K01-K12,phase2/parallel/S1/A03-P017.md,A04-P003 nach A03
+A04-P003,A04,plugins/kubeclaw-ops/.codex-plugin,1,26,1149,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P003.md,A04-P011
+A04-P011,A04,skills/common/plugin-runtime/foundation/config,4,335,16015,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P011.md,A04-P012
+A04-P012,A04,skills/common/plugin-runtime/foundation/isolation,7,925,38797,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P012.md,A04-P014
+A04-P014,A04,skills/common/plugin-runtime/foundation/packages,2,251,10565,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P014.md,A04-P020
+A04-P020,A04,skills/common/plugin-runtime/sdk/src/testing,1,3,129,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P020.md,A04-P023
+A04-P023,A04,skills/common/plugins/command-runner,12,850,36435,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P023.md,A05-P003 nach A04

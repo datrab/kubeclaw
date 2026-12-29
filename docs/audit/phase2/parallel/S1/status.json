@@ -140,42 +140,61 @@
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A04-P003.md",
       "evidence_commit": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
-      "review": null
+      "review": null,
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A04-P011",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A04-P011.md",
       "evidence_commit": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
-      "review": null
+      "review": null,
+      "blocked": [
+        "K06",
+        "K10"
+      ]
     },
     {
       "id": "A04-P012",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A04-P012.md",
+      "evidence_commit": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
+      "review": null,
+      "blocked": [
+        "K06",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A04-P014",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A04-P014.md",
       "evidence_commit": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
-      "review": null
+      "review": null,
+      "blocked": []
     },
     {
       "id": "A04-P020",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A04-P020.md",
       "evidence_commit": "bfa8afbb28320f20241e094df829a998a927f5a2",
-      "review": null
+      "review": null,
+      "blocked": []
     },
     {
       "id": "A04-P023",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A04-P023.md",
       "evidence_commit": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
-      "review": null
+      "review": null,
+      "blocked": [
+        "K06",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A05-P003",
@@ -1123,7 +1142,7 @@
       "review": null
     }
   ],
-  "next": "A04-P003",
+  "next": "A05-P003",
   "questions": [
     "AC11-R Kontextliste und effektive App-Grants",
     "AC31-G und AC35/36 exakter Lock und Go",
@@ -1148,7 +1167,7 @@
     },
     "findings": 5
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "gate": {
     "area": "A04",
     "at": {
@@ -1308,5 +1327,23 @@
       "result": "CROSS_CHECKED",
       "scope": "S1 A03 und AC11-R Nachtrag. 6 Pakete, 38 Dateien, 6640 Zeilen, 346825 Bytes. 38 PASS, 19 FINDING, 7 BLOCKED, 8 N/A. Fünf weitere Berichte unverändert gegenüber 552e97e8. 3 CSV mit Originalspalten und 38/6/5 eindeutigen Datensätzen, Pfadbezüge passend. Nur S1 geändert. Keine offenen Beanstandungen. Restgrenzen je Paket bleiben, keine technische Freigabe."
     }
-  }
+  },
+  "counts_A04": {
+    "files": 27,
+    "packages": 6,
+    "bytes": 103090,
+    "lines": 2390,
+    "criteria": {
+      "PASS": 50,
+      "N/A": 7,
+      "BLOCKED": 9,
+      "FINDING": 6
+    },
+    "findings": 5
+  },
+  "addendum": {
+    "commit": "281f55a30ecedb53800116160d01c14621023926",
+    "report": "docs/audit/phase2/parallel/S1/A03-tele.md"
+  },
+  "cross_reference": "AC420-C bestätigt S2-A04-P018-F01, @types/node 25.9.5 statt Lock 24.19.5."
 }
