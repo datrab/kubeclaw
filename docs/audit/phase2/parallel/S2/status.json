@@ -71,51 +71,135 @@
     },
     {
       "id": "A04-P010",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A04-P010.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "criteria": [
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ]
     },
     {
       "id": "A04-P018",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A04-P018.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A04-P019",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A04-P019.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P021",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A04-P021.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P024",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A04-P024.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A04-P026",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A04-P026.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A05-P001",
