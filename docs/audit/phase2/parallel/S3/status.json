@@ -420,10 +420,16 @@
     },
     {
       "id": "A08-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A08-P003.md",
       "evidence_commit": "ffc289ed17b278959d7561546c7660ed1b345b5a",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "ffc289ed17b278959d7561546c7660ed1b345b5a",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12 inkl. Grant-Reihenfolge und Issuer. Eigene Runner-, Stage- und FileJournal-Proben mit Fehler nach Append. Nicht exakt fsync. project-summary unter 24/26 statt human-approval. Keine 10-GB-Last.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -1223,10 +1229,16 @@
     },
     {
       "id": "A20-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P003.md",
       "evidence_commit": "5f3fcaafd60eed53d0d7513182e60d00546948f2",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "5f3fcaafd60eed53d0d7513182e60d00546948f2",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Header erneut geprüft. Helm-Check und Chart-Drift, AC3-B/C in V8 wiederholt. Keine Argo-Laufzeit.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -1249,10 +1261,16 @@
     },
     {
       "id": "A20-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P015.md",
       "evidence_commit": "32f0d5d3519443bb8e1ead5e93f7756e9d0ff6f8",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "32f0d5d3519443bb8e1ead5e93f7756e9d0ff6f8",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Release-Quelle korrigiert und erneut geprüft. Go 1.27.5 -trimpath -count=1 -v 75/75 Top-Level inkl. 10 P015, Broker-Auswahl und F01 bestätigt. Native API, Nova-Handoff und zweiter Node-Stand nicht wiederholt.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -1274,10 +1292,16 @@
     },
     {
       "id": "A20-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P018.md",
       "evidence_commit": "71a4dfbc6cb9ef733d6de50f6919f44941d1ea9a",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "71a4dfbc6cb9ef733d6de50f6919f44941d1ea9a",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, 39 Dateien mit 41 Objekten, --check und recurse-Drift unabhängig wiederholt. Keine erneuten externen Chartpulls, 14 Kindertests oder Extrakopie.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "FINDING",
@@ -1300,10 +1324,16 @@
     },
     {
       "id": "A20-P030",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P030.md",
       "evidence_commit": "5f3fcaafd60eed53d0d7513182e60d00546948f2",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "5f3fcaafd60eed53d0d7513182e60d00546948f2",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Header erneut geprüft. Helm-Check, Apps- und Prism-Drift, 93 Ressourcen, Lua und AC30-C in V8 bestätigt. Keine Live-Netz-, Argo- oder externen FamilyClaw-Nachweise.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -1326,10 +1356,16 @@
     },
     {
       "id": "A20-P032",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P032.md",
       "evidence_commit": "13987249db802880cfbb1ac424b93756cf504fdb",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "13987249db802880cfbb1ac424b93756cf504fdb",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12. AC32-A, B-Helfer, C und D. Drei Exportaufrufe für zwei Varianten mit 137, kein vollständiger Neu-Export. AC35-T nicht vollständig wiederholt.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -1354,10 +1390,16 @@
     },
     {
       "id": "A20-P035",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P035.md",
       "evidence_commit": "7e5001228ccf6d48f807624f206d436ec2d66524",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "7e5001228ccf6d48f807624f206d436ec2d66524",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12. 15 Regeln, VAP-Paare, beide API-Testfehler vor Suite-Abbruch, LiteLLM-Images, NodePort, ConfigMap und AX41-Werte gegengeprüft. Keine erneuten externen Chartpulls, Host-/UID-, CNI- oder Lastnachweise.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -1380,10 +1422,16 @@
     },
     {
       "id": "A20-P036",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A20-P036.md",
       "evidence_commit": "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12. Sechs Bootstrap-Apps, Values, Registry ohne Volume, Mirror, Recovery und Assertions geprüft. Node-26-Wiederholung kombinierter Infrastrukturtests mit 137 abgebrochen, keine unabhängige Bestätigung der 12 Archivtests, kein Restore oder Live-Lauf.",
+        "final_commit": "d00a5b27a8e0a77303720e606f6e1101974208e9"
+      },
       "remaining": "Befunde, Laborgrenzen und Wiedereinstieg gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
@@ -2315,7 +2363,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156"
     }
   },
-  "state": "PENDING_REVIEW",
+  "state": "WARTET",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -3864,5 +3912,12 @@
       "BLOCKED": 17
     },
     "findings": 14
+  },
+  "final_review_A08_A20": {
+    "reviewer": "review",
+    "commit": "d00a5b27a8e0a77303720e606f6e1101974208e9",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle acht Pakete ohne offene Reviewbeanstandungen. 43 D-Blobs, 5323 Zeilen, 221307 Bytes, vier Teilregister, 14 neue Befunde und 96 K-Werte stimmen überein. 41 PASS, 38 FINDING, 17 BLOCKED. Sämtliche Belegcommits sind Vorfahren des Gesamtstands. Berichte und Paketzeilen blieben unverändert. P032 dokumentiert die drei Exportversuche korrekt.",
+    "limits": "Native API, Nova-Interop, vollständige Infrastrukturtests, neue Exporte, Restore und Last blieben unabhängig unbestätigt. Paketdetails unter review.scope. Keine technische Freigabe."
   }
 }
