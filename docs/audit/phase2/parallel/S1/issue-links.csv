@@ -6,3 +6,5 @@ issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
 "IFR-26-001","in-progress","A15","A15-P017 AC17-E","AC30-B positiv und 13 Backupfälle bestanden. Migration mit pgvector 1.0.0 statt 0.8.6 fehlgeschlagen.","BLOCKED pgvector 0.8.6 bereitstellen. Leere Test-DB und Objektkopie zusammen wiederherstellen und Referenzen prüfen."
 IFR-21-001,in-progress,A19,VERIFY,docker/Dockerfile.nova:7–12 und 264–270 pinnt Basis und prüft Quellbytes. Werkzeuge und Cache Z. 195–200 und 334–355.,S1 A19-P014 AC14-I und A19-P022. Zwei vollständige Images gleicher Architektur mit identischen Browser- und Datenbankbytes samt SBOM und Manifest vergleichen. Weiter offen.
 "DOC-AP08-EFFECT-RECONCILIATION-002","open","A07","VERIFY","AC7-B Wait erneut lesbar, effect-recovery sperrt ungeklärten Effekt","Receipt-Import und Fortsetzung je Adapter belegen"
+"IFR-28-001","open","A18","VERIFY","Getrennte Buildkontexte","Isolierter Neubau und Start beider Digests"
+"DELIVERY-APP-001","in-progress","A18","VERIFY","Nova-Overlay wählt Geräte-Login","Wirksamen Broker pro Rolle bestätigen"
