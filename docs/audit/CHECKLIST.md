@@ -23,3 +23,10 @@ Pro Kriterium PASS, FINDING, BLOCKED oder N/A mit Beleg bzw. konkreter Begründu
 
 **Verbindliche Entscheidungen erst nach Gegenprüfung.** KEEP, IMPROVE, REFACTOR, REPLACE, REMOVE, MISSING oder VERIFY mit Begründung. Eine ausbleibende Textsuche beweist keinen toten Code. Vor REMOVE auch Paketgrenzen, dynamische Nutzung, Rückwärtskompatibilität und Freigabe belegen. Keine Änderungen an Produkt oder Deployment im Audit.
 
+## Verbindlich ab Phase 2.2.1 für alle Folgephasen
+
+- Erbringe verfügbare Nachweise selbstständig in isolierten Kopien der festen Referenz. Beschaffe fehlende lokal installierbare Werkzeuge, prüfe Version und vorhandene Pins. Ein lokal fehlendes Programm allein genügt nie für BLOCKED.
+- Produktcode und produktive Konfiguration unverändert lassen. Ausgaben, kontrollierte Fehler und Testdaten ausschliesslich in wegwerfbaren Arbeitskopien. Keine Live-Eingriffe. Im bestehenden Audit nur docs/audit auf dem Audit-Branch speichern.
+- Historische Rekonstruktion nur mit belegter heutiger Relevanz, etwa einem aktiven Verbraucher oder einem notwendigen Rollback. Bei N/A Anlass, geprüfte Verbraucher und Grenze nennen. Unbequeme oder fehlgeschlagene Prüfungen bleiben sichtbar.
+- Zu jeder Probe AC-ID, Anforderung, Eingabe, Soll, Ist, Version, Quelle und Nachweisgrenze festhalten. Bestehende IDs übernehmen, sonst eine lokale Audit-ID mit Paketbezug ausweisen. Bestandstest und zusätzliche Gegenprobe unterscheiden. Fehler als FINDING verfolgen.
+- BLOCKED braucht Ursache, Auswirkung, bereits versuchte Alternativen, konkreten Auflösungsweg und Wiedereinstieg. Teilnachweise erhalten. Bei jeder Fortsetzung nachprüfen. Historische Ergebnisse über ihren Commit erhalten, aktuelle K-Werte, Register und Zähler gemeinsam aktualisieren.

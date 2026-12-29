@@ -1,7 +1,7 @@
 {
   "repo": "datrab/kubeclaw",
   "reference": "refs/heads/main",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "commit": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "tree": "ed0a3973006d3eae9af490a58d2c426bcb603e4b",
   "files": 3896,
@@ -22,8 +22,8 @@
   "reviewed": 57,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Nach unabhängiger Kontrolle und neuem Auftrag A03-P001 auf D. Zuerst Remote-Differenz prüfen.",
-  "last_completed": "A02-P007 und Registerabgleich A01/A02 auf D",
+  "next_step": "Anhalten. A03-P001 erst nach neuem Auftrag. AC11-R bei neuen Belegen nachprüfen.",
+  "last_completed": "2.2.1 Nachverifikation A01/A02 auf D, REVIEWED",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -60,7 +60,8 @@
     "phase2/A02-P004.md",
     "phase2/A02-P005.md",
     "phase2/A02-P006.md",
-    "phase2/A02-P007.md"
+    "phase2/A02-P007.md",
+    "phase2/2.2.1.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -87,7 +88,7 @@
   },
   "drift_commit": "9ea8f9aeeac4d3cbcb771241807f98845f69ff22",
   "drift_tree": "d813301d067227ba053a1a7cf00c4c7de1e0d8c9",
-  "finding_records": 34,
+  "finding_records": 38,
   "phase1_inventory": {
     "base": "63dc54dc725dd14c4523e59a58efec4d864e0c95:docs/audit/inventory.csv",
     "overlay": "phase1/inventory-delta.csv",
@@ -162,78 +163,68 @@
   "phase2_evidence": {
     "A01-P001": {
       "report": "phase2/A01-P001.md",
-      "missing": "Siehe phase2/A01-P001.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "AC11-R siehe phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
       "blocked": [
-        "K06",
         "K08"
-      ]
+      ],
+      "recheck": "phase2/2.2.1.md"
     },
     "A01-P002": {
       "report": "phase2/A01-P002.md",
-      "missing": "Siehe phase2/A01-P002.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K07",
-        "K08"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P001": {
       "report": "phase2/A02-P001.md",
-      "missing": "Siehe phase2/A02-P001.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": []
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P002": {
       "report": "phase2/A02-P002.md",
-      "missing": "Siehe phase2/A02-P002.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K09"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P003": {
       "report": "phase2/A02-P003.md",
-      "missing": "Siehe phase2/A02-P003.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K09",
-        "K12"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P004": {
       "report": "phase2/A02-P004.md",
-      "missing": "Siehe phase2/A02-P004.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K06",
-        "K09"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P005": {
       "report": "phase2/A02-P005.md",
-      "missing": "Siehe phase2/A02-P005.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K11"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P006": {
       "report": "phase2/A02-P006.md",
-      "missing": "Siehe phase2/A02-P006.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K09"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     },
     "A02-P007": {
       "report": "phase2/A02-P007.md",
-      "missing": "Siehe phase2/A02-P007.md für Gegenproben und Grenzen, keine technische Abnahme",
+      "missing": "Grenzen und Regressionen siehe Paket und phase2/2.2.1.md",
       "issues": "39 abgeglichen, keine Erstzuständigkeit",
-      "blocked": [
-        "K09",
-        "K10"
-      ]
+      "blocked": [],
+      "recheck": "phase2/2.2.1.md"
     }
   },
   "phase2_scope": "A01–A02 REVIEWED",
@@ -245,9 +236,34 @@
   "reviewed_lines": 19592,
   "reviewed_bytes": 1083810,
   "criteria_counts": {
-    "PASS": 66,
-    "FINDING": 27,
-    "BLOCKED": 13,
+    "PASS": 74,
+    "FINDING": 31,
+    "BLOCKED": 1,
     "N/A": 2
+  },
+  "phase2_2_1": {
+    "prior_audit": "f943a3df03557b9a9f301a1091518e7655659e50",
+    "observed_main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "paths_since_D": 39,
+    "direct_review_hits": 0,
+    "previously_blocked": {
+      "A01-P001/K06": "PASS",
+      "A01-P001/K08": "BLOCKED",
+      "A01-P002/K07": "FINDING",
+      "A01-P002/K08": "PASS",
+      "A02-P002/K09": "PASS",
+      "A02-P003/K09": "PASS",
+      "A02-P003/K12": "FINDING",
+      "A02-P004/K06": "PASS",
+      "A02-P004/K09": "PASS",
+      "A02-P005/K11": "PASS",
+      "A02-P006/K09": "PASS",
+      "A02-P007/K09": "PASS",
+      "A02-P007/K10": "FINDING"
+    },
+    "additional_change": "A02-P006/K10 PASS → FINDING Q037",
+    "remaining": [
+      "A01-P001/K08 AC11-R Q038 Q019"
+    ]
   }
 }

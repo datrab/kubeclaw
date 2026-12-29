@@ -16,6 +16,10 @@ Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in d
 
 Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC bezeichnet eine am Code nachvollziehbare Aussage unter den genannten Bedingungen, ACTIVE_PATH einen noch eingebundenen Mechanismus und VERIFY offenen Nachweisbedarf. Prioritäten und Aufwand sind vorläufig. Verknüpfungen mit Projektvorgängen bezeichnen Prüfbezüge, keine doppelten Implementierungsaufträge. Organisatorisch bleibt der bestehende Projektkatalog massgeblich.
 
+## Nachprüfung vom 29.12.2026
+
+[Phase 2.2.1](phase2/2.2.1.md) aktualisiert die 13 offenen Kriterien, die CI-Evidenz und die Gegenproben. [Prüfregeln für Folgephasen](CHECKLIST.md). REPRODUCED benennt eine beobachtete Gegenprobe im beschriebenen Umfang. OBSERVED bezeichnet einen konkret zitierten externen Lauf. source bleibt der Codeanker. Ein nach D beobachteter Zustand gilt nur für den genannten Lauf. Kurz-IDs AC sind lokale Auditkriterien.
+
 ## Fachreviews auf D
 
 [A01-P001](phase2/A01-P001.md) · [A01-P002](phase2/A01-P002.md)
@@ -133,6 +137,13 @@ assert dict(results)==meta['criteria_counts']
 for key,field in [('reviewed_bytes','bytes'),('reviewed_lines','lines')]:
     assert meta[key]==sum(int(f[field] or 0) for f in files if f['review'] in done)
 assert meta['reviewed_blocks']==sum(int(p['blocks']) for p in packages if p['status'] in done)
+review=meta['phase2_2_1']
+assert len(review['previously_blocked'])==13
+for item,state in review['previously_blocked'].items():
+    pid,criterion=item.split('/')
+    ev=meta['phase2_evidence'][pid]
+    assert '- '+criterion+' '+state+' ' in (root/ev['report']).read_text()
+assert all((root/v['recheck']).is_file() for v in meta['phase2_evidence'].values() if 'recheck' in v)
 print('OK', len(files), len(packages), results)
 PY
 ```
