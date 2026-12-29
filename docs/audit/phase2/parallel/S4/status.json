@@ -383,19 +383,47 @@
     },
     {
       "id": "A15-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A15-P001.md",
+      "evidence_commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A15-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A15-P003.md",
+      "evidence_commit": "abbc1085094f35caecb4589f57578b11c8072cbc",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A15-P004",
@@ -407,11 +435,25 @@
     },
     {
       "id": "A15-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A15-P005.md",
+      "evidence_commit": "15435773580413d75fb4754d7cfab7238b1910e1",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A15-P006",
@@ -503,11 +545,25 @@
     },
     {
       "id": "A19-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P002.md",
+      "evidence_commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P003",
@@ -519,11 +575,25 @@
     },
     {
       "id": "A19-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P004.md",
+      "evidence_commit": "8a76c706cb3410cfc01b22118192afe42868e51c",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P010",
@@ -551,11 +621,25 @@
     },
     {
       "id": "A19-P026",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P026.md",
+      "evidence_commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A20-P002",
@@ -3283,5 +3367,10 @@
       "resume": "Remote-Spitzen und Belegcommits neu prüfen. A04-P002 erst nach vollständigem A03 (28 eindeutige, unabhängig bestätigte Pakete auf D oder zentral REVIEWED). Alle übrigen Gebiete direkt oder transitiv abhängig."
     }
   },
-  "review_A04": "CROSS_CHECKED für A04-P002, P004, P008, P013 und P022. Alle fünf Berichte stimmen am Statuscommit 1ce84f3e168f7545cfacbcea0b5591ff4c2d22cb mit den jeweiligen Belegcommits überein. Keine Beanstandung. 17 Dateien, 4’781 Zeilen, 205’465 Bytes, 39 PASS, 11 FINDING, 8 N/A, 2 BLOCKED. Sieben Befunde. CSV, OIDs auf D, K01–12, A03 28/28 und Belegzuordnungen bestätigt.\n\nKritische Gegenproben wiederholt. Die Outbox entfernt beim String \"false\" den unbestätigten Eintrag. TypeScript akzeptiert 16 von 25 ungültigen Beispielen. cancel mit Upgrade passiert die Vertragsprüfung und wird in Nova abgelehnt. SDK-, Registry-, Diagnose- und Pakettests sowie Inventarprüfung mit den beschriebenen Ersatzverfahren bestätigt.\n\nNicht erneut ausgeführt wurden die vollständige SDK-Neugenerierung, alle Manifestvarianten, die gesamte Persistenz-, Replay- und Linux-Integrationssuite und Livebetrieb. P002/K10 und P013/K08 bleiben BLOCKED. Statuszähler vor Abschluss aktualisieren. Insgesamt 9 Pakete, 65 Dateien, 19’466 Zeilen und 439’955 Bytes, 73 PASS, 15 FINDING, 18 N/A und 2 BLOCKED."
+  "review_A04": "CROSS_CHECKED für A04-P002, P004, P008, P013 und P022. Alle fünf Berichte stimmen am Statuscommit 1ce84f3e168f7545cfacbcea0b5591ff4c2d22cb mit den jeweiligen Belegcommits überein. Keine Beanstandung. 17 Dateien, 4’781 Zeilen, 205’465 Bytes, 39 PASS, 11 FINDING, 8 N/A, 2 BLOCKED. Sieben Befunde. CSV, OIDs auf D, K01–12, A03 28/28 und Belegzuordnungen bestätigt.\n\nKritische Gegenproben wiederholt. Die Outbox entfernt beim String \"false\" den unbestätigten Eintrag. TypeScript akzeptiert 16 von 25 ungültigen Beispielen. cancel mit Upgrade passiert die Vertragsprüfung und wird in Nova abgelehnt. SDK-, Registry-, Diagnose- und Pakettests sowie Inventarprüfung mit den beschriebenen Ersatzverfahren bestätigt.\n\nNicht erneut ausgeführt wurden die vollständige SDK-Neugenerierung, alle Manifestvarianten, die gesamte Persistenz-, Replay- und Linux-Integrationssuite und Livebetrieb. P002/K10 und P013/K08 bleiben BLOCKED. Statuszähler vor Abschluss aktualisieren. Insgesamt 9 Pakete, 65 Dateien, 19’466 Zeilen und 439’955 Bytes, 73 PASS, 15 FINDING, 18 N/A und 2 BLOCKED.",
+  "linux_followup": {
+    "commit": "62a30381c17535790b4490db43f32718d1212f1c",
+    "report": "docs/audit/phase2/parallel/S4/A04-Linux.md",
+    "status": "PENDING_REVIEW"
+  }
 }
