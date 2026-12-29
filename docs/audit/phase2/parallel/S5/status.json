@@ -394,11 +394,11 @@
     },
     {
       "id": "A08-P002",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A09-P009",
@@ -1134,59 +1134,59 @@
     },
     {
       "id": "A20-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P016",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P020",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P022",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P025",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P026",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A20-P034",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "Gegenprüfung ausstehend"
     },
     {
       "id": "A21-P002",
@@ -2514,18 +2514,6 @@
       }
     }
   },
-  "review_summary": {
-    "result": "CROSS_CHECKED",
-    "reviewer": "independent",
-    "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
-    "scope": "24 Berichte, 155 eindeutige D-Pfade/OIDs, 18377 Zeilen, 748598 Bytes, 35 verknüpfte Befunde. 288 Bewertungen genau einmal je K. Wiederholt wurden Schema-Minima und Negativfälle, Ajv-Fehler (Katalog mit Zusatz-LF), FrozenSet, Importfehler, alle drei HTTP-Tests, Worker 5/5, Backpressure und Metriken 2/3 (V8 typbereinigt, flache Kopie), Mapper 3/3, Renderer 7/7, Migrationsclient, fünf Go-Paarkontrollen, ZIP-Zeiteffekt und Nova-Start mit realem Symlink.",
-    "limitations": "Keine unabhängige Wiederholung der neuen TLS-/Preview-Läufe. Kein vollständiger CI-, Go-, pip-, Browser-, DB-, cgroup-, Image- oder Produktionslauf. Keine technische Freigabe."
-  },
-  "next_checks": [
-    "A19-P021 zusätzliche Teilproben vor einer späteren Aufwertung unabhängig wiederholen. Zwei Common-Installationen zu je 37 Paketen und Vergleich laut Fachautor erfolgreich. Semgrep-Nova und Buster weiterhin offen. Keine Wertungsänderung.",
-    "A19 Buildskript zusätzlich mit Go-Ersatz und Originalsummen an sechs Zielen kontrolliert, noch keine Kompilierung. Kein Einbezug als technischer PASS.",
-    "Zusatzlauf Python 3.11 mit synthetischen Wheels und richtigem Hash laut Fachautor zweimal erfolgreich, pip check erfolgreich. Keine vollständige Installation von Semgrep-Nova oder Buster bestätigt. Keine Aufwertung."
-  ],
   "history_R2": {
     "head": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
     "counts": {
@@ -4265,68 +4253,122 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "STOPPED",
-  "next": null,
-  "resume": "Auftragsgrenze erreicht. Keine weiteren Gebiete ohne neuen Auftrag. Offene Nachweise gemäss Paketberichten.",
-  "dependency_check": {
-    "heads_main_audit_S1_S5": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "c26e248e00930834ec49c932e29055711248d6d2",
-      "edca84fbadf64f9daba8652f51657cf9b50c030c",
-      "f7ddba4300e34f59f668a9f893614dc4e06658e5",
-      "56a2bbc0b106000cd403208f58000618961ce3aa",
-      "15be9100baa37e12ec362be0176fd721bf578a34"
-    ],
-    "confirmed": {
-      "A03": 28,
-      "A04": 28,
-      "A05": 7,
-      "A06": 3
+  "state": "IN_PROGRESS",
+  "next": "A08-P002",
+  "resume": "Nur A08-P002 und sieben A20-Pakete.",
+  "history_R4": {
+    "current_section": {
+      "files": 54,
+      "lines": 5988,
+      "bytes": 377010,
+      "packages": 8,
+      "findings": 21,
+      "criteria": {
+        "PASS": 32,
+        "FINDING": 43,
+        "BLOCKED": 19,
+        "N/A": 2
+      },
+      "ids": [
+        "A07-P005",
+        "A16-P004",
+        "A17-P004",
+        "A17-P009",
+        "A18-P002",
+        "A18-P003",
+        "A18-P014",
+        "A18-P020"
+      ],
+      "heads_before_status": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "7c07daa1c9af1c3225fdb651c5def62c90726156",
+        "935aabfb999822e7ad3c19be669336a9ca9acd49",
+        "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+        "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+        "574ac1cb2920f9483e538732a2ff92d82d369b06",
+        "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+      ],
+      "confirmed": 8,
+      "drift": "D→E 39 Pfade, keine direkte Paketänderung. Buster-Jobs und Releases bei Versionswechsel separat prüfen.",
+      "limits": "Executor offline. Teilprüfungen in V8 und per GitHub, offene Laufproben im jeweiligen Bericht. Keine Produktänderung.",
+      "review_summary": {
+        "reviewer": "independent S5 review",
+        "commit": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle acht Berichte unverändert gegenüber geprüftem Commit je Paket, 54 D-OIDs, 5988 Z, 377010 B, 96 Kriterien 32 PASS / 43 FINDING / 19 BLOCKED / 2 N/A. 21 Befunde (10 P2 und 11 P3). Registerkopf korrekt, alte Zeilen unverändert, keine doppelten Schlüssel. S5 neu 32 Pakete, 209 Pfade, 24365 Z, 1125608 B, 56 Befunde, über alle 32 Berichte 191 PASS / 115 FINDING / 68 BLOCKED / 10 N/A.",
+        "limitations": "Nicht wiederholte Prüfungen siehe jeweiliges review.scope. Keine Produktfreigabe."
+      },
+      "predecessors": "Status und Belegzuordnung aller 66 Vorgänger unverändert, 66 Vorgängerberichte und acht eigene Berichte am jeweiligen Commit mit den angegebenen Spitzen blobgleich."
     },
-    "method": "Sollmengen aus packages.csv exakt und eindeutig, CROSS_CHECKED, review.commit = evidence_commit, erreichbar und Bericht unverändert. Unabhängig bestätigt. A01/A02 zentral REVIEWED. Q019/Q038 bleibt bei S1."
-  },
-  "current_section": {
-    "files": 54,
-    "lines": 5988,
-    "bytes": 377010,
-    "packages": 8,
-    "findings": 21,
-    "criteria": {
-      "PASS": 32,
-      "FINDING": 43,
-      "BLOCKED": 19,
-      "N/A": 2
+    "dependency_check": {
+      "heads_main_audit_S1_S5": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "7c07daa1c9af1c3225fdb651c5def62c90726156",
+        "c26e248e00930834ec49c932e29055711248d6d2",
+        "edca84fbadf64f9daba8652f51657cf9b50c030c",
+        "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "56a2bbc0b106000cd403208f58000618961ce3aa",
+        "15be9100baa37e12ec362be0176fd721bf578a34"
+      ],
+      "confirmed": {
+        "A03": 28,
+        "A04": 28,
+        "A05": 7,
+        "A06": 3
+      },
+      "method": "Sollmengen aus packages.csv exakt und eindeutig, CROSS_CHECKED, review.commit = evidence_commit, erreichbar und Bericht unverändert. Unabhängig bestätigt. A01/A02 zentral REVIEWED. Q019/Q038 bleibt bei S1."
     },
-    "ids": [
-      "A07-P005",
-      "A16-P004",
-      "A17-P004",
-      "A17-P009",
-      "A18-P002",
-      "A18-P003",
-      "A18-P014",
-      "A18-P020"
+    "next_checks": [
+      "A19-P021 zusätzliche Teilproben vor einer späteren Aufwertung unabhängig wiederholen. Zwei Common-Installationen zu je 37 Paketen und Vergleich laut Fachautor erfolgreich. Semgrep-Nova und Buster weiterhin offen. Keine Wertungsänderung.",
+      "A19 Buildskript zusätzlich mit Go-Ersatz und Originalsummen an sechs Zielen kontrolliert, noch keine Kompilierung. Kein Einbezug als technischer PASS.",
+      "Zusatzlauf Python 3.11 mit synthetischen Wheels und richtigem Hash laut Fachautor zweimal erfolgreich, pip check erfolgreich. Keine vollständige Installation von Semgrep-Nova oder Buster bestätigt. Keine Aufwertung."
     ],
-    "heads_before_status": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "935aabfb999822e7ad3c19be669336a9ca9acd49",
-      "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
-      "72e4e10444d6699f1ae418623a8a7b943d5afc38",
-      "574ac1cb2920f9483e538732a2ff92d82d369b06",
-      "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
-    ],
-    "confirmed": 8,
-    "drift": "D→E 39 Pfade, keine direkte Paketänderung. Buster-Jobs und Releases bei Versionswechsel separat prüfen.",
-    "limits": "Executor offline. Teilprüfungen in V8 und per GitHub, offene Laufproben im jeweiligen Bericht. Keine Produktänderung.",
     "review_summary": {
-      "reviewer": "independent S5 review",
-      "commit": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
       "result": "CROSS_CHECKED",
-      "scope": "Alle acht Berichte unverändert gegenüber geprüftem Commit je Paket, 54 D-OIDs, 5988 Z, 377010 B, 96 Kriterien 32 PASS / 43 FINDING / 19 BLOCKED / 2 N/A. 21 Befunde (10 P2 und 11 P3). Registerkopf korrekt, alte Zeilen unverändert, keine doppelten Schlüssel. S5 neu 32 Pakete, 209 Pfade, 24365 Z, 1125608 B, 56 Befunde, über alle 32 Berichte 191 PASS / 115 FINDING / 68 BLOCKED / 10 N/A.",
-      "limitations": "Nicht wiederholte Prüfungen siehe jeweiliges review.scope. Keine Produktfreigabe."
-    },
-    "predecessors": "Status und Belegzuordnung aller 66 Vorgänger unverändert, 66 Vorgängerberichte und acht eigene Berichte am jeweiligen Commit mit den angegebenen Spitzen blobgleich."
+      "reviewer": "independent",
+      "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "scope": "24 Berichte, 155 eindeutige D-Pfade/OIDs, 18377 Zeilen, 748598 Bytes, 35 verknüpfte Befunde. 288 Bewertungen genau einmal je K. Wiederholt wurden Schema-Minima und Negativfälle, Ajv-Fehler (Katalog mit Zusatz-LF), FrozenSet, Importfehler, alle drei HTTP-Tests, Worker 5/5, Backpressure und Metriken 2/3 (V8 typbereinigt, flache Kopie), Mapper 3/3, Renderer 7/7, Migrationsclient, fünf Go-Paarkontrollen, ZIP-Zeiteffekt und Nova-Start mit realem Symlink.",
+      "limitations": "Keine unabhängige Wiederholung der neuen TLS-/Preview-Läufe. Kein vollständiger CI-, Go-, pip-, Browser-, DB-, cgroup-, Image- oder Produktionslauf. Keine technische Freigabe."
+    }
+  },
+  "dependency_check": {
+    "heads": [
+      [
+        "main",
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "Update production Argo applications"
+      ],
+      [
+        "audit/phase-0-fc0d0764",
+        "7c07daa1c9af1c3225fdb651c5def62c90726156",
+        "docs(audit): verify phase 2.2.1 evidence and record remaining CI depen"
+      ],
+      [
+        "audit/p2-7c07daa1-s1",
+        "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
+        "S1 · Prüfstand und Belegzuordnung (36 Pakete)"
+      ],
+      [
+        "audit/p2-7c07daa1-s2",
+        "079df7789a7161062477be5189da4e3ab144447f",
+        "S2 · Abschluss A07 A16 A17 A18"
+      ],
+      [
+        "audit/p2-7c07daa1-s3",
+        "89461540d2d685c5088cc105ca5c2c8d3a10576c",
+        "S3 · Auftragsgrenze und Abschlussprüfungen"
+      ],
+      [
+        "audit/p2-7c07daa1-s4",
+        "2901a3e4dae0466c88dd62b67db2f08976524b70",
+        "S4 · A07/A16/A17/A18 unabhängig CROSS_CHECKED · 34 von 147 · Auftragsg"
+      ],
+      [
+        "audit/p2-7c07daa1-s5",
+        "926349967999b3e41ff3ead4ee059367d42e4597",
+        "S5 · 8 von acht Paketen unabhängig bestätigt · Auftragsgrenze erreicht"
+      ]
+    ],
+    "verified": "A01/A02 zentral REVIEWED, K08 A01-P001 bleibt separat S1. Alle fünf Stränge ab 7c07daa1 auf D. 176 eindeutige CROSS_CHECKED, review.commit = evidence_commit, result bestätigt, Vorfahr und git diff --quiet bis zur jeweiligen Spitze pro Bericht. A03/04/05/06/07/15/16/17/18/19 vollständig 28/28/7/3/6/30/5/14/21/34. A08 verlangt A05+A07, A20 A18+A19. Keine entscheidungsrelevante Abweichung. D→E separat, betroffen values.yaml und main.go (Preview/Playwright)."
   }
 }
