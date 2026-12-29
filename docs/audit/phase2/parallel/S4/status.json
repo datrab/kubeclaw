@@ -15,35 +15,35 @@
   "packages": [
     {
       "id": "A03-P020",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P020.md",
+      "evidence_commit": "90986cb34b010d3d9eecc6db70ccdac96f62cb26",
       "review": null,
-      "remaining": "Belege und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung. Externe Leser und vollständiger TS/Go-Nachlauf offen."
     },
     {
       "id": "A03-P021",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P021.md",
+      "evidence_commit": "937ff3ce30c2cf05e0294fe438b1f9fc76afc71f",
       "review": null,
-      "remaining": "Belege und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung. Externe Leser und vollständiger TS/Go-Nachlauf offen."
     },
     {
       "id": "A03-P022",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P022.md",
+      "evidence_commit": "f26468154b8cdf5fd2c83c0b09ac1ce68b61d060",
       "review": null,
-      "remaining": "Belege und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung. Externe Leser und vollständiger TS/Go-Nachlauf offen."
     },
     {
       "id": "A03-P023",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P023.md",
+      "evidence_commit": "69c5e162d08255a5e32e0cdb3438b4be770309f9",
       "review": null,
-      "remaining": "Belege und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung. Externe Leser und vollständiger TS/Go-Nachlauf offen."
     },
     {
       "id": "A04-P002",
@@ -1189,5 +1189,6 @@
       "review": null,
       "remaining": "Vorgänger gemäss packages.csv"
     }
-  ]
+  ],
+  "state": "PENDING_REVIEW"
 }
