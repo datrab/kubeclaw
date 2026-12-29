@@ -193,12 +193,12 @@
       "report": "docs/audit/phase2/parallel/S2/A05-P001.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7",
+        "commit": "9e3a18ff67291723d4774b9533efe8c949842907",
         "result": "CROSS_CHECKED",
-        "scope": "1 Datei/93 Zeilen, 11 PASS/1 BLOCKED, AC1 17/17 effektive Pins, AC5 unabhängig 93/93 h1 und Negativkontrolle, AC6 Autorenlauf eingesehen, AC6 unabhängig Go 1.27.5 GOPROXY=off GOMAXPROCS=2 verify erfolgreich, tidy -diff Exit 0 und OID unverändert. Kein vollständiger Neubau, abgeschlossener Race-Lauf, eigenständiger Nachdownload oder NRI-Installation."
+        "scope": "1 Blob, 93 Zeilen, 8’639 Bytes, 12 PASS bezogen auf Lock. AC5 93/93 h1 und Negativkontrolle, AC6 Verify und tidy -diff 0 unabhängig. AC7 beide Autorenartefakte unabhängig nachgerechnet, je 8660221 Bytes und identischer SHA256 12204f7b…a8a39. AC8 Race selbst ebenfalls 4/5 und 6 Launcher-Subtests grün, main_test.go:173 NATIVE_NRI_POLICY_NOT_TRUSTED. Ohne Wiederholung der Builds, externen Auflösung, Root-Fall oder NRI-Installation. Kein Laufzeiturteil."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+      "evidence_commit": "9e3a18ff67291723d4774b9533efe8c949842907"
     },
     {
       "id": "A05-P002",
@@ -428,12 +428,12 @@
       "report": "docs/audit/phase2/parallel/S2/A15-P028.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7",
+        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
         "result": "CROSS_CHECKED",
-        "scope": "12 Dateien/1’113 Zeilen, 8 PASS/3 FINDING/1 BLOCKED. Katalog 9+1 und CSV korrigiert, AC28-D 77 grün und zwei Dateifehler, AC28-B Filter 7/7 sowie AC28-C Objektkopie und ENOENT bestätigt, kein nativer SQL-Restore oder vollständiger Chat-/Storage-Nachweis. K09 keine Leistungsfreigabe. Zusätzlicher separater TAP-Lauf session-chat SIGKILL, Storage nach erster Migration am äusseren Zeitlimit 80 s (124). Keine gesicherte Ursache."
+        "scope": "9 PASS/3 FINDING mit verifizierten Test-OIDs. Katalog 9+1 und CSV korrigiert, AC28-D 77 grün und zwei Dateifehler, AC28-B Filter 7/7 sowie AC28-C Objektkopie und ENOENT bestätigt, kein nativer SQL-Restore. AC28-E selbst wiederholt, session-chat 4/4 (12286 ms), storage 4/4 (7310 ms), Exit 0/0. Alle 83 Fälle unabhängig über mehrere Läufe erfolgreich. Kein grüner Einzelgesamtlauf."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
+      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
     },
     {
       "id": "A16-P003",
@@ -505,12 +505,12 @@
       "report": "docs/audit/phase2/parallel/S2/A19-P005.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "709da8653f2e3c75b7f29f15aa72af68487f3684",
+        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
         "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 214 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+        "scope": "11 PASS/1 BLOCKED K09. Alle 5 Regenerat-OIDs und vollständigen Mengen, 836 Sätze nur in D, 0 neu oder abweichend, 502 Pinpaare und tidy-Zeilen aus den Diffs bestätigt. 610/544 Paare aus den JSON-Protokollen geprüft. Kubectl ohne Cluster mit --client v1.35.12 und unbekannter Option 1 bestätigt. AC4 Buildpfade zuvor mit protokolliertem go positiv und negativ geprüft. Keine Wiederholung nativer Builds, kalter Auflösung, externer Quellen. Kein Herkunfts-, Durchsatz- oder Imageurteil."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "709da8653f2e3c75b7f29f15aa72af68487f3684"
+      "evidence_commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
     },
     {
       "id": "A19-P009",
@@ -518,12 +518,12 @@
       "report": "docs/audit/phase2/parallel/S2/A19-P009.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434",
+        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
         "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 34 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 34 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe. Nachprüfung 267d7c0d: Modullogs und --version 3.4.0+dev bzw. v3.15.0 bestätigt. Nova-Tools identische D-Dateien, Installationslog 170 und depcruise/knip/jscpd unabhängig 18.9.1/6.55.0/5.4.3. Kein erneuter Bau, npm ci oder Kaltstart. Aktuell 11 PASS/1 BLOCKED K09."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
+      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
     },
     {
       "id": "A19-P011",
@@ -531,12 +531,12 @@
       "report": "docs/audit/phase2/parallel/S2/A19-P011.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "9260d01b853147e43a6c98b0188cd9808439446f",
+        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
         "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 6 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 6 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe. Nachprüfung 267d7c0d: Modullogs und --version 3.4.0+dev bzw. v3.15.0 bestätigt. Nova-Tools identische D-Dateien, Installationslog 170 und depcruise/knip/jscpd unabhängig 18.9.1/6.55.0/5.4.3. Kein erneuter Bau, npm ci oder Kaltstart. Aktuell 11 PASS/1 BLOCKED K09."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "9260d01b853147e43a6c98b0188cd9808439446f"
+      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
     },
     {
       "id": "A19-P012",
@@ -544,12 +544,12 @@
       "report": "docs/audit/phase2/parallel/S2/A19-P012.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948",
+        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
         "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 165 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+        "scope": "11 PASS/1 BLOCKED K09. Alle 5 Regenerat-OIDs und vollständigen Mengen, 836 Sätze nur in D, 0 neu oder abweichend, 502 Pinpaare und tidy-Zeilen aus den Diffs bestätigt. 610/544 Paare aus den JSON-Protokollen geprüft. Kubectl ohne Cluster mit --client v1.35.12 und unbekannter Option 1 bestätigt. AC4 Buildpfade zuvor mit protokolliertem go positiv und negativ geprüft. Keine Wiederholung nativer Builds, kalter Auflösung, externer Quellen. Kein Herkunfts-, Durchsatz- oder Imageurteil."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
+      "evidence_commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
     },
     {
       "id": "A19-P015",
@@ -570,12 +570,12 @@
       "report": "docs/audit/phase2/parallel/S2/A19-P017.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "da577b40282f9c981b12205871c83305880d18be",
+        "commit": "267d7c0d34ccae3548c9a051d80765bed584fec6",
         "result": "CROSS_CHECKED",
-        "scope": "1/19, 11 PASS/1 BLOCKED. AC1 alle zwölf dreifach gebunden, ajv/ws einzeln erkannt, AC2 131 identische/88 fehlende Cache-Archive. Kein npm ci oder CLI-Lauf. Nur Paketbeleg, keine Gebietsfreigabe."
+        "scope": "1/19, 11 PASS/1 BLOCKED. AC1 alle zwölf dreifach gebunden, ajv/ws einzeln erkannt, AC2 131 identische/88 fehlende Cache-Archive. Kein npm ci oder CLI-Lauf. Nur Paketbeleg, keine Gebietsfreigabe. Nachprüfung 267d7c0d: Modullogs und --version 3.4.0+dev bzw. v3.15.0 bestätigt. Nova-Tools identische D-Dateien, Installationslog 170 und depcruise/knip/jscpd unabhängig 18.9.1/6.55.0/5.4.3. Kein erneuter Bau, npm ci oder Kaltstart. Aktuell 12 PASS."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "da577b40282f9c981b12205871c83305880d18be"
+      "evidence_commit": "267d7c0d34ccae3548c9a051d80765bed584fec6"
     },
     {
       "id": "A19-P027",
@@ -583,12 +583,12 @@
       "report": "docs/audit/phase2/parallel/S2/A19-P027.md",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "df96cd5799392fe05a2964a00226e5efcf016603",
+        "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
         "result": "CROSS_CHECKED",
-        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 83 require-Paare inkl. 3 Negativproben. Ops main.go identisch, getrennte Pins. AC2 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+        "scope": "11 PASS/1 BLOCKED K09. Alle 5 Regenerat-OIDs und vollständigen Mengen, 836 Sätze nur in D, 0 neu oder abweichend, 502 Pinpaare und tidy-Zeilen aus den Diffs bestätigt. 610/544 Paare aus den JSON-Protokollen geprüft. Kubectl ohne Cluster mit --client v1.35.12 und unbekannter Option 1 bestätigt. AC4 Buildpfade zuvor mit protokolliertem go positiv und negativ geprüft. Keine Wiederholung nativer Builds, kalter Auflösung, externer Quellen. Kein Herkunfts-, Durchsatz- oder Imageurteil."
       },
       "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
-      "evidence_commit": "df96cd5799392fe05a2964a00226e5efcf016603"
+      "evidence_commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90"
     },
     {
       "id": "A20-P001",
@@ -1390,9 +1390,9 @@
     ],
     "cross_checked": 29,
     "criteria": {
-      "PASS": 265,
+      "PASS": 273,
       "FINDING": 62,
-      "BLOCKED": 16,
+      "BLOCKED": 8,
       "N/A": 5
     }
   },
@@ -1881,7 +1881,7 @@
     ]
   },
   "state": "PENDING_REVIEW",
-  "resume": "Gesamtabgleich der 15 neuen Paketbelege einschliesslich Nachtrag ausstehend. S5 nach Neubewertung wieder bestätigt. Alle offenen Gebiete erneut prüfen.",
+  "resume": "Gesamtprüfung der erneuerten Teilbelege und Linux-Nachträge ausstehend. A03 und A04 nach S5-Neubewertung wieder bestätigt.",
   "gate_initial": {
     "A03": {
       "area": "A03",
@@ -2604,15 +2604,13 @@
     "A07": {
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ]
     },
     "A09": {
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ],
       "A08": [
         "A08-P001",
@@ -2666,9 +2664,6 @@
       ]
     },
     "A12": {
-      "A05": [
-        "A05-P006"
-      ],
       "A09": [
         "A09-P001",
         "A09-P002",
@@ -2728,24 +2723,22 @@
     "A16": {
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ]
     },
     "A17": {
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ]
     },
     "A18": {
       "A06": [
         "A06-P001",
-        "A06-P002",
-        "A06-P003"
+        "A06-P002"
       ]
     },
+    "A19": {},
     "A20": {
       "A18": [
         "A18-P001",
@@ -2769,9 +2762,19 @@
         "A18-P019",
         "A18-P020",
         "A18-P021"
+      ],
+      "A19": [
+        "A19-P005",
+        "A19-P012",
+        "A19-P027"
       ]
     },
     "A21": {
+      "A19": [
+        "A19-P005",
+        "A19-P012",
+        "A19-P027"
+      ],
       "A20": [
         "A20-P001",
         "A20-P002",
@@ -3631,5 +3634,12 @@
         "A23-P133"
       ]
     }
+  },
+  "addendum": {
+    "report": "docs/audit/phase2/parallel/S2/Nachtrag-Linux.md",
+    "commit": "7c876aa797df4206cd9d965ebcfbf8970a553c90",
+    "reviewer": "kontrolle",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle fünf Modulauflösungen, Differenzen und Korrekturen. A04-P024 AC24-D 0/0 unabhängig bestätigt, A04-Zähler historisch unverändert. Kein nativer Redis-, Datenbank- oder Agent-Bridge-Lauf des Nachtrags wiederholt."
   }
 }
