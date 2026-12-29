@@ -1,0 +1,1225 @@
+{
+  "strand": "S3",
+  "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "next": "A03-P002",
+  "packages": [
+    {
+      "id": "A03-P002",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Nachweise und Gegenprüfung"
+    },
+    {
+      "id": "A03-P014",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Nachweise und Gegenprüfung"
+    },
+    {
+      "id": "A03-P015",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Nachweise und Gegenprüfung"
+    },
+    {
+      "id": "A03-P018",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Nachweise und Gegenprüfung"
+    },
+    {
+      "id": "A03-P019",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Nachweise und Gegenprüfung"
+    },
+    {
+      "id": "A04-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A04-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A04-P009",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A04-P015",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A04-P027",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A04-P028",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A05-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A06-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A07-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A08-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A09-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A09-P007",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A09-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A10-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A11-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A11-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A11-P009",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A11-P017",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A12-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A12-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A12-P011",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A13-P008",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A13-P009",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A13-P012",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A13-P015",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A14-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A14-P009",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A15-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A15-P019",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A15-P020",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A15-P024",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A15-P025",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A15-P026",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A16-P002",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A17-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A17-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A17-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A18-P008",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A18-P010",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A18-P015",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A18-P019",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P001",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P018",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P019",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P020",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P025",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A19-P034",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P015",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P018",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P030",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P032",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P035",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A20-P036",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P005",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P009",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P013",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P017",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P022",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P027",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P032",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P037",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P042",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P047",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P052",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P057",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P062",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P067",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P072",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P077",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P082",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P087",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P092",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P097",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P102",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P115",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P116",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A21-P121",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P011",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P012",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P016",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P017",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P022",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P027",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P028",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P040",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P047",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P051",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P059",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P063",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P074",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P083",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P090",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P094",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P098",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P103",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P111",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P114",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P115",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P117",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P121",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P124",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P137",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P139",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P141",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P143",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P152",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P153",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P155",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A22-P157",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P003",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P006",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P020",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P027",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P032",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P036",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P039",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P042",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P048",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P055",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P058",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P070",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P073",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P074",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P075",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P082",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P084",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P085",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P092",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P094",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P095",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P101",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P104",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P106",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P107",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P114",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P117",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P120",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P128",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A23-P132",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A24-P008",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A24-P009",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A24-P015",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A24-P019",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    },
+    {
+      "id": "A24-P021",
+      "status": "OPEN",
+      "report": null,
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Vorgänger laut areas.csv und packages.csv"
+    }
+  ]
+}
