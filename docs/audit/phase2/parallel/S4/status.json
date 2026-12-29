@@ -3,16 +3,21 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "previous_status": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-  "state": "PENDING_REVIEW",
-  "next_package": "R2 Gesamtprüfung",
+  "state": "IN_PROGRESS",
+  "next_package": "A07-P004",
   "packages": [
     {
       "id": "A03-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A03-P020.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -31,11 +36,16 @@
     },
     {
       "id": "A03-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A03-P021.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -54,11 +64,16 @@
     },
     {
       "id": "A03-P022",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A03-P022.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -77,11 +92,16 @@
     },
     {
       "id": "A03-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A03-P023.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -100,11 +120,16 @@
     },
     {
       "id": "A04-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P002.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -123,11 +148,16 @@
     },
     {
       "id": "A04-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P004.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K08, K11 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -149,11 +179,16 @@
     },
     {
       "id": "A04-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P008.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -172,11 +207,16 @@
     },
     {
       "id": "A04-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P013.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -195,11 +235,16 @@
     },
     {
       "id": "A04-P022",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P022.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -218,11 +263,16 @@
     },
     {
       "id": "A05-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K08, K09 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -244,11 +294,16 @@
     },
     {
       "id": "A06-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A06-P002.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -271,7 +326,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A08-P001",
@@ -279,7 +334,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A05 A07"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A07"
     },
     {
       "id": "A09-P004",
@@ -287,7 +342,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06 A08"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A08"
     },
     {
       "id": "A09-P008",
@@ -295,7 +350,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06 A08"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A08"
     },
     {
       "id": "A09-P011",
@@ -303,7 +358,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06 A08"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A08"
     },
     {
       "id": "A10-P003",
@@ -311,7 +366,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09"
     },
     {
       "id": "A11-P004",
@@ -319,7 +374,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10"
     },
     {
       "id": "A11-P006",
@@ -327,7 +382,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10"
     },
     {
       "id": "A11-P008",
@@ -335,7 +390,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10"
     },
     {
       "id": "A11-P015",
@@ -343,7 +398,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10"
     },
     {
       "id": "A12-P006",
@@ -351,7 +406,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A05 A09"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09"
     },
     {
       "id": "A12-P013",
@@ -359,7 +414,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A05 A09"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09"
     },
     {
       "id": "A12-P014",
@@ -367,7 +422,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A05 A09"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09"
     },
     {
       "id": "A13-P001",
@@ -375,7 +430,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A12"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A12"
     },
     {
       "id": "A13-P006",
@@ -383,7 +438,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A12"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A12"
     },
     {
       "id": "A13-P013",
@@ -391,7 +446,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A12"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A12"
     },
     {
       "id": "A13-P018",
@@ -399,7 +454,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A12"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A12"
     },
     {
       "id": "A14-P002",
@@ -407,7 +462,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09"
     },
     {
       "id": "A14-P006",
@@ -415,15 +470,20 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09"
     },
     {
       "id": "A15-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P001.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K04, K06, K07, K12 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -447,11 +507,16 @@
     },
     {
       "id": "A15-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P003.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K04, K11, K12 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -474,11 +539,16 @@
     },
     {
       "id": "A15-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P004.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K05, K09 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -500,11 +570,16 @@
     },
     {
       "id": "A15-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P005.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -523,11 +598,16 @@
     },
     {
       "id": "A15-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P006.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K04, K12 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -549,11 +629,16 @@
     },
     {
       "id": "A15-P029",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A15-P029.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K07, K08, K09, K10, K11 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -582,7 +667,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A17-P001",
@@ -590,7 +675,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A17-P011",
@@ -598,7 +683,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A17-P012",
@@ -606,7 +691,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A18-P001",
@@ -614,7 +699,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A18-P006",
@@ -622,7 +707,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A18-P007",
@@ -630,7 +715,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A18-P013",
@@ -638,7 +723,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A18-P021",
@@ -646,15 +731,20 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A06"
+      "remaining": "Vorgänger vollständig, offen für Erstprüfung."
     },
     {
       "id": "A19-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P002.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -673,11 +763,16 @@
     },
     {
       "id": "A19-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P003.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -696,11 +791,16 @@
     },
     {
       "id": "A19-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P004.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -719,11 +819,16 @@
     },
     {
       "id": "A19-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P010.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -742,11 +847,16 @@
     },
     {
       "id": "A19-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P016.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -765,11 +875,16 @@
     },
     {
       "id": "A19-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P023.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K08, K09, K11 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -792,11 +907,16 @@
     },
     {
       "id": "A19-P026",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P026.md",
-      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
-      "review": null,
-      "remaining": "R2-Gegenprüfung ausstehend",
+      "evidence_commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "review": {
+        "reviewer": "independent S4 review",
+        "result": "CROSS_CHECKED",
+        "commit": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "scope": "DT-Labs R2, K01–K12, Quellen und Übergaben. Einzelheiten und Grenzen siehe review_summary."
+      },
+      "remaining": "K11 weiter offen. Befunde und Nachweisgrenzen siehe Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -821,7 +941,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A20-P005",
@@ -829,7 +949,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A20-P006",
@@ -837,7 +957,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A20-P010",
@@ -845,7 +965,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A20-P023",
@@ -853,7 +973,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A20-P024",
@@ -861,7 +981,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A20-P031",
@@ -869,7 +989,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A18 A19"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
     },
     {
       "id": "A21-P007",
@@ -877,7 +997,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P010",
@@ -885,7 +1005,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P014",
@@ -893,7 +1013,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P018",
@@ -901,7 +1021,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P023",
@@ -909,7 +1029,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P028",
@@ -917,7 +1037,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P033",
@@ -925,7 +1045,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P038",
@@ -933,7 +1053,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P043",
@@ -941,7 +1061,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P048",
@@ -949,7 +1069,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P053",
@@ -957,7 +1077,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P058",
@@ -965,7 +1085,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P063",
@@ -973,7 +1093,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P068",
@@ -981,7 +1101,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P073",
@@ -989,7 +1109,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P078",
@@ -997,7 +1117,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P083",
@@ -1005,7 +1125,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P088",
@@ -1013,7 +1133,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P093",
@@ -1021,7 +1141,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P098",
@@ -1029,7 +1149,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P103",
@@ -1037,7 +1157,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P111",
@@ -1045,7 +1165,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P119",
@@ -1053,7 +1173,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A21-P122",
@@ -1061,7 +1181,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A19 A20"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A20"
     },
     {
       "id": "A22-P007",
@@ -1069,7 +1189,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P010",
@@ -1077,7 +1197,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P013",
@@ -1085,7 +1205,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P014",
@@ -1093,7 +1213,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P020",
@@ -1101,7 +1221,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P031",
@@ -1109,7 +1229,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P032",
@@ -1117,7 +1237,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P033",
@@ -1125,7 +1245,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P036",
@@ -1133,7 +1253,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P044",
@@ -1141,7 +1261,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P046",
@@ -1149,7 +1269,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P050",
@@ -1157,7 +1277,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P056",
@@ -1165,7 +1285,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P062",
@@ -1173,7 +1293,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P066",
@@ -1181,7 +1301,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P067",
@@ -1189,7 +1309,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P068",
@@ -1197,7 +1317,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P087",
@@ -1205,7 +1325,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P092",
@@ -1213,7 +1333,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P101",
@@ -1221,7 +1341,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P102",
@@ -1229,7 +1349,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P107",
@@ -1237,7 +1357,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P112",
@@ -1245,7 +1365,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P123",
@@ -1253,7 +1373,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P130",
@@ -1261,7 +1381,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P132",
@@ -1269,7 +1389,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P133",
@@ -1277,7 +1397,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P136",
@@ -1285,7 +1405,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P142",
@@ -1293,7 +1413,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P154",
@@ -1301,7 +1421,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A22-P156",
@@ -1309,7 +1429,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A10 A11 A12 A13 A14 A21"
     },
     {
       "id": "A23-P005",
@@ -1317,7 +1437,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P007",
@@ -1325,7 +1445,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P010",
@@ -1333,7 +1453,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P013",
@@ -1341,7 +1461,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P019",
@@ -1349,7 +1469,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P022",
@@ -1357,7 +1477,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P026",
@@ -1365,7 +1485,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P040",
@@ -1373,7 +1493,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P045",
@@ -1381,7 +1501,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P046",
@@ -1389,7 +1509,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P053",
@@ -1397,7 +1517,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P054",
@@ -1405,7 +1525,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P063",
@@ -1413,7 +1533,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P067",
@@ -1421,7 +1541,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P076",
@@ -1429,7 +1549,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P090",
@@ -1437,7 +1557,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P096",
@@ -1445,7 +1565,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P097",
@@ -1453,7 +1573,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P098",
@@ -1461,7 +1581,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P099",
@@ -1469,7 +1589,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P100",
@@ -1477,7 +1597,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P102",
@@ -1485,7 +1605,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P105",
@@ -1493,7 +1613,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P109",
@@ -1501,7 +1621,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P110",
@@ -1509,7 +1629,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P112",
@@ -1517,7 +1637,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P127",
@@ -1525,7 +1645,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P131",
@@ -1533,7 +1653,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A23-P133",
@@ -1541,7 +1661,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A09 A21 A22"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A09 A21 A22"
     },
     {
       "id": "A24-P012",
@@ -1549,7 +1669,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A22 A23"
     },
     {
       "id": "A24-P013",
@@ -1557,7 +1677,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A22 A23"
     },
     {
       "id": "A24-P014",
@@ -1565,7 +1685,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A22 A23"
     },
     {
       "id": "A24-P020",
@@ -1573,7 +1693,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
+      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A22 A23"
     }
   ],
   "gate": {
@@ -1678,23 +1798,1242 @@
       "A01",
       "A02"
     ],
-    "result": "Neue Prüfung läuft. Historische Freigaben nicht fortschreiben."
+    "result": "DT-Labs-Neubewertung abgeschlossen. 106 Nachbarbelege bestätigt. A03 bis A06, A15 und A19 vollständig belegt. Zehn Pakete zur Erstprüfung verfügbar.",
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "c26e248e00930834ec49c932e29055711248d6d2",
+      "edca84fbadf64f9daba8652f51657cf9b50c030c",
+      "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+      "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "15be9100baa37e12ec362be0176fd721bf578a34"
+    ],
+    "missing_by_area": {
+      "A03": [],
+      "A04": [],
+      "A05": [],
+      "A06": [],
+      "A07": [
+        "A07-P001",
+        "A07-P002",
+        "A07-P003",
+        "A07-P004",
+        "A07-P005",
+        "A07-P006"
+      ],
+      "A08": [
+        "A08-P001",
+        "A08-P002",
+        "A08-P003"
+      ],
+      "A09": [
+        "A09-P001",
+        "A09-P002",
+        "A09-P003",
+        "A09-P004",
+        "A09-P005",
+        "A09-P006",
+        "A09-P007",
+        "A09-P008",
+        "A09-P009",
+        "A09-P010",
+        "A09-P011",
+        "A09-P012",
+        "A09-P013",
+        "A09-P014",
+        "A09-P015"
+      ],
+      "A10": [
+        "A10-P001",
+        "A10-P002",
+        "A10-P003",
+        "A10-P004",
+        "A10-P005"
+      ],
+      "A11": [
+        "A11-P001",
+        "A11-P002",
+        "A11-P003",
+        "A11-P004",
+        "A11-P005",
+        "A11-P006",
+        "A11-P007",
+        "A11-P008",
+        "A11-P009",
+        "A11-P010",
+        "A11-P011",
+        "A11-P012",
+        "A11-P013",
+        "A11-P014",
+        "A11-P015",
+        "A11-P016",
+        "A11-P017",
+        "A11-P018",
+        "A11-P019"
+      ],
+      "A12": [
+        "A12-P001",
+        "A12-P002",
+        "A12-P003",
+        "A12-P004",
+        "A12-P005",
+        "A12-P006",
+        "A12-P007",
+        "A12-P008",
+        "A12-P009",
+        "A12-P010",
+        "A12-P011",
+        "A12-P012",
+        "A12-P013",
+        "A12-P014",
+        "A12-P015"
+      ],
+      "A13": [
+        "A13-P001",
+        "A13-P002",
+        "A13-P003",
+        "A13-P004",
+        "A13-P005",
+        "A13-P006",
+        "A13-P007",
+        "A13-P008",
+        "A13-P009",
+        "A13-P010",
+        "A13-P011",
+        "A13-P012",
+        "A13-P013",
+        "A13-P014",
+        "A13-P015",
+        "A13-P016",
+        "A13-P017",
+        "A13-P018"
+      ],
+      "A14": [
+        "A14-P001",
+        "A14-P002",
+        "A14-P003",
+        "A14-P004",
+        "A14-P005",
+        "A14-P006",
+        "A14-P007",
+        "A14-P008",
+        "A14-P009",
+        "A14-P010"
+      ],
+      "A15": [],
+      "A16": [
+        "A16-P001",
+        "A16-P002",
+        "A16-P003",
+        "A16-P004",
+        "A16-P005"
+      ],
+      "A17": [
+        "A17-P001",
+        "A17-P002",
+        "A17-P003",
+        "A17-P004",
+        "A17-P005",
+        "A17-P006",
+        "A17-P007",
+        "A17-P008",
+        "A17-P009",
+        "A17-P010",
+        "A17-P011",
+        "A17-P012",
+        "A17-P013",
+        "A17-P014"
+      ],
+      "A18": [
+        "A18-P001",
+        "A18-P002",
+        "A18-P003",
+        "A18-P004",
+        "A18-P005",
+        "A18-P006",
+        "A18-P007",
+        "A18-P008",
+        "A18-P009",
+        "A18-P010",
+        "A18-P011",
+        "A18-P012",
+        "A18-P013",
+        "A18-P014",
+        "A18-P015",
+        "A18-P016",
+        "A18-P017",
+        "A18-P018",
+        "A18-P019",
+        "A18-P020",
+        "A18-P021"
+      ],
+      "A19": [],
+      "A20": [
+        "A20-P001",
+        "A20-P002",
+        "A20-P003",
+        "A20-P004",
+        "A20-P005",
+        "A20-P006",
+        "A20-P007",
+        "A20-P008",
+        "A20-P009",
+        "A20-P010",
+        "A20-P011",
+        "A20-P012",
+        "A20-P013",
+        "A20-P014",
+        "A20-P015",
+        "A20-P016",
+        "A20-P017",
+        "A20-P018",
+        "A20-P019",
+        "A20-P020",
+        "A20-P021",
+        "A20-P022",
+        "A20-P023",
+        "A20-P024",
+        "A20-P025",
+        "A20-P026",
+        "A20-P027",
+        "A20-P028",
+        "A20-P029",
+        "A20-P030",
+        "A20-P031",
+        "A20-P032",
+        "A20-P033",
+        "A20-P034",
+        "A20-P035",
+        "A20-P036"
+      ],
+      "A21": [
+        "A21-P001",
+        "A21-P002",
+        "A21-P003",
+        "A21-P004",
+        "A21-P005",
+        "A21-P006",
+        "A21-P007",
+        "A21-P008",
+        "A21-P009",
+        "A21-P010",
+        "A21-P011",
+        "A21-P012",
+        "A21-P013",
+        "A21-P014",
+        "A21-P015",
+        "A21-P016",
+        "A21-P017",
+        "A21-P018",
+        "A21-P019",
+        "A21-P020",
+        "A21-P021",
+        "A21-P022",
+        "A21-P023",
+        "A21-P024",
+        "A21-P025",
+        "A21-P026",
+        "A21-P027",
+        "A21-P028",
+        "A21-P029",
+        "A21-P030",
+        "A21-P031",
+        "A21-P032",
+        "A21-P033",
+        "A21-P034",
+        "A21-P035",
+        "A21-P036",
+        "A21-P037",
+        "A21-P038",
+        "A21-P039",
+        "A21-P040",
+        "A21-P041",
+        "A21-P042",
+        "A21-P043",
+        "A21-P044",
+        "A21-P045",
+        "A21-P046",
+        "A21-P047",
+        "A21-P048",
+        "A21-P049",
+        "A21-P050",
+        "A21-P051",
+        "A21-P052",
+        "A21-P053",
+        "A21-P054",
+        "A21-P055",
+        "A21-P056",
+        "A21-P057",
+        "A21-P058",
+        "A21-P059",
+        "A21-P060",
+        "A21-P061",
+        "A21-P062",
+        "A21-P063",
+        "A21-P064",
+        "A21-P065",
+        "A21-P066",
+        "A21-P067",
+        "A21-P068",
+        "A21-P069",
+        "A21-P070",
+        "A21-P071",
+        "A21-P072",
+        "A21-P073",
+        "A21-P074",
+        "A21-P075",
+        "A21-P076",
+        "A21-P077",
+        "A21-P078",
+        "A21-P079",
+        "A21-P080",
+        "A21-P081",
+        "A21-P082",
+        "A21-P083",
+        "A21-P084",
+        "A21-P085",
+        "A21-P086",
+        "A21-P087",
+        "A21-P088",
+        "A21-P089",
+        "A21-P090",
+        "A21-P091",
+        "A21-P092",
+        "A21-P093",
+        "A21-P094",
+        "A21-P095",
+        "A21-P096",
+        "A21-P097",
+        "A21-P098",
+        "A21-P099",
+        "A21-P100",
+        "A21-P101",
+        "A21-P102",
+        "A21-P103",
+        "A21-P104",
+        "A21-P105",
+        "A21-P106",
+        "A21-P107",
+        "A21-P108",
+        "A21-P109",
+        "A21-P110",
+        "A21-P111",
+        "A21-P112",
+        "A21-P113",
+        "A21-P114",
+        "A21-P115",
+        "A21-P116",
+        "A21-P117",
+        "A21-P118",
+        "A21-P119",
+        "A21-P120",
+        "A21-P121",
+        "A21-P122",
+        "A21-P123"
+      ],
+      "A22": [
+        "A22-P001",
+        "A22-P002",
+        "A22-P003",
+        "A22-P004",
+        "A22-P005",
+        "A22-P006",
+        "A22-P007",
+        "A22-P008",
+        "A22-P009",
+        "A22-P010",
+        "A22-P011",
+        "A22-P012",
+        "A22-P013",
+        "A22-P014",
+        "A22-P015",
+        "A22-P016",
+        "A22-P017",
+        "A22-P018",
+        "A22-P019",
+        "A22-P020",
+        "A22-P021",
+        "A22-P022",
+        "A22-P023",
+        "A22-P024",
+        "A22-P025",
+        "A22-P026",
+        "A22-P027",
+        "A22-P028",
+        "A22-P029",
+        "A22-P030",
+        "A22-P031",
+        "A22-P032",
+        "A22-P033",
+        "A22-P034",
+        "A22-P035",
+        "A22-P036",
+        "A22-P037",
+        "A22-P038",
+        "A22-P039",
+        "A22-P040",
+        "A22-P041",
+        "A22-P042",
+        "A22-P043",
+        "A22-P044",
+        "A22-P045",
+        "A22-P046",
+        "A22-P047",
+        "A22-P048",
+        "A22-P049",
+        "A22-P050",
+        "A22-P051",
+        "A22-P052",
+        "A22-P053",
+        "A22-P054",
+        "A22-P055",
+        "A22-P056",
+        "A22-P057",
+        "A22-P058",
+        "A22-P059",
+        "A22-P060",
+        "A22-P061",
+        "A22-P062",
+        "A22-P063",
+        "A22-P064",
+        "A22-P065",
+        "A22-P066",
+        "A22-P067",
+        "A22-P068",
+        "A22-P069",
+        "A22-P070",
+        "A22-P071",
+        "A22-P072",
+        "A22-P073",
+        "A22-P074",
+        "A22-P075",
+        "A22-P076",
+        "A22-P077",
+        "A22-P078",
+        "A22-P079",
+        "A22-P080",
+        "A22-P081",
+        "A22-P082",
+        "A22-P083",
+        "A22-P084",
+        "A22-P085",
+        "A22-P086",
+        "A22-P087",
+        "A22-P088",
+        "A22-P089",
+        "A22-P090",
+        "A22-P091",
+        "A22-P092",
+        "A22-P093",
+        "A22-P094",
+        "A22-P095",
+        "A22-P096",
+        "A22-P097",
+        "A22-P098",
+        "A22-P099",
+        "A22-P100",
+        "A22-P101",
+        "A22-P102",
+        "A22-P103",
+        "A22-P104",
+        "A22-P105",
+        "A22-P106",
+        "A22-P107",
+        "A22-P108",
+        "A22-P109",
+        "A22-P110",
+        "A22-P111",
+        "A22-P112",
+        "A22-P113",
+        "A22-P114",
+        "A22-P115",
+        "A22-P116",
+        "A22-P117",
+        "A22-P118",
+        "A22-P119",
+        "A22-P120",
+        "A22-P121",
+        "A22-P122",
+        "A22-P123",
+        "A22-P124",
+        "A22-P125",
+        "A22-P126",
+        "A22-P127",
+        "A22-P128",
+        "A22-P129",
+        "A22-P130",
+        "A22-P131",
+        "A22-P132",
+        "A22-P133",
+        "A22-P134",
+        "A22-P135",
+        "A22-P136",
+        "A22-P137",
+        "A22-P138",
+        "A22-P139",
+        "A22-P140",
+        "A22-P141",
+        "A22-P142",
+        "A22-P143",
+        "A22-P144",
+        "A22-P145",
+        "A22-P146",
+        "A22-P147",
+        "A22-P148",
+        "A22-P149",
+        "A22-P150",
+        "A22-P151",
+        "A22-P152",
+        "A22-P153",
+        "A22-P154",
+        "A22-P155",
+        "A22-P156",
+        "A22-P157"
+      ],
+      "A23": [
+        "A23-P001",
+        "A23-P002",
+        "A23-P003",
+        "A23-P004",
+        "A23-P005",
+        "A23-P006",
+        "A23-P007",
+        "A23-P008",
+        "A23-P009",
+        "A23-P010",
+        "A23-P011",
+        "A23-P012",
+        "A23-P013",
+        "A23-P014",
+        "A23-P015",
+        "A23-P016",
+        "A23-P017",
+        "A23-P018",
+        "A23-P019",
+        "A23-P020",
+        "A23-P021",
+        "A23-P022",
+        "A23-P023",
+        "A23-P024",
+        "A23-P025",
+        "A23-P026",
+        "A23-P027",
+        "A23-P028",
+        "A23-P029",
+        "A23-P030",
+        "A23-P031",
+        "A23-P032",
+        "A23-P033",
+        "A23-P034",
+        "A23-P035",
+        "A23-P036",
+        "A23-P037",
+        "A23-P038",
+        "A23-P039",
+        "A23-P040",
+        "A23-P041",
+        "A23-P042",
+        "A23-P043",
+        "A23-P044",
+        "A23-P045",
+        "A23-P046",
+        "A23-P047",
+        "A23-P048",
+        "A23-P049",
+        "A23-P050",
+        "A23-P051",
+        "A23-P052",
+        "A23-P053",
+        "A23-P054",
+        "A23-P055",
+        "A23-P056",
+        "A23-P057",
+        "A23-P058",
+        "A23-P059",
+        "A23-P060",
+        "A23-P061",
+        "A23-P062",
+        "A23-P063",
+        "A23-P064",
+        "A23-P065",
+        "A23-P066",
+        "A23-P067",
+        "A23-P068",
+        "A23-P069",
+        "A23-P070",
+        "A23-P071",
+        "A23-P072",
+        "A23-P073",
+        "A23-P074",
+        "A23-P075",
+        "A23-P076",
+        "A23-P077",
+        "A23-P078",
+        "A23-P079",
+        "A23-P080",
+        "A23-P081",
+        "A23-P082",
+        "A23-P083",
+        "A23-P084",
+        "A23-P085",
+        "A23-P086",
+        "A23-P087",
+        "A23-P088",
+        "A23-P089",
+        "A23-P090",
+        "A23-P091",
+        "A23-P092",
+        "A23-P093",
+        "A23-P094",
+        "A23-P095",
+        "A23-P096",
+        "A23-P097",
+        "A23-P098",
+        "A23-P099",
+        "A23-P100",
+        "A23-P101",
+        "A23-P102",
+        "A23-P103",
+        "A23-P104",
+        "A23-P105",
+        "A23-P106",
+        "A23-P107",
+        "A23-P108",
+        "A23-P109",
+        "A23-P110",
+        "A23-P111",
+        "A23-P112",
+        "A23-P113",
+        "A23-P114",
+        "A23-P115",
+        "A23-P116",
+        "A23-P117",
+        "A23-P118",
+        "A23-P119",
+        "A23-P120",
+        "A23-P121",
+        "A23-P122",
+        "A23-P123",
+        "A23-P124",
+        "A23-P125",
+        "A23-P126",
+        "A23-P127",
+        "A23-P128",
+        "A23-P129",
+        "A23-P130",
+        "A23-P131",
+        "A23-P132",
+        "A23-P133"
+      ],
+      "A24": [
+        "A24-P001",
+        "A24-P002",
+        "A24-P003",
+        "A24-P004",
+        "A24-P005",
+        "A24-P006",
+        "A24-P007",
+        "A24-P008",
+        "A24-P009",
+        "A24-P010",
+        "A24-P011",
+        "A24-P012",
+        "A24-P013",
+        "A24-P014",
+        "A24-P015",
+        "A24-P016",
+        "A24-P017",
+        "A24-P018",
+        "A24-P019",
+        "A24-P020",
+        "A24-P021"
+      ]
+    },
+    "A03": {
+      "out": {
+        "A03-P001": [
+          1,
+          "35172db571da0169b6f9589049a714d4d71be6e7"
+        ],
+        "A03-P002": [
+          3,
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+        ],
+        "A03-P003": [
+          1,
+          "35172db571da0169b6f9589049a714d4d71be6e7"
+        ],
+        "A03-P004": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A03-P005": [
+          1,
+          "35172db571da0169b6f9589049a714d4d71be6e7"
+        ],
+        "A03-P006": [
+          1,
+          "35172db571da0169b6f9589049a714d4d71be6e7"
+        ],
+        "A03-P007": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A03-P008": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A03-P009": [
+          2,
+          "1258a475c7eb3636859427a414eb319d59bf7d5f"
+        ],
+        "A03-P010": [
+          2,
+          "1258a475c7eb3636859427a414eb319d59bf7d5f"
+        ],
+        "A03-P011": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A03-P012": [
+          2,
+          "1258a475c7eb3636859427a414eb319d59bf7d5f"
+        ],
+        "A03-P013": [
+          2,
+          "1258a475c7eb3636859427a414eb319d59bf7d5f"
+        ],
+        "A03-P014": [
+          3,
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+        ],
+        "A03-P015": [
+          3,
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+        ],
+        "A03-P016": [
+          1,
+          "35172db571da0169b6f9589049a714d4d71be6e7"
+        ],
+        "A03-P017": [
+          1,
+          "35172db571da0169b6f9589049a714d4d71be6e7"
+        ],
+        "A03-P018": [
+          3,
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+        ],
+        "A03-P019": [
+          3,
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+        ],
+        "A03-P020": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A03-P021": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A03-P022": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A03-P023": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A03-P024": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A03-P025": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A03-P026": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A03-P027": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A03-P028": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "A04": {
+      "out": {
+        "A04-P001": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A04-P002": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A04-P003": [
+          1,
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+        ],
+        "A04-P004": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A04-P005": [
+          3,
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+        ],
+        "A04-P006": [
+          3,
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+        ],
+        "A04-P007": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A04-P008": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A04-P009": [
+          3,
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+        ],
+        "A04-P010": [
+          2,
+          "5a501169b15fa53183ac615bb7ae4f712c669190"
+        ],
+        "A04-P011": [
+          1,
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+        ],
+        "A04-P012": [
+          1,
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+        ],
+        "A04-P013": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A04-P014": [
+          1,
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+        ],
+        "A04-P015": [
+          3,
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+        ],
+        "A04-P016": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A04-P017": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A04-P018": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A04-P019": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A04-P020": [
+          1,
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+        ],
+        "A04-P021": [
+          2,
+          "5a501169b15fa53183ac615bb7ae4f712c669190"
+        ],
+        "A04-P022": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A04-P023": [
+          1,
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+        ],
+        "A04-P024": [
+          2,
+          "5a501169b15fa53183ac615bb7ae4f712c669190"
+        ],
+        "A04-P025": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A04-P026": [
+          2,
+          "414db61509a66d429e8574af53c3899646d3f7ad"
+        ],
+        "A04-P027": [
+          3,
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+        ],
+        "A04-P028": [
+          3,
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "A05": {
+      "out": {
+        "A05-P001": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A05-P002": [
+          2,
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a"
+        ],
+        "A05-P003": [
+          1,
+          "86ee08b6cdfa2bb664005be658536393b46f66e4"
+        ],
+        "A05-P004": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A05-P005": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A05-P006": [
+          3,
+          "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+        ],
+        "A05-P007": [
+          1,
+          "86ee08b6cdfa2bb664005be658536393b46f66e4"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "A06": {
+      "out": {
+        "A06-P001": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A06-P002": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A06-P003": [
+          3,
+          "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "A15": {
+      "out": {
+        "A15-P001": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A15-P002": [
+          2,
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff"
+        ],
+        "A15-P003": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A15-P004": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A15-P005": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A15-P006": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A15-P007": [
+          1,
+          "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
+        ],
+        "A15-P008": [
+          2,
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff"
+        ],
+        "A15-P009": [
+          1,
+          "bac5a8daadc9877812b48a3e705147d109628e7b"
+        ],
+        "A15-P010": [
+          3,
+          "de674790e0633028d6ff40bc02f67e216e8b142e"
+        ],
+        "A15-P011": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A15-P012": [
+          1,
+          "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
+        ],
+        "A15-P013": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A15-P014": [
+          2,
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff"
+        ],
+        "A15-P015": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A15-P016": [
+          2,
+          "414db61509a66d429e8574af53c3899646d3f7ad"
+        ],
+        "A15-P017": [
+          1,
+          "bac5a8daadc9877812b48a3e705147d109628e7b"
+        ],
+        "A15-P018": [
+          1,
+          "bac5a8daadc9877812b48a3e705147d109628e7b"
+        ],
+        "A15-P019": [
+          3,
+          "de674790e0633028d6ff40bc02f67e216e8b142e"
+        ],
+        "A15-P020": [
+          3,
+          "de674790e0633028d6ff40bc02f67e216e8b142e"
+        ],
+        "A15-P021": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A15-P022": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A15-P023": [
+          2,
+          "414db61509a66d429e8574af53c3899646d3f7ad"
+        ],
+        "A15-P024": [
+          3,
+          "de674790e0633028d6ff40bc02f67e216e8b142e"
+        ],
+        "A15-P025": [
+          3,
+          "de674790e0633028d6ff40bc02f67e216e8b142e"
+        ],
+        "A15-P026": [
+          3,
+          "de674790e0633028d6ff40bc02f67e216e8b142e"
+        ],
+        "A15-P027": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A15-P028": [
+          2,
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff"
+        ],
+        "A15-P029": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A15-P030": [
+          1,
+          "bac5a8daadc9877812b48a3e705147d109628e7b"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "A19": {
+      "out": {
+        "A19-P001": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ],
+        "A19-P002": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P003": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P004": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P005": [
+          2,
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8"
+        ],
+        "A19-P006": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A19-P007": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A19-P008": [
+          1,
+          "20d6b7b22a27640b8e0c515f8608b91e604feb96"
+        ],
+        "A19-P009": [
+          2,
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8"
+        ],
+        "A19-P010": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P011": [
+          2,
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8"
+        ],
+        "A19-P012": [
+          2,
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8"
+        ],
+        "A19-P013": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ],
+        "A19-P014": [
+          1,
+          "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
+        ],
+        "A19-P015": [
+          2,
+          "7256a51f557fcc7223d85463951cc26563cfc727"
+        ],
+        "A19-P016": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P017": [
+          2,
+          "7256a51f557fcc7223d85463951cc26563cfc727"
+        ],
+        "A19-P018": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ],
+        "A19-P019": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ],
+        "A19-P020": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ],
+        "A19-P021": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A19-P022": [
+          1,
+          "86ee08b6cdfa2bb664005be658536393b46f66e4"
+        ],
+        "A19-P023": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P024": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A19-P025": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ],
+        "A19-P026": [
+          4,
+          "fd41a95da7396b5ec6f923662c8327e3c918822f"
+        ],
+        "A19-P027": [
+          2,
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8"
+        ],
+        "A19-P028": [
+          1,
+          "20d6b7b22a27640b8e0c515f8608b91e604feb96"
+        ],
+        "A19-P029": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A19-P030": [
+          1,
+          "86ee08b6cdfa2bb664005be658536393b46f66e4"
+        ],
+        "A19-P031": [
+          1,
+          "20d6b7b22a27640b8e0c515f8608b91e604feb96"
+        ],
+        "A19-P032": [
+          5,
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+        ],
+        "A19-P033": [
+          1,
+          "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
+        ],
+        "A19-P034": [
+          3,
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "ready": [
+      "A07-P004",
+      "A16-P005",
+      "A17-P001",
+      "A17-P011",
+      "A17-P012",
+      "A18-P001",
+      "A18-P006",
+      "A18-P007",
+      "A18-P013",
+      "A18-P021"
+    ],
+    "resume": "Aktuelle Belege prüfen, danach A07-P004 sowie unabhängige A16, A17 und A18 gemäss ready."
   },
-  "review_summary": "DT-Labs R2 am Belegcommit 73d9d21dafced69804dad520c55921418d94f094 in unabhängiger Prüfung. Historische Urteile siehe previous_status.",
+  "review_summary": "Unabhängiges Gesamturteil CROSS_CHECKED für alle 24 S4-Berichte und Register am gemeinsamen Stand fd41a95da7396b5ec6f923662c8327e3c918822f. K11 und Verlauf A04-P013 korrigiert, übrige 30 geprüfte Dateien einschliesslich Neubewertung und vier CSV unverändert zu 73d9d21d. 135/135 D-OIDs direkt über GitHub gegen Basis, 29’182 Zeilen, 900’002 Bytes, vollständige Pfade, 288 K, 191 PASS / 45 FINDING / 24 BLOCKED / 28 N/A, 20 lokale Befunde und 7 Issue-Verweise. Alle Urteilsänderungen nachgezählt. Nachbarspitzen c26e248e/edca84fb/f7ddba43/15be9100 unverändert, nach S4-Bestätigung A03 28/28, A04 28/28, A05 7/7, A06 3/3. DT-Labs-Urteile tragen im ausdrücklich begrenzten Umfang, Jobvorschläge bleiben Empfehlungen. Unabhängig wiederholt u.a. Generator/Drift, Ajv-Fehler und Aliaslauf, TS/Go, alle 48 Erweiterungen, Profile, Manifest, 9 Upgradekombinationen, Diagnostik, Registry, Blob/Fencing, Inventory, zuvor ACK, Journal, CLI, PGlite/Fachproben. Neu PGlite Projekt not_started und fehlendes Projekt/Session ohne Auftrag, Go-Falschpin Exit 1 ohne Meldung und ohne Ziel, lokale runc 1.6.0 mit Tags und kubeconform v0.8.0, npm-Baumgrössen. Nicht wiederholt sämtliche 38 AC13-R2-Ausführungen, komplette Worker-/Prism-Suiten, DB-Dump/Restore, Helm, npm-Neuinstallation und alle Go-Builds. Kein Live-, Last-, Image-, Kernelpool- oder Clusterbeleg. Keine fachliche Gesamtfreigabe.",
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 0,
-    "pending_review": 24,
+    "cross_checked": 24,
     "open": 123,
-    "checked_files": 0,
-    "lines": 0,
-    "bytes": 0,
+    "pending_review": 0,
+    "checked_files": 135,
+    "lines": 29182,
+    "bytes": 900002,
     "criteria": {
-      "PASS": 0,
-      "FINDING": 0,
-      "BLOCKED": 0,
-      "N/A": 0
+      "PASS": 191,
+      "N/A": 28,
+      "FINDING": 45,
+      "BLOCKED": 24
     }
   },
   "last_heads_before_status": [
@@ -1703,7 +3042,7 @@
     "c26e248e00930834ec49c932e29055711248d6d2",
     "edca84fbadf64f9daba8652f51657cf9b50c030c",
     "f7ddba4300e34f59f668a9f893614dc4e06658e5",
-    "73d9d21dafced69804dad520c55921418d94f094",
+    "fd41a95da7396b5ec6f923662c8327e3c918822f",
     "15be9100baa37e12ec362be0176fd721bf578a34"
   ]
 }
