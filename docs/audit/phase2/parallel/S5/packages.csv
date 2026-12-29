@@ -22,3 +22,4 @@ A19-P021,A19,docker/python-tools,8,2134,169265,STANDARD,1,REVIEWED,A01 A04,K01-K
 A19-P024,A19,docker/runtime-binaries/buildkit,1,220,12461,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S5/A19-P024.md,S5 status.json
 A19-P029,A19,docker/runtime-binaries/runc,1,34,1467,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S5/A19-P029.md,S5 status.json
 A19-P032,A19,docker/runtime-binaries/trivy,1,403,22324,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S5/A19-P032.md,S5 status.json
+A06-P001,A06,skills/nova,3,35,776,STANDARD,1,REVIEWED,A03 A04 A05,K01-K12,phase2/parallel/S5/A06-P001.md,S5 status.json
