@@ -737,56 +737,56 @@
     },
     {
       "id": "A20-P007",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P008",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P012",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P014",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P019",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P027",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P028",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A20-P033",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -1401,7 +1401,7 @@
       "review": null
     }
   ],
-  "next": "HALT nach A07/A16/A17/A18 gemäss Auftrag. Keine weiteren Pakete oder Konsolidierung.",
+  "next": "A20-P007 / P008 und unabhängige Gruppen P012/014/033, P019/027/028",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1424,7 +1424,7 @@
     },
     "findings": 43
   },
-  "state": "HALT",
+  "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -3263,5 +3263,25 @@
     "commit": "935aabfb999822e7ad3c19be669336a9ca9acd49",
     "result": "CROSS_CHECKED",
     "scope": "Alle neun Berichte unverändert zu ihren Belegcommits, 61 OIDs, 4885 Zeilen, 269915 Bytes, 108 K = 38 PASS, 43 FINDING, 23 BLOCKED, 4 N/A. 22 neue Befunde und 6 Altverweise. CSV-Register 36/191/43/12 eindeutige IDs mit korrekten Spalten, Pfad-/Befundzuordnung bestätigt. Gesamt 20644 Zeilen, 1110804 Bytes, 182/102/122/26. Keine technische Freigabe."
+  },
+  "gate_A20": {
+    "heads": [
+      "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
+      "079df7789a7161062477be5189da4e3ab144447f",
+      "89461540d2d685c5088cc105ca5c2c8d3a10576c",
+      "2901a3e4dae0466c88dd62b67db2f08976524b70",
+      "926349967999b3e41ff3ead4ee059367d42e4597"
+    ],
+    "check": "A18 21/21, A19 34/34. Exakte Multimenge aus packages.csv. Review und Status CROSS_CHECKED, 22 Belegcommits in der jeweiligen Historie, alle Berichtsblobs unverändert. Unabhängig bestätigt. Keine zentrale Übernahme. Main E, Basis D.",
+    "scope": [
+      "A20-P007",
+      "A20-P008",
+      "A20-P012",
+      "A20-P014",
+      "A20-P019",
+      "A20-P027",
+      "A20-P028",
+      "A20-P033"
+    ]
   }
 }
