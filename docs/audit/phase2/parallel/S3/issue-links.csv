@@ -6,3 +6,4 @@ PCR-OBS-002,partially-implemented,A17,VERIFY,"scripts/observability-retirement-p
 IFR-28-001,open,A18,VERIFY,charts/ops-pod/values.yaml:1–4 benötigt separate Images.,"S3 A18-P008/P015. Wiederaufbau und Restore ohne alten Pod offen."
 DELIVERY-APP-001,in-progress,A18,VERIFY,charts/kubeclaw/files/github/broker.mjs:33–34 liest ESO-Ziel pro Request. Nova-Overlay:14–17 wählt weiterhin Geräte-Login.,"S3 A18-P019. Transport je Rolle im tatsächlichen Checkout offen."
 IFR-01-001,open,A20,VERIFY,scripts/deploy.sh:2598–2613 setzt Node und Statusdaten voraus. Cluster-Setup getrennt von Argo (1.7).,"S3 A20-P018. AC18-R bestätigt Adoptionsteil. Webhook-Vorbedingungen L241ff, Leerhost und Restore im Labor offen."
+DELIVERY-PARALLEL-001,open,A08,VERIFY,"N/core/test-gates/remote-dispatch.ts:27 und Ressourcen in 1.6 begrenzen Transport und Ausführung.","S3 A08-P003 AC8-A misst lokale Stages. 10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast im Labor offen."
