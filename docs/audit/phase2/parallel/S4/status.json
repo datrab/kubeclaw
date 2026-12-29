@@ -11,7 +11,7 @@
     "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
     "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
   },
-  "next_package": "A15-P029",
+  "next_package": "Gegenprüfung",
   "packages": [
     {
       "id": "A03-P020",
@@ -516,11 +516,25 @@
     },
     {
       "id": "A15-P029",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A15-P029.md",
+      "evidence_commit": "ff24e568efe5228c529958a16422d9e1b111469e",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS"
+      ]
     },
     {
       "id": "A16-P005",
