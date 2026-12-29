@@ -737,10 +737,17 @@
     },
     {
       "id": "A20-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P007.md",
       "evidence_commit": "0e1d08d607171cdec1d293e957fd431e61328221",
-      "review": null,
+      "review": {
+        "reviewer": "prism und bootstrap",
+        "author": "root",
+        "commit": "0e1d08d607171cdec1d293e957fd431e61328221",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Prism · AC-007-C Originalblock in V8 zweimal mit drei Bundle-Konfigurationen. AC-007-D Normalfall und drei Ablehnungen. Buster-Ressourcenfunktion mit gültiger und leerer Liste, DefaultMode-Abweichungen 6/5/4, Requests, Init und Claims abgeglichen. Nachtrag Recreate und K12 nachgeprüft. Helm/PyYAML und Node-Suiten nicht wiederholt.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K06",
         "K08"
@@ -749,10 +756,17 @@
     },
     {
       "id": "A20-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P008.md",
       "evidence_commit": "310120457e3902d060800117f88877e69713c96e",
-      "review": null,
+      "review": {
+        "reviewer": "prism und bootstrap",
+        "author": "root",
+        "commit": "310120457e3902d060800117f88877e69713c96e",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Prism · Zielnamen 2/3/1 und Controller 0/3, Automount, Ingress und Dokumentationswiderspruch an D und aktiven Bundles bestätigt. NodePort-Zweige und fehlendes Ziel statisch. Helm und Node nicht erneut ausgeführt.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K06"
       ],
@@ -760,19 +774,33 @@
     },
     {
       "id": "A20-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P012.md",
       "evidence_commit": "f2ce0c2c8a81e3e37276a71aa9627d8bc2b1cc53",
-      "review": null,
+      "review": {
+        "reviewer": "bootstrap",
+        "author": "prism",
+        "commit": "f2ce0c2c8a81e3e37276a71aa9627d8bc2b1cc53",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Bootstrap · Skript aus aktiver ConfigMap bytegleich, drei CronJobs und Modusbindung, Grenzenregex und Objektpfad mit und ohne gespeichertes Objekt in V8 überprüft. Kein erneuter nativer Node-, Helm-, Bash-, flock-, PostgreSQL- oder pgvector-Lauf, Hash nicht neu berechnet.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [],
       "remaining": "Technische Grenzen und Wiedereinstieg je AC und K im Bericht. Kein Live-Nachweis."
     },
     {
       "id": "A20-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P014.md",
       "evidence_commit": "3247c9b733641500d8a1db995cb091dcdff86dd1",
-      "review": null,
+      "review": {
+        "reviewer": "bootstrap",
+        "author": "prism",
+        "commit": "3247c9b733641500d8a1db995cb091dcdff86dd1",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Bootstrap · Bundle 350m/3456Mi, fünf Hostpfade, beide Singleton-Budgets und Ingestion-Pflichtbindung bestätigt. Konfigurationsprobe in V8 mit URL-Stub positiv und negativ. Helm, Node und Go/NRI nicht wiederholt.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K08"
       ],
@@ -780,10 +808,17 @@
     },
     {
       "id": "A20-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P019.md",
       "evidence_commit": "ef47d3d000c2d5d9fe9d2db8cbb29ce9cbc9eedc",
-      "review": null,
+      "review": {
+        "reviewer": "prism",
+        "author": "bootstrap",
+        "commit": "ef47d3d000c2d5d9fe9d2db8cbb29ce9cbc9eedc",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Prism · 39 Bootstrap-Dateien mit Projekten und Quellen, 24 Apps, 13 Projekte, drei automatisch, fünf Handdateien, 3803 Lua-Zeichen identisch. V8-Check mit Zusatzdatei und veränderter Ausgabe. Generator, Helm, Lua-Interpreter und Node-Suiten nicht erneut ausgeführt.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K08",
         "K09"
@@ -792,10 +827,17 @@
     },
     {
       "id": "A20-P027",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P027.md",
       "evidence_commit": "f64880bfe27f95ad807a38add762c30dfa615c0a",
-      "review": null,
+      "review": {
+        "reviewer": "prism",
+        "author": "bootstrap",
+        "commit": "f64880bfe27f95ad807a38add762c30dfa615c0a",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Prism · Selektor, Labelwechsel, Port und Buster-Auswahl, Originalvalidierung in V8 mit volumenloser Projektion verweigert alle drei Modi. Kein erneuter positiver PVC/GC-Lauf, Node-Test oder Distribution-Binary.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K08"
       ],
@@ -803,10 +845,17 @@
     },
     {
       "id": "A20-P028",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P028.md",
       "evidence_commit": "7a2e699e2d6978056c8015c07a40bb6e8312e7dc",
-      "review": null,
+      "review": {
+        "reviewer": "prism",
+        "author": "bootstrap",
+        "commit": "7a2e699e2d6978056c8015c07a40bb6e8312e7dc",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Prism · Zehn externe Pins und Ops-Generator, fünf Clients, Selektor und Loki-Senke geprüft. Teilbudget 700m/1376Mi/48Gi aus D nachgerechnet. Korrigierter Querverweis auf Zeile 79 erneut bestätigt. Helm, Node und Docker nicht wiederholt.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K06",
         "K07",
@@ -818,10 +867,17 @@
     },
     {
       "id": "A20-P033",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A20-P033.md",
       "evidence_commit": "a6e3a1aad625cadbc97658d087f8a4bd87edeaeb",
-      "review": null,
+      "review": {
+        "reviewer": "bootstrap",
+        "author": "prism",
+        "commit": "a6e3a1aad625cadbc97658d087f8a4bd87edeaeb",
+        "result": "CROSS_CHECKED",
+        "scope": "D, vollständige Quellen und OIDs, K01–K12, AC, Register und Grenzen. Bootstrap · Originalfunktion mit Normalfall, Dublette, Deaktivierung und falschem Namespace in V8 wiederholt. Selektoren der sieben Deployments, negative Mutationen, aktiver Prism-Pfad, Gegenrichtung und 8443 geprüft. Node und Python nicht erneut ausgeführt, keine CNI/mTLS-Laufprüfung.",
+        "final_check": "982aa89004a96bfd421bddcf356561bf423368e2"
+      },
       "blocked": [
         "K08"
       ],
@@ -1437,7 +1493,7 @@
       "review": null
     }
   ],
-  "next": "Unabhängige Schlussprüfung der acht A20-Pakete, danach HALT",
+  "next": "HALT nach acht A20-Paketen gemäss Auftrag. Keine weiteren Pakete oder Konsolidierung.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1461,7 +1517,7 @@
     },
     "findings": 60
   },
-  "state": "PENDING_REVIEW",
+  "state": "HALT",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -3447,5 +3503,11 @@
       "BLOCKED": 13,
       "N/A": 0
     }
+  },
+  "final_review_A20": {
+    "commit": "982aa89004a96bfd421bddcf356561bf423368e2",
+    "result": "CROSS_CHECKED",
+    "scope": "Beide Gegenprüfer bestätigen 8 unveränderte Berichtsblobs und 24 CSV-Teilmengen gegenüber den jeweiligen Belegcommits. 44 Dateien, 4630 Zeilen, 196914 Bytes, 96 Kriterien (49 PASS, 34 FINDING, 13 BLOCKED, null N/A), 17 neue Befunde, neun A20-Vorgänge sowie IFR-26-001. S1 235 Inventarzeilen, 44 geprüfte Pakete, 60 Befunde, 21 Vorgänge, 103 Pakete OPEN. Keine technische oder globale Freigabe.",
+    "reviewers": "review unabhängig für Vorgänger. Nach Executor-Ausfall nicht erneut startbar. Gegenseitige unabhängige Fachprüfung durch prism für P007/008/019/027/028 und bootstrap für P007/008/012/014/033. Beide bestätigen Gesamtbindung, Register und Zähler ohne Beanstandung. Keine Selbstabnahme. Wiederholungen in V8 und an GitHub D, keine erneuten nativen Läufe oder Clusterprüfungen."
   }
 }
