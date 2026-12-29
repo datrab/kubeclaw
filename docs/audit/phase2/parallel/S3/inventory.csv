@@ -166,3 +166,6 @@ ops/pod/supervisor.py,100644,blob,aad504dc12edbb77a52fd6c9fe612680ef5e089a,4852,
 ops/pod/test-image.sh,100755,blob,cc4130cf881c420928f31a110667b50934b40d62,3246,55,A18,CODE,ops/pod,A18-P008,CLASSIFIED,REVIEWED,"Ops-Deployment und CI","Helm und MCP",phase2/parallel/S3/A18-P008.md
 ops/pod/verify.py,100644,blob,b19aeb2f0fda04c6a6b8ce55e3309096ab90f995,1997,33,A18,CODE,ops/pod,A18-P008,CLASSIFIED,REVIEWED,"Ops-Deployment und CI","Helm und MCP",phase2/parallel/S3/A18-P008.md
 ops/pod/helm-build/go.mod,100644,blob,dd84d89a6ae87fcd0956a0e6611d0c8114aa8996,9072,183,A18,BUILD,ops/pod/helm-build,A18-P010,CLASSIFIED,REVIEWED,"Helm-Build im Ops-Dockerfile","go.sum und versions.json",phase2/parallel/S3/A18-P010.md
+tools/ops-mcp/Dockerfile,100644,blob,a683741738d063bf9d274d5dc04b559f16487f37,1877,47,A18,BUILD,tools/ops-mcp,A18-P015,CLASSIFIED,REVIEWED,"build-ops-mcp Workflow","Node und Hubble",phase2/parallel/S3/A18-P015.md
+tools/ops-mcp/package.json,100644,blob,74c9bfffb60ca5ed99dbb8654b8cf52fbda620d3,463,23,A18,BUILD,tools/ops-mcp,A18-P015,CLASSIFIED,REVIEWED,"build-ops-mcp Workflow","Node und Hubble",phase2/parallel/S3/A18-P015.md
+tools/ops-mcp/test-image.sh,100644,blob,178e25efa5c248be45ad5f7899ea8d5fbecec809,1929,22,A18,CODE,tools/ops-mcp,A18-P015,CLASSIFIED,REVIEWED,"build-ops-mcp Workflow","Node und Hubble",phase2/parallel/S3/A18-P015.md
