@@ -9,7 +9,7 @@
       "id": "A03-P002",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P002.md",
-      "evidence_commit": null,
+      "evidence_commit": "2d1ddd2e57fdd8be449ea2aa6f78cb3e3322d58f",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
@@ -31,11 +31,11 @@
     },
     {
       "id": "A03-P018",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A03-P018.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Nachweise und Gegenprüfung"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
     {
       "id": "A03-P019",
