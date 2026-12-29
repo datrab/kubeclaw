@@ -11,7 +11,7 @@
     "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
     "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
   },
-  "next_package": "A04-P002",
+  "next_package": "A05-P004",
   "packages": [
     {
       "id": "A03-P020",
@@ -71,11 +71,16 @@
     },
     {
       "id": "A04-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P002.md",
       "evidence_commit": "42a679a3611f00371fa37d01447e3e38e06db891",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "42a679a3611f00371fa37d01447e3e38e06db891",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -89,15 +94,23 @@
         "BLOCKED",
         "FINDING",
         "PASS"
+      ],
+      "blocked": [
+        "K10"
       ]
     },
     {
       "id": "A04-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P004.md",
       "evidence_commit": "6fc465a83bc1e62ba354873c69398b56999c1faa",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "6fc465a83bc1e62ba354873c69398b56999c1faa",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -111,15 +124,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A04-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P008.md",
       "evidence_commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -133,15 +152,21 @@
         "FINDING",
         "FINDING",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A04-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P013.md",
       "evidence_commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -155,15 +180,23 @@
         "FINDING",
         "PASS",
         "FINDING"
+      ],
+      "blocked": [
+        "K08"
       ]
     },
     {
       "id": "A04-P022",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A04-P022.md",
       "evidence_commit": "b87b56f60b11e81478116df6d17b8fec55c6551a",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -177,7 +210,8 @@
         "PASS",
         "FINDING",
         "FINDING"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A05-P004",
@@ -1284,7 +1318,7 @@
       "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
     }
   ],
-  "state": "PENDING_REVIEW",
+  "state": "IN_PROGRESS",
   "last_heads_before_status": {
     "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
@@ -1294,20 +1328,20 @@
     "audit/p2-7c07daa1-s4": "1669a77318768f02472744b03d3285e16e51165c",
     "audit/p2-7c07daa1-s5": "7c07daa1c9af1c3225fdb651c5def62c90726156"
   },
-  "review_summary": "CROSS_CHECKED für S4 A03-P020 bis P023 am Belegcommit 7676074e8d28c9ef8eae91433296d678ad7457cf. Status 1669a77318768f02472744b03d3285e16e51165c verweist korrekt auf alle vier Originalcommits. Berichte nach Normalisierung exakt inhaltsgleich, drei CSV-Teilmengen unverändert. Keine Beanstandung.\n\n147 Pakete und 789 Dateien zugewiesen. Geprüft sind 48 Dateien, 14’685 Zeilen, 234’490 Bytes und alle 48 Kriterien. README-Regex ergibt 34 PASS, 4 FINDING, 10 N/A und 0 BLOCKED.\n136 Git-Blob-IDs, 132 Manifest-Hashes, 53 unabhängig rekonstruierte Event-Schemas und 48 Minimalobjekte mit 1’065 Varianten bestätigt. Beide Generator-Negativfälle, Hook-Mapping, Mengen, Kommandoübergänge, Lifecycle- und Health-Vergleiche reproduziert. Alle vier F01 bestätigt.\nNicht wiederholt wurden einzelne ergänzende P022/P023-Feldbeispiele und der vollständige Ajv-/TypeScript-/Go-Lauf. --check endet nach erfolgreichem Event-Abgleich bei fehlendem gofmt. Externe Leser und Liveverhalten bleiben offen. Keine technische Gesamtfreigabe.",
+  "review_summary": "A03 siehe history_A03. Alle weiteren Urteile je Bereich unter review_Axx.",
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 4,
-    "open": 143,
-    "checked_files": 48,
-    "lines": 14685,
-    "bytes": 234490,
+    "cross_checked": 9,
+    "open": 138,
+    "checked_files": 65,
+    "lines": 19466,
+    "bytes": 439955,
     "criteria": {
-      "PASS": 34,
-      "FINDING": 4,
-      "N/A": 10,
-      "BLOCKED": 0
+      "PASS": 73,
+      "FINDING": 15,
+      "N/A": 18,
+      "BLOCKED": 2
     }
   },
   "gate": {
@@ -2336,5 +2370,6 @@
       },
       "resume": "Remote-Spitzen und Belegcommits neu prüfen. A04-P002 erst nach vollständigem A03 (28 eindeutige, unabhängig bestätigte Pakete auf D oder zentral REVIEWED). Alle übrigen Gebiete direkt oder transitiv abhängig."
     }
-  }
+  },
+  "review_A04": "CROSS_CHECKED für A04-P002, P004, P008, P013 und P022. Alle fünf Berichte stimmen am Statuscommit 1ce84f3e168f7545cfacbcea0b5591ff4c2d22cb mit den jeweiligen Belegcommits überein. Keine Beanstandung. 17 Dateien, 4’781 Zeilen, 205’465 Bytes, 39 PASS, 11 FINDING, 8 N/A, 2 BLOCKED. Sieben Befunde. CSV, OIDs auf D, K01–12, A03 28/28 und Belegzuordnungen bestätigt.\n\nKritische Gegenproben wiederholt. Die Outbox entfernt beim String \"false\" den unbestätigten Eintrag. TypeScript akzeptiert 16 von 25 ungültigen Beispielen. cancel mit Upgrade passiert die Vertragsprüfung und wird in Nova abgelehnt. SDK-, Registry-, Diagnose- und Pakettests sowie Inventarprüfung mit den beschriebenen Ersatzverfahren bestätigt.\n\nNicht erneut ausgeführt wurden die vollständige SDK-Neugenerierung, alle Manifestvarianten, die gesamte Persistenz-, Replay- und Linux-Integrationssuite und Livebetrieb. P002/K10 und P013/K08 bleiben BLOCKED. Statuszähler vor Abschluss aktualisieren. Insgesamt 9 Pakete, 65 Dateien, 19’466 Zeilen und 439’955 Bytes, 73 PASS, 15 FINDING, 18 N/A und 2 BLOCKED."
 }
