@@ -137,64 +137,100 @@
     },
     {
       "id": "A04-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P003.md",
       "evidence_commit": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
-      "review": null,
+      "review": {
+        "commit": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
+        "reviewer": "S1 independent review",
+        "result": "CROSS_CHECKED",
+        "scope": "Originale D, Sollmenge, OIDs, K01–K12, Zähler und Verweise. AC43-A/B, Marketplace, Kategorie, Read, drei Prompts, Skill und Negativziel, sechs Werkzeuge. Kein Host-, Grant- oder Live-Test."
+      },
       "blocked": [
         "K08"
-      ]
+      ],
+      "remaining": "Kein Host-, Grant- oder Live-Test."
     },
     {
       "id": "A04-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P011.md",
       "evidence_commit": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
-      "review": null,
+      "review": {
+        "commit": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
+        "reviewer": "S1 independent review",
+        "result": "CROSS_CHECKED",
+        "scope": "Originale D, Sollmenge, OIDs, K01–K12, Zähler und Verweise. AC11-A–C, SyntaxError und Generationsabweichung wiederholt. EPERM fsync bei publishJsonPair und Scaffold reproduziert. Keine Linux-Konkurrenzprobe."
+      },
       "blocked": [
         "K06",
         "K10"
-      ]
+      ],
+      "remaining": "Keine Linux-Konkurrenzprobe."
     },
     {
       "id": "A04-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P012.md",
       "evidence_commit": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
-      "review": null,
+      "review": {
+        "commit": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
+        "reviewer": "S1 independent review",
+        "result": "CROSS_CHECKED",
+        "scope": "Originale D, Sollmenge, OIDs, K01–K12, Zähler und Verweise. AC412-A 12/13, SANDBOX_NOT_BUILT. AC412-B vollständig wiederholt, Aktivierung in D bestätigt. Kein nativer Build, Linux oder Recovery."
+      },
       "blocked": [
         "K06",
         "K08",
         "K09"
-      ]
+      ],
+      "remaining": "Kein nativer Build, Linux oder Recovery."
     },
     {
       "id": "A04-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P014.md",
       "evidence_commit": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
-      "review": null,
-      "blocked": []
+      "review": {
+        "commit": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
+        "reviewer": "S1 independent review",
+        "result": "CROSS_CHECKED",
+        "scope": "Originale D, Sollmenge, OIDs, K01–K12, Zähler und Verweise. AC14-A–C, Originalfehler 107, portabler Vergleich, c14extra und c14handoff bestätigt. Kein POSIX-Lauf."
+      },
+      "blocked": [],
+      "remaining": "Kein POSIX-Lauf."
     },
     {
       "id": "A04-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P020.md",
       "evidence_commit": "bfa8afbb28320f20241e094df829a998a927f5a2",
-      "review": null,
-      "blocked": []
+      "review": {
+        "commit": "bfa8afbb28320f20241e094df829a998a927f5a2",
+        "reviewer": "S1 independent review",
+        "result": "CROSS_CHECKED",
+        "scope": "Originale D, Sollmenge, OIDs, K01–K12, Zähler und Verweise. AC420 A–C, TS2345, values, JS-Varianten und SDK TS2591, mit --types node Exit 0. Kein vollständiger npm-ci-Build."
+      },
+      "blocked": [],
+      "remaining": "Kein vollständiger npm-ci-Build."
     },
     {
       "id": "A04-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P023.md",
       "evidence_commit": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
-      "review": null,
+      "review": {
+        "commit": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
+        "reviewer": "S1 independent review",
+        "result": "CROSS_CHECKED",
+        "scope": "Originale D, Sollmenge, OIDs, K01–K12, Zähler und Verweise. TS noEmit und package-boundary bestanden, live-function Windows 11 statt 0. AC23-B–D, dreifach geteiltes ü, fehlendes cwd, Limits, Timeout, Sampling und README. Separater Abort nach Start, Schema-Einzeltest, Linux-Gruppen/cgroups und Livebetrieb nicht wiederholt."
+      },
       "blocked": [
         "K06",
         "K08",
         "K09"
-      ]
+      ],
+      "remaining": "Separater Abort nach Start, Schema-Einzeltest, Linux-Gruppen/cgroups und Livebetrieb nicht wiederholt."
     },
     {
       "id": "A05-P003",
@@ -1144,10 +1180,10 @@
   ],
   "next": "A05-P003",
   "questions": [
-    "AC11-R Kontextliste und effektive App-Grants",
-    "AC31-G und AC35/36 exakter Lock und Go",
-    "AC33 Typbindung und externe Deduplizierung",
-    "AC16/17-D Sprach-Roundtrips"
+    "AC11-R, AC31-G und Go-Roundtrips",
+    "A03-tele.md und ursprüngliche Grenzen je Bericht",
+    "AC43-B Codex-Host, AC11-D fsync/flock, AC412-C und AC23-L Linux",
+    "Vor A05-P003 A04 erneut vollständig abgleichen, fehlende IDs in gate_A05.missing. Alle weiteren S1-Gebiete hängen von A04 ab."
   ],
   "telemetry_review": "P016/017 gemeinsam 136 OIDs, 132 Hashes und Längen, 53 TS/Go-Maps, 1064 Feldbindungen, v2-Rollen und Leser, 124 positive Vektoren und 903 Ablehnungen. Nicht vollständig wiederholt: Formatvergleich, unmarkierte Kollision, übrige Einzelvarianten und Fixtures, Compiler und Roundtrips. Zusatzprobe Ajv 8.21.0 scheitert an ../envelope.schema.json. Registrierung mit zusätzlichem relativen Namen in Testkopie erreicht tsc. Kein Befund für Lock 8.20.0.",
   "supplement": {
@@ -1155,19 +1191,19 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 38,
-    "packages": 6,
-    "lines": 6640,
-    "bytes": 346825,
+    "files": 65,
+    "packages": 12,
+    "lines": 9030,
+    "bytes": 449915,
     "criteria": {
-      "PASS": 38,
-      "N/A": 8,
-      "BLOCKED": 7,
-      "FINDING": 19
+      "PASS": 88,
+      "FINDING": 25,
+      "BLOCKED": 16,
+      "N/A": 15
     },
-    "findings": 5
+    "findings": 10
   },
-  "state": "PENDING_REVIEW",
+  "state": "WARTET",
   "gate": {
     "area": "A04",
     "at": {
@@ -1224,9 +1260,16 @@
   },
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
-    "commit": "718abf25ab44f26f1d350228e351917662062b14",
-    "result": "CROSS_CHECKED",
-    "scope": "S1 A03 und AC11-R Nachtrag. 6 Pakete, 38 Dateien, 6640 Zeilen, 346825 Bytes. 38 PASS, 19 FINDING, 7 BLOCKED, 8 N/A. Fünf weitere Berichte unverändert gegenüber 552e97e8. 3 CSV mit Originalspalten und 38/6/5 eindeutigen Datensätzen, Pfadbezüge passend. Nur S1 geändert. Keine offenen Beanstandungen. Restgrenzen je Paket bleiben, keine technische Freigabe."
+    "A03": {
+      "commit": "718abf25ab44f26f1d350228e351917662062b14",
+      "result": "CROSS_CHECKED",
+      "scope": "S1 A03 und AC11-R Nachtrag. 6 Pakete, 38 Dateien, 6640 Zeilen, 346825 Bytes. 38 PASS, 19 FINDING, 7 BLOCKED, 8 N/A. Fünf weitere Berichte unverändert gegenüber 552e97e8. 3 CSV mit Originalspalten und 38/6/5 eindeutigen Datensätzen, Pfadbezüge passend. Nur S1 geändert. Keine offenen Beanstandungen. Restgrenzen je Paket bleiben, keine technische Freigabe."
+    },
+    "A04": {
+      "commit": "bc236c7e748cd8d5a40278e6f52a24e95e42258c",
+      "result": "CROSS_CHECKED",
+      "scope": "Sechs Berichte und Nachtrag unverändert, Originalspalten und Pfadverweise, 27 Dateien, 6 Pakete, 5 Befunde, 2390 Zeilen, 103090 Bytes. 50 PASS, 7 N/A, 9 BLOCKED, 6 FINDING. Keine offenen Beanstandungen. Keine technische Freigabe."
+    }
   },
   "history_A03": {
     "gate": {
@@ -1343,7 +1386,125 @@
   },
   "addendum": {
     "commit": "281f55a30ecedb53800116160d01c14621023926",
-    "report": "docs/audit/phase2/parallel/S1/A03-tele.md"
+    "report": "docs/audit/phase2/parallel/S1/A03-tele.md",
+    "review": {
+      "commit": "281f55a30ecedb53800116160d01c14621023926",
+      "result": "CROSS_CHECKED",
+      "scope": "135 Original-OIDs. MissingRefError, 53+2, 122 nach Normalisierung, 4848 Vektoren und 4793 TS-Einträge bis Go ENOENT bestätigt, AC33/35-E bestätigt. Kein Go-/Generator-Folgelauf."
+    }
   },
-  "cross_reference": "AC420-C bestätigt S2-A04-P018-F01, @types/node 25.9.5 statt Lock 24.19.5."
+  "cross_reference": "AC420-C bestätigt S2-A04-P018-F01, @types/node 25.9.5 statt Lock 24.19.5.",
+  "counts_A03": {
+    "files": 38,
+    "packages": 6,
+    "lines": 6640,
+    "bytes": 346825,
+    "criteria": {
+      "PASS": 38,
+      "N/A": 8,
+      "BLOCKED": 7,
+      "FINDING": 19
+    },
+    "findings": 5
+  },
+  "gate_A05": {
+    "heads": {
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "audit/p2-7c07daa1-s1": "bc236c7e748cd8d5a40278e6f52a24e95e42258c",
+      "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+      "audit/p2-7c07daa1-s3": "0fc896e41cf73a6e8a72e372ec5f79fe6824d885",
+      "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
+      "audit/p2-7c07daa1-s5": "467c6bb4b48dee646e74813c2ab9af9f4f2a247d"
+    },
+    "required": [
+      "A04-P001",
+      "A04-P002",
+      "A04-P003",
+      "A04-P004",
+      "A04-P005",
+      "A04-P006",
+      "A04-P007",
+      "A04-P008",
+      "A04-P009",
+      "A04-P010",
+      "A04-P011",
+      "A04-P012",
+      "A04-P013",
+      "A04-P014",
+      "A04-P015",
+      "A04-P016",
+      "A04-P017",
+      "A04-P018",
+      "A04-P019",
+      "A04-P020",
+      "A04-P021",
+      "A04-P022",
+      "A04-P023",
+      "A04-P024",
+      "A04-P025",
+      "A04-P026",
+      "A04-P027",
+      "A04-P028"
+    ],
+    "confirmed": {
+      "A04-P021": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
+      "A04-P024": "8000aa54a47e5af2039db6dec90725110e63855a",
+      "A04-P019": "fe4311a93240864d368a476303d1c6cb01007ba5",
+      "A04-P010": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
+      "A04-P018": "13addb197880bd271c3fb2b7c852543bd6198794",
+      "A04-P026": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
+      "A04-P003": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
+      "A04-P011": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
+      "A04-P012": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
+      "A04-P014": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
+      "A04-P020": "bfa8afbb28320f20241e094df829a998a927f5a2",
+      "A04-P023": "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
+    },
+    "missing": [
+      "A04-P001",
+      "A04-P002",
+      "A04-P004",
+      "A04-P005",
+      "A04-P006",
+      "A04-P007",
+      "A04-P008",
+      "A04-P009",
+      "A04-P013",
+      "A04-P015",
+      "A04-P016",
+      "A04-P017",
+      "A04-P022",
+      "A04-P025",
+      "A04-P027",
+      "A04-P028"
+    ],
+    "duplicates": [],
+    "unverified": [],
+    "pending": {
+      "S2": [],
+      "S3": [
+        "A04-P005",
+        "A04-P006",
+        "A04-P009",
+        "A04-P015",
+        "A04-P027",
+        "A04-P028"
+      ],
+      "S4": [
+        "A04-P002",
+        "A04-P004",
+        "A04-P008",
+        "A04-P013",
+        "A04-P022"
+      ],
+      "S5": [
+        "A04-P001",
+        "A04-P007",
+        "A04-P016",
+        "A04-P017",
+        "A04-P025"
+      ]
+    }
+  }
 }
