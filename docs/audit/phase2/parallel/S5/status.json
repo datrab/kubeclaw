@@ -76,47 +76,72 @@
     },
     {
       "id": "A04-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A04-P001.md",
       "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "evidence04",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A04"
+      },
+      "questions": "Grenzen und Restproben siehe review_summary_A04",
       "original_commit": "317b20d2d6f5175ed66a7bee5080b378d1fc569f"
     },
     {
       "id": "A04-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A04-P007.md",
       "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "evidence04",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A04"
+      },
+      "questions": "Grenzen und Restproben siehe review_summary_A04",
       "original_commit": "9224f6d2d6cf9a60430efff2930a2b587f481ca6"
     },
     {
       "id": "A04-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A04-P016.md",
       "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "evidence04",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A04"
+      },
+      "questions": "Grenzen und Restproben siehe review_summary_A04",
       "original_commit": "ca7489dedf39a9270762948afcde9940ec8375ca"
     },
     {
       "id": "A04-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A04-P017.md",
       "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "evidence04",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A04"
+      },
+      "questions": "Grenzen und Restproben siehe review_summary_A04",
       "original_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
     },
     {
       "id": "A04-P025",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A04-P025.md",
       "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "evidence04",
+        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A04"
+      },
+      "questions": "Grenzen und Restproben siehe review_summary_A04",
       "original_commit": "c193b2de3ecfd14e90e0f2daf6746f0cf392d7f3"
     },
     {
@@ -1096,7 +1121,7 @@
       "questions": "Vorgänger prüfen"
     }
   ],
-  "next": "A04 Gegenprüfung",
+  "next": "A05-P005",
   "counts": {
     "files": 85,
     "packages": 10,
@@ -1116,7 +1141,7 @@
   },
   "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
   "state": "IN_PROGRESS",
-  "resume": "A03 28/28 einschliesslich OIDs und Berichte am Belegcommit sowie Branchspitzen, disjunkt und unverändert. A02 zentral REVIEWED. AC-S5-X weiter offen, lokale Go-Toolchain fehlt.",
+  "resume": "A03 und A04 je 28/28. A05 und A15 verfügbar.",
   "a03_gate": {
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
@@ -1186,5 +1211,49 @@
       "FINDING": 14
     },
     "findings": 7
+  },
+  "review_summary_A04": "CROSS_CHECKED für A04-P001, P007, P016, P017 und P025 am unveränderten Belegcommit a4c6558072b23a7e75233b12ef2cef993f526eef. Keine entscheidungsrelevante Beanstandung.\n\n- Alle 60 Kriterien, 27 D-Blobs samt Pfaden, OIDs, 2.225 Zeilen und 94.678 Bytes, drei CSV-Teilmengen und Status 1ac53ec4 abgeglichen. 41 PASS, 14 FINDING, 5 begründete N/A, sieben Befunde. Alle fünf Berichte gegenüber den Ursprungskommitständen unverändert.\n- A02 zentral REVIEWED. A03 an den hinterlegten fünf Spitzen 28/28 disjunkt CROSS_CHECKED, Prüfreferenzen und Berichtsinhalte unverändert, Inventar-OIDs enthalten. Übergaben an A22-P093/P094 bestätigt.\n- Unabhängig in V8 wiederholt: Marketplace-Zuordnung zweimal positiv und drei Negativfälle, fünf TS-Globs 33/15/74/33/55 mit fünf Tests und zwei Deklarationen, 23 Projektverweise, CI-Log 24/64. 48 Manifeste mit 21/21/5/20/1 Registrierungen und 95 Schemapfaden. R4 erwartet fälschlich 17/18. Beide Digestwerte aus neun Originaldateien exakt reproduziert. 28 Fähigkeiten mit 52 gültigen und 52 abgelehnten Operations-/Ressourcenpaaren. Diagnosehelfer mit fehlender Ausgabe reproduziert TypeError. HTTP-Zahlenprüfung akzeptiert beide Überläufe, 304/302 und beide Größenüberschreitungen mit Reader-Freigabe bestätigt. Grenztest übersieht Zusatzdatei, erkennt identischen Marker im Adapter.\n- Nicht wiederholt wurden Node-/TS-/Ajv-Läufe, tatsächliche Prozessstarts, vollständiger Registry-Build, Constraints, R1–R5 als Lauf, Installation, Symlinks, Importserie, Laufzeitmessungen, Timer-, Fetch-, Socket-, gzip- und vollständige HTTP-Doubles sowie Host-, MCP- und Clusterbetrieb. R4-Gesamtimport und P025-A-Loopback bleiben als Teilproben BLOCKED. Linux- und Lock-Nachläufe bleiben offen. Keine technische Freigabe.",
+  "a04_gate": {
+    "heads": {
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
+      "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+      "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+      "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+      "audit/p2-7c07daa1-s5": "1ac53ec4a50136a538ae1adefd1b506f335219c0"
+    },
+    "checked": {
+      "A04-P011": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
+      "A04-P014": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
+      "A04-P003": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
+      "A04-P020": "bfa8afbb28320f20241e094df829a998a927f5a2",
+      "A04-P023": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
+      "A04-P012": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
+      "A04-P021": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
+      "A04-P018": "13addb197880bd271c3fb2b7c852543bd6198794",
+      "A04-P010": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
+      "A04-P019": "fe4311a93240864d368a476303d1c6cb01007ba5",
+      "A04-P026": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
+      "A04-P024": "8000aa54a47e5af2039db6dec90725110e63855a",
+      "A04-P006": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+      "A04-P028": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+      "A04-P027": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+      "A04-P015": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+      "A04-P009": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+      "A04-P005": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+      "A04-P022": "b87b56f60b11e81478116df6d17b8fec55c6551a",
+      "A04-P008": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
+      "A04-P004": "6fc465a83bc1e62ba354873c69398b56999c1faa",
+      "A04-P013": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
+      "A04-P002": "42a679a3611f00371fa37d01447e3e38e06db891",
+      "A04-P001": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+      "A04-P007": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+      "A04-P016": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+      "A04-P017": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+      "A04-P025": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+    },
+    "missing": [],
+    "unverified": []
   }
 }
