@@ -26,5 +26,5 @@ A19-P009,A19,Artefakte · docker/runtime-binaries/rootlesskit,1,521,47040,ARTIFA
 A19-P011,A19,Artefakte · docker/runtime-binaries/shfmt,1,42,3367,ARTIFACT,1,CROSS_CHECKED,A01 A04,K01-K12,phase2/parallel/S2/A19-P011.md,Zentrale Integration ausstehend
 A19-P012,A19,Artefakte · docker/runtime-binaries/tflint,1,1491,140521,ARTIFACT,1,CROSS_CHECKED,A01 A04,K01-K12,phase2/parallel/S2/A19-P012.md,Zentrale Integration ausstehend
 A19-P027,A19,docker/runtime-binaries/kubectl,2,136,5763,STANDARD,1,CROSS_CHECKED,A01 A04,K01-K12,phase2/parallel/S2/A19-P027.md,Zentrale Integration ausstehend
-A05-P001,A05,Artefakte · tools/native-worker-nri,1,93,8639,ARTIFACT,1,PENDING_REVIEW,A03 A04,K01-K12,phase2/parallel/S2/A05-P001.md,Gegenprüfung
-A15-P028,A15,skills/prism/tests,12,1113,57359,STANDARD,1,PENDING_REVIEW,A03 A04,K01-K12,phase2/parallel/S2/A15-P028.md,Gegenprüfung
+A05-P001,A05,Artefakte · tools/native-worker-nri,1,93,8639,ARTIFACT,1,CROSS_CHECKED,A03 A04,K01-K12,phase2/parallel/S2/A05-P001.md,Zentrale Integration ausstehend
+A15-P028,A15,skills/prism/tests,12,1113,57359,STANDARD,1,CROSS_CHECKED,A03 A04,K01-K12,phase2/parallel/S2/A15-P028.md,Zentrale Integration ausstehend
