@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A06-P003",
+  "next": "Gegenprüfung",
   "packages": [
     {
       "id": "A03-P002",
@@ -202,11 +202,27 @@
     },
     {
       "id": "A06-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A06-P003.md",
+      "evidence_commit": "5e4460e9ea3c653e521144e563cd275d5e7dad9f",
       "review": null,
-      "remaining": "Prüfung Nova-Einstieg und Gegenprüfung"
+      "remaining": "NOVA-PLATFORM-TIMEOUT-RANGE-001 ist reproduziert. Betriebswerte und spätere Entscheidung über die Obergrenze bleiben offen.",
+      "original_commit": "5e4460e9ea3c653e521144e563cd275d5e7dad9f",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A07-P001",
@@ -1581,17 +1597,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 25,
-    "files": 122,
-    "lines": 18469,
-    "bytes": 1236476,
+    "packages": 26,
+    "files": 123,
+    "lines": 18594,
+    "bytes": 1242693,
     "criteria": {
-      "PASS": 232,
-      "FINDING": 55,
+      "PASS": 239,
+      "FINDING": 60,
       "BLOCKED": 10,
       "N/A": 3
     },
-    "findings": 27
+    "findings": 28
   },
   "review_summary": "CROSS_CHECKED für A03-P002, P014, P015, P018 und P019 am Belegcommit 73795c9c0860a48fa1951bd908dfe66efd0b9435. Statuscommit adb417fc82e930c5d080fd38b1973b9b0baadb01 ändert ausschliesslich status.json. Keine Beanstandungen an der Lieferung.\n\nAlle 35 D-Blobs gegen GitHub und Inventar geprüft, 8’922 Zeilen, 498’716 Bytes. Alle 60 Kriterien geprüft, 44 PASS, 15 FINDING, 1 N/A. Sieben Befunde, davon sechs reproduziert und einer statisch bestätigt. Register, Verweise, Zähler und Zuweisung von 152 Paketen mit 768 Dateien stimmen.\n\nWiederholt wurden Prism-Generierung einschliesslich Ajv 8.20.0, Deklarations- und Fehlerfall, 19 Validatoren, Vertrags- und Renderer-Tests, Pakettypprüfung, Digest, Archivgrenzen, alle drei Prism-Vertragsabweichungen, Telemetrie mit und ohne Alias, 122 Schemas, 145 Pflichtfeldentfernungen, 132 Manifestprüfungen, 4’848 Vektoren, 4’793 TypeScript-Einträge, Snapshot, Logger, Drift und Kollision.\n\nArchivsuite nativ 1/5 wegen fsync EPERM, mit Speicher- und Locale-Doppel 4/5 wegen da statt da-DK. Nicht separat wiederholt wurden die vollständige Locale-Matrix über direkte Fixture-Aufrufe, die isolierte Link-Probe, die Integrationstypprüfung, der isolierte fast-uri-Test und der frühere gofmt-Vollnachweis. Go-Rundlauf, vollständige npm-Installation, Browser und Livebetrieb bleiben unbelegt. Keine technische Gesamtfreigabe.",
   "gate": {
@@ -2882,6 +2898,17 @@
         "PASS": 9,
         "FINDING": 2,
         "BLOCKED": 1
+      },
+      "findings": 1
+    },
+    "A06": {
+      "packages": 1,
+      "files": 1,
+      "lines": 125,
+      "bytes": 6217,
+      "criteria": {
+        "PASS": 7,
+        "FINDING": 5
       },
       "findings": 1
     }
