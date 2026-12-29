@@ -9,3 +9,5 @@ IFR-21-001,in-progress,A19,VERIFY,docker/Dockerfile.nova:7–12 und 264–270 pi
 "IFR-28-001","open","A18","VERIFY","Getrennte Buildkontexte","Isolierter Neubau und Start beider Digests"
 "DELIVERY-APP-001","in-progress","A18","VERIFY","Nova-Overlay wählt Geräte-Login","Wirksamen Broker pro Rolle bestätigen"
 "DELIVERY-ROLES-001","open","A16","VERIFY","AC16-1-B lokaler Adapter ohne Rollenprüfung","Erlaubte und verweigerte Ziele je Rolle prüfen"
+"PCR-OBS-002","partially-implemented","A17","VERIFY","Retirement-Plan ohne Freigabebytes","Bestätigung aller Stores und Cursor prüfen"
+"DELIVERY-OBS-001","open","A17","VERIFY","AC17-14-E isolierte Cursoransicht","Ursprungsauftrag durch Retry Pause Resume verfolgen"
