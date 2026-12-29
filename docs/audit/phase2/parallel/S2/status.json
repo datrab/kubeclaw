@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A04-P019 und A04-P021 Gegenprüfung",
+  "next": "A04 unabhängige Gesamtprüfung",
   "packages": [
     {
       "id": "A03-P004",
@@ -137,18 +137,28 @@
     },
     {
       "id": "A04-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A04-P019.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung, Grenzen siehe Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "fe4311a93240864d368a476303d1c6cb01007ba5",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt, 12 OIDs/743 Zeilen, K01–12 8 PASS/4 FINDING. AC19-A–D und AC19-R wiederholt einschliesslich zweiter abgewiesener Genehmigung mit vorgeladenem Checkpoint, 64 Stellen, Snapshot v3/v4, Effektkonflikt und Sortierung. AC19-E bestätigt 3/4 Cache, EPERM Hardlink und fsync, tiktoken fehlt, isolierter SDK/Foundation-Vergleich grün. Kein dauerhaftes Linux-Replay, kein echtes Forge-Backend."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "fe4311a93240864d368a476303d1c6cb01007ba5"
     },
     {
       "id": "A04-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A04-P021.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung, Grenzen siehe Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt. 1/1 Blob, 30 Zeilen, 10 PASS/1 FINDING/1 N/A. AC21-A–D wiederholt. Originaltest grün, Sollwert via node:crypto identisch, abweichende 3 scheitert in Zeile 5, beide toJSON-Zähler 0. F01 P3 schlüssig, keine weiteren Locales."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
     },
     {
@@ -1303,7 +1313,7 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 12,
+    "cross_checked": 14,
     "criteria": {
       "PASS": 114,
       "FINDING": 47,
