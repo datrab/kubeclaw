@@ -31,10 +31,15 @@
     },
     {
       "id": "A03-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P003.md",
       "evidence_commit": "718abf25ab44f26f1d350228e351917662062b14",
-      "review": null,
+      "review": {
+        "commit": "718abf25ab44f26f1d350228e351917662062b14",
+        "result": "CROSS_CHECKED",
+        "reviewer": "S1 independent review",
+        "scope": "12 OIDs, K01–12, 11 Observer-Quellen, Sync und sieben Kopien. AC33-A–D wiederholt, 1+6 Tests, 27 Typen, 18 Payload, falsche Hooks, beide Feldabweichungen, Bytegrenzen, ACK-Retry mit identischen Daten. Kein tsc, Live-Redis oder externer Leser. Reine Summenkorrektur nachgeprüft ohne zweiten Lauf."
+      },
       "blocked": [],
       "remaining": "AC33-C/D, tsc und externe Leser"
     },
@@ -1120,8 +1125,11 @@
   ],
   "next": "A04-P003",
   "questions": [
-    "AC11-R",
-    "Go und TS-Roundtrips"
+    "AC11-R Kontextliste und effektive App-Grants",
+    "AC31-G und AC35/36 exakter Lock und Go",
+    "AC33 Typbindung und externe Deduplizierung",
+    "AC16/17-D Sprach-Roundtrips",
+    "Fehlende Übergaben laut gate.missing"
   ],
   "telemetry_review": "P016/017 gemeinsam 136 OIDs, 132 Hashes und Längen, 53 TS/Go-Maps, 1064 Feldbindungen, v2-Rollen und Leser, 124 positive Vektoren und 903 Ablehnungen. Nicht vollständig wiederholt: Formatvergleich, unmarkierte Kollision, übrige Einzelvarianten und Fixtures, Compiler und Roundtrips. Zusatzprobe Ajv 8.21.0 scheitert an ../envelope.schema.json. Registrierung mit zusätzlichem relativen Namen in Testkopie erreicht tsc. Kein Befund für Lock 8.20.0.",
   "supplement": {
@@ -1141,16 +1149,16 @@
     },
     "findings": 5
   },
-  "state": "PENDING_REVIEW",
+  "state": "WARTET",
   "gate": {
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "718abf25ab44f26f1d350228e351917662062b14",
-      "audit/p2-7c07daa1-s2": "342307c4de2be8a739bb23e9e2d7c84e326904b6",
-      "audit/p2-7c07daa1-s3": "1d17346af48ddf355a3bae88b4600af2f6432a8f",
+      "audit/p2-7c07daa1-s1": "bffb60e1734778c6aad68074dbd4ec856944acfc",
+      "audit/p2-7c07daa1-s2": "3448ee5f6cdaa4200139e24b448396a1e4739c12",
+      "audit/p2-7c07daa1-s3": "8eec7b194d0895b5934f5b0aae6e2a9bb2c863fc",
       "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
-      "audit/p2-7c07daa1-s5": "b64f0cfb72bbc565312890e3ec3a508a8b952118"
+      "audit/p2-7c07daa1-s5": "b7c6833827b1aeee7df3f61498a663ffcc16d25b"
     },
     "required": [
       "A03-P001",
@@ -1183,19 +1191,19 @@
       "A03-P028"
     ],
     "other_confirmed": {
-      "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
       "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
       "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-      "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
       "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+      "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
+      "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
+      "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
+      "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
       "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
       "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+      "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf"
     },
     "pending": {
       "S2": [
-        "A03-P011",
         "A03-P012",
         "A03-P013"
       ],
@@ -1218,7 +1226,6 @@
     "unverified": [],
     "missing": [
       "A03-P002",
-      "A03-P011",
       "A03-P012",
       "A03-P013",
       "A03-P014",
@@ -1236,5 +1243,10 @@
     "prerequisites": "A04 requires A02 REVIEWED + A03. A03 not centrally reviewed. Missing lists concern other branches. S1 evidence in packages.",
     "next": "A04-P003 erst nach vollständiger Bestätigung. Sämtliche späteren S1-Gebiete hängen transitiv von A03 ab."
   },
-  "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung."
+  "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
+  "review_summary": {
+    "commit": "718abf25ab44f26f1d350228e351917662062b14",
+    "result": "CROSS_CHECKED",
+    "scope": "S1 A03 und AC11-R Nachtrag. 6 Pakete, 38 Dateien, 6640 Zeilen, 346825 Bytes. 38 PASS, 19 FINDING, 7 BLOCKED, 8 N/A. Fünf weitere Berichte unverändert gegenüber 552e97e8. 3 CSV mit Originalspalten und 38/6/5 eindeutigen Datensätzen, Pfadbezüge passend. Nur S1 geändert. Keine offenen Beanstandungen. Restgrenzen je Paket bleiben, keine technische Freigabe."
+  }
 }
