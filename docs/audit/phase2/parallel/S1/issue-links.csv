@@ -12,3 +12,7 @@ IFR-21-001,in-progress,A19,VERIFY,docker/Dockerfile.nova:7–12 und 264–270 pi
 "DELIVERY-OBS-001","open","A17","VERIFY","AC17-14-E isolierte Cursoransicht","Ursprungsauftrag durch Retry Pause Resume verfolgen"
 IFR-26-001,in-progress,A15,VERIFY,"A20-P012 Nachtrag A15-P017 mit pgvector 0.8.6. Fehlendes Objekt trotz erfolgreichem SQL-Smoke.","Referenzen sämtlicher Migrationen, Upgrade und vollständige Wiederherstellung offen"
 IFR-01-001,open,A20,VERIFY,"A20-P019 Registrierung mit fünf Handdateien geprüft","Leerer Host bis Restore separat nachweisen"
+IFR-04-001,open,A20,VERIFY,"A20-P028 Operator gerendert","Kontrollweg bei Ausfall prüfen"
+IFR-06-001,open,A20,VERIFY,"A20-P028 SPIRE-Render","Wiederaufnahme und Persistenz prüfen"
+IFR-16-001,open,A20,VERIFY,"A20-P028 Teilbudget C","Last, Init und Disk ergänzen"
+DELIVERY-COST-001,open,A20,VERIFY,"A20-P028 Teilbudget C","Leerlauf und Last pro Dienst messen"
