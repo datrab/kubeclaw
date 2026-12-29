@@ -2,9 +2,9 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "previous_status": "56a2bbc0b106000cd403208f58000618961ce3aa",
-  "state": "PENDING_REVIEW",
-  "next_package": "A07-P004",
+  "previous_status": "841f742de99b0d96167a3a85900bb2de3c5857af",
+  "state": "CROSS_CHECKED",
+  "next_package": null,
   "packages": [
     {
       "id": "A03-P020",
@@ -322,11 +322,16 @@
     },
     {
       "id": "A07-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A07-P004.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "8c48433de9af7441d6912b300c9a5a248bc97c31",
       "criteria": [
         "PASS",
@@ -334,18 +339,15 @@
         "PASS",
         "PASS",
         "FINDING",
-        "FINDING",
-        "FINDING",
-        "BLOCKED",
         "PASS",
-        "BLOCKED",
         "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
         "PASS"
       ],
-      "blocked": [
-        "K08",
-        "K10"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A07-P004-F01",
         "S4-A07-P004-F02"
@@ -357,7 +359,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A07"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A09-P004",
@@ -686,11 +688,16 @@
     },
     {
       "id": "A16-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A16-P005.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "e842a26c110bc70dd43f4969f6401da7d3b5bb9d",
       "criteria": [
         "PASS",
@@ -700,27 +707,31 @@
         "FINDING",
         "FINDING",
         "FINDING",
-        "BLOCKED",
+        "FINDING",
         "FINDING",
         "FINDING",
         "FINDING",
         "FINDING"
       ],
-      "blocked": [
-        "K08"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A16-P005-F01",
-        "S4-A16-P005-F02"
+        "S4-A16-P005-F02",
+        "S4-A16-P005-F03"
       ]
     },
     {
       "id": "A17-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A17-P001.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "7b64095d3120576f0f401794b4c9e9f8554a37a5",
       "criteria": [
         "PASS",
@@ -730,28 +741,29 @@
         "FINDING",
         "N/A",
         "N/A",
-        "BLOCKED",
+        "PASS",
         "N/A",
-        "BLOCKED",
-        "BLOCKED",
+        "PASS",
+        "PASS",
         "PASS"
       ],
-      "blocked": [
-        "K08",
-        "K10",
-        "K11"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A17-P001-F01"
       ]
     },
     {
       "id": "A17-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A17-P011.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "00fc8fc54760323c76272946a1b11984b50459fd",
       "criteria": [
         "PASS",
@@ -759,7 +771,7 @@
         "PASS",
         "PASS",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "FINDING",
         "PASS",
         "PASS",
@@ -767,9 +779,7 @@
         "FINDING",
         "PASS"
       ],
-      "blocked": [
-        "K06"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A17-P011-F01",
         "S4-A17-P011-F02",
@@ -778,11 +788,16 @@
     },
     {
       "id": "A17-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A17-P012.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "dc34799bc5adbc26aefc877017b5512cf8fccef0",
       "criteria": [
         "PASS",
@@ -792,28 +807,32 @@
         "FINDING",
         "FINDING",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "PASS",
         "FINDING",
         "FINDING",
         "PASS"
       ],
-      "blocked": [
-        "K08"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A17-P012-F01",
         "S4-A17-P012-F02",
-        "S4-A17-P012-F03"
+        "S4-A17-P012-F03",
+        "S4-A17-P012-F04"
       ]
     },
     {
       "id": "A18-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A18-P001.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "ee5a651e97daee0709f657d06d5b7f8adb64375c",
       "criteria": [
         "PASS",
@@ -823,26 +842,27 @@
         "PASS",
         "N/A",
         "N/A",
-        "BLOCKED",
+        "PASS",
         "N/A",
-        "BLOCKED",
-        "BLOCKED",
+        "PASS",
+        "PASS",
         "PASS"
       ],
-      "blocked": [
-        "K08",
-        "K10",
-        "K11"
-      ],
+      "blocked": [],
       "findings": []
     },
     {
       "id": "A18-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A18-P006.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "574ac1cb2920f9483e538732a2ff92d82d369b06",
       "criteria": [
         "PASS",
@@ -852,28 +872,30 @@
         "FINDING",
         "N/A",
         "N/A",
-        "BLOCKED",
+        "PASS",
         "N/A",
-        "BLOCKED",
-        "BLOCKED",
+        "FINDING",
+        "PASS",
         "FINDING"
       ],
-      "blocked": [
-        "K08",
-        "K10",
-        "K11"
-      ],
+      "blocked": [],
       "findings": [
-        "S4-A18-P006-F01"
+        "S4-A18-P006-F01",
+        "S4-A18-P006-F02"
       ]
     },
     {
       "id": "A18-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A18-P007.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "1687c5f0361b9a1ace95ca8932bf8e8feec7420c",
       "criteria": [
         "PASS",
@@ -883,16 +905,13 @@
         "FINDING",
         "FINDING",
         "FINDING",
-        "BLOCKED",
         "PASS",
-        "BLOCKED",
+        "PASS",
+        "PASS",
         "FINDING",
         "FINDING"
       ],
-      "blocked": [
-        "K08",
-        "K10"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A18-P007-F01",
         "S4-A18-P007-F02",
@@ -901,11 +920,16 @@
     },
     {
       "id": "A18-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A18-P013.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "1aeb480b3f00f2c3c34ed6af3a8c273538df5bc4",
       "criteria": [
         "PASS",
@@ -913,31 +937,33 @@
         "PASS",
         "FINDING",
         "FINDING",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
-        "FINDING",
-        "BLOCKED",
         "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
         "PASS"
       ],
-      "blocked": [
-        "K06",
-        "K08",
-        "K10"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A18-P013-F01",
-        "S4-A18-P013-F02"
+        "S4-A18-P013-F02",
+        "S4-A18-P013-F03"
       ]
     },
     {
       "id": "A18-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A18-P021.md",
-      "evidence_commit": "1345c08411cfa107f280ab34fdde34951e658080",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Wiederholung der im Bericht bezeichneten Laufnachweise fehlen.",
+      "evidence_commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+        "result": "CROSS_CHECKED",
+        "scope": "DT-Labs K01–K12, D-Quellen, Gegenproben und Register. Umfang und Grenzen gemäss review_summary."
+      },
+      "remaining": "Befunde und Nachweisgrenzen siehe Bericht. Keine technische Freigabe.",
       "initial_report_commit": "cb3e2ef9c18686c1a60ffa41f8e0196200327802",
       "criteria": [
         "PASS",
@@ -947,17 +973,13 @@
         "PASS",
         "PASS",
         "FINDING",
-        "BLOCKED",
-        "BLOCKED",
+        "PASS",
+        "PASS",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "N/A"
       ],
-      "blocked": [
-        "K08",
-        "K09",
-        "K11"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A18-P021-F01"
       ]
@@ -1170,7 +1192,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A20-P005",
@@ -1178,7 +1200,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A20-P006",
@@ -1186,7 +1208,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A20-P010",
@@ -1194,7 +1216,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A20-P023",
@@ -1202,7 +1224,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A20-P024",
@@ -1210,7 +1232,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A20-P031",
@@ -1218,7 +1240,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Fehlende Vorgänger siehe gate.missing_by_area für A18"
+      "remaining": "Ausserhalb dieses Auftrags. Vor Fortsetzung Voraussetzungen neu prüfen."
     },
     {
       "id": "A21-P007",
@@ -2027,14 +2049,14 @@
       "A01",
       "A02"
     ],
-    "result": "A01/A02 zentral REVIEWED. A03 28/28, A04 28/28, A05 7/7 und A06 3/3 ohne Dubletten. 12 Belegcommits in Branchhistorie, Berichte unverändert. Q038/Q019 separat bei S1. Keine technische Freigabe. A15/A19 aus Vorstatus.",
+    "result": "A01/A02 zentral REVIEWED. A03–A06 66/66 unverändert. A07 6/6, A16 5/5, A17 14/14, A18 21/21. 36 Nachbarberichte und 10 unabhängig bestätigte S4-Pakete. Q038/Q019 separat bei S1. Keine technische Freigabe.",
     "heads": [
       "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
-      "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
+      "079df7789a7161062477be5189da4e3ab144447f",
       "89461540d2d685c5088cc105ca5c2c8d3a10576c",
-      "1345c08411cfa107f280ab34fdde34951e658080",
+      "9a00f3ca0269bd70a95223eafe5726647a76e70d",
       "926349967999b3e41ff3ead4ee059367d42e4597"
     ],
     "missing_by_area": {
@@ -2042,11 +2064,7 @@
       "A04": [],
       "A05": [],
       "A06": [],
-      "A07": [
-        "A07-P002",
-        "A07-P004",
-        "A07-P006"
-      ],
+      "A07": [],
       "A08": [
         "A08-P001",
         "A08-P002",
@@ -2147,28 +2165,9 @@
         "A14-P010"
       ],
       "A15": [],
-      "A16": [
-        "A16-P005"
-      ],
-      "A17": [
-        "A17-P001",
-        "A17-P002",
-        "A17-P005",
-        "A17-P007",
-        "A17-P011",
-        "A17-P012"
-      ],
-      "A18": [
-        "A18-P001",
-        "A18-P004",
-        "A18-P005",
-        "A18-P006",
-        "A18-P007",
-        "A18-P012",
-        "A18-P013",
-        "A18-P018",
-        "A18-P021"
-      ],
+      "A16": [],
+      "A17": [],
+      "A18": [],
       "A19": [],
       "A20": [
         "A20-P001",
@@ -3208,12 +3207,20 @@
       "missing": []
     },
     "ready": [],
-    "resume": "Nur unabhängige Prüfung und offene Nachweise dieser zehn Pakete. Danach anhalten.",
+    "resume": "Auftragsgrenze erreicht. Vor neuem Auftrag aktuelle Branches prüfen.",
     "A07": {
       "out": {
         "A07-P003": [
           1,
           "91ec408db940d0b024642d55f6a7680ebb8e81e9"
+        ],
+        "A07-P006": [
+          2,
+          "72d6ed414e54d71743883d6d3a8e106d95c5c375"
+        ],
+        "A07-P002": [
+          2,
+          "f3b2a2d66d1b34c68519973242d09da29626dfe9"
         ],
         "A07-P001": [
           3,
@@ -3222,14 +3229,14 @@
         "A07-P005": [
           5,
           "5c12855cb83d7eb8deb21928759ca6fecb450de5"
+        ],
+        "A07-P004": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
         ]
       },
       "bad": [],
-      "missing": [
-        "A07-P002",
-        "A07-P004",
-        "A07-P006"
-      ]
+      "missing": []
     },
     "A16": {
       "out": {
@@ -3248,30 +3255,40 @@
         "A16-P004": [
           5,
           "9a3c3157d0cb6c9d21c17f1288b5045972fdecd5"
+        ],
+        "A16-P005": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
         ]
       },
       "bad": [],
-      "missing": [
-        "A16-P005"
-      ]
+      "missing": []
     },
     "A17": {
       "out": {
-        "A17-P014": [
+        "A17-P003": [
           1,
-          "8f4fdf83c2dbf2d88bf5de0ebb205a90c453d18f"
+          "7c581f83343c74ba4de8f62fef30fa8cda62f440"
         ],
         "A17-P008": [
           1,
           "f997e2fb5f67aa01a1732a9945b1b38734d92b1e"
         ],
-        "A17-P003": [
+        "A17-P014": [
           1,
-          "7c581f83343c74ba4de8f62fef30fa8cda62f440"
+          "8f4fdf83c2dbf2d88bf5de0ebb205a90c453d18f"
         ],
-        "A17-P013": [
-          3,
-          "2b25411e2049af6e63ad2bfc092c1d4074d76289"
+        "A17-P002": [
+          2,
+          "0b6ad06917a2528ce27c2cf438328756374551a5"
+        ],
+        "A17-P005": [
+          2,
+          "3c183e00a91085a8aa32d9416037d3eaee334870"
+        ],
+        "A17-P007": [
+          2,
+          "dc6a32b7b9f25914d95da33cae798f354f8c48d7"
         ],
         "A17-P010": [
           3,
@@ -3281,44 +3298,69 @@
           3,
           "2b25411e2049af6e63ad2bfc092c1d4074d76289"
         ],
-        "A17-P009": [
-          5,
-          "577911925d9e6481be0b54575a23ea3e6039a494"
+        "A17-P013": [
+          3,
+          "2b25411e2049af6e63ad2bfc092c1d4074d76289"
         ],
         "A17-P004": [
           5,
           "2b34dd91474e5634086fca64a72bd6597e171a82"
+        ],
+        "A17-P009": [
+          5,
+          "577911925d9e6481be0b54575a23ea3e6039a494"
+        ],
+        "A17-P001": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
+        ],
+        "A17-P011": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
+        ],
+        "A17-P012": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
         ]
       },
       "bad": [],
-      "missing": [
-        "A17-P001",
-        "A17-P002",
-        "A17-P005",
-        "A17-P007",
-        "A17-P011",
-        "A17-P012"
-      ]
+      "missing": []
     },
     "A18": {
       "out": {
+        "A18-P016": [
+          1,
+          "1ebf4419f3c0e0a47765988d8321d37cc26c624a"
+        ],
         "A18-P011": [
           1,
           "07dbeacd26c47aa694b10684de6d9f26e56a90ed"
-        ],
-        "A18-P017": [
-          1,
-          "11e1ed6c9e720ee40643e2c969b569d39da76fc9"
         ],
         "A18-P009": [
           1,
           "209a289599a357c69a5bbc4d764e62614d4d525c"
         ],
-        "A18-P016": [
+        "A18-P017": [
           1,
-          "1ebf4419f3c0e0a47765988d8321d37cc26c624a"
+          "11e1ed6c9e720ee40643e2c969b569d39da76fc9"
         ],
-        "A18-P015": [
+        "A18-P005": [
+          2,
+          "0163d9be4fcac470b5249755b245f87a90b7dbb2"
+        ],
+        "A18-P004": [
+          2,
+          "6e4396ce9c6ead10102204dfc2fd5f977509acf0"
+        ],
+        "A18-P012": [
+          2,
+          "6bae7f0a95f8940ee364dbea8b21625a4ce050c5"
+        ],
+        "A18-P018": [
+          2,
+          "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7"
+        ],
+        "A18-P010": [
           3,
           "72e4e10444d6699f1ae418623a8a7b943d5afc38"
         ],
@@ -3326,7 +3368,7 @@
           3,
           "72e4e10444d6699f1ae418623a8a7b943d5afc38"
         ],
-        "A18-P010": [
+        "A18-P015": [
           3,
           "72e4e10444d6699f1ae418623a8a7b943d5afc38"
         ],
@@ -3334,51 +3376,61 @@
           3,
           "72e4e10444d6699f1ae418623a8a7b943d5afc38"
         ],
-        "A18-P020": [
+        "A18-P014": [
           5,
-          "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+          "3023979d721569006ded86bd8724b0ebafa2ce24"
         ],
         "A18-P003": [
           5,
           "350fef51958eb5daad06aeb8c24a844b0660be68"
         ],
-        "A18-P014": [
-          5,
-          "3023979d721569006ded86bd8724b0ebafa2ce24"
-        ],
         "A18-P002": [
           5,
           "a95685525c8197f64f7ca1947c100bbf25aabb99"
+        ],
+        "A18-P020": [
+          5,
+          "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+        ],
+        "A18-P001": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
+        ],
+        "A18-P006": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
+        ],
+        "A18-P007": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
+        ],
+        "A18-P013": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
+        ],
+        "A18-P021": [
+          4,
+          "9a00f3ca0269bd70a95223eafe5726647a76e70d"
         ]
       },
       "bad": [],
-      "missing": [
-        "A18-P001",
-        "A18-P004",
-        "A18-P005",
-        "A18-P006",
-        "A18-P007",
-        "A18-P012",
-        "A18-P013",
-        "A18-P018",
-        "A18-P021"
-      ]
+      "missing": []
     }
   },
-  "review_summary": "Unabhängiges Gesamturteil CROSS_CHECKED für alle 24 S4-Berichte und Register am gemeinsamen Stand fd41a95da7396b5ec6f923662c8327e3c918822f. K11 und Verlauf A04-P013 korrigiert, übrige 30 geprüfte Dateien einschliesslich Neubewertung und vier CSV unverändert zu 73d9d21d. 135/135 D-OIDs direkt über GitHub gegen Basis, 29’182 Zeilen, 900’002 Bytes, vollständige Pfade, 288 K, 191 PASS / 45 FINDING / 24 BLOCKED / 28 N/A, 20 lokale Befunde und 7 Issue-Verweise. Alle Urteilsänderungen nachgezählt. Nachbarspitzen c26e248e/edca84fb/f7ddba43/15be9100 unverändert, nach S4-Bestätigung A03 28/28, A04 28/28, A05 7/7, A06 3/3. DT-Labs-Urteile tragen im ausdrücklich begrenzten Umfang, Jobvorschläge bleiben Empfehlungen. Unabhängig wiederholt u.a. Generator/Drift, Ajv-Fehler und Aliaslauf, TS/Go, alle 48 Erweiterungen, Profile, Manifest, 9 Upgradekombinationen, Diagnostik, Registry, Blob/Fencing, Inventory, zuvor ACK, Journal, CLI, PGlite/Fachproben. Neu PGlite Projekt not_started und fehlendes Projekt/Session ohne Auftrag, Go-Falschpin Exit 1 ohne Meldung und ohne Ziel, lokale runc 1.6.0 mit Tags und kubeconform v0.8.0, npm-Baumgrössen. Nicht wiederholt sämtliche 38 AC13-R2-Ausführungen, komplette Worker-/Prism-Suiten, DB-Dump/Restore, Helm, npm-Neuinstallation und alle Go-Builds. Kein Live-, Last-, Image-, Kernelpool- oder Clusterbeleg. Keine fachliche Gesamtfreigabe.",
+  "review_summary": "CROSS_CHECKED für alle zehn S4-Berichte und vier CSV auf 9a00f3ca0269bd70a95223eafe5726647a76e70d. Keine offene Beanstandung, die den Reviewabschluss verhindert.\n\n14 GitHub-Blobs abgeglichen. Sollmenge aus 7c07daa1, 62/62 D-OIDs, 5’400 Zeilen, 288’166 Bytes. Alle 120 K-Werte nach DT-Labs geprüft. 72 PASS, 38 FINDING, 10 N/A, 22 Befunde. Register insgesamt 34 Pakete, 197 Dateien, 42 Befunde, 13 Vorgänge.\n\nUnabhängig wiederholt wurden 12/12 Effekttests, 26/26 Prism-, Admission-, TLS-, Host- und Hubble-Tests, 3/3 Python-Tests sowie Lockablauf, fehlende Fence-Assertion und Replay, Dispatch-Abstand, Collector-Widerspruch, Rollenmatrix, Workspace-Owner, Telemetrie-Replay, Publisher-Abbruch, beide Fehler des Publisher-Tests, npm-Lockvergleich, Go Verify/Tidy, Host-Teildaten, TLS-Ablauf und Timerabbau.\n\nNova-Projektion separat reproduziert. Bei fehlendem Launcher blieb ein zugestellter Record ohne quiescent erhalten. Der Test erwartet fälschlich null. Der Journalbefund F02 in A07 ist zutreffend auf Diagnose begrenzt.\n\nNicht wiederholt wurden komplette npm-Neuinstallation und Downloads, vollständige Plugin-, Operator- und Projektionstests, Go-Neubau, Node-26-Lauf, separat gebauter Launcher und sämtliche früheren V8-Einzelvarianten. Keine Live-, Rollout- oder Gesamtfreigabe.",
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 24,
+    "cross_checked": 34,
     "open": 113,
-    "pending_review": 10,
-    "checked_files": 135,
-    "lines": 29182,
-    "bytes": 900002,
+    "pending_review": 0,
+    "checked_files": 197,
+    "lines": 34582,
+    "bytes": 1188168,
     "criteria": {
-      "PASS": 191,
-      "N/A": 28,
-      "FINDING": 45,
+      "PASS": 263,
+      "N/A": 38,
+      "FINDING": 83,
       "BLOCKED": 24
     }
   },
@@ -3386,12 +3438,13 @@
     "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "7c07daa1c9af1c3225fdb651c5def62c90726156",
     "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
-    "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
+    "079df7789a7161062477be5189da4e3ab144447f",
     "89461540d2d685c5088cc105ca5c2c8d3a10576c",
-    "1345c08411cfa107f280ab34fdde34951e658080",
+    "9a00f3ca0269bd70a95223eafe5726647a76e70d",
     "926349967999b3e41ff3ead4ee059367d42e4597"
   ],
-  "pending_review": {
+  "review_summary_previous": "Unabhängiges Gesamturteil CROSS_CHECKED für alle 24 S4-Berichte und Register am gemeinsamen Stand fd41a95da7396b5ec6f923662c8327e3c918822f. K11 und Verlauf A04-P013 korrigiert, übrige 30 geprüfte Dateien einschliesslich Neubewertung und vier CSV unverändert zu 73d9d21d. 135/135 D-OIDs direkt über GitHub gegen Basis, 29’182 Zeilen, 900’002 Bytes, vollständige Pfade, 288 K, 191 PASS / 45 FINDING / 24 BLOCKED / 28 N/A, 20 lokale Befunde und 7 Issue-Verweise. Alle Urteilsänderungen nachgezählt. Nachbarspitzen c26e248e/edca84fb/f7ddba43/15be9100 unverändert, nach S4-Bestätigung A03 28/28, A04 28/28, A05 7/7, A06 3/3. DT-Labs-Urteile tragen im ausdrücklich begrenzten Umfang, Jobvorschläge bleiben Empfehlungen. Unabhängig wiederholt u.a. Generator/Drift, Ajv-Fehler und Aliaslauf, TS/Go, alle 48 Erweiterungen, Profile, Manifest, 9 Upgradekombinationen, Diagnostik, Registry, Blob/Fencing, Inventory, zuvor ACK, Journal, CLI, PGlite/Fachproben. Neu PGlite Projekt not_started und fehlendes Projekt/Session ohne Auftrag, Go-Falschpin Exit 1 ohne Meldung und ohne Ziel, lokale runc 1.6.0 mit Tags und kubeconform v0.8.0, npm-Baumgrössen. Nicht wiederholt sämtliche 38 AC13-R2-Ausführungen, komplette Worker-/Prism-Suiten, DB-Dump/Restore, Helm, npm-Neuinstallation und alle Go-Builds. Kein Live-, Last-, Image-, Kernelpool- oder Clusterbeleg. Keine fachliche Gesamtfreigabe.",
+  "completed_scope": {
     "ids": [
       "A07-P004",
       "A16-P005",
@@ -3404,22 +3457,19 @@
       "A18-P013",
       "A18-P021"
     ],
-    "commit": "1345c08411cfa107f280ab34fdde34951e658080",
+    "commit": "9a00f3ca0269bd70a95223eafe5726647a76e70d",
+    "reviewer": "dtcheck",
     "files": 62,
     "lines": 5400,
     "bytes": 288166,
     "criteria": {
-      "PASS": 52,
-      "FINDING": 36,
-      "BLOCKED": 22,
+      "PASS": 72,
+      "FINDING": 38,
+      "BLOCKED": 0,
       "N/A": 10
     },
-    "findings": 18,
+    "findings": 22,
     "issues": 6,
-    "scope": "Vier Gebiete, keine anderen Aufträge. counts.checked_files, lines, bytes und criteria bleiben ausschliesslich CROSS_CHECKED. CSV REVIEWED bezeichnet die Erstprüfung. status.json ist für die Bestätigung massgebend.",
-    "gate": "Alle 62 D-Blobs per GitHub auf OID, UTF-8-Bytes und Zeilen geprüft. Alle 10 Berichte und vier CSV auf Belegstand zurückgelesen. 34 Pakete, 197 Dateien, 38 Befunde, 13 Vorgänge. Keine Abweichung D zu E in die Prüfung übernommen.",
-    "reason": "Executor beim Checkout offline, wiederholt HTTP 502. Zwei Autoren lieferten V8-Proben. Unabhängiger Prüfer konnte trotz erneuter Starts nicht aktiviert werden. Keine unabhängige Bestätigung.",
-    "resume": "D in isolierter Umgebung bereitstellen. BLOCKED gemäss AC je Bericht wiederholen. Inhaltliche Änderungen erneut sichern. Unabhängig am unveränderten Stand alle Quellen, Gegenproben, Kriterien, Zähler und CSV wiederprüfen. Erst dann CROSS_CHECKED.",
-    "delta": "D → main 09a8fe8d laut GitHub Compare 39 geänderte Pfade, keine Überschneidung mit den 62 Paketdateien. Chart- und Controlleränderungen separat halten. Keine Übertragung von Laufzeitannahmen."
+    "scope": "Nur die zehn Pakete A07/A16/A17/A18. S4 insgesamt bleibt offen."
   }
 }
