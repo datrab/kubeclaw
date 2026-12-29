@@ -6,157 +6,91 @@
   "packages": [
     {
       "id": "A03-P024",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A03-P024.md",
-      "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "review": {
-        "reviewer": "independent",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary"
-      },
-      "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
-      "original_commit": "74894faec4f1484834c6c8aba813b60845a10095"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A03-P025",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A03-P025.md",
-      "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "review": {
-        "reviewer": "independent",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary"
-      },
-      "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
-      "original_commit": "bcaa889a379b13d4663bcbbc2076dfcdacf34a55"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A03-P026",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A03-P026.md",
-      "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "review": {
-        "reviewer": "independent",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary"
-      },
-      "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
-      "original_commit": "7db706c726bb8b1f6cca995f62fd77cc81e02159"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A03-P027",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A03-P027.md",
-      "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "review": {
-        "reviewer": "independent",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary"
-      },
-      "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
-      "original_commit": "2ca65548f21f32835a07391db73b295b1ec099f0"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A03-P028",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A03-P028.md",
-      "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "review": {
-        "reviewer": "independent",
-        "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary"
-      },
-      "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
-      "original_commit": "e21587019f11d217c6eb6179f81cc8f429e714b6"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A04-P001",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A04-P001.md",
-      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": {
-        "reviewer": "evidence04",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A04"
-      },
-      "questions": "Grenzen und Restproben siehe review_summary_A04",
-      "original_commit": "317b20d2d6f5175ed66a7bee5080b378d1fc569f"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A04-P007",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A04-P007.md",
-      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": {
-        "reviewer": "evidence04",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A04"
-      },
-      "questions": "Grenzen und Restproben siehe review_summary_A04",
-      "original_commit": "9224f6d2d6cf9a60430efff2930a2b587f481ca6"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A04-P016",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A04-P016.md",
-      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": {
-        "reviewer": "evidence04",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A04"
-      },
-      "questions": "Grenzen und Restproben siehe review_summary_A04",
-      "original_commit": "ca7489dedf39a9270762948afcde9940ec8375ca"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A04-P017",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A04-P017.md",
-      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": {
-        "reviewer": "evidence04",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A04"
-      },
-      "questions": "Grenzen und Restproben siehe review_summary_A04",
-      "original_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A04-P025",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A04-P025.md",
-      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "review": {
-        "reviewer": "evidence04",
-        "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A04"
-      },
-      "questions": "Grenzen und Restproben siehe review_summary_A04",
-      "original_commit": "c193b2de3ecfd14e90e0f2daf6746f0cf392d7f3"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A05-P005",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A05-P005.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "4bc0dd2aca6b9ede5fba98e7ae0aff5ebc39939f"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A06-P001",
@@ -312,87 +246,51 @@
     },
     {
       "id": "A15-P011",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A15-P011.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "89a8b9796db0f8364a6222f5251c00c14f8cd3c2"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A15-P013",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A15-P013.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "7276301165335c9949978bd7bbc698aa44ad140e"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A15-P015",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A15-P015.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "a95c7ac9c93add326a11ccf88a34ced1769222e6"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A15-P021",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A15-P021.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "014a520a7e6c9489467dc24b6fe3bf8cc4e7389d"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A15-P022",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A15-P022.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "43eb27ba861c0fd937d3fd5fec468383be79c6bc"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A15-P027",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A15-P027.md",
-      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": {
-        "reviewer": "review15",
-        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A05_A15"
-      },
-      "questions": "Restgrenzen siehe review_summary_A05_A15",
-      "original_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A16-P004",
@@ -452,87 +350,51 @@
     },
     {
       "id": "A19-P006",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A19-P006.md",
-      "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": {
-        "reviewer": "review19",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A19"
-      },
-      "questions": "Restgrenzen siehe review_summary_A19",
-      "original_commit": "aa699192039cdf6f51f0c144fad7aa9f9920967e"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A19-P007",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A19-P007.md",
-      "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": {
-        "reviewer": "review19",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A19"
-      },
-      "questions": "Restgrenzen siehe review_summary_A19",
-      "original_commit": "78d213e003c0f2bcaf0708042a7f44a4591e740a"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A19-P021",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A19-P021.md",
-      "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": {
-        "reviewer": "review19",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A19"
-      },
-      "questions": "Restgrenzen siehe review_summary_A19",
-      "original_commit": "719f4232830fd83415b15069ae7bbbec6c702325"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A19-P024",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A19-P024.md",
-      "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": {
-        "reviewer": "review19",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A19"
-      },
-      "questions": "Restgrenzen siehe review_summary_A19",
-      "original_commit": "cd8ae72ac933370655b0211e043aa769d70b3367"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A19-P029",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A19-P029.md",
-      "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": {
-        "reviewer": "review19",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A19"
-      },
-      "questions": "Restgrenzen siehe review_summary_A19",
-      "original_commit": "6efffe553bb0aade95ceeeb526b857b883178dde"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A19-P032",
-      "status": "CROSS_CHECKED",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/S5/A19-P032.md",
-      "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": {
-        "reviewer": "review19",
-        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, siehe review_summary_A19"
-      },
-      "questions": "Restgrenzen siehe review_summary_A19",
-      "original_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      "review": null,
+      "evidence_commit": null,
+      "questions": "DT-Labs-Neubewertung, historischer Stand siehe historical_review"
     },
     {
       "id": "A20-P004",
@@ -1199,181 +1061,22 @@
       "questions": "Fehlende Vorgänger siehe missing_by_area.A24"
     }
   ],
-  "next": "A06-P001",
+  "next": "A03-P024",
   "counts": {
-    "files": 152,
-    "packages": 23,
-    "lines": 18342,
-    "bytes": 747822,
-    "findings": 32,
+    "packages": 0,
+    "files": 0,
+    "lines": 0,
+    "bytes": 0,
+    "findings": 0,
     "criteria": {
-      "PASS": 191,
-      "N/A": 5,
-      "FINDING": 61,
-      "BLOCKED": 19
-    },
-    "blocked_probes": [
-      "AC-S5-X",
-      "A04 R4 Gesamtimport",
-      "A04-P025 A Loopback",
-      "A05 Linux-Pool",
-      "A15 native Integration, DB, fsync, Browser, HTTP/TLS, Go",
-      "A19 native Go-Builds, Wheel-Installation und SBOM"
-    ]
+      "PASS": 0,
+      "FINDING": 0,
+      "BLOCKED": 0,
+      "N/A": 0
+    }
   },
-  "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
-  "state": "WARTET",
-  "resume": "Zuerst engineering_review beachten und frühere Bewertungen vor Übernahme nachprüfen. Sieben Remote-Spitzen neu laden. Für A06 fehlen A05-P001, P002, P003, P004, P006, P007. Nach unabhängiger Bestätigung aller sieben A05-Pakete und erneuter Prüfung von A03 und A04 mit A06-P001 fortsetzen. Alle übrigen Gebiete parallel auf Freigabe prüfen.",
-  "a03_gate": {
-    "heads": {
-      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "ab0e983127e60ffbcd2603b25759797a7f929d0c",
-      "audit/p2-7c07daa1-s2": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
-      "audit/p2-7c07daa1-s3": "d47ff5ab1a91d0126e28b35600da3c2556273466",
-      "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
-      "audit/p2-7c07daa1-s5": "8ac761e20eee04f403cd6554472582a91a8095ac"
-    },
-    "checked": {
-      "A03-P006": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P005": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P016": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P017": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P003": "718abf25ab44f26f1d350228e351917662062b14",
-      "A03-P001": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
-      "A03-P013": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
-      "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-      "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
-      "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-      "A03-P012": "de85b65e52852314b144c18a08eb4b5c64a60502",
-      "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
-      "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-      "A03-P018": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P019": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P014": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P015": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P002": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P027": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A03-P026": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A03-P028": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A03-P025": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A03-P024": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-    },
-    "missing": [],
-    "unverified": []
-  },
-  "counts_A03": {
-    "files": 58,
-    "packages": 5,
-    "lines": 8812,
-    "bytes": 166164,
-    "criteria": {
-      "PASS": 38,
-      "FINDING": 22,
-      "BLOCKED": 0
-    },
-    "findings": 11,
-    "blocked_probes": [
-      "AC-S5-X"
-    ]
-  },
-  "counts_A04": {
-    "files": 27,
-    "packages": 5,
-    "lines": 2225,
-    "bytes": 94678,
-    "criteria": {
-      "PASS": 41,
-      "N/A": 5,
-      "FINDING": 14
-    },
-    "findings": 7
-  },
-  "review_summary_A04": "CROSS_CHECKED für A04-P001, P007, P016, P017 und P025 am unveränderten Belegcommit a4c6558072b23a7e75233b12ef2cef993f526eef. Keine entscheidungsrelevante Beanstandung.\n\n- Alle 60 Kriterien, 27 D-Blobs samt Pfaden, OIDs, 2.225 Zeilen und 94.678 Bytes, drei CSV-Teilmengen und Status 1ac53ec4 abgeglichen. 41 PASS, 14 FINDING, 5 begründete N/A, sieben Befunde. Alle fünf Berichte gegenüber den Ursprungskommitständen unverändert.\n- A02 zentral REVIEWED. A03 an den hinterlegten fünf Spitzen 28/28 disjunkt CROSS_CHECKED, Prüfreferenzen und Berichtsinhalte unverändert, Inventar-OIDs enthalten. Übergaben an A22-P093/P094 bestätigt.\n- Unabhängig in V8 wiederholt: Marketplace-Zuordnung zweimal positiv und drei Negativfälle, fünf TS-Globs 33/15/74/33/55 mit fünf Tests und zwei Deklarationen, 23 Projektverweise, CI-Log 24/64. 48 Manifeste mit 21/21/5/20/1 Registrierungen und 95 Schemapfaden. R4 erwartet fälschlich 17/18. Beide Digestwerte aus neun Originaldateien exakt reproduziert. 28 Fähigkeiten mit 52 gültigen und 52 abgelehnten Operations-/Ressourcenpaaren. Diagnosehelfer mit fehlender Ausgabe reproduziert TypeError. HTTP-Zahlenprüfung akzeptiert beide Überläufe, 304/302 und beide Größenüberschreitungen mit Reader-Freigabe bestätigt. Grenztest übersieht Zusatzdatei, erkennt identischen Marker im Adapter.\n- Nicht wiederholt wurden Node-/TS-/Ajv-Läufe, tatsächliche Prozessstarts, vollständiger Registry-Build, Constraints, R1–R5 als Lauf, Installation, Symlinks, Importserie, Laufzeitmessungen, Timer-, Fetch-, Socket-, gzip- und vollständige HTTP-Doubles sowie Host-, MCP- und Clusterbetrieb. R4-Gesamtimport und P025-A-Loopback bleiben als Teilproben BLOCKED. Linux- und Lock-Nachläufe bleiben offen. Keine technische Freigabe.",
-  "a04_gate": {
-    "heads": {
-      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
-      "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
-      "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
-      "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
-      "audit/p2-7c07daa1-s5": "1ac53ec4a50136a538ae1adefd1b506f335219c0"
-    },
-    "checked": {
-      "A04-P011": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
-      "A04-P014": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
-      "A04-P003": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
-      "A04-P020": "bfa8afbb28320f20241e094df829a998a927f5a2",
-      "A04-P023": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
-      "A04-P012": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
-      "A04-P021": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
-      "A04-P018": "13addb197880bd271c3fb2b7c852543bd6198794",
-      "A04-P010": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
-      "A04-P019": "fe4311a93240864d368a476303d1c6cb01007ba5",
-      "A04-P026": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
-      "A04-P024": "8000aa54a47e5af2039db6dec90725110e63855a",
-      "A04-P006": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P028": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P027": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P015": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P009": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P005": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P022": "b87b56f60b11e81478116df6d17b8fec55c6551a",
-      "A04-P008": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
-      "A04-P004": "6fc465a83bc1e62ba354873c69398b56999c1faa",
-      "A04-P013": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
-      "A04-P002": "42a679a3611f00371fa37d01447e3e38e06db891",
-      "A04-P001": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A04-P007": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A04-P016": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A04-P017": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A04-P025": "a4c6558072b23a7e75233b12ef2cef993f526eef"
-    },
-    "missing": [],
-    "unverified": []
-  },
-  "counts_A05_A15": {
-    "files": 54,
-    "packages": 7,
-    "lines": 3816,
-    "bytes": 217781,
-    "criteria": {
-      "PASS": 61,
-      "FINDING": 20,
-      "BLOCKED": 3
-    },
-    "findings": 13
-  },
-  "review_summary_A05_A15": {
-    "reviewer": "review15",
-    "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-    "result": "CROSS_CHECKED",
-    "summary": "Sieben Berichte, drei CSV, Status 4b5a249e, 54 D-Blobs, 3816 Zeilen, 217781 Bytes, 61 PASS, 20 FINDING, 3 BLOCKED, 13 Befund-IDs und A03/A04-Listen geprüft. Keine Korrektur. Wiederholt: echter Kindprozess mit Erfolg und Spoolfehler, Retention-Grenzen, Cleanup-Reihenfolge, Doppel-ID und Visual-Schema, Chart 1/200, Migrationskörper 10/0 und Rollback 018, Rundenabschluss, Chat-, Projekt- und Auswahlcode, Score 0/180 und SQL-Fixture gegen Bootstrap. 16 Originaltests zu Adapter, Renderer, Elementoperationen und Studio-Flows erfolgreich. Sechs Logs an fd3bc48d bestätigen 15/173/107/153/202 und PostgreSQL mit acht konkurrierenden Änderungen. Nicht wiederholt: Vorgängerprüfungen, übrige Bestandstests und Gegenproben inklusive Linux/cgroup, FD3, Ressourcenmessung, Browser, HTTP/TLS, native DB, PGlite, Go, Ajv- und Dokumentvalidierung, JSX-Simulation und CI-Ausführung. K10 P011/P022 und K11 P027 bleiben BLOCKED. Keine technische Freigabe."
-  },
-  "counts_A19": {
-    "files": 13,
-    "packages": 6,
-    "lines": 3489,
-    "bytes": 269199,
-    "criteria": {
-      "PASS": 51,
-      "BLOCKED": 16,
-      "FINDING": 5
-    },
-    "findings": 1
-  },
-  "review_summary_A19": {
-    "reviewer": "review19",
-    "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-    "result": "CROSS_CHECKED",
-    "summary": "Sollmenge, K01–K12, drei CSV und Status ee147d1f stimmen mit Inventar und D überein. 13 Dateien, 3489 Zeilen, 269199 Bytes, 51 PASS, 16 BLOCKED, 5 FINDING. Gemeinsamer Befund S5-A19-P006-F01 durch build.sh Zeilen 6, 64, 66 bestätigt. Modulpartner, Versionserzeugung, Docker- und Laufzeitübergaben sowie beide historischen CI-Jobbelege geprüft. Keine Korrektur. Wiederholt: fünf Go-Modulvergleiche inkl. 16 Summendateien und je vier Negativvarianten, versions.env, drei Python-Locks mit einziger Abweichung tomli, Node 24.24.0 Lockprüfung 7/5, Drifttest 1/1, Buster-Schlüssel f24cfa1d…246a mit sechs unterschiedlichen LF-Varianten und simuliertem Linux-Modus. Python 3.12.14 statt 3.12.16 bestand 2/2 sowie synthetische 1.189.0 mit deterministischem RECORD, fehlender und doppelter Anforderung und ungültigem Flag. Nicht wiederholt: separate Quellhashprüfung des synthetischen Wheels, native Go-/Shell- und Docker-Builds, externe Prüfsummenbestätigung, Linux-Neuauflösung und Installation mit uv/Python 3.11 auf beiden Architekturen, native Smoke-/Falschhashproben, Live-CI und SBOM-Vergleich. IFR-21-001 und BLOCKED bleiben offen. Keine Produktionsfreigabe."
-  },
+  "state": "IN_PROGRESS",
+  "resume": "Neubewertung der 23 historischen Pakete gemäss engineering_review. Alte Summen und Belegzuordnungen bis zur erneuten unabhängigen Prüfung ausschliesslich historisch.",
   "missing_by_area": {
     "A06": {
       "previous": [
@@ -2547,210 +2250,16 @@
   },
   "dependency_check": {
     "heads": {
-      "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
-      "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
-      "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
-      "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
-      "audit/p2-7c07daa1-s5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93",
+      "audit/p2-7c07daa1-prompts": "0c5d2ddde4bd783cf0aba57eba541213c237a7cd",
+      "audit/p2-7c07daa1-s1": "aee7f45a8d39b5afabde4fb6cb14fc6934183304",
+      "audit/p2-7c07daa1-s2": "ce4885e752316205990aa1a5730a9ceec029825c",
+      "audit/p2-7c07daa1-s3": "b8dbcca611eed8fc17d90be651dfbc73af0c0cf1",
+      "audit/p2-7c07daa1-s4": "7369dfafdcb868190f60a25d84408e5ab9d1c9a7",
+      "audit/p2-7c07daa1-s5": "70a243dbd0d5d33c4e4e056de2e0b429192f2daa",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
     },
-    "confirmed": {
-      "A01-P001": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A01-P002": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P001": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P002": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P003": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P004": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P005": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P006": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A02-P007": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "A03-P003": "718abf25ab44f26f1d350228e351917662062b14",
-      "A03-P016": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P006": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P005": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P001": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A03-P017": "552e97e827c19ff52a5090ec62e0921506586d69",
-      "A04-P003": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
-      "A04-P023": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
-      "A04-P020": "bfa8afbb28320f20241e094df829a998a927f5a2",
-      "A04-P014": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
-      "A04-P011": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
-      "A04-P012": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
-      "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
-      "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
-      "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-      "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-      "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
-      "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-      "A03-P013": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
-      "A04-P018": "13addb197880bd271c3fb2b7c852543bd6198794",
-      "A03-P012": "de85b65e52852314b144c18a08eb4b5c64a60502",
-      "A04-P010": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
-      "A04-P019": "fe4311a93240864d368a476303d1c6cb01007ba5",
-      "A04-P021": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
-      "A04-P024": "8000aa54a47e5af2039db6dec90725110e63855a",
-      "A04-P026": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
-      "A03-P015": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P014": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P018": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P002": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A03-P019": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-      "A04-P027": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P015": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P006": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P009": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P005": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A04-P002": "42a679a3611f00371fa37d01447e3e38e06db891",
-      "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A04-P028": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-      "A04-P004": "6fc465a83bc1e62ba354873c69398b56999c1faa",
-      "A04-P022": "b87b56f60b11e81478116df6d17b8fec55c6551a",
-      "A04-P008": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
-      "A03-P025": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A03-P024": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A04-P013": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
-      "A04-P016": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A03-P027": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A04-P001": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A03-P026": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A03-P028": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
-      "A04-P007": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A05-P005": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A15-P015": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A15-P011": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A04-P017": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A15-P013": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A04-P025": "a4c6558072b23a7e75233b12ef2cef993f526eef",
-      "A15-P021": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A15-P022": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A19-P007": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "A19-P006": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "A15-P027": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "A19-P021": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "A19-P024": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "A19-P029": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "A19-P032": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
-    },
-    "unverified": [],
-    "duplicates": [],
-    "description": "Soll aus packages.csv, A01/A02 zentral. Zuordnung aller fünf Stränge disjunkt, Commit und Bericht gegen aktuelle Spitze, zwölf K-Werte und Inventar abgeglichen. REVIEWED bedeutet keine technische Freigabe.",
-    "owners_missing_A05_A15_A19": {
-      "A05-P003": "S1",
-      "A05-P007": "S1",
-      "A15-P007": "S1",
-      "A15-P009": "S1",
-      "A15-P012": "S1",
-      "A15-P017": "S1",
-      "A15-P018": "S1",
-      "A15-P030": "S1",
-      "A19-P008": "S1",
-      "A19-P014": "S1",
-      "A19-P022": "S1",
-      "A19-P028": "S1",
-      "A19-P030": "S1",
-      "A19-P031": "S1",
-      "A19-P033": "S1",
-      "A05-P001": "S2",
-      "A05-P002": "S2",
-      "A15-P002": "S2",
-      "A15-P008": "S2",
-      "A15-P014": "S2",
-      "A15-P016": "S2",
-      "A15-P023": "S2",
-      "A15-P028": "S2",
-      "A19-P005": "S2",
-      "A19-P009": "S2",
-      "A19-P011": "S2",
-      "A19-P012": "S2",
-      "A19-P015": "S2",
-      "A19-P017": "S2",
-      "A19-P027": "S2",
-      "A05-P006": "S3",
-      "A15-P010": "S3",
-      "A15-P019": "S3",
-      "A15-P020": "S3",
-      "A15-P024": "S3",
-      "A15-P025": "S3",
-      "A15-P026": "S3",
-      "A19-P001": "S3",
-      "A19-P013": "S3",
-      "A19-P018": "S3",
-      "A19-P019": "S3",
-      "A19-P020": "S3",
-      "A19-P025": "S3",
-      "A19-P034": "S3",
-      "A05-P004": "S4",
-      "A15-P001": "S4",
-      "A15-P003": "S4",
-      "A15-P004": "S4",
-      "A15-P005": "S4",
-      "A15-P006": "S4",
-      "A15-P029": "S4",
-      "A19-P002": "S4",
-      "A19-P003": "S4",
-      "A19-P004": "S4",
-      "A19-P010": "S4",
-      "A19-P016": "S4",
-      "A19-P023": "S4",
-      "A19-P026": "S4"
-    }
-  },
-  "revalidation": {
-    "date": "2026-12-29",
-    "observed_heads_before_status_commit": {
-      "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
-      "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
-      "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
-      "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
-      "audit/p2-7c07daa1-s5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93",
-      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
-    },
-    "scope": "Erneuter read-only Freigabe- und Provenienzabgleich; keine erneute technische Vollprüfung unveränderter Paketberichte.",
-    "assignment": {
-      "expected_parallel_packages": 731,
-      "observed_unique_packages": 731,
-      "missing": [],
-      "duplicates": [],
-      "unexpected": []
-    },
-    "evidence": {
-      "cross_checked_reports": 69,
-      "matching_report_blobs": 69,
-      "unique_evidence_commits": 33,
-      "ancestor_checks_passed": 33,
-      "branch_base_and_write_scope_checks_passed": 5
-    },
-    "area_gate": {
-      "A03": "28/28",
-      "A04": "28/28",
-      "A05": "1/7",
-      "A15": "6/30",
-      "A19": "6/34"
-    },
-    "s5": {
-      "cross_checked": 23,
-      "open": 109,
-      "ready": [],
-      "criteria_verified": {
-        "PASS": 191,
-        "FINDING": 61,
-        "BLOCKED": 19,
-        "N/A": 5
-      }
-    },
-    "independent_review": {
-      "reviewer": "gate_review",
-      "result": "CONFIRMED",
-      "scope": "Alle fünf Branches, Sollmengen, Branchherkunft, 69 Bericht-Blob-Identitäten, 33 Belegcommit-Ahnenbeziehungen, 23 S5-Berichte mit je K01–K12 und 109 offene Abhängigkeitsentscheidungen unabhängig kontrolliert.",
-      "limitations": "Historische technische Proben nicht wiederholt; keine technische Produktionsfreigabe."
-    },
-    "blocked_probe_environment_observation": "Lokale Umgebung: kein ausführbarer Go-Compiler über go version (fremdes Kommando), kein cgroup-Dateisystem, Chromium-Startdatei fehlt, Docker/Podman nicht installiert. Nur Verfügbarkeitsbeobachtung; bisherige technische BLOCKED-Werte unverändert.",
-    "remaining": "Keine neue fachliche Freigabe; alle 17 offenen S5-Gebiete gegen area.previous und package.depends_on geprüft. Exakte fehlende IDs unverändert in missing_by_area."
+    "description": "Vorherige S5-Abschlüsse zur Nachprüfung wieder geöffnet. Frühere Freigaben nur historisch."
   },
   "engineering_review": {
     "standard": "DT-Labs Engineering gemäß Nutzerauftrag für S5, einschliesslich unabhängiger Gegenprüfung.",
@@ -2767,6 +2276,560 @@
         "A04-P007/K05": "210/210 TypeScript-Eingaben und zusätzliche Testdatei stützen die bestehende Dateiauswahl. KEEP dafür begrenzen. Vor Konsolidierung der Prüfaufrufe Diagnosen, dynamische .mjs-Einstiege und Aufwand mit und ohne Überlappung vergleichen. Für Job-Images Prüfungen im Build und Laufzeitabhängigkeiten trennen."
       },
       "independent_review": "massstab, Berichtsprüfung an c2fd4708. Drei K09-PASS tragen keine Gesamtbewertung beherrschbarer Ressourcen. KEEP bei A04-P007 nur für automatische TS-Dateiauswahl gestützt. Keine Laufwiederholung. Bei Folgeprüfung vor Fortschreibung der Zähler berücksichtigen."
+    }
+  },
+  "historical_review": {
+    "head": "70a243dbd0d5d33c4e4e056de2e0b429192f2daa",
+    "counts": {
+      "files": 152,
+      "packages": 23,
+      "lines": 18342,
+      "bytes": 747822,
+      "findings": 32,
+      "criteria": {
+        "PASS": 191,
+        "N/A": 5,
+        "FINDING": 61,
+        "BLOCKED": 19
+      },
+      "blocked_probes": [
+        "AC-S5-X",
+        "A04 R4 Gesamtimport",
+        "A04-P025 A Loopback",
+        "A05 Linux-Pool",
+        "A15 native Integration, DB, fsync, Browser, HTTP/TLS, Go",
+        "A19 native Go-Builds, Wheel-Installation und SBOM"
+      ]
+    },
+    "packages": [
+      {
+        "id": "A03-P024",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A03-P024.md",
+        "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "review": {
+          "reviewer": "independent",
+          "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary"
+        },
+        "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
+        "original_commit": "74894faec4f1484834c6c8aba813b60845a10095"
+      },
+      {
+        "id": "A03-P025",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A03-P025.md",
+        "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "review": {
+          "reviewer": "independent",
+          "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary"
+        },
+        "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
+        "original_commit": "bcaa889a379b13d4663bcbbc2076dfcdacf34a55"
+      },
+      {
+        "id": "A03-P026",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A03-P026.md",
+        "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "review": {
+          "reviewer": "independent",
+          "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary"
+        },
+        "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
+        "original_commit": "7db706c726bb8b1f6cca995f62fd77cc81e02159"
+      },
+      {
+        "id": "A03-P027",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A03-P027.md",
+        "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "review": {
+          "reviewer": "independent",
+          "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary"
+        },
+        "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
+        "original_commit": "2ca65548f21f32835a07391db73b295b1ec099f0"
+      },
+      {
+        "id": "A03-P028",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A03-P028.md",
+        "evidence_commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "review": {
+          "reviewer": "independent",
+          "commit": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary"
+        },
+        "questions": "Externe Leser vor Versionierung klären. AC-S5-X siehe P028. Keine technische Freigabe.",
+        "original_commit": "e21587019f11d217c6eb6179f81cc8f429e714b6"
+      },
+      {
+        "id": "A04-P001",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A04-P001.md",
+        "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "review": {
+          "reviewer": "evidence04",
+          "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A04"
+        },
+        "questions": "Grenzen und Restproben siehe review_summary_A04",
+        "original_commit": "317b20d2d6f5175ed66a7bee5080b378d1fc569f"
+      },
+      {
+        "id": "A04-P007",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A04-P007.md",
+        "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "review": {
+          "reviewer": "evidence04",
+          "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A04"
+        },
+        "questions": "Grenzen und Restproben siehe review_summary_A04",
+        "original_commit": "9224f6d2d6cf9a60430efff2930a2b587f481ca6"
+      },
+      {
+        "id": "A04-P016",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A04-P016.md",
+        "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "review": {
+          "reviewer": "evidence04",
+          "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A04"
+        },
+        "questions": "Grenzen und Restproben siehe review_summary_A04",
+        "original_commit": "ca7489dedf39a9270762948afcde9940ec8375ca"
+      },
+      {
+        "id": "A04-P017",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A04-P017.md",
+        "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "review": {
+          "reviewer": "evidence04",
+          "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A04"
+        },
+        "questions": "Grenzen und Restproben siehe review_summary_A04",
+        "original_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+      },
+      {
+        "id": "A04-P025",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A04-P025.md",
+        "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+        "review": {
+          "reviewer": "evidence04",
+          "commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A04"
+        },
+        "questions": "Grenzen und Restproben siehe review_summary_A04",
+        "original_commit": "c193b2de3ecfd14e90e0f2daf6746f0cf392d7f3"
+      },
+      {
+        "id": "A05-P005",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A05-P005.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "4bc0dd2aca6b9ede5fba98e7ae0aff5ebc39939f"
+      },
+      {
+        "id": "A15-P011",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A15-P011.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "89a8b9796db0f8364a6222f5251c00c14f8cd3c2"
+      },
+      {
+        "id": "A15-P013",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A15-P013.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "7276301165335c9949978bd7bbc698aa44ad140e"
+      },
+      {
+        "id": "A15-P015",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A15-P015.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "a95c7ac9c93add326a11ccf88a34ced1769222e6"
+      },
+      {
+        "id": "A15-P021",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A15-P021.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "014a520a7e6c9489467dc24b6fe3bf8cc4e7389d"
+      },
+      {
+        "id": "A15-P022",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A15-P022.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "43eb27ba861c0fd937d3fd5fec468383be79c6bc"
+      },
+      {
+        "id": "A15-P027",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A15-P027.md",
+        "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "review": {
+          "reviewer": "review15",
+          "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A05_A15"
+        },
+        "questions": "Restgrenzen siehe review_summary_A05_A15",
+        "original_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
+      },
+      {
+        "id": "A19-P006",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A19-P006.md",
+        "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "review": {
+          "reviewer": "review19",
+          "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A19"
+        },
+        "questions": "Restgrenzen siehe review_summary_A19",
+        "original_commit": "aa699192039cdf6f51f0c144fad7aa9f9920967e"
+      },
+      {
+        "id": "A19-P007",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A19-P007.md",
+        "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "review": {
+          "reviewer": "review19",
+          "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A19"
+        },
+        "questions": "Restgrenzen siehe review_summary_A19",
+        "original_commit": "78d213e003c0f2bcaf0708042a7f44a4591e740a"
+      },
+      {
+        "id": "A19-P021",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A19-P021.md",
+        "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "review": {
+          "reviewer": "review19",
+          "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A19"
+        },
+        "questions": "Restgrenzen siehe review_summary_A19",
+        "original_commit": "719f4232830fd83415b15069ae7bbbec6c702325"
+      },
+      {
+        "id": "A19-P024",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A19-P024.md",
+        "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "review": {
+          "reviewer": "review19",
+          "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A19"
+        },
+        "questions": "Restgrenzen siehe review_summary_A19",
+        "original_commit": "cd8ae72ac933370655b0211e043aa769d70b3367"
+      },
+      {
+        "id": "A19-P029",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A19-P029.md",
+        "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "review": {
+          "reviewer": "review19",
+          "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A19"
+        },
+        "questions": "Restgrenzen siehe review_summary_A19",
+        "original_commit": "6efffe553bb0aade95ceeeb526b857b883178dde"
+      },
+      {
+        "id": "A19-P032",
+        "status": "CROSS_CHECKED",
+        "report": "docs/audit/phase2/parallel/S5/A19-P032.md",
+        "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "review": {
+          "reviewer": "review19",
+          "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+          "result": "CROSS_CHECKED",
+          "scope": "K01–K12, siehe review_summary_A19"
+        },
+        "questions": "Restgrenzen siehe review_summary_A19",
+        "original_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
+      }
+    ],
+    "metadata": {
+      "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
+      "a03_gate": {
+        "heads": {
+          "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "audit/p2-7c07daa1-s1": "ab0e983127e60ffbcd2603b25759797a7f929d0c",
+          "audit/p2-7c07daa1-s2": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
+          "audit/p2-7c07daa1-s3": "d47ff5ab1a91d0126e28b35600da3c2556273466",
+          "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
+          "audit/p2-7c07daa1-s5": "8ac761e20eee04f403cd6554472582a91a8095ac"
+        },
+        "checked": {
+          "A03-P006": "552e97e827c19ff52a5090ec62e0921506586d69",
+          "A03-P005": "552e97e827c19ff52a5090ec62e0921506586d69",
+          "A03-P016": "552e97e827c19ff52a5090ec62e0921506586d69",
+          "A03-P017": "552e97e827c19ff52a5090ec62e0921506586d69",
+          "A03-P003": "718abf25ab44f26f1d350228e351917662062b14",
+          "A03-P001": "552e97e827c19ff52a5090ec62e0921506586d69",
+          "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
+          "A03-P013": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
+          "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+          "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
+          "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
+          "A03-P012": "de85b65e52852314b144c18a08eb4b5c64a60502",
+          "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
+          "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+          "A03-P018": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+          "A03-P019": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+          "A03-P014": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+          "A03-P015": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+          "A03-P002": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+          "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+          "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+          "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+          "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+          "A03-P027": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "A03-P026": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "A03-P028": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "A03-P025": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+          "A03-P024": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        },
+        "missing": [],
+        "unverified": []
+      },
+      "counts_A03": {
+        "files": 58,
+        "packages": 5,
+        "lines": 8812,
+        "bytes": 166164,
+        "criteria": {
+          "PASS": 38,
+          "FINDING": 22,
+          "BLOCKED": 0
+        },
+        "findings": 11,
+        "blocked_probes": [
+          "AC-S5-X"
+        ]
+      },
+      "counts_A04": {
+        "files": 27,
+        "packages": 5,
+        "lines": 2225,
+        "bytes": 94678,
+        "criteria": {
+          "PASS": 41,
+          "N/A": 5,
+          "FINDING": 14
+        },
+        "findings": 7
+      },
+      "review_summary_A04": "CROSS_CHECKED für A04-P001, P007, P016, P017 und P025 am unveränderten Belegcommit a4c6558072b23a7e75233b12ef2cef993f526eef. Keine entscheidungsrelevante Beanstandung.\n\n- Alle 60 Kriterien, 27 D-Blobs samt Pfaden, OIDs, 2.225 Zeilen und 94.678 Bytes, drei CSV-Teilmengen und Status 1ac53ec4 abgeglichen. 41 PASS, 14 FINDING, 5 begründete N/A, sieben Befunde. Alle fünf Berichte gegenüber den Ursprungskommitständen unverändert.\n- A02 zentral REVIEWED. A03 an den hinterlegten fünf Spitzen 28/28 disjunkt CROSS_CHECKED, Prüfreferenzen und Berichtsinhalte unverändert, Inventar-OIDs enthalten. Übergaben an A22-P093/P094 bestätigt.\n- Unabhängig in V8 wiederholt: Marketplace-Zuordnung zweimal positiv und drei Negativfälle, fünf TS-Globs 33/15/74/33/55 mit fünf Tests und zwei Deklarationen, 23 Projektverweise, CI-Log 24/64. 48 Manifeste mit 21/21/5/20/1 Registrierungen und 95 Schemapfaden. R4 erwartet fälschlich 17/18. Beide Digestwerte aus neun Originaldateien exakt reproduziert. 28 Fähigkeiten mit 52 gültigen und 52 abgelehnten Operations-/Ressourcenpaaren. Diagnosehelfer mit fehlender Ausgabe reproduziert TypeError. HTTP-Zahlenprüfung akzeptiert beide Überläufe, 304/302 und beide Größenüberschreitungen mit Reader-Freigabe bestätigt. Grenztest übersieht Zusatzdatei, erkennt identischen Marker im Adapter.\n- Nicht wiederholt wurden Node-/TS-/Ajv-Läufe, tatsächliche Prozessstarts, vollständiger Registry-Build, Constraints, R1–R5 als Lauf, Installation, Symlinks, Importserie, Laufzeitmessungen, Timer-, Fetch-, Socket-, gzip- und vollständige HTTP-Doubles sowie Host-, MCP- und Clusterbetrieb. R4-Gesamtimport und P025-A-Loopback bleiben als Teilproben BLOCKED. Linux- und Lock-Nachläufe bleiben offen. Keine technische Freigabe.",
+      "a04_gate": {
+        "heads": {
+          "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
+          "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+          "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+          "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+          "audit/p2-7c07daa1-s5": "1ac53ec4a50136a538ae1adefd1b506f335219c0"
+        },
+        "checked": {
+          "A04-P011": "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
+          "A04-P014": "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
+          "A04-P003": "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
+          "A04-P020": "bfa8afbb28320f20241e094df829a998a927f5a2",
+          "A04-P023": "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
+          "A04-P012": "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
+          "A04-P021": "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
+          "A04-P018": "13addb197880bd271c3fb2b7c852543bd6198794",
+          "A04-P010": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
+          "A04-P019": "fe4311a93240864d368a476303d1c6cb01007ba5",
+          "A04-P026": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
+          "A04-P024": "8000aa54a47e5af2039db6dec90725110e63855a",
+          "A04-P006": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+          "A04-P028": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+          "A04-P027": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+          "A04-P015": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+          "A04-P009": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+          "A04-P005": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
+          "A04-P022": "b87b56f60b11e81478116df6d17b8fec55c6551a",
+          "A04-P008": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
+          "A04-P004": "6fc465a83bc1e62ba354873c69398b56999c1faa",
+          "A04-P013": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
+          "A04-P002": "42a679a3611f00371fa37d01447e3e38e06db891",
+          "A04-P001": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "A04-P007": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "A04-P016": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "A04-P017": "a4c6558072b23a7e75233b12ef2cef993f526eef",
+          "A04-P025": "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        },
+        "missing": [],
+        "unverified": []
+      },
+      "counts_A05_A15": {
+        "files": 54,
+        "packages": 7,
+        "lines": 3816,
+        "bytes": 217781,
+        "criteria": {
+          "PASS": 61,
+          "FINDING": 20,
+          "BLOCKED": 3
+        },
+        "findings": 13
+      },
+      "review_summary_A05_A15": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "summary": "Sieben Berichte, drei CSV, Status 4b5a249e, 54 D-Blobs, 3816 Zeilen, 217781 Bytes, 61 PASS, 20 FINDING, 3 BLOCKED, 13 Befund-IDs und A03/A04-Listen geprüft. Keine Korrektur. Wiederholt: echter Kindprozess mit Erfolg und Spoolfehler, Retention-Grenzen, Cleanup-Reihenfolge, Doppel-ID und Visual-Schema, Chart 1/200, Migrationskörper 10/0 und Rollback 018, Rundenabschluss, Chat-, Projekt- und Auswahlcode, Score 0/180 und SQL-Fixture gegen Bootstrap. 16 Originaltests zu Adapter, Renderer, Elementoperationen und Studio-Flows erfolgreich. Sechs Logs an fd3bc48d bestätigen 15/173/107/153/202 und PostgreSQL mit acht konkurrierenden Änderungen. Nicht wiederholt: Vorgängerprüfungen, übrige Bestandstests und Gegenproben inklusive Linux/cgroup, FD3, Ressourcenmessung, Browser, HTTP/TLS, native DB, PGlite, Go, Ajv- und Dokumentvalidierung, JSX-Simulation und CI-Ausführung. K10 P011/P022 und K11 P027 bleiben BLOCKED. Keine technische Freigabe."
+      },
+      "counts_A19": {
+        "files": 13,
+        "packages": 6,
+        "lines": 3489,
+        "bytes": 269199,
+        "criteria": {
+          "PASS": 51,
+          "BLOCKED": 16,
+          "FINDING": 5
+        },
+        "findings": 1
+      },
+      "review_summary_A19": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "summary": "Sollmenge, K01–K12, drei CSV und Status ee147d1f stimmen mit Inventar und D überein. 13 Dateien, 3489 Zeilen, 269199 Bytes, 51 PASS, 16 BLOCKED, 5 FINDING. Gemeinsamer Befund S5-A19-P006-F01 durch build.sh Zeilen 6, 64, 66 bestätigt. Modulpartner, Versionserzeugung, Docker- und Laufzeitübergaben sowie beide historischen CI-Jobbelege geprüft. Keine Korrektur. Wiederholt: fünf Go-Modulvergleiche inkl. 16 Summendateien und je vier Negativvarianten, versions.env, drei Python-Locks mit einziger Abweichung tomli, Node 24.24.0 Lockprüfung 7/5, Drifttest 1/1, Buster-Schlüssel f24cfa1d…246a mit sechs unterschiedlichen LF-Varianten und simuliertem Linux-Modus. Python 3.12.14 statt 3.12.16 bestand 2/2 sowie synthetische 1.189.0 mit deterministischem RECORD, fehlender und doppelter Anforderung und ungültigem Flag. Nicht wiederholt: separate Quellhashprüfung des synthetischen Wheels, native Go-/Shell- und Docker-Builds, externe Prüfsummenbestätigung, Linux-Neuauflösung und Installation mit uv/Python 3.11 auf beiden Architekturen, native Smoke-/Falschhashproben, Live-CI und SBOM-Vergleich. IFR-21-001 und BLOCKED bleiben offen. Keine Produktionsfreigabe."
+      },
+      "revalidation": {
+        "date": "2026-12-29",
+        "observed_heads_before_status_commit": {
+          "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
+          "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+          "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+          "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+          "audit/p2-7c07daa1-s5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93",
+          "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+        },
+        "scope": "Erneuter read-only Freigabe- und Provenienzabgleich; keine erneute technische Vollprüfung unveränderter Paketberichte.",
+        "assignment": {
+          "expected_parallel_packages": 731,
+          "observed_unique_packages": 731,
+          "missing": [],
+          "duplicates": [],
+          "unexpected": []
+        },
+        "evidence": {
+          "cross_checked_reports": 69,
+          "matching_report_blobs": 69,
+          "unique_evidence_commits": 33,
+          "ancestor_checks_passed": 33,
+          "branch_base_and_write_scope_checks_passed": 5
+        },
+        "area_gate": {
+          "A03": "28/28",
+          "A04": "28/28",
+          "A05": "1/7",
+          "A15": "6/30",
+          "A19": "6/34"
+        },
+        "s5": {
+          "cross_checked": 23,
+          "open": 109,
+          "ready": [],
+          "criteria_verified": {
+            "PASS": 191,
+            "FINDING": 61,
+            "BLOCKED": 19,
+            "N/A": 5
+          }
+        },
+        "independent_review": {
+          "reviewer": "gate_review",
+          "result": "CONFIRMED",
+          "scope": "Alle fünf Branches, Sollmengen, Branchherkunft, 69 Bericht-Blob-Identitäten, 33 Belegcommit-Ahnenbeziehungen, 23 S5-Berichte mit je K01–K12 und 109 offene Abhängigkeitsentscheidungen unabhängig kontrolliert.",
+          "limitations": "Historische technische Proben nicht wiederholt; keine technische Produktionsfreigabe."
+        },
+        "blocked_probe_environment_observation": "Lokale Umgebung: kein ausführbarer Go-Compiler über go version (fremdes Kommando), kein cgroup-Dateisystem, Chromium-Startdatei fehlt, Docker/Podman nicht installiert. Nur Verfügbarkeitsbeobachtung; bisherige technische BLOCKED-Werte unverändert.",
+        "remaining": "Keine neue fachliche Freigabe; alle 17 offenen S5-Gebiete gegen area.previous und package.depends_on geprüft. Exakte fehlende IDs unverändert in missing_by_area."
+      }
     }
   }
 }
