@@ -1326,6 +1326,11 @@
       "commit": "a92180e0ddebf74d2105d7323c44903b30c5bf4a",
       "result": "CROSS_CHECKED",
       "scope": "Ohne Beanstandung. Alle 8 Berichte bytegleich zu geprüften Commits, 72 D-Blobs/8 Einheiten/8’179 Zeilen/289’758 Bytes, 96 K-Werte 66 PASS, 29 FINDING, 1 begründetes N/A, 0 BLOCKED. CSV-Originalspalten, IDs, OIDs, Paketgrenzen, Verweise und Commitbindung geprüft, 10 neue + Q003/Q005, alle 153 Auftrags-IDs/821 Dateien zugeordnet, 145 OPEN. P010-F01 aufgelöst, P007/8 korrigiert. Kritische AC-Wiederholungen gemäss Einzelurteilen. Windows fsync EPERM und cgroup ENOENT bleiben technische Grenzen. Kein npm ci, Linux-Store, echter Crash, Live-Cluster, Browser- oder Forge-Lauf. Keine Gesamtfreigabe."
+    },
+    "A04": {
+      "commit": "1b86db3ea04304e8259f6b7acf385c66815ba757",
+      "result": "CROSS_CHECKED",
+      "scope": "CROSS_CHECKED ohne Beanstandung an 1b86db3ea04304e8259f6b7acf385c66815ba757. Alle 14 Berichte unverändert und an Einzelbelege gebunden. Drei Register bytegleich 74c84aa6, Spalten, OIDs, Pfade und Verweise geprüft (P026-F02 ausdrücklich via F01/F02). A04 S2 6/6, 32 Dateien, 1’384 Zeilen, 70’818 Bytes, 9 neue Befunde, 72 K mit 48 PASS/18 FINDING/2 BLOCKED/4 N/A. Gesamt 14 von 153, 104 von 821, 9’563 Zeilen/360’576 Bytes, 19 neue + Q003/Q005, 168 K mit 114/47/2/5, 139 OPEN. Fehlmengen und Abhängigkeiten gegen zentrale Register sowie A04 an fünf fixierten Spitzen geprüft, genau 22 A04 ausstehend, kein weiteres eigenes Gebiet frei. WARTET gerechtfertigt. AC-Wiederholungen gemäss Einzelurteilen. Kein npm ci, dauerhafter Linux-Replay/Crash, /proc-Prozessgruppen, cgroup, nativer Redis/TCP-Erfolg/TLS, Live-Forge/Cluster/Browser oder weitere Locales. Keine technische Gesamtfreigabe."
     }
   },
   "gate": {
@@ -2306,7 +2311,6 @@
       "A23-P133"
     ]
   },
-  "state": "PENDING_REVIEW",
-  "resume": "Alle Spitzen neu laden, zentralen Status und Belegcommits prüfen. A05 erst bei A03 und A04 vollständig bestätigt. Alle eigenen offenen Gebiete erneut auf Freigabe prüfen. Keine erneute Prüfung unveränderter Berichte.",
-  "resume_after_review": "WARTET"
+  "state": "WARTET",
+  "resume": "Alle Spitzen neu laden, zentralen Status und Belegcommits prüfen. A05 erst bei A03 und A04 vollständig bestätigt. Alle eigenen offenen Gebiete erneut auf Freigabe prüfen. Keine erneute Prüfung unveränderter Berichte."
 }
