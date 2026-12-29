@@ -146,11 +146,12 @@
     },
     {
       "id": "A05-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A05-P005.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "4bc0dd2aca6b9ede5fba98e7ae0aff5ebc39939f"
     },
     {
       "id": "A06-P001",
@@ -306,51 +307,57 @@
     },
     {
       "id": "A15-P011",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A15-P011.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "89a8b9796db0f8364a6222f5251c00c14f8cd3c2"
     },
     {
       "id": "A15-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A15-P013.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "7276301165335c9949978bd7bbc698aa44ad140e"
     },
     {
       "id": "A15-P015",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A15-P015.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "a95c7ac9c93add326a11ccf88a34ced1769222e6"
     },
     {
       "id": "A15-P021",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A15-P021.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "014a520a7e6c9489467dc24b6fe3bf8cc4e7389d"
     },
     {
       "id": "A15-P022",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A15-P022.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "43eb27ba861c0fd937d3fd5fec468383be79c6bc"
     },
     {
       "id": "A15-P027",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A15-P027.md",
+      "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
       "review": null,
-      "questions": "D-Proben und Gegenprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
     },
     {
       "id": "A16-P004",
@@ -1121,22 +1128,25 @@
       "questions": "Vorgänger prüfen"
     }
   ],
-  "next": "A05-P005",
+  "next": "A05_A15 Gegenprüfung",
   "counts": {
-    "files": 85,
-    "packages": 10,
-    "lines": 11037,
-    "bytes": 260842,
-    "findings": 18,
+    "files": 139,
+    "packages": 17,
+    "lines": 14853,
+    "bytes": 478623,
+    "findings": 31,
     "criteria": {
-      "PASS": 79,
+      "PASS": 140,
       "N/A": 5,
-      "FINDING": 36
+      "FINDING": 56,
+      "BLOCKED": 3
     },
     "blocked_probes": [
       "AC-S5-X",
       "A04 R4 Gesamtimport",
-      "A04-P025 A Loopback"
+      "A04-P025 A Loopback",
+      "A05 Linux-Pool",
+      "A15 native Integration, DB, fsync, Browser, HTTP/TLS, Go"
     ]
   },
   "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
@@ -1255,5 +1265,17 @@
     },
     "missing": [],
     "unverified": []
+  },
+  "counts_A05_A15": {
+    "files": 54,
+    "packages": 7,
+    "lines": 3816,
+    "bytes": 217781,
+    "criteria": {
+      "PASS": 61,
+      "FINDING": 20,
+      "BLOCKED": 3
+    },
+    "findings": 13
   }
 }
