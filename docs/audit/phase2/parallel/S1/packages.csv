@@ -11,3 +11,18 @@ A04-P012,A04,skills/common/plugin-runtime/foundation/isolation,7,925,38797,STAND
 A04-P014,A04,skills/common/plugin-runtime/foundation/packages,2,251,10565,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P014.md,A04-P020
 A04-P020,A04,skills/common/plugin-runtime/sdk/src/testing,1,3,129,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P020.md,A04-P023
 A04-P023,A04,skills/common/plugins/command-runner,12,850,36435,STANDARD,1,REVIEWED,A02 A03,K01-K12,phase2/parallel/S1/A04-P023.md,A05-P003 nach A04
+A05-P003,A05,skills/worker/core/src,1,52,3277,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A05-P003.md,A05-P007
+A05-P007,A05,tools/native-worker-nri,3,401,13837,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A05-P007.md,A15-P007
+A15-P007,A15,skills/prism/directions,1,37,3026,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A15-P007.md,A15-P009
+A15-P009,A15,skills/prism/engine,8,791,31685,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A15-P009.md,A15-P012
+A15-P012,A15,skills/prism/openclaw-plugin,6,196,6727,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A15-P012.md,A15-P017
+A15-P017,A15,skills/prism/server,12,1449,83408,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A15-P017.md,A15-P018
+A15-P018,A15,skills/prism/server,12,632,43851,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A15-P018.md,A15-P030
+A15-P030,A15,skills/prism/tests,3,141,7407,STANDARD,1,REVIEWED,A03 A04,K01-K12,phase2/parallel/S1/A15-P030.md,A19-P008
+A19-P008,A19,Artefakte · docker/runtime-binaries/kubectl,1,363,32227,ARTIFACT,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P008.md,A19-P014
+A19-P014,A19,docker,12,1412,73019,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P014.md,A19-P022
+A19-P022,A19,docker/python-tools,1,928,74706,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P022.md,A19-P028
+A19-P028,A19,docker/runtime-binaries/rootlesskit,1,40,1837,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P028.md,A19-P030
+A19-P030,A19,docker/runtime-binaries/shfmt,1,14,349,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P030.md,A19-P031
+A19-P031,A19,docker/runtime-binaries/tflint,1,173,9517,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P031.md,A19-P033
+A19-P033,A19,packaging/runtime,2,100,6101,STANDARD,1,REVIEWED,A01 A04,K01-K12,phase2/parallel/S1/A19-P033.md,A07-P003 nach A06

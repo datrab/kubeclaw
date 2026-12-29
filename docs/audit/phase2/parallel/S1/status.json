@@ -234,18 +234,35 @@
     },
     {
       "id": "A05-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A05-P003.md",
       "evidence_commit": "aa472be94d92ef77a6d14333e7300168527ad789",
-      "review": null,
-      "blocked": []
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "aa472be94d92ef77a6d14333e7300168527ad789",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. AC53-A 27 Typen, 29 Referenzen, 20 Ziele, 29 Namespace-Namen, beide Fehler bestätigt. Buster und Prism über D. Kein AC53-B/tsc-Wiederlauf."
+      },
+      "blocked": [],
+      "remaining": "AC53-B ergänzende Suiten"
     },
     {
       "id": "A05-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A05-P007.md",
+      "evidence_commit": "735ad1a96556c8244b3193a79d58265029f17f69",
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "735ad1a96556c8244b3193a79d58265029f17f69",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. AC57-A Ausdruck und Renderer identisch, 3 positive und 5 negative Werte bestätigt. Keine Go- oder Hostwiederholung."
+      },
+      "blocked": [
+        "K08",
+        "K10",
+        "K11"
+      ],
+      "remaining": "AC57-B"
     },
     {
       "id": "A07-P003",
@@ -412,36 +429,54 @@
     },
     {
       "id": "A15-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P017.md",
       "evidence_commit": "e0860aec4a033e81acda6d720c9a42c1bafc9569",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "e0860aec4a033e81acda6d720c9a42c1bafc9569",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. AC17-B Chat a/b und Ablehnung von Diagnose, ingest sample deterministic-test-only Länge 16 reproduziert. Notification und Host-Bindung statisch. Keine Wiederholung der Suiten."
+      },
       "blocked": [
         "K06",
         "K10"
-      ]
+      ],
+      "remaining": "AC17-C bis E"
     },
     {
       "id": "A15-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P018.md",
       "evidence_commit": "970c9a0a01c62bed51e6383923357a274e178f48",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "970c9a0a01c62bed51e6383923357a274e178f48",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. AC18-A 1/1 und 1/0,5 sowie AC18-B Worker 8080/NaN, Studio x und Ingress 0 verworfen, Prompt g001 und leere Vorgabe kontrolliert. Keine Server-Suiten."
+      },
       "blocked": [
         "K10"
-      ]
+      ],
+      "remaining": "AC18-C"
     },
     {
       "id": "A15-P030",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P030.md",
       "evidence_commit": "3ddc23b00dc9635b548616166f3b8cb3a09ce499",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "3ddc23b00dc9635b548616166f3b8cb3a09ce499",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. AC30-A synthetisch 1 Erfolg und 5 Ablehnungen bestätigt, AC30-D CI, Usage und Testname abgeglichen. Keine DB- oder Harness-Wiederholung."
+      },
       "blocked": [
         "K06",
         "K08",
         "K10"
-      ]
+      ],
+      "remaining": "AC30-B/C"
     },
     {
       "id": "A16-P001",
@@ -501,10 +536,19 @@
     },
     {
       "id": "A19-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A19-P008.md",
+      "evidence_commit": "2534e7bbd56406d507ffe6d404c587971441f776",
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "2534e7bbd56406d507ffe6d404c587971441f776",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. 83/83 Paare, 363 Schlüssel, 192 go.mod. Nach Entfernung genau ein Archivschlüssel fehlend. build.sh geprüft. Keine Builds oder lokalen Cache-Abgleiche wiederholt."
+      },
+      "blocked": [
+        "K11"
+      ],
+      "remaining": "AC008-B"
     },
     {
       "id": "A19-P014",
@@ -526,35 +570,69 @@
     },
     {
       "id": "A19-P022",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A19-P022.md",
       "evidence_commit": "aee7f45a8d39b5afabde4fb6cb14fc6934183304",
-      "review": null,
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "aee7f45a8d39b5afabde4fb6cb14fc6934183304",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. 67 Pins, 861 Hashes, SHA256 wie Receipt, erste Ziffer abweichend ergibt anderen Hash. Kein erneutes uv, install oder Check-Suite."
+      },
       "blocked": [
         "K11"
-      ]
+      ],
+      "remaining": "AC22-C/D"
     },
     {
       "id": "A19-P028",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A19-P028.md",
+      "evidence_commit": "31b02ac6f432758877a2da6761bcd317f5231088",
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "31b02ac6f432758877a2da6761bcd317f5231088",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. 34/34 Paare, 521 Schlüssel, 266 go.mod. Nach Entfernung genau ein Archivschlüssel fehlend. build.sh geprüft. Keine Builds oder lokalen Cache-Abgleiche wiederholt."
+      },
+      "blocked": [
+        "K06",
+        "K08",
+        "K11"
+      ],
+      "remaining": "AC028-B"
     },
     {
       "id": "A19-P030",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A19-P030.md",
       "evidence_commit": "75472b1f650ecfb9705389d47aad52fc6839b3e0",
-      "review": null,
-      "blocked": []
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "75472b1f650ecfb9705389d47aad52fc6839b3e0",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. AC030 42 Schlüssel, sechs Paare, eine gezielte Lücke, Version und Format sowie Negativfall 1:1 Exit 1. Kein Neubau."
+      },
+      "blocked": [],
+      "remaining": null
     },
     {
       "id": "A19-P031",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A19-P031.md",
+      "evidence_commit": "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b",
+      "review": {
+        "reviewer": "S1 independent review",
+        "commit": "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b",
+        "result": "CROSS_CHECKED",
+        "scope": "Soll, OIDs D, K01–K12, Zähler und Querverweise. 165/165 Paare, 1491 Schlüssel, 765 go.mod. Nach Entfernung genau ein Archivschlüssel fehlend. build.sh geprüft. Keine Builds oder lokalen Cache-Abgleiche wiederholt."
+      },
+      "blocked": [
+        "K06",
+        "K08",
+        "K11"
+      ],
+      "remaining": "AC031-B"
     },
     {
       "id": "A19-P033",
@@ -1236,11 +1314,11 @@
       "review": null
     }
   ],
-  "next": "A05-P007",
+  "next": "A07-P003 nach A06",
   "questions": [
-    "AC11-R, AC31-G und Go-Roundtrips",
-    "A03-tele.md und ursprüngliche Grenzen je Bericht",
-    "AC43-B Codex-Host, AC11-D fsync/flock, AC412-C und AC23-L Linux"
+    "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
+    "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
+    "120 offene S1-Pakete über previous und depends_on jeweils direkt oder transitiv hinter A06."
   ],
   "telemetry_review": "P016/017 gemeinsam 136 OIDs, 132 Hashes und Längen, 53 TS/Go-Maps, 1064 Feldbindungen, v2-Rollen und Leser, 124 positive Vektoren und 903 Ablehnungen. Nicht vollständig wiederholt: Formatvergleich, unmarkierte Kollision, übrige Einzelvarianten und Fixtures, Compiler und Roundtrips. Zusatzprobe Ajv 8.21.0 scheitert an ../envelope.schema.json. Registrierung mit zusätzlichem relativen Namen in Testkopie erreicht tsc. Kein Befund für Lock 8.20.0.",
   "supplement": {
@@ -1248,19 +1326,19 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 65,
-    "packages": 12,
-    "lines": 9030,
-    "bytes": 449915,
+    "files": 130,
+    "packages": 27,
+    "lines": 15759,
+    "bytes": 840889,
     "criteria": {
-      "PASS": 88,
-      "FINDING": 25,
-      "BLOCKED": 16,
-      "N/A": 15
+      "PASS": 214,
+      "FINDING": 49,
+      "BLOCKED": 37,
+      "N/A": 24
     },
-    "findings": 10
+    "findings": 21
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "gate": {
     "area": "A04",
     "at": {
@@ -1694,8 +1772,43 @@
     }
   },
   "drift_A05_A15_A19": "D → E einziger direkter Treffer der 65 Dateien ist docker/buster-runtime-entrypoint.sh. Auch auf E verlangt Z.4 BUSTER_V2_TOKEN. Bewertung bleibt auf D.",
-  "interim": {
-    "reports": 11,
-    "counts": "counts und Teilregister inventory/packages bis zur Gruppenabnahme auf Stand A04."
+  "counts_A05": {
+    "files": 4,
+    "packages": 2,
+    "lines": 453,
+    "bytes": 17114,
+    "criteria": {
+      "PASS": 18,
+      "FINDING": 0,
+      "BLOCKED": 3,
+      "N/A": 3
+    },
+    "findings": 0
+  },
+  "counts_A15": {
+    "files": 42,
+    "packages": 6,
+    "lines": 3246,
+    "bytes": 176104,
+    "criteria": {
+      "PASS": 43,
+      "FINDING": 20,
+      "BLOCKED": 7,
+      "N/A": 2
+    },
+    "findings": 9
+  },
+  "counts_A19": {
+    "files": 19,
+    "packages": 7,
+    "lines": 3030,
+    "bytes": 197756,
+    "criteria": {
+      "PASS": 65,
+      "FINDING": 4,
+      "BLOCKED": 11,
+      "N/A": 4
+    },
+    "findings": 2
   }
 }
