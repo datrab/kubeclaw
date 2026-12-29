@@ -339,11 +339,27 @@
     },
     {
       "id": "A15-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A15-P010.md",
+      "evidence_commit": "09ab1771e96490d57dec3d1102d07188a57db321",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Erreichbarkeit, tatsächliche Publikation und Präferenzentscheid DOC-AP04-PREFERENCE-001",
+      "original_commit": "09ab1771e96490d57dec3d1102d07188a57db321",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A15-P019",
@@ -467,11 +483,29 @@
     },
     {
       "id": "A19-P018",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P018.md",
+      "evidence_commit": "39cfd84fb00c0e544cc206fe150242bf7a75df4d",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Mit vollständigem Go-Modulcache und der Docker-Verzeichnisstruktur sh /src/terraform/build.sh abschliessen. Danach die beiden Architekturen, LICENSE.txt gegen LICENSE, terraform version -json und die SBOM zweier unabhängiger Images vergleichen. IFR-21-001 bleibt offen.",
+      "original_commit": "39cfd84fb00c0e544cc206fe150242bf7a75df4d",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A19-P019",
@@ -483,19 +517,53 @@
     },
     {
       "id": "A19-P020",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P020.md",
+      "evidence_commit": "9d4cb392f40bd65b0037b5cb437a2699af373ee1",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Im tatsächlichen Basisimage require.resolve vom Observer aus vergleichen. Zwei Gesamtimages und deren SBOM sind durch diese lokalen Installationen nicht belegt (IFR-21-001).",
+      "original_commit": "9d4cb392f40bd65b0037b5cb437a2699af373ee1",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P025",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P025.md",
+      "evidence_commit": "a87b97b06d28705d745b3ec9d1bb6ebf55dcec6f",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "Mit vollständigem Go-Modulcache für linux/amd64 und arm64 build.sh helm wiederholen, helm version und gerenderte Testcharts für die gesetzte Kubernetes-Minorversion vergleichen. IFR-21-001 bleibt für zwei isolierte Builds samt SBOM offen.",
+      "original_commit": "a87b97b06d28705d745b3ec9d1bb6ebf55dcec6f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A19-P034",
@@ -1301,17 +1369,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 11,
-    "files": 56,
-    "lines": 11168,
-    "bytes": 716989,
+    "packages": 15,
+    "files": 61,
+    "lines": 11630,
+    "bytes": 736007,
     "criteria": {
-      "PASS": 92,
-      "FINDING": 35,
-      "BLOCKED": 2,
+      "PASS": 134,
+      "FINDING": 39,
+      "BLOCKED": 4,
       "N/A": 3
     },
-    "findings": 17
+    "findings": 19
   },
   "review_summary": "CROSS_CHECKED für A03-P002, P014, P015, P018 und P019 am Belegcommit 73795c9c0860a48fa1951bd908dfe66efd0b9435. Statuscommit adb417fc82e930c5d080fd38b1973b9b0baadb01 ändert ausschliesslich status.json. Keine Beanstandungen an der Lieferung.\n\nAlle 35 D-Blobs gegen GitHub und Inventar geprüft, 8’922 Zeilen, 498’716 Bytes. Alle 60 Kriterien geprüft, 44 PASS, 15 FINDING, 1 N/A. Sieben Befunde, davon sechs reproduziert und einer statisch bestätigt. Register, Verweise, Zähler und Zuweisung von 152 Paketen mit 768 Dateien stimmen.\n\nWiederholt wurden Prism-Generierung einschliesslich Ajv 8.20.0, Deklarations- und Fehlerfall, 19 Validatoren, Vertrags- und Renderer-Tests, Pakettypprüfung, Digest, Archivgrenzen, alle drei Prism-Vertragsabweichungen, Telemetrie mit und ohne Alias, 122 Schemas, 145 Pflichtfeldentfernungen, 132 Manifestprüfungen, 4’848 Vektoren, 4’793 TypeScript-Einträge, Snapshot, Logger, Drift und Kollision.\n\nArchivsuite nativ 1/5 wegen fsync EPERM, mit Speicher- und Locale-Doppel 4/5 wegen da statt da-DK. Nicht separat wiederholt wurden die vollständige Locale-Matrix über direkte Fixture-Aufrufe, die isolierte Link-Probe, die Integrationstypprüfung, der isolierte fast-uri-Test und der frühere gofmt-Vollnachweis. Go-Rundlauf, vollständige npm-Installation, Browser und Livebetrieb bleiben unbelegt. Keine technische Gesamtfreigabe.",
   "gate": {
@@ -2427,6 +2495,29 @@
       },
       "findings": 10,
       "packages": 6
+    },
+    "A15": {
+      "packages": 1,
+      "files": 1,
+      "lines": 236,
+      "bytes": 7095,
+      "criteria": {
+        "PASS": 9,
+        "FINDING": 3
+      },
+      "findings": 1
+    },
+    "A19": {
+      "packages": 3,
+      "files": 4,
+      "lines": 226,
+      "bytes": 11923,
+      "criteria": {
+        "PASS": 33,
+        "BLOCKED": 2,
+        "FINDING": 1
+      },
+      "findings": 1
     }
   },
   "review_summary_A04": "Gesamturteil CROSS_CHECKED ohne Beanstandung für unveränderten Belegcommit c1eac0effbee9df29d5ec4b1e30fe24b58e5a438, Zuordnung in 8feba6a75254d86b14348e6858c19bd469d5d11e. A04-P005/006/009/015/027/028, Soll gegen Originale D, alle Pfade und 21 OIDs, 2246 Zeilen, 218273 Bytes, Register und Querverweise, 72 Kriterien (48 PASS, 20 FINDING, 2 BLOCKED P005/P015 K10, 2 begründete N/A P028), zehn Befunde (2 P1, 8 P2). A03 28 eindeutige Status-/Prüfcommitpaare konsistent. Eigene Kopien 1035 lokale Kern-Hashes, 48/53 Original- und 36/37 portable Tests, Collector-Teil, 68/23 ohne Diagnose, CLI/AP08-Fehler, cc fehlt + Doppel 0/7, Wrapper api-flow-Abbruch und isoliert TS5011/rootDir, Inventar stale→49/68/1011→Markdown-Drift und Reparatur, Export-/Import-/Cacheproben, 33 Selbstimporte + fehlendes Schema (5 ENOENT), Typprüfungen, Command-Runner-Grenztest, procfs-Doppel inkl. 251 ms, Resolver-Tests inkl. Doppelpfad, Schema/Coordinator, Nova-Rollen 48/49, fehlend/doppelt, Ops-Layouteinzeltest wiederholt. Nicht wiederholt AC15-L echte Kind-/Pipeversuche und Einzelprobe runProcessInput, Vorzustand ohne Observer-Sync sowie Build mit Test-Platzhaltern, Lastmessung nicht exakt repliziert. Kein npm ci, Renderer-Gesamttest, Linux/procfs/cc, Live- oder Deploymentnachweis. Keine Produktfreigabe."
