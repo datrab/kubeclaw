@@ -452,56 +452,86 @@
     },
     {
       "id": "A19-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A19-P006.md",
       "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A19"
+      },
+      "questions": "Restgrenzen siehe review_summary_A19",
       "original_commit": "aa699192039cdf6f51f0c144fad7aa9f9920967e"
     },
     {
       "id": "A19-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A19-P007.md",
       "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A19"
+      },
+      "questions": "Restgrenzen siehe review_summary_A19",
       "original_commit": "78d213e003c0f2bcaf0708042a7f44a4591e740a"
     },
     {
       "id": "A19-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A19-P021.md",
       "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A19"
+      },
+      "questions": "Restgrenzen siehe review_summary_A19",
       "original_commit": "719f4232830fd83415b15069ae7bbbec6c702325"
     },
     {
       "id": "A19-P024",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A19-P024.md",
       "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A19"
+      },
+      "questions": "Restgrenzen siehe review_summary_A19",
       "original_commit": "cd8ae72ac933370655b0211e043aa769d70b3367"
     },
     {
       "id": "A19-P029",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A19-P029.md",
       "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A19"
+      },
+      "questions": "Restgrenzen siehe review_summary_A19",
       "original_commit": "6efffe553bb0aade95ceeeb526b857b883178dde"
     },
     {
       "id": "A19-P032",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A19-P032.md",
       "evidence_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review19",
+        "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A19"
+      },
+      "questions": "Restgrenzen siehe review_summary_A19",
       "original_commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd"
     },
     {
@@ -1337,5 +1367,11 @@
       "FINDING": 5
     },
     "findings": 1
+  },
+  "review_summary_A19": {
+    "reviewer": "review19",
+    "commit": "0bf7f5cf696ff344008a9b9788af73eba05391dd",
+    "result": "CROSS_CHECKED",
+    "summary": "Sollmenge, K01–K12, drei CSV und Status ee147d1f stimmen mit Inventar und D überein. 13 Dateien, 3489 Zeilen, 269199 Bytes, 51 PASS, 16 BLOCKED, 5 FINDING. Gemeinsamer Befund S5-A19-P006-F01 durch build.sh Zeilen 6, 64, 66 bestätigt. Modulpartner, Versionserzeugung, Docker- und Laufzeitübergaben sowie beide historischen CI-Jobbelege geprüft. Keine Korrektur. Wiederholt: fünf Go-Modulvergleiche inkl. 16 Summendateien und je vier Negativvarianten, versions.env, drei Python-Locks mit einziger Abweichung tomli, Node 24.24.0 Lockprüfung 7/5, Drifttest 1/1, Buster-Schlüssel f24cfa1d…246a mit sechs unterschiedlichen LF-Varianten und simuliertem Linux-Modus. Python 3.12.14 statt 3.12.16 bestand 2/2 sowie synthetische 1.189.0 mit deterministischem RECORD, fehlender und doppelter Anforderung und ungültigem Flag. Nicht wiederholt: separate Quellhashprüfung des synthetischen Wheels, native Go-/Shell- und Docker-Builds, externe Prüfsummenbestätigung, Linux-Neuauflösung und Installation mit uv/Python 3.11 auf beiden Architekturen, native Smoke-/Falschhashproben, Live-CI und SBOM-Vergleich. IFR-21-001 und BLOCKED bleiben offen. Keine Produktionsfreigabe."
   }
 }
