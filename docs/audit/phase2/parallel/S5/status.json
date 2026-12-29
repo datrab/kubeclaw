@@ -8,7 +8,7 @@
       "id": "A03-P024",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P024.md",
-      "evidence_commit": "c71e6bab988b759f3e5038e1fb8af6a192ffa8f6",
+      "evidence_commit": "76a49375ff64f80b58208b08ae44cd652d0bc6e6",
       "review": null,
       "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028",
       "original_commit": "74894faec4f1484834c6c8aba813b60845a10095"
@@ -17,7 +17,7 @@
       "id": "A03-P025",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P025.md",
-      "evidence_commit": "c71e6bab988b759f3e5038e1fb8af6a192ffa8f6",
+      "evidence_commit": "76a49375ff64f80b58208b08ae44cd652d0bc6e6",
       "review": null,
       "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028",
       "original_commit": "bcaa889a379b13d4663bcbbc2076dfcdacf34a55"
@@ -26,7 +26,7 @@
       "id": "A03-P026",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P026.md",
-      "evidence_commit": "c71e6bab988b759f3e5038e1fb8af6a192ffa8f6",
+      "evidence_commit": "76a49375ff64f80b58208b08ae44cd652d0bc6e6",
       "review": null,
       "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028",
       "original_commit": "7db706c726bb8b1f6cca995f62fd77cc81e02159"
@@ -35,7 +35,7 @@
       "id": "A03-P027",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P027.md",
-      "evidence_commit": "c71e6bab988b759f3e5038e1fb8af6a192ffa8f6",
+      "evidence_commit": "76a49375ff64f80b58208b08ae44cd652d0bc6e6",
       "review": null,
       "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028",
       "original_commit": "2ca65548f21f32835a07391db73b295b1ec099f0"
@@ -44,7 +44,7 @@
       "id": "A03-P028",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A03-P028.md",
-      "evidence_commit": "c71e6bab988b759f3e5038e1fb8af6a192ffa8f6",
+      "evidence_commit": "76a49375ff64f80b58208b08ae44cd652d0bc6e6",
       "review": null,
       "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028",
       "original_commit": "e21587019f11d217c6eb6179f81cc8f429e714b6"
@@ -1073,10 +1073,13 @@
     "lines": 8812,
     "bytes": 166164,
     "criteria": {
-      "PASS": 39,
-      "FINDING": 20,
-      "BLOCKED": 1
+      "PASS": 38,
+      "FINDING": 22,
+      "BLOCKED": 0
     },
-    "findings": 10
+    "findings": 11,
+    "blocked_probes": [
+      "AC-S5-X"
+    ]
   }
 }
