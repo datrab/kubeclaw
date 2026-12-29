@@ -3,7 +3,6 @@ issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
 "DOC-AP04-PREFERENCE-001","open","A15","S1-A15-P018-F01","AC18-A Rohwert 1 an beiden Tagen und wirksamer Wert 1 bzw. 0.5.","Produktentscheidung und Regression für bestehende Snapshots klären."
 "PRISM-NOVA-NOTIFICATION-001","open","A15","A15-P017 AC17-A","Originalparser und zusätzliche Wait-ID-Bindung bestätigt.","Kein externer Versand, frühere Top-Level-Annahme für D überholt."
 "PRISM-LEASE-PROFILE-001","open","A15","A15-P017 AC17-D","Profil im Aufruf, fehlt auch im gerenderten Schema gemäss A15-Nachtrag.md AC17-D.","BLOCKED Admission, Volume und Cleanup isoliert belegen."
-"IFR-26-001","in-progress","A15","A15-P017 AC17-E","AC30-B positiv und 13 Backupfälle bestanden. Migration mit pgvector 1.0.0 statt 0.8.6 fehlgeschlagen.","BLOCKED pgvector 0.8.6 bereitstellen. Leere Test-DB und Objektkopie zusammen wiederherstellen und Referenzen prüfen."
 IFR-21-001,in-progress,A19,VERIFY,docker/Dockerfile.nova:7–12 und 264–270 pinnt Basis und prüft Quellbytes. Werkzeuge und Cache Z. 195–200 und 334–355.,S1 A19-P014 AC14-I und A19-P022. Zwei vollständige Images gleicher Architektur mit identischen Browser- und Datenbankbytes samt SBOM und Manifest vergleichen. Weiter offen.
 "DOC-AP08-EFFECT-RECONCILIATION-002","open","A07","VERIFY","AC7-B Wait erneut lesbar, effect-recovery sperrt ungeklärten Effekt","Receipt-Import und Fortsetzung je Adapter belegen"
 "IFR-28-001","open","A18","VERIFY","Getrennte Buildkontexte","Isolierter Neubau und Start beider Digests"
@@ -11,3 +10,4 @@ IFR-21-001,in-progress,A19,VERIFY,docker/Dockerfile.nova:7–12 und 264–270 pi
 "DELIVERY-ROLES-001","open","A16","VERIFY","AC16-1-B lokaler Adapter ohne Rollenprüfung","Erlaubte und verweigerte Ziele je Rolle prüfen"
 "PCR-OBS-002","partially-implemented","A17","VERIFY","Retirement-Plan ohne Freigabebytes","Bestätigung aller Stores und Cursor prüfen"
 "DELIVERY-OBS-001","open","A17","VERIFY","AC17-14-E isolierte Cursoransicht","Ursprungsauftrag durch Retry Pause Resume verfolgen"
+IFR-26-001,in-progress,A15,VERIFY,"A20-P012 Nachtrag A15-P017 mit pgvector 0.8.6. Fehlendes Objekt trotz erfolgreichem SQL-Smoke.","Referenzen sämtlicher Migrationen, Upgrade und vollständige Wiederherstellung offen"
