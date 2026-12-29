@@ -7,43 +7,126 @@
   "packages": [
     {
       "id": "A03-P002",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P002.md",
-      "evidence_commit": null,
+      "evidence_commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung"
+      "remaining": "K09",
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A03-P014",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P014.md",
-      "evidence_commit": null,
+      "evidence_commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung"
+      "remaining": "K09",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A03-P015",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P015.md",
-      "evidence_commit": null,
+      "evidence_commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung"
+      "remaining": "K09",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A03-P018",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P018.md",
-      "evidence_commit": null,
+      "evidence_commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung"
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A03-P019",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P019.md",
-      "evidence_commit": null,
+      "evidence_commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung"
+      "remaining": "K07",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "BLOCKED",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K07"
+      ]
     },
     {
       "id": "A04-P005",
@@ -1492,10 +1575,10 @@
     "lines": 18594,
     "bytes": 1242693,
     "criteria": {
-      "PASS": 237,
-      "FINDING": 61,
-      "BLOCKED": 11,
-      "N/A": 3
+      "PASS": 222,
+      "FINDING": 69,
+      "BLOCKED": 15,
+      "N/A": 6
     },
     "findings": 28
   },
@@ -1505,7 +1588,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
       "audit/p2-7c07daa1-s2": "2d14a160922d04e8042367e531e5a6d3a261875c",
-      "audit/p2-7c07daa1-s3": "226f895fd980468ded58a58a705dac02cc9a4feb",
+      "audit/p2-7c07daa1-s3": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
@@ -2754,9 +2837,10 @@
       "lines": 8922,
       "bytes": 498716,
       "criteria": {
-        "PASS": 44,
-        "FINDING": 15,
-        "N/A": 1
+        "FINDING": 23,
+        "PASS": 29,
+        "BLOCKED": 4,
+        "N/A": 4
       },
       "findings": 7
     },
