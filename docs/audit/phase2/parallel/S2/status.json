@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A15-P028",
+  "next": "Gegenprüfung",
   "packages": [
     {
       "id": "A03-P004",
@@ -197,10 +197,15 @@
     },
     {
       "id": "A05-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A05-P002.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "58215c81d8298b22806674ca22859994131f8074",
+        "result": "CROSS_CHECKED",
+        "scope": "3/22, 12 PASS. AC1 29 und ERR_PACKAGE_PATH_NOT_EXPORTED, AC2 5 Fortschritte/2 Logs, AC3 statisch 33/33. TSC ohne Endurteil, keine Hosttests. Nur Paketbeleg, keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "58215c81d8298b22806674ca22859994131f8074"
     },
     {
@@ -401,19 +406,24 @@
     },
     {
       "id": "A15-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P023.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b",
+        "result": "CROSS_CHECKED",
+        "scope": "12/888, 7 PASS/4 FINDING/1 BLOCKED. AC23-B wiederholt mit ignoriertem Grid-Label, Typwechsel, Kindtext, Revision, Blatt und HTTP-Fehlern. K09 Wachstumsrisiko ohne Latenzfreigabe. AC23-A Browser, SSR, Vite nicht separat wiederholt. Nur Paketbeleg, keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
     },
     {
       "id": "A15-P028",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A15-P028.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "cec04e9b23228331f870ed2b400b45faaa65001c"
     },
     {
       "id": "A16-P003",
@@ -481,34 +491,54 @@
     },
     {
       "id": "A19-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P005.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "709da8653f2e3c75b7f29f15aa72af68487f3684",
+        "result": "CROSS_CHECKED",
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 214 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "709da8653f2e3c75b7f29f15aa72af68487f3684"
     },
     {
       "id": "A19-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P009.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434",
+        "result": "CROSS_CHECKED",
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 34 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
     },
     {
       "id": "A19-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P011.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "9260d01b853147e43a6c98b0188cd9808439446f",
+        "result": "CROSS_CHECKED",
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 6 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "9260d01b853147e43a6c98b0188cd9808439446f"
     },
     {
       "id": "A19-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P012.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948",
+        "result": "CROSS_CHECKED",
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 165 require-Paare inkl. 3 Negativproben. AC4 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
     },
     {
@@ -526,18 +556,28 @@
     },
     {
       "id": "A19-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P017.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "da577b40282f9c981b12205871c83305880d18be",
+        "result": "CROSS_CHECKED",
+        "scope": "1/19, 11 PASS/1 BLOCKED. AC1 alle zwölf dreifach gebunden, ajv/ws einzeln erkannt, AC2 131 identische/88 fehlende Cache-Archive. Kein npm ci oder CLI-Lauf. Nur Paketbeleg, keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "da577b40282f9c981b12205871c83305880d18be"
     },
     {
       "id": "A19-P027",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P027.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "df96cd5799392fe05a2964a00226e5efcf016603",
+        "result": "CROSS_CHECKED",
+        "scope": "10 PASS/2 BLOCKED K09/10, OIDs und Register bestätigt. AC1 83 require-Paare inkl. 3 Negativproben. Ops main.go identisch, getrennte Pins. AC2 für alle 6 Ziele, 18/18 mit Fake-Go, bei Drift und v0.0.0 kein Build. Cachezählung .mod und ZIP wie dokumentiert zum ersten Lauf, .mod direkt, .ziphash abgeglichen, ZIP-Inhalt separat nur shfmt nachgerechnet. Shfmt Go 1.27.5 offline verify grün. Keine vollständigen Downloads, weiteren abgeschlossenen Go-Verifikationen, gofmt, CLI-Läufe, nativen Builds oder Lasttests. Erststand belegt, rootlesskit später 1 .mod mehr. Keine Gebietsfreigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "df96cd5799392fe05a2964a00226e5efcf016603"
     },
     {
@@ -1328,21 +1368,21 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 19,
-    "files": 126,
-    "lines": 10423,
-    "bytes": 412083,
-    "blocks": 19,
-    "new_findings": 23,
+    "reviewed": 27,
+    "files": 148,
+    "lines": 15025,
+    "bytes": 813648,
+    "blocks": 27,
+    "new_findings": 24,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 19,
+    "cross_checked": 27,
     "criteria": {
-      "PASS": 166,
-      "FINDING": 55,
-      "BLOCKED": 2,
+      "PASS": 246,
+      "FINDING": 59,
+      "BLOCKED": 14,
       "N/A": 5
     }
   },
