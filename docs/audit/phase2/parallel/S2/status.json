@@ -375,27 +375,37 @@
     },
     {
       "id": "A15-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P014.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9",
+        "result": "CROSS_CHECKED",
+        "scope": "1 OID/90 Zeilen, K01–12 7 PASS/5 FINDING. AC1/2/4 Originalprojektor mit echtem Validator wiederholt, 1/0.5/0.25, Konflikt, Widerruf, 2 vs 1.9997. F01/02 und DOC-AP04-PREFERENCE-001 mit Entscheidung und Snapshot abgeglichen. AC3 DB und Live nicht wiederholt, Quality Teil der P028-Tests."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
     },
     {
       "id": "A15-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P016.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60",
+        "result": "CROSS_CHECKED",
+        "scope": "12/12 D-OIDs, 306 Zeilen, 9 PASS/3 FINDING, F01/F02 und Altvorgänge zugeordnet. AC16-B/C wiederholt (fetch-Ersatz, Claims 1→2 trotz stop, 2,1 Mio Zeichen ohne Signal, 409), Prompt-, Session- und Chatgrenzen. AC16-D/E/F statisch einschliesslich fehlendem capabilityProfile in CRD und artifact.architectureDigest im Notification-Test. AC16-A, pg-Doppel, YAML-Rendering, Notification-Lauf nicht separat wiederholt. Keine echte Datenbank, Gateway-, Cluster- oder HTTP-Freigabe."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
     },
     {
       "id": "A15-P023",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A15-P023.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
     },
     {
       "id": "A15-P028",
@@ -471,27 +481,27 @@
     },
     {
       "id": "A19-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A19-P005.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "709da8653f2e3c75b7f29f15aa72af68487f3684"
     },
     {
       "id": "A19-P009",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A19-P009.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
     },
     {
       "id": "A19-P011",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A19-P011.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "9260d01b853147e43a6c98b0188cd9808439446f"
     },
     {
       "id": "A19-P012",
@@ -1318,20 +1328,20 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 17,
-    "files": 113,
-    "lines": 10027,
-    "bytes": 384142,
-    "blocks": 17,
-    "new_findings": 19,
+    "reviewed": 19,
+    "files": 126,
+    "lines": 10423,
+    "bytes": 412083,
+    "blocks": 19,
+    "new_findings": 23,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 17,
+    "cross_checked": 19,
     "criteria": {
-      "PASS": 150,
-      "FINDING": 47,
+      "PASS": 166,
+      "FINDING": 55,
       "BLOCKED": 2,
       "N/A": 5
     }
@@ -1819,5 +1829,9 @@
     ]
   },
   "state": "IN_PROGRESS",
-  "resume": "A05, A15, A19 unabhängig freigegeben. Erst Belegcommit prüfen, dann Paketstatus fortschreiben."
+  "resume": "Bei Beginn 56/56 bestätigt (f317fae3). S5 hat bei 85bcd8dc seine Bewertungen für die Neubewertung zurückgezogen. Paketbelege sichern und unabhängig abgleichen, keine Gebietsfreigabe bis zur erneuten Bestätigung.",
+  "recheck_required": [
+    "A03",
+    "A04"
+  ]
 }
