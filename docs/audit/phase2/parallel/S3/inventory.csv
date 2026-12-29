@@ -1,0 +1,3 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+contracts/prism/v1/src/validators.generated.d.mts,100644,blob,8d42f594da7d547a797e8290116a1df3e5ef062c,1301,23,A03,GENERATED,contracts/prism/v1/src,A03-P002,CLASSIFIED,REVIEWED,"src/index.ts und tests/contracts.test.mts","P014 Generator und vier Schemas, Typabgleich AC-002-V",phase2/parallel/S3/A03-P002.md
+contracts/prism/v1/src/validators.generated.mjs,100644,blob,f27d282941a4b1a5318d36f54fee8d2a88f0820f,272595,2,A03,GENERATED,contracts/prism/v1/src,A03-P002,CLASSIFIED,REVIEWED,"src/index.ts und tests/contracts.test.mts","P014 Generator und vier Schemas, Typabgleich AC-002-V",phase2/parallel/S3/A03-P002.md
