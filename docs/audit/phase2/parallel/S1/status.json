@@ -367,10 +367,11 @@
     },
     {
       "id": "A15-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A15-P007.md",
+      "evidence_commit": "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90",
+      "review": null,
+      "blocked": []
     },
     {
       "id": "A15-P009",
@@ -381,10 +382,11 @@
     },
     {
       "id": "A15-P012",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A15-P012.md",
+      "evidence_commit": "334fe0012f943441205b0e37e80695a651442c97",
+      "review": null,
+      "blocked": []
     },
     {
       "id": "A15-P017",
@@ -472,10 +474,15 @@
     },
     {
       "id": "A19-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A19-P014.md",
+      "evidence_commit": "9c0bb37ba25c817ae039cf544e17029744571970",
+      "review": null,
+      "blocked": [
+        "K06",
+        "K08",
+        "K11"
+      ]
     },
     {
       "id": "A19-P022",
@@ -507,10 +514,11 @@
     },
     {
       "id": "A19-P033",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A19-P033.md",
+      "evidence_commit": "c27b23d83f78ad85e6639e597e5a155132d6e389",
+      "review": null,
+      "blocked": []
     },
     {
       "id": "A20-P007",
