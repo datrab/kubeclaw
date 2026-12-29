@@ -394,11 +394,33 @@
     },
     {
       "id": "A08-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "questions": "Gegenprüfung ausstehend"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S5/A08-P002.md",
+      "evidence_commit": "90508b2088bb14d36980b9f79ec5cb53d9dbb264",
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "90508b2088bb14d36980b9f79ec5cb53d9dbb264",
+        "result": "CROSS_CHECKED",
+        "scope": "Unabhängig am Beleg. 12 D-OIDs, K01–12, Register, AC1/3 und Fan-in, zweite Lauf-ID und Wiedererwerb. AC2 Node 26.15.0 2/23 und 21 Aktivierungsfehler, AC4 Marker 24.24.0 gegen nextTick vor Import bei 26.15.0 bestätigt. Keine vollständige 24er-Suite, unbeschränkte Abbrüche, echte Adapter- oder 10-GB-Last wiederholt."
+      },
+      "questions": "Restgrenzen und nächste Abnahme gemäss Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A09-P009",
@@ -1798,15 +1820,15 @@
     }
   ],
   "counts": {
-    "files": 209,
-    "lines": 24365,
-    "bytes": 1125608,
-    "packages": 32,
-    "findings": 56,
+    "files": 221,
+    "lines": 25366,
+    "bytes": 1200021,
+    "packages": 33,
+    "findings": 58,
     "criteria": {
-      "PASS": 191,
-      "FINDING": 115,
-      "BLOCKED": 68,
+      "PASS": 197,
+      "FINDING": 120,
+      "BLOCKED": 69,
       "N/A": 10
     }
   },
@@ -2511,6 +2533,32 @@
         "FINDING": 15,
         "BLOCKED": 14,
         "N/A": 2
+      }
+    },
+    "A08": {
+      "files": 12,
+      "lines": 1001,
+      "bytes": 74413,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 6,
+        "FINDING": 5,
+        "BLOCKED": 1,
+        "N/A": 0
+      }
+    },
+    "A20": {
+      "files": 0,
+      "lines": 0,
+      "bytes": 0,
+      "packages": 0,
+      "findings": 0,
+      "criteria": {
+        "PASS": 0,
+        "FINDING": 0,
+        "BLOCKED": 0,
+        "N/A": 0
       }
     }
   },
@@ -4254,8 +4302,8 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A08-P002",
-  "resume": "Nur A08-P002 und sieben A20-Pakete.",
+  "next": "A20-P004",
+  "resume": "A20 am jeweiligen Beleg prüfen. Keine Produktänderungen.",
   "history_R4": {
     "current_section": {
       "files": 54,
@@ -4370,5 +4418,22 @@
       ]
     ],
     "verified": "A01/A02 zentral REVIEWED, K08 A01-P001 bleibt separat S1. Alle fünf Stränge ab 7c07daa1 auf D. 176 eindeutige CROSS_CHECKED, review.commit = evidence_commit, result bestätigt, Vorfahr und git diff --quiet bis zur jeweiligen Spitze pro Bericht. A03/04/05/06/07/15/16/17/18/19 vollständig 28/28/7/3/6/30/5/14/21/34. A08 verlangt A05+A07, A20 A18+A19. Keine entscheidungsrelevante Abweichung. D→E separat, betroffen values.yaml und main.go (Preview/Playwright)."
+  },
+  "current_section": {
+    "files": 12,
+    "lines": 1001,
+    "bytes": 74413,
+    "packages": 1,
+    "findings": 2,
+    "criteria": {
+      "PASS": 6,
+      "FINDING": 5,
+      "BLOCKED": 1,
+      "N/A": 0
+    },
+    "ids": [
+      "A08-P002"
+    ],
+    "confirmed": 1
   }
 }
