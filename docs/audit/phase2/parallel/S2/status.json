@@ -7,10 +7,15 @@
   "packages": [
     {
       "id": "A03-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P004.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -29,10 +34,15 @@
     },
     {
       "id": "A03-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P007.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -51,10 +61,15 @@
     },
     {
       "id": "A03-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P008.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -73,10 +88,15 @@
     },
     {
       "id": "A03-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P009.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
       "criteria": [
         "PASS",
@@ -95,10 +115,15 @@
     },
     {
       "id": "A03-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P010.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
       "criteria": [
         "PASS",
@@ -117,10 +142,15 @@
     },
     {
       "id": "A03-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P011.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -139,10 +169,15 @@
     },
     {
       "id": "A03-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P012.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
       "criteria": [
         "PASS",
@@ -161,10 +196,15 @@
     },
     {
       "id": "A03-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P013.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 D-OIDs/8179 Zeilen der Gruppe nachgeprüft, alle 12 K je Bericht. Eigenständig in der Gruppe wiederholt: P004 6/6 und veränderte Evidenz/DecisionDigest, drei tsc, 14 gültige und 14 ungültige Ajv-Fälle, Coverage 7/7, Remediation TS2591 und grüne Typ-Kontrolle, P009 signierte Mini-Fixture inkl skipped und 1024/1025, Store 3/3, P010 bei erneuerten Digests zwei Identitätsfehler, P012 beide Generatorchecks, 12/12 und 7/7 sowie falsche Einheit TS grün und Ajv rot, P013 V1 Daueränderung alt rot/erneuert grün. Keine neue V2/V3-Recovery, kein Browser, Forge, Anbieter oder Hostwechsel. P012 cgroup.events fehlt. Zeitgrenzen sind keine Effizienznachweise."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "1258a475c7eb3636859427a414eb319d59bf7d5f",
       "criteria": [
         "PASS",
@@ -210,10 +250,15 @@
     },
     {
       "id": "A04-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A04-P018.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "3/88, 5 PASS, 5 FINDING, K09 BLOCKED, 1 N/A. AC18-R1 Exit 2 (20 TS2591, 1 TS2322), --types node 0, AC18-R2 echter Store und Journal grün, keine vollständige npm-ci-Probe. K09-Änderung bestätigt."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -232,10 +277,15 @@
     },
     {
       "id": "A04-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A04-P019.md",
-      "review": null,
-      "remaining": "Unabhängige R2-Prüfung",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+        "result": "CROSS_CHECKED",
+        "scope": "12/743, 6 PASS, 5 FINDING, K09 BLOCKED. AC19-R2 auf Linux erneut, blocked vor ready_for_testing führt zu SOURCE_IMPLEMENTATION_REVISION_INVALID, ready→ready Basis a und Kopf c. sdk-json-contract Exit 0, sdk-json-portable 1/1, review-cache-profile 4/4 inkl. Snapshot-Hardlink, runtime-dispatch-profile 3/3 inkl. rehashed malformed/future/downgraded und Budget. Keine neue Forge-/Dispatch-Integration. K09-Änderung bestätigt."
+      },
+      "remaining": "R2-Grenzen gemäss Bericht und Gegenprüfung. Keine technische Gesamtfreigabe.",
       "evidence_commit": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
       "criteria": [
         "PASS",
@@ -751,19 +801,47 @@
     },
     {
       "id": "A19-P015",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P015.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "7256a51f557fcc7223d85463951cc26563cfc727",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A19-P017",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A19-P017.md",
       "review": null,
-      "remaining": "R2 Neubewertung mit unabhängiger Kontrolle",
-      "evidence_commit": null
+      "remaining": "Unabhängige R2-Prüfung",
+      "evidence_commit": "7256a51f557fcc7223d85463951cc26563cfc727",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P027",
@@ -1561,19 +1639,22 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 0,
-    "files": 0,
-    "lines": 0,
-    "bytes": 0,
-    "blocks": 0,
-    "new_findings": 0,
-    "existing": [],
-    "cross_checked": 0,
+    "reviewed": 14,
+    "files": 104,
+    "lines": 9563,
+    "bytes": 360576,
+    "blocks": 14,
+    "new_findings": 21,
+    "existing": [
+      "Q003",
+      "Q005"
+    ],
+    "cross_checked": 14,
     "criteria": {
-      "PASS": 0,
-      "FINDING": 0,
-      "BLOCKED": 0,
-      "N/A": 0
+      "PASS": 101,
+      "FINDING": 54,
+      "BLOCKED": 7,
+      "N/A": 6
     }
   },
   "review_summary": {},
