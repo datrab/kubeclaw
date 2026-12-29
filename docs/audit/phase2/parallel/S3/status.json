@@ -485,10 +485,15 @@
     },
     {
       "id": "A19-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P001.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Mit verfügbarer Go-Prüfsummendatenbank und Proxy erneut die vollständige resolveGo-Sequenz in frischer Kopie ausführen, beide Lockdateien vergleichen und Dockerfile.nova:159–170 prüfen. IFR-21-001 bleibt für zwei saubere Images und SBOM offen.",
       "original_commit": "76a75a7ffdb0e03c963063b511d6025edee6ed98",
       "criteria": [
@@ -511,10 +516,15 @@
     },
     {
       "id": "A19-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P013.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Alle Modularchive mit stabiler Proxy-Verbindung oder vorgewärmtem, separat verifiziertem Cache bereitstellen. Zweimal getrennt build.sh trivy ausführen, beide Lockdateien auf Bytegleichheit, trivy --version und die SBOM je Zielarchitektur prüfen (IFR-21-001).",
       "original_commit": "0a506ca83d707688ed67cec5339d4aa96a12ac2e",
       "criteria": [
@@ -537,10 +547,15 @@
     },
     {
       "id": "A19-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P018.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Mit vollständigem Go-Modulcache und der Docker-Verzeichnisstruktur sh /src/terraform/build.sh abschliessen. Danach die beiden Architekturen, LICENSE.txt gegen LICENSE, terraform version -json und die SBOM zweier unabhängiger Images vergleichen. IFR-21-001 bleibt offen.",
       "original_commit": "39cfd84fb00c0e544cc206fe150242bf7a75df4d",
       "criteria": [
@@ -563,10 +578,15 @@
     },
     {
       "id": "A19-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P019.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Mit node:26.15.0-bookworm-slim aus dem Dockerfile install.sh in einem frischen Verzeichnis bis zur letzten PASS-Ausgabe wiederholen, kopierte CLI nochmals verifizieren. IFR-21-001 bleibt für Image und SBOM offen.",
       "original_commit": "41334c3438441eeb94531fb0ec5e6b85d244b251",
       "criteria": [
@@ -589,10 +609,15 @@
     },
     {
       "id": "A19-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P020.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Im tatsächlichen Basisimage require.resolve vom Observer aus vergleichen. Zwei Gesamtimages und deren SBOM sind durch diese lokalen Installationen nicht belegt (IFR-21-001).",
       "original_commit": "9d4cb392f40bd65b0037b5cb437a2699af373ee1",
       "criteria": [
@@ -613,10 +638,15 @@
     },
     {
       "id": "A19-P025",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P025.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Mit vollständigem Go-Modulcache für linux/amd64 und arm64 build.sh helm wiederholen, helm version und gerenderte Testcharts für die gesetzte Kubernetes-Minorversion vergleichen. IFR-21-001 bleibt für zwei isolierte Builds samt SBOM offen.",
       "original_commit": "a87b97b06d28705d745b3ec9d1bb6ebf55dcec6f",
       "criteria": [
@@ -639,10 +669,15 @@
     },
     {
       "id": "A19-P034",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A19-P034.md",
       "evidence_commit": "d5860c3dcfeeae3366680c44925af683bf469046",
-      "review": null,
+      "review": {
+        "reviewer": "review3",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register und Gegenproben siehe review_summary_A19"
+      },
       "remaining": "Aktivierte Plugins, Mounts und Rollenauswahl je ausgeliefertem Bundle separat über Receipt und Deployment prüfen. Die historische Auslieferung in Phase 1.7 betrifft B. Keine Live- oder Grant-Prüfung.",
       "original_commit": "050f132fe20959ed6fb28132f12581ff3ac28a65",
       "criteria": [
@@ -1476,7 +1511,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "e0860aec4a033e81acda6d720c9a42c1bafc9569",
       "audit/p2-7c07daa1-s2": "ce4885e752316205990aa1a5730a9ceec029825c",
-      "audit/p2-7c07daa1-s3": "b80bc1bc2cdbf0a67e77e7a8be83ce936c0fae34",
+      "audit/p2-7c07daa1-s3": "61d54d61f6bc9e230801fb839d01bc729d00bbea",
       "audit/p2-7c07daa1-s4": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
       "audit/p2-7c07daa1-s5": "70a243dbd0d5d33c4e4e056de2e0b429192f2daa"
     },
@@ -1765,6 +1800,34 @@
       {
         "id": "A04-P028",
         "commit": "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+      },
+      {
+        "id": "A19-P001",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A19-P013",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A19-P018",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A19-P019",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A19-P020",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A19-P025",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
+      },
+      {
+        "id": "A19-P034",
+        "commit": "d5860c3dcfeeae3366680c44925af683bf469046"
       }
     ],
     "missing_by_area": {
@@ -1962,7 +2025,6 @@
         "A18-P021"
       ],
       "A19": [
-        "A19-P001",
         "A19-P002",
         "A19-P003",
         "A19-P004",
@@ -1972,23 +2034,17 @@
         "A19-P010",
         "A19-P011",
         "A19-P012",
-        "A19-P013",
         "A19-P014",
         "A19-P016",
         "A19-P017",
-        "A19-P018",
-        "A19-P019",
-        "A19-P020",
         "A19-P022",
         "A19-P023",
-        "A19-P025",
         "A19-P026",
         "A19-P027",
         "A19-P028",
         "A19-P030",
         "A19-P031",
-        "A19-P033",
-        "A19-P034"
+        "A19-P033"
       ],
       "A20": [
         "A20-P001",
@@ -2600,5 +2656,6 @@
       "findings": 2
     }
   },
-  "review_summary_A04": "Gesamturteil CROSS_CHECKED ohne Beanstandung für unveränderten Belegcommit c1eac0effbee9df29d5ec4b1e30fe24b58e5a438, Zuordnung in 8feba6a75254d86b14348e6858c19bd469d5d11e. A04-P005/006/009/015/027/028, Soll gegen Originale D, alle Pfade und 21 OIDs, 2246 Zeilen, 218273 Bytes, Register und Querverweise, 72 Kriterien (48 PASS, 20 FINDING, 2 BLOCKED P005/P015 K10, 2 begründete N/A P028), zehn Befunde (2 P1, 8 P2). A03 28 eindeutige Status-/Prüfcommitpaare konsistent. Eigene Kopien 1035 lokale Kern-Hashes, 48/53 Original- und 36/37 portable Tests, Collector-Teil, 68/23 ohne Diagnose, CLI/AP08-Fehler, cc fehlt + Doppel 0/7, Wrapper api-flow-Abbruch und isoliert TS5011/rootDir, Inventar stale→49/68/1011→Markdown-Drift und Reparatur, Export-/Import-/Cacheproben, 33 Selbstimporte + fehlendes Schema (5 ENOENT), Typprüfungen, Command-Runner-Grenztest, procfs-Doppel inkl. 251 ms, Resolver-Tests inkl. Doppelpfad, Schema/Coordinator, Nova-Rollen 48/49, fehlend/doppelt, Ops-Layouteinzeltest wiederholt. Nicht wiederholt AC15-L echte Kind-/Pipeversuche und Einzelprobe runProcessInput, Vorzustand ohne Observer-Sync sowie Build mit Test-Platzhaltern, Lastmessung nicht exakt repliziert. Kein npm ci, Renderer-Gesamttest, Linux/procfs/cc, Live- oder Deploymentnachweis. Keine Produktfreigabe."
+  "review_summary_A04": "Gesamturteil CROSS_CHECKED ohne Beanstandung für unveränderten Belegcommit c1eac0effbee9df29d5ec4b1e30fe24b58e5a438, Zuordnung in 8feba6a75254d86b14348e6858c19bd469d5d11e. A04-P005/006/009/015/027/028, Soll gegen Originale D, alle Pfade und 21 OIDs, 2246 Zeilen, 218273 Bytes, Register und Querverweise, 72 Kriterien (48 PASS, 20 FINDING, 2 BLOCKED P005/P015 K10, 2 begründete N/A P028), zehn Befunde (2 P1, 8 P2). A03 28 eindeutige Status-/Prüfcommitpaare konsistent. Eigene Kopien 1035 lokale Kern-Hashes, 48/53 Original- und 36/37 portable Tests, Collector-Teil, 68/23 ohne Diagnose, CLI/AP08-Fehler, cc fehlt + Doppel 0/7, Wrapper api-flow-Abbruch und isoliert TS5011/rootDir, Inventar stale→49/68/1011→Markdown-Drift und Reparatur, Export-/Import-/Cacheproben, 33 Selbstimporte + fehlendes Schema (5 ENOENT), Typprüfungen, Command-Runner-Grenztest, procfs-Doppel inkl. 251 ms, Resolver-Tests inkl. Doppelpfad, Schema/Coordinator, Nova-Rollen 48/49, fehlend/doppelt, Ops-Layouteinzeltest wiederholt. Nicht wiederholt AC15-L echte Kind-/Pipeversuche und Einzelprobe runProcessInput, Vorzustand ohne Observer-Sync sowie Build mit Test-Platzhaltern, Lastmessung nicht exakt repliziert. Kein npm ci, Renderer-Gesamttest, Linux/procfs/cc, Live- oder Deploymentnachweis. Keine Produktfreigabe.",
+  "review_summary_A19": "A19 CROSS_CHECKED ohne Beanstandung für d5860c3dcfeeae3366680c44925af683bf469046, Zuordnung 61d54d61f6bc9e230801fb839d01bc729d00bbea. P001/013/018/019/020/025/034 gegen D, alle 14 Original-OIDs, 3’412 Zeilen, 274’732 Bytes, Register und Verweise, 84 Kriterien (76 PASS, 3 FINDING, 5 BLOCKED jeweils K10 P001/013/018/019/025), zwei neue P2 und bestehender S3-A04-P028-F01. Wiederholt: Locktest inkl. acht Driftfälle, 36/2408/590 Go-Summenzeilen und 10/395/113 Anforderungen samt Duplikat/Kürzung/Entfernung, Terraform-Archivhash und Patch vorwärts/rückwärts samt Ablehnung bei Wiederholung, npm-Versionen und alle sieben installierten Verbraucher mit zwölf Transformationen und Abbruch am letzten Pfad, ioredis Offline-Installation mit identischem Inventarhash, NODE_PATH positiv/negativ. Alle 48 Pluginmanifeste, drei Rollen, drei fehlerhafte Auswahlen, 17/11/9 Bedarfsmengen, Originalchecker, Duplikat und nicht exportiertes execute-Ziel (trotzdem ok=true) bestätigt. Nicht wiederholt: Go-Neugenerierung, externe Downloads und Kompilate, npm-Gesamtlauf inkl. Pack/Diff/Node 26 und Abbruchzeiten, ioredis-Onlinebezug, vollständige Bundle-, Image-, SBOM- und Deploymentproben. IFR-21-001 bleibt offen. Keine Produktfreigabe."
 }
