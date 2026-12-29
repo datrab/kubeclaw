@@ -2,85 +2,17 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "observed": {
-    "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "audit/p2-7c07daa1-s1": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "audit/p2-7c07daa1-s2": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "audit/p2-7c07daa1-s3": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
-    "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
-  },
-  "next_package": "A06-P002",
+  "previous_status": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
+  "state": "PENDING_REVIEW",
+  "next_package": "R2 Gesamtprüfung",
   "packages": [
     {
       "id": "A03-P020",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A03-P020.md",
-      "evidence_commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, 12 Dateien, Sollmenge, Register und Gegenproben. Details in review_summary."
-      },
-      "remaining": "S4-A03-P020-F01. Externe v1-Leser und TS/Go-Gesamtlauf offen. Keine technische Freigabe.",
-      "original_commit": "90986cb34b010d3d9eecc6db70ccdac96f62cb26"
-    },
-    {
-      "id": "A03-P021",
-      "status": "CROSS_CHECKED",
-      "report": "docs/audit/phase2/parallel/S4/A03-P021.md",
-      "evidence_commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, 12 Dateien, Sollmenge, Register und Gegenproben. Details in review_summary."
-      },
-      "remaining": "S4-A03-P021-F01. Externe v1-Leser und TS/Go-Gesamtlauf offen. Keine technische Freigabe.",
-      "original_commit": "937ff3ce30c2cf05e0294fe438b1f9fc76afc71f"
-    },
-    {
-      "id": "A03-P022",
-      "status": "CROSS_CHECKED",
-      "report": "docs/audit/phase2/parallel/S4/A03-P022.md",
-      "evidence_commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, 12 Dateien, Sollmenge, Register und Gegenproben. Details in review_summary."
-      },
-      "remaining": "S4-A03-P022-F01. Externe v1-Leser und TS/Go-Gesamtlauf offen. Keine technische Freigabe.",
-      "original_commit": "f26468154b8cdf5fd2c83c0b09ac1ce68b61d060"
-    },
-    {
-      "id": "A03-P023",
-      "status": "CROSS_CHECKED",
-      "report": "docs/audit/phase2/parallel/S4/A03-P023.md",
-      "evidence_commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, 12 Dateien, Sollmenge, Register und Gegenproben. Details in review_summary."
-      },
-      "remaining": "S4-A03-P023-F01. Externe v1-Leser und TS/Go-Gesamtlauf offen. Keine technische Freigabe.",
-      "original_commit": "69c5e162d08255a5e32e0cdb3438b4be770309f9"
-    },
-    {
-      "id": "A04-P002",
-      "status": "CROSS_CHECKED",
-      "report": "docs/audit/phase2/parallel/S4/A04-P002.md",
-      "evidence_commit": "42a679a3611f00371fa37d01447e3e38e06db891",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "42a679a3611f00371fa37d01447e3e38e06db891",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -89,62 +21,145 @@
         "PASS",
         "N/A",
         "PASS",
-        "PASS",
         "N/A",
-        "BLOCKED",
+        "N/A",
         "FINDING",
-        "PASS"
-      ],
-      "blocked": [
-        "K10"
-      ]
-    },
-    {
-      "id": "A04-P004",
-      "status": "CROSS_CHECKED",
-      "report": "docs/audit/phase2/parallel/S4/A04-P004.md",
-      "evidence_commit": "6fc465a83bc1e62ba354873c69398b56999c1faa",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "6fc465a83bc1e62ba354873c69398b56999c1faa",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "N/A",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
+        "FINDING",
         "PASS"
       ],
       "blocked": []
     },
     {
-      "id": "A04-P008",
-      "status": "CROSS_CHECKED",
-      "report": "docs/audit/phase2/parallel/S4/A04-P008.md",
-      "evidence_commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
+      "id": "A03-P021",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P021.md",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "A03-P022",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P022.md",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "A03-P023",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A03-P023.md",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "A04-P002",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P002.md",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
+    },
+    {
+      "id": "A04-P004",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P004.md",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K11"
+      ]
+    },
+    {
+      "id": "A04-P008",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A04-P008.md",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
         "N/A",
         "PASS",
         "PASS",
@@ -157,16 +172,11 @@
     },
     {
       "id": "A04-P013",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A04-P013.md",
-      "evidence_commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -175,37 +185,30 @@
         "PASS",
         "FINDING",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "FINDING",
         "FINDING",
         "PASS",
         "FINDING"
       ],
-      "blocked": [
-        "K08"
-      ]
+      "blocked": []
     },
     {
       "id": "A04-P022",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A04-P022.md",
-      "evidence_commit": "b87b56f60b11e81478116df6d17b8fec55c6551a",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A04"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A04. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
+        "FINDING",
         "FINDING",
         "N/A",
         "N/A",
-        "PASS",
+        "N/A",
         "N/A",
         "PASS",
         "FINDING",
@@ -215,53 +218,43 @@
     },
     {
       "id": "A05-P004",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
-      "evidence_commit": "e8616d625e9b6ad016ee24690b221c2b071dba88",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "e8616d625e9b6ad016ee24690b221c2b071dba88",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A05"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A05. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
-        "BLOCKED",
+        "PASS",
         "FINDING",
         "BLOCKED",
-        "PASS",
+        "BLOCKED",
         "FINDING",
         "FINDING",
         "FINDING"
       ],
       "blocked": [
-        "K06",
-        "K08"
+        "K08",
+        "K09"
       ]
     },
     {
       "id": "A06-P002",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A06-P002.md",
-      "evidence_commit": "58b62f1532f2f184034a80ddd32dc393d9dea484",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "58b62f1532f2f184034a80ddd32dc393d9dea484",
-        "result": "PENDING_REVIEW",
-        "scope": "Fachlich bestätigt. Nur Vorgängerprüfung ausstehend, siehe review_A06."
-      },
-      "remaining": "S2 A05-P001 neuer Bericht benötigt aktualisierte unabhängige Bestätigung. Danach unveränderten S4-Beleg und Übergabe prüfen.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "FINDING",
         "PASS",
         "PASS",
-        "PASS",
+        "FINDING",
         "FINDING",
         "FINDING",
         "PASS",
@@ -269,7 +262,8 @@
         "FINDING",
         "FINDING",
         "FINDING"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A07-P004",
@@ -425,102 +419,92 @@
     },
     {
       "id": "A15-P001",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A15-P001.md",
-      "evidence_commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS"
+        "BLOCKED"
       ],
-      "blocked": []
+      "blocked": [
+        "K04",
+        "K06",
+        "K07",
+        "K12"
+      ]
     },
     {
       "id": "A15-P003",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A15-P003.md",
-      "evidence_commit": "abbc1085094f35caecb4589f57578b11c8072cbc",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "abbc1085094f35caecb4589f57578b11c8072cbc",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
+        "BLOCKED",
         "PASS",
         "N/A",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS"
+        "BLOCKED",
+        "BLOCKED"
       ],
-      "blocked": []
+      "blocked": [
+        "K04",
+        "K11",
+        "K12"
+      ]
     },
     {
       "id": "A15-P004",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A15-P004.md",
-      "evidence_commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "FINDING",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS",
+        "BLOCKED",
         "PASS",
         "PASS",
         "PASS",
         "BLOCKED",
+        "PASS",
         "FINDING",
         "PASS"
       ],
       "blocked": [
-        "K10"
+        "K05",
+        "K09"
       ]
     },
     {
       "id": "A15-P005",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A15-P005.md",
-      "evidence_commit": "15435773580413d75fb4754d7cfab7238b1910e1",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "15435773580413d75fb4754d7cfab7238b1910e1",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -539,54 +523,45 @@
     },
     {
       "id": "A15-P006",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A15-P006.md",
-      "evidence_commit": "dd6da62a03275355382fec8b3d32b721f9d31e25",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "FINDING",
         "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "FINDING",
         "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
         "FINDING",
-        "PASS"
+        "PASS",
+        "FINDING",
+        "BLOCKED"
       ],
       "blocked": [
-        "K10"
+        "K04",
+        "K12"
       ]
     },
     {
       "id": "A15-P029",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A15-P029.md",
-      "evidence_commit": "ff24e568efe5228c529958a16422d9e1b111469e",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "ff24e568efe5228c529958a16422d9e1b111469e",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A15"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A15. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
-        "BLOCKED",
         "PASS",
+        "BLOCKED",
         "BLOCKED",
         "BLOCKED",
         "BLOCKED",
@@ -594,7 +569,7 @@
         "PASS"
       ],
       "blocked": [
-        "K06",
+        "K07",
         "K08",
         "K09",
         "K10",
@@ -675,16 +650,11 @@
     },
     {
       "id": "A19-P002",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P002.md",
-      "evidence_commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -703,16 +673,11 @@
     },
     {
       "id": "A19-P003",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P003.md",
-      "evidence_commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -731,16 +696,11 @@
     },
     {
       "id": "A19-P004",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P004.md",
-      "evidence_commit": "8a76c706cb3410cfc01b22118192afe42868e51c",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "8a76c706cb3410cfc01b22118192afe42868e51c",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -759,16 +719,11 @@
     },
     {
       "id": "A19-P010",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P010.md",
-      "evidence_commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -787,16 +742,11 @@
     },
     {
       "id": "A19-P016",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P016.md",
-      "evidence_commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -815,16 +765,11 @@
     },
     {
       "id": "A19-P023",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P023.md",
-      "evidence_commit": "5ae69f1523bda367449f428e1f0ee789804f07a9",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "5ae69f1523bda367449f428e1f0ee789804f07a9",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -832,27 +777,26 @@
         "PASS",
         "PASS",
         "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
         "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
+        "BLOCKED",
         "FINDING"
       ],
-      "blocked": []
+      "blocked": [
+        "K08",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A19-P026",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A19-P026.md",
-      "evidence_commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
+      "evidence_commit": "73d9d21dafced69804dad520c55921418d94f094",
+      "review": null,
+      "remaining": "R2-Gegenprüfung ausstehend",
       "criteria": [
         "PASS",
         "PASS",
@@ -864,10 +808,12 @@
         "PASS",
         "N/A",
         "PASS",
-        "PASS",
+        "BLOCKED",
         "PASS"
       ],
-      "blocked": []
+      "blocked": [
+        "K11"
+      ]
     },
     {
       "id": "A20-P002",
@@ -1630,3879 +1576,134 @@
       "remaining": "Fehlende Paket-IDs siehe gate.missing_by_area für A22 A23"
     }
   ],
-  "state": "WARTET",
-  "last_heads_before_status": [
-    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-    "267d7c0d34ccae3548c9a051d80765bed584fec6",
-    "3f3338277dfbecd68195ea369a07daa0c151a261",
-    "01db24abc1b077147560a117a1f21579f42c3269",
-    "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
-  ],
-  "review_summary": "A03 siehe history_A03. Alle weiteren Urteile je Bereich unter review_Axx.",
+  "gate": {
+    "required_areas": {
+      "A03": [
+        "A01"
+      ],
+      "A04": [
+        "A02",
+        "A03"
+      ],
+      "A05": [
+        "A03",
+        "A04"
+      ],
+      "A06": [
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "A07": [
+        "A06"
+      ],
+      "A08": [
+        "A05",
+        "A07"
+      ],
+      "A09": [
+        "A06",
+        "A08"
+      ],
+      "A10": [
+        "A04",
+        "A09"
+      ],
+      "A11": [
+        "A09",
+        "A10"
+      ],
+      "A12": [
+        "A03",
+        "A05",
+        "A09"
+      ],
+      "A13": [
+        "A12"
+      ],
+      "A14": [
+        "A04",
+        "A09"
+      ],
+      "A15": [
+        "A03",
+        "A04"
+      ],
+      "A16": [
+        "A04",
+        "A06"
+      ],
+      "A17": [
+        "A03",
+        "A06"
+      ],
+      "A18": [
+        "A04",
+        "A06"
+      ],
+      "A19": [
+        "A01",
+        "A04"
+      ],
+      "A20": [
+        "A18",
+        "A19"
+      ],
+      "A21": [
+        "A19",
+        "A20"
+      ],
+      "A22": [
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A21"
+      ],
+      "A23": [
+        "A01",
+        "A09",
+        "A21",
+        "A22"
+      ],
+      "A24": [
+        "A01",
+        "A22",
+        "A23"
+      ]
+    },
+    "central_reviewed": [
+      "A01",
+      "A02"
+    ],
+    "result": "Neue Prüfung läuft. Historische Freigaben nicht fortschreiben."
+  },
+  "review_summary": "DT-Labs R2 am Belegcommit 73d9d21dafced69804dad520c55921418d94f094 in unabhängiger Prüfung. Historische Urteile siehe previous_status.",
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 23,
+    "cross_checked": 0,
+    "pending_review": 24,
     "open": 123,
-    "checked_files": 132,
-    "lines": 29078,
-    "bytes": 896112,
+    "checked_files": 0,
+    "lines": 0,
+    "bytes": 0,
     "criteria": {
-      "PASS": 215,
-      "FINDING": 25,
-      "N/A": 25,
-      "BLOCKED": 11
-    },
-    "pending_review": 1
-  },
-  "gate": {
-    "heads": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "267d7c0d34ccae3548c9a051d80765bed584fec6",
-      "3f3338277dfbecd68195ea369a07daa0c151a261",
-      "01db24abc1b077147560a117a1f21579f42c3269",
-      "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
-    ],
-    "A03": {
-      "out": {
-        "A03-P016": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P006": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P005": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P017": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P001": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P003": [
-          1,
-          "718abf25ab44f26f1d350228e351917662062b14"
-        ],
-        "A03-P008": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P007": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P010": [
-          2,
-          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
-        ],
-        "A03-P013": [
-          2,
-          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
-        ],
-        "A03-P009": [
-          2,
-          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
-        ],
-        "A03-P004": [
-          2,
-          "15dcff68f441d98dff926f72ce721ccac87df9f9"
-        ],
-        "A03-P012": [
-          2,
-          "de85b65e52852314b144c18a08eb4b5c64a60502"
-        ],
-        "A03-P011": [
-          2,
-          "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
-        ],
-        "A03-P018": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P002": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P014": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P019": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P015": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P021": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P020": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P023": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P022": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P025": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P026": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P027": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P024": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P028": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": [],
-      "stale": {}
-    },
-    "central_reviewed": [
-      "A01",
-      "A02"
-    ],
-    "result": "A03 28/28, A04 28/28, A05 6/7, A06 0/3, A15 29/30, A19 31/34. Unveränderte unabhängige Belege. Geänderte Berichte ohne neues Urteil siehe stale. Alle offenen Pakete über previous und depends_on geprüft. A20 benötigt zusätzlich A18.",
-    "A04": {
-      "out": {
-        "A04-P012": [
-          1,
-          "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
-        ],
-        "A04-P014": [
-          1,
-          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
-        ],
-        "A04-P020": [
-          1,
-          "bfa8afbb28320f20241e094df829a998a927f5a2"
-        ],
-        "A04-P023": [
-          1,
-          "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
-        ],
-        "A04-P011": [
-          1,
-          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
-        ],
-        "A04-P003": [
-          1,
-          "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
-        ],
-        "A04-P026": [
-          2,
-          "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
-        ],
-        "A04-P010": [
-          2,
-          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
-        ],
-        "A04-P018": [
-          2,
-          "13addb197880bd271c3fb2b7c852543bd6198794"
-        ],
-        "A04-P021": [
-          2,
-          "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
-        ],
-        "A04-P019": [
-          2,
-          "fe4311a93240864d368a476303d1c6cb01007ba5"
-        ],
-        "A04-P024": [
-          2,
-          "8000aa54a47e5af2039db6dec90725110e63855a"
-        ],
-        "A04-P028": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P009": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P015": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P027": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P006": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P005": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P008": [
-          4,
-          "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
-        ],
-        "A04-P004": [
-          4,
-          "6fc465a83bc1e62ba354873c69398b56999c1faa"
-        ],
-        "A04-P013": [
-          4,
-          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
-        ],
-        "A04-P002": [
-          4,
-          "42a679a3611f00371fa37d01447e3e38e06db891"
-        ],
-        "A04-P022": [
-          4,
-          "b87b56f60b11e81478116df6d17b8fec55c6551a"
-        ],
-        "A04-P001": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P025": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P007": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P016": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P017": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": [],
-      "stale": {}
-    },
-    "required_areas": {
-      "A03": [
-        "A01"
-      ],
-      "A04": [
-        "A02",
-        "A03"
-      ],
-      "A05": [
-        "A03",
-        "A04"
-      ],
-      "A06": [
-        "A03",
-        "A04",
-        "A05"
-      ],
-      "A07": [
-        "A06"
-      ],
-      "A08": [
-        "A05",
-        "A07"
-      ],
-      "A09": [
-        "A06",
-        "A08"
-      ],
-      "A10": [
-        "A04",
-        "A09"
-      ],
-      "A11": [
-        "A09",
-        "A10"
-      ],
-      "A12": [
-        "A03",
-        "A05",
-        "A09"
-      ],
-      "A13": [
-        "A12"
-      ],
-      "A14": [
-        "A04",
-        "A09"
-      ],
-      "A15": [
-        "A03",
-        "A04"
-      ],
-      "A16": [
-        "A04",
-        "A06"
-      ],
-      "A17": [
-        "A03",
-        "A06"
-      ],
-      "A18": [
-        "A04",
-        "A06"
-      ],
-      "A19": [
-        "A01",
-        "A04"
-      ],
-      "A20": [
-        "A18",
-        "A19"
-      ],
-      "A21": [
-        "A19",
-        "A20"
-      ],
-      "A22": [
-        "A09",
-        "A10",
-        "A11",
-        "A12",
-        "A13",
-        "A14",
-        "A21"
-      ],
-      "A23": [
-        "A01",
-        "A09",
-        "A21",
-        "A22"
-      ],
-      "A24": [
-        "A01",
-        "A22",
-        "A23"
-      ]
-    },
-    "missing_by_area": {
-      "A03": [],
-      "A04": [],
-      "A05": [
-        "A05-P001"
-      ],
-      "A06": [
-        "A06-P001",
-        "A06-P002",
-        "A06-P003"
-      ],
-      "A07": [
-        "A07-P001",
-        "A07-P002",
-        "A07-P003",
-        "A07-P004",
-        "A07-P005",
-        "A07-P006"
-      ],
-      "A08": [
-        "A08-P001",
-        "A08-P002",
-        "A08-P003"
-      ],
-      "A09": [
-        "A09-P001",
-        "A09-P002",
-        "A09-P003",
-        "A09-P004",
-        "A09-P005",
-        "A09-P006",
-        "A09-P007",
-        "A09-P008",
-        "A09-P009",
-        "A09-P010",
-        "A09-P011",
-        "A09-P012",
-        "A09-P013",
-        "A09-P014",
-        "A09-P015"
-      ],
-      "A10": [
-        "A10-P001",
-        "A10-P002",
-        "A10-P003",
-        "A10-P004",
-        "A10-P005"
-      ],
-      "A11": [
-        "A11-P001",
-        "A11-P002",
-        "A11-P003",
-        "A11-P004",
-        "A11-P005",
-        "A11-P006",
-        "A11-P007",
-        "A11-P008",
-        "A11-P009",
-        "A11-P010",
-        "A11-P011",
-        "A11-P012",
-        "A11-P013",
-        "A11-P014",
-        "A11-P015",
-        "A11-P016",
-        "A11-P017",
-        "A11-P018",
-        "A11-P019"
-      ],
-      "A12": [
-        "A12-P001",
-        "A12-P002",
-        "A12-P003",
-        "A12-P004",
-        "A12-P005",
-        "A12-P006",
-        "A12-P007",
-        "A12-P008",
-        "A12-P009",
-        "A12-P010",
-        "A12-P011",
-        "A12-P012",
-        "A12-P013",
-        "A12-P014",
-        "A12-P015"
-      ],
-      "A13": [
-        "A13-P001",
-        "A13-P002",
-        "A13-P003",
-        "A13-P004",
-        "A13-P005",
-        "A13-P006",
-        "A13-P007",
-        "A13-P008",
-        "A13-P009",
-        "A13-P010",
-        "A13-P011",
-        "A13-P012",
-        "A13-P013",
-        "A13-P014",
-        "A13-P015",
-        "A13-P016",
-        "A13-P017",
-        "A13-P018"
-      ],
-      "A14": [
-        "A14-P001",
-        "A14-P002",
-        "A14-P003",
-        "A14-P004",
-        "A14-P005",
-        "A14-P006",
-        "A14-P007",
-        "A14-P008",
-        "A14-P009",
-        "A14-P010"
-      ],
-      "A15": [
-        "A15-P028"
-      ],
-      "A16": [
-        "A16-P001",
-        "A16-P002",
-        "A16-P003",
-        "A16-P004",
-        "A16-P005"
-      ],
-      "A17": [
-        "A17-P001",
-        "A17-P002",
-        "A17-P003",
-        "A17-P004",
-        "A17-P005",
-        "A17-P006",
-        "A17-P007",
-        "A17-P008",
-        "A17-P009",
-        "A17-P010",
-        "A17-P011",
-        "A17-P012",
-        "A17-P013",
-        "A17-P014"
-      ],
-      "A18": [
-        "A18-P001",
-        "A18-P002",
-        "A18-P003",
-        "A18-P004",
-        "A18-P005",
-        "A18-P006",
-        "A18-P007",
-        "A18-P008",
-        "A18-P009",
-        "A18-P010",
-        "A18-P011",
-        "A18-P012",
-        "A18-P013",
-        "A18-P014",
-        "A18-P015",
-        "A18-P016",
-        "A18-P017",
-        "A18-P018",
-        "A18-P019",
-        "A18-P020",
-        "A18-P021"
-      ],
-      "A19": [
-        "A19-P009",
-        "A19-P011",
-        "A19-P017"
-      ],
-      "A20": [
-        "A20-P001",
-        "A20-P002",
-        "A20-P003",
-        "A20-P004",
-        "A20-P005",
-        "A20-P006",
-        "A20-P007",
-        "A20-P008",
-        "A20-P009",
-        "A20-P010",
-        "A20-P011",
-        "A20-P012",
-        "A20-P013",
-        "A20-P014",
-        "A20-P015",
-        "A20-P016",
-        "A20-P017",
-        "A20-P018",
-        "A20-P019",
-        "A20-P020",
-        "A20-P021",
-        "A20-P022",
-        "A20-P023",
-        "A20-P024",
-        "A20-P025",
-        "A20-P026",
-        "A20-P027",
-        "A20-P028",
-        "A20-P029",
-        "A20-P030",
-        "A20-P031",
-        "A20-P032",
-        "A20-P033",
-        "A20-P034",
-        "A20-P035",
-        "A20-P036"
-      ],
-      "A21": [
-        "A21-P001",
-        "A21-P002",
-        "A21-P003",
-        "A21-P004",
-        "A21-P005",
-        "A21-P006",
-        "A21-P007",
-        "A21-P008",
-        "A21-P009",
-        "A21-P010",
-        "A21-P011",
-        "A21-P012",
-        "A21-P013",
-        "A21-P014",
-        "A21-P015",
-        "A21-P016",
-        "A21-P017",
-        "A21-P018",
-        "A21-P019",
-        "A21-P020",
-        "A21-P021",
-        "A21-P022",
-        "A21-P023",
-        "A21-P024",
-        "A21-P025",
-        "A21-P026",
-        "A21-P027",
-        "A21-P028",
-        "A21-P029",
-        "A21-P030",
-        "A21-P031",
-        "A21-P032",
-        "A21-P033",
-        "A21-P034",
-        "A21-P035",
-        "A21-P036",
-        "A21-P037",
-        "A21-P038",
-        "A21-P039",
-        "A21-P040",
-        "A21-P041",
-        "A21-P042",
-        "A21-P043",
-        "A21-P044",
-        "A21-P045",
-        "A21-P046",
-        "A21-P047",
-        "A21-P048",
-        "A21-P049",
-        "A21-P050",
-        "A21-P051",
-        "A21-P052",
-        "A21-P053",
-        "A21-P054",
-        "A21-P055",
-        "A21-P056",
-        "A21-P057",
-        "A21-P058",
-        "A21-P059",
-        "A21-P060",
-        "A21-P061",
-        "A21-P062",
-        "A21-P063",
-        "A21-P064",
-        "A21-P065",
-        "A21-P066",
-        "A21-P067",
-        "A21-P068",
-        "A21-P069",
-        "A21-P070",
-        "A21-P071",
-        "A21-P072",
-        "A21-P073",
-        "A21-P074",
-        "A21-P075",
-        "A21-P076",
-        "A21-P077",
-        "A21-P078",
-        "A21-P079",
-        "A21-P080",
-        "A21-P081",
-        "A21-P082",
-        "A21-P083",
-        "A21-P084",
-        "A21-P085",
-        "A21-P086",
-        "A21-P087",
-        "A21-P088",
-        "A21-P089",
-        "A21-P090",
-        "A21-P091",
-        "A21-P092",
-        "A21-P093",
-        "A21-P094",
-        "A21-P095",
-        "A21-P096",
-        "A21-P097",
-        "A21-P098",
-        "A21-P099",
-        "A21-P100",
-        "A21-P101",
-        "A21-P102",
-        "A21-P103",
-        "A21-P104",
-        "A21-P105",
-        "A21-P106",
-        "A21-P107",
-        "A21-P108",
-        "A21-P109",
-        "A21-P110",
-        "A21-P111",
-        "A21-P112",
-        "A21-P113",
-        "A21-P114",
-        "A21-P115",
-        "A21-P116",
-        "A21-P117",
-        "A21-P118",
-        "A21-P119",
-        "A21-P120",
-        "A21-P121",
-        "A21-P122",
-        "A21-P123"
-      ],
-      "A22": [
-        "A22-P001",
-        "A22-P002",
-        "A22-P003",
-        "A22-P004",
-        "A22-P005",
-        "A22-P006",
-        "A22-P007",
-        "A22-P008",
-        "A22-P009",
-        "A22-P010",
-        "A22-P011",
-        "A22-P012",
-        "A22-P013",
-        "A22-P014",
-        "A22-P015",
-        "A22-P016",
-        "A22-P017",
-        "A22-P018",
-        "A22-P019",
-        "A22-P020",
-        "A22-P021",
-        "A22-P022",
-        "A22-P023",
-        "A22-P024",
-        "A22-P025",
-        "A22-P026",
-        "A22-P027",
-        "A22-P028",
-        "A22-P029",
-        "A22-P030",
-        "A22-P031",
-        "A22-P032",
-        "A22-P033",
-        "A22-P034",
-        "A22-P035",
-        "A22-P036",
-        "A22-P037",
-        "A22-P038",
-        "A22-P039",
-        "A22-P040",
-        "A22-P041",
-        "A22-P042",
-        "A22-P043",
-        "A22-P044",
-        "A22-P045",
-        "A22-P046",
-        "A22-P047",
-        "A22-P048",
-        "A22-P049",
-        "A22-P050",
-        "A22-P051",
-        "A22-P052",
-        "A22-P053",
-        "A22-P054",
-        "A22-P055",
-        "A22-P056",
-        "A22-P057",
-        "A22-P058",
-        "A22-P059",
-        "A22-P060",
-        "A22-P061",
-        "A22-P062",
-        "A22-P063",
-        "A22-P064",
-        "A22-P065",
-        "A22-P066",
-        "A22-P067",
-        "A22-P068",
-        "A22-P069",
-        "A22-P070",
-        "A22-P071",
-        "A22-P072",
-        "A22-P073",
-        "A22-P074",
-        "A22-P075",
-        "A22-P076",
-        "A22-P077",
-        "A22-P078",
-        "A22-P079",
-        "A22-P080",
-        "A22-P081",
-        "A22-P082",
-        "A22-P083",
-        "A22-P084",
-        "A22-P085",
-        "A22-P086",
-        "A22-P087",
-        "A22-P088",
-        "A22-P089",
-        "A22-P090",
-        "A22-P091",
-        "A22-P092",
-        "A22-P093",
-        "A22-P094",
-        "A22-P095",
-        "A22-P096",
-        "A22-P097",
-        "A22-P098",
-        "A22-P099",
-        "A22-P100",
-        "A22-P101",
-        "A22-P102",
-        "A22-P103",
-        "A22-P104",
-        "A22-P105",
-        "A22-P106",
-        "A22-P107",
-        "A22-P108",
-        "A22-P109",
-        "A22-P110",
-        "A22-P111",
-        "A22-P112",
-        "A22-P113",
-        "A22-P114",
-        "A22-P115",
-        "A22-P116",
-        "A22-P117",
-        "A22-P118",
-        "A22-P119",
-        "A22-P120",
-        "A22-P121",
-        "A22-P122",
-        "A22-P123",
-        "A22-P124",
-        "A22-P125",
-        "A22-P126",
-        "A22-P127",
-        "A22-P128",
-        "A22-P129",
-        "A22-P130",
-        "A22-P131",
-        "A22-P132",
-        "A22-P133",
-        "A22-P134",
-        "A22-P135",
-        "A22-P136",
-        "A22-P137",
-        "A22-P138",
-        "A22-P139",
-        "A22-P140",
-        "A22-P141",
-        "A22-P142",
-        "A22-P143",
-        "A22-P144",
-        "A22-P145",
-        "A22-P146",
-        "A22-P147",
-        "A22-P148",
-        "A22-P149",
-        "A22-P150",
-        "A22-P151",
-        "A22-P152",
-        "A22-P153",
-        "A22-P154",
-        "A22-P155",
-        "A22-P156",
-        "A22-P157"
-      ],
-      "A23": [
-        "A23-P001",
-        "A23-P002",
-        "A23-P003",
-        "A23-P004",
-        "A23-P005",
-        "A23-P006",
-        "A23-P007",
-        "A23-P008",
-        "A23-P009",
-        "A23-P010",
-        "A23-P011",
-        "A23-P012",
-        "A23-P013",
-        "A23-P014",
-        "A23-P015",
-        "A23-P016",
-        "A23-P017",
-        "A23-P018",
-        "A23-P019",
-        "A23-P020",
-        "A23-P021",
-        "A23-P022",
-        "A23-P023",
-        "A23-P024",
-        "A23-P025",
-        "A23-P026",
-        "A23-P027",
-        "A23-P028",
-        "A23-P029",
-        "A23-P030",
-        "A23-P031",
-        "A23-P032",
-        "A23-P033",
-        "A23-P034",
-        "A23-P035",
-        "A23-P036",
-        "A23-P037",
-        "A23-P038",
-        "A23-P039",
-        "A23-P040",
-        "A23-P041",
-        "A23-P042",
-        "A23-P043",
-        "A23-P044",
-        "A23-P045",
-        "A23-P046",
-        "A23-P047",
-        "A23-P048",
-        "A23-P049",
-        "A23-P050",
-        "A23-P051",
-        "A23-P052",
-        "A23-P053",
-        "A23-P054",
-        "A23-P055",
-        "A23-P056",
-        "A23-P057",
-        "A23-P058",
-        "A23-P059",
-        "A23-P060",
-        "A23-P061",
-        "A23-P062",
-        "A23-P063",
-        "A23-P064",
-        "A23-P065",
-        "A23-P066",
-        "A23-P067",
-        "A23-P068",
-        "A23-P069",
-        "A23-P070",
-        "A23-P071",
-        "A23-P072",
-        "A23-P073",
-        "A23-P074",
-        "A23-P075",
-        "A23-P076",
-        "A23-P077",
-        "A23-P078",
-        "A23-P079",
-        "A23-P080",
-        "A23-P081",
-        "A23-P082",
-        "A23-P083",
-        "A23-P084",
-        "A23-P085",
-        "A23-P086",
-        "A23-P087",
-        "A23-P088",
-        "A23-P089",
-        "A23-P090",
-        "A23-P091",
-        "A23-P092",
-        "A23-P093",
-        "A23-P094",
-        "A23-P095",
-        "A23-P096",
-        "A23-P097",
-        "A23-P098",
-        "A23-P099",
-        "A23-P100",
-        "A23-P101",
-        "A23-P102",
-        "A23-P103",
-        "A23-P104",
-        "A23-P105",
-        "A23-P106",
-        "A23-P107",
-        "A23-P108",
-        "A23-P109",
-        "A23-P110",
-        "A23-P111",
-        "A23-P112",
-        "A23-P113",
-        "A23-P114",
-        "A23-P115",
-        "A23-P116",
-        "A23-P117",
-        "A23-P118",
-        "A23-P119",
-        "A23-P120",
-        "A23-P121",
-        "A23-P122",
-        "A23-P123",
-        "A23-P124",
-        "A23-P125",
-        "A23-P126",
-        "A23-P127",
-        "A23-P128",
-        "A23-P129",
-        "A23-P130",
-        "A23-P131",
-        "A23-P132",
-        "A23-P133"
-      ],
-      "A24": [
-        "A24-P001",
-        "A24-P002",
-        "A24-P003",
-        "A24-P004",
-        "A24-P005",
-        "A24-P006",
-        "A24-P007",
-        "A24-P008",
-        "A24-P009",
-        "A24-P010",
-        "A24-P011",
-        "A24-P012",
-        "A24-P013",
-        "A24-P014",
-        "A24-P015",
-        "A24-P016",
-        "A24-P017",
-        "A24-P018",
-        "A24-P019",
-        "A24-P020",
-        "A24-P021"
-      ]
-    },
-    "resume": "Spitzen und geänderte Belege neu prüfen. Zuerst A05 bestätigen, danach unabhängiges Urteil A06-P002 am unveränderten Stand übernehmen. Nach vollständigem A06 mit A07-P004, A16, A17 und A18 fortfahren. Anschliessend alle freigegebenen Pakete prüfen.",
-    "A05": {
-      "out": {
-        "A05-P007": [
-          1,
-          "735ad1a96556c8244b3193a79d58265029f17f69"
-        ],
-        "A05-P003": [
-          1,
-          "aa472be94d92ef77a6d14333e7300168527ad789"
-        ],
-        "A05-P002": [
-          2,
-          "58215c81d8298b22806674ca22859994131f8074"
-        ],
-        "A05-P006": [
-          3,
-          "7b6cdae89693058af192c2cb75047c01649e715e"
-        ],
-        "A05-P004": [
-          4,
-          "e8616d625e9b6ad016ee24690b221c2b071dba88"
-        ],
-        "A05-P005": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [
-        [
-          "A05-P001",
-          true,
-          false,
-          true,
-          0
-        ]
-      ],
-      "missing": [
-        "A05-P001"
-      ],
-      "stale": {
-        "A05-P001": [
-          2,
-          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
-        ]
-      }
-    },
-    "A15": {
-      "out": {
-        "A15-P017": [
-          1,
-          "e0860aec4a033e81acda6d720c9a42c1bafc9569"
-        ],
-        "A15-P018": [
-          1,
-          "970c9a0a01c62bed51e6383923357a274e178f48"
-        ],
-        "A15-P009": [
-          1,
-          "2ec8a71e1fd3a911461fd23b6479ceeb119a9758"
-        ],
-        "A15-P007": [
-          1,
-          "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90"
-        ],
-        "A15-P012": [
-          1,
-          "334fe0012f943441205b0e37e80695a651442c97"
-        ],
-        "A15-P030": [
-          1,
-          "3ddc23b00dc9635b548616166f3b8cb3a09ce499"
-        ],
-        "A15-P016": [
-          2,
-          "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
-        ],
-        "A15-P008": [
-          2,
-          "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
-        ],
-        "A15-P002": [
-          2,
-          "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
-        ],
-        "A15-P014": [
-          2,
-          "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
-        ],
-        "A15-P023": [
-          2,
-          "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
-        ],
-        "A15-P024": [
-          3,
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-        ],
-        "A15-P010": [
-          3,
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-        ],
-        "A15-P025": [
-          3,
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-        ],
-        "A15-P026": [
-          3,
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-        ],
-        "A15-P019": [
-          3,
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-        ],
-        "A15-P020": [
-          3,
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1"
-        ],
-        "A15-P001": [
-          4,
-          "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
-        ],
-        "A15-P029": [
-          4,
-          "ff24e568efe5228c529958a16422d9e1b111469e"
-        ],
-        "A15-P004": [
-          4,
-          "bf086aae6ae09b6d88316efa8b392a12b3d08960"
-        ],
-        "A15-P006": [
-          4,
-          "dd6da62a03275355382fec8b3d32b721f9d31e25"
-        ],
-        "A15-P005": [
-          4,
-          "15435773580413d75fb4754d7cfab7238b1910e1"
-        ],
-        "A15-P003": [
-          4,
-          "abbc1085094f35caecb4589f57578b11c8072cbc"
-        ],
-        "A15-P027": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P021": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P022": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P011": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P013": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P015": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [
-        [
-          "A15-P028",
-          true,
-          false,
-          true,
-          0
-        ]
-      ],
-      "missing": [
-        "A15-P028"
-      ],
-      "stale": {
-        "A15-P028": [
-          2,
-          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
-        ]
-      }
-    },
-    "A19": {
-      "out": {
-        "A19-P030": [
-          1,
-          "75472b1f650ecfb9705389d47aad52fc6839b3e0"
-        ],
-        "A19-P014": [
-          1,
-          "9c0bb37ba25c817ae039cf544e17029744571970"
-        ],
-        "A19-P008": [
-          1,
-          "2534e7bbd56406d507ffe6d404c587971441f776"
-        ],
-        "A19-P031": [
-          1,
-          "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b"
-        ],
-        "A19-P033": [
-          1,
-          "c27b23d83f78ad85e6639e597e5a155132d6e389"
-        ],
-        "A19-P022": [
-          1,
-          "aee7f45a8d39b5afabde4fb6cb14fc6934183304"
-        ],
-        "A19-P028": [
-          1,
-          "31b02ac6f432758877a2da6761bcd317f5231088"
-        ],
-        "A19-P027": [
-          2,
-          "df96cd5799392fe05a2964a00226e5efcf016603"
-        ],
-        "A19-P005": [
-          2,
-          "709da8653f2e3c75b7f29f15aa72af68487f3684"
-        ],
-        "A19-P012": [
-          2,
-          "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
-        ],
-        "A19-P015": [
-          2,
-          "f88b7777f015c5f1437a28f7238ef32d43084b6d"
-        ],
-        "A19-P034": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P018": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P025": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P020": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P019": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P001": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P013": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P016": [
-          4,
-          "1fc24e7c29b2aba90ea332ea510976b67b43cbb8"
-        ],
-        "A19-P003": [
-          4,
-          "2aa5358d212fad185e7d8f43616959a2e2c430fc"
-        ],
-        "A19-P010": [
-          4,
-          "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
-        ],
-        "A19-P023": [
-          4,
-          "5ae69f1523bda367449f428e1f0ee789804f07a9"
-        ],
-        "A19-P026": [
-          4,
-          "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
-        ],
-        "A19-P004": [
-          4,
-          "8a76c706cb3410cfc01b22118192afe42868e51c"
-        ],
-        "A19-P002": [
-          4,
-          "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
-        ],
-        "A19-P007": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P024": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P029": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P032": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P006": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P021": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [
-        [
-          "A19-P009",
-          true,
-          false,
-          true,
-          0
-        ],
-        [
-          "A19-P017",
-          true,
-          false,
-          true,
-          0
-        ],
-        [
-          "A19-P011",
-          true,
-          false,
-          true,
-          0
-        ]
-      ],
-      "missing": [
-        "A19-P009",
-        "A19-P011",
-        "A19-P017"
-      ],
-      "stale": {
-        "A19-P009": [
-          2,
-          "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
-        ],
-        "A19-P017": [
-          2,
-          "da577b40282f9c981b12205871c83305880d18be"
-        ],
-        "A19-P011": [
-          2,
-          "9260d01b853147e43a6c98b0188cd9808439446f"
-        ]
-      }
-    },
-    "A06": {
-      "out": {},
-      "bad": [],
-      "missing": [
-        "A06-P001",
-        "A06-P002",
-        "A06-P003"
-      ],
-      "stale": {}
+      "PASS": 0,
+      "FINDING": 0,
+      "BLOCKED": 0,
+      "N/A": 0
     }
   },
-  "history_A03": {
-    "review_summary": "CROSS_CHECKED für S4 A03-P020 bis P023 am Belegcommit 7676074e8d28c9ef8eae91433296d678ad7457cf. Status 1669a77318768f02472744b03d3285e16e51165c verweist korrekt auf alle vier Originalcommits. Berichte nach Normalisierung exakt inhaltsgleich, drei CSV-Teilmengen unverändert. Keine Beanstandung.\n\n147 Pakete und 789 Dateien zugewiesen. Geprüft sind 48 Dateien, 14’685 Zeilen, 234’490 Bytes und alle 48 Kriterien. README-Regex ergibt 34 PASS, 4 FINDING, 10 N/A und 0 BLOCKED.\n136 Git-Blob-IDs, 132 Manifest-Hashes, 53 unabhängig rekonstruierte Event-Schemas und 48 Minimalobjekte mit 1’065 Varianten bestätigt. Beide Generator-Negativfälle, Hook-Mapping, Mengen, Kommandoübergänge, Lifecycle- und Health-Vergleiche reproduziert. Alle vier F01 bestätigt.\nNicht wiederholt wurden einzelne ergänzende P022/P023-Feldbeispiele und der vollständige Ajv-/TypeScript-/Go-Lauf. --check endet nach erfolgreichem Event-Abgleich bei fehlendem gofmt. Externe Leser und Liveverhalten bleiben offen. Keine technische Gesamtfreigabe.",
-    "gate": {
-      "neighbours": {
-        "audit/p2-7c07daa1-s1": {
-          "head": "37c5ae3419580ecf8d7847616411533958918db3",
-          "status_found": true,
-          "cross_checked": 0,
-          "paths": [
-            "docs/audit/phase2/parallel/S1/A01-P001-K08.md",
-            "docs/audit/phase2/parallel/S1/A03-P016.md",
-            "docs/audit/phase2/parallel/S1/A03-P017.md",
-            "docs/audit/phase2/parallel/S1/findings.csv",
-            "docs/audit/phase2/parallel/S1/status.json"
-          ]
-        },
-        "audit/p2-7c07daa1-s2": {
-          "head": "3b8635bf3ee2b431cb8730ea01944c923ad80645",
-          "status_found": true,
-          "cross_checked": 0,
-          "paths": [
-            "docs/audit/phase2/parallel/S2/status.json"
-          ]
-        },
-        "audit/p2-7c07daa1-s3": {
-          "head": "1aa4c13f236ef651b1d6097fa3d88f58d73915a6",
-          "status_found": true,
-          "cross_checked": 0,
-          "paths": [
-            "docs/audit/phase2/parallel/S3/status.json"
-          ]
-        },
-        "audit/p2-7c07daa1-s5": {
-          "head": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-          "status_found": false,
-          "cross_checked": 0,
-          "paths": []
-        }
-      },
-      "central_reviewed": [
-        "A01",
-        "A02"
-      ],
-      "required_areas": {
-        "A03": [
-          "A01"
-        ],
-        "A04": [
-          "A02",
-          "A03"
-        ],
-        "A05": [
-          "A03",
-          "A04"
-        ],
-        "A06": [
-          "A03",
-          "A04",
-          "A05"
-        ],
-        "A07": [
-          "A06"
-        ],
-        "A08": [
-          "A05",
-          "A07"
-        ],
-        "A09": [
-          "A06",
-          "A08"
-        ],
-        "A10": [
-          "A04",
-          "A09"
-        ],
-        "A11": [
-          "A09",
-          "A10"
-        ],
-        "A12": [
-          "A03",
-          "A05",
-          "A09"
-        ],
-        "A13": [
-          "A12"
-        ],
-        "A14": [
-          "A04",
-          "A09"
-        ],
-        "A15": [
-          "A03",
-          "A04"
-        ],
-        "A16": [
-          "A04",
-          "A06"
-        ],
-        "A17": [
-          "A03",
-          "A06"
-        ],
-        "A18": [
-          "A04",
-          "A06"
-        ],
-        "A19": [
-          "A01",
-          "A04"
-        ],
-        "A20": [
-          "A18",
-          "A19"
-        ],
-        "A21": [
-          "A19",
-          "A20"
-        ],
-        "A22": [
-          "A09",
-          "A10",
-          "A11",
-          "A12",
-          "A13",
-          "A14",
-          "A21"
-        ],
-        "A23": [
-          "A01",
-          "A09",
-          "A21",
-          "A22"
-        ],
-        "A24": [
-          "A01",
-          "A22",
-          "A23"
-        ]
-      },
-      "missing_by_area": {
-        "A03": [
-          "A03-P001",
-          "A03-P002",
-          "A03-P003",
-          "A03-P004",
-          "A03-P005",
-          "A03-P006",
-          "A03-P007",
-          "A03-P008",
-          "A03-P009",
-          "A03-P010",
-          "A03-P011",
-          "A03-P012",
-          "A03-P013",
-          "A03-P014",
-          "A03-P015",
-          "A03-P016",
-          "A03-P017",
-          "A03-P018",
-          "A03-P019",
-          "A03-P024",
-          "A03-P025",
-          "A03-P026",
-          "A03-P027",
-          "A03-P028"
-        ],
-        "A04": [
-          "A04-P001",
-          "A04-P002",
-          "A04-P003",
-          "A04-P004",
-          "A04-P005",
-          "A04-P006",
-          "A04-P007",
-          "A04-P008",
-          "A04-P009",
-          "A04-P010",
-          "A04-P011",
-          "A04-P012",
-          "A04-P013",
-          "A04-P014",
-          "A04-P015",
-          "A04-P016",
-          "A04-P017",
-          "A04-P018",
-          "A04-P019",
-          "A04-P020",
-          "A04-P021",
-          "A04-P022",
-          "A04-P023",
-          "A04-P024",
-          "A04-P025",
-          "A04-P026",
-          "A04-P027",
-          "A04-P028"
-        ],
-        "A05": [
-          "A05-P001",
-          "A05-P002",
-          "A05-P003",
-          "A05-P004",
-          "A05-P005",
-          "A05-P006",
-          "A05-P007"
-        ],
-        "A06": [
-          "A06-P001",
-          "A06-P002",
-          "A06-P003"
-        ],
-        "A07": [
-          "A07-P001",
-          "A07-P002",
-          "A07-P003",
-          "A07-P004",
-          "A07-P005",
-          "A07-P006"
-        ],
-        "A08": [
-          "A08-P001",
-          "A08-P002",
-          "A08-P003"
-        ],
-        "A09": [
-          "A09-P001",
-          "A09-P002",
-          "A09-P003",
-          "A09-P004",
-          "A09-P005",
-          "A09-P006",
-          "A09-P007",
-          "A09-P008",
-          "A09-P009",
-          "A09-P010",
-          "A09-P011",
-          "A09-P012",
-          "A09-P013",
-          "A09-P014",
-          "A09-P015"
-        ],
-        "A10": [
-          "A10-P001",
-          "A10-P002",
-          "A10-P003",
-          "A10-P004",
-          "A10-P005"
-        ],
-        "A11": [
-          "A11-P001",
-          "A11-P002",
-          "A11-P003",
-          "A11-P004",
-          "A11-P005",
-          "A11-P006",
-          "A11-P007",
-          "A11-P008",
-          "A11-P009",
-          "A11-P010",
-          "A11-P011",
-          "A11-P012",
-          "A11-P013",
-          "A11-P014",
-          "A11-P015",
-          "A11-P016",
-          "A11-P017",
-          "A11-P018",
-          "A11-P019"
-        ],
-        "A12": [
-          "A12-P001",
-          "A12-P002",
-          "A12-P003",
-          "A12-P004",
-          "A12-P005",
-          "A12-P006",
-          "A12-P007",
-          "A12-P008",
-          "A12-P009",
-          "A12-P010",
-          "A12-P011",
-          "A12-P012",
-          "A12-P013",
-          "A12-P014",
-          "A12-P015"
-        ],
-        "A13": [
-          "A13-P001",
-          "A13-P002",
-          "A13-P003",
-          "A13-P004",
-          "A13-P005",
-          "A13-P006",
-          "A13-P007",
-          "A13-P008",
-          "A13-P009",
-          "A13-P010",
-          "A13-P011",
-          "A13-P012",
-          "A13-P013",
-          "A13-P014",
-          "A13-P015",
-          "A13-P016",
-          "A13-P017",
-          "A13-P018"
-        ],
-        "A14": [
-          "A14-P001",
-          "A14-P002",
-          "A14-P003",
-          "A14-P004",
-          "A14-P005",
-          "A14-P006",
-          "A14-P007",
-          "A14-P008",
-          "A14-P009",
-          "A14-P010"
-        ],
-        "A15": [
-          "A15-P001",
-          "A15-P002",
-          "A15-P003",
-          "A15-P004",
-          "A15-P005",
-          "A15-P006",
-          "A15-P007",
-          "A15-P008",
-          "A15-P009",
-          "A15-P010",
-          "A15-P011",
-          "A15-P012",
-          "A15-P013",
-          "A15-P014",
-          "A15-P015",
-          "A15-P016",
-          "A15-P017",
-          "A15-P018",
-          "A15-P019",
-          "A15-P020",
-          "A15-P021",
-          "A15-P022",
-          "A15-P023",
-          "A15-P024",
-          "A15-P025",
-          "A15-P026",
-          "A15-P027",
-          "A15-P028",
-          "A15-P029",
-          "A15-P030"
-        ],
-        "A16": [
-          "A16-P001",
-          "A16-P002",
-          "A16-P003",
-          "A16-P004",
-          "A16-P005"
-        ],
-        "A17": [
-          "A17-P001",
-          "A17-P002",
-          "A17-P003",
-          "A17-P004",
-          "A17-P005",
-          "A17-P006",
-          "A17-P007",
-          "A17-P008",
-          "A17-P009",
-          "A17-P010",
-          "A17-P011",
-          "A17-P012",
-          "A17-P013",
-          "A17-P014"
-        ],
-        "A18": [
-          "A18-P001",
-          "A18-P002",
-          "A18-P003",
-          "A18-P004",
-          "A18-P005",
-          "A18-P006",
-          "A18-P007",
-          "A18-P008",
-          "A18-P009",
-          "A18-P010",
-          "A18-P011",
-          "A18-P012",
-          "A18-P013",
-          "A18-P014",
-          "A18-P015",
-          "A18-P016",
-          "A18-P017",
-          "A18-P018",
-          "A18-P019",
-          "A18-P020",
-          "A18-P021"
-        ],
-        "A19": [
-          "A19-P001",
-          "A19-P002",
-          "A19-P003",
-          "A19-P004",
-          "A19-P005",
-          "A19-P006",
-          "A19-P007",
-          "A19-P008",
-          "A19-P009",
-          "A19-P010",
-          "A19-P011",
-          "A19-P012",
-          "A19-P013",
-          "A19-P014",
-          "A19-P015",
-          "A19-P016",
-          "A19-P017",
-          "A19-P018",
-          "A19-P019",
-          "A19-P020",
-          "A19-P021",
-          "A19-P022",
-          "A19-P023",
-          "A19-P024",
-          "A19-P025",
-          "A19-P026",
-          "A19-P027",
-          "A19-P028",
-          "A19-P029",
-          "A19-P030",
-          "A19-P031",
-          "A19-P032",
-          "A19-P033",
-          "A19-P034"
-        ],
-        "A20": [
-          "A20-P001",
-          "A20-P002",
-          "A20-P003",
-          "A20-P004",
-          "A20-P005",
-          "A20-P006",
-          "A20-P007",
-          "A20-P008",
-          "A20-P009",
-          "A20-P010",
-          "A20-P011",
-          "A20-P012",
-          "A20-P013",
-          "A20-P014",
-          "A20-P015",
-          "A20-P016",
-          "A20-P017",
-          "A20-P018",
-          "A20-P019",
-          "A20-P020",
-          "A20-P021",
-          "A20-P022",
-          "A20-P023",
-          "A20-P024",
-          "A20-P025",
-          "A20-P026",
-          "A20-P027",
-          "A20-P028",
-          "A20-P029",
-          "A20-P030",
-          "A20-P031",
-          "A20-P032",
-          "A20-P033",
-          "A20-P034",
-          "A20-P035",
-          "A20-P036"
-        ],
-        "A21": [
-          "A21-P001",
-          "A21-P002",
-          "A21-P003",
-          "A21-P004",
-          "A21-P005",
-          "A21-P006",
-          "A21-P007",
-          "A21-P008",
-          "A21-P009",
-          "A21-P010",
-          "A21-P011",
-          "A21-P012",
-          "A21-P013",
-          "A21-P014",
-          "A21-P015",
-          "A21-P016",
-          "A21-P017",
-          "A21-P018",
-          "A21-P019",
-          "A21-P020",
-          "A21-P021",
-          "A21-P022",
-          "A21-P023",
-          "A21-P024",
-          "A21-P025",
-          "A21-P026",
-          "A21-P027",
-          "A21-P028",
-          "A21-P029",
-          "A21-P030",
-          "A21-P031",
-          "A21-P032",
-          "A21-P033",
-          "A21-P034",
-          "A21-P035",
-          "A21-P036",
-          "A21-P037",
-          "A21-P038",
-          "A21-P039",
-          "A21-P040",
-          "A21-P041",
-          "A21-P042",
-          "A21-P043",
-          "A21-P044",
-          "A21-P045",
-          "A21-P046",
-          "A21-P047",
-          "A21-P048",
-          "A21-P049",
-          "A21-P050",
-          "A21-P051",
-          "A21-P052",
-          "A21-P053",
-          "A21-P054",
-          "A21-P055",
-          "A21-P056",
-          "A21-P057",
-          "A21-P058",
-          "A21-P059",
-          "A21-P060",
-          "A21-P061",
-          "A21-P062",
-          "A21-P063",
-          "A21-P064",
-          "A21-P065",
-          "A21-P066",
-          "A21-P067",
-          "A21-P068",
-          "A21-P069",
-          "A21-P070",
-          "A21-P071",
-          "A21-P072",
-          "A21-P073",
-          "A21-P074",
-          "A21-P075",
-          "A21-P076",
-          "A21-P077",
-          "A21-P078",
-          "A21-P079",
-          "A21-P080",
-          "A21-P081",
-          "A21-P082",
-          "A21-P083",
-          "A21-P084",
-          "A21-P085",
-          "A21-P086",
-          "A21-P087",
-          "A21-P088",
-          "A21-P089",
-          "A21-P090",
-          "A21-P091",
-          "A21-P092",
-          "A21-P093",
-          "A21-P094",
-          "A21-P095",
-          "A21-P096",
-          "A21-P097",
-          "A21-P098",
-          "A21-P099",
-          "A21-P100",
-          "A21-P101",
-          "A21-P102",
-          "A21-P103",
-          "A21-P104",
-          "A21-P105",
-          "A21-P106",
-          "A21-P107",
-          "A21-P108",
-          "A21-P109",
-          "A21-P110",
-          "A21-P111",
-          "A21-P112",
-          "A21-P113",
-          "A21-P114",
-          "A21-P115",
-          "A21-P116",
-          "A21-P117",
-          "A21-P118",
-          "A21-P119",
-          "A21-P120",
-          "A21-P121",
-          "A21-P122",
-          "A21-P123"
-        ],
-        "A22": [
-          "A22-P001",
-          "A22-P002",
-          "A22-P003",
-          "A22-P004",
-          "A22-P005",
-          "A22-P006",
-          "A22-P007",
-          "A22-P008",
-          "A22-P009",
-          "A22-P010",
-          "A22-P011",
-          "A22-P012",
-          "A22-P013",
-          "A22-P014",
-          "A22-P015",
-          "A22-P016",
-          "A22-P017",
-          "A22-P018",
-          "A22-P019",
-          "A22-P020",
-          "A22-P021",
-          "A22-P022",
-          "A22-P023",
-          "A22-P024",
-          "A22-P025",
-          "A22-P026",
-          "A22-P027",
-          "A22-P028",
-          "A22-P029",
-          "A22-P030",
-          "A22-P031",
-          "A22-P032",
-          "A22-P033",
-          "A22-P034",
-          "A22-P035",
-          "A22-P036",
-          "A22-P037",
-          "A22-P038",
-          "A22-P039",
-          "A22-P040",
-          "A22-P041",
-          "A22-P042",
-          "A22-P043",
-          "A22-P044",
-          "A22-P045",
-          "A22-P046",
-          "A22-P047",
-          "A22-P048",
-          "A22-P049",
-          "A22-P050",
-          "A22-P051",
-          "A22-P052",
-          "A22-P053",
-          "A22-P054",
-          "A22-P055",
-          "A22-P056",
-          "A22-P057",
-          "A22-P058",
-          "A22-P059",
-          "A22-P060",
-          "A22-P061",
-          "A22-P062",
-          "A22-P063",
-          "A22-P064",
-          "A22-P065",
-          "A22-P066",
-          "A22-P067",
-          "A22-P068",
-          "A22-P069",
-          "A22-P070",
-          "A22-P071",
-          "A22-P072",
-          "A22-P073",
-          "A22-P074",
-          "A22-P075",
-          "A22-P076",
-          "A22-P077",
-          "A22-P078",
-          "A22-P079",
-          "A22-P080",
-          "A22-P081",
-          "A22-P082",
-          "A22-P083",
-          "A22-P084",
-          "A22-P085",
-          "A22-P086",
-          "A22-P087",
-          "A22-P088",
-          "A22-P089",
-          "A22-P090",
-          "A22-P091",
-          "A22-P092",
-          "A22-P093",
-          "A22-P094",
-          "A22-P095",
-          "A22-P096",
-          "A22-P097",
-          "A22-P098",
-          "A22-P099",
-          "A22-P100",
-          "A22-P101",
-          "A22-P102",
-          "A22-P103",
-          "A22-P104",
-          "A22-P105",
-          "A22-P106",
-          "A22-P107",
-          "A22-P108",
-          "A22-P109",
-          "A22-P110",
-          "A22-P111",
-          "A22-P112",
-          "A22-P113",
-          "A22-P114",
-          "A22-P115",
-          "A22-P116",
-          "A22-P117",
-          "A22-P118",
-          "A22-P119",
-          "A22-P120",
-          "A22-P121",
-          "A22-P122",
-          "A22-P123",
-          "A22-P124",
-          "A22-P125",
-          "A22-P126",
-          "A22-P127",
-          "A22-P128",
-          "A22-P129",
-          "A22-P130",
-          "A22-P131",
-          "A22-P132",
-          "A22-P133",
-          "A22-P134",
-          "A22-P135",
-          "A22-P136",
-          "A22-P137",
-          "A22-P138",
-          "A22-P139",
-          "A22-P140",
-          "A22-P141",
-          "A22-P142",
-          "A22-P143",
-          "A22-P144",
-          "A22-P145",
-          "A22-P146",
-          "A22-P147",
-          "A22-P148",
-          "A22-P149",
-          "A22-P150",
-          "A22-P151",
-          "A22-P152",
-          "A22-P153",
-          "A22-P154",
-          "A22-P155",
-          "A22-P156",
-          "A22-P157"
-        ],
-        "A23": [
-          "A23-P001",
-          "A23-P002",
-          "A23-P003",
-          "A23-P004",
-          "A23-P005",
-          "A23-P006",
-          "A23-P007",
-          "A23-P008",
-          "A23-P009",
-          "A23-P010",
-          "A23-P011",
-          "A23-P012",
-          "A23-P013",
-          "A23-P014",
-          "A23-P015",
-          "A23-P016",
-          "A23-P017",
-          "A23-P018",
-          "A23-P019",
-          "A23-P020",
-          "A23-P021",
-          "A23-P022",
-          "A23-P023",
-          "A23-P024",
-          "A23-P025",
-          "A23-P026",
-          "A23-P027",
-          "A23-P028",
-          "A23-P029",
-          "A23-P030",
-          "A23-P031",
-          "A23-P032",
-          "A23-P033",
-          "A23-P034",
-          "A23-P035",
-          "A23-P036",
-          "A23-P037",
-          "A23-P038",
-          "A23-P039",
-          "A23-P040",
-          "A23-P041",
-          "A23-P042",
-          "A23-P043",
-          "A23-P044",
-          "A23-P045",
-          "A23-P046",
-          "A23-P047",
-          "A23-P048",
-          "A23-P049",
-          "A23-P050",
-          "A23-P051",
-          "A23-P052",
-          "A23-P053",
-          "A23-P054",
-          "A23-P055",
-          "A23-P056",
-          "A23-P057",
-          "A23-P058",
-          "A23-P059",
-          "A23-P060",
-          "A23-P061",
-          "A23-P062",
-          "A23-P063",
-          "A23-P064",
-          "A23-P065",
-          "A23-P066",
-          "A23-P067",
-          "A23-P068",
-          "A23-P069",
-          "A23-P070",
-          "A23-P071",
-          "A23-P072",
-          "A23-P073",
-          "A23-P074",
-          "A23-P075",
-          "A23-P076",
-          "A23-P077",
-          "A23-P078",
-          "A23-P079",
-          "A23-P080",
-          "A23-P081",
-          "A23-P082",
-          "A23-P083",
-          "A23-P084",
-          "A23-P085",
-          "A23-P086",
-          "A23-P087",
-          "A23-P088",
-          "A23-P089",
-          "A23-P090",
-          "A23-P091",
-          "A23-P092",
-          "A23-P093",
-          "A23-P094",
-          "A23-P095",
-          "A23-P096",
-          "A23-P097",
-          "A23-P098",
-          "A23-P099",
-          "A23-P100",
-          "A23-P101",
-          "A23-P102",
-          "A23-P103",
-          "A23-P104",
-          "A23-P105",
-          "A23-P106",
-          "A23-P107",
-          "A23-P108",
-          "A23-P109",
-          "A23-P110",
-          "A23-P111",
-          "A23-P112",
-          "A23-P113",
-          "A23-P114",
-          "A23-P115",
-          "A23-P116",
-          "A23-P117",
-          "A23-P118",
-          "A23-P119",
-          "A23-P120",
-          "A23-P121",
-          "A23-P122",
-          "A23-P123",
-          "A23-P124",
-          "A23-P125",
-          "A23-P126",
-          "A23-P127",
-          "A23-P128",
-          "A23-P129",
-          "A23-P130",
-          "A23-P131",
-          "A23-P132",
-          "A23-P133"
-        ]
-      },
-      "resume": "Remote-Spitzen und Belegcommits neu prüfen. A04-P002 erst nach vollständigem A03 (28 eindeutige, unabhängig bestätigte Pakete auf D oder zentral REVIEWED). Alle übrigen Gebiete direkt oder transitiv abhängig."
-    }
-  },
-  "review_A04": "CROSS_CHECKED für A04-P002, P004, P008, P013 und P022. Alle fünf Berichte stimmen am Statuscommit 1ce84f3e168f7545cfacbcea0b5591ff4c2d22cb mit den jeweiligen Belegcommits überein. Keine Beanstandung. 17 Dateien, 4’781 Zeilen, 205’465 Bytes, 39 PASS, 11 FINDING, 8 N/A, 2 BLOCKED. Sieben Befunde. CSV, OIDs auf D, K01–12, A03 28/28 und Belegzuordnungen bestätigt.\n\nKritische Gegenproben wiederholt. Die Outbox entfernt beim String \"false\" den unbestätigten Eintrag. TypeScript akzeptiert 16 von 25 ungültigen Beispielen. cancel mit Upgrade passiert die Vertragsprüfung und wird in Nova abgelehnt. SDK-, Registry-, Diagnose- und Pakettests sowie Inventarprüfung mit den beschriebenen Ersatzverfahren bestätigt.\n\nNicht erneut ausgeführt wurden die vollständige SDK-Neugenerierung, alle Manifestvarianten, die gesamte Persistenz-, Replay- und Linux-Integrationssuite und Livebetrieb. P002/K10 und P013/K08 bleiben BLOCKED. Statuszähler vor Abschluss aktualisieren. Insgesamt 9 Pakete, 65 Dateien, 19’466 Zeilen und 439’955 Bytes, 73 PASS, 15 FINDING, 18 N/A und 2 BLOCKED.",
-  "linux_followup": {
-    "commit": "62a30381c17535790b4490db43f32718d1212f1c",
-    "report": "docs/audit/phase2/parallel/S4/A04-Linux.md",
-    "status": "CROSS_CHECKED",
-    "reviewer": "independent S4 review",
-    "result": "A04-Linux 62a30381 bestätigt als Nachtrag, K10 FINDING empfohlen. Linux durable-delivery.mts erfolgreich, drei weitere Tests im Wiederholungslauf noch offen, Primärlogs 4× Exit 0. issue-links e749222c mit sechs Einträgen gegen Quellen bestätigt. Keine Beanstandung. Linux A04 durable-attempts.mts ebenfalls wiederholt, Exit 0. Abschliessend A04-Linux nun auch alle vier Persistenzfälle selbst wiederholt, Exit 0 inkl. 3/3 Replay und 2/2 Autorisierung.",
-    "issue_links_commit": "e749222cba184d1662ae22e1fa329809f37d8bfc",
-    "counts": "Nachtrag separat, ursprünglicher K-Stand bleibt am Belegcommit erhalten."
-  },
-  "review_A05": "Erneute Gesamtprüfung A05-P004 e8616d625e9b6ad016ee24690b221c2b071dba88, Status 5f7ad60c36416dc6d664eca2c98a9cd6e7e4b865 fachlich bestätigt. 12 Dateien, 1616 Zeilen, 83289 Bytes, 6 PASS, 4 FINDING, 2 BLOCKED K06/K08. K07/K11 korrekt auf S5-F01 und AC54-F bezogen. Wörtliche Gegenprobe mit input.slice() dreimal OK bzw. dreimal SYNTHETIC_WRITE. Übrige Belege unverändert, CSV vollständig und ohne Duplikate. Bei getrennter technischer Bestätigung über alle 23 ergibt sich 215 PASS, 25 FINDING, 25 N/A, 11 BLOCKED, keine Freigabe über das derzeit offene Vorgängergate. Nicht wiederholte Prüfungen siehe previous_A05.verdict.",
-  "review_A19": "Gesamturteil A19 CROSS_CHECKED für alle 7 zugewiesenen Pakete an den unveränderten evidence_commits des Stands 949b48a66648939102d16fa69f23a4643f25e616. 11 Dateien, 5’306 Zeilen, 186’235 Bytes. 77 PASS, 6 N/A, 1 FINDING. CSV und Zähler korrekt. Wiederholt direkte Versions-/Lockbindung aller npm-Einträge, Integritätsstruktur, Modul-/Summenzählung, 73 runc-Zusatzzeilen nach Bericht, 10-Pin-Generierung, Terraform-Widerspruch. Keine eigenen npm-Installationen, Netzwerkauflösung, nativen Builds, Binär- oder Imagetests. runc-Binärabnahme und Versionsaufrufe staticcheck/govulncheck offen.",
-  "review_A15": "Abschlussurteil A15 CROSS_CHECKED alle sechs evidence_commits des Stands da58a323a1e960f667165713d2a747261e2b362b einschliesslich P029 ff24e568. 44 Dateien, 2’690 Zeilen, 186’633 Bytes. 59 PASS, 1 N/A, 5 FINDING, 7 BLOCKED. CSV und K-Zähler korrekt. Wiederholt isolierte JS-Regeln für Wait-Aussteller, Parserdefaults, Status-Projektion, 180-Tage-Halbierung, gebrochenes Limit, Fixture-Kreuztausch 2×39 Bytes. Chart, Pool, Postgres-Aufrufer an D geprüft. Keine eigene vollständige DB-, HTTP-, Helm-, Archiv-, PGlite- oder Kernel-Suite. Keine Beanstandung.",
-  "gate_at_entry": {
-    "heads": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "11848624bd4dab2b6903a260135ec206788a4315",
-      "6c98881b844f0f30d3ffaffa0c1e115f75394910",
-      "ba4df918039f621360a1d15befafb32fc6c619fe",
-      "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
-      "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
-    ],
-    "A03": {
-      "out": {
-        "A03-P005": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P016": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P001": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P017": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P006": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P003": [
-          1,
-          "718abf25ab44f26f1d350228e351917662062b14"
-        ],
-        "A03-P011": [
-          2,
-          "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
-        ],
-        "A03-P009": [
-          2,
-          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
-        ],
-        "A03-P004": [
-          2,
-          "15dcff68f441d98dff926f72ce721ccac87df9f9"
-        ],
-        "A03-P007": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P008": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P010": [
-          2,
-          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
-        ],
-        "A03-P013": [
-          2,
-          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
-        ],
-        "A03-P012": [
-          2,
-          "de85b65e52852314b144c18a08eb4b5c64a60502"
-        ],
-        "A03-P015": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P002": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P018": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P019": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P014": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P020": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P021": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P023": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P022": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P028": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ],
-        "A03-P027": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ],
-        "A03-P026": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ],
-        "A03-P025": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ],
-        "A03-P024": [
-          5,
-          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
-        ]
-      },
-      "bad": [],
-      "missing": []
-    },
-    "A04": {
-      "out": {
-        "A04-P014": [
-          1,
-          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
-        ],
-        "A04-P003": [
-          1,
-          "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
-        ],
-        "A04-P011": [
-          1,
-          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
-        ],
-        "A04-P012": [
-          1,
-          "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
-        ],
-        "A04-P023": [
-          1,
-          "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
-        ],
-        "A04-P020": [
-          1,
-          "bfa8afbb28320f20241e094df829a998a927f5a2"
-        ],
-        "A04-P019": [
-          2,
-          "fe4311a93240864d368a476303d1c6cb01007ba5"
-        ],
-        "A04-P026": [
-          2,
-          "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
-        ],
-        "A04-P021": [
-          2,
-          "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
-        ],
-        "A04-P024": [
-          2,
-          "8000aa54a47e5af2039db6dec90725110e63855a"
-        ],
-        "A04-P018": [
-          2,
-          "13addb197880bd271c3fb2b7c852543bd6198794"
-        ],
-        "A04-P010": [
-          2,
-          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
-        ],
-        "A04-P015": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P027": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P005": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P009": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P028": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P006": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P008": [
-          4,
-          "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
-        ],
-        "A04-P013": [
-          4,
-          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
-        ],
-        "A04-P002": [
-          4,
-          "42a679a3611f00371fa37d01447e3e38e06db891"
-        ],
-        "A04-P004": [
-          4,
-          "6fc465a83bc1e62ba354873c69398b56999c1faa"
-        ],
-        "A04-P022": [
-          4,
-          "b87b56f60b11e81478116df6d17b8fec55c6551a"
-        ],
-        "A04-P001": [
-          5,
-          "a4c6558072b23a7e75233b12ef2cef993f526eef"
-        ],
-        "A04-P016": [
-          5,
-          "a4c6558072b23a7e75233b12ef2cef993f526eef"
-        ],
-        "A04-P025": [
-          5,
-          "a4c6558072b23a7e75233b12ef2cef993f526eef"
-        ],
-        "A04-P007": [
-          5,
-          "a4c6558072b23a7e75233b12ef2cef993f526eef"
-        ],
-        "A04-P017": [
-          5,
-          "a4c6558072b23a7e75233b12ef2cef993f526eef"
-        ]
-      },
-      "bad": [],
-      "missing": []
-    },
-    "result": "56/56 bestätigt auf D. Abstammung, unveränderte Berichte, OIDs und K01–12 kontrolliert."
-  },
-  "dependency_review": {
-    "ref": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "9260d01b853147e43a6c98b0188cd9808439446f",
-      "cdfcf45f295fd7e353fb67794fee65eec1c2245f",
-      "5af2b502c13bf249941d2cd260c785b458bdbc36",
-      "b10266f1285d0a3bd66b08b67c79ef154d481e6e"
-    ],
-    "reviewer": "independent S4 review",
-    "verdict": "S5 b10266f1 aktuell 23 zurückgestellt, 0 CROSS_CHECKED. A03 und A04 nun je 23/28. Es fehlen genau A03-P024…028 und A04-P001,007,016,017,025. Weitere abhängige Abschlüsse sperren, auch A06 etc. S4-Prüfurteile und Commitstände erhalten, eigene A04/A05/A15/A19 explizit nur historisch unabhängig geprüft, vor erneuter Freigabe den Übergang abgleichen. S4-A03 bleibt direkt über A01 gültig. Kein fachlicher Widerspruch in den Überschneidungen: S5-P025–027 bestätigen alle vier S4-Telemetriebefunde. S5-A19 P007/P029 K11 BLOCKED bzgl. ausgelieferter Binärbytes ist engerer Belegumfang als lokale S4-Buildproben.",
-    "correction": "Die erste Einschätzung zu Überschneidungen wird durch AC54-F und review_A05 berichtigt. Übergangsfehler von S5-A05-P005-F01 unabhängig bestätigt.",
-    "reconfirmation": "Erneute Übergabe geprüft, S5 jetzt f996a9c2a6fa06aa037223be8a0cf1311dd576d1. Alle 23 Belegverweise aus 5f35ec2d unverändert, alle Berichte identisch mit ccafee1871297312cfa1db06555d3fd3d9ced018. Gegenüber b10266f1 lediglich Präzisierungen in A03-P028, A15-P021, A19-P021. Keine widersprechende Auswirkung auf S4 nach AC54-F. Fünf aktuelle Spitzen 80b0ea82 / aa4dc88e / 8938d5bb / b5697ed1 / f996a9c2. A03 28/28, A04 28/28, A19 34/34, A05 5/7, genau P001 und P006 offen. 95 eindeutige Paketzuordnungen mit review.commit=evidence_commit. S4-Abschnittsurteile können fortgelten. A06 weiterhin gesperrt."
-  },
-  "previous_A05": {
-    "id": "A05-P004",
-    "status": "CROSS_CHECKED",
-    "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
-    "evidence_commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
-    "review": {
-      "reviewer": "independent S4 review",
-      "commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
-      "result": "CROSS_CHECKED",
-      "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A05"
-    },
-    "remaining": "Grenzen und offene Befunde siehe Bericht und review_A05. Keine technische Freigabe.",
-    "criteria": [
-      "PASS",
-      "PASS",
-      "PASS",
-      "PASS",
-      "PASS",
-      "BLOCKED",
-      "PASS",
-      "BLOCKED",
-      "PASS",
-      "FINDING",
-      "PASS",
-      "FINDING"
-    ],
-    "blocked": [
-      "K06",
-      "K08"
-    ],
-    "verdict": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen."
-  },
-  "followup": {
-    "report": "docs/audit/phase2/parallel/S4/Nachlauf.md",
-    "commit": "c45bda95f0529b312760b22b8d0d632a11cfac61",
-    "status": "CROSS_CHECKED",
-    "reviewer": "independent S4 review",
-    "result": "Nachlauf c45bda95 vollständig bestätigt. Alle 15 relevanten Tests lokal Git-OID D, Logzahlen ohne Skip stimmen. Unabhängig wiederholt AC54-J3 6/6 in 11,46 s. corpus zunächst Dateifehler, isoliert erneut 4/4 in 12,04 s. agent-reconciliation zunächst Datei-SIGKILL, mit node --max-old-space-size=384 --test --test-reporter=tap tests/agent-reconciliation.test.mts 2/2 in 7,65 s. K06 A05-P004, K10 A15-P004 und A15-P006 als PASS auf explizit belegte Fälle begrenzen, keine Aussage über Laststabilität. DB/Restore, übrige PGlite- und A04-Dateien nicht nochmals selbst gestartet.",
-    "scoped_pass": [
-      "A05-P004/K06",
-      "A15-P004/K10",
-      "A15-P006/K10"
-    ],
-    "counting": "Teilnachweise separat. K-Zähler stets für eingefrorene Paketberichte."
-  },
-  "gate_A06_entry": {
-    "heads": [
-      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-      "1c6158d93d7ab7320bb9bcf515c19f5761149955",
-      "8945f4f193a1cfc08d470323ca9d0fd63ecb5a72",
-      "b5697ed173407f1698fb3644a021d20f979e54f2",
-      "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
-    ],
-    "A03": {
-      "out": {
-        "A03-P016": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P005": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P001": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P006": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P017": [
-          1,
-          "552e97e827c19ff52a5090ec62e0921506586d69"
-        ],
-        "A03-P003": [
-          1,
-          "718abf25ab44f26f1d350228e351917662062b14"
-        ],
-        "A03-P004": [
-          2,
-          "15dcff68f441d98dff926f72ce721ccac87df9f9"
-        ],
-        "A03-P012": [
-          2,
-          "de85b65e52852314b144c18a08eb4b5c64a60502"
-        ],
-        "A03-P009": [
-          2,
-          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
-        ],
-        "A03-P007": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P008": [
-          2,
-          "121020fe3f082011a459bc2ecc636ac8d3ead035"
-        ],
-        "A03-P011": [
-          2,
-          "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
-        ],
-        "A03-P013": [
-          2,
-          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
-        ],
-        "A03-P010": [
-          2,
-          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
-        ],
-        "A03-P018": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P014": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P002": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P019": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P015": [
-          3,
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
-        ],
-        "A03-P022": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P023": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P021": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P020": [
-          4,
-          "7676074e8d28c9ef8eae91433296d678ad7457cf"
-        ],
-        "A03-P025": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P026": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P028": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P024": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A03-P027": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": []
-    },
-    "central_reviewed": [
-      "A01",
-      "A02"
-    ],
-    "result": "A03 und A04 je 28/28. A05 7/7 und A19 34/34. Übergabe S5 erneut bestätigt. A06-P002 verfügbar.",
-    "A04": {
-      "out": {
-        "A04-P014": [
-          1,
-          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
-        ],
-        "A04-P012": [
-          1,
-          "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
-        ],
-        "A04-P011": [
-          1,
-          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
-        ],
-        "A04-P003": [
-          1,
-          "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
-        ],
-        "A04-P020": [
-          1,
-          "bfa8afbb28320f20241e094df829a998a927f5a2"
-        ],
-        "A04-P023": [
-          1,
-          "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
-        ],
-        "A04-P010": [
-          2,
-          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
-        ],
-        "A04-P024": [
-          2,
-          "8000aa54a47e5af2039db6dec90725110e63855a"
-        ],
-        "A04-P019": [
-          2,
-          "fe4311a93240864d368a476303d1c6cb01007ba5"
-        ],
-        "A04-P018": [
-          2,
-          "13addb197880bd271c3fb2b7c852543bd6198794"
-        ],
-        "A04-P026": [
-          2,
-          "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
-        ],
-        "A04-P021": [
-          2,
-          "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
-        ],
-        "A04-P027": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P009": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P005": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P006": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P028": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P015": [
-          3,
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
-        ],
-        "A04-P013": [
-          4,
-          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
-        ],
-        "A04-P004": [
-          4,
-          "6fc465a83bc1e62ba354873c69398b56999c1faa"
-        ],
-        "A04-P002": [
-          4,
-          "42a679a3611f00371fa37d01447e3e38e06db891"
-        ],
-        "A04-P022": [
-          4,
-          "b87b56f60b11e81478116df6d17b8fec55c6551a"
-        ],
-        "A04-P008": [
-          4,
-          "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
-        ],
-        "A04-P007": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P025": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P017": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P016": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A04-P001": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": []
-    },
-    "required_areas": {
-      "A03": [
-        "A01"
-      ],
-      "A04": [
-        "A02",
-        "A03"
-      ],
-      "A05": [
-        "A03",
-        "A04"
-      ],
-      "A06": [
-        "A03",
-        "A04",
-        "A05"
-      ],
-      "A07": [
-        "A06"
-      ],
-      "A08": [
-        "A05",
-        "A07"
-      ],
-      "A09": [
-        "A06",
-        "A08"
-      ],
-      "A10": [
-        "A04",
-        "A09"
-      ],
-      "A11": [
-        "A09",
-        "A10"
-      ],
-      "A12": [
-        "A03",
-        "A05",
-        "A09"
-      ],
-      "A13": [
-        "A12"
-      ],
-      "A14": [
-        "A04",
-        "A09"
-      ],
-      "A15": [
-        "A03",
-        "A04"
-      ],
-      "A16": [
-        "A04",
-        "A06"
-      ],
-      "A17": [
-        "A03",
-        "A06"
-      ],
-      "A18": [
-        "A04",
-        "A06"
-      ],
-      "A19": [
-        "A01",
-        "A04"
-      ],
-      "A20": [
-        "A18",
-        "A19"
-      ],
-      "A21": [
-        "A19",
-        "A20"
-      ],
-      "A22": [
-        "A09",
-        "A10",
-        "A11",
-        "A12",
-        "A13",
-        "A14",
-        "A21"
-      ],
-      "A23": [
-        "A01",
-        "A09",
-        "A21",
-        "A22"
-      ],
-      "A24": [
-        "A01",
-        "A22",
-        "A23"
-      ]
-    },
-    "missing_by_area": {
-      "A03": [],
-      "A04": [],
-      "A05": [],
-      "A06": [
-        "A06-P001",
-        "A06-P002",
-        "A06-P003"
-      ],
-      "A07": [
-        "A07-P001",
-        "A07-P002",
-        "A07-P003",
-        "A07-P004",
-        "A07-P005",
-        "A07-P006"
-      ],
-      "A08": [
-        "A08-P001",
-        "A08-P002",
-        "A08-P003"
-      ],
-      "A09": [
-        "A09-P001",
-        "A09-P002",
-        "A09-P003",
-        "A09-P004",
-        "A09-P005",
-        "A09-P006",
-        "A09-P007",
-        "A09-P008",
-        "A09-P009",
-        "A09-P010",
-        "A09-P011",
-        "A09-P012",
-        "A09-P013",
-        "A09-P014",
-        "A09-P015"
-      ],
-      "A10": [
-        "A10-P001",
-        "A10-P002",
-        "A10-P003",
-        "A10-P004",
-        "A10-P005"
-      ],
-      "A11": [
-        "A11-P001",
-        "A11-P002",
-        "A11-P003",
-        "A11-P004",
-        "A11-P005",
-        "A11-P006",
-        "A11-P007",
-        "A11-P008",
-        "A11-P009",
-        "A11-P010",
-        "A11-P011",
-        "A11-P012",
-        "A11-P013",
-        "A11-P014",
-        "A11-P015",
-        "A11-P016",
-        "A11-P017",
-        "A11-P018",
-        "A11-P019"
-      ],
-      "A12": [
-        "A12-P001",
-        "A12-P002",
-        "A12-P003",
-        "A12-P004",
-        "A12-P005",
-        "A12-P006",
-        "A12-P007",
-        "A12-P008",
-        "A12-P009",
-        "A12-P010",
-        "A12-P011",
-        "A12-P012",
-        "A12-P013",
-        "A12-P014",
-        "A12-P015"
-      ],
-      "A13": [
-        "A13-P001",
-        "A13-P002",
-        "A13-P003",
-        "A13-P004",
-        "A13-P005",
-        "A13-P006",
-        "A13-P007",
-        "A13-P008",
-        "A13-P009",
-        "A13-P010",
-        "A13-P011",
-        "A13-P012",
-        "A13-P013",
-        "A13-P014",
-        "A13-P015",
-        "A13-P016",
-        "A13-P017",
-        "A13-P018"
-      ],
-      "A14": [
-        "A14-P001",
-        "A14-P002",
-        "A14-P003",
-        "A14-P004",
-        "A14-P005",
-        "A14-P006",
-        "A14-P007",
-        "A14-P008",
-        "A14-P009",
-        "A14-P010"
-      ],
-      "A15": [
-        "A15-P010",
-        "A15-P019",
-        "A15-P020",
-        "A15-P024",
-        "A15-P025",
-        "A15-P026"
-      ],
-      "A16": [
-        "A16-P001",
-        "A16-P002",
-        "A16-P003",
-        "A16-P004",
-        "A16-P005"
-      ],
-      "A17": [
-        "A17-P001",
-        "A17-P002",
-        "A17-P003",
-        "A17-P004",
-        "A17-P005",
-        "A17-P006",
-        "A17-P007",
-        "A17-P008",
-        "A17-P009",
-        "A17-P010",
-        "A17-P011",
-        "A17-P012",
-        "A17-P013",
-        "A17-P014"
-      ],
-      "A18": [
-        "A18-P001",
-        "A18-P002",
-        "A18-P003",
-        "A18-P004",
-        "A18-P005",
-        "A18-P006",
-        "A18-P007",
-        "A18-P008",
-        "A18-P009",
-        "A18-P010",
-        "A18-P011",
-        "A18-P012",
-        "A18-P013",
-        "A18-P014",
-        "A18-P015",
-        "A18-P016",
-        "A18-P017",
-        "A18-P018",
-        "A18-P019",
-        "A18-P020",
-        "A18-P021"
-      ],
-      "A19": [],
-      "A20": [
-        "A20-P001",
-        "A20-P002",
-        "A20-P003",
-        "A20-P004",
-        "A20-P005",
-        "A20-P006",
-        "A20-P007",
-        "A20-P008",
-        "A20-P009",
-        "A20-P010",
-        "A20-P011",
-        "A20-P012",
-        "A20-P013",
-        "A20-P014",
-        "A20-P015",
-        "A20-P016",
-        "A20-P017",
-        "A20-P018",
-        "A20-P019",
-        "A20-P020",
-        "A20-P021",
-        "A20-P022",
-        "A20-P023",
-        "A20-P024",
-        "A20-P025",
-        "A20-P026",
-        "A20-P027",
-        "A20-P028",
-        "A20-P029",
-        "A20-P030",
-        "A20-P031",
-        "A20-P032",
-        "A20-P033",
-        "A20-P034",
-        "A20-P035",
-        "A20-P036"
-      ],
-      "A21": [
-        "A21-P001",
-        "A21-P002",
-        "A21-P003",
-        "A21-P004",
-        "A21-P005",
-        "A21-P006",
-        "A21-P007",
-        "A21-P008",
-        "A21-P009",
-        "A21-P010",
-        "A21-P011",
-        "A21-P012",
-        "A21-P013",
-        "A21-P014",
-        "A21-P015",
-        "A21-P016",
-        "A21-P017",
-        "A21-P018",
-        "A21-P019",
-        "A21-P020",
-        "A21-P021",
-        "A21-P022",
-        "A21-P023",
-        "A21-P024",
-        "A21-P025",
-        "A21-P026",
-        "A21-P027",
-        "A21-P028",
-        "A21-P029",
-        "A21-P030",
-        "A21-P031",
-        "A21-P032",
-        "A21-P033",
-        "A21-P034",
-        "A21-P035",
-        "A21-P036",
-        "A21-P037",
-        "A21-P038",
-        "A21-P039",
-        "A21-P040",
-        "A21-P041",
-        "A21-P042",
-        "A21-P043",
-        "A21-P044",
-        "A21-P045",
-        "A21-P046",
-        "A21-P047",
-        "A21-P048",
-        "A21-P049",
-        "A21-P050",
-        "A21-P051",
-        "A21-P052",
-        "A21-P053",
-        "A21-P054",
-        "A21-P055",
-        "A21-P056",
-        "A21-P057",
-        "A21-P058",
-        "A21-P059",
-        "A21-P060",
-        "A21-P061",
-        "A21-P062",
-        "A21-P063",
-        "A21-P064",
-        "A21-P065",
-        "A21-P066",
-        "A21-P067",
-        "A21-P068",
-        "A21-P069",
-        "A21-P070",
-        "A21-P071",
-        "A21-P072",
-        "A21-P073",
-        "A21-P074",
-        "A21-P075",
-        "A21-P076",
-        "A21-P077",
-        "A21-P078",
-        "A21-P079",
-        "A21-P080",
-        "A21-P081",
-        "A21-P082",
-        "A21-P083",
-        "A21-P084",
-        "A21-P085",
-        "A21-P086",
-        "A21-P087",
-        "A21-P088",
-        "A21-P089",
-        "A21-P090",
-        "A21-P091",
-        "A21-P092",
-        "A21-P093",
-        "A21-P094",
-        "A21-P095",
-        "A21-P096",
-        "A21-P097",
-        "A21-P098",
-        "A21-P099",
-        "A21-P100",
-        "A21-P101",
-        "A21-P102",
-        "A21-P103",
-        "A21-P104",
-        "A21-P105",
-        "A21-P106",
-        "A21-P107",
-        "A21-P108",
-        "A21-P109",
-        "A21-P110",
-        "A21-P111",
-        "A21-P112",
-        "A21-P113",
-        "A21-P114",
-        "A21-P115",
-        "A21-P116",
-        "A21-P117",
-        "A21-P118",
-        "A21-P119",
-        "A21-P120",
-        "A21-P121",
-        "A21-P122",
-        "A21-P123"
-      ],
-      "A22": [
-        "A22-P001",
-        "A22-P002",
-        "A22-P003",
-        "A22-P004",
-        "A22-P005",
-        "A22-P006",
-        "A22-P007",
-        "A22-P008",
-        "A22-P009",
-        "A22-P010",
-        "A22-P011",
-        "A22-P012",
-        "A22-P013",
-        "A22-P014",
-        "A22-P015",
-        "A22-P016",
-        "A22-P017",
-        "A22-P018",
-        "A22-P019",
-        "A22-P020",
-        "A22-P021",
-        "A22-P022",
-        "A22-P023",
-        "A22-P024",
-        "A22-P025",
-        "A22-P026",
-        "A22-P027",
-        "A22-P028",
-        "A22-P029",
-        "A22-P030",
-        "A22-P031",
-        "A22-P032",
-        "A22-P033",
-        "A22-P034",
-        "A22-P035",
-        "A22-P036",
-        "A22-P037",
-        "A22-P038",
-        "A22-P039",
-        "A22-P040",
-        "A22-P041",
-        "A22-P042",
-        "A22-P043",
-        "A22-P044",
-        "A22-P045",
-        "A22-P046",
-        "A22-P047",
-        "A22-P048",
-        "A22-P049",
-        "A22-P050",
-        "A22-P051",
-        "A22-P052",
-        "A22-P053",
-        "A22-P054",
-        "A22-P055",
-        "A22-P056",
-        "A22-P057",
-        "A22-P058",
-        "A22-P059",
-        "A22-P060",
-        "A22-P061",
-        "A22-P062",
-        "A22-P063",
-        "A22-P064",
-        "A22-P065",
-        "A22-P066",
-        "A22-P067",
-        "A22-P068",
-        "A22-P069",
-        "A22-P070",
-        "A22-P071",
-        "A22-P072",
-        "A22-P073",
-        "A22-P074",
-        "A22-P075",
-        "A22-P076",
-        "A22-P077",
-        "A22-P078",
-        "A22-P079",
-        "A22-P080",
-        "A22-P081",
-        "A22-P082",
-        "A22-P083",
-        "A22-P084",
-        "A22-P085",
-        "A22-P086",
-        "A22-P087",
-        "A22-P088",
-        "A22-P089",
-        "A22-P090",
-        "A22-P091",
-        "A22-P092",
-        "A22-P093",
-        "A22-P094",
-        "A22-P095",
-        "A22-P096",
-        "A22-P097",
-        "A22-P098",
-        "A22-P099",
-        "A22-P100",
-        "A22-P101",
-        "A22-P102",
-        "A22-P103",
-        "A22-P104",
-        "A22-P105",
-        "A22-P106",
-        "A22-P107",
-        "A22-P108",
-        "A22-P109",
-        "A22-P110",
-        "A22-P111",
-        "A22-P112",
-        "A22-P113",
-        "A22-P114",
-        "A22-P115",
-        "A22-P116",
-        "A22-P117",
-        "A22-P118",
-        "A22-P119",
-        "A22-P120",
-        "A22-P121",
-        "A22-P122",
-        "A22-P123",
-        "A22-P124",
-        "A22-P125",
-        "A22-P126",
-        "A22-P127",
-        "A22-P128",
-        "A22-P129",
-        "A22-P130",
-        "A22-P131",
-        "A22-P132",
-        "A22-P133",
-        "A22-P134",
-        "A22-P135",
-        "A22-P136",
-        "A22-P137",
-        "A22-P138",
-        "A22-P139",
-        "A22-P140",
-        "A22-P141",
-        "A22-P142",
-        "A22-P143",
-        "A22-P144",
-        "A22-P145",
-        "A22-P146",
-        "A22-P147",
-        "A22-P148",
-        "A22-P149",
-        "A22-P150",
-        "A22-P151",
-        "A22-P152",
-        "A22-P153",
-        "A22-P154",
-        "A22-P155",
-        "A22-P156",
-        "A22-P157"
-      ],
-      "A23": [
-        "A23-P001",
-        "A23-P002",
-        "A23-P003",
-        "A23-P004",
-        "A23-P005",
-        "A23-P006",
-        "A23-P007",
-        "A23-P008",
-        "A23-P009",
-        "A23-P010",
-        "A23-P011",
-        "A23-P012",
-        "A23-P013",
-        "A23-P014",
-        "A23-P015",
-        "A23-P016",
-        "A23-P017",
-        "A23-P018",
-        "A23-P019",
-        "A23-P020",
-        "A23-P021",
-        "A23-P022",
-        "A23-P023",
-        "A23-P024",
-        "A23-P025",
-        "A23-P026",
-        "A23-P027",
-        "A23-P028",
-        "A23-P029",
-        "A23-P030",
-        "A23-P031",
-        "A23-P032",
-        "A23-P033",
-        "A23-P034",
-        "A23-P035",
-        "A23-P036",
-        "A23-P037",
-        "A23-P038",
-        "A23-P039",
-        "A23-P040",
-        "A23-P041",
-        "A23-P042",
-        "A23-P043",
-        "A23-P044",
-        "A23-P045",
-        "A23-P046",
-        "A23-P047",
-        "A23-P048",
-        "A23-P049",
-        "A23-P050",
-        "A23-P051",
-        "A23-P052",
-        "A23-P053",
-        "A23-P054",
-        "A23-P055",
-        "A23-P056",
-        "A23-P057",
-        "A23-P058",
-        "A23-P059",
-        "A23-P060",
-        "A23-P061",
-        "A23-P062",
-        "A23-P063",
-        "A23-P064",
-        "A23-P065",
-        "A23-P066",
-        "A23-P067",
-        "A23-P068",
-        "A23-P069",
-        "A23-P070",
-        "A23-P071",
-        "A23-P072",
-        "A23-P073",
-        "A23-P074",
-        "A23-P075",
-        "A23-P076",
-        "A23-P077",
-        "A23-P078",
-        "A23-P079",
-        "A23-P080",
-        "A23-P081",
-        "A23-P082",
-        "A23-P083",
-        "A23-P084",
-        "A23-P085",
-        "A23-P086",
-        "A23-P087",
-        "A23-P088",
-        "A23-P089",
-        "A23-P090",
-        "A23-P091",
-        "A23-P092",
-        "A23-P093",
-        "A23-P094",
-        "A23-P095",
-        "A23-P096",
-        "A23-P097",
-        "A23-P098",
-        "A23-P099",
-        "A23-P100",
-        "A23-P101",
-        "A23-P102",
-        "A23-P103",
-        "A23-P104",
-        "A23-P105",
-        "A23-P106",
-        "A23-P107",
-        "A23-P108",
-        "A23-P109",
-        "A23-P110",
-        "A23-P111",
-        "A23-P112",
-        "A23-P113",
-        "A23-P114",
-        "A23-P115",
-        "A23-P116",
-        "A23-P117",
-        "A23-P118",
-        "A23-P119",
-        "A23-P120",
-        "A23-P121",
-        "A23-P122",
-        "A23-P123",
-        "A23-P124",
-        "A23-P125",
-        "A23-P126",
-        "A23-P127",
-        "A23-P128",
-        "A23-P129",
-        "A23-P130",
-        "A23-P131",
-        "A23-P132",
-        "A23-P133"
-      ]
-    },
-    "resume": "Aktuelle Remote-Spitzen, Commitzugehörigkeit, OIDs, K01–12 und unveränderte Berichte auf D kontrollieren. Bei vollständigem A04 A05-P004 sowie A15 und A19 bearbeiten.",
-    "A05": {
-      "out": {
-        "A05-P003": [
-          1,
-          "aa472be94d92ef77a6d14333e7300168527ad789"
-        ],
-        "A05-P007": [
-          1,
-          "735ad1a96556c8244b3193a79d58265029f17f69"
-        ],
-        "A05-P001": [
-          2,
-          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
-        ],
-        "A05-P002": [
-          2,
-          "58215c81d8298b22806674ca22859994131f8074"
-        ],
-        "A05-P006": [
-          3,
-          "7b6cdae89693058af192c2cb75047c01649e715e"
-        ],
-        "A05-P004": [
-          4,
-          "e8616d625e9b6ad016ee24690b221c2b071dba88"
-        ],
-        "A05-P005": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": []
-    },
-    "A15": {
-      "out": {
-        "A15-P009": [
-          1,
-          "2ec8a71e1fd3a911461fd23b6479ceeb119a9758"
-        ],
-        "A15-P018": [
-          1,
-          "970c9a0a01c62bed51e6383923357a274e178f48"
-        ],
-        "A15-P017": [
-          1,
-          "e0860aec4a033e81acda6d720c9a42c1bafc9569"
-        ],
-        "A15-P030": [
-          1,
-          "3ddc23b00dc9635b548616166f3b8cb3a09ce499"
-        ],
-        "A15-P012": [
-          1,
-          "334fe0012f943441205b0e37e80695a651442c97"
-        ],
-        "A15-P007": [
-          1,
-          "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90"
-        ],
-        "A15-P002": [
-          2,
-          "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
-        ],
-        "A15-P016": [
-          2,
-          "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
-        ],
-        "A15-P014": [
-          2,
-          "0d701fd94a1e29d78471ca282bb8df63d6cac8d9"
-        ],
-        "A15-P023": [
-          2,
-          "041f0c7899fc55ccd1d49606ff4f707a43a8952b"
-        ],
-        "A15-P008": [
-          2,
-          "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
-        ],
-        "A15-P028": [
-          2,
-          "7a80bb5d14cc339c8f7855591eeb88dc3dcb90b7"
-        ],
-        "A15-P006": [
-          4,
-          "dd6da62a03275355382fec8b3d32b721f9d31e25"
-        ],
-        "A15-P029": [
-          4,
-          "ff24e568efe5228c529958a16422d9e1b111469e"
-        ],
-        "A15-P005": [
-          4,
-          "15435773580413d75fb4754d7cfab7238b1910e1"
-        ],
-        "A15-P003": [
-          4,
-          "abbc1085094f35caecb4589f57578b11c8072cbc"
-        ],
-        "A15-P004": [
-          4,
-          "bf086aae6ae09b6d88316efa8b392a12b3d08960"
-        ],
-        "A15-P001": [
-          4,
-          "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
-        ],
-        "A15-P022": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P011": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P015": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P027": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P013": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A15-P021": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": [
-        "A15-P010",
-        "A15-P019",
-        "A15-P020",
-        "A15-P024",
-        "A15-P025",
-        "A15-P026"
-      ]
-    },
-    "A19": {
-      "out": {
-        "A19-P028": [
-          1,
-          "31b02ac6f432758877a2da6761bcd317f5231088"
-        ],
-        "A19-P008": [
-          1,
-          "2534e7bbd56406d507ffe6d404c587971441f776"
-        ],
-        "A19-P022": [
-          1,
-          "aee7f45a8d39b5afabde4fb6cb14fc6934183304"
-        ],
-        "A19-P030": [
-          1,
-          "75472b1f650ecfb9705389d47aad52fc6839b3e0"
-        ],
-        "A19-P014": [
-          1,
-          "9c0bb37ba25c817ae039cf544e17029744571970"
-        ],
-        "A19-P031": [
-          1,
-          "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b"
-        ],
-        "A19-P033": [
-          1,
-          "c27b23d83f78ad85e6639e597e5a155132d6e389"
-        ],
-        "A19-P009": [
-          2,
-          "1321a0e51ab9f5f76f1b490a4650dce2f59bc434"
-        ],
-        "A19-P011": [
-          2,
-          "9260d01b853147e43a6c98b0188cd9808439446f"
-        ],
-        "A19-P017": [
-          2,
-          "da577b40282f9c981b12205871c83305880d18be"
-        ],
-        "A19-P005": [
-          2,
-          "709da8653f2e3c75b7f29f15aa72af68487f3684"
-        ],
-        "A19-P015": [
-          2,
-          "f88b7777f015c5f1437a28f7238ef32d43084b6d"
-        ],
-        "A19-P012": [
-          2,
-          "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
-        ],
-        "A19-P027": [
-          2,
-          "df96cd5799392fe05a2964a00226e5efcf016603"
-        ],
-        "A19-P013": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P019": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P020": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P025": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P001": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P018": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P034": [
-          3,
-          "d5860c3dcfeeae3366680c44925af683bf469046"
-        ],
-        "A19-P004": [
-          4,
-          "8a76c706cb3410cfc01b22118192afe42868e51c"
-        ],
-        "A19-P016": [
-          4,
-          "1fc24e7c29b2aba90ea332ea510976b67b43cbb8"
-        ],
-        "A19-P003": [
-          4,
-          "2aa5358d212fad185e7d8f43616959a2e2c430fc"
-        ],
-        "A19-P002": [
-          4,
-          "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
-        ],
-        "A19-P010": [
-          4,
-          "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
-        ],
-        "A19-P026": [
-          4,
-          "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
-        ],
-        "A19-P023": [
-          4,
-          "5ae69f1523bda367449f428e1f0ee789804f07a9"
-        ],
-        "A19-P032": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P006": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P021": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P029": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P007": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ],
-        "A19-P024": [
-          5,
-          "ccafee1871297312cfa1db06555d3fd3d9ced018"
-        ]
-      },
-      "bad": [],
-      "missing": []
-    }
-  },
-  "review_A06": "Gesamturteil A06-P002 58b62f1532f2f184034a80ddd32dc393d9dea484 fachlich bestätigt, unter Gate-Vorbehalt PENDING_REVIEW. Bericht identisch am 01db24ab, 3/3 vollständige OIDs, 104 Zeilen, 3890 Bytes, 5 PASS, 7 FINDING, 3 Befunde. CSV inklusive issue-links cf06998b korrekt. Plattformtest, alle 17 CLI-Zweige mit Engine-Doppel, Timerüberlauf (2^31 → 1 ms, gemessen 0,43 ms) und echte Audit-Pipe (401984/524797 Byte bei Exit 0) wiederholt. Verlangsamte Pipe, echte Pipeline und vollständige Workspace-Installation nicht wiederholt. Am S2-Einstieg 1c6158d9 A05-P001 gleich Beleg 7a80bb5d, an 267d7c0d34ccae3548c9a051d80765bed584fec6 weiter geändert und ungeprüft. Vor CROSS_CHECKED neues S2-Urteil samt unverändertem Bericht abgleichen."
+  "last_heads_before_status": [
+    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "c26e248e00930834ec49c932e29055711248d6d2",
+    "edca84fbadf64f9daba8652f51657cf9b50c030c",
+    "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+    "73d9d21dafced69804dad520c55921418d94f094",
+    "15be9100baa37e12ec362be0176fd721bf578a34"
+  ]
 }
