@@ -76,43 +76,48 @@
     },
     {
       "id": "A04-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A04-P001.md",
+      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
       "review": null,
-      "questions": "K01–K12 und Schlussprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "317b20d2d6f5175ed66a7bee5080b378d1fc569f"
     },
     {
       "id": "A04-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A04-P007.md",
+      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
       "review": null,
-      "questions": "K01–K12 und Schlussprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "9224f6d2d6cf9a60430efff2930a2b587f481ca6"
     },
     {
       "id": "A04-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A04-P016.md",
+      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
       "review": null,
-      "questions": "K01–K12 und Schlussprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "ca7489dedf39a9270762948afcde9940ec8375ca"
     },
     {
       "id": "A04-P017",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A04-P017.md",
+      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
       "review": null,
-      "questions": "K01–K12 und Schlussprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef"
     },
     {
       "id": "A04-P025",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A04-P025.md",
+      "evidence_commit": "a4c6558072b23a7e75233b12ef2cef993f526eef",
       "review": null,
-      "questions": "K01–K12 und Schlussprüfung"
+      "questions": "Unabhängige Gegenprüfung",
+      "original_commit": "c193b2de3ecfd14e90e0f2daf6746f0cf392d7f3"
     },
     {
       "id": "A05-P005",
@@ -1091,20 +1096,22 @@
       "questions": "Vorgänger prüfen"
     }
   ],
-  "next": "A04-P001",
+  "next": "A04 Gegenprüfung",
   "counts": {
-    "files": 58,
-    "packages": 5,
-    "lines": 8812,
-    "bytes": 166164,
+    "files": 85,
+    "packages": 10,
+    "lines": 11037,
+    "bytes": 260842,
+    "findings": 18,
     "criteria": {
-      "PASS": 38,
-      "FINDING": 22,
-      "BLOCKED": 0
+      "PASS": 79,
+      "N/A": 5,
+      "FINDING": 36
     },
-    "findings": 11,
     "blocked_probes": [
-      "AC-S5-X"
+      "AC-S5-X",
+      "A04 R4 Gesamtimport",
+      "A04-P025 A Loopback"
     ]
   },
   "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
@@ -1152,5 +1159,32 @@
     },
     "missing": [],
     "unverified": []
+  },
+  "counts_A03": {
+    "files": 58,
+    "packages": 5,
+    "lines": 8812,
+    "bytes": 166164,
+    "criteria": {
+      "PASS": 38,
+      "FINDING": 22,
+      "BLOCKED": 0
+    },
+    "findings": 11,
+    "blocked_probes": [
+      "AC-S5-X"
+    ]
+  },
+  "counts_A04": {
+    "files": 27,
+    "packages": 5,
+    "lines": 2225,
+    "bytes": 94678,
+    "criteria": {
+      "PASS": 41,
+      "N/A": 5,
+      "FINDING": 14
+    },
+    "findings": 7
   }
 }
