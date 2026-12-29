@@ -137,42 +137,42 @@
     },
     {
       "id": "A04-P003",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A04-P011",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A04-P012",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A04-P014",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A04-P020",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A04-P023",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -1128,8 +1128,7 @@
     "AC11-R Kontextliste und effektive App-Grants",
     "AC31-G und AC35/36 exakter Lock und Go",
     "AC33 Typbindung und externe Deduplizierung",
-    "AC16/17-D Sprach-Roundtrips",
-    "Fehlende Übergaben laut gate.missing"
+    "AC16/17-D Sprach-Roundtrips"
   ],
   "telemetry_review": "P016/017 gemeinsam 136 OIDs, 132 Hashes und Längen, 53 TS/Go-Maps, 1064 Feldbindungen, v2-Rollen und Leser, 124 positive Vektoren und 903 Ablehnungen. Nicht vollständig wiederholt: Formatvergleich, unmarkierte Kollision, übrige Einzelvarianten und Fixtures, Compiler und Roundtrips. Zusatzprobe Ajv 8.21.0 scheitert an ../envelope.schema.json. Registrierung mit zusätzlichem relativen Namen in Testkopie erreicht tsc. Kein Befund für Lock 8.20.0.",
   "supplement": {
@@ -1149,104 +1148,165 @@
     },
     "findings": 5
   },
-  "state": "WARTET",
+  "state": "IN_PROGRESS",
   "gate": {
-    "heads": {
+    "area": "A04",
+    "at": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "bffb60e1734778c6aad68074dbd4ec856944acfc",
-      "audit/p2-7c07daa1-s2": "3448ee5f6cdaa4200139e24b448396a1e4739c12",
-      "audit/p2-7c07daa1-s3": "8eec7b194d0895b5934f5b0aae6e2a9bb2c863fc",
+      "audit/p2-7c07daa1-s1": "ab0e983127e60ffbcd2603b25759797a7f929d0c",
+      "audit/p2-7c07daa1-s2": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
+      "audit/p2-7c07daa1-s3": "d47ff5ab1a91d0126e28b35600da3c2556273466",
       "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
-      "audit/p2-7c07daa1-s5": "b7c6833827b1aeee7df3f61498a663ffcc16d25b"
+      "audit/p2-7c07daa1-s5": "8ac761e20eee04f403cd6554472582a91a8095ac"
     },
-    "required": [
-      "A03-P001",
-      "A03-P002",
-      "A03-P003",
-      "A03-P004",
-      "A03-P005",
-      "A03-P006",
-      "A03-P007",
-      "A03-P008",
-      "A03-P009",
-      "A03-P010",
-      "A03-P011",
-      "A03-P012",
-      "A03-P013",
-      "A03-P014",
-      "A03-P015",
-      "A03-P016",
-      "A03-P017",
-      "A03-P018",
-      "A03-P019",
-      "A03-P020",
-      "A03-P021",
-      "A03-P022",
-      "A03-P023",
-      "A03-P024",
-      "A03-P025",
-      "A03-P026",
-      "A03-P027",
-      "A03-P028"
+    "previous": [
+      "A02",
+      "A03"
     ],
-    "other_confirmed": {
-      "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-      "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-      "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
-      "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
-      "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
-      "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
-      "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
-      "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-    },
-    "pending": {
-      "S2": [
-        "A03-P012",
-        "A03-P013"
-      ],
-      "S3": [
-        "A03-P002",
-        "A03-P014",
-        "A03-P015",
-        "A03-P018",
-        "A03-P019"
-      ],
-      "S4": [],
-      "S5": [
-        "A03-P024",
-        "A03-P025",
-        "A03-P026",
-        "A03-P027",
-        "A03-P028"
-      ]
-    },
-    "unverified": [],
-    "missing": [
-      "A03-P002",
-      "A03-P012",
-      "A03-P013",
-      "A03-P014",
-      "A03-P015",
-      "A03-P018",
-      "A03-P019",
-      "A03-P024",
-      "A03-P025",
-      "A03-P026",
-      "A03-P027",
-      "A03-P028"
-    ],
-    "duplicates": [],
-    "unassigned": [],
-    "prerequisites": "A04 requires A02 REVIEWED + A03. A03 not centrally reviewed. Missing lists concern other branches. S1 evidence in packages.",
-    "next": "A04-P003 erst nach vollständiger Bestätigung. Sämtliche späteren S1-Gebiete hängen transitiv von A03 ab."
+    "A02": "REVIEWED",
+    "A03": {
+      "required": 28,
+      "files": 251,
+      "duplicates": [],
+      "missing": [],
+      "confirmed": {
+        "A03-P003": "718abf25ab44f26f1d350228e351917662062b14",
+        "A03-P016": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "A03-P017": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "A03-P001": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "A03-P005": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "A03-P006": "552e97e827c19ff52a5090ec62e0921506586d69",
+        "A03-P012": "de85b65e52852314b144c18a08eb4b5c64a60502",
+        "A03-P013": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
+        "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
+        "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
+        "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+        "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
+        "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+        "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
+        "A03-P019": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+        "A03-P018": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+        "A03-P014": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+        "A03-P002": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+        "A03-P015": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
+        "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P025": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "A03-P024": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "A03-P026": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "A03-P028": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c",
+        "A03-P027": "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+      },
+      "method": "Soll aus packages.csv und inventory.csv, D, Basis, K01–12, Pfade/OIDs, Reviewcommit und Abstammung sowie unveränderte Berichte geprüft."
+    }
   },
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "commit": "718abf25ab44f26f1d350228e351917662062b14",
     "result": "CROSS_CHECKED",
     "scope": "S1 A03 und AC11-R Nachtrag. 6 Pakete, 38 Dateien, 6640 Zeilen, 346825 Bytes. 38 PASS, 19 FINDING, 7 BLOCKED, 8 N/A. Fünf weitere Berichte unverändert gegenüber 552e97e8. 3 CSV mit Originalspalten und 38/6/5 eindeutigen Datensätzen, Pfadbezüge passend. Nur S1 geändert. Keine offenen Beanstandungen. Restgrenzen je Paket bleiben, keine technische Freigabe."
+  },
+  "history_A03": {
+    "gate": {
+      "heads": {
+        "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+        "audit/p2-7c07daa1-s1": "bffb60e1734778c6aad68074dbd4ec856944acfc",
+        "audit/p2-7c07daa1-s2": "3448ee5f6cdaa4200139e24b448396a1e4739c12",
+        "audit/p2-7c07daa1-s3": "8eec7b194d0895b5934f5b0aae6e2a9bb2c863fc",
+        "audit/p2-7c07daa1-s4": "9c41f0e254e514086c67572baed2c0ad955ed323",
+        "audit/p2-7c07daa1-s5": "b7c6833827b1aeee7df3f61498a663ffcc16d25b"
+      },
+      "required": [
+        "A03-P001",
+        "A03-P002",
+        "A03-P003",
+        "A03-P004",
+        "A03-P005",
+        "A03-P006",
+        "A03-P007",
+        "A03-P008",
+        "A03-P009",
+        "A03-P010",
+        "A03-P011",
+        "A03-P012",
+        "A03-P013",
+        "A03-P014",
+        "A03-P015",
+        "A03-P016",
+        "A03-P017",
+        "A03-P018",
+        "A03-P019",
+        "A03-P020",
+        "A03-P021",
+        "A03-P022",
+        "A03-P023",
+        "A03-P024",
+        "A03-P025",
+        "A03-P026",
+        "A03-P027",
+        "A03-P028"
+      ],
+      "other_confirmed": {
+        "A03-P007": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+        "A03-P010": "e9c658c6de4079a4d9d93dcb453dd6963886d202",
+        "A03-P008": "121020fe3f082011a459bc2ecc636ac8d3ead035",
+        "A03-P009": "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
+        "A03-P004": "15dcff68f441d98dff926f72ce721ccac87df9f9",
+        "A03-P011": "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
+        "A03-P020": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P021": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P022": "7676074e8d28c9ef8eae91433296d678ad7457cf",
+        "A03-P023": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+      },
+      "pending": {
+        "S2": [
+          "A03-P012",
+          "A03-P013"
+        ],
+        "S3": [
+          "A03-P002",
+          "A03-P014",
+          "A03-P015",
+          "A03-P018",
+          "A03-P019"
+        ],
+        "S4": [],
+        "S5": [
+          "A03-P024",
+          "A03-P025",
+          "A03-P026",
+          "A03-P027",
+          "A03-P028"
+        ]
+      },
+      "unverified": [],
+      "missing": [
+        "A03-P002",
+        "A03-P012",
+        "A03-P013",
+        "A03-P014",
+        "A03-P015",
+        "A03-P018",
+        "A03-P019",
+        "A03-P024",
+        "A03-P025",
+        "A03-P026",
+        "A03-P027",
+        "A03-P028"
+      ],
+      "duplicates": [],
+      "unassigned": [],
+      "prerequisites": "A04 requires A02 REVIEWED + A03. A03 not centrally reviewed. Missing lists concern other branches. S1 evidence in packages.",
+      "next": "A04-P003 erst nach vollständiger Bestätigung. Sämtliche späteren S1-Gebiete hängen transitiv von A03 ab."
+    },
+    "review_summary": {
+      "commit": "718abf25ab44f26f1d350228e351917662062b14",
+      "result": "CROSS_CHECKED",
+      "scope": "S1 A03 und AC11-R Nachtrag. 6 Pakete, 38 Dateien, 6640 Zeilen, 346825 Bytes. 38 PASS, 19 FINDING, 7 BLOCKED, 8 N/A. Fünf weitere Berichte unverändert gegenüber 552e97e8. 3 CSV mit Originalspalten und 38/6/5 eindeutigen Datensätzen, Pfadbezüge passend. Nur S1 geändert. Keine offenen Beanstandungen. Restgrenzen je Paket bleiben, keine technische Freigabe."
+    }
   }
 }
