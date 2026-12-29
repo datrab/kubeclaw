@@ -146,11 +146,11 @@
     },
     {
       "id": "A05-P005",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A06-P001",
@@ -306,51 +306,51 @@
     },
     {
       "id": "A15-P011",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A15-P013",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A15-P015",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A15-P021",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A15-P022",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A15-P027",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "D-Proben und Gegenprüfung"
     },
     {
       "id": "A16-P004",
@@ -1141,7 +1141,7 @@
   },
   "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
   "state": "IN_PROGRESS",
-  "resume": "A03 und A04 je 28/28. A05 und A15 verfügbar.",
+  "resume": "A05/A15, danach A19 (A01 zentral, A03 und A04 siehe Gates)",
   "a03_gate": {
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
