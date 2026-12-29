@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A20-P001 bis P029 (nur sieben S2-Pakete) Gegenprüfung",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -1198,10 +1198,16 @@
     },
     {
       "id": "A20-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P001.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "9a185a2b6aadd7602008f5d4ac0284e61de5ca6f",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "root",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. AC001-A/B, Helm 3.22.2 und continuous 7/7. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "9a185a2b6aadd7602008f5d4ac0284e61de5ca6f",
       "criteria": [
         "PASS",
@@ -1220,10 +1226,16 @@
     },
     {
       "id": "A20-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P009.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "6fe78b2929fb1bade0521fcb4e8bb96b445322d8",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "root",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. Elf gepinnte Blobs, Plattformprofil, readAllNamespaces abgelehnt und bearerSecret Einzeloverride nur im Mount. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "6fe78b2929fb1bade0521fcb4e8bb96b445322d8",
       "criteria": [
         "PASS",
@@ -1242,10 +1254,16 @@
     },
     {
       "id": "A20-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P011.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "6996e08e7849c2301fb23a7af35d81c6e7aa73dd",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "prism",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. Prism CI lint/template und Native 1/1, AX41 40 Objekte, -1 Studio + 5 mutable DB-Referenzen, Worker-Abweisung und drei rote Ingestion-Tests bestätigt. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "6996e08e7849c2301fb23a7af35d81c6e7aa73dd",
       "criteria": [
         "PASS",
@@ -1264,10 +1282,16 @@
     },
     {
       "id": "A20-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P013.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "aa510d3df72285fff50a61747ed172ae8fb35108",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "prism",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. 40/49 per js-yaml exakt, Runner-Vertrag statisch nachvollzogen, 3/3 Produktentscheidungen und 3/3 rote Ingestion, Recovery-Wellen, Migrationsfrist. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "aa510d3df72285fff50a61747ed172ae8fb35108",
       "criteria": [
         "PASS",
@@ -1286,10 +1310,16 @@
     },
     {
       "id": "A20-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P017.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "e7f0cc2f262efa62b7b05b0955cbaf54167caa6a",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "buster",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. 159 Go-Tests inkl. Unterfälle und Zusatzproben. 54/82 Teilmenge und AC1–5 inklusive Mutante erneut bestätigt. Ops-Payload mit ausgetauschtem Fixture. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "e7f0cc2f262efa62b7b05b0955cbaf54167caa6a",
       "criteria": [
         "PASS",
@@ -1308,10 +1338,16 @@
     },
     {
       "id": "A20-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P021.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "bfdb22461ec88621bd4a1c9bfb92893ac1db1327",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "root",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. --check inkl. positiv und Drift an ps-registration/ps-delivery per Kommentar, sechs Projektzuordnungen. K08 BLOCKED. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "bfdb22461ec88621bd4a1c9bfb92893ac1db1327",
       "criteria": [
         "PASS",
@@ -1330,10 +1366,16 @@
     },
     {
       "id": "A20-P029",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A20-P029.md",
-      "review": null,
-      "remaining": "Gesamtprüfung ausstehend. Grenzen und Wiedereinstieg im Bericht.",
+      "review": {
+        "commit": "aea00adb072b904435f4ba913ad07cd6fa3d3dba",
+        "result": "CROSS_CHECKED",
+        "reviewer": "review",
+        "author": "root",
+        "scope": "Gesamtprüfung c08259630d75bc29d42e37c52e012b42444687d3 · K01–K12, Quellen, CSV und Zähler. Vollständiger check, Selection-Drift, Household-Ablehnung, 7/7 continuous, Nova-Provenienzlöschung wirkungslos, Prism-Duplikat und Namespaceablehnungen reproduziert. Grenzen siehe A20.review."
+      },
+      "remaining": "Restgrenzen und nächste Nachweise im Bericht und A20.review.limits.",
       "evidence_commit": "aea00adb072b904435f4ba913ad07cd6fa3d3dba",
       "criteria": [
         "PASS",
@@ -2092,14 +2134,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 39,
+    "cross_checked": 46,
     "criteria": {
       "PASS": 354,
       "FINDING": 146,
       "BLOCKED": 40,
       "N/A": 12
     },
-    "pending_review": 7
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -2434,7 +2476,8 @@
     "A07 Receipt nach unterbrochenem Append und echte Wiederholung mit Node 26.15.0 offen.",
     "A16 Externe Nutzer und effektive Rollenrechte kontrollieren.",
     "A17 Hostzustellung, Replay, dauerhaften Cursor und Archivlesbarkeit nachweisen.",
-    "A18 Linux mit AF_UNIX, Go-Archivprüfung, HTTPS-Fehler und Image-Reproduktion nachholen."
+    "A18 Linux mit AF_UNIX, Go-Archivprüfung, HTTPS-Fehler und Image-Reproduktion nachholen.",
+    "A20 P021 K08 Admission im freigegebenen Labor prüfen. P013 Runner-Dispatch und tatsächliche Zusatzregeln offen. Keine technische Freigabe."
   ],
   "dependencies": {
     "A03": [],
@@ -2518,8 +2561,8 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
-  "resume": "Nur Gegenprüfung A20. Danach Stopp.",
+  "state": "SCOPE_COMPLETE",
+  "resume": "Stopp nach sieben S2-Paketen A20. Kein Folgeauftrag.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -3520,11 +3563,11 @@
   "last_heads_before_status": [
     "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
-    "dc6a32b7b9f25914d95da33cae798f354f8c48d7",
-    "89461540d2d685c5088cc105ca5c2c8d3a10576c",
-    "841f742de99b0d96167a3a85900bb2de3c5857af",
-    "926349967999b3e41ff3ead4ee059367d42e4597"
+    "ef47d3d000c2d5d9fe9d2db8cbb29ce9cbc9eedc",
+    "c08259630d75bc29d42e37c52e012b42444687d3",
+    "89ccd5a032a5ac41e84834a128a390f84f91cf3e",
+    "7402e6178b1845fd3a042bbab9100455ccbb7576",
+    "e593eed942fa56a5da9e59e23df649ec74fb5f7d"
   ],
   "recheck_required": [],
   "scope_note": "R2 bleibt für die ersten 29 Pakete gültig. Ergänzung nur S2 A07, A16, A17, A18 auf D. REVIEWED in CSV bezeichnet die Inhaltsprüfung. Unabhängige Urteile und Belegstände hier. Keine technische Freigabe.",
@@ -5867,6 +5910,14 @@
     },
     "new_findings": 14,
     "drift": "D → E 39 Pfade, direkt P029 selection.json. Controller main.go, Preview-Egress, Buster-Overlay, GitOps-Skripte und neue Bundles ausserhalb der sieben Dateimengen. Keine Übertragung auf E.",
-    "limits": "P021 K08 keine Live-Admission. Keine Deployments. Node lokal 24.24.0, kein Beleg für Node-26-Container. Executor nach lokalen Prüfungen offline. Register und Belegabgleich über GitHub."
+    "limits": "P021 K08 keine Live-Admission. Keine Deployments. Node lokal 24.24.0, kein Beleg für Node-26-Container. Executor nach lokalen Prüfungen offline. Register und Belegabgleich über GitHub.",
+    "review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "review",
+      "commit": "c08259630d75bc29d42e37c52e012b42444687d3",
+      "scope": "Alle sieben Berichte am Gesamtstand identisch zu den Belegcommits. 55/55 Vorgänger am gate_A20-Stand mit GitHub-Blobs erneut geprüft. K01–12 je Paket, 45 OIDs, 4437 Zeilen, 177419 Bytes, 54 PASS / 28 FINDING / 1 BLOCKED / 1 N/A, 14 neue IDs, neun Altverweise, CSV und Summen 46/266 stimmen. Keine Beanstandung, keine technische Freigabe.",
+      "limits": "Nicht erneut ausgeführt: CLI/Provisioning, kompletter 33er Verbund, Backup-Shell und Bridge, Ops-Node-Erzeugung, alle vier P021-Dateientnahmen, separate Release/Scope/Adoption-Suiten, jede Override-Variante. Kein Live-Betrieb, P021 K08 bleibt blockiert."
+    },
+    "last_check": "Reihenfolge wie gate_A20. Alle 55 Vorgänger am letzten Stand identisch zu gate_A20.rows."
   }
 }
