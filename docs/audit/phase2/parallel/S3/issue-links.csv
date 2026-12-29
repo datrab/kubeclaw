@@ -12,3 +12,6 @@ CILIUM-POLICY-EMPTY-001,open,A20,VERIFY,"my-values/infra/cilium-cluster-policies
 IFR-16-001,open,A20,VERIFY,"AX41-Rollen und Worker-Pool besitzen getrennte Limits (1.6–1.7).","A20-P035 AC35-A Last inkl. Sidecars, Disks, Cache und PID messen."
 IFR-04-001,open,A20,VERIFY,"my-values/infra/tailscale-operator-values.yaml:1–22 verlangt Operatorintegration.","A20-P036 AC36-T Operatorrender und externe Referenz, Kontrollweg-Ausfall und Wiedererlangung offen."
 IFR-06-001,open,A20,VERIFY,"my-values/infra/spire-values.yaml:24–48 enthält Serverprofil.","A20-P036 AC36-S SPIRE-Claim bestätigt, Laufzeit und Wiederaufnahme nach Serververlust offen."
+IFR-29-001,open,A20,VERIFY,"scripts/deploy.sh:1292–94,1389 mischt Release- und Betreiberwerte.","A20-P032 AC32-A/D Wertefolge geprüft, öffentlicher Komplett-Render offen."
+DELIVERY-ESO-001,in-progress,A20,VERIFY,"charts/kubeclaw/templates/deployment.yaml:1542,1684 schaltet Reader bedingt zu, Overlay in 1.7 deaktiviert ihn.","A20-P032 AC32-C Reader aus, Rotation und Ablehnung im Labor offen."
+DELIVERY-COST-001,open,A20,VERIFY,"Rollenlimits und getrennte Sidecars (1.7) sind keine Verbrauchsmessung.","A20-P032 AC32-C Requests geprüft, Messung pro Dienst und unter Überlappung offen."
