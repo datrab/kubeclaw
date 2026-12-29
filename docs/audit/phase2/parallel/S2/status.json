@@ -505,11 +505,11 @@
     },
     {
       "id": "A19-P012",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A19-P012.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "f438b1a7cf2ed6b1791db994cbe7fd5d69c28948"
     },
     {
       "id": "A19-P015",
@@ -534,11 +534,11 @@
     },
     {
       "id": "A19-P027",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A19-P027.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "df96cd5799392fe05a2964a00226e5efcf016603"
     },
     {
       "id": "A20-P001",
