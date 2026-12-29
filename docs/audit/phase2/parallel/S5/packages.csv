@@ -25,3 +25,4 @@ A19-P032,A19,docker/runtime-binaries/trivy,1,403,22324,STANDARD,1,REVIEWED,A01 A
 A06-P001,A06,skills/nova,3,35,776,STANDARD,1,REVIEWED,A03 A04 A05,K01-K12,phase2/parallel/S5/A06-P001.md,S5 status.json
 A16-P004,A16,skills/common/plugins/runtime-dispatch,12,770,39806,STANDARD,1,REVIEWED,A04 A06,K01-K12,phase2/parallel/S5/A16-P004.md,S5 status.json
 A18-P002,A18,Artefakte · ops/pod/gh-build,1,611,57725,ARTIFACT,1,REVIEWED,A04 A06,K01-K12,phase2/parallel/S5/A18-P002.md,S5 status.json
+A18-P003,A18,Artefakte · ops/pod/helm-build,1,744,68964,ARTIFACT,1,REVIEWED,A04 A06,K01-K12,phase2/parallel/S5/A18-P003.md,S5 status.json
