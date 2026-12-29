@@ -215,11 +215,16 @@
     },
     {
       "id": "A05-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
       "evidence_commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A05"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A05. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -233,6 +238,10 @@
         "FINDING",
         "PASS",
         "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
       ]
     },
     {
@@ -1486,16 +1495,16 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 9,
-    "open": 138,
-    "checked_files": 65,
-    "lines": 19466,
-    "bytes": 439955,
+    "cross_checked": 10,
+    "open": 137,
+    "checked_files": 77,
+    "lines": 21082,
+    "bytes": 523244,
     "criteria": {
-      "PASS": 73,
-      "FINDING": 15,
+      "PASS": 81,
+      "FINDING": 17,
       "N/A": 18,
-      "BLOCKED": 2
+      "BLOCKED": 4
     }
   },
   "gate": {
@@ -3442,5 +3451,6 @@
     "commit": "62a30381c17535790b4490db43f32718d1212f1c",
     "report": "docs/audit/phase2/parallel/S4/A04-Linux.md",
     "status": "PENDING_REVIEW"
-  }
+  },
+  "review_A05": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen."
 }
