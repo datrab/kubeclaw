@@ -8,3 +8,4 @@ IFR-21-001,in-progress,A19,VERIFY,docker/Dockerfile.nova:7–12 und 264–270 pi
 "DOC-AP08-EFFECT-RECONCILIATION-002","open","A07","VERIFY","AC7-B Wait erneut lesbar, effect-recovery sperrt ungeklärten Effekt","Receipt-Import und Fortsetzung je Adapter belegen"
 "IFR-28-001","open","A18","VERIFY","Getrennte Buildkontexte","Isolierter Neubau und Start beider Digests"
 "DELIVERY-APP-001","in-progress","A18","VERIFY","Nova-Overlay wählt Geräte-Login","Wirksamen Broker pro Rolle bestätigen"
+"DELIVERY-ROLES-001","open","A16","VERIFY","AC16-1-B lokaler Adapter ohne Rollenprüfung","Erlaubte und verweigerte Ziele je Rolle prüfen"
