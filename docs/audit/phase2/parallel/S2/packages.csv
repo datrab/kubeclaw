@@ -1,9 +1,9 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-A03-P004,A03,contracts/delivery-manifest/v3,5,521,30473,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P004.md,CROSS_CHECK
-A03-P009,A03,contracts/pipeline-test-gate/v1,12,2766,95496,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P009.md,CROSS_CHECK
-A03-P007,A03,contracts/pipeline-test-gate/v1,12,318,13813,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P007.md,CROSS_CHECK
-A03-P008,A03,contracts/pipeline-test-gate/v1,12,263,9628,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P008.md,CROSS_CHECK
-A03-P010,A03,contracts/pipeline-test-gate/v1,12,400,17851,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P010.md,CROSS_CHECK
-A03-P011,A03,contracts/pipeline-test-gate/v1,2,15,1126,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P011.md,CROSS_CHECK
-A03-P013,A03,contracts/pipeline-worker-core/v1,5,753,32916,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P013.md,CROSS_CHECK
-A03-P012,A03,contracts/pipeline-worker-core/v1,12,3143,88455,STANDARD,1,PENDING_REVIEW,A01,K01-K12,phase2/parallel/S2/A03-P012.md,CROSS_CHECK
+A03-P004,A03,contracts/delivery-manifest/v3,5,521,30473,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P004.md,Zentrale Integration ausstehend
+A03-P009,A03,contracts/pipeline-test-gate/v1,12,2766,95496,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P009.md,Zentrale Integration ausstehend
+A03-P007,A03,contracts/pipeline-test-gate/v1,12,318,13813,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P007.md,Zentrale Integration ausstehend
+A03-P008,A03,contracts/pipeline-test-gate/v1,12,263,9628,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P008.md,Zentrale Integration ausstehend
+A03-P010,A03,contracts/pipeline-test-gate/v1,12,400,17851,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P010.md,Zentrale Integration ausstehend
+A03-P011,A03,contracts/pipeline-test-gate/v1,2,15,1126,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P011.md,Zentrale Integration ausstehend
+A03-P013,A03,contracts/pipeline-worker-core/v1,5,753,32916,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P013.md,Zentrale Integration ausstehend
+A03-P012,A03,contracts/pipeline-worker-core/v1,12,3143,88455,STANDARD,1,CROSS_CHECKED,A01,K01-K12,phase2/parallel/S2/A03-P012.md,Zentrale Integration ausstehend

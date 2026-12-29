@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A03-P012 Gegenprüfung",
+  "next": "A03 unabhängige Gesamtprüfung",
   "packages": [
     {
       "id": "A03-P004",
@@ -85,10 +85,15 @@
     },
     {
       "id": "A03-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A03-P012.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung, Grenzen siehe Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "de85b65e52852314b144c18a08eb4b5c64a60502",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt, 12 OIDs/3143 Zeilen, K01–K12 9 PASS/3 FINDING, F01 und F02. AC12-A–E wiederholt inkl. Generator-Drift und Bytes, 96 Definitionen, V2 CPU-bytes, V3 2049/13 Tasks und 0, Recovery, 3/3 Reservierungen. Kein echtes cgroup v2 (ENOENT bestätigt), Cluster oder npm ci."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
       "evidence_commit": "de85b65e52852314b144c18a08eb4b5c64a60502"
     },
     {
@@ -1278,6 +1283,12 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 7
+    "cross_checked": 8,
+    "criteria": {
+      "PASS": 66,
+      "FINDING": 29,
+      "BLOCKED": 0,
+      "N/A": 1
+    }
   }
 }
