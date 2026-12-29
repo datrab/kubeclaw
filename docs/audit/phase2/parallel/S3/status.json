@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A05-P006",
+  "next": "A15-P024",
   "packages": [
     {
       "id": "A03-P002",
@@ -171,11 +171,29 @@
     },
     {
       "id": "A05-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A05-P006.md",
+      "evidence_commit": "7b6cdae89693058af192c2cb75047c01649e715e",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "AC05-N, langfristige Kapazität und Wiederanlauf auf einem delegierten Pool.",
+      "original_commit": "7b6cdae89693058af192c2cb75047c01649e715e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A06-P003",
@@ -389,11 +407,29 @@
     },
     {
       "id": "A15-P020",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A15-P020.md",
+      "evidence_commit": "805201d3e1f43a08ab53efbccc7fe550ed3a3cf9",
       "review": null,
-      "remaining": "Paketprüfung und unabhängige Gegenprüfung"
+      "remaining": "IFR-26-001 vollständige Wiederherstellung im separaten Dienst und native Rollenfolge laut S5-A15-P021-F01",
+      "original_commit": "805201d3e1f43a08ab53efbccc7fe550ed3a3cf9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ]
     },
     {
       "id": "A15-P024",
@@ -1532,17 +1568,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 22,
-    "files": 98,
-    "lines": 16755,
-    "bytes": 1144640,
+    "packages": 24,
+    "files": 119,
+    "lines": 18295,
+    "bytes": 1224675,
     "criteria": {
-      "PASS": 200,
-      "FINDING": 47,
-      "BLOCKED": 14,
+      "PASS": 217,
+      "FINDING": 52,
+      "BLOCKED": 16,
       "N/A": 3
     },
-    "findings": 23
+    "findings": 25
   },
   "review_summary": "CROSS_CHECKED für A03-P002, P014, P015, P018 und P019 am Belegcommit 73795c9c0860a48fa1951bd908dfe66efd0b9435. Statuscommit adb417fc82e930c5d080fd38b1973b9b0baadb01 ändert ausschliesslich status.json. Keine Beanstandungen an der Lieferung.\n\nAlle 35 D-Blobs gegen GitHub und Inventar geprüft, 8’922 Zeilen, 498’716 Bytes. Alle 60 Kriterien geprüft, 44 PASS, 15 FINDING, 1 N/A. Sieben Befunde, davon sechs reproduziert und einer statisch bestätigt. Register, Verweise, Zähler und Zuweisung von 152 Paketen mit 768 Dateien stimmen.\n\nWiederholt wurden Prism-Generierung einschliesslich Ajv 8.20.0, Deklarations- und Fehlerfall, 19 Validatoren, Vertrags- und Renderer-Tests, Pakettypprüfung, Digest, Archivgrenzen, alle drei Prism-Vertragsabweichungen, Telemetrie mit und ohne Alias, 122 Schemas, 145 Pflichtfeldentfernungen, 132 Manifestprüfungen, 4’848 Vektoren, 4’793 TypeScript-Einträge, Snapshot, Logger, Drift und Kollision.\n\nArchivsuite nativ 1/5 wegen fsync EPERM, mit Speicher- und Locale-Doppel 4/5 wegen da statt da-DK. Nicht separat wiederholt wurden die vollständige Locale-Matrix über direkte Fixture-Aufrufe, die isolierte Link-Probe, die Integrationstypprüfung, der isolierte fast-uri-Test und der frühere gofmt-Vollnachweis. Go-Rundlauf, vollständige npm-Installation, Browser und Livebetrieb bleiben unbelegt. Keine technische Gesamtfreigabe.",
   "gate": {
@@ -2695,16 +2731,16 @@
       "packages": 6
     },
     "A15": {
-      "packages": 4,
-      "files": 28,
-      "lines": 2175,
-      "bytes": 152919,
+      "packages": 5,
+      "files": 40,
+      "lines": 2736,
+      "bytes": 182754,
       "criteria": {
-        "PASS": 32,
-        "FINDING": 9,
-        "BLOCKED": 7
+        "PASS": 40,
+        "FINDING": 12,
+        "BLOCKED": 8
       },
-      "findings": 4
+      "findings": 5
     },
     "A19": {
       "packages": 7,
@@ -2717,6 +2753,18 @@
         "FINDING": 3
       },
       "findings": 2
+    },
+    "A05": {
+      "packages": 1,
+      "files": 9,
+      "lines": 979,
+      "bytes": 50200,
+      "criteria": {
+        "PASS": 9,
+        "FINDING": 2,
+        "BLOCKED": 1
+      },
+      "findings": 1
     }
   },
   "review_summary_A04": "Gesamturteil CROSS_CHECKED ohne Beanstandung für unveränderten Belegcommit c1eac0effbee9df29d5ec4b1e30fe24b58e5a438, Zuordnung in 8feba6a75254d86b14348e6858c19bd469d5d11e. A04-P005/006/009/015/027/028, Soll gegen Originale D, alle Pfade und 21 OIDs, 2246 Zeilen, 218273 Bytes, Register und Querverweise, 72 Kriterien (48 PASS, 20 FINDING, 2 BLOCKED P005/P015 K10, 2 begründete N/A P028), zehn Befunde (2 P1, 8 P2). A03 28 eindeutige Status-/Prüfcommitpaare konsistent. Eigene Kopien 1035 lokale Kern-Hashes, 48/53 Original- und 36/37 portable Tests, Collector-Teil, 68/23 ohne Diagnose, CLI/AP08-Fehler, cc fehlt + Doppel 0/7, Wrapper api-flow-Abbruch und isoliert TS5011/rootDir, Inventar stale→49/68/1011→Markdown-Drift und Reparatur, Export-/Import-/Cacheproben, 33 Selbstimporte + fehlendes Schema (5 ENOENT), Typprüfungen, Command-Runner-Grenztest, procfs-Doppel inkl. 251 ms, Resolver-Tests inkl. Doppelpfad, Schema/Coordinator, Nova-Rollen 48/49, fehlend/doppelt, Ops-Layouteinzeltest wiederholt. Nicht wiederholt AC15-L echte Kind-/Pipeversuche und Einzelprobe runProcessInput, Vorzustand ohne Observer-Sync sowie Build mit Test-Platzhaltern, Lastmessung nicht exakt repliziert. Kein npm ci, Renderer-Gesamttest, Linux/procfs/cc, Live- oder Deploymentnachweis. Keine Produktfreigabe.",
