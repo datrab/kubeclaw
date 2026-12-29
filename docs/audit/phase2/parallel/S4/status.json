@@ -11,7 +11,7 @@
     "audit/p2-7c07daa1-s4": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s4\",\"documentation_url\":\"https://docs.githu",
     "audit/p2-7c07daa1-s5": "GitHub API error 422: {\"message\":\"No commit found for SHA: audit/p2-7c07daa1-s5\",\"documentation_url\":\"https://docs.githu"
   },
-  "next_package": "A06-P002",
+  "next_package": "A05-P004",
   "packages": [
     {
       "id": "A03-P020",
@@ -215,16 +215,11 @@
     },
     {
       "id": "A05-P004",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
-      "evidence_commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
-      "review": {
-        "reviewer": "independent S4 review",
-        "commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A05"
-      },
-      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A05. Keine technische Freigabe.",
+      "evidence_commit": "e8616d625e9b6ad016ee24690b221c2b071dba88",
+      "review": null,
+      "remaining": "Erneute unabhängige Bestätigung von K07/K11 und Gesamtbericht",
       "criteria": [
         "PASS",
         "PASS",
@@ -232,11 +227,11 @@
         "PASS",
         "PASS",
         "BLOCKED",
-        "PASS",
+        "FINDING",
         "BLOCKED",
         "PASS",
         "FINDING",
-        "PASS",
+        "FINDING",
         "FINDING"
       ],
       "blocked": [
@@ -1625,16 +1620,16 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 23,
-    "open": 124,
-    "checked_files": 132,
-    "lines": 29078,
-    "bytes": 896112,
+    "cross_checked": 22,
+    "open": 125,
+    "checked_files": 120,
+    "lines": 27462,
+    "bytes": 812823,
     "criteria": {
-      "PASS": 217,
-      "FINDING": 23,
+      "PASS": 209,
+      "FINDING": 21,
       "N/A": 25,
-      "BLOCKED": 11
+      "BLOCKED": 9
     }
   },
   "gate": {
@@ -3582,11 +3577,305 @@
     "report": "docs/audit/phase2/parallel/S4/A04-Linux.md",
     "status": "CROSS_CHECKED",
     "reviewer": "independent S4 review",
-    "result": "A04-Linux 62a30381 bestätigt als Nachtrag, K10 FINDING empfohlen. Linux durable-delivery.mts erfolgreich, drei weitere Tests im Wiederholungslauf noch offen, Primärlogs 4× Exit 0. issue-links e749222c mit sechs Einträgen gegen Quellen bestätigt. Keine Beanstandung. Linux A04 durable-attempts.mts ebenfalls wiederholt, Exit 0.",
+    "result": "A04-Linux 62a30381 bestätigt als Nachtrag, K10 FINDING empfohlen. Linux durable-delivery.mts erfolgreich, drei weitere Tests im Wiederholungslauf noch offen, Primärlogs 4× Exit 0. issue-links e749222c mit sechs Einträgen gegen Quellen bestätigt. Keine Beanstandung. Linux A04 durable-attempts.mts ebenfalls wiederholt, Exit 0. Abschliessend A04-Linux nun auch alle vier Persistenzfälle selbst wiederholt, Exit 0 inkl. 3/3 Replay und 2/2 Autorisierung.",
     "issue_links_commit": "e749222cba184d1662ae22e1fa329809f37d8bfc",
     "counts": "Nachtrag separat, ursprünglicher K-Stand bleibt am Belegcommit erhalten."
   },
   "review_A05": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen.",
   "review_A19": "Gesamturteil A19 CROSS_CHECKED für alle 7 zugewiesenen Pakete an den unveränderten evidence_commits des Stands 949b48a66648939102d16fa69f23a4643f25e616. 11 Dateien, 5’306 Zeilen, 186’235 Bytes. 77 PASS, 6 N/A, 1 FINDING. CSV und Zähler korrekt. Wiederholt direkte Versions-/Lockbindung aller npm-Einträge, Integritätsstruktur, Modul-/Summenzählung, 73 runc-Zusatzzeilen nach Bericht, 10-Pin-Generierung, Terraform-Widerspruch. Keine eigenen npm-Installationen, Netzwerkauflösung, nativen Builds, Binär- oder Imagetests. runc-Binärabnahme und Versionsaufrufe staticcheck/govulncheck offen.",
-  "review_A15": "Abschlussurteil A15 CROSS_CHECKED alle sechs evidence_commits des Stands da58a323a1e960f667165713d2a747261e2b362b einschliesslich P029 ff24e568. 44 Dateien, 2’690 Zeilen, 186’633 Bytes. 59 PASS, 1 N/A, 5 FINDING, 7 BLOCKED. CSV und K-Zähler korrekt. Wiederholt isolierte JS-Regeln für Wait-Aussteller, Parserdefaults, Status-Projektion, 180-Tage-Halbierung, gebrochenes Limit, Fixture-Kreuztausch 2×39 Bytes. Chart, Pool, Postgres-Aufrufer an D geprüft. Keine eigene vollständige DB-, HTTP-, Helm-, Archiv-, PGlite- oder Kernel-Suite. Keine Beanstandung."
+  "review_A15": "Abschlussurteil A15 CROSS_CHECKED alle sechs evidence_commits des Stands da58a323a1e960f667165713d2a747261e2b362b einschliesslich P029 ff24e568. 44 Dateien, 2’690 Zeilen, 186’633 Bytes. 59 PASS, 1 N/A, 5 FINDING, 7 BLOCKED. CSV und K-Zähler korrekt. Wiederholt isolierte JS-Regeln für Wait-Aussteller, Parserdefaults, Status-Projektion, 180-Tage-Halbierung, gebrochenes Limit, Fixture-Kreuztausch 2×39 Bytes. Chart, Pool, Postgres-Aufrufer an D geprüft. Keine eigene vollständige DB-, HTTP-, Helm-, Archiv-, PGlite- oder Kernel-Suite. Keine Beanstandung.",
+  "gate_at_entry": {
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "11848624bd4dab2b6903a260135ec206788a4315",
+      "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+      "ba4df918039f621360a1d15befafb32fc6c619fe",
+      "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+      "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93"
+    ],
+    "A03": {
+      "out": {
+        "A03-P005": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P016": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P001": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P017": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P006": [
+          1,
+          "552e97e827c19ff52a5090ec62e0921506586d69"
+        ],
+        "A03-P003": [
+          1,
+          "718abf25ab44f26f1d350228e351917662062b14"
+        ],
+        "A03-P011": [
+          2,
+          "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6"
+        ],
+        "A03-P009": [
+          2,
+          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b"
+        ],
+        "A03-P004": [
+          2,
+          "15dcff68f441d98dff926f72ce721ccac87df9f9"
+        ],
+        "A03-P007": [
+          2,
+          "121020fe3f082011a459bc2ecc636ac8d3ead035"
+        ],
+        "A03-P008": [
+          2,
+          "121020fe3f082011a459bc2ecc636ac8d3ead035"
+        ],
+        "A03-P010": [
+          2,
+          "e9c658c6de4079a4d9d93dcb453dd6963886d202"
+        ],
+        "A03-P013": [
+          2,
+          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
+        ],
+        "A03-P012": [
+          2,
+          "de85b65e52852314b144c18a08eb4b5c64a60502"
+        ],
+        "A03-P015": [
+          3,
+          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
+        ],
+        "A03-P002": [
+          3,
+          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
+        ],
+        "A03-P018": [
+          3,
+          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
+        ],
+        "A03-P019": [
+          3,
+          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
+        ],
+        "A03-P014": [
+          3,
+          "73795c9c0860a48fa1951bd908dfe66efd0b9435"
+        ],
+        "A03-P020": [
+          4,
+          "7676074e8d28c9ef8eae91433296d678ad7457cf"
+        ],
+        "A03-P021": [
+          4,
+          "7676074e8d28c9ef8eae91433296d678ad7457cf"
+        ],
+        "A03-P023": [
+          4,
+          "7676074e8d28c9ef8eae91433296d678ad7457cf"
+        ],
+        "A03-P022": [
+          4,
+          "7676074e8d28c9ef8eae91433296d678ad7457cf"
+        ],
+        "A03-P028": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ],
+        "A03-P027": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ],
+        "A03-P026": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ],
+        "A03-P025": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ],
+        "A03-P024": [
+          5,
+          "9bae79caa9ad87728900d2999be5a7baf9e5fa9c"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "A04": {
+      "out": {
+        "A04-P014": [
+          1,
+          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c"
+        ],
+        "A04-P003": [
+          1,
+          "914ee18c0a0f582121a49ed7e6fb379d62cbf055"
+        ],
+        "A04-P011": [
+          1,
+          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23"
+        ],
+        "A04-P012": [
+          1,
+          "cd7f8973802aa93aa972f7b26d16f6400131e5a4"
+        ],
+        "A04-P023": [
+          1,
+          "b151304636ba8a04e656a99bdf0a2eb98df02f6c"
+        ],
+        "A04-P020": [
+          1,
+          "bfa8afbb28320f20241e094df829a998a927f5a2"
+        ],
+        "A04-P019": [
+          2,
+          "fe4311a93240864d368a476303d1c6cb01007ba5"
+        ],
+        "A04-P026": [
+          2,
+          "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
+        ],
+        "A04-P021": [
+          2,
+          "8ca81ffd3c30f947557b1a56366d56b2fd9537a4"
+        ],
+        "A04-P024": [
+          2,
+          "8000aa54a47e5af2039db6dec90725110e63855a"
+        ],
+        "A04-P018": [
+          2,
+          "13addb197880bd271c3fb2b7c852543bd6198794"
+        ],
+        "A04-P010": [
+          2,
+          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
+        ],
+        "A04-P015": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P027": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P005": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P009": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P028": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P006": [
+          3,
+          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438"
+        ],
+        "A04-P008": [
+          4,
+          "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
+        ],
+        "A04-P013": [
+          4,
+          "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+        ],
+        "A04-P002": [
+          4,
+          "42a679a3611f00371fa37d01447e3e38e06db891"
+        ],
+        "A04-P004": [
+          4,
+          "6fc465a83bc1e62ba354873c69398b56999c1faa"
+        ],
+        "A04-P022": [
+          4,
+          "b87b56f60b11e81478116df6d17b8fec55c6551a"
+        ],
+        "A04-P001": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P016": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P025": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P007": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ],
+        "A04-P017": [
+          5,
+          "a4c6558072b23a7e75233b12ef2cef993f526eef"
+        ]
+      },
+      "bad": [],
+      "missing": []
+    },
+    "result": "56/56 bestätigt auf D. Abstammung, unveränderte Berichte, OIDs und K01–12 kontrolliert."
+  },
+  "dependency_review": {
+    "ref": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "80b0ea824bd1ba4793614891dccfeffa93bf1183",
+      "9260d01b853147e43a6c98b0188cd9808439446f",
+      "cdfcf45f295fd7e353fb67794fee65eec1c2245f",
+      "5af2b502c13bf249941d2cd260c785b458bdbc36",
+      "b10266f1285d0a3bd66b08b67c79ef154d481e6e"
+    ],
+    "reviewer": "independent S4 review",
+    "verdict": "S5 b10266f1 aktuell 23 zurückgestellt, 0 CROSS_CHECKED. A03 und A04 nun je 23/28. Es fehlen genau A03-P024…028 und A04-P001,007,016,017,025. Weitere abhängige Abschlüsse sperren, auch A06 etc. S4-Prüfurteile und Commitstände erhalten, eigene A04/A05/A15/A19 explizit nur historisch unabhängig geprüft, vor erneuter Freigabe den Übergang abgleichen. S4-A03 bleibt direkt über A01 gültig. Kein fachlicher Widerspruch in den Überschneidungen: S5-P025–027 bestätigen alle vier S4-Telemetriebefunde. S5-A19 P007/P029 K11 BLOCKED bzgl. ausgelieferter Binärbytes ist engerer Belegumfang als lokale S4-Buildproben."
+  },
+  "previous_A05": {
+    "id": "A05-P004",
+    "status": "CROSS_CHECKED",
+    "report": "docs/audit/phase2/parallel/S4/A05-P004.md",
+    "evidence_commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
+    "review": {
+      "reviewer": "independent S4 review",
+      "commit": "64a8109d43e55f7d27ba1d6b13501286a255c517",
+      "result": "CROSS_CHECKED",
+      "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A05"
+    },
+    "remaining": "Grenzen und offene Befunde siehe Bericht und review_A05. Keine technische Freigabe.",
+    "criteria": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "BLOCKED",
+      "PASS",
+      "BLOCKED",
+      "PASS",
+      "FINDING",
+      "PASS",
+      "FINDING"
+    ],
+    "blocked": [
+      "K06",
+      "K08"
+    ],
+    "verdict": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen."
+  },
+  "dependency_hold": "A04, A05, A15, A19 nur historisch geprüfte Belege. S5-Neubewertung vor weiterer Freigabe prüfen."
 }
