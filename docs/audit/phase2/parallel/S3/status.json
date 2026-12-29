@@ -105,11 +105,11 @@
     },
     {
       "id": "A05-P006",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A05-P006.md",
-      "evidence_commit": null,
+      "evidence_commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K08, K10",
       "criteria": [
         "PASS",
         "PASS",
@@ -117,8 +117,8 @@
         "PASS",
         "PASS",
         "FINDING",
-        "PASS",
-        "PASS",
+        "FINDING",
+        "BLOCKED",
         "FINDING",
         "BLOCKED",
         "PASS",
@@ -130,11 +130,11 @@
     },
     {
       "id": "A06-P003",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A06-P003.md",
-      "evidence_commit": null,
+      "evidence_commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1481,9 +1481,9 @@
     "lines": 18594,
     "bytes": 1242693,
     "criteria": {
-      "PASS": 239,
-      "FINDING": 60,
-      "BLOCKED": 10,
+      "PASS": 237,
+      "FINDING": 61,
+      "BLOCKED": 11,
       "N/A": 3
     },
     "findings": 28
@@ -1494,7 +1494,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
       "audit/p2-7c07daa1-s2": "2d14a160922d04e8042367e531e5a6d3a261875c",
-      "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+      "audit/p2-7c07daa1-s3": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
@@ -2733,8 +2733,6 @@
   "state": "IN_PROGRESS",
   "by_area": {
     "A03": {
-      "assigned": 152,
-      "assigned_files": 768,
       "packages": 5,
       "files": 35,
       "lines": 8922,
@@ -2789,9 +2787,9 @@
       "lines": 979,
       "bytes": 50200,
       "criteria": {
-        "PASS": 9,
-        "FINDING": 2,
-        "BLOCKED": 1
+        "PASS": 7,
+        "FINDING": 3,
+        "BLOCKED": 2
       },
       "findings": 1
     },
