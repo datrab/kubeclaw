@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A19-P001",
+  "next": "A15-P026",
   "packages": [
     {
       "id": "A03-P002",
@@ -694,16 +694,11 @@
     },
     {
       "id": "A15-P026",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A15-P026.md",
       "evidence_commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
-      "review": {
-        "reviewer": "dtcheck",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[de674790e0633028d6ff40bc02f67e216e8b142e]"
-      },
-      "remaining": "Grenzen und Empfehlungen siehe Bericht",
+      "review": null,
+      "remaining": "Geänderte Registerzeile F02 nochmals abgleichen",
       "criteria": [
         "PASS",
         "PASS",
@@ -786,15 +781,12 @@
     },
     {
       "id": "A19-P001",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A19-P001.md",
-      "evidence_commit": null,
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K07, K09, K12",
       "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
         "PASS",
         "PASS",
         "PASS",
@@ -803,71 +795,84 @@
         "PASS",
         "BLOCKED",
         "PASS",
-        "PASS"
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "BLOCKED"
       ],
       "blocked": [
-        "K10"
+        "K07",
+        "K09",
+        "K12"
       ]
     },
     {
       "id": "A19-P013",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A19-P013.md",
-      "evidence_commit": null,
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K06, K08, K09, K10, K11, K12",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
         "BLOCKED",
-        "PASS",
-        "PASS"
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED"
       ],
       "blocked": [
-        "K10"
+        "K06",
+        "K08",
+        "K09",
+        "K10",
+        "K11",
+        "K12"
       ]
     },
     {
       "id": "A19-P018",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A19-P018.md",
-      "evidence_commit": null,
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K06, K08, K09, K10, K11",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
         "BLOCKED",
-        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
         "FINDING"
       ],
       "blocked": [
-        "K10"
+        "K06",
+        "K08",
+        "K09",
+        "K10",
+        "K11"
       ]
     },
     {
       "id": "A19-P019",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A19-P019.md",
-      "evidence_commit": null,
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K09",
       "criteria": [
-        "PASS",
         "PASS",
         "PASS",
         "PASS",
@@ -878,46 +883,21 @@
         "PASS",
         "BLOCKED",
         "PASS",
+        "PASS",
         "PASS"
       ],
       "blocked": [
-        "K10"
+        "K09"
       ]
     },
     {
       "id": "A19-P020",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A19-P020.md",
-      "evidence_commit": null,
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K07, K08, K09, K11",
       "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS",
-        "PASS"
-      ],
-      "blocked": []
-    },
-    {
-      "id": "A19-P025",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S3/A19-P025.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
-      "criteria": [
-        "PASS",
-        "PASS",
-        "PASS",
         "PASS",
         "PASS",
         "PASS",
@@ -925,32 +905,68 @@
         "PASS",
         "PASS",
         "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
         "PASS",
+        "BLOCKED",
         "PASS"
       ],
       "blocked": [
-        "K10"
+        "K07",
+        "K08",
+        "K09",
+        "K11"
       ]
     },
     {
-      "id": "A19-P034",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S3/A19-P034.md",
-      "evidence_commit": null,
+      "id": "A19-P025",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P025.md",
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "review": null,
-      "remaining": "Neubewertung K01–K12 und unabhängige Gegenprüfung",
+      "remaining": "K06, K08, K09, K10, K11, K12",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09",
+        "K10",
+        "K11",
+        "K12"
+      ]
+    },
+    {
+      "id": "A19-P034",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A19-P034.md",
+      "evidence_commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+      "review": null,
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
+      "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "PASS",
         "FINDING",
         "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
         "FINDING"
       ],
       "blocked": []
@@ -1756,12 +1772,12 @@
     "lines": 18594,
     "bytes": 1242693,
     "criteria": {
-      "PASS": 203,
-      "FINDING": 78,
-      "BLOCKED": 23,
-      "N/A": 8
+      "PASS": 176,
+      "FINDING": 84,
+      "BLOCKED": 43,
+      "N/A": 9
     },
-    "findings": 28
+    "findings": 29
   },
   "gate": {
     "heads": {
@@ -1769,7 +1785,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "35172db571da0169b6f9589049a714d4d71be6e7",
       "audit/p2-7c07daa1-s2": "159a372099e06c39ce98bf2cac8cd0bf2bf218fa",
-      "audit/p2-7c07daa1-s3": "41a7e0ed7c488750beadfa550d2818538c51c681",
+      "audit/p2-7c07daa1-s3": "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
     },
@@ -2054,10 +2070,6 @@
       {
         "id": "A15-P025",
         "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A15-P026",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
       }
     ],
     "missing_by_area": {
@@ -2213,6 +2225,7 @@
         "A15-P017",
         "A15-P018",
         "A15-P023",
+        "A15-P026",
         "A15-P028",
         "A15-P030"
       ],
@@ -2837,7 +2850,7 @@
         "A23"
       ]
     },
-    "next": "A19-P001",
+    "next": "A15-P026",
     "resume": "DT-Labs-Neubewertung vor weiterer Gebietsfreigabe. Alle sieben Spitzen, Nachträge, Urteile, Soll-IDs und Belegcommits erneut prüfen. Exakte Lücken in missing_by_area. Nach A06 auch A16, A17 und A18 prüfen.",
     "available": [],
     "open_by_area": {
@@ -2958,11 +2971,12 @@
       "lines": 3412,
       "bytes": 274732,
       "criteria": {
-        "PASS": 76,
-        "BLOCKED": 5,
-        "FINDING": 3
+        "PASS": 49,
+        "BLOCKED": 25,
+        "FINDING": 9,
+        "N/A": 1
       },
-      "findings": 2
+      "findings": 3
     },
     "A05": {
       "packages": 1,
