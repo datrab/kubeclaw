@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A07-P001",
+  "next": "A17-P006",
   "packages": [
     {
       "id": "A03-P002",
@@ -392,11 +392,16 @@
     },
     {
       "id": "A07-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A07-P001.md",
-      "evidence_commit": "0acc17d8a46c2c702bc20afe36c537ec0c09732a",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "6dc877bb83154de8a4ba65517145a70ac0716a7c",
+      "review": {
+        "reviewer": "review",
+        "commit": "6dc877bb83154de8a4ba65517145a70ac0716a7c",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 8 D-OIDs, K01–12, 4 CSV, AC und F01–03. Node 24.24: 4096 Store, 8192 maxArtifact, gültiger und übergrosser Put, zwei Records, Latest alter Wert. Bei 8192 Retry mit Checkpoint 5002 Bytes, korrekte alte Ref gelesen, falsche Grösse abgelehnt. Boundary erfolgreich. Live-Test und Build beim Prüfer Exit 137. AC07-C und genaue k/k/k2/k3-Folge nur Quellenabgleich."
+      },
+      "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "criteria": [
         "PASS",
         "FINDING",
@@ -737,35 +742,104 @@
     },
     {
       "id": "A16-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A16-P002.md",
+      "evidence_commit": "2413b7b038779f887be45f10b7e7133c0721adc8",
+      "review": {
+        "reviewer": "review",
+        "commit": "2413b7b038779f887be45f10b7e7133c0721adc8",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 4 D-OIDs, zwölf K, AC, F01/F02 und vier CSV. Node 24.24 receiverReceipt mit synthetischem invokeConfidential, Body {}, deliveryId delivery. GET, Digest und Signatur geprüft, 200 absent und accepted korrekt, 201, 513 und unbekannter Status verweigert, String 200 akzeptiert. Fremddigest und 512 nur Entscheidungsabgleich. Operator-/Reliability-Läufe, Build und AC16-T nicht separat erfolgreich wiederholt."
+      },
+      "remaining": "K06 K09 K11",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A17-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A17-P006.md",
+      "evidence_commit": "750f7537f4041147edd08333e40ae1bf134f3f8b",
       "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A17-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A17-P010.md",
+      "evidence_commit": "a4882a2f6540056fbf3d9e8d7b7b914e9d1cd1e7",
       "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A17-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A17-P013.md",
+      "evidence_commit": "adfc114a8bdf3e625e7fc976c13a6f56229640bf",
       "review": null,
-      "remaining": "Technik und unabhängige Gegenprüfung"
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A18-P008",
@@ -1822,17 +1896,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 26,
-    "files": 123,
-    "lines": 18594,
-    "bytes": 1242693,
+    "packages": 31,
+    "files": 157,
+    "lines": 20911,
+    "bytes": 1332360,
     "criteria": {
-      "PASS": 176,
-      "FINDING": 84,
-      "BLOCKED": 43,
+      "PASS": 198,
+      "FINDING": 119,
+      "BLOCKED": 46,
       "N/A": 9
     },
-    "findings": 29
+    "findings": 42
   },
   "gate": {
     "heads": {
@@ -2011,6 +2085,40 @@
         "FINDING": 5
       },
       "findings": 1
+    },
+    "A07": {
+      "packages": 1,
+      "files": 8,
+      "lines": 540,
+      "bytes": 22163,
+      "criteria": {
+        "PASS": 5,
+        "FINDING": 7
+      },
+      "findings": 3
+    },
+    "A16": {
+      "packages": 1,
+      "files": 4,
+      "lines": 560,
+      "bytes": 21062,
+      "criteria": {
+        "PASS": 4,
+        "FINDING": 5,
+        "BLOCKED": 3
+      },
+      "findings": 2
+    },
+    "A17": {
+      "packages": 3,
+      "files": 22,
+      "lines": 1217,
+      "bytes": 46442,
+      "criteria": {
+        "PASS": 13,
+        "FINDING": 23
+      },
+      "findings": 8
     }
   },
   "gate_notice": {
@@ -3277,5 +3385,6 @@
       "BLOCKED → BLOCKED": 7,
       "BLOCKED → PASS": 2
     }
-  }
+  },
+  "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review."
 }
