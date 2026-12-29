@@ -165,3 +165,4 @@ ops/pod/shell.sh,100755,blob,f4fb4d3561735ed49844af9c5a4e34a6ed64cff8,1005,21,A1
 ops/pod/supervisor.py,100644,blob,aad504dc12edbb77a52fd6c9fe612680ef5e089a,4852,125,A18,CODE,ops/pod,A18-P008,CLASSIFIED,REVIEWED,"Ops-Deployment und CI","Helm und MCP",phase2/parallel/S3/A18-P008.md
 ops/pod/test-image.sh,100755,blob,cc4130cf881c420928f31a110667b50934b40d62,3246,55,A18,CODE,ops/pod,A18-P008,CLASSIFIED,REVIEWED,"Ops-Deployment und CI","Helm und MCP",phase2/parallel/S3/A18-P008.md
 ops/pod/verify.py,100644,blob,b19aeb2f0fda04c6a6b8ce55e3309096ab90f995,1997,33,A18,CODE,ops/pod,A18-P008,CLASSIFIED,REVIEWED,"Ops-Deployment und CI","Helm und MCP",phase2/parallel/S3/A18-P008.md
+ops/pod/helm-build/go.mod,100644,blob,dd84d89a6ae87fcd0956a0e6611d0c8114aa8996,9072,183,A18,BUILD,ops/pod/helm-build,A18-P010,CLASSIFIED,REVIEWED,"Helm-Build im Ops-Dockerfile","go.sum und versions.json",phase2/parallel/S3/A18-P010.md
