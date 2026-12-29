@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A19-P005",
+  "next": "A07-P002",
   "packages": [
     {
       "id": "A03-P004",
@@ -1802,17 +1802,24 @@
       "N/A": 7
     }
   },
-  "review_summary": {},
+  "review_summary": {
+    "R2": {
+      "commit": "1704313df257cfdc5a1bf6f813647050a6d25110",
+      "reviewer": "kontrolle",
+      "result": "CROSS_CHECKED",
+      "scope": "Alle 29 Berichte unverändert gegenüber den einzeln gegengeprüften Belegcommits, review.commit und evidence_commit sowie Kriterien stimmen je Paket. D und B, 161/161 OIDs, 16231 Zeilen, 879646 Bytes, 29 Blöcke, 348 K-Werte 237 PASS/81 FINDING/23 BLOCKED/7 N/A. DT-Labs-R2.md 29 Vergleichszeilen, 39 Änderungen gegenüber 273/62/8/5 einzeln nachgerechnet. Vier CSV mit Originalbreiten, 161/29/33/6 eindeutige Schlüssel, 31 S2-Befunde plus Q003/Q005, lokale F-Kurzverweise aufgelöst, zwei A19-Verbraucher gegen D, sechs Issue-IDs/Status/Gebiet gegen B bestätigt. 124 weitere Pakete OPEN. Eigenständig wiederholt u.a. Manifest, Ajv, skipped, Grenze 1024/1025, Resource-Einheit, Redis 3/3, native Race in User-Namespace, echte Bridge gegen lokalen Dienst, Puck, Go-Pin, CLI und 12 Drifts. Keine vollständigen neuen Sammel-, Browser-, Provider-, Forge-, Cluster-, Image-/APT-, Go-Binär- oder pg_restore-Läufe. PGlite dump/load und A05-tsc beim Prüfer 137, Autorenläufe geprüft. buildkitd ohne Ergebnis. Historisches Gate nicht als aktuelle Nachbarfreigabe gewertet. Keine technische Gesamtfreigabe."
+    }
+  },
   "gate": {
     "A03": {
       "area": "A03",
       "heads": {
-        "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-        "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-        "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+        "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+        "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
         "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
         "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-        "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
         "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
       },
       "expected": [
@@ -1848,98 +1855,98 @@
       "confirmed": {
         "A03-P001": [
           "S1",
-          "552e97e827c19ff52a5090ec62e0921506586d69",
-          "e96b17de34676798aae8506649aedf6247956a91"
+          "35172db571da0169b6f9589049a714d4d71be6e7",
+          "cf4b2dbc20f481860a9639b5b207202675797426"
         ],
         "A03-P003": [
           "S1",
-          "718abf25ab44f26f1d350228e351917662062b14",
-          "4806947fe3e8f23de32d887c83d27c5ac0e1cd7c"
+          "35172db571da0169b6f9589049a714d4d71be6e7",
+          "30c5ec29b34c0e0220c0b06c609c1448097b4db5"
         ],
         "A03-P005": [
           "S1",
-          "552e97e827c19ff52a5090ec62e0921506586d69",
-          "7f8fc069907512d5681f2e5b0ff650c3cc24f18c"
+          "35172db571da0169b6f9589049a714d4d71be6e7",
+          "73dff7b1d9e6de1fcb6109ba32d00291c9448060"
         ],
         "A03-P006": [
           "S1",
-          "552e97e827c19ff52a5090ec62e0921506586d69",
-          "94d08d281315553dbd1780457d386610d26ed9a9"
+          "35172db571da0169b6f9589049a714d4d71be6e7",
+          "3462f242a1cb884be88648b765bffa793b13b94a"
         ],
         "A03-P016": [
           "S1",
-          "552e97e827c19ff52a5090ec62e0921506586d69",
-          "c466c8ced4f8dc87d1e45aefc21520dd5ac19fcb"
+          "35172db571da0169b6f9589049a714d4d71be6e7",
+          "85eae633d8668fb721aba76873586067501569c8"
         ],
         "A03-P017": [
           "S1",
-          "552e97e827c19ff52a5090ec62e0921506586d69",
-          "1624a312a23b0d6f679c8a52c6dc9249b70b4a8d"
+          "35172db571da0169b6f9589049a714d4d71be6e7",
+          "a35335415d264de0e2b2fbad60fc80ba308dbbaf"
         ],
         "A03-P004": [
           "S2",
-          "15dcff68f441d98dff926f72ce721ccac87df9f9",
-          "35a10d19891f2cb4d2b523b67c89f9917e756601"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "261afdf5b1477d5306f4e45f3d5345bb49555cec"
         ],
         "A03-P007": [
           "S2",
-          "121020fe3f082011a459bc2ecc636ac8d3ead035",
-          "101ad2bddf352eb6a2bb7cad86c44ab26258a84d"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "9b00b81ecb58a0256065e3d7da732d3ebb4f2477"
         ],
         "A03-P008": [
           "S2",
-          "121020fe3f082011a459bc2ecc636ac8d3ead035",
-          "4ede33db00160e1916b7a0a7727abda6717b6cd1"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "1960ba537a25a2fe4281c0be1ad751ca7b727698"
         ],
         "A03-P009": [
           "S2",
-          "2efcf6a783b4f135a9d83e3f4e67c90a79aef77b",
-          "fa663cad9aae017ad5da764dec5f5e95e80d25b1"
+          "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "35538ea9afe0b4ff93bdb09823de6ac1bd038948"
         ],
         "A03-P010": [
           "S2",
-          "e9c658c6de4079a4d9d93dcb453dd6963886d202",
-          "27e267596b169fce870392b27a318e955e749a75"
+          "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "030e753dfd1217974513c9c6f2f4dc696f26b35c"
         ],
         "A03-P011": [
           "S2",
-          "4b2f7cbbbcb0f7bc0be362b7a86cccf7ad4707c6",
-          "7c03194b5c00b59bbd1538106e2727ab3faa2591"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "0068e17bca34a21f88dd3f2d3d999c46acb439ab"
         ],
         "A03-P012": [
           "S2",
-          "de85b65e52852314b144c18a08eb4b5c64a60502",
-          "180380ccabf310fbd96d0e39442f56bfbc7554ab"
+          "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "59a44990a7b6e8bcc9017c9e5e52c1ad659d5fa5"
         ],
         "A03-P013": [
           "S2",
-          "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
-          "4190c0ab5233ed81e48dd09d1e18a0dcbb3d10d4"
+          "1258a475c7eb3636859427a414eb319d59bf7d5f",
+          "73d761962aea56c5aca7113bad0dff6cfe8bbfef"
         ],
         "A03-P002": [
           "S3",
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-          "8e6939d2200d591b77218101466476ae0fcf4c29"
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "a0a5d8511774000993cc0e36cf662b686b83aaec"
         ],
         "A03-P014": [
           "S3",
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-          "73a21316b90818306cb81f6c515946ae083d0ea6"
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "8433d9f98ea90a584aad2b26d338b9609e3722a5"
         ],
         "A03-P015": [
           "S3",
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-          "2633a354d2f9ad9c04e27bcb53985e147a931595"
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "7dbd345b7930d7f3378a9dd3c48bad7b2e5a422f"
         ],
         "A03-P018": [
           "S3",
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-          "c69e955b8459dfac587ff51fe89ff798e5a0b89f"
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "77007c20a229de5813a5b816619100a7c86ee4e5"
         ],
         "A03-P019": [
           "S3",
-          "73795c9c0860a48fa1951bd908dfe66efd0b9435",
-          "98dc4020abb888a604f22aa03fc6c51e90045dc1"
+          "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+          "3e5a82bb1c8200169a09356603f01788e3e6ab81"
         ],
         "A03-P020": [
           "S4",
@@ -1963,28 +1970,28 @@
         ],
         "A03-P024": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "0b62d497daafe4edc642d93a24fa31ca313624f9"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "d6d16a64b09f8527769b8f1e32cd7204978d5cb5"
         ],
         "A03-P025": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "5855b27c91f22d8460983c6cee5bc8dfefa53435"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "7598d35ecdae80f5230311177d520214f8d98132"
         ],
         "A03-P026": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "355563d16bd9aef7d79730e2afb7fe06318bb6b3"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "50689a82c4be13452e36b21b35089f25f23901b7"
         ],
         "A03-P027": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "6c58a7d9e9fc2b4bd656622d5277fbd1a31097c5"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "f14b6af4ac85c30438804d3f0018f903742809f5"
         ],
         "A03-P028": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "894f34046bc82b07d04bfc1f0fe0bf77b4332016"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "737d8a2b0cc7a38027550539461b68db9f40082d"
         ]
       },
       "missing": [],
@@ -1995,12 +2002,12 @@
     "A04": {
       "area": "A04",
       "heads": {
-        "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-        "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-        "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+        "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+        "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
         "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
         "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-        "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
         "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
       },
       "expected": [
@@ -2036,93 +2043,93 @@
       "confirmed": {
         "A04-P003": [
           "S1",
-          "914ee18c0a0f582121a49ed7e6fb379d62cbf055",
-          "115db9dbac25abff3eefebf92025d426a04b3156"
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "e87f2eb289fe823ddd089ecd88d85cebf83b4ce6"
         ],
         "A04-P011": [
           "S1",
-          "819bc76fa423fd3b6e5919c43f4918bc7cd3ef23",
-          "54f96a25b13ce0191fea83b51d5d7664ac40c541"
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "a14c17bea73a32450ab6dc456015bc3a0f559ba8"
         ],
         "A04-P012": [
           "S1",
-          "cd7f8973802aa93aa972f7b26d16f6400131e5a4",
-          "e79aeef4c00988ad973e9b484983e6280322ae93"
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "d3da2b608fc3c23953c09dbb2ae9a3346e50cc94"
         ],
         "A04-P014": [
           "S1",
-          "7a14c4de8127abb189bea01c3ca42c04b3f6c14c",
-          "19247caec66253fbd353d2b018a9891ccf618256"
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "b6d5b170228363e5480c195b0e1e0fe50214f53d"
         ],
         "A04-P020": [
           "S1",
-          "bfa8afbb28320f20241e094df829a998a927f5a2",
-          "0b633865bf3dcfd74bbeae4833cb9839e13698d5"
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "cf3268a72775eae211be1f15d39d39b1b82fe511"
         ],
         "A04-P023": [
           "S1",
-          "b151304636ba8a04e656a99bdf0a2eb98df02f6c",
-          "c600a802822c8e661f58180f0733180ac7990c06"
+          "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+          "192b00c2089312bdaa24bdac8f6f0a00c63c1ffc"
         ],
         "A04-P010": [
           "S2",
-          "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
-          "3964a261acf51f60a373697e308e8670e3721e66"
+          "5a501169b15fa53183ac615bb7ae4f712c669190",
+          "c861efd2ddc00a41763bd7d08c00750ae6b6b554"
         ],
         "A04-P018": [
           "S2",
-          "13addb197880bd271c3fb2b7c852543bd6198794",
-          "048171fc4eb1949eb0e5332ab4782c1c68ce044d"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "d4c71df7afa10cab9fe575a051a453aae061588c"
         ],
         "A04-P019": [
           "S2",
-          "fe4311a93240864d368a476303d1c6cb01007ba5",
-          "732915170300b79811d477bb0f23d377aa7da1c3"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "b4f0e63d8dd706be0fb52012839c1349fedc40f5"
         ],
         "A04-P021": [
           "S2",
-          "8ca81ffd3c30f947557b1a56366d56b2fd9537a4",
-          "afca8db881731b87539656cba1c01f1b55fbeaa0"
+          "5a501169b15fa53183ac615bb7ae4f712c669190",
+          "f05eb2348db675b8d2ddef93eeef6096851108d4"
         ],
         "A04-P024": [
           "S2",
-          "8000aa54a47e5af2039db6dec90725110e63855a",
-          "8dc4474e0b1f91c7cd26305e8588d35a2a9fa626"
+          "5a501169b15fa53183ac615bb7ae4f712c669190",
+          "6b4f0e9037dd00cee78ae27f582315fe2cf68e82"
         ],
         "A04-P026": [
           "S2",
-          "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
-          "0dbf68da05822c5faf61085bbc115b143b8fbfcd"
+          "414db61509a66d429e8574af53c3899646d3f7ad",
+          "e6a35f0a71f8a8c5ee83b16eb70ee2784137a2b0"
         ],
         "A04-P005": [
           "S3",
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-          "940a060550100118e89f0795669b58498332c55d"
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "9e9a0623e15e557497b7f00cdf0ae03412052c2b"
         ],
         "A04-P006": [
           "S3",
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-          "e5b3384973a3916a10acfc74c5836240f2d36d76"
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "7eec77761059a986e9c559b738b3f783ef5bb984"
         ],
         "A04-P009": [
           "S3",
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-          "ad4f53290a3f727fde95f77ff504386912ab7d55"
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "a8e2519c328042e659757484ef369439f7bf3dc3"
         ],
         "A04-P015": [
           "S3",
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-          "a6cd63d1f9e391a19cb9a1d9ab289bba4ce5c9b3"
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "15b18f0b5d8bee44c67997df6783677606e20932"
         ],
         "A04-P027": [
           "S3",
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-          "1031026b1bca2e4fe2b150c974d093231eb13483"
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "86128f93f969fed07cd2b9e4af2c24175a2cfe84"
         ],
         "A04-P028": [
           "S3",
-          "c1eac0effbee9df29d5ec4b1e30fe24b58e5a438",
-          "0dc92e0899ffd54ecef6780182473c0abf650b11"
+          "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+          "253393de53617a052d1d16cac36827cc178145d2"
         ],
         "A04-P002": [
           "S4",
@@ -2151,28 +2158,28 @@
         ],
         "A04-P001": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "418384f825a4118ff4b8cab63541793e711fb632"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "66d2934b2ce999090800e3d4a0a551abf3557933"
         ],
         "A04-P007": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "c0900a02c5164c4d815cdb3e0783b90bbc63e538"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "3f8458011b3ab4b1695c429e74cdb3bbbe5a932c"
         ],
         "A04-P016": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "361b272f8a7e37fab2bcaf3c5ae42e6daeba46a7"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "520b54544191e57e1072bd6a0dd34d81b5d51daa"
         ],
         "A04-P017": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "f9a5f7a719c25e389e696cd1bedcb3249607078d"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "32506175a79415ac2882c023008e7fe8e139790e"
         ],
         "A04-P025": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "6a00c6661fb2446687b8351820ccc11af5d8fbf7"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "ad8cd158474dcfd3af1866edd701c1058786241f"
         ]
       },
       "missing": [],
@@ -2183,12 +2190,12 @@
     "A05": {
       "area": "A05",
       "heads": {
-        "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-        "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-        "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+        "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+        "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
         "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
         "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-        "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
         "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
       },
       "expected": [
@@ -2203,28 +2210,28 @@
       "confirmed": {
         "A05-P003": [
           "S1",
-          "aa472be94d92ef77a6d14333e7300168527ad789",
-          "2749ccc7dc35aa3941f8030fe90cac74cdf84a59"
+          "86ee08b6cdfa2bb664005be658536393b46f66e4",
+          "186dc935a3092c714eb16f692aae9c63b619f2d7"
         ],
         "A05-P007": [
           "S1",
-          "735ad1a96556c8244b3193a79d58265029f17f69",
-          "3ea227d373d8439b347a19b2e43df4c1ec1a55dc"
+          "86ee08b6cdfa2bb664005be658536393b46f66e4",
+          "df3500ffcb50caced9ee7cf4fb95ea35d26c6ec8"
         ],
         "A05-P001": [
           "S2",
-          "9e3a18ff67291723d4774b9533efe8c949842907",
-          "555deb0ec9ff95bf2c94da33377f0c0e9f245cf0"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "1971c2ba628ce2f82fa240a25ad9a77467f85377"
         ],
         "A05-P002": [
           "S2",
-          "58215c81d8298b22806674ca22859994131f8074",
-          "f30f6889c2d557344e8dbf6fc4afb800c0b7cac1"
+          "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+          "b7b10517c116dc11f489693056eedef16c2736c0"
         ],
         "A05-P006": [
           "S3",
-          "7b6cdae89693058af192c2cb75047c01649e715e",
-          "b7f86783e6e6ea2c4c41ebab1b0c98f9af84049f"
+          "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+          "cfc871976758f59a9b75cc5a934fb88168850e2e"
         ],
         "A05-P004": [
           "S4",
@@ -2233,8 +2240,8 @@
         ],
         "A05-P005": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "1d3887455705d781bae7917112a7531db23348e3"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "a7165e38a9ec8b98b26b775caa9c159569172952"
         ]
       },
       "missing": [],
@@ -2245,12 +2252,12 @@
     "A06": {
       "area": "A06",
       "heads": {
-        "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-        "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-        "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+        "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+        "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
         "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
         "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-        "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
         "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
       },
       "expected": [
@@ -2261,12 +2268,16 @@
       "confirmed": {
         "A06-P003": [
           "S3",
-          "5e4460e9ea3c653e521144e563cd275d5e7dad9f",
-          "eaf0a2a65479065f1b61fa4f1945316d67ee2450"
+          "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+          "cb42170f14b4c1c2bb6aa04303438eb5bbdc6652"
+        ],
+        "A06-P001": [
+          "S5",
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "c9fc0b242789500f507844bff6fae7ac3814e579"
         ]
       },
       "missing": [
-        "A06-P001",
         "A06-P002"
       ],
       "errors": [],
@@ -2276,12 +2287,12 @@
     "A15": {
       "area": "A15",
       "heads": {
-        "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-        "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-        "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+        "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+        "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
         "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
         "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-        "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
         "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
       },
       "expected": [
@@ -2319,93 +2330,93 @@
       "confirmed": {
         "A15-P007": [
           "S1",
-          "73444c6bc7d2b6ad29ffdd31d09be08c3b1eea90",
-          "95c84cf016f069bb4844eeb6a0a64165e6f3669a"
+          "8e8ba30f0b4766443ad50ff6e4d321ce78002b82",
+          "6f9ac44df7f38fd88fbcefcffb0175219d6c4292"
         ],
         "A15-P009": [
           "S1",
-          "2ec8a71e1fd3a911461fd23b6479ceeb119a9758",
-          "3e78b52b1747bf4c185b5d0bc7fcf6a3db30ac23"
+          "bac5a8daadc9877812b48a3e705147d109628e7b",
+          "41ce1fcf0fa047a174698acae977e5376257dd48"
         ],
         "A15-P012": [
           "S1",
-          "334fe0012f943441205b0e37e80695a651442c97",
-          "f91e7352e0bbee5c0e0c6bb4cb6d4ca03ec68e90"
+          "8e8ba30f0b4766443ad50ff6e4d321ce78002b82",
+          "c56be5f55e21089d13aa0bcf0c4ded9274f048ab"
         ],
         "A15-P017": [
           "S1",
-          "e0860aec4a033e81acda6d720c9a42c1bafc9569",
-          "e47b6559d828f40e43b336325394d73a11332e82"
+          "bac5a8daadc9877812b48a3e705147d109628e7b",
+          "b67193b70909e4123ee77624bbb4bed8faaf4e6b"
         ],
         "A15-P018": [
           "S1",
-          "970c9a0a01c62bed51e6383923357a274e178f48",
-          "1f40c275f9c28c6e05252bef32ec6fa2a79727ca"
+          "bac5a8daadc9877812b48a3e705147d109628e7b",
+          "6c5c8574f52fa964e7d5f089ed9365aaa963ae60"
         ],
         "A15-P030": [
           "S1",
-          "3ddc23b00dc9635b548616166f3b8cb3a09ce499",
-          "a541f872b0bd69bf8046446dce5aac4aee6a9022"
+          "bac5a8daadc9877812b48a3e705147d109628e7b",
+          "d0415c03443e349496d440e4641a08a2add5ea7f"
         ],
         "A15-P002": [
           "S2",
-          "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56",
-          "07ca4de0917ec3669f6be44de8e28392e55acf4f"
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+          "83ce8a9858393719945f537da0d4fbabbb60510e"
         ],
         "A15-P008": [
           "S2",
-          "7950e652d2ec2164e7eed9ff4745b10ace1a020d",
-          "95f11cf50d77d7b4aa7de58f89a65af2865cf720"
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+          "12cd3525914f98e0d3c03bb30eef953b26ad94db"
         ],
         "A15-P014": [
           "S2",
-          "0d701fd94a1e29d78471ca282bb8df63d6cac8d9",
-          "419cd24c40d948c212e3ee886e9597f5e53b2fe2"
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+          "17ce95c8484d86cb0534419bf6845e4e0479ea48"
         ],
         "A15-P016": [
           "S2",
-          "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60",
-          "2cdef345d3e85e4363003c012b52874658a7260f"
+          "414db61509a66d429e8574af53c3899646d3f7ad",
+          "3cbba63ffd04ae636d7e6cffe945088ca91cbaa1"
         ],
         "A15-P023": [
           "S2",
-          "041f0c7899fc55ccd1d49606ff4f707a43a8952b",
-          "7c902aa8c81e25a3b0b0f3bfceee73e658fe6a7c"
+          "414db61509a66d429e8574af53c3899646d3f7ad",
+          "9fcebe06d0bb28dfbff2d6e2f25b64aae1a0c182"
         ],
         "A15-P028": [
           "S2",
-          "267d7c0d34ccae3548c9a051d80765bed584fec6",
-          "7e04e5e1220abb7798f2af37660641acaa8e4879"
+          "c0b7ea1c2ac052d51bea76710894a563b5881aff",
+          "7cc61ce813240b59ca7b7f1c77821471db1ac101"
         ],
         "A15-P010": [
           "S3",
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-          "d2a279e3040e859e824d6bb44e156c9da06a54b0"
+          "de674790e0633028d6ff40bc02f67e216e8b142e",
+          "f38c2f8e471458b27d185b7bea1868856e324d53"
         ],
         "A15-P019": [
           "S3",
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-          "59b63a4610090e4d1192197ab43d0452e573141e"
+          "de674790e0633028d6ff40bc02f67e216e8b142e",
+          "14aed9f3f09c020b9c861edf3f298243d403f276"
         ],
         "A15-P020": [
           "S3",
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-          "6a06ca987161497a78dd13776cb7f04c202d91f7"
+          "de674790e0633028d6ff40bc02f67e216e8b142e",
+          "9378ae7031a17d4c9f2802968784eacdd74017c3"
         ],
         "A15-P024": [
           "S3",
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-          "7e9eb162ef1bd6864310d9c784a59ea90474a253"
+          "de674790e0633028d6ff40bc02f67e216e8b142e",
+          "962e7efb08e58a5a856ebadd13b36bdc76a2e91e"
         ],
         "A15-P025": [
           "S3",
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-          "0628b131fb77ae27a5f8ce5779f85c08b99b4d35"
+          "de674790e0633028d6ff40bc02f67e216e8b142e",
+          "f720e76581ae7d8dc5e6de79a015aa52ff119866"
         ],
         "A15-P026": [
           "S3",
-          "a15deac411f20f1ddf63da6476de81d1ec84aac1",
-          "ae9c2e060109553472256aada6dece36dadff9ef"
+          "de674790e0633028d6ff40bc02f67e216e8b142e",
+          "0fe76e25d692cc3826b32dfd9f0380d189a5acff"
         ],
         "A15-P001": [
           "S4",
@@ -2439,33 +2450,33 @@
         ],
         "A15-P011": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "f04a3e2b2abf2ef1835b0c8c308a01682d78c3e3"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "fc2529a7feae41cfaf341f83401289316b0e2db7"
         ],
         "A15-P013": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "ae51638ad851b8c7cf7862346660935792142062"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "51d185915bf00d10c15ea2ac3908471cceceb9c4"
         ],
         "A15-P015": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "29bd86ee15494ef84da35a060b9db3746f421664"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "d7774943c66401944946c6ad88e718021495b987"
         ],
         "A15-P021": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "4b6df86fe4b729ccc67d770c8368509f1d0e2e87"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "7af8b2294070ab23502e37ba21e8f12a9fd92ba2"
         ],
         "A15-P022": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "48179f223d7c77d6639d7fe3014cd7d5ea2a7ebd"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "2b2a795ae892d710d1ab5a3c4dbe2d61fa252d7f"
         ],
         "A15-P027": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "63f642df1a5792701ac885a9f7fa4cc72e9ee6db"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "62ca8d432abbe9265c991a1c6a78264cf184b8d5"
         ]
       },
       "missing": [],
@@ -2476,12 +2487,12 @@
     "A19": {
       "area": "A19",
       "heads": {
-        "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-        "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-        "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+        "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+        "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+        "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
         "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
         "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-        "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
         "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
       },
       "expected": [
@@ -2521,110 +2532,95 @@
         "A19-P034"
       ],
       "confirmed": {
-        "A19-P008": [
-          "S1",
-          "2534e7bbd56406d507ffe6d404c587971441f776",
-          "789806134b86792e50bd3dd28c0fe89ba509d51d"
-        ],
         "A19-P014": [
           "S1",
-          "9c0bb37ba25c817ae039cf544e17029744571970",
-          "f9947c3062a3787beef928d810dccd5f1c480ae3"
+          "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+          "d339f191f5615780754786715a32db45302f377d"
         ],
         "A19-P022": [
           "S1",
-          "aee7f45a8d39b5afabde4fb6cb14fc6934183304",
-          "b2a9a607cc26dc13762226b3aef07802d379d31e"
-        ],
-        "A19-P028": [
-          "S1",
-          "31b02ac6f432758877a2da6761bcd317f5231088",
-          "8a0a78d5ff56cd94aabd6483610d4f34949e4de0"
+          "86ee08b6cdfa2bb664005be658536393b46f66e4",
+          "9ed5a091c100e07c559cf520d85d87aedb24e565"
         ],
         "A19-P030": [
           "S1",
-          "75472b1f650ecfb9705389d47aad52fc6839b3e0",
-          "86b5d0e544027c5bebdb2aa0802e0a3c6cb72597"
-        ],
-        "A19-P031": [
-          "S1",
-          "d8beb9f9852a0e8ffadf7745b2f9831fed29dd2b",
-          "17c79e7c470b2f7b00543d9da8bd74973a16b210"
+          "86ee08b6cdfa2bb664005be658536393b46f66e4",
+          "8217c8106bd69303a5f82cd043c814878fc6254a"
         ],
         "A19-P033": [
           "S1",
-          "c27b23d83f78ad85e6639e597e5a155132d6e389",
-          "71440d856933676e344681b5d5eae7c471e22114"
+          "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+          "a7650bedc8992c622f40b503e465027407e0cb7d"
         ],
         "A19-P005": [
           "S2",
-          "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-          "1f0575012e7704558363947e9c22bd5fee7f9387"
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+          "eecc40dc0d5c11dfd0dbd8fceb5a0ec2577f7cb6"
         ],
         "A19-P009": [
           "S2",
-          "267d7c0d34ccae3548c9a051d80765bed584fec6",
-          "9c680b86fd80508cf52382d33c503f06acb8e022"
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+          "1a846d9e1c97ef33daa32b219fb0f67a16c13bd4"
         ],
         "A19-P011": [
           "S2",
-          "267d7c0d34ccae3548c9a051d80765bed584fec6",
-          "7e8f166d6bfce2a4007a493b9d07d156dd4edef1"
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+          "4c2e543274acbdda0c17ef3424ddea1473124059"
         ],
         "A19-P012": [
           "S2",
-          "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-          "b292492d8a2d940b1f7567cfea769f7de5480cfc"
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+          "6d2b057ba80431c36bd92b4d3c22c2867bf5a876"
         ],
         "A19-P015": [
           "S2",
-          "f88b7777f015c5f1437a28f7238ef32d43084b6d",
-          "e783131e297c4b696541c127f44e15a538e44fad"
+          "7256a51f557fcc7223d85463951cc26563cfc727",
+          "f1762a028b09e9533221a3ebbc610cbf5d8333e1"
         ],
         "A19-P017": [
           "S2",
-          "267d7c0d34ccae3548c9a051d80765bed584fec6",
-          "4fe821f06ca5fd1f3f752b85397df0a2868f4a34"
+          "7256a51f557fcc7223d85463951cc26563cfc727",
+          "d764d98608acbf257434570d97d7b9223521296a"
         ],
         "A19-P027": [
           "S2",
-          "7c876aa797df4206cd9d965ebcfbf8970a553c90",
-          "5fcbf0bcb8161aae06de4b747b309f39bd007467"
+          "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+          "e92001a91386df2dab3c600958fca40e3bc74ccb"
         ],
         "A19-P001": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "17d80c41d3516f6543c55dafeac9d1dd9969526f"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "91b5bfa50d361d562445e6f9fc21018cf429ae5f"
         ],
         "A19-P013": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "c4c031c0572aa5aeab2ecdc132563795d9f16955"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "f712db6bc14bcd99da689db81056912cdd0a8bec"
         ],
         "A19-P018": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "a8ed3d394689b187736fa91a4546e815b0270d7c"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "b2991440af802670a840b76b40c57495a63825b9"
         ],
         "A19-P019": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "79c70e45dc8af3501ad8912833c462b38df0d5f4"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "a31fda685b493725e5f7c6ddc453bcb547378b32"
         ],
         "A19-P020": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "f01eba208d6e5fd75f26d221d3c340b1497ffa96"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "4e6882244d14c2ce8be0c35cfbc2c82e8224595d"
         ],
         "A19-P025": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "b96fc742bc5d42cd031d14701dacd05fb576d10b"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "edeaf781dd2a32f9766dd1011b6a791a1088a359"
         ],
         "A19-P034": [
           "S3",
-          "d5860c3dcfeeae3366680c44925af683bf469046",
-          "8a625f55999deff915dfc00424701631df51237a"
+          "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+          "af6d14a964a0601a2d2e64b8dfc95978388e55fd"
         ],
         "A19-P002": [
           "S4",
@@ -2663,36 +2659,40 @@
         ],
         "A19-P006": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "6ed025e9b8867b13e72483632d6ae3767614d320"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "37d69f932519e23f044c70c6cc663602302c7b4e"
         ],
         "A19-P007": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "1bc82fa80f496a66ff21f7060e612f31d82a3fe3"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "f588087820c83e1a729ed0b91c15758d76e7c930"
         ],
         "A19-P021": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "2eb7dda28b2a1d2add1b07ad24e122cc5b0bc189"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "a5726694519416ea2d659fc584acbb9354b243b6"
         ],
         "A19-P024": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "40344832395f1ab9cf0dea847b304c4ef73bda12"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "ab8f057a426069c302f393b3b2247edb3b7703cb"
         ],
         "A19-P029": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "4cae0f9cbcdd54a732c046204c57b8b9078ca439"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "a29d8ef7b8e9fe9c9719cd4b369b7936d6dc2f9c"
         ],
         "A19-P032": [
           "S5",
-          "ccafee1871297312cfa1db06555d3fd3d9ced018",
-          "f92461a36311c4d57efe35b286330a2a373af1ae"
+          "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+          "b58ef2f68b39d6e00f5d9038783596e9a9aec474"
         ]
       },
-      "missing": [],
+      "missing": [
+        "A19-P008",
+        "A19-P028",
+        "A19-P031"
+      ],
       "errors": [],
       "extra": [],
       "unassigned": []
@@ -2706,9 +2706,9 @@
     "A03-P004: Zwischenstände oder erneute Prüfung gegen den Endstand?",
     "A03-P009: Pflichtfall mit completed/skipped und Fehlerrouting in A12 prüfen.",
     "A04-P019: Workspace und Wiederöffnung nach blocked in Nova/Forge verfolgen.",
-    "Linux-Nachträge zu Prozessgruppen und Redis siehe Nachtrag-Linux.md. Nativer Redis, cgroup v2, Hardlink und Verzeichnis-fsync ohne vollständige Bestätigung.",
+    "Redis lokal mit Server bestätigt. cgroup-Zähler, Hostbetrieb und Kosten unter messbarer Last separat nachweisen. Browserisolation und Bedienung laut A15-P023 offen.",
     "A15-P014 Verfall fachlich entscheiden und Zeitnormalisierung prüfen. A15-P016 Claim nach stop und Toolgrenzen. A15-P028 Prozessenden von Storage und Session-Chat getrennt auflösen.",
-    "A19 native Builds, Zeitbudgets und SBOM-Vergleich bleiben offen. Nachweise und Grenzen in Nachtrag-Linux.md."
+    "A19 buildctl, buildkitd und tflint ohne Binärnachweis. Messbudgets und SBOM-Vergleich bleiben offen."
   ],
   "dependencies": {
     "A03": [],
@@ -2792,8 +2792,8 @@
       "A23"
     ]
   },
-  "state": "IN_PROGRESS",
-  "resume": "R2 laufend. Originalbelege am historischen Commit. Register mit letztem konsolidiertem Stand bis zur erneuten unabhängigen Bestätigung. Neue Bewertungen gehen dem historischen Text vor.",
+  "state": "WARTET",
+  "resume": "R2 mit 29 Paketprüfungen. Vor Fortsetzung alle fünf Branches und Vorgänger erneut abgleichen. A06-P002 bei S4 benötigt erneute Übergabe nach bestätigtem S2 A05-P001. Bei Freigabe mit A07-P002 und allen unabhängigen Gebieten fortfahren.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -2806,13 +2806,11 @@
   "missing_by_area": {
     "A07": {
       "A06": [
-        "A06-P001",
         "A06-P002"
       ]
     },
     "A09": {
       "A06": [
-        "A06-P001",
         "A06-P002"
       ],
       "A08": [
@@ -2925,19 +2923,16 @@
     },
     "A16": {
       "A06": [
-        "A06-P001",
         "A06-P002"
       ]
     },
     "A17": {
       "A06": [
-        "A06-P001",
         "A06-P002"
       ]
     },
     "A18": {
       "A06": [
-        "A06-P001",
         "A06-P002"
       ]
     },
@@ -2964,9 +2959,19 @@
         "A18-P019",
         "A18-P020",
         "A18-P021"
+      ],
+      "A19": [
+        "A19-P008",
+        "A19-P028",
+        "A19-P031"
       ]
     },
     "A21": {
+      "A19": [
+        "A19-P008",
+        "A19-P028",
+        "A19-P031"
+      ],
       "A20": [
         "A20-P001",
         "A20-P002",
@@ -3835,16 +3840,16 @@
     "scope": "Alle fünf Modulauflösungen, Differenzen und Korrekturen. A04-P024 AC24-D 0/0 unabhängig bestätigt, A04-Zähler historisch unverändert. Kein nativer Redis-, Datenbank- oder Agent-Bridge-Lauf des Nachtrags wiederholt."
   },
   "last_heads_before_status": {
-    "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
-    "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1",
-    "audit/p2-7c07daa1-s3": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
+    "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+    "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34",
+    "audit/p2-7c07daa1-s1": "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+    "audit/p2-7c07daa1-s2": "1704313df257cfdc5a1bf6f813647050a6d25110",
     "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
     "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
-    "audit/p2-7c07daa1-s2": "8e048cd08afa00bf56598a56f64178c3dc8c08ae",
     "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
   },
   "recheck_required": [],
-  "scope_note": "Paketurteile und K-Werte sind getrennt. Nur eigener Umfang. Nachträge zu Linux und Beleggrenzen in Nachtrag-Linux.md. S5-Neubewertung abgeschlossen. Alle unveränderten Einzelberichte beziehen sich auf ihren jeweiligen Prüfzeitpunkt.",
+  "scope_note": "S2 auf D. Kreuzprüfung ist ein Urteil zum Prüfbeleg. Keine Gesamtfreigabe. Für die aktuellen Kriterien und Grenzen gelten R2 und DT-Labs-R2.md.",
   "historical_review": {
     "head": "2d14a160922d04e8042367e531e5a6d3a261875c",
     "counts": {
