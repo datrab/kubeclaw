@@ -1,2 +1,3 @@
 issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
 IFR-21-001,in-progress,A19,VERIFY,Phase 2 S2 A19-P015 AC1 und AC2 bestätigen Quittung und Upgradefolge. Dockerfile.nova 7–24 und 195–202 bindet Quellen und Werkzeuge.,Zwei frische Builds derselben Revision mit unabhängigen Caches und SBOM-Vergleich bleiben offen. Lokal kein Imagebuilder.
+DOC-AP04-PREFERENCE-001,open,A15,VERIFY,docs/decisions/prism.md:104 benennt Konflikt. skills/prism/preferences/index.ts:86 halbiert nach 180 Tagen.,D S2-A15-P014-F01 bestätigt 1 → 0.5 → 0.25 nach 0/180/360 Tagen. Entscheidung zu Regel und künftigen Generationen offen.
