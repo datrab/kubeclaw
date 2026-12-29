@@ -6,99 +6,219 @@
   "packages": [
     {
       "id": "A03-P001",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P001.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC31-G frischer und veränderter Cache, 27 Formen und Retry, Wire-Grenzen, TS/Go-Zeit und partial/complete, Bindungen und Pflichten, Linux-Generator 53/16/132, unveränderte Ajv-Prüfung MissingRefError. Kein grüner unveränderter Gesamtbefehl AC35-A. Keine produktiven Leser, Live-Transport, vollständiger TS/Go-Telemetrieroundtrip oder Lastgrenzen."
+      },
+      "evidence_commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "remaining": "Grenzen der AC-Nachweise im Bericht",
+      "blocked": []
     },
     {
       "id": "A03-P003",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P003.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC31-G frischer und veränderter Cache, 27 Formen und Retry, Wire-Grenzen, TS/Go-Zeit und partial/complete, Bindungen und Pflichten, Linux-Generator 53/16/132, unveränderte Ajv-Prüfung MissingRefError. Kein grüner unveränderter Gesamtbefehl AC35-A. Keine produktiven Leser, Live-Transport, vollständiger TS/Go-Telemetrieroundtrip oder Lastgrenzen."
+      },
+      "evidence_commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K08, K09",
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A03-P005",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P005.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC31-G frischer und veränderter Cache, 27 Formen und Retry, Wire-Grenzen, TS/Go-Zeit und partial/complete, Bindungen und Pflichten, Linux-Generator 53/16/132, unveränderte Ajv-Prüfung MissingRefError. Kein grüner unveränderter Gesamtbefehl AC35-A. Keine produktiven Leser, Live-Transport, vollständiger TS/Go-Telemetrieroundtrip oder Lastgrenzen."
+      },
+      "evidence_commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K09",
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A03-P006",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P006.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC31-G frischer und veränderter Cache, 27 Formen und Retry, Wire-Grenzen, TS/Go-Zeit und partial/complete, Bindungen und Pflichten, Linux-Generator 53/16/132, unveränderte Ajv-Prüfung MissingRefError. Kein grüner unveränderter Gesamtbefehl AC35-A. Keine produktiven Leser, Live-Transport, vollständiger TS/Go-Telemetrieroundtrip oder Lastgrenzen."
+      },
+      "evidence_commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K09",
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A03-P016",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P016.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC31-G frischer und veränderter Cache, 27 Formen und Retry, Wire-Grenzen, TS/Go-Zeit und partial/complete, Bindungen und Pflichten, Linux-Generator 53/16/132, unveränderte Ajv-Prüfung MissingRefError. Kein grüner unveränderter Gesamtbefehl AC35-A. Keine produktiven Leser, Live-Transport, vollständiger TS/Go-Telemetrieroundtrip oder Lastgrenzen."
+      },
+      "evidence_commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K11",
+      "blocked": [
+        "K11"
+      ]
     },
     {
       "id": "A03-P017",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A03-P017.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC31-G frischer und veränderter Cache, 27 Formen und Retry, Wire-Grenzen, TS/Go-Zeit und partial/complete, Bindungen und Pflichten, Linux-Generator 53/16/132, unveränderte Ajv-Prüfung MissingRefError. Kein grüner unveränderter Gesamtbefehl AC35-A. Keine produktiven Leser, Live-Transport, vollständiger TS/Go-Telemetrieroundtrip oder Lastgrenzen."
+      },
+      "evidence_commit": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05, K11",
+      "blocked": [
+        "K05",
+        "K11"
+      ]
     },
     {
       "id": "A04-P003",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P003.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Manifestbindung, Policy/TTL, Installationstest, Recovery (11/16 Gesamtlauf), SDK TS2591, Exhaustiveness-Gegenprobe, Linux-Runner-Differenzen und frühere Split-UTF8-Gegenprobe bestätigt. Host-Grants, Vierer-Publikation, externe native Isolation, Gruppenbereinigung und Produktionsbindung nicht bestätigt."
+      },
+      "evidence_commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K05, K07, K08, K10, K11",
+      "blocked": [
+        "K03",
+        "K05",
+        "K07",
+        "K08",
+        "K10",
+        "K11"
+      ]
     },
     {
       "id": "A04-P011",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P011.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Manifestbindung, Policy/TTL, Installationstest, Recovery (11/16 Gesamtlauf), SDK TS2591, Exhaustiveness-Gegenprobe, Linux-Runner-Differenzen und frühere Split-UTF8-Gegenprobe bestätigt. Host-Grants, Vierer-Publikation, externe native Isolation, Gruppenbereinigung und Produktionsbindung nicht bestätigt."
+      },
+      "evidence_commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K02, K05, K06, K09, K10",
+      "blocked": [
+        "K02",
+        "K05",
+        "K06",
+        "K09",
+        "K10"
+      ]
     },
     {
       "id": "A04-P012",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P012.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Manifestbindung, Policy/TTL, Installationstest, Recovery (11/16 Gesamtlauf), SDK TS2591, Exhaustiveness-Gegenprobe, Linux-Runner-Differenzen und frühere Split-UTF8-Gegenprobe bestätigt. Host-Grants, Vierer-Publikation, externe native Isolation, Gruppenbereinigung und Produktionsbindung nicht bestätigt."
+      },
+      "evidence_commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K04, K05, K06, K07, K08, K09, K10, K12",
+      "blocked": [
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K12"
+      ]
     },
     {
       "id": "A04-P014",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P014.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Manifestbindung, Policy/TTL, Installationstest, Recovery (11/16 Gesamtlauf), SDK TS2591, Exhaustiveness-Gegenprobe, Linux-Runner-Differenzen und frühere Split-UTF8-Gegenprobe bestätigt. Host-Grants, Vierer-Publikation, externe native Isolation, Gruppenbereinigung und Produktionsbindung nicht bestätigt."
+      },
+      "evidence_commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05, K06, K09",
+      "blocked": [
+        "K05",
+        "K06",
+        "K09"
+      ]
     },
     {
       "id": "A04-P020",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P020.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Manifestbindung, Policy/TTL, Installationstest, Recovery (11/16 Gesamtlauf), SDK TS2591, Exhaustiveness-Gegenprobe, Linux-Runner-Differenzen und frühere Split-UTF8-Gegenprobe bestätigt. Host-Grants, Vierer-Publikation, externe native Isolation, Gruppenbereinigung und Produktionsbindung nicht bestätigt."
+      },
+      "evidence_commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03",
+      "blocked": [
+        "K03"
+      ]
     },
     {
       "id": "A04-P023",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A04-P023.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Manifestbindung, Policy/TTL, Installationstest, Recovery (11/16 Gesamtlauf), SDK TS2591, Exhaustiveness-Gegenprobe, Linux-Runner-Differenzen und frühere Split-UTF8-Gegenprobe bestätigt. Host-Grants, Vierer-Publikation, externe native Isolation, Gruppenbereinigung und Produktionsbindung nicht bestätigt."
+      },
+      "evidence_commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K02, K03, K05, K06, K08, K09",
+      "blocked": [
+        "K02",
+        "K03",
+        "K05",
+        "K06",
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A05-P003",
@@ -237,51 +357,121 @@
     },
     {
       "id": "A15-P007",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P007.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Richtungs- und Fetch-Gegenproben wiederholt, K05 korrigiert. Kein erneuter Benchmark, Browser oder vollständige TLS-Suite."
+      },
+      "evidence_commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05, K09",
+      "blocked": [
+        "K05",
+        "K09"
+      ]
     },
     {
       "id": "A15-P009",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P009.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC09-D wiederholt, AC30-B und P017 Transaktionsentscheidung, Port und Gewicht, HTTP 30/43 + 12 Fehler/1 Skip, isoliert 9/9, Backup 13/13, pgvector 1.0.0 statt 0.8.6 abgeglichen. Usage-Fehler selbst wiederholt. Keine neuen DB-/HTTP-Sammelläufe, Browser, Kernel- oder Restore-Tests."
+      },
+      "evidence_commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K08, K09, K10, K12",
+      "blocked": [
+        "K03",
+        "K08",
+        "K09",
+        "K10",
+        "K12"
+      ]
     },
     {
       "id": "A15-P012",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P012.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Richtungs- und Fetch-Gegenproben wiederholt, K05 korrigiert. Kein erneuter Benchmark, Browser oder vollständige TLS-Suite."
+      },
+      "evidence_commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K06, K08",
+      "blocked": [
+        "K03",
+        "K06",
+        "K08"
+      ]
     },
     {
       "id": "A15-P017",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P017.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC09-D wiederholt, AC30-B und P017 Transaktionsentscheidung, Port und Gewicht, HTTP 30/43 + 12 Fehler/1 Skip, isoliert 9/9, Backup 13/13, pgvector 1.0.0 statt 0.8.6 abgeglichen. Usage-Fehler selbst wiederholt. Keine neuen DB-/HTTP-Sammelläufe, Browser, Kernel- oder Restore-Tests."
+      },
+      "evidence_commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K04, K05, K06, K08, K09, K10, K12",
+      "blocked": [
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K08",
+        "K09",
+        "K10",
+        "K12"
+      ]
     },
     {
       "id": "A15-P018",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P018.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC09-D wiederholt, AC30-B und P017 Transaktionsentscheidung, Port und Gewicht, HTTP 30/43 + 12 Fehler/1 Skip, isoliert 9/9, Backup 13/13, pgvector 1.0.0 statt 0.8.6 abgeglichen. Usage-Fehler selbst wiederholt. Keine neuen DB-/HTTP-Sammelläufe, Browser, Kernel- oder Restore-Tests."
+      },
+      "evidence_commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K05, K06, K09, K10",
+      "blocked": [
+        "K03",
+        "K05",
+        "K06",
+        "K09",
+        "K10"
+      ]
     },
     {
       "id": "A15-P030",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A15-P030.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. AC09-D wiederholt, AC30-B und P017 Transaktionsentscheidung, Port und Gewicht, HTTP 30/43 + 12 Fehler/1 Skip, isoliert 9/9, Backup 13/13, pgvector 1.0.0 statt 0.8.6 abgeglichen. Usage-Fehler selbst wiederholt. Keine neuen DB-/HTTP-Sammelläufe, Browser, Kernel- oder Restore-Tests."
+      },
+      "evidence_commit": "bac5a8daadc9877812b48a3e705147d109628e7b",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K03, K06, K08, K09, K10",
+      "blocked": [
+        "K03",
+        "K06",
+        "K08",
+        "K09",
+        "K10"
+      ]
     },
     {
       "id": "A16-P001",
@@ -349,11 +539,24 @@
     },
     {
       "id": "A19-P014",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A19-P014.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Release-Mount, Launcher, frühe Abweisung bestätigt. Drei Archive erneut vollständig gelesen mit 2047/10146/7179 Einträgen und externen Fähigkeiten. Kein Imagebuild."
+      },
+      "evidence_commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05, K06, K08, K09, K10, K11",
+      "blocked": [
+        "K05",
+        "K06",
+        "K08",
+        "K09",
+        "K10",
+        "K11"
+      ]
     },
     {
       "id": "A19-P022",
@@ -389,11 +592,19 @@
     },
     {
       "id": "A19-P033",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A19-P033.md",
-      "review": null,
-      "evidence_commit": null,
-      "remaining": "Neubewertung nach DT Labs. Vorherige Urteile nur historisch."
+      "review": {
+        "reviewer": "S1 independent review DT Labs",
+        "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, Gegenproben und Grenzen im Gruppenabgleich. Release-Mount, Launcher, frühe Abweisung bestätigt. Drei Archive erneut vollständig gelesen mit 2047/10146/7179 Einträgen und externen Fähigkeiten. Kein Imagebuild."
+      },
+      "evidence_commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+      "remaining": "Offene Nachweise und Wiedereinstieg im Bericht bei K05",
+      "blocked": [
+        "K05"
+      ]
     },
     {
       "id": "A20-P007",
@@ -1073,8 +1284,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "cross_checked": 0,
-    "in_progress": 27
+    "files": 121,
+    "packages": 20,
+    "lines": 13788,
+    "bytes": 705139,
+    "criteria": {
+      "PASS": 94,
+      "FINDING": 59,
+      "BLOCKED": 72,
+      "N/A": 15
+    },
+    "findings": 21
   },
   "state": "IN_PROGRESS",
   "gate": {
@@ -2278,5 +2498,70 @@
       }
     ]
   },
-  "engineering_review": "PASS setzt einen positiven Nachweis der bezeichneten Eigenschaft voraus. Struktur durch vollständigen Vergleich, Laufzeit durch beobachtete Wirkung und Gegenprobe. K09 ohne akzeptierte Schwelle keine Effizienzaussage. Ist und Architekturvorschlag getrennt. Stand vor Neubewertung unter history_dt und im Vorgängercommit."
+  "engineering_review": "PASS setzt einen positiven Nachweis der bezeichneten Eigenschaft voraus. Struktur durch vollständigen Vergleich, Laufzeit durch beobachtete Wirkung und Gegenprobe. K09 ohne akzeptierte Schwelle keine Effizienzaussage. Ist und Architekturvorschlag getrennt. Stand vor Neubewertung unter history_dt und im Vorgängercommit.",
+  "counts_A03": {
+    "files": 38,
+    "packages": 6,
+    "lines": 6640,
+    "bytes": 346825,
+    "criteria": {
+      "PASS": 33,
+      "FINDING": 26,
+      "BLOCKED": 7,
+      "N/A": 6
+    },
+    "findings": 5
+  },
+  "counts_A04": {
+    "files": 27,
+    "packages": 6,
+    "lines": 2390,
+    "bytes": 103090,
+    "criteria": {
+      "PASS": 30,
+      "FINDING": 6,
+      "BLOCKED": 30,
+      "N/A": 6
+    },
+    "findings": 5
+  },
+  "counts_A05": {
+    "files": 0,
+    "packages": 0,
+    "lines": 0,
+    "bytes": 0,
+    "criteria": {
+      "PASS": 0,
+      "FINDING": 0,
+      "BLOCKED": 0,
+      "N/A": 0
+    },
+    "findings": 0
+  },
+  "counts_A15": {
+    "files": 42,
+    "packages": 6,
+    "lines": 3246,
+    "bytes": 176104,
+    "criteria": {
+      "PASS": 19,
+      "FINDING": 23,
+      "BLOCKED": 28,
+      "N/A": 2
+    },
+    "findings": 9
+  },
+  "counts_A19": {
+    "files": 14,
+    "packages": 2,
+    "lines": 1512,
+    "bytes": 79120,
+    "criteria": {
+      "PASS": 12,
+      "FINDING": 4,
+      "BLOCKED": 7,
+      "N/A": 1
+    },
+    "findings": 2
+  }
 }
