@@ -662,19 +662,47 @@
     },
     {
       "id": "A19-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P010.md",
+      "evidence_commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A19-P016.md",
+      "evidence_commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8",
       "review": null,
-      "remaining": "Bericht und Kontrolle"
+      "remaining": "Unabhängige Prüfung",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A19-P023",
