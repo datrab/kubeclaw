@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+DOC-AP08-BOUNDARY-CHECK-001,open,A12,VERIFY,"N/plugins/buster-quality-gate/src/stage.ts:1 importiert Paketwurzel, tests/verification/contracts/check-plugin-system-v2-boundaries.mjs:78–89 und 122–124 und 181–185 und 298–301 und 572–577 beschränkt Stage-Exporte.",Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
