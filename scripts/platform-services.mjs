@@ -216,6 +216,29 @@ export function platformServices(versions, repository) {
       syncPolicy:{syncOptions:['FailOnSharedResource=true','Prune=false']},
     },
   }));
-  return [bridgeProject, linkProject, ...bridgeApps, identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
+  // The platform owns the namespace, network policies and worker identities.
+  const workerName = 'kubeclaw-v2-poc';
+  const workerRepo = 'https://github.com/datrab/kubeclaw-v2.git';
+  const workerDestination = {namespace: workerName, server};
+  const workerProject = {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'AppProject',
+    metadata: {name: workerName, namespace: 'argocd', annotations: {'argocd.argoproj.io/sync-wave': '-1'}},
+    spec: {
+      sourceRepos: [workerRepo], destinations: [workerDestination],
+      clusterResourceBlacklist: [{group: '*', kind: '*'}],
+      namespaceResourceWhitelist: [{group: 'batch', kind: 'Job'}, {group: '', kind: 'ConfigMap'}],
+    },
+  };
+  const workerApp = {
+    apiVersion: 'argoproj.io/v1alpha1', kind: 'Application',
+    metadata: {name: workerName, namespace: 'argocd'},
+    spec: {
+      project: workerName,
+      source: {repoURL: workerRepo, targetRevision: 'main', path: 'deploy/poc'},
+      destination: workerDestination,
+      syncPolicy: {syncOptions: ['FailOnSharedResource=true']},
+    },
+  };
+  return [workerProject, workerApp, bridgeProject, linkProject, ...bridgeApps, identity, storage, ...applications, litellm, novaArgoAccess, familyclawRepository,
     familyclawInitializationProject, familyclawInitialization, registrationProject, secretManagement, foundationProject, foundation];
 }
