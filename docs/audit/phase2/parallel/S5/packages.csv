@@ -34,3 +34,4 @@ A18-P020,A18,tools/ops-mcp/test,12,1047,67831,STANDARD,1,REVIEWED,A04 A06,K01-K1
 A08-P002,A08,skills/nova/core/execution,12,1001,74413,STANDARD,1,REVIEWED,A05 A07,K01-K12,phase2/parallel/S5/A08-P002.md,S5 status.json
 A20-P004,A20,charts/kubeclaw,2,595,20563,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S5/A20-P004.md,S5 status.json
 A20-P016,A20,cmd/buster-namespace-controller,11,3260,120556,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S5/A20-P016.md,S5 status.json
+A20-P020,A20,gitops/platform/bootstrap,12,356,10389,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S5/A20-P020.md,S5 status.json
