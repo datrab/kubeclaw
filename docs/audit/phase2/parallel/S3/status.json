@@ -9,41 +9,46 @@
       "id": "A03-P002",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P002.md",
-      "evidence_commit": "2d1ddd2e57fdd8be449ea2aa6f78cb3e3322d58f",
+      "evidence_commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "2d1ddd2e57fdd8be449ea2aa6f78cb3e3322d58f"
     },
     {
       "id": "A03-P014",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P014.md",
-      "evidence_commit": "be2213a3a1fb4de36c9faf1d4f29803d74b9a95b",
+      "evidence_commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "be2213a3a1fb4de36c9faf1d4f29803d74b9a95b"
     },
     {
       "id": "A03-P015",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P015.md",
-      "evidence_commit": null,
+      "evidence_commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "8eec7b194d0895b5934f5b0aae6e2a9bb2c863fc"
     },
     {
       "id": "A03-P018",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P018.md",
-      "evidence_commit": "49de1df111d85e42a8e6a89d221c432368d09b1a",
+      "evidence_commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "49de1df111d85e42a8e6a89d221c432368d09b1a"
     },
     {
       "id": "A03-P019",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A03-P019.md",
-      "evidence_commit": "1d17346af48ddf355a3bae88b4600af2f6432a8f",
+      "evidence_commit": "73795c9c0860a48fa1951bd908dfe66efd0b9435",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht",
+      "original_commit": "1d17346af48ddf355a3bae88b4600af2f6432a8f"
     },
     {
       "id": "A04-P005",
@@ -1221,5 +1226,19 @@
       "review": null,
       "remaining": "Vorgänger laut areas.csv und packages.csv"
     }
-  ]
+  ],
+  "counts": {
+    "assigned": 152,
+    "assigned_files": 768,
+    "packages": 5,
+    "files": 35,
+    "lines": 8922,
+    "bytes": 498716,
+    "criteria": {
+      "PASS": 44,
+      "FINDING": 15,
+      "N/A": 1
+    },
+    "findings": 7
+  }
 }
