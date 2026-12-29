@@ -146,11 +146,16 @@
     },
     {
       "id": "A05-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A05-P005.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "4bc0dd2aca6b9ede5fba98e7ae0aff5ebc39939f"
     },
     {
@@ -307,56 +312,86 @@
     },
     {
       "id": "A15-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A15-P011.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "89a8b9796db0f8364a6222f5251c00c14f8cd3c2"
     },
     {
       "id": "A15-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A15-P013.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "7276301165335c9949978bd7bbc698aa44ad140e"
     },
     {
       "id": "A15-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A15-P015.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "a95c7ac9c93add326a11ccf88a34ced1769222e6"
     },
     {
       "id": "A15-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A15-P021.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "014a520a7e6c9489467dc24b6fe3bf8cc4e7389d"
     },
     {
       "id": "A15-P022",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A15-P022.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "43eb27ba861c0fd937d3fd5fec468383be79c6bc"
     },
     {
       "id": "A15-P027",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A15-P027.md",
       "evidence_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
-      "review": null,
-      "questions": "Unabhängige Gegenprüfung",
+      "review": {
+        "reviewer": "review15",
+        "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, siehe review_summary_A05_A15"
+      },
+      "questions": "Restgrenzen siehe review_summary_A05_A15",
       "original_commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c"
     },
     {
@@ -417,19 +452,19 @@
     },
     {
       "id": "A19-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A19-P006.md",
+      "evidence_commit": "aa699192039cdf6f51f0c144fad7aa9f9920967e",
       "review": null,
-      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
+      "questions": "Unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A19-P007.md",
+      "evidence_commit": "78d213e003c0f2bcaf0708042a7f44a4591e740a",
       "review": null,
-      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
+      "questions": "Unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P021",
@@ -1128,7 +1163,7 @@
       "questions": "Vorgänger prüfen"
     }
   ],
-  "next": "A19-P006",
+  "next": "A19-P021",
   "counts": {
     "files": 139,
     "packages": 17,
@@ -1277,5 +1312,11 @@
       "BLOCKED": 3
     },
     "findings": 13
+  },
+  "review_summary_A05_A15": {
+    "reviewer": "review15",
+    "commit": "3cbc90a783d441f36a12744b1ba338fd6b0bed4c",
+    "result": "CROSS_CHECKED",
+    "summary": "Sieben Berichte, drei CSV, Status 4b5a249e, 54 D-Blobs, 3816 Zeilen, 217781 Bytes, 61 PASS, 20 FINDING, 3 BLOCKED, 13 Befund-IDs und A03/A04-Listen geprüft. Keine Korrektur. Wiederholt: echter Kindprozess mit Erfolg und Spoolfehler, Retention-Grenzen, Cleanup-Reihenfolge, Doppel-ID und Visual-Schema, Chart 1/200, Migrationskörper 10/0 und Rollback 018, Rundenabschluss, Chat-, Projekt- und Auswahlcode, Score 0/180 und SQL-Fixture gegen Bootstrap. 16 Originaltests zu Adapter, Renderer, Elementoperationen und Studio-Flows erfolgreich. Sechs Logs an fd3bc48d bestätigen 15/173/107/153/202 und PostgreSQL mit acht konkurrierenden Änderungen. Nicht wiederholt: Vorgängerprüfungen, übrige Bestandstests und Gegenproben inklusive Linux/cgroup, FD3, Ressourcenmessung, Browser, HTTP/TLS, native DB, PGlite, Go, Ajv- und Dokumentvalidierung, JSX-Simulation und CI-Ausführung. K10 P011/P022 und K11 P027 bleiben BLOCKED. Keine technische Freigabe."
   }
 }
