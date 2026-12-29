@@ -392,11 +392,11 @@
     },
     {
       "id": "A07-P001",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A08-P003",
@@ -722,67 +722,67 @@
     },
     {
       "id": "A16-P002",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A17-P006",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A17-P010",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A17-P013",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A18-P008",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A18-P010",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A18-P015",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A18-P019",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Technik und unabhängige Gegenprüfung"
     },
     {
       "id": "A19-P001",
@@ -1823,1230 +1823,105 @@
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-      "audit/p2-7c07daa1-s1": "b0b31de6580eb080cc67b8046a106c5fa1e86269",
-      "audit/p2-7c07daa1-s2": "e0b70c6908b13e82254e6ae8289d0484169b7bb1",
-      "audit/p2-7c07daa1-s3": "5e18780360ea552355dbd7387b08113c62eecd91",
-      "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
+      "audit/p2-7c07daa1-s1": "c26e248e00930834ec49c932e29055711248d6d2",
+      "audit/p2-7c07daa1-s2": "edca84fbadf64f9daba8652f51657cf9b50c030c",
+      "audit/p2-7c07daa1-s3": "f7ddba4300e34f59f668a9f893614dc4e06658e5",
+      "audit/p2-7c07daa1-s4": "56a2bbc0b106000cd403208f58000618961ce3aa",
       "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
     },
-    "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
-    "checked": [
-      {
-        "id": "A03-P001",
-        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
-      },
-      {
-        "id": "A03-P003",
-        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
-      },
-      {
-        "id": "A03-P005",
-        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
-      },
-      {
-        "id": "A03-P006",
-        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
-      },
-      {
-        "id": "A03-P016",
-        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
-      },
-      {
-        "id": "A03-P017",
-        "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
-      },
-      {
-        "id": "A03-P020",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P021",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P022",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P023",
-        "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
-      },
-      {
-        "id": "A03-P024",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A03-P025",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A03-P026",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A03-P027",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A03-P028",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A04-P001",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A04-P002",
-        "commit": "42a679a3611f00371fa37d01447e3e38e06db891"
-      },
-      {
-        "id": "A04-P003",
-        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
-      },
-      {
-        "id": "A04-P004",
-        "commit": "6fc465a83bc1e62ba354873c69398b56999c1faa"
-      },
-      {
-        "id": "A04-P007",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A04-P008",
-        "commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
-      },
-      {
-        "id": "A04-P010",
-        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
-      },
-      {
-        "id": "A04-P011",
-        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
-      },
-      {
-        "id": "A04-P012",
-        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
-      },
-      {
-        "id": "A04-P013",
-        "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0"
-      },
-      {
-        "id": "A04-P014",
-        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
-      },
-      {
-        "id": "A04-P016",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A04-P017",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A04-P020",
-        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
-      },
-      {
-        "id": "A04-P021",
-        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
-      },
-      {
-        "id": "A04-P022",
-        "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a"
-      },
-      {
-        "id": "A04-P023",
-        "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
-      },
-      {
-        "id": "A04-P024",
-        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
-      },
-      {
-        "id": "A04-P025",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A04-P026",
-        "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
-      },
-      {
-        "id": "A05-P004",
-        "commit": "e8616d625e9b6ad016ee24690b221c2b071dba88"
-      },
-      {
-        "id": "A05-P005",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A06-P001",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P001",
-        "commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
-      },
-      {
-        "id": "A15-P003",
-        "commit": "abbc1085094f35caecb4589f57578b11c8072cbc"
-      },
-      {
-        "id": "A15-P004",
-        "commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960"
-      },
-      {
-        "id": "A15-P005",
-        "commit": "15435773580413d75fb4754d7cfab7238b1910e1"
-      },
-      {
-        "id": "A15-P006",
-        "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25"
-      },
-      {
-        "id": "A15-P007",
-        "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
-      },
-      {
-        "id": "A15-P009",
-        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
-      },
-      {
-        "id": "A15-P011",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P012",
-        "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
-      },
-      {
-        "id": "A15-P013",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P015",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P017",
-        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
-      },
-      {
-        "id": "A15-P018",
-        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
-      },
-      {
-        "id": "A15-P021",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P022",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P027",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A15-P029",
-        "commit": "ff24e568efe5228c529958a16422d9e1b111469e"
-      },
-      {
-        "id": "A15-P030",
-        "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
-      },
-      {
-        "id": "A19-P002",
-        "commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
-      },
-      {
-        "id": "A19-P003",
-        "commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc"
-      },
-      {
-        "id": "A19-P004",
-        "commit": "8a76c706cb3410cfc01b22118192afe42868e51c"
-      },
-      {
-        "id": "A19-P006",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A19-P007",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A19-P010",
-        "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
-      },
-      {
-        "id": "A19-P014",
-        "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
-      },
-      {
-        "id": "A19-P016",
-        "commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8"
-      },
-      {
-        "id": "A19-P021",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A19-P023",
-        "commit": "5ae69f1523bda367449f428e1f0ee789804f07a9"
-      },
-      {
-        "id": "A19-P024",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A19-P026",
-        "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
-      },
-      {
-        "id": "A19-P029",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A19-P032",
-        "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
-      },
-      {
-        "id": "A19-P033",
-        "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
-      },
-      {
-        "id": "A03-P002",
-        "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
-      },
-      {
-        "id": "A03-P014",
-        "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
-      },
-      {
-        "id": "A03-P015",
-        "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
-      },
-      {
-        "id": "A03-P018",
-        "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
-      },
-      {
-        "id": "A03-P019",
-        "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
-      },
-      {
-        "id": "A04-P005",
-        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
-      },
-      {
-        "id": "A04-P006",
-        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
-      },
-      {
-        "id": "A04-P009",
-        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
-      },
-      {
-        "id": "A04-P015",
-        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
-      },
-      {
-        "id": "A04-P027",
-        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
-      },
-      {
-        "id": "A04-P028",
-        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
-      },
-      {
-        "id": "A05-P006",
-        "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
-      },
-      {
-        "id": "A06-P003",
-        "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
-      },
-      {
-        "id": "A15-P010",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A15-P019",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A15-P020",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A15-P024",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A15-P025",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A15-P026",
-        "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
-      },
-      {
-        "id": "A19-P001",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      },
-      {
-        "id": "A19-P013",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      },
-      {
-        "id": "A19-P018",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      },
-      {
-        "id": "A19-P019",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      },
-      {
-        "id": "A19-P020",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      },
-      {
-        "id": "A19-P025",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      },
-      {
-        "id": "A19-P034",
-        "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
-      }
+    "scope": [
+      "A07-P001",
+      "A16-P002",
+      "A17-P006",
+      "A17-P010",
+      "A17-P013",
+      "A18-P008",
+      "A18-P010",
+      "A18-P015",
+      "A18-P019"
     ],
-    "missing_by_area": {
-      "A03": [
-        "A03-P004",
-        "A03-P007",
-        "A03-P008",
-        "A03-P009",
-        "A03-P010",
-        "A03-P011",
-        "A03-P012",
-        "A03-P013"
-      ],
-      "A04": [
-        "A04-P018",
-        "A04-P019"
-      ],
-      "A05": [
-        "A05-P001",
-        "A05-P002",
-        "A05-P003",
-        "A05-P007"
-      ],
-      "A06": [
-        "A06-P002"
-      ],
-      "A07": [
-        "A07-P001",
-        "A07-P002",
-        "A07-P003",
-        "A07-P004",
-        "A07-P005",
-        "A07-P006"
-      ],
-      "A08": [
-        "A08-P001",
-        "A08-P002",
-        "A08-P003"
-      ],
-      "A09": [
-        "A09-P001",
-        "A09-P002",
-        "A09-P003",
-        "A09-P004",
-        "A09-P005",
-        "A09-P006",
-        "A09-P007",
-        "A09-P008",
-        "A09-P009",
-        "A09-P010",
-        "A09-P011",
-        "A09-P012",
-        "A09-P013",
-        "A09-P014",
-        "A09-P015"
-      ],
-      "A10": [
-        "A10-P001",
-        "A10-P002",
-        "A10-P003",
-        "A10-P004",
-        "A10-P005"
-      ],
-      "A11": [
-        "A11-P001",
-        "A11-P002",
-        "A11-P003",
-        "A11-P004",
-        "A11-P005",
-        "A11-P006",
-        "A11-P007",
-        "A11-P008",
-        "A11-P009",
-        "A11-P010",
-        "A11-P011",
-        "A11-P012",
-        "A11-P013",
-        "A11-P014",
-        "A11-P015",
-        "A11-P016",
-        "A11-P017",
-        "A11-P018",
-        "A11-P019"
-      ],
-      "A12": [
-        "A12-P001",
-        "A12-P002",
-        "A12-P003",
-        "A12-P004",
-        "A12-P005",
-        "A12-P006",
-        "A12-P007",
-        "A12-P008",
-        "A12-P009",
-        "A12-P010",
-        "A12-P011",
-        "A12-P012",
-        "A12-P013",
-        "A12-P014",
-        "A12-P015"
-      ],
-      "A13": [
-        "A13-P001",
-        "A13-P002",
-        "A13-P003",
-        "A13-P004",
-        "A13-P005",
-        "A13-P006",
-        "A13-P007",
-        "A13-P008",
-        "A13-P009",
-        "A13-P010",
-        "A13-P011",
-        "A13-P012",
-        "A13-P013",
-        "A13-P014",
-        "A13-P015",
-        "A13-P016",
-        "A13-P017",
-        "A13-P018"
-      ],
-      "A14": [
-        "A14-P001",
-        "A14-P002",
-        "A14-P003",
-        "A14-P004",
-        "A14-P005",
-        "A14-P006",
-        "A14-P007",
-        "A14-P008",
-        "A14-P009",
-        "A14-P010"
-      ],
-      "A15": [
-        "A15-P002",
-        "A15-P008",
-        "A15-P014",
-        "A15-P016",
-        "A15-P023",
-        "A15-P028"
-      ],
-      "A16": [
-        "A16-P001",
-        "A16-P002",
-        "A16-P003",
-        "A16-P004",
-        "A16-P005"
-      ],
-      "A17": [
-        "A17-P001",
-        "A17-P002",
-        "A17-P003",
-        "A17-P004",
-        "A17-P005",
-        "A17-P006",
-        "A17-P007",
-        "A17-P008",
-        "A17-P009",
-        "A17-P010",
-        "A17-P011",
-        "A17-P012",
-        "A17-P013",
-        "A17-P014"
-      ],
-      "A18": [
-        "A18-P001",
-        "A18-P002",
-        "A18-P003",
-        "A18-P004",
-        "A18-P005",
-        "A18-P006",
-        "A18-P007",
-        "A18-P008",
-        "A18-P009",
-        "A18-P010",
-        "A18-P011",
-        "A18-P012",
-        "A18-P013",
-        "A18-P014",
-        "A18-P015",
-        "A18-P016",
-        "A18-P017",
-        "A18-P018",
-        "A18-P019",
-        "A18-P020",
-        "A18-P021"
-      ],
-      "A19": [
-        "A19-P005",
-        "A19-P008",
-        "A19-P009",
-        "A19-P011",
-        "A19-P012",
-        "A19-P015",
-        "A19-P017",
-        "A19-P022",
-        "A19-P027",
-        "A19-P028",
-        "A19-P030",
-        "A19-P031"
-      ],
-      "A20": [
-        "A20-P001",
-        "A20-P002",
-        "A20-P003",
-        "A20-P004",
-        "A20-P005",
-        "A20-P006",
-        "A20-P007",
-        "A20-P008",
-        "A20-P009",
-        "A20-P010",
-        "A20-P011",
-        "A20-P012",
-        "A20-P013",
-        "A20-P014",
-        "A20-P015",
-        "A20-P016",
-        "A20-P017",
-        "A20-P018",
-        "A20-P019",
-        "A20-P020",
-        "A20-P021",
-        "A20-P022",
-        "A20-P023",
-        "A20-P024",
-        "A20-P025",
-        "A20-P026",
-        "A20-P027",
-        "A20-P028",
-        "A20-P029",
-        "A20-P030",
-        "A20-P031",
-        "A20-P032",
-        "A20-P033",
-        "A20-P034",
-        "A20-P035",
-        "A20-P036"
-      ],
-      "A21": [
-        "A21-P001",
-        "A21-P002",
-        "A21-P003",
-        "A21-P004",
-        "A21-P005",
-        "A21-P006",
-        "A21-P007",
-        "A21-P008",
-        "A21-P009",
-        "A21-P010",
-        "A21-P011",
-        "A21-P012",
-        "A21-P013",
-        "A21-P014",
-        "A21-P015",
-        "A21-P016",
-        "A21-P017",
-        "A21-P018",
-        "A21-P019",
-        "A21-P020",
-        "A21-P021",
-        "A21-P022",
-        "A21-P023",
-        "A21-P024",
-        "A21-P025",
-        "A21-P026",
-        "A21-P027",
-        "A21-P028",
-        "A21-P029",
-        "A21-P030",
-        "A21-P031",
-        "A21-P032",
-        "A21-P033",
-        "A21-P034",
-        "A21-P035",
-        "A21-P036",
-        "A21-P037",
-        "A21-P038",
-        "A21-P039",
-        "A21-P040",
-        "A21-P041",
-        "A21-P042",
-        "A21-P043",
-        "A21-P044",
-        "A21-P045",
-        "A21-P046",
-        "A21-P047",
-        "A21-P048",
-        "A21-P049",
-        "A21-P050",
-        "A21-P051",
-        "A21-P052",
-        "A21-P053",
-        "A21-P054",
-        "A21-P055",
-        "A21-P056",
-        "A21-P057",
-        "A21-P058",
-        "A21-P059",
-        "A21-P060",
-        "A21-P061",
-        "A21-P062",
-        "A21-P063",
-        "A21-P064",
-        "A21-P065",
-        "A21-P066",
-        "A21-P067",
-        "A21-P068",
-        "A21-P069",
-        "A21-P070",
-        "A21-P071",
-        "A21-P072",
-        "A21-P073",
-        "A21-P074",
-        "A21-P075",
-        "A21-P076",
-        "A21-P077",
-        "A21-P078",
-        "A21-P079",
-        "A21-P080",
-        "A21-P081",
-        "A21-P082",
-        "A21-P083",
-        "A21-P084",
-        "A21-P085",
-        "A21-P086",
-        "A21-P087",
-        "A21-P088",
-        "A21-P089",
-        "A21-P090",
-        "A21-P091",
-        "A21-P092",
-        "A21-P093",
-        "A21-P094",
-        "A21-P095",
-        "A21-P096",
-        "A21-P097",
-        "A21-P098",
-        "A21-P099",
-        "A21-P100",
-        "A21-P101",
-        "A21-P102",
-        "A21-P103",
-        "A21-P104",
-        "A21-P105",
-        "A21-P106",
-        "A21-P107",
-        "A21-P108",
-        "A21-P109",
-        "A21-P110",
-        "A21-P111",
-        "A21-P112",
-        "A21-P113",
-        "A21-P114",
-        "A21-P115",
-        "A21-P116",
-        "A21-P117",
-        "A21-P118",
-        "A21-P119",
-        "A21-P120",
-        "A21-P121",
-        "A21-P122",
-        "A21-P123"
-      ],
-      "A22": [
-        "A22-P001",
-        "A22-P002",
-        "A22-P003",
-        "A22-P004",
-        "A22-P005",
-        "A22-P006",
-        "A22-P007",
-        "A22-P008",
-        "A22-P009",
-        "A22-P010",
-        "A22-P011",
-        "A22-P012",
-        "A22-P013",
-        "A22-P014",
-        "A22-P015",
-        "A22-P016",
-        "A22-P017",
-        "A22-P018",
-        "A22-P019",
-        "A22-P020",
-        "A22-P021",
-        "A22-P022",
-        "A22-P023",
-        "A22-P024",
-        "A22-P025",
-        "A22-P026",
-        "A22-P027",
-        "A22-P028",
-        "A22-P029",
-        "A22-P030",
-        "A22-P031",
-        "A22-P032",
-        "A22-P033",
-        "A22-P034",
-        "A22-P035",
-        "A22-P036",
-        "A22-P037",
-        "A22-P038",
-        "A22-P039",
-        "A22-P040",
-        "A22-P041",
-        "A22-P042",
-        "A22-P043",
-        "A22-P044",
-        "A22-P045",
-        "A22-P046",
-        "A22-P047",
-        "A22-P048",
-        "A22-P049",
-        "A22-P050",
-        "A22-P051",
-        "A22-P052",
-        "A22-P053",
-        "A22-P054",
-        "A22-P055",
-        "A22-P056",
-        "A22-P057",
-        "A22-P058",
-        "A22-P059",
-        "A22-P060",
-        "A22-P061",
-        "A22-P062",
-        "A22-P063",
-        "A22-P064",
-        "A22-P065",
-        "A22-P066",
-        "A22-P067",
-        "A22-P068",
-        "A22-P069",
-        "A22-P070",
-        "A22-P071",
-        "A22-P072",
-        "A22-P073",
-        "A22-P074",
-        "A22-P075",
-        "A22-P076",
-        "A22-P077",
-        "A22-P078",
-        "A22-P079",
-        "A22-P080",
-        "A22-P081",
-        "A22-P082",
-        "A22-P083",
-        "A22-P084",
-        "A22-P085",
-        "A22-P086",
-        "A22-P087",
-        "A22-P088",
-        "A22-P089",
-        "A22-P090",
-        "A22-P091",
-        "A22-P092",
-        "A22-P093",
-        "A22-P094",
-        "A22-P095",
-        "A22-P096",
-        "A22-P097",
-        "A22-P098",
-        "A22-P099",
-        "A22-P100",
-        "A22-P101",
-        "A22-P102",
-        "A22-P103",
-        "A22-P104",
-        "A22-P105",
-        "A22-P106",
-        "A22-P107",
-        "A22-P108",
-        "A22-P109",
-        "A22-P110",
-        "A22-P111",
-        "A22-P112",
-        "A22-P113",
-        "A22-P114",
-        "A22-P115",
-        "A22-P116",
-        "A22-P117",
-        "A22-P118",
-        "A22-P119",
-        "A22-P120",
-        "A22-P121",
-        "A22-P122",
-        "A22-P123",
-        "A22-P124",
-        "A22-P125",
-        "A22-P126",
-        "A22-P127",
-        "A22-P128",
-        "A22-P129",
-        "A22-P130",
-        "A22-P131",
-        "A22-P132",
-        "A22-P133",
-        "A22-P134",
-        "A22-P135",
-        "A22-P136",
-        "A22-P137",
-        "A22-P138",
-        "A22-P139",
-        "A22-P140",
-        "A22-P141",
-        "A22-P142",
-        "A22-P143",
-        "A22-P144",
-        "A22-P145",
-        "A22-P146",
-        "A22-P147",
-        "A22-P148",
-        "A22-P149",
-        "A22-P150",
-        "A22-P151",
-        "A22-P152",
-        "A22-P153",
-        "A22-P154",
-        "A22-P155",
-        "A22-P156",
-        "A22-P157"
-      ],
-      "A23": [
-        "A23-P001",
-        "A23-P002",
-        "A23-P003",
-        "A23-P004",
-        "A23-P005",
-        "A23-P006",
-        "A23-P007",
-        "A23-P008",
-        "A23-P009",
-        "A23-P010",
-        "A23-P011",
-        "A23-P012",
-        "A23-P013",
-        "A23-P014",
-        "A23-P015",
-        "A23-P016",
-        "A23-P017",
-        "A23-P018",
-        "A23-P019",
-        "A23-P020",
-        "A23-P021",
-        "A23-P022",
-        "A23-P023",
-        "A23-P024",
-        "A23-P025",
-        "A23-P026",
-        "A23-P027",
-        "A23-P028",
-        "A23-P029",
-        "A23-P030",
-        "A23-P031",
-        "A23-P032",
-        "A23-P033",
-        "A23-P034",
-        "A23-P035",
-        "A23-P036",
-        "A23-P037",
-        "A23-P038",
-        "A23-P039",
-        "A23-P040",
-        "A23-P041",
-        "A23-P042",
-        "A23-P043",
-        "A23-P044",
-        "A23-P045",
-        "A23-P046",
-        "A23-P047",
-        "A23-P048",
-        "A23-P049",
-        "A23-P050",
-        "A23-P051",
-        "A23-P052",
-        "A23-P053",
-        "A23-P054",
-        "A23-P055",
-        "A23-P056",
-        "A23-P057",
-        "A23-P058",
-        "A23-P059",
-        "A23-P060",
-        "A23-P061",
-        "A23-P062",
-        "A23-P063",
-        "A23-P064",
-        "A23-P065",
-        "A23-P066",
-        "A23-P067",
-        "A23-P068",
-        "A23-P069",
-        "A23-P070",
-        "A23-P071",
-        "A23-P072",
-        "A23-P073",
-        "A23-P074",
-        "A23-P075",
-        "A23-P076",
-        "A23-P077",
-        "A23-P078",
-        "A23-P079",
-        "A23-P080",
-        "A23-P081",
-        "A23-P082",
-        "A23-P083",
-        "A23-P084",
-        "A23-P085",
-        "A23-P086",
-        "A23-P087",
-        "A23-P088",
-        "A23-P089",
-        "A23-P090",
-        "A23-P091",
-        "A23-P092",
-        "A23-P093",
-        "A23-P094",
-        "A23-P095",
-        "A23-P096",
-        "A23-P097",
-        "A23-P098",
-        "A23-P099",
-        "A23-P100",
-        "A23-P101",
-        "A23-P102",
-        "A23-P103",
-        "A23-P104",
-        "A23-P105",
-        "A23-P106",
-        "A23-P107",
-        "A23-P108",
-        "A23-P109",
-        "A23-P110",
-        "A23-P111",
-        "A23-P112",
-        "A23-P113",
-        "A23-P114",
-        "A23-P115",
-        "A23-P116",
-        "A23-P117",
-        "A23-P118",
-        "A23-P119",
-        "A23-P120",
-        "A23-P121",
-        "A23-P122",
-        "A23-P123",
-        "A23-P124",
-        "A23-P125",
-        "A23-P126",
-        "A23-P127",
-        "A23-P128",
-        "A23-P129",
-        "A23-P130",
-        "A23-P131",
-        "A23-P132",
-        "A23-P133"
-      ]
-    },
     "dependencies": {
-      "A04": [
-        "A02",
-        "A03"
-      ],
-      "A05": [
-        "A03",
-        "A04"
-      ],
-      "A06": [
-        "A03",
-        "A04",
-        "A05"
-      ],
-      "A07": [
-        "A06"
-      ],
-      "A08": [
-        "A05",
-        "A07"
-      ],
-      "A09": [
-        "A06",
-        "A08"
-      ],
-      "A10": [
-        "A04",
-        "A09"
-      ],
-      "A11": [
-        "A09",
-        "A10"
-      ],
-      "A12": [
-        "A03",
-        "A05",
-        "A09"
-      ],
-      "A13": [
-        "A12"
-      ],
-      "A14": [
-        "A04",
-        "A09"
-      ],
-      "A15": [
-        "A03",
-        "A04"
-      ],
-      "A16": [
-        "A04",
-        "A06"
-      ],
-      "A17": [
-        "A03",
-        "A06"
-      ],
-      "A18": [
-        "A04",
-        "A06"
-      ],
-      "A19": [
-        "A01",
-        "A04"
-      ],
-      "A20": [
-        "A18",
-        "A19"
-      ],
-      "A21": [
-        "A19",
-        "A20"
-      ],
-      "A22": [
-        "A09",
-        "A10",
-        "A11",
-        "A12",
-        "A13",
-        "A14",
-        "A21"
-      ],
-      "A23": [
-        "A01",
-        "A09",
-        "A21",
-        "A22"
-      ],
-      "A24": [
-        "A01",
-        "A22",
-        "A23"
-      ]
+      "A07": "A06",
+      "A16": "A04 A06",
+      "A17": "A03 A06",
+      "A18": "A04 A06"
     },
-    "next": "A07-P001",
-    "resume": "Alle sieben Spitzen und die vollständige Sollmenge mit den aktuellen Belegcommits und unabhängigen Urteilen vergleichen. Fehlende Vorgänger siehe missing_by_area, auch transitiv. Nach Abschluss von A03 bis A06 zunächst A07-P001 und parallel zulässige A16, A17 und A18 prüfen. Alle weiteren unabhängigen Gebiete abgleichen.",
-    "available": [],
-    "open_by_area": {
-      "A07": [
-        "A06"
-      ],
-      "A08": [
-        "A05",
-        "A07"
-      ],
-      "A09": [
-        "A06",
-        "A08"
-      ],
-      "A10": [
-        "A04",
-        "A09"
-      ],
-      "A11": [
-        "A09",
-        "A10"
-      ],
-      "A12": [
-        "A03",
-        "A05",
-        "A09"
-      ],
-      "A13": [
-        "A12"
-      ],
-      "A14": [
-        "A04",
-        "A09"
-      ],
-      "A16": [
-        "A04",
-        "A06"
-      ],
-      "A17": [
-        "A03",
-        "A06"
-      ],
-      "A18": [
-        "A04",
-        "A06"
-      ],
-      "A20": [
-        "A18",
-        "A19"
-      ],
-      "A21": [
-        "A19",
-        "A20"
-      ],
-      "A22": [
-        "A09",
-        "A10",
-        "A11",
-        "A12",
-        "A13",
-        "A14",
-        "A21"
-      ],
-      "A23": [
-        "A09",
-        "A21",
-        "A22"
-      ],
-      "A24": [
-        "A22",
-        "A23"
-      ]
+    "missing_by_area": {
+      "A03": [],
+      "A04": [],
+      "A05": [],
+      "A06": []
+    },
+    "checked": {
+      "A03-P001": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P003": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P005": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P006": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P016": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A03-P017": "35172db571da0169b6f9589049a714d4d71be6e7",
+      "A04-P003": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P011": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P012": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P014": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P020": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A04-P023": "f6d23355d29ab25e81c73f79fc5f1cec8154072d",
+      "A05-P003": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A05-P007": "86ee08b6cdfa2bb664005be658536393b46f66e4",
+      "A03-P004": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A03-P007": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A03-P008": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A03-P009": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+      "A03-P010": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+      "A03-P011": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A03-P012": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+      "A03-P013": "1258a475c7eb3636859427a414eb319d59bf7d5f",
+      "A04-P010": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "A04-P018": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A04-P019": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A04-P021": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "A04-P024": "5a501169b15fa53183ac615bb7ae4f712c669190",
+      "A04-P026": "414db61509a66d429e8574af53c3899646d3f7ad",
+      "A05-P001": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A05-P002": "a8183abe03b0c1960d52b9fdff37e34b585cf47a",
+      "A03-P002": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+      "A03-P014": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+      "A03-P015": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+      "A03-P018": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+      "A03-P019": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61",
+      "A04-P005": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "A04-P006": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "A04-P009": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "A04-P015": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "A04-P027": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "A04-P028": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "A05-P006": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+      "A06-P003": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+      "A03-P020": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P021": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P023": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P008": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P013": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A04-P022": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A05-P004": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A06-P002": "fd41a95da7396b5ec6f923662c8327e3c918822f",
+      "A03-P024": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P026": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P027": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A03-P028": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P007": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P016": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P017": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A04-P025": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A05-P005": "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+      "A06-P001": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
     }
   },
-  "state": "WARTET",
+  "state": "IN_PROGRESS",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -3135,9 +2010,1236 @@
       "start": "A03 28/28 und A04 28/28 vor Aufnahme in 13e7a8d4837c00f09ed26ea40489cc83f2a08b44. Kontrolliert wurden 731 eindeutige Zuweisungen, Commit-Abstammung, unveränderte Bericht-Blobs, OID-Verweise und K01–K12 sowie identische Prüfcommits.",
       "change": "S5 b10266f1285d0a3bd66b08b67c79ef154d481e6e hat 23 Urteile zur Neubewertung zurückgezogen. Lokale Gegenprüfungen bleiben nachvollziehbar. Kein Gebietsabschluss auf Basis der historischen S5-Urteile. Prüfsperre nach aktueller missing_by_area und dependencies auch transitiv anwenden.",
       "resolution": "S5 f996a9c2a6fa06aa037223be8a0cf1311dd576d1 hat alle 23 Pakete neu bestätigt. 23 geänderte Berichte mit neuen Belegen abgeglichen. Die Querverweise S5-A05-P005-F01, S5-A15-P013-F01, S5-A15-P021-F01 und S5-A15-P027-F01 betreffen weiterhin dieselben Sachverhalte. A03 und A04 wieder je 28/28.",
-      "A06": "Start nach A05 7/7 in 8945f4f193a1cfc08d470323ca9d0fd63ecb5a72. Bei Nachprüfung auf S2 267d7c0d34ccae3548c9a051d80765bed584fec6 wichen die Berichte A05-P001, A15-P028, A19-P009, A19-P011 und A19-P017 vom jeweils geprüften Blob ab. Lokale CROSS_CHECKED-Ergebnisse sind Paketprüfungen und keine Gebietsfreigabe. Noch nicht bestätigte Nachträge am letzten Abgleich sind A05-P001, A15-P028, A19-P009, A19-P011, A19-P017."
+      "A06": "Start nach A05 7/7 in 8945f4f193a1cfc08d470323ca9d0fd63ecb5a72. Bei Nachprüfung auf S2 267d7c0d34ccae3548c9a051d80765bed584fec6 wichen die Berichte A05-P001, A15-P028, A19-P009, A19-P011 und A19-P017 vom jeweils geprüften Blob ab. Lokale CROSS_CHECKED-Ergebnisse sind Paketprüfungen und keine Gebietsfreigabe. Noch nicht bestätigte Nachträge am letzten Abgleich sind A05-P001, A15-P028, A19-P009, A19-P011, A19-P017.",
+      "previous": {
+        "heads": {
+          "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "audit/p2-7c07daa1-s1": "b0b31de6580eb080cc67b8046a106c5fa1e86269",
+          "audit/p2-7c07daa1-s2": "e0b70c6908b13e82254e6ae8289d0484169b7bb1",
+          "audit/p2-7c07daa1-s3": "5e18780360ea552355dbd7387b08113c62eecd91",
+          "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
+          "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
+        },
+        "assignment": "731/731 eindeutig, A01/A02 zentral REVIEWED. previous und depends_on für 152/152 identisch.",
+        "checked": [
+          {
+            "id": "A03-P001",
+            "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+          },
+          {
+            "id": "A03-P003",
+            "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+          },
+          {
+            "id": "A03-P005",
+            "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+          },
+          {
+            "id": "A03-P006",
+            "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+          },
+          {
+            "id": "A03-P016",
+            "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+          },
+          {
+            "id": "A03-P017",
+            "commit": "35172db571da0169b6f9589049a714d4d71be6e7"
+          },
+          {
+            "id": "A03-P020",
+            "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+          },
+          {
+            "id": "A03-P021",
+            "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+          },
+          {
+            "id": "A03-P022",
+            "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+          },
+          {
+            "id": "A03-P023",
+            "commit": "7676074e8d28c9ef8eae91433296d678ad7457cf"
+          },
+          {
+            "id": "A03-P024",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A03-P025",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A03-P026",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A03-P027",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A03-P028",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A04-P001",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A04-P002",
+            "commit": "42a679a3611f00371fa37d01447e3e38e06db891"
+          },
+          {
+            "id": "A04-P003",
+            "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+          },
+          {
+            "id": "A04-P004",
+            "commit": "6fc465a83bc1e62ba354873c69398b56999c1faa"
+          },
+          {
+            "id": "A04-P007",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A04-P008",
+            "commit": "8c9b6a002c4abd7a9824831c52c29a4a94f5fe31"
+          },
+          {
+            "id": "A04-P010",
+            "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
+          },
+          {
+            "id": "A04-P011",
+            "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+          },
+          {
+            "id": "A04-P012",
+            "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+          },
+          {
+            "id": "A04-P013",
+            "commit": "f3c4bfe197b03f7f28135904f74722d54c969eb0"
+          },
+          {
+            "id": "A04-P014",
+            "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+          },
+          {
+            "id": "A04-P016",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A04-P017",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A04-P020",
+            "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+          },
+          {
+            "id": "A04-P021",
+            "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
+          },
+          {
+            "id": "A04-P022",
+            "commit": "b87b56f60b11e81478116df6d17b8fec55c6551a"
+          },
+          {
+            "id": "A04-P023",
+            "commit": "f6d23355d29ab25e81c73f79fc5f1cec8154072d"
+          },
+          {
+            "id": "A04-P024",
+            "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
+          },
+          {
+            "id": "A04-P025",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A04-P026",
+            "commit": "5a501169b15fa53183ac615bb7ae4f712c669190"
+          },
+          {
+            "id": "A05-P004",
+            "commit": "e8616d625e9b6ad016ee24690b221c2b071dba88"
+          },
+          {
+            "id": "A05-P005",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A06-P001",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P001",
+            "commit": "3b51bbf732e95bb1f024498c6a3acbd6ee54f5e3"
+          },
+          {
+            "id": "A15-P003",
+            "commit": "abbc1085094f35caecb4589f57578b11c8072cbc"
+          },
+          {
+            "id": "A15-P004",
+            "commit": "bf086aae6ae09b6d88316efa8b392a12b3d08960"
+          },
+          {
+            "id": "A15-P005",
+            "commit": "15435773580413d75fb4754d7cfab7238b1910e1"
+          },
+          {
+            "id": "A15-P006",
+            "commit": "dd6da62a03275355382fec8b3d32b721f9d31e25"
+          },
+          {
+            "id": "A15-P007",
+            "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
+          },
+          {
+            "id": "A15-P009",
+            "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
+          },
+          {
+            "id": "A15-P011",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P012",
+            "commit": "8e8ba30f0b4766443ad50ff6e4d321ce78002b82"
+          },
+          {
+            "id": "A15-P013",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P015",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P017",
+            "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
+          },
+          {
+            "id": "A15-P018",
+            "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
+          },
+          {
+            "id": "A15-P021",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P022",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P027",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A15-P029",
+            "commit": "ff24e568efe5228c529958a16422d9e1b111469e"
+          },
+          {
+            "id": "A15-P030",
+            "commit": "bac5a8daadc9877812b48a3e705147d109628e7b"
+          },
+          {
+            "id": "A19-P002",
+            "commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2"
+          },
+          {
+            "id": "A19-P003",
+            "commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc"
+          },
+          {
+            "id": "A19-P004",
+            "commit": "8a76c706cb3410cfc01b22118192afe42868e51c"
+          },
+          {
+            "id": "A19-P006",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A19-P007",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A19-P010",
+            "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad"
+          },
+          {
+            "id": "A19-P014",
+            "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
+          },
+          {
+            "id": "A19-P016",
+            "commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8"
+          },
+          {
+            "id": "A19-P021",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A19-P023",
+            "commit": "5ae69f1523bda367449f428e1f0ee789804f07a9"
+          },
+          {
+            "id": "A19-P024",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A19-P026",
+            "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032"
+          },
+          {
+            "id": "A19-P029",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A19-P032",
+            "commit": "adf179fba4245c7abbdf6a96b0bd27f67a91c151"
+          },
+          {
+            "id": "A19-P033",
+            "commit": "50e941e8eeaf5f4dd11cf14567d017c726d4c143"
+          },
+          {
+            "id": "A03-P002",
+            "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+          },
+          {
+            "id": "A03-P014",
+            "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+          },
+          {
+            "id": "A03-P015",
+            "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+          },
+          {
+            "id": "A03-P018",
+            "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+          },
+          {
+            "id": "A03-P019",
+            "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
+          },
+          {
+            "id": "A04-P005",
+            "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+          },
+          {
+            "id": "A04-P006",
+            "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+          },
+          {
+            "id": "A04-P009",
+            "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+          },
+          {
+            "id": "A04-P015",
+            "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+          },
+          {
+            "id": "A04-P027",
+            "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+          },
+          {
+            "id": "A04-P028",
+            "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+          },
+          {
+            "id": "A05-P006",
+            "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+          },
+          {
+            "id": "A06-P003",
+            "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
+          },
+          {
+            "id": "A15-P010",
+            "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+          },
+          {
+            "id": "A15-P019",
+            "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+          },
+          {
+            "id": "A15-P020",
+            "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+          },
+          {
+            "id": "A15-P024",
+            "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+          },
+          {
+            "id": "A15-P025",
+            "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+          },
+          {
+            "id": "A15-P026",
+            "commit": "de674790e0633028d6ff40bc02f67e216e8b142e"
+          },
+          {
+            "id": "A19-P001",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          },
+          {
+            "id": "A19-P013",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          },
+          {
+            "id": "A19-P018",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          },
+          {
+            "id": "A19-P019",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          },
+          {
+            "id": "A19-P020",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          },
+          {
+            "id": "A19-P025",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          },
+          {
+            "id": "A19-P034",
+            "commit": "5f3eb26da5dd1bd5754ec5b901b33e031badad35"
+          }
+        ],
+        "missing_by_area": {
+          "A03": [
+            "A03-P004",
+            "A03-P007",
+            "A03-P008",
+            "A03-P009",
+            "A03-P010",
+            "A03-P011",
+            "A03-P012",
+            "A03-P013"
+          ],
+          "A04": [
+            "A04-P018",
+            "A04-P019"
+          ],
+          "A05": [
+            "A05-P001",
+            "A05-P002",
+            "A05-P003",
+            "A05-P007"
+          ],
+          "A06": [
+            "A06-P002"
+          ],
+          "A07": [
+            "A07-P001",
+            "A07-P002",
+            "A07-P003",
+            "A07-P004",
+            "A07-P005",
+            "A07-P006"
+          ],
+          "A08": [
+            "A08-P001",
+            "A08-P002",
+            "A08-P003"
+          ],
+          "A09": [
+            "A09-P001",
+            "A09-P002",
+            "A09-P003",
+            "A09-P004",
+            "A09-P005",
+            "A09-P006",
+            "A09-P007",
+            "A09-P008",
+            "A09-P009",
+            "A09-P010",
+            "A09-P011",
+            "A09-P012",
+            "A09-P013",
+            "A09-P014",
+            "A09-P015"
+          ],
+          "A10": [
+            "A10-P001",
+            "A10-P002",
+            "A10-P003",
+            "A10-P004",
+            "A10-P005"
+          ],
+          "A11": [
+            "A11-P001",
+            "A11-P002",
+            "A11-P003",
+            "A11-P004",
+            "A11-P005",
+            "A11-P006",
+            "A11-P007",
+            "A11-P008",
+            "A11-P009",
+            "A11-P010",
+            "A11-P011",
+            "A11-P012",
+            "A11-P013",
+            "A11-P014",
+            "A11-P015",
+            "A11-P016",
+            "A11-P017",
+            "A11-P018",
+            "A11-P019"
+          ],
+          "A12": [
+            "A12-P001",
+            "A12-P002",
+            "A12-P003",
+            "A12-P004",
+            "A12-P005",
+            "A12-P006",
+            "A12-P007",
+            "A12-P008",
+            "A12-P009",
+            "A12-P010",
+            "A12-P011",
+            "A12-P012",
+            "A12-P013",
+            "A12-P014",
+            "A12-P015"
+          ],
+          "A13": [
+            "A13-P001",
+            "A13-P002",
+            "A13-P003",
+            "A13-P004",
+            "A13-P005",
+            "A13-P006",
+            "A13-P007",
+            "A13-P008",
+            "A13-P009",
+            "A13-P010",
+            "A13-P011",
+            "A13-P012",
+            "A13-P013",
+            "A13-P014",
+            "A13-P015",
+            "A13-P016",
+            "A13-P017",
+            "A13-P018"
+          ],
+          "A14": [
+            "A14-P001",
+            "A14-P002",
+            "A14-P003",
+            "A14-P004",
+            "A14-P005",
+            "A14-P006",
+            "A14-P007",
+            "A14-P008",
+            "A14-P009",
+            "A14-P010"
+          ],
+          "A15": [
+            "A15-P002",
+            "A15-P008",
+            "A15-P014",
+            "A15-P016",
+            "A15-P023",
+            "A15-P028"
+          ],
+          "A16": [
+            "A16-P001",
+            "A16-P002",
+            "A16-P003",
+            "A16-P004",
+            "A16-P005"
+          ],
+          "A17": [
+            "A17-P001",
+            "A17-P002",
+            "A17-P003",
+            "A17-P004",
+            "A17-P005",
+            "A17-P006",
+            "A17-P007",
+            "A17-P008",
+            "A17-P009",
+            "A17-P010",
+            "A17-P011",
+            "A17-P012",
+            "A17-P013",
+            "A17-P014"
+          ],
+          "A18": [
+            "A18-P001",
+            "A18-P002",
+            "A18-P003",
+            "A18-P004",
+            "A18-P005",
+            "A18-P006",
+            "A18-P007",
+            "A18-P008",
+            "A18-P009",
+            "A18-P010",
+            "A18-P011",
+            "A18-P012",
+            "A18-P013",
+            "A18-P014",
+            "A18-P015",
+            "A18-P016",
+            "A18-P017",
+            "A18-P018",
+            "A18-P019",
+            "A18-P020",
+            "A18-P021"
+          ],
+          "A19": [
+            "A19-P005",
+            "A19-P008",
+            "A19-P009",
+            "A19-P011",
+            "A19-P012",
+            "A19-P015",
+            "A19-P017",
+            "A19-P022",
+            "A19-P027",
+            "A19-P028",
+            "A19-P030",
+            "A19-P031"
+          ],
+          "A20": [
+            "A20-P001",
+            "A20-P002",
+            "A20-P003",
+            "A20-P004",
+            "A20-P005",
+            "A20-P006",
+            "A20-P007",
+            "A20-P008",
+            "A20-P009",
+            "A20-P010",
+            "A20-P011",
+            "A20-P012",
+            "A20-P013",
+            "A20-P014",
+            "A20-P015",
+            "A20-P016",
+            "A20-P017",
+            "A20-P018",
+            "A20-P019",
+            "A20-P020",
+            "A20-P021",
+            "A20-P022",
+            "A20-P023",
+            "A20-P024",
+            "A20-P025",
+            "A20-P026",
+            "A20-P027",
+            "A20-P028",
+            "A20-P029",
+            "A20-P030",
+            "A20-P031",
+            "A20-P032",
+            "A20-P033",
+            "A20-P034",
+            "A20-P035",
+            "A20-P036"
+          ],
+          "A21": [
+            "A21-P001",
+            "A21-P002",
+            "A21-P003",
+            "A21-P004",
+            "A21-P005",
+            "A21-P006",
+            "A21-P007",
+            "A21-P008",
+            "A21-P009",
+            "A21-P010",
+            "A21-P011",
+            "A21-P012",
+            "A21-P013",
+            "A21-P014",
+            "A21-P015",
+            "A21-P016",
+            "A21-P017",
+            "A21-P018",
+            "A21-P019",
+            "A21-P020",
+            "A21-P021",
+            "A21-P022",
+            "A21-P023",
+            "A21-P024",
+            "A21-P025",
+            "A21-P026",
+            "A21-P027",
+            "A21-P028",
+            "A21-P029",
+            "A21-P030",
+            "A21-P031",
+            "A21-P032",
+            "A21-P033",
+            "A21-P034",
+            "A21-P035",
+            "A21-P036",
+            "A21-P037",
+            "A21-P038",
+            "A21-P039",
+            "A21-P040",
+            "A21-P041",
+            "A21-P042",
+            "A21-P043",
+            "A21-P044",
+            "A21-P045",
+            "A21-P046",
+            "A21-P047",
+            "A21-P048",
+            "A21-P049",
+            "A21-P050",
+            "A21-P051",
+            "A21-P052",
+            "A21-P053",
+            "A21-P054",
+            "A21-P055",
+            "A21-P056",
+            "A21-P057",
+            "A21-P058",
+            "A21-P059",
+            "A21-P060",
+            "A21-P061",
+            "A21-P062",
+            "A21-P063",
+            "A21-P064",
+            "A21-P065",
+            "A21-P066",
+            "A21-P067",
+            "A21-P068",
+            "A21-P069",
+            "A21-P070",
+            "A21-P071",
+            "A21-P072",
+            "A21-P073",
+            "A21-P074",
+            "A21-P075",
+            "A21-P076",
+            "A21-P077",
+            "A21-P078",
+            "A21-P079",
+            "A21-P080",
+            "A21-P081",
+            "A21-P082",
+            "A21-P083",
+            "A21-P084",
+            "A21-P085",
+            "A21-P086",
+            "A21-P087",
+            "A21-P088",
+            "A21-P089",
+            "A21-P090",
+            "A21-P091",
+            "A21-P092",
+            "A21-P093",
+            "A21-P094",
+            "A21-P095",
+            "A21-P096",
+            "A21-P097",
+            "A21-P098",
+            "A21-P099",
+            "A21-P100",
+            "A21-P101",
+            "A21-P102",
+            "A21-P103",
+            "A21-P104",
+            "A21-P105",
+            "A21-P106",
+            "A21-P107",
+            "A21-P108",
+            "A21-P109",
+            "A21-P110",
+            "A21-P111",
+            "A21-P112",
+            "A21-P113",
+            "A21-P114",
+            "A21-P115",
+            "A21-P116",
+            "A21-P117",
+            "A21-P118",
+            "A21-P119",
+            "A21-P120",
+            "A21-P121",
+            "A21-P122",
+            "A21-P123"
+          ],
+          "A22": [
+            "A22-P001",
+            "A22-P002",
+            "A22-P003",
+            "A22-P004",
+            "A22-P005",
+            "A22-P006",
+            "A22-P007",
+            "A22-P008",
+            "A22-P009",
+            "A22-P010",
+            "A22-P011",
+            "A22-P012",
+            "A22-P013",
+            "A22-P014",
+            "A22-P015",
+            "A22-P016",
+            "A22-P017",
+            "A22-P018",
+            "A22-P019",
+            "A22-P020",
+            "A22-P021",
+            "A22-P022",
+            "A22-P023",
+            "A22-P024",
+            "A22-P025",
+            "A22-P026",
+            "A22-P027",
+            "A22-P028",
+            "A22-P029",
+            "A22-P030",
+            "A22-P031",
+            "A22-P032",
+            "A22-P033",
+            "A22-P034",
+            "A22-P035",
+            "A22-P036",
+            "A22-P037",
+            "A22-P038",
+            "A22-P039",
+            "A22-P040",
+            "A22-P041",
+            "A22-P042",
+            "A22-P043",
+            "A22-P044",
+            "A22-P045",
+            "A22-P046",
+            "A22-P047",
+            "A22-P048",
+            "A22-P049",
+            "A22-P050",
+            "A22-P051",
+            "A22-P052",
+            "A22-P053",
+            "A22-P054",
+            "A22-P055",
+            "A22-P056",
+            "A22-P057",
+            "A22-P058",
+            "A22-P059",
+            "A22-P060",
+            "A22-P061",
+            "A22-P062",
+            "A22-P063",
+            "A22-P064",
+            "A22-P065",
+            "A22-P066",
+            "A22-P067",
+            "A22-P068",
+            "A22-P069",
+            "A22-P070",
+            "A22-P071",
+            "A22-P072",
+            "A22-P073",
+            "A22-P074",
+            "A22-P075",
+            "A22-P076",
+            "A22-P077",
+            "A22-P078",
+            "A22-P079",
+            "A22-P080",
+            "A22-P081",
+            "A22-P082",
+            "A22-P083",
+            "A22-P084",
+            "A22-P085",
+            "A22-P086",
+            "A22-P087",
+            "A22-P088",
+            "A22-P089",
+            "A22-P090",
+            "A22-P091",
+            "A22-P092",
+            "A22-P093",
+            "A22-P094",
+            "A22-P095",
+            "A22-P096",
+            "A22-P097",
+            "A22-P098",
+            "A22-P099",
+            "A22-P100",
+            "A22-P101",
+            "A22-P102",
+            "A22-P103",
+            "A22-P104",
+            "A22-P105",
+            "A22-P106",
+            "A22-P107",
+            "A22-P108",
+            "A22-P109",
+            "A22-P110",
+            "A22-P111",
+            "A22-P112",
+            "A22-P113",
+            "A22-P114",
+            "A22-P115",
+            "A22-P116",
+            "A22-P117",
+            "A22-P118",
+            "A22-P119",
+            "A22-P120",
+            "A22-P121",
+            "A22-P122",
+            "A22-P123",
+            "A22-P124",
+            "A22-P125",
+            "A22-P126",
+            "A22-P127",
+            "A22-P128",
+            "A22-P129",
+            "A22-P130",
+            "A22-P131",
+            "A22-P132",
+            "A22-P133",
+            "A22-P134",
+            "A22-P135",
+            "A22-P136",
+            "A22-P137",
+            "A22-P138",
+            "A22-P139",
+            "A22-P140",
+            "A22-P141",
+            "A22-P142",
+            "A22-P143",
+            "A22-P144",
+            "A22-P145",
+            "A22-P146",
+            "A22-P147",
+            "A22-P148",
+            "A22-P149",
+            "A22-P150",
+            "A22-P151",
+            "A22-P152",
+            "A22-P153",
+            "A22-P154",
+            "A22-P155",
+            "A22-P156",
+            "A22-P157"
+          ],
+          "A23": [
+            "A23-P001",
+            "A23-P002",
+            "A23-P003",
+            "A23-P004",
+            "A23-P005",
+            "A23-P006",
+            "A23-P007",
+            "A23-P008",
+            "A23-P009",
+            "A23-P010",
+            "A23-P011",
+            "A23-P012",
+            "A23-P013",
+            "A23-P014",
+            "A23-P015",
+            "A23-P016",
+            "A23-P017",
+            "A23-P018",
+            "A23-P019",
+            "A23-P020",
+            "A23-P021",
+            "A23-P022",
+            "A23-P023",
+            "A23-P024",
+            "A23-P025",
+            "A23-P026",
+            "A23-P027",
+            "A23-P028",
+            "A23-P029",
+            "A23-P030",
+            "A23-P031",
+            "A23-P032",
+            "A23-P033",
+            "A23-P034",
+            "A23-P035",
+            "A23-P036",
+            "A23-P037",
+            "A23-P038",
+            "A23-P039",
+            "A23-P040",
+            "A23-P041",
+            "A23-P042",
+            "A23-P043",
+            "A23-P044",
+            "A23-P045",
+            "A23-P046",
+            "A23-P047",
+            "A23-P048",
+            "A23-P049",
+            "A23-P050",
+            "A23-P051",
+            "A23-P052",
+            "A23-P053",
+            "A23-P054",
+            "A23-P055",
+            "A23-P056",
+            "A23-P057",
+            "A23-P058",
+            "A23-P059",
+            "A23-P060",
+            "A23-P061",
+            "A23-P062",
+            "A23-P063",
+            "A23-P064",
+            "A23-P065",
+            "A23-P066",
+            "A23-P067",
+            "A23-P068",
+            "A23-P069",
+            "A23-P070",
+            "A23-P071",
+            "A23-P072",
+            "A23-P073",
+            "A23-P074",
+            "A23-P075",
+            "A23-P076",
+            "A23-P077",
+            "A23-P078",
+            "A23-P079",
+            "A23-P080",
+            "A23-P081",
+            "A23-P082",
+            "A23-P083",
+            "A23-P084",
+            "A23-P085",
+            "A23-P086",
+            "A23-P087",
+            "A23-P088",
+            "A23-P089",
+            "A23-P090",
+            "A23-P091",
+            "A23-P092",
+            "A23-P093",
+            "A23-P094",
+            "A23-P095",
+            "A23-P096",
+            "A23-P097",
+            "A23-P098",
+            "A23-P099",
+            "A23-P100",
+            "A23-P101",
+            "A23-P102",
+            "A23-P103",
+            "A23-P104",
+            "A23-P105",
+            "A23-P106",
+            "A23-P107",
+            "A23-P108",
+            "A23-P109",
+            "A23-P110",
+            "A23-P111",
+            "A23-P112",
+            "A23-P113",
+            "A23-P114",
+            "A23-P115",
+            "A23-P116",
+            "A23-P117",
+            "A23-P118",
+            "A23-P119",
+            "A23-P120",
+            "A23-P121",
+            "A23-P122",
+            "A23-P123",
+            "A23-P124",
+            "A23-P125",
+            "A23-P126",
+            "A23-P127",
+            "A23-P128",
+            "A23-P129",
+            "A23-P130",
+            "A23-P131",
+            "A23-P132",
+            "A23-P133"
+          ]
+        },
+        "dependencies": {
+          "A04": [
+            "A02",
+            "A03"
+          ],
+          "A05": [
+            "A03",
+            "A04"
+          ],
+          "A06": [
+            "A03",
+            "A04",
+            "A05"
+          ],
+          "A07": [
+            "A06"
+          ],
+          "A08": [
+            "A05",
+            "A07"
+          ],
+          "A09": [
+            "A06",
+            "A08"
+          ],
+          "A10": [
+            "A04",
+            "A09"
+          ],
+          "A11": [
+            "A09",
+            "A10"
+          ],
+          "A12": [
+            "A03",
+            "A05",
+            "A09"
+          ],
+          "A13": [
+            "A12"
+          ],
+          "A14": [
+            "A04",
+            "A09"
+          ],
+          "A15": [
+            "A03",
+            "A04"
+          ],
+          "A16": [
+            "A04",
+            "A06"
+          ],
+          "A17": [
+            "A03",
+            "A06"
+          ],
+          "A18": [
+            "A04",
+            "A06"
+          ],
+          "A19": [
+            "A01",
+            "A04"
+          ],
+          "A20": [
+            "A18",
+            "A19"
+          ],
+          "A21": [
+            "A19",
+            "A20"
+          ],
+          "A22": [
+            "A09",
+            "A10",
+            "A11",
+            "A12",
+            "A13",
+            "A14",
+            "A21"
+          ],
+          "A23": [
+            "A01",
+            "A09",
+            "A21",
+            "A22"
+          ],
+          "A24": [
+            "A01",
+            "A22",
+            "A23"
+          ]
+        },
+        "next": "A07-P001",
+        "resume": "Alle sieben Spitzen und die vollständige Sollmenge mit den aktuellen Belegcommits und unabhängigen Urteilen vergleichen. Fehlende Vorgänger siehe missing_by_area, auch transitiv. Nach Abschluss von A03 bis A06 zunächst A07-P001 und parallel zulässige A16, A17 und A18 prüfen. Alle weiteren unabhängigen Gebiete abgleichen.",
+        "available": [],
+        "open_by_area": {
+          "A07": [
+            "A06"
+          ],
+          "A08": [
+            "A05",
+            "A07"
+          ],
+          "A09": [
+            "A06",
+            "A08"
+          ],
+          "A10": [
+            "A04",
+            "A09"
+          ],
+          "A11": [
+            "A09",
+            "A10"
+          ],
+          "A12": [
+            "A03",
+            "A05",
+            "A09"
+          ],
+          "A13": [
+            "A12"
+          ],
+          "A14": [
+            "A04",
+            "A09"
+          ],
+          "A16": [
+            "A04",
+            "A06"
+          ],
+          "A17": [
+            "A03",
+            "A06"
+          ],
+          "A18": [
+            "A04",
+            "A06"
+          ],
+          "A20": [
+            "A18",
+            "A19"
+          ],
+          "A21": [
+            "A19",
+            "A20"
+          ],
+          "A22": [
+            "A09",
+            "A10",
+            "A11",
+            "A12",
+            "A13",
+            "A14",
+            "A21"
+          ],
+          "A23": [
+            "A09",
+            "A21",
+            "A22"
+          ],
+          "A24": [
+            "A22",
+            "A23"
+          ]
+        }
+      }
     },
-    "current": "Die früheren 28/28-Angaben gelten nur für den damaligen Stand. Neue Nachbarprüfungen laufen. Massgeblich sind gate.heads und missing_by_area. Eigene Neubewertung bereits geprüfter Pakete, keine neue Gebietsfreigabe."
+    "current": "S3 Folgelos auf D. A01/A02 zentral REVIEWED. A03 28/28, A04 28/28, A05 7/7 und A06 3/3 ohne Doppelung. Alle Berichte am bestätigten Commit gelesen und per Compare bis zur Strangspitze unverändert. A01-P001/K08 bei S1. E ändert Buster, Releasepfade und benachbarte Ops-Tests, keine der 58 zugewiesenen Dateien."
   },
   "reassessment": {
     "baseline": "a8408eef3bf0b8d64f573d0c38b3ac150dcc1bf4",
