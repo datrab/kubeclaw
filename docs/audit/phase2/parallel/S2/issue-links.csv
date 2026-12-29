@@ -11,3 +11,12 @@ PCR-OBS-002,partially-implemented,A17,VERIFY,A17-P002 AC1–2 bestätigen blocki
 IFR-28-001,open,A18,VERIFY,A18-P012 AC2 zeigt unabhängiges Rendering mit Ersatzdigests.,Neubau und Wiederherstellung beider Images ohne laufenden Ops-Pod belegen.
 DELIVERY-APP-001,in-progress,A18,VERIFY,"A18-P018 Nova-Overlay nutzt gh, Broker liest ESO-Ziel.",Je Rolle effektive Auswahl und quittierten Wechsel belegen.
 DELIVERY-OBS-001,open,A17,VERIFY,A17-P005 AC2 zeigt Projektion ohne eigene Retry-Nummer.,"Externen Empfang von Pause, Resume, Versuch und Cursor am Ursprungsauftrag bestätigen."
+IFR-29-001,open,A20,VERIFY,P011 AC-A trennt Release und AX41. Ohne Overlay fehlen Native-Felder. P001 AC-A prüft eine andere Stufe.,Öffentliches Beispiel ohne lokale Overrides rendern und Herkunft aller Pflichtwerte vergleichen.
+IFR-04-001,open,A20,VERIFY,P009 AC-C rendert optionale Tailscale-Integration. Das belegt keine Verfügbarkeit des Operators.,Zugriff und Wiederherstellung bei Ausfall des externen Kontrollwegs belegen.
+IFR-01-001,open,A20,VERIFY,P021 AC-B belegt Definitionen und manuelle Kinder. P029 AC-A prüft keine Einrichtung eines leeren Nodes.,Leeren Host bis Restore mit vollständigen Voraussetzungen prüfen.
+IFR-02-001,open,A20,VERIFY,P009 AC-C zeigt optionale Cilium-Projektion. Kein Netzwechsel in diesen Paketen.,Einzelknoten-Migration und Rückkehr bei fehlender API-Verbindung im Labor prüfen.
+IFR-06-001,open,A20,VERIFY,P021 AC-B bestätigt CRD-Pin und Wertepfad. Kein Serverzustand im CRD-Chart nachgewiesen.,"Persistenz, Zertifikatslaufzeit und Wiederaufnahme nach Serververlust belegen."
+IFR-16-001,open,A20,VERIFY,P009 AC-A und P011 AC-A belegen deklarierte Ressourcen. P017 AC3 misst Anfragen statt Hostauslastung.,"Anforderungen inkl. Sidecars, PVC, Buildcache und temporären Disks unter Last addieren."
+CILIUM-POLICY-EMPTY-001,open,A20,VERIFY,P013 AC-D grenzt deklarierte Kommunikationspfade ab. Keine realisierte Cilium-Policy gemessen.,Realisierte Policy und erlaubte sowie verweigerte Flüsse im isolierten Setup nachweisen.
+DELIVERY-ESO-001,in-progress,A20,VERIFY,P021 AC-A unterscheidet manuelles ESO-Projekt und generierte Registrierung. P017 AC3 betrifft den Fixture-Store und belegt keine ESO-Rotation.,Isolierte Rotation und Ablehnung fremder Secret-Referenzen belegen.
+DELIVERY-COST-001,open,A20,VERIFY,P013 K09 trennt Fristen von Verbrauch. P017 AC3 zeigt wiederholte Reads ohne Writes.,Last und Leerlauf pro Dienst vor Konsolidierung vergleichen.
