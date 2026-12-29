@@ -417,51 +417,51 @@
     },
     {
       "id": "A19-P006",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
     },
     {
       "id": "A19-P007",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
     },
     {
       "id": "A19-P021",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
     },
     {
       "id": "A19-P024",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
     },
     {
       "id": "A19-P029",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
     },
     {
       "id": "A19-P032",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Vorgänger prüfen"
+      "questions": "Abgleich Toolchain und unabhängige Kontrolle"
     },
     {
       "id": "A20-P004",
@@ -1128,7 +1128,7 @@
       "questions": "Vorgänger prüfen"
     }
   ],
-  "next": "A05_A15 Gegenprüfung",
+  "next": "A19-P006",
   "counts": {
     "files": 139,
     "packages": 17,
