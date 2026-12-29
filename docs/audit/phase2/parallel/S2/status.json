@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A04-P010",
+  "next": "A04-P019",
   "packages": [
     {
       "id": "A03-P004",
@@ -111,51 +111,66 @@
     },
     {
       "id": "A04-P010",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A04-P010.md",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a",
+        "result": "CROSS_CHECKED",
+        "scope": "1 OID/3 Zeilen, 7 PASS/2 FINDING/3 N/A, F01 und tatsächliche Implementierungs-/Checkpoint-Pfade geprüft. AC10-A/B/C wiederholt, inkl. EPERM bei fsync, Ablehnungen und Map-Retry. Keine physischen Recovery-/Lock- oder Live-Prüfungen."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
+      "evidence_commit": "80e2cba212aa2f5f451ae5207c0a9e0321195f6a"
     },
     {
       "id": "A04-P018",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A04-P018.md",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "13addb197880bd271c3fb2b7c852543bd6198794",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt, 3 OIDs/88 Zeilen 7 PASS/5 FINDING. AC18-A/B wiederholt, 20× TS2591, 1× TS2322, --types node 0, 14 gleiche Deklarationen und Journal-EPERM. Kein Linux-Store oder npm ci."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
+      "evidence_commit": "13addb197880bd271c3fb2b7c852543bd6198794"
     },
     {
       "id": "A04-P019",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv",
+      "remaining": "SDK-Verträge und Wiederanlauf",
       "evidence_commit": null
     },
     {
       "id": "A04-P021",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv",
+      "remaining": "Testfälle und Gegenprüfung",
       "evidence_commit": null
     },
     {
       "id": "A04-P024",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A04-P024.md",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung, Grenzen siehe Bericht",
+      "evidence_commit": "8000aa54a47e5af2039db6dec90725110e63855a"
     },
     {
       "id": "A04-P026",
-      "status": "OPEN",
-      "report": null,
-      "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A04-P026.md",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "9b21594cebdc3b72cfb2480ecdf419e2db297a32",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt, 11 OIDs/376 Zeilen, 8 PASS/3 FINDING/1 BLOCKED K10. AC01–04 und AC05 Teilproben inkl. Loopback-EACCES und 9 In-Memory-RESP-Fälle reproduziert. Kein nativer Redis/XRANGE, TCP-Erfolg, TLS oder npm ci."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
+      "evidence_commit": "9b21594cebdc3b72cfb2480ecdf419e2db297a32"
     },
     {
       "id": "A05-P001",
@@ -1273,22 +1288,22 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 8,
-    "files": 72,
-    "lines": 8179,
-    "bytes": 289758,
-    "blocks": 8,
-    "new_findings": 10,
+    "reviewed": 12,
+    "files": 91,
+    "lines": 8790,
+    "bytes": 319615,
+    "blocks": 12,
+    "new_findings": 16,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 8,
+    "cross_checked": 11,
     "criteria": {
-      "PASS": 66,
-      "FINDING": 29,
-      "BLOCKED": 0,
-      "N/A": 1
+      "PASS": 96,
+      "FINDING": 42,
+      "BLOCKED": 2,
+      "N/A": 4
     }
   },
   "review_summary": {
