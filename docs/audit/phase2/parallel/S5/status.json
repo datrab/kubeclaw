@@ -1223,7 +1223,7 @@
   },
   "review_summary": "CROSS_CHECKED für S5 A03-P024 bis P028 am Belegcommit `9bae79caa9ad87728900d2999be5a7baf9e5fa9c`. Status `b7c6833827b1aeee7df3f61498a663ffcc16d25b` korrekt zugeordnet. Keine verbleibende Beanstandung.\n\n132 Pakete und 727 Dateien zugewiesen. Abschnitt mit fünf Paketen, 58 Dateien, 8’812 Zeilen, 166’164 Bytes und allen 60 Kriterien bestätigt. 38 PASS, 22 FINDING, 0 BLOCKED, 0 N/A, elf Befunde. Register und Querverweise geprüft.\n\nUnabhängig bestätigt wurden 136 Blob-IDs, 132 Manifest-Hashes und Bytelängen, 53 Eventrekonstruktionen, beide Generator-Negativfälle, beide Fixtures und kritische Fachproben je Paket einschliesslich der vier Grössenproben. Test-Json und Ajv mit Alias jeweils 106 gültig und 1’341 zurückgewiesen. Originaltest mit MissingRefError reproduziert. Ohne Alias 55 Kompilierfehler, mit Alias 122/122 erfolgreich. TypeScript 6.0.3 erfolgreich im Kontrolllauf. Korrektur von 4’795 TypeScript-Zeilen und 4’848 JSON-Vektoren bestätigt.\n\nNicht wiederholt wurden sämtliche einzelnen ergänzenden Feldvarianten und die Laufzeitmessung. AC-S5-X bleibt für Go-Rundlauf und vollständige Neugenerierung wegen `go`/`gofmt` ENOENT offen. Keine technische Gesamtfreigabe.",
   "state": "WARTET",
-  "resume": "Sieben Remote-Spitzen neu laden. Für A06 fehlen A05-P001, P002, P003, P004, P006, P007. Nach unabhängiger Bestätigung aller sieben A05-Pakete und erneuter Prüfung von A03 und A04 mit A06-P001 fortsetzen. Alle übrigen Gebiete parallel auf Freigabe prüfen.",
+  "resume": "Zuerst engineering_review beachten und frühere Bewertungen vor Übernahme nachprüfen. Sieben Remote-Spitzen neu laden. Für A06 fehlen A05-P001, P002, P003, P004, P006, P007. Nach unabhängiger Bestätigung aller sieben A05-Pakete und erneuter Prüfung von A03 und A04 mit A06-P001 fortsetzen. Alle übrigen Gebiete parallel auf Freigabe prüfen.",
   "a03_gate": {
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
@@ -2751,5 +2751,22 @@
     },
     "blocked_probe_environment_observation": "Lokale Umgebung: kein ausführbarer Go-Compiler über go version (fremdes Kommando), kein cgroup-Dateisystem, Chromium-Startdatei fehlt, Docker/Podman nicht installiert. Nur Verfügbarkeitsbeobachtung; bisherige technische BLOCKED-Werte unverändert.",
     "remaining": "Keine neue fachliche Freigabe; alle 17 offenen S5-Gebiete gegen area.previous und package.depends_on geprüft. Exakte fehlende IDs unverändert in missing_by_area."
+  },
+  "engineering_review": {
+    "standard": "DT-Labs Engineering gemäß Nutzerauftrag für S5, einschliesslich unabhängiger Gegenprüfung.",
+    "pass": "Pro Aussage konkrete Anforderung, Geltungsbereich, Revision, Eingabe, Soll und beobachtetes Ist samt reproduzierbarer Quelle festhalten. Für Laufzeitverhalten tatsächliche Wirkung und relevante Gegenprobe belegen. Für Strukturfragen vollständigen statischen Abgleich der wirksamen Pfade führen. Existenz von Code, Tests, Grenzen oder Dokumentation allein reicht nicht. Teilbelege nur im geprüften Umfang anerkennen. Messwerte ohne akzeptierte Schwelle tragen keine Aussage über Angemessenheit.",
+    "limits": "Bei belegter Abweichung FINDING. Bei offenem Nachweis verfügbare Prüfwege ausschöpfen und verbleibende Blockade mit Ursache, Wirkung, Teilbelegen, Alternativen und Wiedereinstieg dokumentieren. N/A nur begründet.",
+    "architecture": "Je wesentlicher Komponente heutige Aufgabe und aktive Verbraucher, Folgen des Wegfalls, Mehrfachimplementierungen, einfachere Alternative und Kosten vergleichen. KEEP, REWRITE/REPLACE und REMOVE gleich streng begründen. Belege, Risiken, Kompatibilität, Migrations- und Rückweg sowie prüfbare Entscheidungskriterien angeben. Offene Entscheidung als VERIFY führen. Kubernetes-Job-Vorschlag getrennt vom Ist bewerten, insbesondere wiederverwendbare Verträge, Prozessbindung, Zustand, Wiederanlauf, Abbruch, Ressourcen und Diagnose.",
+    "prior_review": {
+      "baseline": "c2fd47088af15828b8f44cb939cf7ae313233f8e",
+      "scope": "Bisherige 191 PASS sind historische Bewertungen. Vor Übernahme je Aussage auf Belegreichweite und Architekturbegründung nachprüfen. Keine pauschale Neubestätigung oder Änderung der ursprünglichen Urteile.",
+      "examples": {
+        "A05-P005/K09": "AC03–06 belegen u. a. vier akzeptierte Bytes und Abbruch beim fünften. Dauer bei verzögerter Persistenz und Scope-Abbau separat nachweisen. Für Jobs Ausgabegrenze beibehalten, Host-Scope und Pod-Lifecycle separat vergleichen, keine Gleichwertigkeit unterstellen.",
+        "A15-P021/K09": "Protokollierter Client belegt Migrationsfolge. TTL und CPU-Limit belegen keine begrenzte Sperrdauer. PostgreSQL-Backfill und konkurrierenden Zugriff mit repräsentativen Daten messen. Separaten Migrationsjob gegenüber Start je Worker beurteilen.",
+        "A19-P006/K09": "AC-Key belegt Änderung des Eingabeschlüssels. CPU-Parallelität allein belegt keine Builddauer. Kalten und warmen Build messen. Wiederverwendung des gebauten Images und Umfang der Cache-Invalidierung getrennt prüfen.",
+        "A04-P007/K05": "210/210 TypeScript-Eingaben und zusätzliche Testdatei stützen die bestehende Dateiauswahl. KEEP dafür begrenzen. Vor Konsolidierung der Prüfaufrufe Diagnosen, dynamische .mjs-Einstiege und Aufwand mit und ohne Überlappung vergleichen. Für Job-Images Prüfungen im Build und Laufzeitabhängigkeiten trennen."
+      },
+      "independent_review": "massstab, Berichtsprüfung an c2fd4708. Drei K09-PASS tragen keine Gesamtbewertung beherrschbarer Ressourcen. KEEP bei A04-P007 nur für automatische TS-Dateiauswahl gestützt. Keine Laufwiederholung. Bei Folgeprüfung vor Fortschreibung der Zähler berücksichtigen."
+    }
   }
 }
