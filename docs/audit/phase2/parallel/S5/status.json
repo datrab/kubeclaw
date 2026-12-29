@@ -363,11 +363,34 @@
     },
     {
       "id": "A07-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S5/A07-P005.md",
+      "evidence_commit": "5c12855cb83d7eb8deb21928759ca6fecb450de5",
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "5c12855cb83d7eb8deb21928759ca6fecb450de5",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. R in Node, lifecycle.test.mts 2 Fälle sowie B zehn Fälle in V8 bestätigt. Erweiterte Tests und Cluster offen."
+      },
+      "questions": "K08, K09 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A08-P002",
@@ -694,59 +717,207 @@
     },
     {
       "id": "A16-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S5/A16-P004.md",
+      "evidence_commit": "9a3c3157d0cb6c9d21c17f1288b5045972fdecd5",
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "9a3c3157d0cb6c9d21c17f1288b5045972fdecd5",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. V8 nach Typentfernung idValue main/Main, E und H mit Gateway/Git/Persistenz-Doubles wiederholt. Keine erneuten npm-Suiten, Ajv, HTTP-B, Datei-Race, Gateway oder Live-Rechte."
+      },
+      "questions": "K08 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A17-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S5/A17-P004.md",
+      "evidence_commit": "2b34dd91474e5634086fca64a72bd6597e171a82",
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "2b34dd91474e5634086fca64a72bd6597e171a82",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. V8 Providerwahl einfach/doppelt und M Alt/Neu/Mischfall, inspectRun vier Zustände. Keine Node-Suite, reales Dateisystem oder vollständige P-Probe."
+      },
+      "questions": "K06, K10 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K10"
+      ]
     },
     {
       "id": "A17-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S5/A17-P009.md",
+      "evidence_commit": "577911925d9e6481be0b54575a23ea3e6039a494",
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "577911925d9e6481be0b54575a23ea3e6039a494",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. W alle vier Ausgänge in V8 wiederholt, README und Renderings abgeglichen. Keine Wiederholung von npm, Compiler, vollständiger P-Probe, Redis oder Gateway."
+      },
+      "questions": "Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A18-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S5/A18-P002.md",
+      "evidence_commit": "a95685525c8197f64f7ca1947c100bbf25aabb99",
+      "review": {
+        "reviewer": "independent S5 review",
+        "commit": "a95685525c8197f64f7ca1947c100bbf25aabb99",
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, K01–K12, CSV, Befunde und Beleggrenzen. GitHub-Originaltag v2.108.0, beide Dateien gleich, 168 Paare, negative Einzelentfernung und Duplikate geprüft. Keine zweite Extraktion, Go-Installation oder Builds."
+      },
+      "questions": "K07, K08, K09, K11 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "FINDING"
+      ],
+      "blocked": [
+        "K07",
+        "K08",
+        "K09",
+        "K11"
+      ]
     },
     {
       "id": "A18-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A18-P003.md",
+      "evidence_commit": "350fef51958eb5daad06aeb8c24a844b0660be68",
       "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "questions": "K07, K08, K09, K10, K11 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING"
+      ],
+      "blocked": [
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K11"
+      ]
     },
     {
       "id": "A18-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A18-P014.md",
+      "evidence_commit": "3023979d721569006ded86bd8724b0ebafa2ce24",
       "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "questions": "K08, K09, K10 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09",
+        "K10"
+      ]
     },
     {
       "id": "A18-P020",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A18-P020.md",
+      "evidence_commit": "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235",
       "review": null,
-      "questions": "DT-Labs K01–12 und unabhängige Gegenprüfung offen."
+      "questions": "K03, K09 offen. Restgrenzen und nächste Nachweise siehe Paketbericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K03",
+        "K09"
+      ]
     },
     {
       "id": "A19-P006",
@@ -1612,16 +1783,16 @@
     }
   ],
   "counts": {
-    "files": 155,
-    "lines": 18377,
-    "bytes": 748598,
-    "packages": 24,
-    "findings": 35,
+    "files": 209,
+    "lines": 24365,
+    "bytes": 1125608,
+    "packages": 32,
+    "findings": 56,
     "criteria": {
-      "PASS": 159,
-      "FINDING": 72,
-      "BLOCKED": 49,
-      "N/A": 8
+      "PASS": 191,
+      "FINDING": 115,
+      "BLOCKED": 68,
+      "N/A": 10
     }
   },
   "engineering_review": {
@@ -2273,6 +2444,58 @@
         "FINDING": 6,
         "BLOCKED": 24,
         "N/A": 0
+      }
+    },
+    "A07": {
+      "files": 9,
+      "lines": 778,
+      "bytes": 40165,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 3,
+        "FINDING": 7,
+        "BLOCKED": 2,
+        "N/A": 0
+      }
+    },
+    "A16": {
+      "files": 12,
+      "lines": 770,
+      "bytes": 39806,
+      "packages": 1,
+      "findings": 3,
+      "criteria": {
+        "PASS": 3,
+        "FINDING": 8,
+        "BLOCKED": 1,
+        "N/A": 0
+      }
+    },
+    "A17": {
+      "files": 17,
+      "lines": 1852,
+      "bytes": 93230,
+      "packages": 2,
+      "findings": 6,
+      "criteria": {
+        "PASS": 9,
+        "FINDING": 13,
+        "BLOCKED": 2,
+        "N/A": 0
+      }
+    },
+    "A18": {
+      "files": 16,
+      "lines": 2588,
+      "bytes": 203809,
+      "packages": 4,
+      "findings": 10,
+      "criteria": {
+        "PASS": 17,
+        "FINDING": 15,
+        "BLOCKED": 14,
+        "N/A": 2
       }
     }
   },
@@ -4027,9 +4250,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "IN_PROGRESS",
-  "next": "A07-P005",
-  "resume": "Nur A07, A16, A17 und A18 in S5. Danach anhalten.",
+  "state": "PENDING_REVIEW",
+  "next": "A18-P003",
+  "resume": "Zuerst unabhängige Gegenprüfung abschliessen. Nach den acht Paketen anhalten.",
   "dependency_check": {
     "heads_main_audit_S1_S5": [
       "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
@@ -4047,5 +4270,40 @@
       "A06": 3
     },
     "method": "Sollmengen aus packages.csv exakt und eindeutig, CROSS_CHECKED, review.commit = evidence_commit, erreichbar und Bericht unverändert. Unabhängig bestätigt. A01/A02 zentral REVIEWED. Q019/Q038 bleibt bei S1."
+  },
+  "current_section": {
+    "files": 54,
+    "lines": 5988,
+    "bytes": 377010,
+    "packages": 8,
+    "findings": 21,
+    "criteria": {
+      "PASS": 32,
+      "FINDING": 43,
+      "BLOCKED": 19,
+      "N/A": 2
+    },
+    "ids": [
+      "A07-P005",
+      "A16-P004",
+      "A17-P004",
+      "A17-P009",
+      "A18-P002",
+      "A18-P003",
+      "A18-P014",
+      "A18-P020"
+    ],
+    "heads_before_status": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "935aabfb999822e7ad3c19be669336a9ca9acd49",
+      "b1e84a4c8043b665001e7b1b6d6b2a7c7572d2e7",
+      "72e4e10444d6699f1ae418623a8a7b943d5afc38",
+      "574ac1cb2920f9483e538732a2ff92d82d369b06",
+      "67e2cda39a47c6e6aa70781e0c80ff5c3c26a235"
+    ],
+    "confirmed": 5,
+    "drift": "D→E 39 Pfade, keine direkte Paketänderung. Buster-Jobs und Releases bei Versionswechsel separat prüfen.",
+    "limits": "Executor offline. Teilprüfungen in V8 und per GitHub, offene Laufproben im jeweiligen Bericht. Keine Produktänderung."
   }
 }
