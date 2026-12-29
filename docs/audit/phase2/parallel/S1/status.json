@@ -258,10 +258,16 @@
     },
     {
       "id": "A07-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A07-P003.md",
+      "evidence_commit": "91ec408db940d0b024642d55f6a7680ebb8e81e9",
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "91ec408db940d0b024642d55f6a7680ebb8e81e9",
+        "scope": "8/446/18914, alle OIDs, K01–12, beide Befunde und DOC-AP08. AC7-C im V8-Isolat mit typbereinigtem Originaladapter und Lesedoppel unabhängig wiederholt, signal → READY plus Rückgabe, human → READY dann WAIT_RECORD_INVALID. AC7-A/B, Digest und Dateisystem nicht unabhängig vollständig wiederholt, Prozessausgabe beim Hostausfall verloren. Keine Pod-/Last-/Crashfreigabe."
+      },
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A09-P006",
@@ -502,10 +508,11 @@
     },
     {
       "id": "A17-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A17-P003.md",
+      "evidence_commit": "c82f1b285f5106256f441c120059784646cdc65b",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A17-P008",
@@ -523,10 +530,11 @@
     },
     {
       "id": "A18-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A18-P009.md",
+      "evidence_commit": "209a289599a357c69a5bbc4d764e62614d4d525c",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P011",
@@ -1347,7 +1355,7 @@
       "review": null
     }
   ],
-  "next": "A07-P003",
+  "next": "A16-P001",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv."
@@ -1357,17 +1365,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 130,
-    "packages": 27,
-    "lines": 15759,
-    "bytes": 840889,
+    "files": 141,
+    "packages": 30,
+    "lines": 16581,
+    "bytes": 892569,
     "criteria": {
-      "PASS": 144,
-      "FINDING": 59,
-      "BLOCKED": 99,
-      "N/A": 22
+      "PASS": 158,
+      "FINDING": 76,
+      "BLOCKED": 102,
+      "N/A": 24
     },
-    "findings": 21
+    "findings": 28
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -3070,5 +3078,47 @@
         ]
       }
     }
-  }
+  },
+  "delivery": {
+    "A07-P003": {
+      "files": 8,
+      "lines": 446,
+      "bytes": 18914,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 7,
+        "BLOCKED": 1,
+        "FINDING": 4,
+        "N/A": 0
+      }
+    },
+    "A17-P003": {
+      "files": 1,
+      "lines": 186,
+      "bytes": 23622,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 4,
+        "BLOCKED": 0,
+        "FINDING": 7,
+        "N/A": 1
+      }
+    },
+    "A18-P009": {
+      "files": 2,
+      "lines": 190,
+      "bytes": 9144,
+      "packages": 1,
+      "findings": 3,
+      "criteria": {
+        "PASS": 3,
+        "BLOCKED": 2,
+        "FINDING": 6,
+        "N/A": 1
+      }
+    }
+  },
+  "counts_scope": "Dokumentierte Pakete einschliesslich PENDING_REVIEW. Freigabestand je Paket separat."
 }
