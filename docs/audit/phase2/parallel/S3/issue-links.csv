@@ -7,3 +7,6 @@ IFR-28-001,open,A18,VERIFY,charts/ops-pod/values.yaml:1–4 benötigt separate I
 DELIVERY-APP-001,in-progress,A18,VERIFY,charts/kubeclaw/files/github/broker.mjs:33–34 liest ESO-Ziel pro Request. Nova-Overlay:14–17 wählt weiterhin Geräte-Login.,"S3 A18-P019. Transport je Rolle im tatsächlichen Checkout offen."
 IFR-01-001,open,A20,VERIFY,scripts/deploy.sh:2598–2613 setzt Node und Statusdaten voraus. Cluster-Setup getrennt von Argo (1.7).,"S3 A20-P018. AC18-R bestätigt Adoptionsteil. Webhook-Vorbedingungen L241ff, Leerhost und Restore im Labor offen."
 DELIVERY-PARALLEL-001,open,A08,VERIFY,"N/core/test-gates/remote-dispatch.ts:27 und Ressourcen in 1.6 begrenzen Transport und Ausführung.","S3 A08-P003 AC8-A misst lokale Stages. 10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast im Labor offen."
+IFR-02-001,open,A20,VERIFY,"scripts/deploy-cilium.sh:49 verweist auf Realisierungsprüfung.","A20-P035 AC35-R Cutover und Rückweg bei API-Ausfall im Labor offen."
+CILIUM-POLICY-EMPTY-001,open,A20,VERIFY,"my-values/infra/cilium-cluster-policies.yaml:34–39 kombiniert enableDefaultDeny mit leeren Richtungen.","A20-P035 AC35-R leere Listen, realisierte Flüsse offen."
+IFR-16-001,open,A20,VERIFY,"AX41-Rollen und Worker-Pool besitzen getrennte Limits (1.6–1.7).","A20-P035 AC35-A Last inkl. Sidecars, Disks, Cache und PID messen."
