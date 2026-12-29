@@ -501,32 +501,40 @@
     },
     {
       "id": "A16-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A16-P001.md",
+      "evidence_commit": "abf09c0b102d916625615de3218240e937e4a622",
+      "review": {
+        "reviewer": "kontrolle",
+        "result": "CROSS_CHECKED",
+        "commit": "abf09c0b102d916625615de3218240e937e4a622",
+        "scope": "Nach Korrektur von A. K01–12, 12 Originale, OIDs, CSV und AC16-1-C/D/E bestätigt. AC16-1-A/B, echte Rollen und Volllast nicht wiederholt."
+      },
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A17-P003",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A17-P003.md",
-      "evidence_commit": "c82f1b285f5106256f441c120059784646cdc65b",
+      "evidence_commit": "7c581f83343c74ba4de8f62fef30fa8cda62f440",
       "review": null,
       "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A17-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A17-P008.md",
+      "evidence_commit": "f997e2fb5f67aa01a1732a9945b1b38734d92b1e",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A17-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A17-P014.md",
+      "evidence_commit": "8f4fdf83c2dbf2d88bf5de0ebb205a90c453d18f",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P009",
@@ -538,10 +546,11 @@
     },
     {
       "id": "A18-P011",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A18-P011.md",
+      "evidence_commit": "07dbeacd26c47aa694b10684de6d9f26e56a90ed",
+      "review": null,
+      "remaining": "AC-Grenzen und offene Nachweise siehe Paketbericht"
     },
     {
       "id": "A18-P016",
@@ -1355,7 +1364,7 @@
       "review": null
     }
   ],
-  "next": "A16-P001",
+  "next": "A17-P003",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv."
@@ -1365,17 +1374,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 141,
-    "packages": 30,
-    "lines": 16581,
-    "bytes": 892569,
+    "files": 175,
+    "packages": 34,
+    "lines": 19351,
+    "bytes": 1035561,
     "criteria": {
-      "PASS": 158,
-      "FINDING": 76,
-      "BLOCKED": 102,
-      "N/A": 24
+      "PASS": 173,
+      "FINDING": 95,
+      "BLOCKED": 115,
+      "N/A": 25
     },
-    "findings": 28
+    "findings": 38
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -3093,6 +3102,19 @@
         "N/A": 0
       }
     },
+    "A16-P001": {
+      "files": 12,
+      "lines": 936,
+      "bytes": 52752,
+      "packages": 1,
+      "findings": 4,
+      "criteria": {
+        "PASS": 3,
+        "BLOCKED": 2,
+        "FINDING": 7,
+        "N/A": 0
+      }
+    },
     "A17-P003": {
       "files": 1,
       "lines": 186,
@@ -3106,6 +3128,32 @@
         "N/A": 1
       }
     },
+    "A17-P008": {
+      "files": 12,
+      "lines": 1174,
+      "bytes": 49502,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 3,
+        "BLOCKED": 5,
+        "FINDING": 4,
+        "N/A": 0
+      }
+    },
+    "A17-P014": {
+      "files": 5,
+      "lines": 279,
+      "bytes": 21645,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 5,
+        "BLOCKED": 1,
+        "FINDING": 6,
+        "N/A": 0
+      }
+    },
     "A18-P009": {
       "files": 2,
       "lines": 190,
@@ -3116,6 +3164,19 @@
         "PASS": 3,
         "BLOCKED": 2,
         "FINDING": 6,
+        "N/A": 1
+      }
+    },
+    "A18-P011": {
+      "files": 5,
+      "lines": 381,
+      "bytes": 19093,
+      "packages": 1,
+      "findings": 2,
+      "criteria": {
+        "PASS": 4,
+        "BLOCKED": 5,
+        "FINDING": 2,
         "N/A": 1
       }
     }
