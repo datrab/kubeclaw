@@ -10,3 +10,4 @@ DOC-AP08-EFFECT-RECONCILIATION-002,open,A07,VERIFY,A07-P002 AC2-D zeigt offene A
 PCR-OBS-002,partially-implemented,A17,VERIFY,A17-P002 AC1–2 bestätigen blockierten Gesamtplan.,Persistierte Quittung und Archivlesbarkeit je Store belegen.
 IFR-28-001,open,A18,VERIFY,A18-P012 AC2 zeigt unabhängiges Rendering mit Ersatzdigests.,Neubau und Wiederherstellung beider Images ohne laufenden Ops-Pod belegen.
 DELIVERY-APP-001,in-progress,A18,VERIFY,"A18-P018 Nova-Overlay nutzt gh, Broker liest ESO-Ziel.",Je Rolle effektive Auswahl und quittierten Wechsel belegen.
+DELIVERY-OBS-001,open,A17,VERIFY,A17-P005 AC2 zeigt Projektion ohne eigene Retry-Nummer.,"Externen Empfang von Pause, Resume, Versuch und Cursor am Ursprungsauftrag bestätigen."
