@@ -6,19 +6,19 @@
   "packages": [
     {
       "id": "A03-P024",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A03-P024.md",
+      "evidence_commit": "74894faec4f1484834c6c8aba813b60845a10095",
       "review": null,
-      "questions": "Technische Gegenprüfung ausstehend"
+      "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028"
     },
     {
       "id": "A03-P025",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A03-P025.md",
+      "evidence_commit": "bcaa889a379b13d4663bcbbc2076dfcdacf34a55",
       "review": null,
-      "questions": "Technische Gegenprüfung ausstehend"
+      "questions": "Unabhängige Gegenprüfung und AC-S5-X bei P028"
     },
     {
       "id": "A03-P026",
@@ -1061,5 +1061,5 @@
       "questions": "Vorgänger prüfen"
     }
   ],
-  "next": "A03-P024"
+  "next": "A03-P026"
 }
