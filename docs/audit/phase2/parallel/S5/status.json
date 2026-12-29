@@ -2547,13 +2547,13 @@
   },
   "dependency_check": {
     "heads": {
-      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
       "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
       "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
       "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
-      "audit/p2-7c07daa1-s5": "3547bc62d1fe16ee8f6b2c7533d0533ace511a0a"
+      "audit/p2-7c07daa1-s5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
     },
     "confirmed": {
       "A01-P001": "7c07daa1c9af1c3225fdb651c5def62c90726156",
@@ -2698,5 +2698,58 @@
       "A19-P023": "S4",
       "A19-P026": "S4"
     }
+  },
+  "revalidation": {
+    "date": "2026-12-29",
+    "observed_heads_before_status_commit": {
+      "audit/p2-7c07daa1-s1": "11848624bd4dab2b6903a260135ec206788a4315",
+      "audit/p2-7c07daa1-s2": "6c98881b844f0f30d3ffaffa0c1e115f75394910",
+      "audit/p2-7c07daa1-s3": "ba4df918039f621360a1d15befafb32fc6c619fe",
+      "audit/p2-7c07daa1-s4": "a7f674a150dccf2d75334dafd2fec78c6dd85f10",
+      "audit/p2-7c07daa1-s5": "d5e25bff51652b7a6fb7a0de282d7d69f0c3ec93",
+      "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+    },
+    "scope": "Erneuter read-only Freigabe- und Provenienzabgleich; keine erneute technische Vollprüfung unveränderter Paketberichte.",
+    "assignment": {
+      "expected_parallel_packages": 731,
+      "observed_unique_packages": 731,
+      "missing": [],
+      "duplicates": [],
+      "unexpected": []
+    },
+    "evidence": {
+      "cross_checked_reports": 69,
+      "matching_report_blobs": 69,
+      "unique_evidence_commits": 33,
+      "ancestor_checks_passed": 33,
+      "branch_base_and_write_scope_checks_passed": 5
+    },
+    "area_gate": {
+      "A03": "28/28",
+      "A04": "28/28",
+      "A05": "1/7",
+      "A15": "6/30",
+      "A19": "6/34"
+    },
+    "s5": {
+      "cross_checked": 23,
+      "open": 109,
+      "ready": [],
+      "criteria_verified": {
+        "PASS": 191,
+        "FINDING": 61,
+        "BLOCKED": 19,
+        "N/A": 5
+      }
+    },
+    "independent_review": {
+      "reviewer": "gate_review",
+      "result": "CONFIRMED",
+      "scope": "Alle fünf Branches, Sollmengen, Branchherkunft, 69 Bericht-Blob-Identitäten, 33 Belegcommit-Ahnenbeziehungen, 23 S5-Berichte mit je K01–K12 und 109 offene Abhängigkeitsentscheidungen unabhängig kontrolliert.",
+      "limitations": "Historische technische Proben nicht wiederholt; keine technische Produktionsfreigabe."
+    },
+    "blocked_probe_environment_observation": "Lokale Umgebung: kein ausführbarer Go-Compiler über go version (fremdes Kommando), kein cgroup-Dateisystem, Chromium-Startdatei fehlt, Docker/Podman nicht installiert. Nur Verfügbarkeitsbeobachtung; bisherige technische BLOCKED-Werte unverändert.",
+    "remaining": "Keine neue fachliche Freigabe; alle 17 offenen S5-Gebiete gegen area.previous und package.depends_on geprüft. Exakte fehlende IDs unverändert in missing_by_area."
   }
 }
