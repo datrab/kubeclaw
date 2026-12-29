@@ -125,6 +125,7 @@
         "PASS"
       ],
       "blocked": [
+        "K08",
         "K10"
       ]
     },
@@ -1494,7 +1495,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "80b0ea824bd1ba4793614891dccfeffa93bf1183",
       "audit/p2-7c07daa1-s2": "2d14a160922d04e8042367e531e5a6d3a261875c",
-      "audit/p2-7c07daa1-s3": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+      "audit/p2-7c07daa1-s3": "45b67eae2f89a1c021839974885cf379fe3d1d63",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "f996a9c2a6fa06aa037223be8a0cf1311dd576d1"
     },
