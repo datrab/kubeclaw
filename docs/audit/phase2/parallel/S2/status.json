@@ -349,11 +349,11 @@
     },
     {
       "id": "A15-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A15-P002.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
     },
     {
       "id": "A15-P008",
@@ -493,10 +493,15 @@
     },
     {
       "id": "A19-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A19-P015.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d",
+        "result": "CROSS_CHECKED",
+        "scope": "2 D-OIDs/47 Zeilen, K01–12 12 PASS, Register und beide Prism-Dockerfiles geprüft. AC1 Bestand 1/1 sowie 12/12 Digest- und Änderungsproben. AC2 isoliert mit Fake apt und Scratch-Quellen 20260315T000000Z, HTTP→HTTPS und Aufräumen, Update-, Install- und Upgrade-Abbruch je Exit 32 bestätigt. Kein echtes APT, SBOM, Doppelbuild, Native-Wheel-Test oder Resolverlauf. IFR-21-001 offen."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "f88b7777f015c5f1437a28f7238ef32d43084b6d"
     },
     {
@@ -1303,19 +1308,19 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 14,
-    "files": 104,
-    "lines": 9563,
-    "bytes": 360576,
-    "blocks": 14,
+    "reviewed": 15,
+    "files": 106,
+    "lines": 9610,
+    "bytes": 363326,
+    "blocks": 15,
     "new_findings": 19,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 14,
+    "cross_checked": 15,
     "criteria": {
-      "PASS": 114,
+      "PASS": 126,
       "FINDING": 47,
       "BLOCKED": 2,
       "N/A": 5
