@@ -197,11 +197,11 @@
     },
     {
       "id": "A05-P002",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A05-P002.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "58215c81d8298b22806674ca22859994131f8074"
     },
     {
       "id": "A07-P002",
@@ -349,18 +349,28 @@
     },
     {
       "id": "A15-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P002.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56",
+        "result": "CROSS_CHECKED",
+        "scope": "5/5 OIDs, 212 Zeilen, K01–12 alle PASS, Register geprüft. AC1 Bestand 3/3 grün, AC2 dokumentierte Übergabe und beide Ablehnungen in V8 nach TS-Typentfernung, AC3 je 3/3 Ziele. Kein Studio-Build, Root-Import ohne Playwright, Browser, Live-Provider oder vollständige Baseline wiederholt. Ergänzend AC2 unverändert in Node bestätigt."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "ebccf1bc71a9fee0cfe3555bd1d084598d4b7d56"
     },
     {
       "id": "A15-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A15-P008.md",
-      "review": null,
-      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "7950e652d2ec2164e7eed9ff4745b10ace1a020d",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12 alle PASS, 2/2 OIDs, 205 Zeilen, Register, Abnehmer Engine und Storage. Domain 12/12, AC2 Ergebnis ABC, zwei identische Ausgaben, AC3 doppelte ID und leerer Batch zurückgewiesen, Quelle jeweils unverändert. Kein domain-storage/PGlite-Restore, Browser oder Live-Lauf."
+      },
+      "remaining": "Grenzen und Anschlussfragen siehe Bericht und Prüfurteil.",
       "evidence_commit": "7950e652d2ec2164e7eed9ff4745b10ace1a020d"
     },
     {
@@ -373,11 +383,11 @@
     },
     {
       "id": "A15-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A15-P016.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "70bd3d63ac7063823b573a8f0b7eb7a3d03cfb60"
     },
     {
       "id": "A15-P023",
@@ -506,11 +516,11 @@
     },
     {
       "id": "A19-P017",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A19-P017.md",
       "review": null,
-      "remaining": "Freigegeben, vollständiger Bericht und Gegenprüfung ausstehend",
-      "evidence_commit": null
+      "remaining": "Unabhängige Prüfung und Grenzen im Bericht",
+      "evidence_commit": "da577b40282f9c981b12205871c83305880d18be"
     },
     {
       "id": "A19-P027",
@@ -1308,19 +1318,19 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 15,
-    "files": 106,
-    "lines": 9610,
-    "bytes": 363326,
-    "blocks": 15,
+    "reviewed": 17,
+    "files": 113,
+    "lines": 10027,
+    "bytes": 384142,
+    "blocks": 17,
     "new_findings": 19,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 15,
+    "cross_checked": 17,
     "criteria": {
-      "PASS": 126,
+      "PASS": 150,
       "FINDING": 47,
       "BLOCKED": 2,
       "N/A": 5
