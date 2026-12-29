@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A03-P012",
+  "next": "A03-P012 Gegenprüfung",
   "packages": [
     {
       "id": "A03-P004",
@@ -85,19 +85,24 @@
     },
     {
       "id": "A03-P012",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A03-P012.md",
       "review": null,
-      "remaining": "K01–K12 und Gegenprüfung",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung, Grenzen siehe Bericht",
+      "evidence_commit": "de85b65e52852314b144c18a08eb4b5c64a60502"
     },
     {
       "id": "A03-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "review": null,
-      "remaining": "K01–K12 und Gegenprüfung",
-      "evidence_commit": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A03-P013.md",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05",
+        "result": "CROSS_CHECKED",
+        "scope": "Bestätigt. K01–12 9 PASS/3 FINDING, 5 OIDs/753 Zeilen und F01. AC13-A–F wiederholt, 12 Definitionen, 5 Zustände, 5 Events/2 Logs, 7/7 CPU, 2/3 native, reale Cgroup ENOENT unverändert. 7000 statt 2000 ms in v1 und +5000 ms in v2/v3 akzeptiert. Keine echte Kernel-, Crash-, verteilte Vertrauens- oder npm-ci-Prüfung."
+      },
+      "remaining": "Grenzen und Folgefragen siehe Urteil und Bericht. Keine technische Freigabe.",
+      "evidence_commit": "9e5aa8d7bea62f63fc007b9f103e8fb449800c05"
     },
     {
       "id": "A04-P010",
@@ -1259,5 +1264,20 @@
       "remaining": "Vorgänger laut areas.csv und packages.csv",
       "evidence_commit": null
     }
-  ]
+  ],
+  "counts": {
+    "assigned": 153,
+    "files_assigned": 821,
+    "reviewed": 8,
+    "files": 72,
+    "lines": 8179,
+    "bytes": 289758,
+    "blocks": 8,
+    "new_findings": 10,
+    "existing": [
+      "Q003",
+      "Q005"
+    ],
+    "cross_checked": 7
+  }
 }
