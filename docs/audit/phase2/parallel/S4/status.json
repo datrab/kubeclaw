@@ -596,11 +596,16 @@
     },
     {
       "id": "A19-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P002.md",
       "evidence_commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "3c10ac8a8c3bedc0ff2d36e23f5ad2cac0c618f2",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -614,15 +619,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P003.md",
       "evidence_commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "2aa5358d212fad185e7d8f43616959a2e2c430fc",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -636,15 +647,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P004.md",
       "evidence_commit": "8a76c706cb3410cfc01b22118192afe42868e51c",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "8a76c706cb3410cfc01b22118192afe42868e51c",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -658,15 +675,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P010.md",
       "evidence_commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "7c49ec0a2f1905e84b8ddb3d0e73447a058b44ad",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -680,15 +703,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P016.md",
       "evidence_commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "1fc24e7c29b2aba90ea332ea510976b67b43cbb8",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -702,15 +731,21 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P023.md",
       "evidence_commit": "5ae69f1523bda367449f428e1f0ee789804f07a9",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "5ae69f1523bda367449f428e1f0ee789804f07a9",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -724,15 +759,21 @@
         "PASS",
         "PASS",
         "FINDING"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A19-P026",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A19-P026.md",
       "evidence_commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032",
-      "review": null,
-      "remaining": "Unabhängige Prüfung",
+      "review": {
+        "reviewer": "independent S4 review",
+        "commit": "aab6c36b0c4bda686fe2ef91caaf0fa6eb84c032",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Zähler, technische Gegenprüfung siehe review_A19"
+      },
+      "remaining": "Grenzen und offene Befunde siehe Bericht und review_A19. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -746,7 +787,8 @@
         "PASS",
         "PASS",
         "PASS"
-      ]
+      ],
+      "blocked": []
     },
     {
       "id": "A20-P002",
@@ -1523,15 +1565,15 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 10,
-    "open": 137,
-    "checked_files": 77,
-    "lines": 21082,
-    "bytes": 523244,
+    "cross_checked": 17,
+    "open": 130,
+    "checked_files": 88,
+    "lines": 26388,
+    "bytes": 709479,
     "criteria": {
-      "PASS": 81,
-      "FINDING": 17,
-      "N/A": 18,
+      "PASS": 158,
+      "FINDING": 18,
+      "N/A": 24,
       "BLOCKED": 4
     }
   },
@@ -3478,7 +3520,12 @@
   "linux_followup": {
     "commit": "62a30381c17535790b4490db43f32718d1212f1c",
     "report": "docs/audit/phase2/parallel/S4/A04-Linux.md",
-    "status": "PENDING_REVIEW"
+    "status": "CROSS_CHECKED",
+    "reviewer": "independent S4 review",
+    "result": "A04-Linux 62a30381 bestätigt als Nachtrag, K10 FINDING empfohlen. Linux durable-delivery.mts erfolgreich, drei weitere Tests im Wiederholungslauf noch offen, Primärlogs 4× Exit 0. issue-links e749222c mit sechs Einträgen gegen Quellen bestätigt. Keine Beanstandung.",
+    "issue_links_commit": "e749222cba184d1662ae22e1fa329809f37d8bfc",
+    "counts": "Nachtrag separat, ursprünglicher K-Stand bleibt am Belegcommit erhalten."
   },
-  "review_A05": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen."
+  "review_A05": "A05-P004 64a8109d unabhängig fachlich bestätigt. 12 D-OIDs, 1’616 Zeilen, 83’289 Bytes, 8 PASS, 2 BLOCKED, 2 FINDING. AC54-C-Gegenlauf mit Timeouts im Bericht korrekt abgegrenzt. AC54-D prüft die reale Reihenfolge der beiden Claim-Abbrüche. S2-A03-P012-F02 bestätigt. Keine Wiederholung von Journal-, cgroup-, Kill- und gesamten Deadline-Tests. issue-links.csv e749222c mit allen sechs Verweisen abgeglichen.",
+  "review_A19": "Gesamturteil A19 CROSS_CHECKED für alle 7 zugewiesenen Pakete an den unveränderten evidence_commits des Stands 949b48a66648939102d16fa69f23a4643f25e616. 11 Dateien, 5’306 Zeilen, 186’235 Bytes. 77 PASS, 6 N/A, 1 FINDING. CSV und Zähler korrekt. Wiederholt direkte Versions-/Lockbindung aller npm-Einträge, Integritätsstruktur, Modul-/Summenzählung, 73 runc-Zusatzzeilen nach Bericht, 10-Pin-Generierung, Terraform-Widerspruch. Keine eigenen npm-Installationen, Netzwerkauflösung, nativen Builds, Binär- oder Imagetests. runc-Binärabnahme und Versionsaufrufe staticcheck/govulncheck offen."
 }
