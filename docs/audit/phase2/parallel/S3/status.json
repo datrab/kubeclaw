@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A04-P005",
+  "next": "A19-P001",
   "packages": [
     {
       "id": "A03-P002",
@@ -155,10 +155,15 @@
     },
     {
       "id": "A04-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A04-P005.md",
       "evidence_commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[c70c6397fed03c2e9d1dda4f66a98ce98df39798]"
+      },
       "remaining": "K05, K09",
       "blocked": [
         "K05",
@@ -181,10 +186,15 @@
     },
     {
       "id": "A04-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A04-P006.md",
       "evidence_commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[c70c6397fed03c2e9d1dda4f66a98ce98df39798]"
+      },
       "remaining": "K09",
       "blocked": [
         "K09"
@@ -206,10 +216,15 @@
     },
     {
       "id": "A04-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A04-P009.md",
       "evidence_commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[c70c6397fed03c2e9d1dda4f66a98ce98df39798]"
+      },
       "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "blocked": [],
       "criteria": [
@@ -229,10 +244,15 @@
     },
     {
       "id": "A04-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A04-P015.md",
       "evidence_commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[c70c6397fed03c2e9d1dda4f66a98ce98df39798]"
+      },
       "remaining": "K10, K11",
       "blocked": [
         "K10",
@@ -255,10 +275,15 @@
     },
     {
       "id": "A04-P027",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A04-P027.md",
       "evidence_commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[c70c6397fed03c2e9d1dda4f66a98ce98df39798]"
+      },
       "remaining": "K09",
       "blocked": [
         "K09"
@@ -280,10 +305,15 @@
     },
     {
       "id": "A04-P028",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A04-P028.md",
       "evidence_commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
-      "review": null,
+      "review": {
+        "reviewer": "dtcheck",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, DT-Labs-Entscheide, Wiederholungen und Grenzen siehe reassessment.reviews[c70c6397fed03c2e9d1dda4f66a98ce98df39798]"
+      },
       "remaining": "Grenzen und Empfehlungen siehe Bericht",
       "blocked": [],
       "criteria": [
@@ -1739,7 +1769,7 @@
       "audit/phase-0-fc0d0764": "7c07daa1c9af1c3225fdb651c5def62c90726156",
       "audit/p2-7c07daa1-s1": "35172db571da0169b6f9589049a714d4d71be6e7",
       "audit/p2-7c07daa1-s2": "159a372099e06c39ce98bf2cac8cd0bf2bf218fa",
-      "audit/p2-7c07daa1-s3": "c70c6397fed03c2e9d1dda4f66a98ce98df39798",
+      "audit/p2-7c07daa1-s3": "41a7e0ed7c488750beadfa550d2818538c51c681",
       "audit/p2-7c07daa1-s4": "e202fe9cf6c8dbaba57dcd86c2b4328703c0179c",
       "audit/p2-7c07daa1-s5": "15be9100baa37e12ec362be0176fd721bf578a34"
     },
@@ -1974,6 +2004,30 @@
         "commit": "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61"
       },
       {
+        "id": "A04-P005",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      },
+      {
+        "id": "A04-P006",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      },
+      {
+        "id": "A04-P009",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      },
+      {
+        "id": "A04-P015",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      },
+      {
+        "id": "A04-P027",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      },
+      {
+        "id": "A04-P028",
+        "commit": "c70c6397fed03c2e9d1dda4f66a98ce98df39798"
+      },
+      {
         "id": "A05-P006",
         "commit": "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36"
       },
@@ -2025,18 +2079,12 @@
       ],
       "A04": [
         "A04-P003",
-        "A04-P005",
-        "A04-P006",
-        "A04-P009",
         "A04-P011",
         "A04-P012",
         "A04-P014",
-        "A04-P015",
         "A04-P019",
         "A04-P020",
-        "A04-P023",
-        "A04-P027",
-        "A04-P028"
+        "A04-P023"
       ],
       "A05": [
         "A05-P001",
@@ -2789,7 +2837,7 @@
         "A23"
       ]
     },
-    "next": "A04-P005",
+    "next": "A19-P001",
     "resume": "DT-Labs-Neubewertung vor weiterer Gebietsfreigabe. Alle sieben Spitzen, Nachträge, Urteile, Soll-IDs und Belegcommits erneut prüfen. Exakte Lücken in missing_by_area. Nach A06 auch A16, A17 und A18 prüfen.",
     "available": [],
     "open_by_area": {
@@ -2959,7 +3007,8 @@
     "reviews": {
       "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36": "CROSS_CHECKED A05-P006 und A06-P003 an 95c7acff9981c35a6ef91b46ebf7ae00fbf33b36 mit korrigierter Zuordnung 226f895fd980468ded58a58a705dac02cc9a4feb (nur Status). Sollmenge D, Originalquellen, Querverweise, Register, 10 OIDs, 1104 Z/56417 B und 24 K geprüft, 14 PASS/8 FINDING/2 BLOCKED, zwei P2. AC05-B Reserve zweimal identisch, 520 B → Fehler und reserved, 4096 → allocated nach Wiederöffnung. AC05-W2 eigener Lauf 33/38, beide SIGKILL grün, vier Host-/Kernelgrenzen und zusätzlich direkter Claim EXPIRED statt WINDOW_INSUFFICIENT. Keine stabile Fristaussage. AC06-E/T nach lokaler Linkkorrektur 126 Symbole, 63/63 identische Referenzen, tiefer Import/Mutation abgelehnt, 0 ungültig, 5000 und 2147483647 erfolgreich, 2147483648 Warnung und Timeout nach 1,46 ms bei einem Shutdown. Keine Wiederholung von AC05-P/X im Einzelnen, Gesamt-Typecheck, nativer Pool oder Livepfad. DT-Abwägungen und Grenzen stimmig.",
       "c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61": "CROSS_CHECKED A03-P002/P014/P015/P018/P019 auf c07ec52bb9d44dfc4e02f73d7fa533d7ac9dac61, Zuordnung 1e57adb048a79baf3dbc15ac5c9cf3110e0e5dfa nur Status. 35/35 D-Blobs, 8922 Z/498716 B, 60 K = 29 PASS, 23 FINDING, 4 BLOCKED, 4 N/A. Sieben Befunde, Register und DT-Abwägungen geprüft. Generator erneut f27d2829, Vertragsfixtures grün. node.duplicate mit Seed title/copy, ohne Seed spätes JSON_VALUE_INVALID. Doppelte ID nur hinten akzeptiert, fremde ID beidseits abgelehnt. Array horizontal passiert und rendert column statt row. Telemetrie-Snapshot nach Entfernen von extensions und Metadaten gleich, eingebettet additionalProperties=false. fast-uri behält ../envelope.schema.json. Keine Wiederholung aller 19 Einzelvalidatoren, AC-DT-Ingest, der Archiv-/Locale-Matrix, TS-/Go-Rundläufe oder aller Schemafälle. Native Archivserie 4/5 bleibt Teilbeleg, keine Budget- oder Loggerfreigabe.",
-      "de674790e0633028d6ff40bc02f67e216e8b142e": "CROSS_CHECKED A15-P010/P019/P020/P024/P025/P026 auf de674790e0633028d6ff40bc02f67e216e8b142e mit 18fa0de44fc2f1893e6dcfecb27ee5bf0d8e3001 nur Status. 43 D-OIDs, 2910 Z/194555 B, 72 K = 43 PASS, 23 FINDING, 6 BLOCKED, 7 eigene P2. Register, Querverweise und DT-Abwägungen geprüft. Recovery-Ziel fehlt → ready, leer → blocked. Readiness POST erhöht DB-Abfragen, /health bleibt ohne. Studio-Doppel nur POST /v1/projects gezählt, PUT/PATCH/DELETE und Session nicht. Startup mit /dtcheck-false bleibt grün. Digest mit 64 c weicht ab, Provider-Assertion grün in isolierter generate/evaluate/publish-Kette ohne DB. PGlite-Lauf mit zwei Control-Dateien und Digestmutation selbst dreimal auf Dateiebene gescheitert. AC25-T3-Log 17 Erfolge und 3 Dateifehler bestätigt. Kein stabiler Gesamtlauf. Keine eigene Wiederholung vollständiger Browser-, SQL-Restore-, PGlite-, Worker-Pool- oder Live-Serien. Historische Einzelbelege auf D nur für konkret beobachtete Wirkungen berücksichtigt."
+      "de674790e0633028d6ff40bc02f67e216e8b142e": "CROSS_CHECKED A15-P010/P019/P020/P024/P025/P026 auf de674790e0633028d6ff40bc02f67e216e8b142e mit 18fa0de44fc2f1893e6dcfecb27ee5bf0d8e3001 nur Status. 43 D-OIDs, 2910 Z/194555 B, 72 K = 43 PASS, 23 FINDING, 6 BLOCKED, 7 eigene P2. Register, Querverweise und DT-Abwägungen geprüft. Recovery-Ziel fehlt → ready, leer → blocked. Readiness POST erhöht DB-Abfragen, /health bleibt ohne. Studio-Doppel nur POST /v1/projects gezählt, PUT/PATCH/DELETE und Session nicht. Startup mit /dtcheck-false bleibt grün. Digest mit 64 c weicht ab, Provider-Assertion grün in isolierter generate/evaluate/publish-Kette ohne DB. PGlite-Lauf mit zwei Control-Dateien und Digestmutation selbst dreimal auf Dateiebene gescheitert. AC25-T3-Log 17 Erfolge und 3 Dateifehler bestätigt. Kein stabiler Gesamtlauf. Keine eigene Wiederholung vollständiger Browser-, SQL-Restore-, PGlite-, Worker-Pool- oder Live-Serien. Historische Einzelbelege auf D nur für konkret beobachtete Wirkungen berücksichtigt.",
+      "c70c6397fed03c2e9d1dda4f66a98ce98df39798": "CROSS_CHECKED A04-P005/P006/P009/P015/P027/P028 auf c70c6397fed03c2e9d1dda4f66a98ce98df39798, Zuordnung 41a7e0ed7c488750beadfa550d2818538c51c681 nur Status. P005-Nachtrag behebt die Beanstandung. 21 D-OIDs, 2246 Z/218273 B, 72 K = 41 PASS, 21 FINDING, 6 BLOCKED, 4 N/A. 10 Befunde, Register und DT-Kriterien geprüft. Fehlendes cc → Exit 1 ohne Ausgabe, TS6 mit --skipLibCheck --types node reproduziert TS5011 und mit rootDir src beide JS-Dateien. Nicht exportierte Funktion ohne Parserdiagnose, stale Workspace bis Schlüsselwechsel. procfs-Doppel liefert bei Uhr 101/100 noch true bzw. false, erneuter Aufruf Timeout. Resolver mit Testwert und Ablehnungen grün, Pfad zweimal gelesen. Rollenauslassung, Dublette und Fremdrolle abgelehnt. Keine vollständige Wiederholung Compiler-, Parser- und Linux-Serien, Rollenimages oder Korrelation am laufenden Cluster. Pipe und Leistungsgrenzen bleiben offen."
     }
   }
 }
