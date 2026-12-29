@@ -93,11 +93,11 @@
     },
     {
       "id": "A04-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A04-P009.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "K01–K12, Tests und unabhängige Prüfung"
+      "remaining": "Unabhängige Gegenprüfung und Grenzen laut Bericht"
     },
     {
       "id": "A04-P015",
