@@ -508,10 +508,15 @@
     },
     {
       "id": "A10-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A10-P005.md",
       "evidence_commit": "743385578e9e65131bdbbb8c77020882d5e7fdc8",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "743385578e9e65131bdbbb8c77020882d5e7fdc8",
+        "scope": "Schlussprüfung S5 A10. Alle 12 Kriterien, 12 D-Dateien, 877 Zeilen, Register und vier Befunde bestätigt. Paketgrenztest, AC-2/3 mit Node 24.24, falsche Referenzen samt Digest, Blob und sechs Ablehnungen reproduziert. Linux-Tests nur an Quellen geprüft, keine Lastmessung."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -563,10 +568,15 @@
     },
     {
       "id": "A12-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A12-P003.md",
       "evidence_commit": "a1dbe53bbf2332973ad2cdc169ebfb83da85daad",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "a1dbe53bbf2332973ad2cdc169ebfb83da85daad",
+        "scope": "K01–12, OID, Zähler, Register und 38/38 Deklarationen bestätigt. AC03-B lokal 22 Wertnamen, 20 Module, 24 sichtbare Werte und Axe-Bindefehler. Keine Wiederholung auf Buster oder der beiden Integrationstests."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -586,11 +596,28 @@
     },
     {
       "id": "A12-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A12-P004.md",
+      "evidence_commit": "70d0292ab559fee5caa272f1f247af32a0a8b79f",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A12-P012",
@@ -2569,16 +2596,16 @@
     }
   ],
   "counts": {
-    "files": 407,
-    "lines": 465657,
-    "bytes": 18476054,
-    "packages": 69,
-    "blocks": 79,
-    "findings": 103,
+    "files": 419,
+    "lines": 467402,
+    "bytes": 18595322,
+    "packages": 70,
+    "blocks": 80,
+    "findings": 107,
     "criteria": {
-      "PASS": 470,
-      "FINDING": 231,
-      "BLOCKED": 91,
+      "PASS": 474,
+      "FINDING": 238,
+      "BLOCKED": 92,
       "N/A": 36
     }
   },
@@ -3340,16 +3367,16 @@
       }
     },
     "A12": {
-      "files": 1,
-      "packages": 1,
-      "blocks": 1,
-      "lines": 36,
-      "bytes": 2657,
-      "findings": 1,
+      "files": 13,
+      "packages": 2,
+      "blocks": 2,
+      "lines": 1781,
+      "bytes": 121925,
+      "findings": 5,
       "criteria": {
-        "PASS": 8,
-        "FINDING": 1,
-        "BLOCKED": 0,
+        "PASS": 12,
+        "FINDING": 8,
+        "BLOCKED": 1,
         "N/A": 3
       }
     },
@@ -5108,7 +5135,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A12-P004 / P012",
+  "next": "A12-P012",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5213,7 +5240,7 @@
       "A14-P008",
       "A14-P010"
     ],
-    "confirmed": 0,
+    "confirmed": 2,
     "expected": {
       "files": 114,
       "lines": 11365,
@@ -5221,20 +5248,20 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 13,
-    "packages": 2,
-    "blocks": 2,
-    "lines": 913,
-    "bytes": 47703,
-    "findings": 5,
+    "files": 25,
+    "packages": 3,
+    "blocks": 3,
+    "lines": 2658,
+    "bytes": 166971,
+    "findings": 9,
     "criteria": {
-      "PASS": 13,
-      "FINDING": 8,
-      "BLOCKED": 0,
+      "PASS": 17,
+      "FINDING": 15,
+      "BLOCKED": 1,
       "N/A": 3
     }
   },
-  "review_summary": "0/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
+  "review_summary": "2/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
