@@ -496,7 +496,7 @@
     {
       "id": "A09-P001",
       "status": "IN_PROGRESS",
-      "report": null,
+      "report": "docs/audit/phase2/parallel/S2/A09-P001.md",
       "review": null,
       "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
@@ -526,7 +526,7 @@
     {
       "id": "A09-P005",
       "status": "IN_PROGRESS",
-      "report": null,
+      "report": "docs/audit/phase2/parallel/S2/A09-P005.md",
       "review": null,
       "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
@@ -1596,17 +1596,22 @@
     {
       "id": "A21-P110",
       "status": "IN_PROGRESS",
-      "report": null,
+      "report": "docs/audit/phase2/parallel/S2/A21-P110.md",
       "review": null,
       "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
       "id": "A21-P117",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P117.md",
-      "review": null,
-      "remaining": "Unabhängige Kontrolle am Belegcommit",
+      "review": {
+        "reviewer": "review",
+        "commit": "6aff11414a360c96b36b70d6ab3fb4c4cd349f31",
+        "result": "CROSS_CHECKED",
+        "scope": "Beide OIDs, 142 Zeilen, K01–12, F01/F02 und Register. Default- und Kontext-Guard wiederholt, sechs GETs, Prism-Access und acht Dokumente inkl. FamilyClaw bei abgeschalteten Zugriffs-Apps aus D rekonstruiert. Keine erneute kubectl-Simulation, 6900 Bytes, Exit 17 oder Eigentümerkonflikt."
+      },
+      "remaining": "F01/F02 offen, keine reale Registrierung.",
       "evidence_commit": "6aff11414a360c96b36b70d6ab3fb4c4cd349f31",
       "criteria": [
         "FINDING",
@@ -1626,7 +1631,7 @@
     {
       "id": "A21-P120",
       "status": "IN_PROGRESS",
-      "report": null,
+      "report": "docs/audit/phase2/parallel/S2/A21-P120.md",
       "review": null,
       "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
@@ -2181,14 +2186,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 47,
+    "cross_checked": 48,
     "criteria": {
       "PASS": 375,
       "FINDING": 157,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 2
+    "pending_review": 1
   },
   "review_summary": {
     "R2": {
@@ -6008,8 +6013,8 @@
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
     "reviewed": 3,
-    "cross_checked": 1,
-    "pending_review": 2,
+    "cross_checked": 2,
+    "pending_review": 1,
     "criteria": {
       "PASS": 21,
       "N/A": 4,
@@ -6020,6 +6025,6 @@
     "bytes": 11840,
     "blocks": 3,
     "lines": 160,
-    "interim": "D 21 Receipts, 63 Manifestdateien bis EOF, 1937 Dokumente. P011/P054/P059 pro retainedBaseline beide übernommenen Gruppen samt Daten und Inventar (bis auf Pfad) gleich, Buster jeweils verändert. Noch keine technische Freigabe."
+    "interim": "D 21 Receipts, 63 Manifestdateien bis EOF, 1937 Dokumente. P011/P054/P059 pro retainedBaseline beide übernommenen Gruppen samt Daten und Inventar (bis auf Pfad) gleich, Buster jeweils verändert. Noch keine technische Freigabe. P001/P005/P110/P120 Entwürfe. Restläufe, abschliessende Registerübernahme und Review offen."
   }
 }
