@@ -25,7 +25,20 @@
 
 Alle 1’494 PASS- und N/A-Positionen sind in den fünf CSV enthalten. Die 1’389 PASS ohne Änderungsvorschlag teilen sich in 19 gezielt durch eigene statische oder ausführbare Teilproben gestützte Aussagen und 1’370 Berichtswertungen ohne separate Bestätigung durch S8. 92 N/A bleiben auf die benannte Verantwortung begrenzt. Die 19 zählen K-Zellen, keine Testläufe. Zum Beispiel berührt eine weitere Zeitprobe in A07-P004 auch K02, gezählt wird nur ihr Primärbezug K09. Die fünf Vorschläge in [pass.csv](pass.csv) sind Teil der 13, nicht zusätzlich zu zählen.
 
-**Leseschlüssel.** Bericht bedeutet Sichtung der dokumentierten Begründung mit einheitlichen kriterienspezifischen Grenzen, ohne unabhängige Vollverifikation. Die Registererstellung und Zuordnung der Standardgrenzen sind regelgestützt. Die Spalte Quellaussage enthält die ursprüngliche Begründung oder bei Sammelzeilen einen verdichteten Gruppenbefund. Teilprobe bezeichnet den im Nachweis genannten Ausschnitt. Abgrenzung kennzeichnet vertretbare N/A. Beanstandet bezeichnet ausschliesslich eine Empfehlung. Ein Strich bedeutet keine zusätzliche S8-Aufgabe, offene Punkte im Original bleiben bestehen. Für die Fundstelle am Strangcommit unter docs/audit/phase2/parallel/ den Strang und dann Paket.md mit der angegebenen Zeile öffnen. Bei Sammelzeilen die dort referenzierten AC mitlesen.
+## Einzelbewertungen nach der ersten Gegenprüfung
+
+Am Zwischenstand f4d573ac19d5adac3c65bf0d8848380be808b98e prüfte ein unabhängiger Reviewer die 215 Belegberichte, alle 2’580 K-Werte und die 19 damaligen S8-Dateien. Er wiederholte alle fünf Skripte sowie die beiden Programme aus pass.md. Er bestätigte die beschriebenen Effekte einschliesslich beider erwarteten Fehlerausgänge. Seine Beanstandung betraf die zu allgemeinen Begründungen in den Strangübersichten. Daher gehört zu jedem Eintrag jetzt eine eigene Abwägung. Die technische Abdeckung bleibt unverändert.
+
+| Originalurteil | Einzelbelege | Anzahl |
+|---|---|---:|
+| PASS | [K01 bis K03](Belege01-03.csv) | 584 |
+| PASS | [K04, K05 und K12](Belege04-05-12.csv) | 333 |
+| PASS | [K06 bis K11](Belege06-11.csv) | 480 |
+| N/A | [Alle Ausschlüsse](Belege-NA.csv) | 97 |
+
+Über Strang, Paket und Kriterium mit der jeweiligen Strangübersicht verbinden. Für die fachliche Begründung sind diese vier Tabellen und die Einzelvorschläge in Abweichungen.csv massgebend. Die Strangübersicht enthält den Originalwert und die Zeile des Urteils. Die Belegtabellen können bei gruppierten Urteilen zusätzlich auf die gesonderte Nachweiszeile verweisen. S8 verwendet bei A19 die Teilbelege der S2-Partnerpakete für die Nacharbeit an vier S1-Ausschlüssen, siehe [Zuordnung](Proben.md).
+
+**Leseschlüssel der Strangübersichten.** Bericht bedeutet Sichtung der dokumentierten Begründung mit einheitlichen kriterienspezifischen Grenzen, ohne unabhängige Vollverifikation. Die Registererstellung und Zuordnung der Standardgrenzen sind regelgestützt. Die Spalte Quellaussage enthält die ursprüngliche Begründung oder bei Sammelzeilen einen verdichteten Gruppenbefund. Teilprobe bezeichnet den im Nachweis genannten Ausschnitt. Abgrenzung kennzeichnet vertretbare N/A. Beanstandet bezeichnet ausschliesslich eine Empfehlung. Ein Strich bedeutet keine zusätzliche S8-Aufgabe, offene Punkte im Original bleiben bestehen. Für die Fundstelle am Strangcommit unter docs/audit/phase2/parallel/ den Strang und dann Paket.md mit der angegebenen Zeile öffnen. Bei Sammelzeilen die dort referenzierten AC mitlesen.
 
 **Grenzen.** Die Sichtung prüft Belegreichweite und Plausibilität. Sie liefert keine neue individuelle technische Beweiskette für jede PASS-Zelle. Für die K06–K11-Sichtung siehe [Detailprüfung](pass.md). Externe Belege und Verbraucher wurden risikoorientiert vertieft. Kein erneuter Live-, Cluster-, Vollbuild- oder Lastnachweis. Unveränderte Berichte und unterschiedliche Prüfernamen allein beweisen keine tatsächliche Rollentrennung. 190 Reviewobjekten fehlt das separate Autorenfeld. 198 FINDING-Zellen sind nicht allein aus der lokalen check-Spalte ableitbar. Fünf lokale Vorgangsrückverweise nachtragen. Beim Übernehmen den bereits korrigierten S3-Registerstand zu A15-P026 F02 beibehalten.
 
@@ -39,4 +52,4 @@ Die fünf Branches sind seit der Fixierung weitergelaufen. GitHub Compare fand b
 - S4 c5402159dbcec8bc6af5f4ac8e8a10eb2967586f
 - S5 06aeca73d08490b9ee1a6288c1f9c9151e47507d
 
-Die unabhängige Schlussprüfung erfolgt am gesicherten Commit. Das Ergebnis wird mit der geprüften SHA im Abschlussprotokoll ausgewiesen.
+Die erneute unabhängige Schlussprüfung bezieht sich auf den gesicherten Stand einschliesslich aller vier Belegtabellen. Das Protokoll nennt den geprüften Commit. Nach der ersten Wiederholung fiel die lokale Ausführungsumgebung aus. Die Ergänzungen verwenden die fixierten GitHub-Daten und die bereits erzielten Messergebnisse.
