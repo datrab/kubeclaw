@@ -508,11 +508,26 @@
     },
     {
       "id": "A10-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A10-P005.md",
+      "evidence_commit": "743385578e9e65131bdbbb8c77020882d5e7fdc8",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A11-P002",
@@ -548,11 +563,26 @@
     },
     {
       "id": "A12-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A12-P003.md",
+      "evidence_commit": "a1dbe53bbf2332973ad2cdc169ebfb83da85daad",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A12-P004",
@@ -2539,17 +2569,17 @@
     }
   ],
   "counts": {
-    "files": 394,
-    "lines": 464744,
-    "bytes": 18428351,
-    "packages": 67,
-    "blocks": 77,
-    "findings": 98,
+    "files": 407,
+    "lines": 465657,
+    "bytes": 18476054,
+    "packages": 69,
+    "blocks": 79,
+    "findings": 103,
     "criteria": {
-      "PASS": 457,
-      "FINDING": 223,
+      "PASS": 470,
+      "FINDING": 231,
       "BLOCKED": 91,
-      "N/A": 33
+      "N/A": 36
     }
   },
   "engineering_review": {
@@ -3307,6 +3337,34 @@
         "FINDING": 56,
         "BLOCKED": 5,
         "N/A": 19
+      }
+    },
+    "A12": {
+      "files": 1,
+      "packages": 1,
+      "blocks": 1,
+      "lines": 36,
+      "bytes": 2657,
+      "findings": 1,
+      "criteria": {
+        "PASS": 8,
+        "FINDING": 1,
+        "BLOCKED": 0,
+        "N/A": 3
+      }
+    },
+    "A10": {
+      "files": 12,
+      "packages": 1,
+      "blocks": 1,
+      "lines": 877,
+      "bytes": 45046,
+      "findings": 4,
+      "criteria": {
+        "PASS": 5,
+        "FINDING": 7,
+        "BLOCKED": 0,
+        "N/A": 0
       }
     }
   },
@@ -5050,7 +5108,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A10-P005 / A12",
+  "next": "A12-P004 / P012",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5162,9 +5220,21 @@
       "packages": 13,
       "blocks": 13
     },
-    "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E."
+    "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
+    "files": 13,
+    "packages": 2,
+    "blocks": 2,
+    "lines": 913,
+    "bytes": 47703,
+    "findings": 5,
+    "criteria": {
+      "PASS": 13,
+      "FINDING": 8,
+      "BLOCKED": 0,
+      "N/A": 3
+    }
   },
-  "review_summary": "Neue Runde offen",
+  "review_summary": "0/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
