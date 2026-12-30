@@ -462,6 +462,13 @@
     "BLOCKED": 7,
     "cross_checked": 15
   },
-  "next": "Gesamtgegenprüfung",
-  "overall_review": null
+  "next": null,
+  "overall_review": {
+    "reviewer": "Iris",
+    "result": "CROSS_CHECKED",
+    "commit": "fd766f7638cd5312b5e96518d94edbc60a30af8f",
+    "scope": "Ohne fachliche Beanstandungen. 21 Dateien nur T04, 15/15 Berichte und CSV-Teilmengen unverändert an vier Belegcommits. Status, Review und alle 180 K-Werte deckungsgleich. 85 Dateien, 636231 Bytes, 10673 Zeilen, 15 Einheiten. 100 PASS, 72 FINDING, 7 BLOCKED, 1 N/A. 24 eindeutige Befunde (1 P1, 21 P2, 2 P3). Keine technische Gesamtfreigabe.",
+    "repeated": "Lokal erneut Git-OIDs, AP09-Mutation, Python -O, VM-Doppelung, Observer-Pins und Generator, Workflow-Parser, DDL und Digests, API/A11y/Lighthouse-Mengen, yamllint, PATH, P128-Pins, Shards und Worker-Modi bestätigt.",
+    "not_repeated": "Keine neuen Ops-Tests. Im Schlusslauf keine Linux-, Go-, Browser-, vollständigen SDK- oder Provider-, BuildKit-, Datenbank- oder Restore-, Lint-, ClawDeck-, Replay-, Crash- oder Forge-Läufe. Detailgrenzen je Paket."
+  }
 }
