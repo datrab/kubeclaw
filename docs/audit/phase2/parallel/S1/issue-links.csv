@@ -20,3 +20,9 @@ IFR-29-001,open,A20,VERIFY,"A20-P007 Defaults und Rollenvergleich AC-007-T","Pfl
 DELIVERY-ESO-001,in-progress,A20,VERIFY,"A20-P007 Reader in AX41 aus","Rotation und fremde Referenz im Labor prüfen"
 IFR-02-001,open,A20,VERIFY,"A20-P007 scripts/deploy-cilium.sh verlangt Realisierungsprüfung, kein Deployment","Migration und Rückweg bei fehlender API separat prüfen"
 CILIUM-POLICY-EMPTY-001,open,A20,VERIFY,"A20-P007 my-values/infra/cilium-cluster-policies.yaml 34–39 enthält leere Listen und enableDefaultDeny, kein Laufbeleg","Effektive Entscheidung separat im isolierten Ziel prüfen"
+DELIVERY-PREP-001,open,A09,VERIFY,A09-P012 CLI prüft Zustand und HEAD,Zugriffsentscheidung für erlaubtes und verweigertes Repository nachweisen
+DELIVERY-BLUEPRINT-001,open,A09,VERIFY,A09-P012 sourceStages bindet vorgewählten Ref,Zwei Kandidaten mit gleichen Kriterien vergleichen
+DELIVERY-REFS-001,open,A09,VERIFY,A09-P012 lokale Commits und Archiv belegt,Abruf derselben Revision aus frischem Worker nachweisen
+GITHUB-7,open,A21,VERIFY,A21-P113 AC-P113-E 31 von 32 sichtbaren Zuordnungen passen zu D,Vollständiges Run-Artefakt an E prüfen und D gesondert behandeln
+DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P113 Registry und lokale Attestierung,Remote-Revision und Brokerbetrieb samt Rückweg beobachten
+DOC-AP03-GITOPS-001,open,A21,VERIFY,A21-P101 Prism in D aktiv unter eigener Pfadrevision,Argo-Sync und Gesundheit derselben Revision korrelieren
