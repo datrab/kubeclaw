@@ -337,24 +337,39 @@
     },
     {
       "id": "A11-P007",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A11-P014",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A11-P018",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A11-P018.md",
+      "evidence_commit": "2a88930047f41380346fb6a7867e5f0f6360e084",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A12-P002",
@@ -385,17 +400,47 @@
     },
     {
       "id": "A12-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A12-P005.md",
+      "evidence_commit": "932564017f192b1447e75cb29e2a4b758424bb74",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A12-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A12-P009.md",
+      "evidence_commit": "356e9c8db4bdee8f95618b83ba882f485af2e6ae",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A13-P005",
@@ -1741,7 +1786,7 @@
       "review": null
     }
   ],
-  "next": "A12 und A11, A13 nach vollständigem A12.",
+  "next": "A12 Schlussprüfung. A11-P007/014 und Gegenprüfung. A13 erst nach A12.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
