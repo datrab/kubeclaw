@@ -1,4 +1,9 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P025,A22,scripts/tests/docs,12,923,61545,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P025.md,
+A22-P026,A22,scripts/tests/docs,12,1090,89309,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P026.md,
+A22-P028,A22,scripts/tests/docs_cli_go_test.py,1,27,2908,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P028.md,
+A22-P030,A22,scripts/tests/documentation,1,146,11021,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P030.md,
+A22-P044,A22,scripts/tests/observer,1,47,7077,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P044.md,
 A22-P097,A22,tests/verification/contracts/support,2,178,10460,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P097.md,
 A22-P104,A22,tests/verification/deployment,5,406,27605,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P104.md,
 A22-P128,A22,tests/verification/helpers,1,68,4449,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P128.md,
