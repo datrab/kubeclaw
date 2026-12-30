@@ -108,7 +108,7 @@ Die Gleichheit des gerenderten Inhalts entscheidet nicht über die Gleichheit de
 
 Belege · S2-A21-P011-F01 · S1-A21-P016-F01 · S4-A21-P007-F01
 
-D · `scripts/gitops-buster-scope.mjs:9-16,53-89` · `scripts/updates/retained-baseline.mjs:4-13` · `scripts/updates/verify-release-source.mjs:12-21,50-72` · `scripts/gitops.mjs:17-23` · `releases/gitops/runtime-40000895109-1/bundle.receipt:21-33` · `releases/gitops/runtime-40014910703-1/bundle.receipt:21-33` · `releases/gitops/runtime-41227505980-1/bundle.receipt:73-96` · `releases/gitops/runtime-41229560345-1/bundle.receipt:73-96`
+D · `scripts/gitops-buster-scope.mjs:9-16,53-89` · `scripts/updates/retained-baseline.mjs:4-13` · `scripts/updates/verify-release-source.mjs:12-21,50-72` · `scripts/gitops.mjs:17-23` · `releases/gitops/runtime-40000895109-1/bundle.receipt:18,21-33` · `releases/gitops/runtime-40014910703-1/bundle.receipt:18,21-33` · `releases/gitops/runtime-41227505980-1/bundle.receipt:18,72-96` · `releases/gitops/runtime-41229560345-1/bundle.receipt:18,72-96`
 
 **VERIFY** · Zuerst prüfen, ob ein neuer Export bei identischer Rollenherkunft und identischen Bytes überhaupt nötig ist. Alternativ je neuer Quittung vorhandene unveränderliche Rollenpfade referenzieren. Das erfordert eine versionierte Pfadregel in Export, Leser, CI, Argo und Rücknahme. Nur bei null fehlenden Referenzen, gleicher Identität und messbar geringerem Checkout- oder Prüfaufwand umstellen. Kein zusätzlicher Dienst. Rückweg vollständiger v1-Export, keine unbegrenzte Doppelschreibung.
 
