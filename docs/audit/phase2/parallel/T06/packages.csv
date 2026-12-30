@@ -1,0 +1,6 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P096,A22,tests/verification/contracts,6,405,22620,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T06/A22-P096.md,
+A22-P101,A22,tests/verification/deployment,12,1105,77232,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T06/A22-P101.md,
+A22-P109,A22,tests/verification/e2e,12,1356,103249,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T06/A22-P109.md,
+A22-P116,A22,tests/verification/e2e/fixtures/nginx-project/.swarm/visual,1,28,790,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T06/A22-P116.md,
+A22-P152,A22,tests/verification/reliability/fixtures/legacy-source-producer/core/execution,4,360,30372,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T06/A22-P152.md,
