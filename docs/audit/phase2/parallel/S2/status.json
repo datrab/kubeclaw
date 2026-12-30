@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": null,
+  "next": "A09-P001",
   "packages": [
     {
       "id": "A03-P004",
@@ -498,7 +498,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A09",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -506,7 +506,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A09",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -514,7 +514,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A09",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1394,18 +1394,32 @@
     },
     {
       "id": "A21-P006",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A21-P006.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
-      "evidence_commit": null
+      "remaining": "Unabhängige Kontrolle am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P011",
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1413,7 +1427,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1421,7 +1435,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1429,7 +1443,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1437,7 +1451,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1445,7 +1459,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1453,7 +1467,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1461,7 +1475,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1469,7 +1483,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1477,7 +1491,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1485,7 +1499,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1493,7 +1507,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1501,7 +1515,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1509,7 +1523,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1517,7 +1531,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1525,7 +1539,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1533,7 +1547,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1541,7 +1555,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1549,7 +1563,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1557,7 +1571,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1565,7 +1579,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1573,7 +1587,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1581,7 +1595,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -1589,7 +1603,7 @@
       "status": "OPEN",
       "report": null,
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A21",
+      "remaining": "Freigegeben, Bearbeitung A09/A21",
       "evidence_commit": null
     },
     {
@@ -2124,24 +2138,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 46,
-    "files": 266,
-    "lines": 25229,
-    "bytes": 1300124,
-    "blocks": 46,
-    "new_findings": 64,
+    "reviewed": 47,
+    "files": 267,
+    "lines": 25236,
+    "bytes": 1300224,
+    "blocks": 47,
+    "new_findings": 67,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 46,
     "criteria": {
-      "PASS": 354,
-      "FINDING": 146,
+      "PASS": 363,
+      "FINDING": 148,
       "BLOCKED": 40,
-      "N/A": 12
+      "N/A": 13
     },
-    "pending_review": 0
+    "pending_review": 1
   },
   "review_summary": {
     "R2": {
@@ -2561,8 +2575,8 @@
       "A23"
     ]
   },
-  "state": "SCOPE_COMPLETE",
-  "resume": "Stopp nach sieben S2-Paketen A20. Kein Folgeauftrag.",
+  "state": "PENDING_REVIEW",
+  "resume": "Nur A09/A21. Offene Belege prüfen und nach Gegenprüfung anhalten.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -5919,5 +5933,59 @@
       "limits": "Nicht erneut ausgeführt: CLI/Provisioning, kompletter 33er Verbund, Backup-Shell und Bridge, Ops-Node-Erzeugung, alle vier P021-Dateientnahmen, separate Release/Scope/Adoption-Suiten, jede Override-Variante. Kein Live-Betrieb, P021 K08 bleibt blockiert."
     },
     "last_check": "Reihenfolge wie gate_A20. Alle 55 Vorgänger am letzten Stand identisch zu gate_A20.rows."
+  },
+  "A09_A21": {
+    "heads": {
+      "S1": "14805f425513495d57413cfed23d637731b65892",
+      "S2": "102b147561812eae2d7594ab80c2abf355997622",
+      "S3": "f42a43d2ce73f5b5b89e0a777a3806298e082421",
+      "S4": "153effa3436b319c931a0ad9e469aa44f2a22926",
+      "S5": "1b2d337ffe435ee7196e32ed42ba53b7d075dff0"
+    },
+    "gate": "7c07daa1 Vorfahr aller fünf. A01/A02 9 REVIEWED. previous = depends_on. 215 eindeutige CROSS_CHECKED, je review.commit = evidence_commit, Vorfahr und Berichtsblob identisch. A06 3/3, A08 3/3, A19 34/34, A20 36/36 inkl. aller transitiven Vorgänger vollständig. Kein zentraler Doppelabschluss. Q038 betrifft E, keine technische Freigabe. Ältere Gates nur historisch.",
+    "target": [
+      "A09-P001",
+      "A09-P002",
+      "A09-P005",
+      "A21-P006",
+      "A21-P011",
+      "A21-P015",
+      "A21-P019",
+      "A21-P024",
+      "A21-P029",
+      "A21-P034",
+      "A21-P039",
+      "A21-P044",
+      "A21-P049",
+      "A21-P054",
+      "A21-P059",
+      "A21-P064",
+      "A21-P069",
+      "A21-P074",
+      "A21-P079",
+      "A21-P084",
+      "A21-P089",
+      "A21-P094",
+      "A21-P099",
+      "A21-P104",
+      "A21-P110",
+      "A21-P117",
+      "A21-P120",
+      "A21-P123"
+    ],
+    "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
+    "reviewed": 1,
+    "cross_checked": 0,
+    "pending_review": 1,
+    "criteria": {
+      "PASS": 9,
+      "FINDING": 2,
+      "N/A": 1
+    },
+    "new_findings": 1,
+    "files": 1,
+    "bytes": 100,
+    "blocks": 1,
+    "lines": 7
   }
 }
