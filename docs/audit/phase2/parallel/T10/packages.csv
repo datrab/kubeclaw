@@ -1,7 +1,11 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P007,A22,scripts/check,12,988,58622,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P007.md,
 A22-P013,A22,scripts/tests/argocd,1,464,29861,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P013.md,
 A22-P014,A22,scripts/tests/auth,1,31,2880,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P014.md,
 A22-P023,A22,scripts/tests/deployment,2,198,15119,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P023.md,
+A22-P029,A22,scripts/tests/docs_cli_python_test.py,1,137,12560,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P029.md,
+A22-P031,A22,scripts/tests/environment,1,1126,99453,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P031.md,
+A22-P049,A22,scripts/tests/python,1,1877,151034,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P049.md,
 A22-P058,A22,scripts/tests/webhook,1,69,6425,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P058.md,
 A22-P115,A22,tests/verification/e2e/fixtures/nginx-project/.swarm,1,4,289,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P115.md,
 A22-P117,A22,tests/verification/e2e/fixtures/nginx-project/k8s,1,59,1384,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P117.md,
