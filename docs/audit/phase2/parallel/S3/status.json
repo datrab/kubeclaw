@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A11-P003",
+  "next": "A13-P008",
   "packages": [
     {
       "id": "A03-P002",
@@ -555,35 +555,55 @@
     },
     {
       "id": "A11-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A11-P003.md",
       "evidence_commit": "340538fc9ade55b661949449f1bd5ec1eb1a3ffa",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "340538fc9ade55b661949449f1bd5ec1eb1a3ffa",
+        "result": "CROSS_CHECKED",
+        "scope": "Sämtliche 4 Berichte bis P009 unverändert, 48 D-OIDs, 5408 Zeilen, 48 K (22 PASS,25 FINDING,1 BLOCKED), 8 P2 und Register geprüft. Nova P009 B/C/D und E Timer/Concurrency bestätigt (Root, Go-Import/-LOC, später Abschluss), P017 C/D/E komplett bestätigt einschliesslich grüner Hülle ohne benannten Kindtest. Keine Wiederholung P009 A/umgekehrte Reihenfolge/Baseline/Encoding, P017 A/B abseits Budgetprüfung. P003 Nova protocol.test und Zusatz B/C wiederholt, Prioritätsarray akzeptiert, fremde Evidenz und Versuch 2 verworfen, beide Eingangsfehler identisch als invalid_report gemeldet. HTTP-Fixture samt Replay am Original gelesen, live-function und package-boundary nicht erneut gestartet. P005 A Bundle-Generator --check, C/D jeweils Default- und expliziter execute-Modus, alle Vektoren reproduziert. Übrige Generatoren, B und Gesamt-NPM-Suite nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A11-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A11-P005.md",
       "evidence_commit": "eb685afdf78093c1bf269f4e0c91bfb855bff687",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "eb685afdf78093c1bf269f4e0c91bfb855bff687",
+        "result": "CROSS_CHECKED",
+        "scope": "Sämtliche 4 Berichte bis P009 unverändert, 48 D-OIDs, 5408 Zeilen, 48 K (22 PASS,25 FINDING,1 BLOCKED), 8 P2 und Register geprüft. Nova P009 B/C/D und E Timer/Concurrency bestätigt (Root, Go-Import/-LOC, später Abschluss), P017 C/D/E komplett bestätigt einschliesslich grüner Hülle ohne benannten Kindtest. Keine Wiederholung P009 A/umgekehrte Reihenfolge/Baseline/Encoding, P017 A/B abseits Budgetprüfung. P003 Nova protocol.test und Zusatz B/C wiederholt, Prioritätsarray akzeptiert, fremde Evidenz und Versuch 2 verworfen, beide Eingangsfehler identisch als invalid_report gemeldet. HTTP-Fixture samt Replay am Original gelesen, live-function und package-boundary nicht erneut gestartet. P005 A Bundle-Generator --check, C/D jeweils Default- und expliziter execute-Modus, alle Vektoren reproduziert. Übrige Generatoren, B und Gesamt-NPM-Suite nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A11-P009",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A11-P009.md",
+      "evidence_commit": "54152807229463b274f817f464e8c828d228cbb7",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "54152807229463b274f817f464e8c828d228cbb7",
+        "result": "CROSS_CHECKED",
+        "scope": "Sämtliche 4 Berichte bis P009 unverändert, 48 D-OIDs, 5408 Zeilen, 48 K (22 PASS,25 FINDING,1 BLOCKED), 8 P2 und Register geprüft. Nova P009 B/C/D und E Timer/Concurrency bestätigt (Root, Go-Import/-LOC, später Abschluss), P017 C/D/E komplett bestätigt einschliesslich grüner Hülle ohne benannten Kindtest. Keine Wiederholung P009 A/umgekehrte Reihenfolge/Baseline/Encoding, P017 A/B abseits Budgetprüfung. P003 Nova protocol.test und Zusatz B/C wiederholt, Prioritätsarray akzeptiert, fremde Evidenz und Versuch 2 verworfen, beide Eingangsfehler identisch als invalid_report gemeldet. HTTP-Fixture samt Replay am Original gelesen, live-function und package-boundary nicht erneut gestartet. P005 A Bundle-Generator --check, C/D jeweils Default- und expliziter execute-Modus, alle Vektoren reproduziert. Übrige Generatoren, B und Gesamt-NPM-Suite nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A11-P017",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A11-P017.md",
+      "evidence_commit": "ee797af1bac0b8b50b4c41d9b513dd65cc975395",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "ee797af1bac0b8b50b4c41d9b513dd65cc975395",
+        "result": "CROSS_CHECKED",
+        "scope": "Sämtliche 4 Berichte bis P009 unverändert, 48 D-OIDs, 5408 Zeilen, 48 K (22 PASS,25 FINDING,1 BLOCKED), 8 P2 und Register geprüft. Nova P009 B/C/D und E Timer/Concurrency bestätigt (Root, Go-Import/-LOC, später Abschluss), P017 C/D/E komplett bestätigt einschliesslich grüner Hülle ohne benannten Kindtest. Keine Wiederholung P009 A/umgekehrte Reihenfolge/Baseline/Encoding, P017 A/B abseits Budgetprüfung. P003 Nova protocol.test und Zusatz B/C wiederholt, Prioritätsarray akzeptiert, fremde Evidenz und Versuch 2 verworfen, beide Eingangsfehler identisch als invalid_report gemeldet. HTTP-Fixture samt Replay am Original gelesen, live-function und package-boundary nicht erneut gestartet. P005 A Bundle-Generator --check, C/D jeweils Default- und expliziter execute-Modus, alle Vektoren reproduziert. Übrige Generatoren, B und Gesamt-NPM-Suite nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A12-P001",
@@ -630,7 +650,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "S3 A10/A11/A12/A14 unabhängig abgeschlossen. A13 wartet auf S2 A12-P007 und A12-P008. Beide OPEN ohne Beleg und Urteil. Keine technische Freigabe."
     },
     {
       "id": "A13-P009",
@@ -638,7 +658,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "S3 A10/A11/A12/A14 unabhängig abgeschlossen. A13 wartet auf S2 A12-P007 und A12-P008. Beide OPEN ohne Beleg und Urteil. Keine technische Freigabe."
     },
     {
       "id": "A13-P012",
@@ -646,7 +666,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "S3 A10/A11/A12/A14 unabhängig abgeschlossen. A13 wartet auf S2 A12-P007 und A12-P008. Beide OPEN ohne Beleg und Urteil. Keine technische Freigabe."
     },
     {
       "id": "A13-P015",
@@ -654,7 +674,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "S3 A10/A11/A12/A14 unabhängig abgeschlossen. A13 wartet auf S2 A12-P007 und A12-P008. Beide OPEN ohne Beleg und Urteil. Keine technische Freigabe."
     },
     {
       "id": "A14-P003",
@@ -2885,17 +2905,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 79,
-    "files": 428,
-    "lines": 507276,
-    "bytes": 19187507,
+    "packages": 81,
+    "files": 452,
+    "lines": 509633,
+    "bytes": 19317009,
     "criteria": {
-      "FINDING": 353,
-      "PASS": 461,
+      "FINDING": 366,
+      "PASS": 472,
       "BLOCKED": 123,
       "N/A": 11
     },
-    "findings": 98
+    "findings": 102
   },
   "gate": {
     "heads": {
@@ -2937,9 +2957,39 @@
       "A10-P004": "20d28839ef64f9cb3b343143be6f2a8280f3d5be",
       "A10-P005": "743385578e9e65131bdbbb8c77020882d5e7fdc8"
     },
-    "A10": "5/5 unveränderte Berichte an ed3a0ecf S3 und Nachbarständen laut external_A10. A11 frei."
+    "A10": "5/5 unveränderte Berichte an ed3a0ecf S3 und Nachbarständen laut external_A10. A11 frei.",
+    "A12_checked": {
+      "A12-P001": "20a9b4b54c7f8c88b0af0af2d77b66345eeec327",
+      "A12-P002": "0941741a13d66cce8186f0248ec3a46441272492",
+      "A12-P003": "a1dbe53bbf2332973ad2cdc169ebfb83da85daad",
+      "A12-P004": "70d0292ab559fee5caa272f1f247af32a0a8b79f",
+      "A12-P005": "932564017f192b1447e75cb29e2a4b758424bb74",
+      "A12-P006": "3370c0e216a8726e4a2dd33e304e04273e14f820",
+      "A12-P009": "356e9c8db4bdee8f95618b83ba882f485af2e6ae",
+      "A12-P010": "4f65f5a50f07892086f2c494049e9c1f54ac8b38",
+      "A12-P011": "4e60e6fc6b86a68db6eddc537b7b50614e27bec6",
+      "A12-P012": "bd311be4889d00da778dbd856bf4755e98e311d8",
+      "A12-P013": "3ac1c1e171e9178ec051cc307b54c7d0ee353ec8",
+      "A12-P014": "1f09b13e474dfdd808bda781558f4d40ae0d3512",
+      "A12-P015": "e2e79ff5f9ac2546ddb4bfcda82a9a8d68c69524"
+    },
+    "last_heads": {
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/phase-0-fc0d0764": "619d55de38436e617497e567848493395d007b73",
+      "audit/p2-7c07daa1-s1": "047bbd8457ef361bad90b7cd841da03e67eed0ac",
+      "audit/p2-7c07daa1-s2": "ea8cfd37d8b0973b45f97cca13f56b061cad8907",
+      "audit/p2-7c07daa1-s3": "54152807229463b274f817f464e8c828d228cbb7",
+      "audit/p2-7c07daa1-s4": "3a0e1784f88a725e4b5dda2b3cdf9f5c07bfe544",
+      "audit/p2-7c07daa1-s5": "41b1352b77784cf79985cd036d9ace3d9adf76cf"
+    },
+    "missing_by_area": {
+      "A13": [
+        "A12-P007",
+        "A12-P008"
+      ]
+    }
   },
-  "state": "IN_PROGRESS",
+  "state": "WARTET",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -3150,17 +3200,17 @@
       "findings": 5
     },
     "A11": {
-      "packages": 2,
-      "files": 24,
-      "lines": 3051,
-      "bytes": 114128,
+      "packages": 4,
+      "files": 48,
+      "lines": 5408,
+      "bytes": 243630,
       "criteria": {
-        "PASS": 11,
-        "FINDING": 12,
+        "PASS": 22,
+        "FINDING": 25,
         "BLOCKED": 1,
         "N/A": 0
       },
-      "findings": 4
+      "findings": 8
     }
   },
   "gate_notice": {
@@ -4553,7 +4603,7 @@
     }
   },
   "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review.",
-  "stop": "Nur A10–A14 gemäss gate.scope. A11 nach A10, A13 nach A12.",
+  "stop": "S3 A10/A11/A12/A14 unabhängig abgeschlossen. A13 wartet auf S2 A12-P007 und A12-P008. Beide OPEN ohne Beleg und Urteil. Keine technische Freigabe.",
   "scope_A08_A20": {
     "packages": 8,
     "files": 43,
@@ -4979,17 +5029,18 @@
     }
   },
   "scope_A10_A14": {
-    "packages": 8,
-    "files": 72,
-    "lines": 7351,
-    "bytes": 333514,
+    "packages": 10,
+    "files": 96,
+    "lines": 9708,
+    "bytes": 463016,
     "criteria": {
-      "PASS": 39,
-      "FINDING": 50,
+      "PASS": 50,
+      "FINDING": 63,
       "BLOCKED": 6,
       "N/A": 1
     },
-    "findings": 19,
+    "findings": 23,
     "count_basis": "Einschliesslich PENDING_REVIEW. S3-A10-P002-F03 deckungsgleich mit S1-A10-P001-F01, bei Konsolidierung einmal zählen."
-  }
+  },
+  "resume": "Alle Spitzen neu lesen. A12 vollständig mit 15 eindeutigen unveränderten Berichten und unabhängigen Urteilen abgleichen. Dann nur A13-P008, P009, P012 und P015 auf D prüfen und anhalten."
 }
