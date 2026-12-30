@@ -1,0 +1,38 @@
+{
+  "strand": "S6",
+  "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "status": "PARTIAL",
+  "source_pins": "pins.json",
+  "inventory": "blocked.csv",
+  "proposals": "results.csv",
+  "summary": "README.md",
+  "packages_cross_checked": 215,
+  "criteria": 2580,
+  "initial_blocked": 355,
+  "activity": {
+    "targeted_attempts": 54,
+    "module_comparison": 26,
+    "source_review_only": 275
+  },
+  "proposed": {
+    "PASS": 6,
+    "FINDING": 5,
+    "BLOCKED": 344,
+    "N/A": 0
+  },
+  "new_observations": [
+    "S6-L01",
+    "S6-N01",
+    "S6-R01"
+  ],
+  "review": {
+    "reviewer": "review (unabhängiger Subagent)",
+    "commit": "23e8ea2ba9629331a9db4e8c53dfd97790d095a1",
+    "result": "CROSS_CHECKED",
+    "scope": "15 Dateien der Teillieferung. Alle 355 Originalzuordnungen geprüft, alle elf Änderungen unabhängig reproduziert. Fünf Prüfaufträge aus der ersten Gegenprüfung an 98e54e18f0336c4af4539a1d1ecb178fcb665397 nachbearbeitet und erneut bestätigt. Keine weiteren Beanstandungen an Nachweisen und Zählern.",
+    "repetitions": "Erste Prüfung 478 Dateitreffer, 14 Modulpaare, drei Manifestgruppen. Nachtrag 514 Dateitreffer mit möglichen Überschneidungen, acht Eventfälle, vier SDK-Builds, fünf Journalprozesse, Rollenauswahl und beide blockierten Bundles, fünf Originaltests bestanden, drei Profilfälle vor Ausführung blockiert.",
+    "limits": "Keine Bestätigung der vollständigen lokalen Ausschöpfung. Keine Go-, Helm-, Linux-, PostgreSQL- oder Betriebsfreigabe."
+  },
+  "next": "Offene Nachweise ausschliesslich im S6-Umfang gemäss README und verlinkten Einzelbelegen."
+}
