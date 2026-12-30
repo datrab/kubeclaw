@@ -327,46 +327,92 @@
     },
     {
       "id": "A22-P136",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P136.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "| K06 | BLOCKED | AC-136-D. Normale Wiederaufnahme und ACK-Idempotenz in B tragen nur den Teilnachweis. |",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P141",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P141.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "| K06 | BLOCKED | AC-141-D. Positives Restart- und CAS-Teilergebnis in A trägt keine Aussage über native Redis-Migration oder Tod des Sperrhalters. |",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P143",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P143.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K03",
+        "K06"
+      ],
+      "remaining": "| K03 | BLOCKED | D. Aktive Importe und gespeicherte Bytes sind belegt. Für die historische Zuordnung der zwei v1-Quellen fehlt der angegebene Git-Baum. Keine Gleichsetzung des Overlays mit einem vollständigen alten Release. | | K06 | BLOCKED | E. A bestätigt Rekonstruktion und unveränderte Snapshotbytes, keine Wiederaufnahme nach abruptem Prozessende. |",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     }
@@ -374,11 +420,11 @@
   "next": "A22-P089",
   "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
   "criteria_counts": {
-    "PASS": 54,
-    "FINDING": 29,
+    "PASS": 77,
+    "FINDING": 38,
     "N/A": 11,
-    "BLOCKED": 2
+    "BLOCKED": 6
   },
-  "findings": 10,
+  "findings": 16,
   "confirmed": 8
 }
