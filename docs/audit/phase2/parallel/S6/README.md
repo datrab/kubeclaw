@@ -2,15 +2,15 @@
 
 **Vor der Architekturwahl fehlen 25 Nachweise zu sechs Entscheidungen.** Am wichtigsten ist die Grenze zwischen einer wiederholbaren Berechnung und einer bereits ausgelösten Wirkung. Erst wenn der zuständige Empfänger, der verbindliche Stand und die Abnahme feststehen, lässt sich entscheiden, welche Arbeit parallel oder in separaten Prozessen laufen darf.
 
-[Originalinventar](blocked.csv) · [Einzelentscheidungen](results.csv) · [Herkunft](pins.json) · [Bilanz und Prüfurteil](status.json) · [Vorstand](https://github.com/datrab/kubeclaw/tree/046457ff47c95ebc4386645160bf6f3a6731421d/docs/audit/phase2/parallel/S6/)
+[Originalinventar](blocked.csv) · [Einzelentscheidungen](results.csv) · [Herkunft](pins.json) · [Bilanz und Prüfurteil](status.json) · [Stand vor Runde 4](https://github.com/datrab/kubeclaw/tree/046457ff47c95ebc4386645160bf6f3a6731421d/docs/audit/phase2/parallel/S6/)
 
 ## Ist-Stand an D `ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9`
 
 | Bestand | Pakete | Kriterien | PASS | FINDING | BLOCKED | N/A |
 |---|---:|---:|---:|---:|---:|---:|
-| A03–08 und A15–20 | 215 | 2580 | 1382 | 731 | 355 | 97 |
+| A03–08 und A15–20 | 215 | 2580 | 1397 | 731 | 355 | 97 |
 | A09–14 und A21 | 205 | 2460 | 1356 | 880 | 151 | 73 |
-| Originalberichte | 420 | 5040 | 2738 | 1611 | 506 | 170 |
+| Originalberichte | 420 | 5040 | 2753 | 1611 | 506 | 170 |
 | S6-Vorschläge nur für ursprüngliche Blockaden | | 506 | 38 | 11 | 457 | 0 |
 
 Die 205 bestätigten Berichte verteilen sich auf S1–S5 mit 41/41/42/41/40 Paketen. Auswertung K01–K12 am Belegcommit und Abgleich mit den Branchständen und den unabhängigen Bestätigungen. 105 verschiedene Belegcommits. Die 151 zusätzlichen Blockaden aus 81 Paketen verteilen sich auf A09 bis A14 mit 6/0/3/14/10/11 und A21 mit 107. Die 215 bisherigen Pakete bleiben an ihren historischen Belegen verankert. S7 und S8 decken am fixierten Stand 353 Pakete ab. Für die 67 Pakete A10–A14 gibt es dort keine Bestätigung. S1–S5 und S7/S8 beim erneuten Branchabgleich unverändert.
