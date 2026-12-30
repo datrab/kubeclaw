@@ -61,3 +61,73 @@ Der Chart-Client korreliert SSE und JSON unterschiedlich. Eine fremde ID kann im
 D · [charts/kubeclaw/files/ops-mcp/client.mjs:21-25](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/charts/kubeclaw/files/ops-mcp/client.mjs#L21-L25) · [tools/ops-mcp/src/nova.mjs:46-54](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/tools/ops-mcp/src/nova.mjs#L46-L54)
 
 **REFACTOR** · MCP-Client prüft nach Transportdekodierung einheitlich ID und Ergebnis, Ops danach die Fachfelder. Beide Transporte mit richtiger, falscher und fehlender ID sowie fehlendem Ergebnis prüfen. Erst bei null Fremdzuordnungen doppelte Regeln entfernen. Bei Rücknahme unklare Antworten blockieren.
+
+## P07 · Abgabe und optionale Demo
+
+Summary prüft Coverage und Revision, übernimmt aber die Schreibantwort typisiert. Wiederholte Lektüre ist nicht vollständig im selben Zähler. Wie beim Demo-Kandidaten fehlt die Trennung fehlender und mehrdeutiger Nachweise. Zukünftiger Beginn kann die Ready-Prüfung passieren. R2S4/A09-P011.md 22 betrifft einen kontrollierten Ersatz.
+
+Belege · S4-A09-P011-F01 · S4-A09-P011-F02 · S4-A09-P011-F03 · S2-A09-P005-F01 · S1-A09-P006-F02 · S2-A03-P004-F01
+
+D · `skills/nova/plugins/project-summary/src/summary.ts:95-115,131-164` · `skills/nova/plugins/project-summary/src/stage.ts:12-18` · `skills/nova/plugins/demo-handoff/src/candidate.ts:1-14` · `skills/nova/plugins/demo-handoff/src/protocol.ts:19-29` · `skills/nova/plugins/demo-handoff/src/controller-client.ts:35-41` · `skills/nova/project/demo.ts:33-45`
+
+**IMPROVE** · Abgabe bindet Digest und Identität an die Quittung, rechnet alle Lesevorgänge an. Demo bleibt optional und prüft eigene Zeitgrenze. Ohne Demo kein Handoff. Fremder, doppelter, fehlender oder zu weit zukünftiger Beleg darf keine Freigabe bewirken. Bei Unsicherheit alten Leser behalten und Publikation sperren.
+
+## P08 · Automatik und manuelle Freigabe
+
+Automatische Promotion erzeugt zwei lokale Commits und einen direkten Push. Manueller Runtime-Weg verwendet einen PR. Ops besitzt einen eigenen Publikationsweg. Die vorgelagerte Auswahl ist revisionsgebundene Eingabe der Prüfung. Zwei Commits belegen keine zwei Deployments.
+
+Belege · S2-A21-P110-F03 · S5-A21-P002-F02 · S3-A21-P003-F02
+
+D · `.github/workflows/auto-promote-runtime.yaml:43-72` · `.github/workflows/promote-runtime.yaml:132-165,174-202` · `.github/workflows/publish-image-receipts.yaml:58-61` · `scripts/gitops.mjs:44-59`
+
+**KEEP** · Die Auswahl vor prepare erhält eine unabhängig lesbare Revision. Gemeinsame Vorbereitung kann doppelte Dateilisten ersetzen, die Freigabemodi bleiben getrennt. Erst bei gleichen Dateisätzen je Scope und korrekt abgeglichenem konkurrierendem main vereinheitlichen. Bei Antwortverlust Tag, Run, Attempt, Zielcommit und Inhalt abgleichen. Ohne Bestätigung keine erneute Publikation.
+
+## P09 · Argo-Übergabe und Zugriffskinder
+
+U02 prüfte Namen. Die manuelle Registrierung benötigt zusätzlich eine passende Syncart. Nach der manuellen Transformation angehängte Zugangs-Apps behalten automated. R2S2/A21-P117.md 12–18 zeigt im Testprofil REGISTRATION_CHILD_AUTOSYNC_DENIED nach sechs GET. Haushaltsobjekte gelangen ebenfalls in die Auswahl.
+
+Belege · S2-A21-P117-F01 · S2-A21-P117-F02 · S2-A20-P029-F01 · S3-A20-P030-F01 · S1-A20-P033-F01
+
+D · `gitops/production/config.json:5-6,18` · `scripts/gitops-continuous.mjs:57-97,150-179` · `scripts/install/register-runtime-argo.mjs:14-54`
+
+**REFACTOR** · GitOps prüft den endgültigen Satz vor dem ersten API-Zugriff auf Namen, Eigentümer und Modus. Manuell ohne automatische Kinder, kein fremdes Objekt, gesonderte Übernahmeprobe. Erst dann alte Auswahlfilter aufgeben. Bei unbekannter Antwort zuerst den letzten bestätigten Zustand lesen, bisherige Registrierung erhalten.
+
+## P10 · Wiederherstellung und Besitz
+
+R2S5/A21-P108.md 19 belegt im Double die Auswahl aller übrigen Claims im Namespace einschliesslich fremdem Bestand. Preflight prüft beim Template nur Ordinal 0. Historienhelfer hat ein festes Ziel. Zwei einzelne atomare Helm-Upgrades bilden keinen gemeinsamen Prism-Rückweg. Kein produktiver Eingriff.
+
+Belege · S5-A21-P108-F01 · S5-A21-P108-F02 · S5-A21-P108-F03 · S5-A21-P114-F02 · S5-A20-P004-F01
+
+D · `scripts/deploy.sh:1750-1771,2764-2777,2794-2806` · `scripts/stateful-release-preflight.mjs:38-49,83-89` · `scripts/configure-prism-job-cleanup.sh:1-16`
+
+**REFACTOR** · Installer und Plattform ordnen Claims je Eigentümer und Ordinal zu. Ungeklärter Besitz sperrt Abbau. Fremder Claim bleibt erhalten, zweiter fehlender Claim stoppt Mehrreplikafall, Ausfall beim zweiten Upgrade verlangt konsistenten Versions- und Datenabgleich beider Rollen. Alte Bereinigung erst nach isoliertem Restore-Test ablösen. Rückweg letzte kompatible Versionen samt gesicherter Daten.
+
+## P11 · LiteLLM und tatsächliche Bindung
+
+L06 und der neue Rendererbefund betreffen dieselbe Sollwertkonkurrenz. Ein vorhandenes Volume beweist keinen Mount. Analog zählt die Netzprojektion einen Eigentümer ohne Eingangsregel. Das sind getrennte Prüfobjekte.
+
+Belege · S1-A21-P118-F01 · S1-A21-P118-F02 · S1-A21-P118-F03 · S5-A20-P025-F02
+
+D · `scripts/render-litellm-deployment.mjs:1-22` · `gitops/platform/litellm/resources.yaml:1-80` · `scripts/deploy.sh:1145-1160` · `scripts/render-stateful-network-policies.mjs:42-58`
+
+**IMPROVE** · Plattform prüft im gewählten Profil Zielcontainer, Mount und tatsächliche Regel. Fehlender Mount oder leere Regel darf keinen positiven Zähler erzeugen. Zweiten Schreiber erst nach fehlerfreiem Route-Test und identischer Konfigurationsbindung stilllegen. Rückweg vorherige wirksame Konfiguration mit genau einem Schreiber.
+
+## P12 · Laufzeitbudgets und Lastverteilung
+
+Der Gewichtsimport bewahrt nicht die vollständige Messidentität. Stufenvertrag, Scan und direkte Helm-Aufrufe besitzen unterschiedliche äussere Grenzen. Ein Overlay kann Anforderungen oberhalb des Limits erzeugen. Keine Messung ausgeführter Agent-Jobs.
+
+Belege · S3-A21-P115-F01 · S3-A21-P115-F02 · S2-A21-P110-F02 · S2-A21-P120-F03 · S4-A21-P119-F03 · S5-A21-P107-F02
+
+D · `scripts/ci/update-reliability-weights.mjs:1-20` · `scripts/ci/stage-contracts.mjs:15-23` · `scripts/gitops-continuous.mjs:168-179` · `scripts/updates/scan-releases.mjs:17-26` · `scripts/updates/deployment-release.mjs:42-50,195-204` · `scripts/buster-resource-overlay.mjs:1-27`
+
+**IMPROVE** · CI bindet Gewichte an Commit, Testmenge, Run und Versuch. Nova plant neue Jobs mit festen Grenzen und prüft Requests gegen Limits. Prozessfrist innerhalb der Jobfrist mit Signal, Ursache und abgebrochener Phase. Fehlende Messung, Hänger und zu grosse Anforderung müssen erkennbar sein. Erst bei vergleichbaren Messreihen Gewichte wechseln. Voriges validiertes Profil zurücknehmen.
+
+## P13 · Quittung und tatsächliche Wirkung
+
+Die Deklaration lässt eine ausgewertete Option aus. Die Signiereingabe verdichtet Ablehnungen. Ein erfolgreicher npm-Aufruf genügt für changed ohne Nachlesen. Der Image-Leser behandelt den Doppelpunkt eines einzelnen Tags wie eine Registry-Angabe. Der Migrationshinweis lässt eine erforderliche Bestätigung aus. Getrennte Ursachen mit gemeinsamem Prüfprinzip.
+
+Belege · S1-A21-P113-F01 · S1-A21-P113-F02 · S5-A21-P114-F01 · S5-A21-P112-F02 · S4-A21-P111-F03
+
+D · `scripts/production-receipt-attestation.d.mts:1-22` · `scripts/production-receipt-attestation.mjs:68-77,221-228` · `scripts/sync-codex-lock.mjs:12-19` · `scripts/platform-surface-source-discovery.mjs:1039-1042,1154` · `scripts/migrate-kubeclaw-network-policies-to-cilium.sh:74-91`
+
+**IMPROVE** · Je Besitzer Wirkung am Ausgang prüfen. Typ- und Laufzeitoption abgleichen, Ablehnungen mit stabilem Grund ausgeben, Lock erneut lesen, kurze und qualifizierte Images getrennt testen und dokumentierte Voraussetzungen prüfen. Altprüfungen erst bei erfolgreichen Gegenfällen ersetzen. Bei Drift bisherigen geprüften Stand beibehalten und Übergabe anhalten.
