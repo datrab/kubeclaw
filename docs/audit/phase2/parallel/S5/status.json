@@ -2319,17 +2319,17 @@
     }
   ],
   "counts": {
-    "files": 321,
-    "lines": 42592,
-    "bytes": 1974849,
-    "packages": 48,
-    "blocks": 48,
-    "findings": 91,
+    "files": 350,
+    "lines": 215827,
+    "bytes": 9386877,
+    "packages": 56,
+    "blocks": 66,
+    "findings": 97,
     "criteria": {
-      "PASS": 279,
-      "FINDING": 192,
+      "PASS": 350,
+      "FINDING": 209,
       "BLOCKED": 91,
-      "N/A": 14
+      "N/A": 22
     }
   },
   "engineering_review": {
@@ -3076,17 +3076,17 @@
       }
     },
     "A21": {
-      "files": 46,
-      "lines": 8873,
-      "bytes": 451197,
-      "packages": 5,
-      "blocks": 5,
-      "findings": 12,
+      "files": 75,
+      "lines": 182108,
+      "bytes": 7863225,
+      "packages": 13,
+      "blocks": 23,
+      "findings": 18,
       "criteria": {
-        "PASS": 29,
-        "FINDING": 26,
+        "PASS": 100,
+        "FINDING": 43,
         "BLOCKED": 5,
-        "N/A": 0
+        "N/A": 8
       }
     }
   },
@@ -4924,7 +4924,54 @@
       "A20": 36
     },
     "method": "GitHub 30.12.2026. Soll aus packages.csv gegen fünf status.json, 76 einmalige CROSS_CHECKED mit übereinstimmendem review.commit und evidence_commit, 76/76 Berichtsblobs am Belegcommit identisch zur jeweiligen Spitze. Gemeinsamer Branch 7c07daa1, kein zentraler Abschluss dieser Pakete.",
-    "transitive": "git merge-base --is-ancestor und git rev-parse für alle rekursiven Vorgänger am Einstieg. 166/166 eindeutig, Belegcommit auf Branch erreichbar, OIDs identisch, keine fremden Änderungen seit 7c07daa1. A03 28, A04 28, A05 7, A06 3, A07 6, A08 3, A18 21, A19 34, A20 36. A01/02 zentral REVIEWED."
+    "transitive": "git merge-base --is-ancestor und git rev-parse für alle rekursiven Vorgänger am Einstieg. 166/166 eindeutig, Belegcommit auf Branch erreichbar, OIDs identisch, keine fremden Änderungen seit 7c07daa1. A03 28, A04 28, A05 7, A06 3, A07 6, A08 3, A18 21, A19 34, A20 36. A01/02 zentral REVIEWED.",
+    "mid": {
+      "heads": [
+        [
+          "main",
+          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "Update production Argo applications"
+        ],
+        [
+          "audit/phase-0-fc0d0764",
+          "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
+        ],
+        [
+          "audit/p2-7c07daa1-s1",
+          "e6f5ddef708344ee2d4149f590a36f1dcb295232",
+          "S1 · Belegcommit 0c48caec zur Prüfung vormerken"
+        ],
+        [
+          "audit/p2-7c07daa1-s2",
+          "986f2ed80bde2eab2432a6ca9f1b81a23d33cdfa",
+          "S2 · P002 nach Präzisierung bestätigt und 21 Rollback-Ziele abgeglichen"
+        ],
+        [
+          "audit/p2-7c07daa1-s3",
+          "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+          "S3 · Human Approval, Setup-Zwischenstand und korrigierte Prism-Gegenprobe"
+        ],
+        [
+          "audit/p2-7c07daa1-s4",
+          "2a397fdc6a4aaa10a568d09dee92439dba6a7f6e",
+          "S4 · 3 Pakete unabhängig geprüft · 45/147"
+        ],
+        [
+          "audit/p2-7c07daa1-s5",
+          "da988cf0aca2cd05e547c9e4043e8835721c85c7",
+          "S5 · A21-P107 A21-P109 A21-P112 A21-P114 · PENDING_REVIEW"
+        ]
+      ],
+      "counts": [
+        34,
+        36,
+        33,
+        32,
+        31
+      ],
+      "issues": []
+    }
   },
   "current_section": {
     "ids": [
@@ -4963,20 +5010,21 @@
       "blocks": 37
     },
     "additional_review": "review an d7c6d8d22208edff97549bad0f98f318ed7d27cd. 7 Berichte gegen Belegcommits, 57 D-OIDs, Register, 84 K und 16 Befunde bestätigt. Wiederholt in V8 mit Typentfernung und Doubles P009 Speicherfehler und Pfade, P014 Selbstbezug und fehlendes Modul, P015 Include 5/6, P002 leer/success/skipped/failure, P107 Overlay und Request>Limit, P114 nur Claim 0 bei 2 Replikas. P112 Originalcode, zusätzlich bundles Watchdog zweimal result=failed exit=1, beide rc0, zwei Meldungsversuche. Kein Gesamtbuild oder erneute Shell-/Generator- und Onlineprüfungen durch review dieser sieben.",
-    "files": 64,
-    "lines": 10949,
-    "bytes": 550638,
-    "packages": 8,
-    "blocks": 8,
-    "findings": 19,
+    "files": 93,
+    "lines": 184184,
+    "bytes": 7962666,
+    "packages": 16,
+    "blocks": 26,
+    "findings": 25,
     "criteria": {
-      "PASS": 47,
-      "FINDING": 40,
+      "PASS": 118,
+      "FINDING": 57,
       "BLOCKED": 5,
-      "N/A": 4
-    }
+      "N/A": 12
+    },
+    "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt."
   },
-  "review_summary": "16/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "16/27 unabhängige Paketprüfungen, Details und Grenzen je Paket. Keine technische Gesamtfreigabe.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
