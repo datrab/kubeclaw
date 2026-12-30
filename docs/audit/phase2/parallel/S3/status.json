@@ -1636,19 +1636,55 @@
     },
     {
       "id": "A21-P037",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P037.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P042",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P042.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P047",
@@ -1994,11 +2030,26 @@
     },
     {
       "id": "A21-P116",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P116.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P121",
@@ -2566,17 +2617,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 63,
-    "files": 321,
-    "lines": 347180,
-    "bytes": 13253745,
+    "packages": 66,
+    "files": 336,
+    "lines": 392720,
+    "bytes": 15002603,
     "criteria": {
-      "FINDING": 271,
-      "PASS": 372,
-      "BLOCKED": 103,
+      "FINDING": 289,
+      "PASS": 386,
+      "BLOCKED": 107,
       "N/A": 10
     },
-    "findings": 75
+    "findings": 79
   },
   "gate": {
     "scope": "A09 A21 · A01/A02 zentral REVIEWED. A01-P001 K08 bleibt S1. 731 eindeutige Zuweisungen.",
@@ -2924,16 +2975,16 @@
       "findings": 5
     },
     "A21": {
-      "packages": 17,
-      "files": 70,
-      "lines": 317180,
-      "bytes": 11530854,
+      "packages": 20,
+      "files": 85,
+      "lines": 362720,
+      "bytes": 13279712,
       "criteria": {
-        "PASS": 101,
-        "FINDING": 71,
-        "BLOCKED": 32
+        "PASS": 115,
+        "FINDING": 89,
+        "BLOCKED": 36
       },
-      "findings": 6
+      "findings": 10
     }
   },
   "gate_notice": {
