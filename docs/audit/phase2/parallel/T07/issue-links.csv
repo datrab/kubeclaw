@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+DELIVERY-E2E-001,open,A22,VERIFY,"Standard und E2E haben unterschiedliche Prüfketten (1.1,1.5).","T07 P106/110/119/124. Seed und Decision-Digest sind Teilbelege. Zur selben Run-ID den freigegebenen Image-Digest über das tatsächliche Deployment bis zu zwei extern beobachteten HTTP-Antworten mit verschiedenen Request-IDs verfolgen. Kein Live-Lauf."
