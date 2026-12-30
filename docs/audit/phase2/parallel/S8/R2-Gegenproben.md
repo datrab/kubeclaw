@@ -29,7 +29,7 @@ P010 und P016 sind Vorfahren von D laut GitHub-Vergleich mit 308 bzw. 324 nachfo
 
 ## R2-O · Ausführungsbestätigung
 
-[R2-Preflight.mjs](R2-Preflight.mjs) mit Node 24.24.0 und dem Original scripts/openclaw-concurrency-preflight.mjs als Argument. Ein lokales Prozessdoppel ersetzt OpenClaw. Erwartet wird die eigene Antwort PREFLIGHT_OK zur angeforderten Run-ID. In beiden Collector-Modi besteht die richtige Antwort. Ein Fehler ergibt OPENCLAW_PREFLIGHT_CHILD_FAILED:run:failed, eine leere Menge nach 220 ms OPENCLAW_PREFLIGHT_COMPLETION_TIMEOUT:0:1. Ein fremder Abschluss mit falscher Antwort sowie die eigene ID mit WRONG ergeben jeweils passed. Vier Fehlentscheidungen in zehn Fällen, deshalb Exit 1. Z93 und 155–184 gegen Run-ID und Inhalt prüfen. Die erste Mutation kombiniert zwei Abweichungen. AC21111-O zur isolierten ID-Frage hinzuziehen. Kein Durchsatztest.
+[R2-Preflight.mjs](R2-Preflight.mjs) mit Node 24.24.0 und dem Original scripts/openclaw-concurrency-preflight.mjs als Argument. Ein lokales Prozessdoppel ersetzt OpenClaw. Erwartet wird die eigene Antwort PREFLIGHT_OK zur angeforderten Run-ID. In beiden Collector-Modi besteht die richtige Antwort. Ein Fehler ergibt OPENCLAW_PREFLIGHT_CHILD_FAILED:run:failed, eine leere Menge nach 220 ms OPENCLAW_PREFLIGHT_COMPLETION_TIMEOUT:0:1. Ein fremder Abschluss mit richtiger Antwort sowie die eigene ID mit WRONG ergeben jeweils passed. Vier Fehlentscheidungen in zehn Fällen, deshalb Exit 1. Z93 und 155–184 gegen Run-ID und Inhalt prüfen. Im Vorversuch waren ID und Antwort gemeinsam falsch. Die Wiederholung trennt die beiden Einflüsse. Kein Durchsatztest.
 
 ## R2-T und R2-V · Statische Kontrolle mit getrenntem Laufzeitbeleg
 
