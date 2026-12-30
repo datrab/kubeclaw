@@ -1641,11 +1641,16 @@
     },
     {
       "id": "A21-P050",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P050.md",
       "evidence_commit": "5c347281f053d71bb6f1a0fe0e9b9bea5edf166e",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "5c347281f053d71bb6f1a0fe0e9b9bea5edf166e",
+        "scope": "review an 5c347281. 12 K, 4 OIDs, F01 und 93 Objekte. Volltext per git show und GitHub, nur Buster geändert. sameCode und componentSource D Nova ohne source nach delete gleich, Prism geändert. Historisch beide Quellen explizit, SHA-Änderung erkannt. export-buster-Dispatch bestätigt. Keine Gesamt-CLI oder vollständige Bestandswiederholung. Separate Helm-Wiederholung separat ausgewiesen."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4825,7 +4830,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A21-P050",
+  "next": "A21-P055",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -4951,7 +4956,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 15,
+    "confirmed": 16,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -4971,7 +4976,7 @@
       "N/A": 4
     }
   },
-  "review_summary": "15/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "16/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
