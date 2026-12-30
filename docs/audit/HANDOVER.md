@@ -40,6 +40,8 @@ Die [Zuteilung T01–T10](phase2/auftraege/A22.md) ist für A22 verbindlich. Bei
 
 **Offen bleibt DELIVERY-E2E-001.** Die zehn Teilregister betreffen denselben Vorgang. T02 führt konkrete Paketverweise im Feld audit_link. Bei der Konsolidierung als einen offenen Vorgang mit allen Nachweisen erhalten. Für die tatsächliche Auslieferung fehlt die durchgängige Verbindung von Freigabe, Image-Digest und beobachteter externer Wirkung derselben Revision.
 
+**Nächste S8-Runde nach der Pause.** Alle 81 N/A-Urteile aus A22 und sämtliche bisherigen N/A aus A01–A21 einzeln an D gegen CHECKLIST.md prüfen. Ziel sind null unbegründete N/A. Je Paket und Kriterium die Nichtanwendbarkeit belegen oder eine Neubewertung mit Nachweis bzw. offener Nachweisfrage vorschlagen. Bei A22-P022, P037 und P077 insbesondere K09 prüfen. Fehlende Leistungsvorgaben allein rechtfertigen kein N/A. Wirksame Fristen im aufrufenden Runner, Abbruch und Bereinigung der Kindprozesse berücksichtigen. Sollmenge, Bestätigungen und Korrekturvorschläge im bestehenden S8-Verfahren unabhängig abgleichen. Originalurteile erhalten.
+
 **Pause nach A22.** Die fachliche Voraussetzung für A23 ist erfüllt. A23 (133 Pakete) erst nach Wiederaufnahme beginnen, A24 (21 Pakete) erst nach A23. S6–S8 um A22 zu erweitern bleibt ein eigener Auftrag. Keine technische Betriebsfreigabe.
 
 **T04 · Nachkontrolle auf Nova.** Vor dem Eingriff 27 Prozesse mit den beiden temporären Testpfaden in den Argumenten. Nach autorisiertem SIGTERM an das Gateway startete Kubernetes den Container kubeclaw einmal neu. Pod Running und alle drei Container Ready, beide Begleitcontainer unverändert bei null Neustarts. Danach keine Treffer für die beiden Pfade. Die Prüfung erfasst nur Prozesse mit sichtbarem Pfadbezug.
