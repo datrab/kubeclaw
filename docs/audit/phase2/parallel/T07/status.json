@@ -310,46 +310,87 @@
     },
     {
       "id": "A22-P110",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P110.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "remaining": "DELIVERY-E2E-001 bleibt offen. Die finale Suite prüft u.a. fünf benannte Knoten, dabei zählt auch advisory_failure zur ID-Menge. Decision-Digest und Blob-Digest belegen nicht die öffentliche Funktion am freigegebenen Image. Q005, Q007 und Q015 getrennt lassen.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P119",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P119.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "DELIVERY-E2E-001 offen. Wirkung am deployten Digest und zweiter Request sind hier nicht beobachtbar.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P124",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P124.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "DELIVERY-E2E-001 bleibt offen. Extern beobachtetes Build-Ergebnis, tatsächliche Überlappung, zwei Request-IDs und Ablauf der Lease sind keine Seed-Wirkungen.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
@@ -445,14 +486,14 @@
       }
     }
   ],
-  "next": "A22-P110",
+  "next": "Gesamtprüfung",
   "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
   "criteria_counts": {
-    "PASS": 86,
-    "FINDING": 52,
-    "N/A": 11,
-    "BLOCKED": 7
+    "PASS": 108,
+    "FINDING": 63,
+    "N/A": 13,
+    "BLOCKED": 8
   },
-  "findings": 25,
+  "findings": 33,
   "confirmed": 11
 }
