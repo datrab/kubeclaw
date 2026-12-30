@@ -508,11 +508,11 @@
     },
     {
       "id": "A10-P005",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A11-P002",
@@ -520,7 +520,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A11-P011",
@@ -528,7 +528,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A11-P012",
@@ -536,7 +536,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A11-P016",
@@ -544,31 +544,31 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A12-P003",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A12-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A12-P012",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A13-P004",
@@ -576,7 +576,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A13-P011",
@@ -584,7 +584,7 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A13-P016",
@@ -592,23 +592,23 @@
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A14-P008",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A14-P010",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
-      "questions": "Ausserhalb dieses Auftrags. Vor Fortsetzung Abhängigkeiten neu ermitteln."
+      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
     },
     {
       "id": "A15-P011",
@@ -5049,9 +5049,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "HALT",
-  "next": null,
-  "resume": "A09 und A21 vollständig gegengeprüft. Keine weiteren Gebiete beginnen.",
+  "state": "IN_PROGRESS",
+  "next": "A10-P005 / A12",
+  "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
       "files": 54,
@@ -5129,281 +5129,42 @@
   },
   "dependency_check": {
     "heads": [
-      "14805f425513495d57413cfed23d637731b65892",
-      "102b147561812eae2d7594ab80c2abf355997622",
-      "f42a43d2ce73f5b5b89e0a777a3806298e082421",
-      "153effa3436b319c931a0ad9e469aa44f2a22926",
-      "1b2d337ffe435ee7196e32ed42ba53b7d075dff0"
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c7895ff8dbcde3c8ac7b89e19ec2dd822e0f415",
+      "858f3252cdd54deff4ac4f05b171067a333e0d1f",
+      "025aade606b2e9e41bb994a9978f2ccbdacb247a",
+      "6365dedba6bcc09f759143ab95ec4ff4910613fe",
+      "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+      "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
     ],
-    "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "direct": {
-      "A06": 3,
-      "A08": 3,
-      "A19": 34,
-      "A20": 36
-    },
-    "method": "GitHub 30.12.2026. Soll aus packages.csv gegen fünf status.json, 76 einmalige CROSS_CHECKED mit übereinstimmendem review.commit und evidence_commit, 76/76 Berichtsblobs am Belegcommit identisch zur jeweiligen Spitze. Gemeinsamer Branch 7c07daa1, kein zentraler Abschluss dieser Pakete.",
-    "transitive": "git merge-base --is-ancestor und git rev-parse für alle rekursiven Vorgänger am Einstieg. 166/166 eindeutig, Belegcommit auf Branch erreichbar, OIDs identisch, keine fremden Änderungen seit 7c07daa1. A03 28, A04 28, A05 7, A06 3, A07 6, A08 3, A18 21, A19 34, A20 36. A01/02 zentral REVIEWED.",
-    "mid": {
-      "heads": [
-        [
-          "main",
-          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-          "Update production Argo applications"
-        ],
-        [
-          "audit/phase-0-fc0d0764",
-          "7c07daa1c9af1c3225fdb651c5def62c90726156",
-          "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
-        ],
-        [
-          "audit/p2-7c07daa1-s1",
-          "e6f5ddef708344ee2d4149f590a36f1dcb295232",
-          "S1 · Belegcommit 0c48caec zur Prüfung vormerken"
-        ],
-        [
-          "audit/p2-7c07daa1-s2",
-          "986f2ed80bde2eab2432a6ca9f1b81a23d33cdfa",
-          "S2 · P002 nach Präzisierung bestätigt und 21 Rollback-Ziele abgeglichen"
-        ],
-        [
-          "audit/p2-7c07daa1-s3",
-          "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
-          "S3 · Human Approval, Setup-Zwischenstand und korrigierte Prism-Gegenprobe"
-        ],
-        [
-          "audit/p2-7c07daa1-s4",
-          "2a397fdc6a4aaa10a568d09dee92439dba6a7f6e",
-          "S4 · 3 Pakete unabhängig geprüft · 45/147"
-        ],
-        [
-          "audit/p2-7c07daa1-s5",
-          "da988cf0aca2cd05e547c9e4043e8835721c85c7",
-          "S5 · A21-P107 A21-P109 A21-P112 A21-P114 · PENDING_REVIEW"
-        ]
-      ],
-      "counts": [
-        34,
-        36,
-        33,
-        32,
-        31
-      ],
-      "issues": []
-    },
-    "last_full": {
-      "heads": [
-        [
-          "main",
-          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-          "Update production Argo applications"
-        ],
-        [
-          "audit/phase-0-fc0d0764",
-          "7c07daa1c9af1c3225fdb651c5def62c90726156",
-          "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
-        ],
-        [
-          "audit/p2-7c07daa1-s1",
-          "d8647aa2d02e4afdd4bd628e86e64c4c9f7c085a",
-          "S1 · 28 unabhängige Paketprüfungen samt Grenzen, 129 Dateien und 336 Kriterien"
-        ],
-        [
-          "audit/p2-7c07daa1-s2",
-          "036a4ad7cdb64bcacb2c2a4b3001a02867771441",
-          "S2 · P024 P029 P054 P059 geprüft, 19/19 Staging-Gegenproben und D/E-Baumvergleich"
-        ],
-        [
-          "audit/p2-7c07daa1-s3",
-          "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
-          "S3 · 28 Berichte vollständig, Projektinitialisierung und fünf historische Bundle-Proben"
-        ],
-        [
-          "audit/p2-7c07daa1-s4",
-          "ef8e5c33051bd7b4f136c53cde9fce8f859e0549",
-          "S4 · Belegcommits für unabhängige Prüfung zuordnen"
-        ],
-        [
-          "audit/p2-7c07daa1-s5",
-          "a213956bd02dc021eaa463db744df807b1495909",
-          "S5 · A21-P085 A21-P090 A21-P095 A21-P100 A21-P105 · PENDING_REVIEW"
-        ]
-      ],
-      "counts": [
-        34,
-        36,
-        33,
-        32,
-        31
-      ],
-      "issues": []
-    },
-    "before_final": {
-      "heads": [
-        [
-          "main",
-          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-          "Update production Argo applications"
-        ],
-        [
-          "audit/phase-0-fc0d0764",
-          "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6",
-          "docs(audit): consolidate parallel review status and record AX41 migration criteria"
-        ],
-        [
-          "audit/p2-7c07daa1-s1",
-          "1b361a8c77413e081b715c16af150e85ff57fed6",
-          "S1 · Geänderte Berichte zur unabhängigen Nachprüfung markieren"
-        ],
-        [
-          "audit/p2-7c07daa1-s2",
-          "65a2e55207f85f12a17ca270b1d9a5ec69653040",
-          "S2 · A21 P084/089/094/099 vollständig reproduziert, P074/079/104 gegengeprüft"
-        ],
-        [
-          "audit/p2-7c07daa1-s3",
-          "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
-          "S3 · Compiler-CLI auf Node 24/26 und vollständiger Gegenabgleich der Helm-Feldpfade"
-        ],
-        [
-          "audit/p2-7c07daa1-s4",
-          "c5402159dbcec8bc6af5f4ac8e8a10eb2967586f",
-          "S4 · 27 aktuelle Berichte und 324 Kriterien dem gemeinsamen Schlussabgleich zuordnen"
-        ],
-        [
-          "audit/p2-7c07daa1-s5",
-          "6177fcb43cb5737f240d06d2f2f091eff4948f4d",
-          "S5 · A09-P009 · CROSS_CHECKED"
-        ]
-      ],
-      "result": [
-        [
-          1,
-          34,
-          3
-        ],
-        [
-          2,
-          36,
-          14
-        ],
-        [
-          3,
-          33,
-          2
-        ],
-        [
-          4,
-          32,
-          10
-        ],
-        [
-          5,
-          31,
-          5
-        ]
-      ]
-    }
+    "method": "A01/02 zentral REVIEWED (K08 A01-P001 offen). 353 eindeutige IDs aus packages.csv in S1–5, CROSS_CHECKED mit reviewer, review.commit=evidence_commit und identischen Berichtsblobs je Spitze und Belegcommit. Darunter A03/04/05/09 direkt 78. A21 zusätzlich 123. A10/12 als Gesamtgebiete für A11/13 noch zu bestätigen."
   },
   "current_section": {
     "ids": [
-      "A09-P009",
-      "A09-P014",
-      "A09-P015",
-      "A21-P002",
-      "A21-P020",
-      "A21-P025",
-      "A21-P030",
-      "A21-P035",
-      "A21-P040",
-      "A21-P045",
-      "A21-P050",
-      "A21-P055",
-      "A21-P060",
-      "A21-P065",
-      "A21-P070",
-      "A21-P075",
-      "A21-P080",
-      "A21-P085",
-      "A21-P090",
-      "A21-P095",
-      "A21-P100",
-      "A21-P105",
-      "A21-P107",
-      "A21-P108",
-      "A21-P109",
-      "A21-P112",
-      "A21-P114"
+      "A10-P005",
+      "A11-P002",
+      "A11-P011",
+      "A11-P012",
+      "A11-P016",
+      "A12-P003",
+      "A12-P004",
+      "A12-P012",
+      "A13-P004",
+      "A13-P011",
+      "A13-P016",
+      "A14-P008",
+      "A14-P010"
     ],
-    "confirmed": 27,
+    "confirmed": 0,
     "expected": {
-      "files": 137,
-      "packages": 27,
-      "blocks": 37
+      "files": 114,
+      "lines": 11365,
+      "packages": 13,
+      "blocks": 13
     },
-    "additional_review": "review an d7c6d8d22208edff97549bad0f98f318ed7d27cd. 7 Berichte gegen Belegcommits, 57 D-OIDs, Register, 84 K und 16 Befunde bestätigt. Wiederholt in V8 mit Typentfernung und Doubles P009 Speicherfehler und Pfade, P014 Selbstbezug und fehlendes Modul, P015 Include 5/6, P002 leer/success/skipped/failure, P107 Overlay und Request>Limit, P114 nur Claim 0 bei 2 Replikas. P112 Originalcode, zusätzlich bundles Watchdog zweimal result=failed exit=1, beide rc0, zwei Meldungsversuche. Kein Gesamtbuild oder erneute Shell-/Generator- und Onlineprüfungen durch review dieser sieben.",
-    "files": 137,
-    "lines": 433101,
-    "bytes": 17004140,
-    "packages": 27,
-    "blocks": 37,
-    "findings": 26,
-    "criteria": {
-      "PASS": 225,
-      "FINDING": 71,
-      "BLOCKED": 5,
-      "N/A": 23
-    },
-    "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt.",
-    "bundle_control": "18/18 historische Selektionen mit Quellbindung, 72/72 Dateien, 401741 Zeilen und 14548192 Bytes. Zwei getrennte Aufbauten mit gepinnten Helm-Versionen und temporärem Aufrufadapter vollständig bytegleich, darunter drei Buster-Übernahmen. Historische Materialisierer 72 Values. 1656 Ressourcen, 18 Ablehnungen bei wiederholtem Export, D-Leser an 18 richtigen Ständen und 36 Gegenfällen. Keine vollständige historische Shell-CLI und kein Deployment.",
-    "test_supplement": "Nachlauf über alle Bundle-Berichte. Die dortigen Hinweise auf die zunächst unterbrochene Gesamtsuite gelten für den jeweiligen Erststand. node --test tests/verification/deployment/gitops-release.test.mjs auf D in getrennter Arbeitskopie jetzt 7/7 bestanden, kein Skip. Synthetische Inputs, Export und Bootstrap, Eigentum, Korruption, Aktivierung, Abbau. Vollständiger gitops-buster-scope.test.mjs 10/11, siehe P050-F01. P109 unabhängige CLI --refresh-extracted mit rückprojizierten Altwerten 1905310 Bytes exakt, getrennt vom nicht aktuellen Inventar. P108 preflight wiederholte zusätzlich alle fünf Syntaxproben, Rollout und Zielwahl, PVC-Auswahl und Archivdefaults.",
-    "active_limit": "Keine Produktfreigabe. A21-P002 K08/K09, P107 K08, P108 K09, P114 K08 offen wegen realer Berechtigungen oder fehlender Betriebsbudgets. Restgrenzen in den jeweiligen Berichten.",
-    "heads_before_status": [
-      [
-        "main",
-        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-        "Update production Argo applications"
-      ],
-      [
-        "audit/phase-0-fc0d0764",
-        "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6",
-        "docs(audit): consolidate parallel review status and record AX41 migration criteria"
-      ],
-      [
-        "audit/p2-7c07daa1-s1",
-        "1b361a8c77413e081b715c16af150e85ff57fed6",
-        "S1 · Geänderte Berichte zur unabhängigen Nachprüfung markieren"
-      ],
-      [
-        "audit/p2-7c07daa1-s2",
-        "65a2e55207f85f12a17ca270b1d9a5ec69653040",
-        "S2 · A21 P084/089/094/099 vollständig reproduziert, P074/079/104 gegengeprüft"
-      ],
-      [
-        "audit/p2-7c07daa1-s3",
-        "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
-        "S3 · Compiler-CLI auf Node 24/26 und vollständiger Gegenabgleich der Helm-Feldpfade"
-      ],
-      [
-        "audit/p2-7c07daa1-s4",
-        "c5402159dbcec8bc6af5f4ac8e8a10eb2967586f",
-        "S4 · 27 aktuelle Berichte und 324 Kriterien dem gemeinsamen Schlussabgleich zuordnen"
-      ],
-      [
-        "audit/p2-7c07daa1-s5",
-        "6177fcb43cb5737f240d06d2f2f091eff4948f4d",
-        "S5 · A09-P009 · CROSS_CHECKED"
-      ]
-    ],
-    "final_review": {
-      "reviewer": "review",
-      "commit": "06aeca73d08490b9ee1a6288c1f9c9151e47507d",
-      "result": "CROSS_CHECKED",
-      "scope": "Keine verbleibende Beanstandung der S5-Lieferung. 27 Berichte unverändert an ihren Belegcommits, 137 D-Dateien, 433101 Zeilen, 37 Einheiten, 324 Kriterien, 26 Befunde (1 P1, 17 P2, 8 P3). 166 eindeutige Vorgänger einschliesslich 76 direkter Voraussetzungen bis zu den erfassten Spitzen bestätigt. 18 historische Exportwiederholungen mit echten Helm-Versionen und temporärem Aufrufadapter, 72/72 Dateien bytegleich, 1656 Objekte, 18 positive und 36 negative Leserproben. P109 alle elf Abschnitte, fünf Wertabweichungen, zwei fehlende Felder, 187 abweichende Versionsbezüge und 75 ungenau abgegrenzte Kontexte bestätigt. Keine vollständige unabhängige Wiederholung der historischen Shell-Kette und sämtlicher Bestandssuites. PostgreSQL am unveränderten Originalskript, Test und Laufprotokollen geprüft. Fünf betriebliche Kriterien offen. Keine Produktfreigabe."
-    }
+    "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E."
   },
-  "review_summary": "27/27 CROSS_CHECKED einschliesslich unabhängiger Schlussprüfung. Fünf betriebliche Kriterien bleiben offen. Keine Produktfreigabe.",
+  "review_summary": "Neue Runde offen",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
@@ -5828,5 +5589,287 @@
     "state": "STOPPED",
     "next": null,
     "resume": "Auftragsgrenze erreicht. Alle sieben S5-A20-Pakete unabhängig bestätigt. Keine weiteren Pakete ohne neuen Auftrag. Offene Nachweise gemäss den Berichten."
+  },
+  "history_R6": {
+    "current_section": {
+      "ids": [
+        "A09-P009",
+        "A09-P014",
+        "A09-P015",
+        "A21-P002",
+        "A21-P020",
+        "A21-P025",
+        "A21-P030",
+        "A21-P035",
+        "A21-P040",
+        "A21-P045",
+        "A21-P050",
+        "A21-P055",
+        "A21-P060",
+        "A21-P065",
+        "A21-P070",
+        "A21-P075",
+        "A21-P080",
+        "A21-P085",
+        "A21-P090",
+        "A21-P095",
+        "A21-P100",
+        "A21-P105",
+        "A21-P107",
+        "A21-P108",
+        "A21-P109",
+        "A21-P112",
+        "A21-P114"
+      ],
+      "confirmed": 27,
+      "expected": {
+        "files": 137,
+        "packages": 27,
+        "blocks": 37
+      },
+      "additional_review": "review an d7c6d8d22208edff97549bad0f98f318ed7d27cd. 7 Berichte gegen Belegcommits, 57 D-OIDs, Register, 84 K und 16 Befunde bestätigt. Wiederholt in V8 mit Typentfernung und Doubles P009 Speicherfehler und Pfade, P014 Selbstbezug und fehlendes Modul, P015 Include 5/6, P002 leer/success/skipped/failure, P107 Overlay und Request>Limit, P114 nur Claim 0 bei 2 Replikas. P112 Originalcode, zusätzlich bundles Watchdog zweimal result=failed exit=1, beide rc0, zwei Meldungsversuche. Kein Gesamtbuild oder erneute Shell-/Generator- und Onlineprüfungen durch review dieser sieben.",
+      "files": 137,
+      "lines": 433101,
+      "bytes": 17004140,
+      "packages": 27,
+      "blocks": 37,
+      "findings": 26,
+      "criteria": {
+        "PASS": 225,
+        "FINDING": 71,
+        "BLOCKED": 5,
+        "N/A": 23
+      },
+      "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt.",
+      "bundle_control": "18/18 historische Selektionen mit Quellbindung, 72/72 Dateien, 401741 Zeilen und 14548192 Bytes. Zwei getrennte Aufbauten mit gepinnten Helm-Versionen und temporärem Aufrufadapter vollständig bytegleich, darunter drei Buster-Übernahmen. Historische Materialisierer 72 Values. 1656 Ressourcen, 18 Ablehnungen bei wiederholtem Export, D-Leser an 18 richtigen Ständen und 36 Gegenfällen. Keine vollständige historische Shell-CLI und kein Deployment.",
+      "test_supplement": "Nachlauf über alle Bundle-Berichte. Die dortigen Hinweise auf die zunächst unterbrochene Gesamtsuite gelten für den jeweiligen Erststand. node --test tests/verification/deployment/gitops-release.test.mjs auf D in getrennter Arbeitskopie jetzt 7/7 bestanden, kein Skip. Synthetische Inputs, Export und Bootstrap, Eigentum, Korruption, Aktivierung, Abbau. Vollständiger gitops-buster-scope.test.mjs 10/11, siehe P050-F01. P109 unabhängige CLI --refresh-extracted mit rückprojizierten Altwerten 1905310 Bytes exakt, getrennt vom nicht aktuellen Inventar. P108 preflight wiederholte zusätzlich alle fünf Syntaxproben, Rollout und Zielwahl, PVC-Auswahl und Archivdefaults.",
+      "active_limit": "Keine Produktfreigabe. A21-P002 K08/K09, P107 K08, P108 K09, P114 K08 offen wegen realer Berechtigungen oder fehlender Betriebsbudgets. Restgrenzen in den jeweiligen Berichten.",
+      "heads_before_status": [
+        [
+          "main",
+          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "Update production Argo applications"
+        ],
+        [
+          "audit/phase-0-fc0d0764",
+          "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6",
+          "docs(audit): consolidate parallel review status and record AX41 migration criteria"
+        ],
+        [
+          "audit/p2-7c07daa1-s1",
+          "1b361a8c77413e081b715c16af150e85ff57fed6",
+          "S1 · Geänderte Berichte zur unabhängigen Nachprüfung markieren"
+        ],
+        [
+          "audit/p2-7c07daa1-s2",
+          "65a2e55207f85f12a17ca270b1d9a5ec69653040",
+          "S2 · A21 P084/089/094/099 vollständig reproduziert, P074/079/104 gegengeprüft"
+        ],
+        [
+          "audit/p2-7c07daa1-s3",
+          "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
+          "S3 · Compiler-CLI auf Node 24/26 und vollständiger Gegenabgleich der Helm-Feldpfade"
+        ],
+        [
+          "audit/p2-7c07daa1-s4",
+          "c5402159dbcec8bc6af5f4ac8e8a10eb2967586f",
+          "S4 · 27 aktuelle Berichte und 324 Kriterien dem gemeinsamen Schlussabgleich zuordnen"
+        ],
+        [
+          "audit/p2-7c07daa1-s5",
+          "6177fcb43cb5737f240d06d2f2f091eff4948f4d",
+          "S5 · A09-P009 · CROSS_CHECKED"
+        ]
+      ],
+      "final_review": {
+        "reviewer": "review",
+        "commit": "06aeca73d08490b9ee1a6288c1f9c9151e47507d",
+        "result": "CROSS_CHECKED",
+        "scope": "Keine verbleibende Beanstandung der S5-Lieferung. 27 Berichte unverändert an ihren Belegcommits, 137 D-Dateien, 433101 Zeilen, 37 Einheiten, 324 Kriterien, 26 Befunde (1 P1, 17 P2, 8 P3). 166 eindeutige Vorgänger einschliesslich 76 direkter Voraussetzungen bis zu den erfassten Spitzen bestätigt. 18 historische Exportwiederholungen mit echten Helm-Versionen und temporärem Aufrufadapter, 72/72 Dateien bytegleich, 1656 Objekte, 18 positive und 36 negative Leserproben. P109 alle elf Abschnitte, fünf Wertabweichungen, zwei fehlende Felder, 187 abweichende Versionsbezüge und 75 ungenau abgegrenzte Kontexte bestätigt. Keine vollständige unabhängige Wiederholung der historischen Shell-Kette und sämtlicher Bestandssuites. PostgreSQL am unveränderten Originalskript, Test und Laufprotokollen geprüft. Fünf betriebliche Kriterien offen. Keine Produktfreigabe."
+      }
+    },
+    "dependency_check": {
+      "heads": [
+        "14805f425513495d57413cfed23d637731b65892",
+        "102b147561812eae2d7594ab80c2abf355997622",
+        "f42a43d2ce73f5b5b89e0a777a3806298e082421",
+        "153effa3436b319c931a0ad9e469aa44f2a22926",
+        "1b2d337ffe435ee7196e32ed42ba53b7d075dff0"
+      ],
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "direct": {
+        "A06": 3,
+        "A08": 3,
+        "A19": 34,
+        "A20": 36
+      },
+      "method": "GitHub 30.12.2026. Soll aus packages.csv gegen fünf status.json, 76 einmalige CROSS_CHECKED mit übereinstimmendem review.commit und evidence_commit, 76/76 Berichtsblobs am Belegcommit identisch zur jeweiligen Spitze. Gemeinsamer Branch 7c07daa1, kein zentraler Abschluss dieser Pakete.",
+      "transitive": "git merge-base --is-ancestor und git rev-parse für alle rekursiven Vorgänger am Einstieg. 166/166 eindeutig, Belegcommit auf Branch erreichbar, OIDs identisch, keine fremden Änderungen seit 7c07daa1. A03 28, A04 28, A05 7, A06 3, A07 6, A08 3, A18 21, A19 34, A20 36. A01/02 zentral REVIEWED.",
+      "mid": {
+        "heads": [
+          [
+            "main",
+            "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+            "Update production Argo applications"
+          ],
+          [
+            "audit/phase-0-fc0d0764",
+            "7c07daa1c9af1c3225fdb651c5def62c90726156",
+            "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
+          ],
+          [
+            "audit/p2-7c07daa1-s1",
+            "e6f5ddef708344ee2d4149f590a36f1dcb295232",
+            "S1 · Belegcommit 0c48caec zur Prüfung vormerken"
+          ],
+          [
+            "audit/p2-7c07daa1-s2",
+            "986f2ed80bde2eab2432a6ca9f1b81a23d33cdfa",
+            "S2 · P002 nach Präzisierung bestätigt und 21 Rollback-Ziele abgeglichen"
+          ],
+          [
+            "audit/p2-7c07daa1-s3",
+            "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+            "S3 · Human Approval, Setup-Zwischenstand und korrigierte Prism-Gegenprobe"
+          ],
+          [
+            "audit/p2-7c07daa1-s4",
+            "2a397fdc6a4aaa10a568d09dee92439dba6a7f6e",
+            "S4 · 3 Pakete unabhängig geprüft · 45/147"
+          ],
+          [
+            "audit/p2-7c07daa1-s5",
+            "da988cf0aca2cd05e547c9e4043e8835721c85c7",
+            "S5 · A21-P107 A21-P109 A21-P112 A21-P114 · PENDING_REVIEW"
+          ]
+        ],
+        "counts": [
+          34,
+          36,
+          33,
+          32,
+          31
+        ],
+        "issues": []
+      },
+      "last_full": {
+        "heads": [
+          [
+            "main",
+            "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+            "Update production Argo applications"
+          ],
+          [
+            "audit/phase-0-fc0d0764",
+            "7c07daa1c9af1c3225fdb651c5def62c90726156",
+            "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
+          ],
+          [
+            "audit/p2-7c07daa1-s1",
+            "d8647aa2d02e4afdd4bd628e86e64c4c9f7c085a",
+            "S1 · 28 unabhängige Paketprüfungen samt Grenzen, 129 Dateien und 336 Kriterien"
+          ],
+          [
+            "audit/p2-7c07daa1-s2",
+            "036a4ad7cdb64bcacb2c2a4b3001a02867771441",
+            "S2 · P024 P029 P054 P059 geprüft, 19/19 Staging-Gegenproben und D/E-Baumvergleich"
+          ],
+          [
+            "audit/p2-7c07daa1-s3",
+            "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
+            "S3 · 28 Berichte vollständig, Projektinitialisierung und fünf historische Bundle-Proben"
+          ],
+          [
+            "audit/p2-7c07daa1-s4",
+            "ef8e5c33051bd7b4f136c53cde9fce8f859e0549",
+            "S4 · Belegcommits für unabhängige Prüfung zuordnen"
+          ],
+          [
+            "audit/p2-7c07daa1-s5",
+            "a213956bd02dc021eaa463db744df807b1495909",
+            "S5 · A21-P085 A21-P090 A21-P095 A21-P100 A21-P105 · PENDING_REVIEW"
+          ]
+        ],
+        "counts": [
+          34,
+          36,
+          33,
+          32,
+          31
+        ],
+        "issues": []
+      },
+      "before_final": {
+        "heads": [
+          [
+            "main",
+            "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+            "Update production Argo applications"
+          ],
+          [
+            "audit/phase-0-fc0d0764",
+            "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6",
+            "docs(audit): consolidate parallel review status and record AX41 migration criteria"
+          ],
+          [
+            "audit/p2-7c07daa1-s1",
+            "1b361a8c77413e081b715c16af150e85ff57fed6",
+            "S1 · Geänderte Berichte zur unabhängigen Nachprüfung markieren"
+          ],
+          [
+            "audit/p2-7c07daa1-s2",
+            "65a2e55207f85f12a17ca270b1d9a5ec69653040",
+            "S2 · A21 P084/089/094/099 vollständig reproduziert, P074/079/104 gegengeprüft"
+          ],
+          [
+            "audit/p2-7c07daa1-s3",
+            "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
+            "S3 · Compiler-CLI auf Node 24/26 und vollständiger Gegenabgleich der Helm-Feldpfade"
+          ],
+          [
+            "audit/p2-7c07daa1-s4",
+            "c5402159dbcec8bc6af5f4ac8e8a10eb2967586f",
+            "S4 · 27 aktuelle Berichte und 324 Kriterien dem gemeinsamen Schlussabgleich zuordnen"
+          ],
+          [
+            "audit/p2-7c07daa1-s5",
+            "6177fcb43cb5737f240d06d2f2f091eff4948f4d",
+            "S5 · A09-P009 · CROSS_CHECKED"
+          ]
+        ],
+        "result": [
+          [
+            1,
+            34,
+            3
+          ],
+          [
+            2,
+            36,
+            14
+          ],
+          [
+            3,
+            33,
+            2
+          ],
+          [
+            4,
+            32,
+            10
+          ],
+          [
+            5,
+            31,
+            5
+          ]
+        ]
+      }
+    },
+    "review_summary": "27/27 CROSS_CHECKED einschliesslich unabhängiger Schlussprüfung. Fünf betriebliche Kriterien bleiben offen. Keine Produktfreigabe.",
+    "state": "HALT",
+    "resume": "A09 und A21 vollständig gegengeprüft. Keine weiteren Gebiete beginnen.",
+    "next": null
   }
 }
