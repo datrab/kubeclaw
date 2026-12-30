@@ -35,12 +35,31 @@
     },
     {
       "id": "A22-P011",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T01/A22-P011.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining_questions": "Erstprüfung läuft",
+      "evidence_commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K09",
+        "K11"
+      ],
+      "remaining_questions": [
+        "K09 BLOCKED Vollständiger Prozesslauf und Begrenzung der Parserarbeit offen. node --test scripts/tests/api-reference.test.mjs scheitert vor Registrierung an yaml. npm-Registry ENOTFOUND, Nova-Arbeitskopie ohne verifizierbares D, isolierte Teilprobe oben. Mit Lockfile, vorbereiteten Go-Parsern und Node 24 in D denselben Befehl ausführen und Fallzahl, Temp-Cleanup sowie Laufzeit erfassen. Keine Budgetfreigabe.",
+        "K11 BLOCKED Vollständige Übergabe Parser → Selektion → Renderer nicht ausgeführt. Gleiche Ursache und Wiedereinstieg wie K09. Insbesondere L753,840,1029,1338,1471 gezielt wiederholen und Fehlerzuordnung gegen Original vor Übernahme als Gate prüfen."
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
@@ -114,12 +133,31 @@
     },
     {
       "id": "A22-P033",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T01/A22-P033.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining_questions": "Erstprüfung läuft",
+      "evidence_commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K11"
+      ],
+      "remaining_questions": [
+        "K06 BLOCKED Warmcache-Invalidierung nicht dynamisch bestätigt. node --test scripts/tests/exposure-predecessor-role.test.mjs scheitert an typescript 6.0.3, Registry ENOTFOUND, D fehlt im geprüften Nova-Repo. Digestprobe belegt Bytewechsel. Mit Lockfile und Symlink-Recht alle acht Fälle wiederholen, Profilfolge non-api → unknown → ursprüngliche basis verlangen. Vorher keine Freigabe für Cache-Wiederverwendung.",
+        "K11 BLOCKED Endergebnis der Klassifikation für sechs Mutanten offen, weil die Factory nicht geladen werden konnte. K06-Probe samt Baseline unter Linux nachholen. Die Hash-Differenz allein reicht für unknown als tatsächlichen Rückgabewert nicht."
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
@@ -157,7 +195,7 @@
     },
     {
       "id": "A22-P072",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P072.md",
       "evidence_commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
       "criteria": [
@@ -178,14 +216,14 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P072.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
+        "result": "CROSS_CHECKED",
+        "scope": "21 Dateien, 36 K, OIDs, Belege und Referenzen inkl. P095-F02. P072 Fixtures Skip/Fail separat ausgeführt, Legacy-Assertion L54. P073 Journal und Typprüfung L313–324, P082 fehlende Bibliothek und Application-Auswahl an D. Nicht wiederholt – Adapter-Mutationen, Helm, Engine, YAML, Packaging, Live."
       }
     },
     {
       "id": "A22-P073",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P073.md",
       "evidence_commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
       "criteria": [
@@ -206,14 +244,14 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P073.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
+        "result": "CROSS_CHECKED",
+        "scope": "21 Dateien, 36 K, OIDs, Belege und Referenzen inkl. P095-F02. P072 Fixtures Skip/Fail separat ausgeführt, Legacy-Assertion L54. P073 Journal und Typprüfung L313–324, P082 fehlende Bibliothek und Application-Auswahl an D. Nicht wiederholt – Adapter-Mutationen, Helm, Engine, YAML, Packaging, Live."
       }
     },
     {
       "id": "A22-P082",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P082.md",
       "evidence_commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
       "criteria": [
@@ -234,9 +272,9 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P082.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
+        "result": "CROSS_CHECKED",
+        "scope": "21 Dateien, 36 K, OIDs, Belege und Referenzen inkl. P095-F02. P072 Fixtures Skip/Fail separat ausgeführt, Legacy-Assertion L54. P073 Journal und Typprüfung L313–324, P082 fehlende Bibliothek und Application-Auswahl an D. Nicht wiederholt – Adapter-Mutationen, Helm, Engine, YAML, Packaging, Live."
       }
     },
     {
@@ -374,12 +412,31 @@
     },
     {
       "id": "A22-P138",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T01/A22-P138.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining_questions": "Erstprüfung läuft",
+      "evidence_commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K09"
+      ],
+      "remaining_questions": [
+        "K06 BLOCKED Reale Recovery, Git-Konflikt und Archivwiederholung (1–4,12) offen. Windows-Kopie ohne Linux plugin-sandbox und vollständigen Workspace-Build, D im Nova-Repo nicht verfügbar. Auswahl AC-A und Quellorakel oben. In isoliertem Linux-D mit CI-Build Core 1 und 3 über node scripts/reliability-tests.mjs core N 4 wiederholen. Freigabe erst bei einer Mutation und erhaltenem Index.",
+        "K09 BLOCKED Keine Bestätigung für Zeit-/Ressourcenverhalten der Fälle 5–8. Windows ohne cgroup2, keine geteilten Lastversuche. Quellgrenzen 30 s bei Recovery, 120 s bei Archiv und Parallelität 2 im Runner. Auf isoliertem Linux-Runner alle vier Core-Shards mit Sandbox und Zeitdaten wiederholen, Timeout-Cleanup und Budgets prüfen."
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
