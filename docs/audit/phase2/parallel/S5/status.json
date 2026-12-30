@@ -2539,17 +2539,17 @@
     }
   ],
   "counts": {
-    "files": 350,
-    "lines": 215827,
-    "bytes": 9386877,
-    "packages": 56,
-    "blocks": 66,
+    "files": 394,
+    "lines": 464744,
+    "bytes": 18428351,
+    "packages": 67,
+    "blocks": 77,
     "findings": 97,
     "criteria": {
-      "PASS": 350,
-      "FINDING": 209,
+      "PASS": 458,
+      "FINDING": 222,
       "BLOCKED": 91,
-      "N/A": 22
+      "N/A": 33
     }
   },
   "engineering_review": {
@@ -3296,17 +3296,17 @@
       }
     },
     "A21": {
-      "files": 75,
-      "lines": 182108,
-      "bytes": 7863225,
-      "packages": 13,
-      "blocks": 23,
+      "files": 119,
+      "lines": 431025,
+      "bytes": 16904699,
+      "packages": 24,
+      "blocks": 34,
       "findings": 18,
       "criteria": {
-        "PASS": 100,
-        "FINDING": 43,
+        "PASS": 208,
+        "FINDING": 56,
         "BLOCKED": 5,
-        "N/A": 8
+        "N/A": 19
       }
     }
   },
@@ -5050,7 +5050,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": null,
+  "next": "Schlussabgleich A09/A21",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -5230,21 +5230,24 @@
       "blocks": 37
     },
     "additional_review": "review an d7c6d8d22208edff97549bad0f98f318ed7d27cd. 7 Berichte gegen Belegcommits, 57 D-OIDs, Register, 84 K und 16 Befunde bestätigt. Wiederholt in V8 mit Typentfernung und Doubles P009 Speicherfehler und Pfade, P014 Selbstbezug und fehlendes Modul, P015 Include 5/6, P002 leer/success/skipped/failure, P107 Overlay und Request>Limit, P114 nur Claim 0 bei 2 Replikas. P112 Originalcode, zusätzlich bundles Watchdog zweimal result=failed exit=1, beide rc0, zwei Meldungsversuche. Kein Gesamtbuild oder erneute Shell-/Generator- und Onlineprüfungen durch review dieser sieben.",
-    "files": 93,
-    "lines": 184184,
-    "bytes": 7962666,
-    "packages": 16,
-    "blocks": 26,
+    "files": 137,
+    "lines": 433101,
+    "bytes": 17004140,
+    "packages": 27,
+    "blocks": 37,
     "findings": 25,
     "criteria": {
-      "PASS": 118,
-      "FINDING": 57,
+      "PASS": 226,
+      "FINDING": 70,
       "BLOCKED": 5,
-      "N/A": 12
+      "N/A": 23
     },
-    "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt."
+    "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt.",
+    "bundle_control": "18/18 historische Selektionen mit Quellbindung, 72/72 Dateien, 401741 Zeilen und 14548192 Bytes. Zwei getrennte Aufbauten mit gepinnten Helm-Versionen und temporärem Aufrufadapter vollständig bytegleich, darunter drei Buster-Übernahmen. Historische Materialisierer 72 Values. 1656 Ressourcen, 18 Ablehnungen bei wiederholtem Export, D-Leser an 18 richtigen Ständen und 36 Gegenfällen. Keine vollständige historische Shell-CLI und kein Deployment.",
+    "test_supplement": "Nachlauf über alle Bundle-Berichte. Die dortigen Hinweise auf die zunächst unterbrochene Gesamtsuite gelten für den jeweiligen Erststand. node --test tests/verification/deployment/gitops-release.test.mjs auf D in getrennter Arbeitskopie jetzt 7/7 bestanden, kein Skip. Synthetische Inputs, Export und Bootstrap, Eigentum, Korruption, Aktivierung, Abbau. Vollständiger gitops-buster-scope.test.mjs 10/11, siehe P050-F01. P109 unabhängige CLI --refresh-extracted mit rückprojizierten Altwerten 1905310 Bytes exakt, getrennt vom nicht aktuellen Inventar. P108 preflight wiederholte zusätzlich alle fünf Syntaxproben, Rollout und Zielwahl, PVC-Auswahl und Archivdefaults.",
+    "active_limit": "Keine Produktfreigabe. A21-P002 K08/K09, P107 K08, P108 K09, P114 K08 offen wegen realer Berechtigungen oder fehlender Betriebsbudgets. Restgrenzen in den jeweiligen Berichten."
   },
-  "review_summary": "27/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "27 Erst- und Gruppenprüfungen abgeschlossen. Ergänzende Testprotokolle und unabhängiger Schlussabgleich noch offen.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
