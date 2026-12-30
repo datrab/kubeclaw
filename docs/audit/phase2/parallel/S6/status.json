@@ -11,14 +11,16 @@
   "criteria": 2580,
   "initial_blocked": 355,
   "activity": {
-    "targeted_attempts": 54,
-    "module_comparison": 26,
-    "source_review_only": 275
+    "r2_input": 344,
+    "r2_packages": 142,
+    "r2_files": 787,
+    "r2_additional_probe_references": 125,
+    "r2_source_checks_only": 219
   },
   "proposed": {
-    "PASS": 6,
-    "FINDING": 5,
-    "BLOCKED": 344,
+    "BLOCKED": 326,
+    "FINDING": 8,
+    "PASS": 21,
     "N/A": 0
   },
   "new_observations": [
@@ -27,12 +29,81 @@
     "S6-R01"
   ],
   "review": {
-    "reviewer": "review (unabhängiger Subagent)",
-    "commit": "23e8ea2ba9629331a9db4e8c53dfd97790d095a1",
-    "result": "CROSS_CHECKED",
-    "scope": "15 Dateien der Teillieferung. Alle 355 Originalzuordnungen geprüft, alle elf Änderungen unabhängig reproduziert. Fünf Prüfaufträge aus der ersten Gegenprüfung an 98e54e18f0336c4af4539a1d1ecb178fcb665397 nachbearbeitet und erneut bestätigt. Keine weiteren Beanstandungen an Nachweisen und Zählern.",
-    "repetitions": "Erste Prüfung 478 Dateitreffer, 14 Modulpaare, drei Manifestgruppen. Nachtrag 514 Dateitreffer mit möglichen Überschneidungen, acht Eventfälle, vier SDK-Builds, fünf Journalprozesse, Rollenauswahl und beide blockierten Bundles, fünf Originaltests bestanden, drei Profilfälle vor Ausführung blockiert.",
-    "limits": "Keine Bestätigung der vollständigen lokalen Ausschöpfung. Keine Go-, Helm-, Linux-, PostgreSQL- oder Betriebsfreigabe."
+    "result": "PENDING_REVIEW",
+    "scope": "Runde 2 einschliesslich aktualisierter Register"
   },
-  "next": "Offene Nachweise ausschliesslich im S6-Umfang gemäss README und verlinkten Einzelbelegen."
+  "next": "Restfragen nach results.csv und README, keine weitere Phase gestartet.",
+  "round1": {
+    "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
+    "activity": {
+      "targeted_attempts": 54,
+      "module_comparison": 26,
+      "source_review_only": 275
+    },
+    "proposed": {
+      "PASS": 6,
+      "FINDING": 5,
+      "BLOCKED": 344,
+      "N/A": 0
+    },
+    "review": {
+      "reviewer": "review (unabhängiger Subagent)",
+      "commit": "23e8ea2ba9629331a9db4e8c53dfd97790d095a1",
+      "result": "CROSS_CHECKED",
+      "scope": "15 Dateien der Teillieferung. Alle 355 Originalzuordnungen geprüft, alle elf Änderungen unabhängig reproduziert. Fünf Prüfaufträge aus der ersten Gegenprüfung an 98e54e18f0336c4af4539a1d1ecb178fcb665397 nachbearbeitet und erneut bestätigt. Keine weiteren Beanstandungen an Nachweisen und Zählern.",
+      "repetitions": "Erste Prüfung 478 Dateitreffer, 14 Modulpaare, drei Manifestgruppen. Nachtrag 514 Dateitreffer mit möglichen Überschneidungen, acht Eventfälle, vier SDK-Builds, fünf Journalprozesse, Rollenauswahl und beide blockierten Bundles, fünf Originaltests bestanden, drei Profilfälle vor Ausführung blockiert.",
+      "limits": "Keine Bestätigung der vollständigen lokalen Ausschöpfung. Keine Go-, Helm-, Linux-, PostgreSQL- oder Betriebsfreigabe."
+    }
+  },
+  "round2": {
+    "pass": 15,
+    "finding": 3,
+    "remaining": 326,
+    "resolved": 18,
+    "new_independent_findings": 0,
+    "shared_prerequisites": 33,
+    "dependent_criteria": {
+      "QUEUE": 5,
+      "MAX": 3,
+      "GATE": 4,
+      "CODEX": 9,
+      "SDK": 8,
+      "PAIR": 3,
+      "PROC": 14,
+      "INSTALL": 1,
+      "NRI": 16,
+      "CLI": 1,
+      "JOURNAL": 6,
+      "DISPATCH": 2,
+      "WAIT": 2,
+      "PRISM": 6,
+      "POOL": 20,
+      "PG": 11,
+      "WEB": 3,
+      "CTRL": 12,
+      "ROLE": 6,
+      "RETIRE": 7,
+      "REDIS": 6,
+      "OPSBUILD": 20,
+      "OPS": 10,
+      "GOBUILD": 60,
+      "IMAGE": 26,
+      "LAB": 38,
+      "RENDER": 2,
+      "OPER": 5,
+      "DATA": 2,
+      "DEC": 6,
+      "RELAY": 3,
+      "STORAGE": 5,
+      "HOST": 4
+    },
+    "open_classes": {
+      "1": 170,
+      "2": 2,
+      "3": 28,
+      "4": 121,
+      "5": 5
+    },
+    "scope": "Nur BLOCKED aus Runde 1. Keine Übernahme in die Originalbewertungen."
+  }
 }
