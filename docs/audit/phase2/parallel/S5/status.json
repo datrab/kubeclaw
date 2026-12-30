@@ -1725,11 +1725,16 @@
     },
     {
       "id": "A21-P065",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P065.md",
       "evidence_commit": "0eb914af0182792f49654017bdc41a372ae88d59",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "0eb914af0182792f49654017bdc41a372ae88d59",
+        "scope": "review an 0eb914af. 48 K, 16 OIDs, 372 Objekte und Vorgänger bestätigt. Reguläre CPU mit Replikas 850/1050/1100 mCPU nachgerechnet. P065 4/4 bytegleich, weitere Helm-Läufe im Abschluss. Alle 18 readCommittedBundle mit Git und historischem Chart erfolgreich, D statt R 18/18 GITOPS_SELECTED_RECEIPT_MISMATCH und gleicher Admin-Namespace 18/18 GITOPS_ADMIN_NAMESPACE_CANNOT_HOST_WORKLOADS. Keine Gesamt-CLI."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1748,11 +1753,16 @@
     },
     {
       "id": "A21-P070",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P070.md",
       "evidence_commit": "0eb914af0182792f49654017bdc41a372ae88d59",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "0eb914af0182792f49654017bdc41a372ae88d59",
+        "scope": "review an 0eb914af. 48 K, 16 OIDs, 372 Objekte und Vorgänger bestätigt. Reguläre CPU mit Replikas 850/1050/1100 mCPU nachgerechnet. P065 4/4 bytegleich, weitere Helm-Läufe im Abschluss. Alle 18 readCommittedBundle mit Git und historischem Chart erfolgreich, D statt R 18/18 GITOPS_SELECTED_RECEIPT_MISMATCH und gleicher Admin-Namespace 18/18 GITOPS_ADMIN_NAMESPACE_CANNOT_HOST_WORKLOADS. Keine Gesamt-CLI."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1771,11 +1781,16 @@
     },
     {
       "id": "A21-P075",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P075.md",
       "evidence_commit": "0eb914af0182792f49654017bdc41a372ae88d59",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "0eb914af0182792f49654017bdc41a372ae88d59",
+        "scope": "review an 0eb914af. 48 K, 16 OIDs, 372 Objekte und Vorgänger bestätigt. Reguläre CPU mit Replikas 850/1050/1100 mCPU nachgerechnet. P065 4/4 bytegleich, weitere Helm-Läufe im Abschluss. Alle 18 readCommittedBundle mit Git und historischem Chart erfolgreich, D statt R 18/18 GITOPS_SELECTED_RECEIPT_MISMATCH und gleicher Admin-Namespace 18/18 GITOPS_ADMIN_NAMESPACE_CANNOT_HOST_WORKLOADS. Keine Gesamt-CLI."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1794,11 +1809,16 @@
     },
     {
       "id": "A21-P080",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P080.md",
       "evidence_commit": "0eb914af0182792f49654017bdc41a372ae88d59",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "0eb914af0182792f49654017bdc41a372ae88d59",
+        "scope": "review an 0eb914af. 48 K, 16 OIDs, 372 Objekte und Vorgänger bestätigt. Reguläre CPU mit Replikas 850/1050/1100 mCPU nachgerechnet. P065 4/4 bytegleich, weitere Helm-Läufe im Abschluss. Alle 18 readCommittedBundle mit Git und historischem Chart erfolgreich, D statt R 18/18 GITOPS_SELECTED_RECEIPT_MISMATCH und gleicher Admin-Namespace 18/18 GITOPS_ADMIN_NAMESPACE_CANNOT_HOST_WORKLOADS. Keine Gesamt-CLI."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4930,7 +4950,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A21-P065",
+  "next": "A21-P085",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -5103,7 +5123,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 18,
+    "confirmed": 22,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -5124,7 +5144,7 @@
     },
     "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt."
   },
-  "review_summary": "18/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "22/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
