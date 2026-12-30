@@ -1,8 +1,8 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-A22-P012,A22,scripts/tests/api,2,221,15239,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P012.md,Siehe status.json und Bericht
-A22-P019,A22,scripts/tests/configuration,1,79,9397,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P019.md,Siehe status.json und Bericht
-A22-P034,A22,scripts/tests/external,1,15,1712,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P034.md,Siehe status.json und Bericht
-A22-P092,A22,tests/verification/contracts,8,3362,154051,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P092.md,Siehe status.json und Bericht
-A22-P077,A22,tests/fixtures/repair-budget,7,80,61124,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P077.md,Siehe status.json und Bericht
-A22-P149,A22,tests/verification/reliability/fixtures/legacy-effects,4,37,8821,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P149.md,Siehe status.json und Bericht
-A22-P154,A22,tests/verification/reliability/fixtures/legacy-source-snapshots,1,7,942,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,A22-P154.md,Siehe status.json und Bericht
+A22-P012,A22,scripts/tests/api,2,221,15239,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P012.md,Siehe status.json und Bericht
+A22-P019,A22,scripts/tests/configuration,1,79,9397,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P019.md,Siehe status.json und Bericht
+A22-P034,A22,scripts/tests/external,1,15,1712,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P034.md,Siehe status.json und Bericht
+A22-P092,A22,tests/verification/contracts,8,3362,154051,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P092.md,Siehe status.json und Bericht
+A22-P077,A22,tests/fixtures/repair-budget,7,80,61124,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P077.md,Siehe status.json und Bericht
+A22-P149,A22,tests/verification/reliability/fixtures/legacy-effects,4,37,8821,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P149.md,Siehe status.json und Bericht
+A22-P154,A22,tests/verification/reliability/fixtures/legacy-source-snapshots,1,7,942,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T05/A22-P154.md,Siehe status.json und Bericht
