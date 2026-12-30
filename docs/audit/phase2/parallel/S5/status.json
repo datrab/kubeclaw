@@ -1382,11 +1382,29 @@
     },
     {
       "id": "A21-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P002.md",
+      "evidence_commit": "6b8461c1e64b7765e4e18561566cf669d4e897a9",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P020",
@@ -4604,7 +4622,7 @@
       "blocks": 37
     }
   },
-  "review_summary": "A09 und A21 noch ohne Freigabe",
+  "review_summary": "0/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
