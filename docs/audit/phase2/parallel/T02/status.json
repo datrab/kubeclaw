@@ -18,17 +18,32 @@
   "packages": [
     {
       "id": "A22-P004",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P004.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "evidence_commit": "d5787f9e0c68b21fc429387b3103a07d8821136a",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "IMPROVE · Direkte Rollen- und Pluginregressionen behalten. Historische AP09-Pfade mit Eigentümern und aktiven Lesern abgleichen, erst dann migrieren oder stilllegen. Exitklassifikation über festen Diagnosecode führen. Weder Registry-Aktivierung noch syntaktischer Erfolg belegen Auslieferung. Offene Imageprüfung siehe K08.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "d5787f9e0c68b21fc429387b3103a07d8821136a",
+        "result": "CROSS_CHECKED",
+        "scope": "32 OIDs, 3169 Zeilen, 21 PASS/13 FINDING/2 BLOCKED, 9 neue Befund-IDs und Register. Node 24.24 D: Pins 17/124/6, leer 0/0/0 ok. Drift identisch Exit 1→2, drei AP09 ENOENT, Alt-Pin fehlt, ungültige Rolle 2. 138 Dateien, Shards wie dokumentiert, leere und fehlende Auswahl abgelehnt. Original disk quota zweimal grün, agent-source 3/3 direkt. P147 32/32, fehlende cgroup abgewiesen, Reporter 3 PASS / leer files {} / 1 SKIP success:true. Nicht wiederholt übrige P004-Programme, P135 gesamter Crashlauf und nginx, kein echter Live-Scope oder Docker."
       }
     },
     {
@@ -347,34 +362,62 @@
     },
     {
       "id": "A22-P135",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P135.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "d5787f9e0c68b21fc429387b3103a07d8821136a",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "remaining": "REFACTOR · projectionFixture in ein nebenwirkungsfreies Hilfsmodul verschieben und Fallnamen vor und nach Änderung abgleichen. IMPROVE · Agent-Test explizit aufnehmen. KEEP · Reale Crash-, Hash- und Wiederanlaufprüfungen erkennen Zustandsfehler, allein ein Mock würde das nicht abdecken. Keine Kapazitäts- oder Produktionsfreigabe. Offen bleibt die unveränderte Service-Image-Ausführung.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "d5787f9e0c68b21fc429387b3103a07d8821136a",
+        "result": "CROSS_CHECKED",
+        "scope": "32 OIDs, 3169 Zeilen, 21 PASS/13 FINDING/2 BLOCKED, 9 neue Befund-IDs und Register. Node 24.24 D: Pins 17/124/6, leer 0/0/0 ok. Drift identisch Exit 1→2, drei AP09 ENOENT, Alt-Pin fehlt, ungültige Rolle 2. 138 Dateien, Shards wie dokumentiert, leere und fehlende Auswahl abgelehnt. Original disk quota zweimal grün, agent-source 3/3 direkt. P147 32/32, fehlende cgroup abgewiesen, Reporter 3 PASS / leer files {} / 1 SKIP success:true. Nicht wiederholt übrige P004-Programme, P135 gesamter Crashlauf und nginx, kein echter Live-Scope oder Docker."
       }
     },
     {
       "id": "A22-P147",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P147.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "evidence_commit": "d5787f9e0c68b21fc429387b3103a07d8821136a",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "KEEP · Reale Spool- und Absturztests sowie die separaten lokalen CPU-Proben behalten. IMPROVE · Pflichtfälle im bestehenden Runner mit Sollmenge und Run vergleichen, Timings getrennt behandeln. Live-Test nur auf dafür ausgestatteter Maschine. Kein Bedarf an einem eigenen Dienst.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "d5787f9e0c68b21fc429387b3103a07d8821136a",
+        "result": "CROSS_CHECKED",
+        "scope": "32 OIDs, 3169 Zeilen, 21 PASS/13 FINDING/2 BLOCKED, 9 neue Befund-IDs und Register. Node 24.24 D: Pins 17/124/6, leer 0/0/0 ok. Drift identisch Exit 1→2, drei AP09 ENOENT, Alt-Pin fehlt, ungültige Rolle 2. 138 Dateien, Shards wie dokumentiert, leere und fehlende Auswahl abgelehnt. Original disk quota zweimal grün, agent-source 3/3 direkt. P147 32/32, fehlende cgroup abgewiesen, Reporter 3 PASS / leer files {} / 1 SKIP success:true. Nicht wiederholt übrige P004-Programme, P135 gesamter Crashlauf und nginx, kein echter Live-Scope oder Docker."
       }
     }
   ],
-  "next": "A22-P004"
+  "next": "A22-P112"
 }
