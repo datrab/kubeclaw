@@ -536,11 +536,26 @@
     },
     {
       "id": "A11-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A11-P002.md",
+      "evidence_commit": "304b8916fed88cc5c90ccb9968f93aacd8819cf5",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A11-P011",
@@ -560,11 +575,26 @@
     },
     {
       "id": "A11-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A11-P016.md",
+      "evidence_commit": "a1b2a9d52861b530d396439768b5dfa63b36ed39",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A12-P003",
@@ -2663,15 +2693,15 @@
     }
   ],
   "counts": {
-    "files": 445,
-    "lines": 469474,
-    "bytes": 18689960,
-    "packages": 73,
-    "blocks": 83,
-    "findings": 114,
+    "files": 460,
+    "lines": 470618,
+    "bytes": 18747782,
+    "packages": 75,
+    "blocks": 85,
+    "findings": 120,
     "criteria": {
-      "PASS": 490,
-      "FINDING": 254,
+      "PASS": 504,
+      "FINDING": 264,
       "BLOCKED": 93,
       "N/A": 39
     }
@@ -3473,6 +3503,20 @@
         "FINDING": 10,
         "BLOCKED": 0,
         "N/A": 3
+      }
+    },
+    "A11": {
+      "files": 15,
+      "packages": 2,
+      "blocks": 2,
+      "lines": 1144,
+      "bytes": 57822,
+      "findings": 6,
+      "criteria": {
+        "PASS": 14,
+        "FINDING": 10,
+        "BLOCKED": 0,
+        "N/A": 0
       }
     }
   },
@@ -5216,7 +5260,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A11-P002 / P011 / P012 / P016 · Belege erstellen",
+  "next": "A11-P011 / P012",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5363,15 +5407,15 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 51,
-    "packages": 6,
-    "blocks": 6,
-    "lines": 4730,
-    "bytes": 261609,
-    "findings": 16,
+    "files": 66,
+    "packages": 8,
+    "blocks": 8,
+    "lines": 5874,
+    "bytes": 319431,
+    "findings": 22,
     "criteria": {
-      "PASS": 33,
-      "FINDING": 31,
+      "PASS": 47,
+      "FINDING": 41,
       "BLOCKED": 2,
       "N/A": 6
     }
