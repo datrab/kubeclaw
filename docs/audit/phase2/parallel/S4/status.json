@@ -2,7 +2,7 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "previous_status": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+  "previous_status": "cba44d590f9a08cfd353d0745a6b05add43097e6",
   "state": "PENDING_REVIEW",
   "next_package": null,
   "packages": [
@@ -388,23 +388,18 @@
     },
     {
       "id": "A09-P004",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A09-P004.md",
-      "evidence_commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
-      "review": {
-        "reviewer": "review",
-        "commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
-        "result": "CROSS_CHECKED",
-        "scope": "Siehe review_summary[9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c]"
-      },
-      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
+      "review": null,
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
         "FINDING",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "FINDING",
         "PASS",
         "PASS",
@@ -412,9 +407,7 @@
         "FINDING",
         "FINDING"
       ],
-      "blocked": [
-        "K06"
-      ],
+      "blocked": [],
       "findings": [
         "S4-A09-P004-F01",
         "S4-A09-P004-F02",
@@ -423,16 +416,11 @@
     },
     {
       "id": "A09-P008",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A09-P008.md",
-      "evidence_commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
-      "review": {
-        "reviewer": "review",
-        "commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
-        "result": "CROSS_CHECKED",
-        "scope": "Siehe review_summary[9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c]"
-      },
-      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
+      "review": null,
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -455,16 +443,11 @@
     },
     {
       "id": "A09-P011",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A09-P011.md",
-      "evidence_commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
-      "review": {
-        "reviewer": "review",
-        "commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
-        "result": "CROSS_CHECKED",
-        "scope": "Siehe review_summary[9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c]"
-      },
-      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
+      "review": null,
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1529,16 +1512,11 @@
     },
     {
       "id": "A21-P007",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P007.md",
-      "evidence_commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
-      "review": {
-        "reviewer": "review",
-        "commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
-        "result": "CROSS_CHECKED",
-        "scope": "Siehe review_summary[210df383c9c6263baffcf3aeec0c26b8ef5b22d1]"
-      },
-      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
+      "review": null,
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1562,9 +1540,9 @@
       "id": "A21-P010",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P010.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1590,9 +1568,9 @@
       "id": "A21-P014",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P014.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1614,9 +1592,9 @@
       "id": "A21-P018",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P018.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1638,9 +1616,9 @@
       "id": "A21-P023",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P023.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1662,9 +1640,9 @@
       "id": "A21-P028",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P028.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1686,9 +1664,9 @@
       "id": "A21-P033",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P033.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1710,9 +1688,9 @@
       "id": "A21-P038",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P038.md",
-      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1734,9 +1712,9 @@
       "id": "A21-P043",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P043.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1758,9 +1736,9 @@
       "id": "A21-P048",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P048.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1782,9 +1760,9 @@
       "id": "A21-P053",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P053.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1806,9 +1784,9 @@
       "id": "A21-P058",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P058.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1830,9 +1808,9 @@
       "id": "A21-P063",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P063.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1854,9 +1832,9 @@
       "id": "A21-P068",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P068.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1878,9 +1856,9 @@
       "id": "A21-P073",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P073.md",
-      "evidence_commit": "73712c4542b667f1af54006b0ca579e9e25ccb05",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1902,9 +1880,9 @@
       "id": "A21-P078",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P078.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1926,9 +1904,9 @@
       "id": "A21-P083",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P083.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1950,9 +1928,9 @@
       "id": "A21-P088",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P088.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1974,9 +1952,9 @@
       "id": "A21-P093",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P093.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -1998,9 +1976,9 @@
       "id": "A21-P098",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P098.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -2022,9 +2000,9 @@
       "id": "A21-P103",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P103.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -2044,16 +2022,11 @@
     },
     {
       "id": "A21-P111",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P111.md",
-      "evidence_commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
-      "review": {
-        "reviewer": "review",
-        "commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
-        "result": "CROSS_CHECKED",
-        "scope": "Siehe review_summary[210df383c9c6263baffcf3aeec0c26b8ef5b22d1]"
-      },
-      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
+      "review": null,
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "FINDING",
@@ -2077,16 +2050,11 @@
     },
     {
       "id": "A21-P119",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P119.md",
-      "evidence_commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
-      "review": {
-        "reviewer": "review",
-        "commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
-        "result": "CROSS_CHECKED",
-        "scope": "Siehe review_summary[210df383c9c6263baffcf3aeec0c26b8ef5b22d1]"
-      },
-      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
+      "review": null,
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -2113,9 +2081,9 @@
       "id": "A21-P122",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S4/A21-P122.md",
-      "evidence_commit": "facdaa0111bc72cb4858eb84c5ba324f51afa397",
+      "evidence_commit": "cba44d590f9a08cfd353d0745a6b05add43097e6",
       "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "remaining": "Gemeinsamer Schlussabgleich aller 27 Berichte am unveränderten Commit",
       "criteria": [
         "PASS",
         "PASS",
@@ -2649,17 +2617,17 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 48,
+    "cross_checked": 42,
     "open": 78,
     "pending_review": 27,
-    "checked_files": 307,
-    "lines": 42676,
-    "bytes": 1586659,
+    "checked_files": 254,
+    "lines": 40005,
+    "bytes": 1429832,
     "criteria": {
-      "PASS": 351,
-      "N/A": 43,
-      "FINDING": 156,
-      "BLOCKED": 26
+      "PASS": 322,
+      "N/A": 40,
+      "FINDING": 117,
+      "BLOCKED": 25
     },
     "in_progress": 0
   },
@@ -3659,7 +3627,8 @@
     "drift": [
       "releases/runtime-code.json",
       "releases/runtime-images.json"
-    ]
+    ],
+    "recheck": "166/166 unveränderte Belege bei d8647aa2, 036a4ad7, 8bd8bfb8, ef8e5c33, a213956b. main 09a8fe8d, zentral 7c07daa1."
   },
   "active_scope": [
     "A09-P004",
@@ -3690,8 +3659,22 @@
     "A21-P119",
     "A21-P122"
   ],
-  "review_summary": {
+  "review_summary": {},
+  "history_first_review_A09_A21": {
     "210df383c9c6263baffcf3aeec0c26b8ef5b22d1": "27/27 D-OIDs, 36/36 K, 8 Befunde, Querreferenzen und CSV kontrolliert. K07/08 und V-Korrektur bestätigt. R/M/D aus vollständigen D-Quellen, 12+3 Einzelentnahmen V, W (4 vs. 3 Schreibziele), R (Slottausch, leeres Paar mit/ohne Pflichtbundle) in V8 mit JSON-Adapter, Redirectzweige mit Fake-Transport nachvollzogen. P111-O foreign in beiden Modi mit eigener Bash-Attrappe auf Node 24.24.0 passed 1/1. Nicht wiederholt O positiv/failed, C/N/T, P119-T und reale Registry-, Cluster- oder Deploymentprüfungen. Kein Produktfreigabeurteil.",
     "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c": "26 D-OIDs, 36 Kriterien, 8 Befunde, CSV und korrigierte Querverweise bestätigt. Eigene Node-Wiederholungen für Case-Protocol und Marker, 685-Zeichen-Duplikat, flach gegenüber verschachtelt bei P008 und Delivery-Integration P011 mit v2/v3, +1 Byte, doppelt und leer, vier Implementierungsreads. Kein Core-Retry, keine weiteren TSC/HTTP/Adapterläufe. P004 K06 bleibt BLOCKED."
+  },
+  "delivery": {
+    "reports": 27,
+    "files": 137,
+    "lines": 471143,
+    "bytes": 17124334,
+    "criteria": {
+      "PASS": 198,
+      "FINDING": 102,
+      "N/A": 24
+    },
+    "findings": 19,
+    "scope": "A09 und A21 ausschliesslich S4. Nach Gegenprüfung anhalten."
   }
 }
