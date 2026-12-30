@@ -11,7 +11,8 @@
       "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
       "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
     ],
-    "cross_checked": 205
+    "cross_checked": 205,
+    "verification": "205 eindeutige Vorgänger gegen packages.csv und status.json. Je CROSS_CHECKED in Status und Urteil, review.commit entspricht evidence_commit. Alle 205 Berichte am Belegcommit und aktuellen S1–S5-Stand inhaltsgleich. S6–S8 bleiben separate Vorschläge."
   },
   "packages": [
     {
@@ -274,33 +275,65 @@
     },
     {
       "id": "A22-P064",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P064.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Welcher historische Seitenbaum und welche semantisch geprüften Empfänger sollen gemeinsam gelten?"
+      ],
+      "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P088",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P088.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "JUnit- und Fehlervarianten behalten. Die bislang nur im Quelltext geprüften Runtime- und Storepfade nach npm ci --ignore-scripts und npm run plugin-system:sandbox:build einzeln in isolierter Linux-Kopie mit node DATEI ausführen. Der lokale Teilbaum hat keine installierten Nova-/Buster-Workspaces. Keine produktive Laufbestätigung."
+      ],
+      "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P115",
@@ -428,48 +461,102 @@
     },
     {
       "id": "A22-P137",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P137.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Positiv- und Fehlervarianten behalten. Linux-D-Workspace mit npm ci --ignore-scripts, npm run plugin-system:sandbox:build und kubectl für die lokale Fixture bereitstellen. Die elf markierten Testdateien separat mit node --test und isolierten Testdaten ausführen. Keine externe Lieferung aus Manifest- oder Discord-Simulation ableiten."
+      ],
+      "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P144",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P144.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Erhalten bleiben die echten Crash-, Fehler- und Paarproben. Nachweis der gesamten Kette mit npm ci --ignore-scripts auf Linux und node --test tests/verification/reliability/review-*.test.mjs nachholen."
+      ],
+      "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     }
   ],
-  "next": "A22-P064",
+  "next": "Gegenprüfung Gruppe 4, danach unabhängige Gesamtprüfung T10",
   "counts": {
     "CROSS_CHECKED": 12,
-    "PASS": 90,
-    "FINDING": 44,
+    "PASS": 127,
+    "FINDING": 55,
     "BLOCKED": 5,
-    "IN_PROGRESS": 4,
+    "PENDING_REVIEW": 4,
     "N/A": 5
   },
   "totals": {
     "packages": 16,
-    "reports": 12,
-    "files": 24,
-    "findings": 14
+    "reports": 16,
+    "files": 61,
+    "findings": 20
+  },
+  "scope": {
+    "area": "A22",
+    "packages": 16,
+    "files": 61,
+    "text_lines": 11994,
+    "bytes": 929897,
+    "blocks": 17,
+    "criteria": 192
+  },
+  "advisory_commits": {
+    "S6": "046457ff47c95ebc4386645160bf6f3a6731421d",
+    "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7"
+  },
+  "main_note": "main separat geprüft. Keine T10-Pfadänderung im angezeigten D-Vergleich. Keine Produktfreigabe.",
+  "issue": "DELIVERY-E2E-001 bleibt offen. Externer Nachweis für dasselbe freigegebene Image fehlt.",
+  "team": {
+    "integration": "Hauptagent P029,064,115,117,120,126",
+    "skripte": "P007,013,014,023,031,049,058",
+    "verifikation": "P088,137,144",
+    "gegenpruefung": "unabhängige Kontrolle aller Gruppen und Schlussprüfung"
   }
 }
