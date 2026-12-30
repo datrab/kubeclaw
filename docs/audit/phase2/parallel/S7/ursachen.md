@@ -245,3 +245,16 @@ Eigener D-Quellbefund zu L10 und D10 ohne zusätzliche Fremd-ID. AC6 mit derselb
 Zusätzlich zu J04 importiert scripts/gitops-bundle.mjs:7,104–120 die Übernahmeregel aus scripts/gitops-buster-scope.mjs. Der Scope importiert in Zeile 7 Digest, Namen und Inventar aus dem Exporter und nutzt diese in Zeilen 60–69,86–89. Der wechselseitige Import koppelt den Rollenentscheid an die Prüfung. Kein beobachteter Startfehler.
 
 **REFACTOR** · Die vorhandenen reinen Inventarfunktionen in ein gemeinsam importiertes Modul im selben Build verschieben. Export und Übernahme behalten ihre unterschiedlichen Eingaben. Vor Entfernen der Rückkante identische Quittungen bei Voll- und Teilrender, Ablehnung falscher Besitzer und keine neue zyklische Kante nachweisen. Beide bisherigen Skripte gemeinsam zurückspielen.
+
+### S7-AC11 · Abgleich des Rücknahmeplans mit der Workflowliste
+
+U10, dieselben drei P1-IDs. D scripts/gitops-rollback.mjs:44–50 als Funktionskörper im V8-Isolat. read gibt nur den angeforderten Pfad zurück. generated enthält die drei Schlüssel aus scripts/gitops-continuous.mjs:176–179. Alle Schlüssel von files und remove gegen die acht Argumente nach git add aus .github/workflows/rollback-runtime.yaml:56 vergleichen. Erwartung ist eine vollständige Liste einschliesslich möglicher Löschungen.
+
+| Code im Ausgang | Code im Ziel | Planpfade | Fehlende Stagingpfade |
+|---|---|---:|---|
+| ja | ja | 9 | releases/runtime-code.json |
+| nein | ja | 9 | releases/runtime-code.json |
+| ja | nein | 9 | releases/runtime-code.json (Entfernung) |
+| nein | nein | 8 | keine |
+
+Der Pfadunterschied ist nur bei tatsächlich geändertem Inhalt oder Entfernung wirksam. Die Fälle ohne Code sind synthetische Vertragsproben, alle 102 untersuchten D-Quittungen führen Code. Keine Git-Schreiboperation und kein Nachweis eines ausgeführten Rollbacks. Der konkrete Commitvergleich aus R2S2/A21-P110.md 24–30 bleibt separat.
