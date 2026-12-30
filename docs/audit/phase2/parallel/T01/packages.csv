@@ -1,7 +1,9 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
 A22-P003,A22,scripts,1,41,1732,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P003.md,
+A22-P011,A22,scripts/tests/api,1,1495,187425,SLICE,2,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P011.md,
 A22-P015,A22,scripts/tests/buster,2,255,21232,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P015.md,
 A22-P017,A22,scripts/tests/clusterspiffeid,1,68,6971,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P017.md,
+A22-P033,A22,scripts/tests/exposure,1,51,3445,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P033.md,
 A22-P047,A22,scripts/tests/prism,1,14,727,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P047.md,
 A22-P072,A22,tests/fixtures/pipeline-test-gate,4,29,914,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P072.md,
 A22-P073,A22,tests/fixtures/plugin-system-v2,12,113,6862,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P073.md,
@@ -9,3 +11,4 @@ A22-P082,A22,tests/verification,5,212,8064,STANDARD,1,REVIEWED,A09 A10 A11 A12 A
 A22-P085,A22,tests/verification/contracts,12,413,41830,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P085.md,
 A22-P095,A22,tests/verification/contracts,12,915,55758,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P095.md,
 A22-P103,A22,tests/verification/deployment,12,1447,95877,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P103.md,
+A22-P138,A22,tests/verification/reliability,12,1283,93745,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T01/A22-P138.md,
