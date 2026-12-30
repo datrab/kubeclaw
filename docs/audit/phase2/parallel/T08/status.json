@@ -17,7 +17,7 @@
       "id": "A22-P002",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P002.md",
-      "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -36,16 +36,17 @@
       "remaining": "KEEP für das reproduzierte Bild. IMPROVE für gemeinsame, überprüfte Veröffentlichung des Paars mit expliziter v2-Freigabe und einem lokalen Preflight-Test vor dem Remotejob. Wer bestätigt die Browserversion und liefert für DELIVERY-E2E-001 den korrelierten Live-Beleg?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED."
-      }
+        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de"
     },
     {
       "id": "A22-P009",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P009.md",
-      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -68,16 +69,17 @@
       "remaining": "Linux-Lauf mit installierten Workspaces und Originaleingaben für Wiederanlauf, Isolation und Laufgrenzen offen.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
-      }
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c"
     },
     {
       "id": "A22-P020",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P020.md",
-      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -96,16 +98,17 @@
       "remaining": "IMPROVE. Selektor- und Weitergabeproben behalten, die Nullkombination für completions am Originalcode prüfen. Für ein verbindliches Kubernetes-Kompatibilitätsurteil explizit den belegten Upstream-Lauf verlangen. Können die sechs Vektoren auch im vollständigen Recovery-Rendering mit passenden Charts bestätigt werden?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0"
     },
     {
       "id": "A22-P040",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P040.md",
-      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -124,16 +127,17 @@
       "remaining": "IMPROVE. Isolierte VM-Tests für Callback und Modus behalten. Für Statusfehler einen vollständigen Umschlag, für Duplikate alle Pflichtnamen liefern und jeweils konkrete Fehler prüfen. Bis wohin soll der Producer die innere Struktur garantieren?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0"
     },
     {
       "id": "A22-P055",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P055.md",
-      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -154,16 +158,17 @@
       "remaining": "IMPROVE. Renderkontrolle behalten, Feldvertrag als JSON über den tatsächlichen Schlüssel lesen und Cleanup an konkrete Service-Zeilen binden. Welche Felder müssen einen eigenen Diagnoseverweis tragen?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0"
     },
     {
       "id": "A22-P056",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P056.md",
-      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -182,16 +187,17 @@
       "remaining": "IMPROVE. Zuerst festlegen, ob nur ASCII-IDs, UTF-16 oder echte Codepunkte zugesagt sind. Den positiven Sortiertest behalten, um gegensätzlich sortierende Zeichen und einen getrennten Summen-/Drifttest erweitern. Keine Freigabeentscheidung aus einem gerenderten Report.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0"
     },
     {
       "id": "A22-P062",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P062.md",
-      "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -212,16 +218,17 @@
       "remaining": "IMPROVE. Zuerst klären, welche Operator- und historischen Sprachzusagen der Reader noch schuldet. Diese Tests beim zuständigen Einstieg registrieren, historische Fälle mit expliziten Git-Objekten trennen. AC-Link und die Wert-Gegenproben behalten. Keine pauschale Löschung oder Übernahme aller Altpfade.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED."
-      }
+        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de"
     },
     {
       "id": "A22-P065",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P065.md",
-      "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "FINDING",
@@ -243,16 +250,17 @@
       "remaining": "IMPROVE. Vor Reserve und Spool-Eröffnung die erlaubten Modi prüfen. Bereitschaft als vollständige Zeile gegen Exit und Frist abwarten, bei Fehler das Kind im Elternprozess schliessen. Journal- und Kernelproben behalten. Welche isolierte Linux-Umgebung liefert das fehlende Signal- und Ressourcenprotokoll?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED."
-      }
+        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de"
     },
     {
       "id": "A22-P093",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P093.md",
-      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -273,16 +281,17 @@
       "remaining": "Welche Stages und Adapter gelten verbindlich? Native Linux-Isolation offen.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
-      }
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c"
     },
     {
       "id": "A22-P094",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P094.md",
-      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -303,16 +312,17 @@
       "remaining": "Provider-Lauf im Sandbox-Runner und Konkurrenzfehler auf isoliertem PostgreSQL 17 offen.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
-      }
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c"
     },
     {
       "id": "A22-P102",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P102.md",
-      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -333,16 +343,17 @@
       "remaining": "Wirksame Linux-NRI- und Volumenauswahl offen. AC102-E schliesst lokale Git- und Descriptor-Lücke.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
-      }
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c"
     },
     {
       "id": "A22-P142",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P142.md",
-      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -363,16 +374,17 @@
       "remaining": "Einmalige Belastung und Journal-Replay mit Git, FIFO und Sandbox im vollständigen D-Workspace offen.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
-      }
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c"
     },
     {
       "id": "A22-P150",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P150.md",
-      "evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -393,16 +405,17 @@
       "remaining": "IMPROVE. Vor dem Import die erwartete Pfadmenge samt Eindeutigkeit prüfen. Archiv behalten, bis kein unterstütztes Journal mehr alte Operationen enthält. Bleiben alle Präfixe unter Linux stabil?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0"
     },
     {
       "id": "A22-P151",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P151.md",
-      "evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -421,16 +434,17 @@
       "remaining": "IMPROVE. Die zwei realen Teilprüfungen mit ihrer Reichweite dokumentieren. Für eine vollständige Migrationszusage den alten Vergleich als versionierten Test verfügbar machen. Welcher frühere Run muss heute noch durch das CLI fortsetzbar sein?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0"
     },
     {
       "id": "A22-P153",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P153.md",
-      "evidence_commit": "603517cccadf3cc8142cbf50830fa3a956e700cc",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -451,16 +465,17 @@
       "remaining": "VERIFY. Originalbytes als Vergleichsbasis behalten. Verlangt der unterstützte Versionsbereich noch eine echte Alt-CLI? Erst nach Klärung über den Archivumfang entscheiden.",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "603517cccadf3cc8142cbf50830fa3a956e700cc",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "603517cccadf3cc8142cbf50830fa3a956e700cc"
     },
     {
       "id": "A22-P155",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P155.md",
-      "evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+      "evidence_commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
       "criteria": [
         "PASS",
         "PASS",
@@ -479,13 +494,14 @@
       "remaining": "KEEP für das Paar, IMPROVE für den Verbraucher und die Herkunftsangabe. Die historische Erzeugung ist über die angegebene Ablage nicht vollständig nachspielbar. Wo wird der Rohbeleg dauerhaft versioniert?",
       "review": {
         "reviewer": "gegenpruefung",
-        "commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+        "commit": "f923f8f5bb9f098f8ae95c079f60ced4de0be19d",
         "result": "CROSS_CHECKED",
-        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED."
-      }
+        "scope": "Gruppe 1, 11/11 Pfade, 48 Kriterien, Register und F-Bezüge. D-Manifeste 10/10 OIDs, drei Cache-Blobs auch an bade491d. b6b2b1bf per GitHub 404, daher Producer nur über deklariertes Manifest. Fehlender wave47-Einstieg 404 bestätigt. Node 24.24 AC-Owner T/F/F, AC-Order und Paths inkl. 4 Fehler, ASCII/Unicode mit explizitem localeCompare(en-US/sv-SE) plus a+1 wiederholt. Kein Voll-CLI-, SIGKILL-, Shard- oder Linux-LANG-Rerun. K06 P150/153 bleibt BLOCKED. Erneuter unabhängiger Vergleich zum Gruppenbeleg bestätigt ausschliesslich die Entfernung der Fettschrift an den K-Werten und die nachgeführten CSV-Register."
+      },
+      "group_evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0"
     }
   ],
-  "next": "README-Formatabgleich und unabhängige Gesamtprüfung",
+  "next": "Unabhängiges Gesamturteil",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
   "delta": "D → main 4 Commits, 39 Pfade, keine T08-Datei betroffen. Änderungen u.a. Buster, GitOps und Tests separat, keine Übernahme.",
   "totals": {
@@ -496,5 +512,23 @@
     "FINDING": 67,
     "BLOCKED": 13,
     "N/A": 8
-  }
+  },
+  "strand": "T08",
+  "branch": "audit/p2-a22-t08",
+  "scope": {
+    "packages": 16,
+    "files": 98,
+    "text_lines": 9887,
+    "bytes": 699574,
+    "blocks": 16,
+    "criteria": 192,
+    "findings": 34,
+    "priorities": {
+      "P1": 2,
+      "P2": 16,
+      "P3": 16
+    }
+  },
+  "cleanup": "Nach Wiederherstellung des Windows-Executors .t08root, .t08v und .t08l entfernt und Abwesenheit geprüft. Nova und Buster je 0 temporäre Einträge und 0 sichtbare Prozesse mit Bezug zu /tmp/t08-{vis,test,check,helm}-*. Keine Live-Pipeline.",
+  "coordination": "Gemeinsamer Branch zwei Commits nach dem Auftrag nur HANDOVER.md. Zwischenzählung T08 dort an 6debe08a durch spätere Gruppenprüfung überholt. S1–S5 und main unverändert. Keine zentrale Fortschreibung."
 }
