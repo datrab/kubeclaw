@@ -1,0 +1,238 @@
+{
+  "strand": "T04",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "gate": {
+    "pins": [
+      "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+      "6b644b6e15077df8999b29751d6e81c62560f827",
+      "9c66b7efaf47949de257775dee3224b9e8411854",
+      "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+      "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+    ],
+    "result": "205/205 eindeutig CROSS_CHECKED, review.result bestätigt, review.commit = evidence_commit. S1–5 unverändert. S6–8 separat, keine Übernahme von Vorschlägen.",
+    "drift": "D bis main 39 geänderte Pfade, kein T04-Pfad. Abweichende Chart- und Browserquellen auf main nicht übertragen."
+  },
+  "packages": [
+    {
+      "id": "A22-P025",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P026",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P028",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P030",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P044",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P053",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P063",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P071",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P084",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P087",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P097",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P097.md",
+      "evidence_commit": "30dddb43361f808875bae964d68bda2e81586fc6",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "30dddb43361f808875bae964d68bda2e81586fc6",
+        "scope": "Alle zwölf Kriterien, D-OIDs, Belege und CSV geprüft. Aufbau, acht Schemas, leere Git-Fehlermeldung, cleanup, fehlende Policy mit Restverzeichnis und PATH wiederholt. Helm-Parität und kubectl-Aufrufer quellgeprüft."
+      }
+    },
+    {
+      "id": "A22-P104",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P104.md",
+      "evidence_commit": "30dddb43361f808875bae964d68bda2e81586fc6",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "30dddb43361f808875bae964d68bda2e81586fc6",
+        "scope": "Alle zwölf Kriterien, D-OIDs, Belege und CSV geprüft. Linux upstream-fetch 5/5 sowie falsche Bytes 0/1 und Workflow-Selektion bestätigt. Übrige zehn Fälle nicht wiederholt."
+      }
+    },
+    {
+      "id": "A22-P128",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P128.md",
+      "evidence_commit": "30dddb43361f808875bae964d68bda2e81586fc6",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "30dddb43361f808875bae964d68bda2e81586fc6",
+        "scope": "Alle zwölf Kriterien, D-OIDs, Belege und CSV geprüft. Acht Pins, D-Ablehnung und isolierte JSON/selected-Kontrolle mit drei Ausgaben und Byteabweichung bestätigt. YAML/error, vollständige Driftmatrix und Providerintegration nicht wiederholt. AC03 ohne attestierten Abschluss."
+      }
+    },
+    {
+      "id": "A22-P140",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    },
+    {
+      "id": "A22-P148",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Bericht und Gegenprüfung offen",
+      "review": null
+    }
+  ],
+  "counts": {
+    "packages": 3,
+    "files": 8,
+    "lines": 652,
+    "units": 3,
+    "criteria": 36,
+    "findings": 3,
+    "PASS": 28,
+    "FINDING": 8,
+    "N/A": 0,
+    "BLOCKED": 0,
+    "cross_checked": 3
+  },
+  "next": "A22-P025",
+  "overall_review": null
+}
