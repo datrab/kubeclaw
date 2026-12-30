@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A13-P015",
+  "next": null,
   "packages": [
     {
       "id": "A03-P002",
@@ -646,35 +646,55 @@
     },
     {
       "id": "A13-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A13-P008.md",
       "evidence_commit": "750c788c3a21ded3a68687ffd37665280afc91fd",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "750c788c3a21ded3a68687ffd37665280afc91fd",
+        "result": "CROSS_CHECKED",
+        "scope": "A13 28 Dateien, 1986 Zeilen, 10 Befunde, 22 PASS, 22 FINDING, 4 BLOCKED. P008 Originalprovider auf Nova mit lokalem Antwortdouble B/C, Pfadvorrang, Status/Text, unzulässiges HEAD mit Text und Mehrdeutigkeit bestätigt. Kein Loopback-Neustart, A und Netzwerknormalisierung am Code geprüft. P009 originale tests/live-function.test.ts und adapt + finalizeDirectCommandReports für B/C und D-Teilfälle (12x, Skip, Limit, drei Medientypen) auf Nova bestätigt. Launcher und Gesamtimportlauf nicht wiederholt. P012 V8-D-Blöcke B und C Auswahl bestätigt. Nova-Originalprovider mit lokalem Antwortdouble bestätigte 500 default vs [200], Cleanup-only, Typfehler und Abbruch. Keine externe Anfrage, kein Typecheck oder erneuter Timeout-Aufruf. P015 Vertragstest auf Nova bestätigte A showConfig, B/C und D am echten Mapper, vollständig synthetisch. Keine DB-, Scanner-, Cluster- oder Live-Fälle wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A13-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A13-P009.md",
       "evidence_commit": "fdffee12b340e39c30e7e5a2da16cf1e09471e06",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "fdffee12b340e39c30e7e5a2da16cf1e09471e06",
+        "result": "CROSS_CHECKED",
+        "scope": "A13 28 Dateien, 1986 Zeilen, 10 Befunde, 22 PASS, 22 FINDING, 4 BLOCKED. P008 Originalprovider auf Nova mit lokalem Antwortdouble B/C, Pfadvorrang, Status/Text, unzulässiges HEAD mit Text und Mehrdeutigkeit bestätigt. Kein Loopback-Neustart, A und Netzwerknormalisierung am Code geprüft. P009 originale tests/live-function.test.ts und adapt + finalizeDirectCommandReports für B/C und D-Teilfälle (12x, Skip, Limit, drei Medientypen) auf Nova bestätigt. Launcher und Gesamtimportlauf nicht wiederholt. P012 V8-D-Blöcke B und C Auswahl bestätigt. Nova-Originalprovider mit lokalem Antwortdouble bestätigte 500 default vs [200], Cleanup-only, Typfehler und Abbruch. Keine externe Anfrage, kein Typecheck oder erneuter Timeout-Aufruf. P015 Vertragstest auf Nova bestätigte A showConfig, B/C und D am echten Mapper, vollständig synthetisch. Keine DB-, Scanner-, Cluster- oder Live-Fälle wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A13-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A13-P012.md",
       "evidence_commit": "9723cfb3b63f2295e84227fa111348505f7accf0",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "9723cfb3b63f2295e84227fa111348505f7accf0",
+        "result": "CROSS_CHECKED",
+        "scope": "A13 28 Dateien, 1986 Zeilen, 10 Befunde, 22 PASS, 22 FINDING, 4 BLOCKED. P008 Originalprovider auf Nova mit lokalem Antwortdouble B/C, Pfadvorrang, Status/Text, unzulässiges HEAD mit Text und Mehrdeutigkeit bestätigt. Kein Loopback-Neustart, A und Netzwerknormalisierung am Code geprüft. P009 originale tests/live-function.test.ts und adapt + finalizeDirectCommandReports für B/C und D-Teilfälle (12x, Skip, Limit, drei Medientypen) auf Nova bestätigt. Launcher und Gesamtimportlauf nicht wiederholt. P012 V8-D-Blöcke B und C Auswahl bestätigt. Nova-Originalprovider mit lokalem Antwortdouble bestätigte 500 default vs [200], Cleanup-only, Typfehler und Abbruch. Keine externe Anfrage, kein Typecheck oder erneuter Timeout-Aufruf. P015 Vertragstest auf Nova bestätigte A showConfig, B/C und D am echten Mapper, vollständig synthetisch. Keine DB-, Scanner-, Cluster- oder Live-Fälle wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A13-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A13-P015.md",
       "evidence_commit": "6ff4cb682edd64000f4a19dc739c0c8ad279aef7",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "6ff4cb682edd64000f4a19dc739c0c8ad279aef7",
+        "result": "CROSS_CHECKED",
+        "scope": "A13 28 Dateien, 1986 Zeilen, 10 Befunde, 22 PASS, 22 FINDING, 4 BLOCKED. P008 Originalprovider auf Nova mit lokalem Antwortdouble B/C, Pfadvorrang, Status/Text, unzulässiges HEAD mit Text und Mehrdeutigkeit bestätigt. Kein Loopback-Neustart, A und Netzwerknormalisierung am Code geprüft. P009 originale tests/live-function.test.ts und adapt + finalizeDirectCommandReports für B/C und D-Teilfälle (12x, Skip, Limit, drei Medientypen) auf Nova bestätigt. Launcher und Gesamtimportlauf nicht wiederholt. P012 V8-D-Blöcke B und C Auswahl bestätigt. Nova-Originalprovider mit lokalem Antwortdouble bestätigte 500 default vs [200], Cleanup-only, Typfehler und Abbruch. Keine externe Anfrage, kein Typecheck oder erneuter Timeout-Aufruf. P015 Vertragstest auf Nova bestätigte A showConfig, B/C und D am echten Mapper, vollständig synthetisch. Keine DB-, Scanner-, Cluster- oder Live-Fälle wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A14-P003",
@@ -2989,7 +3009,7 @@
     },
     "A12": "15/15 Belegcommits, unabhängige Urteile und unveränderte Berichtsblobs geprüft. A13 frei."
   },
-  "state": "IN_PROGRESS",
+  "state": "CROSS_CHECKED",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -4616,7 +4636,7 @@
     }
   },
   "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review.",
-  "stop": "A13 nach 15/15 A12 in Arbeit",
+  "stop": "S3 A10–A14 unabhängig geprüft. Auftragsgrenze erreicht. Keine technische Freigabe.",
   "scope_A08_A20": {
     "packages": 8,
     "files": 43,
@@ -5055,5 +5075,11 @@
     "findings": 33,
     "count_basis": "Einschliesslich PENDING_REVIEW. S3-A10-P002-F03 deckungsgleich mit S1-A10-P001-F01, bei Konsolidierung einmal zählen."
   },
-  "resume": "Offene Gegenprüfungen A13 und P015 abschliessen."
+  "resume": "Anhalten. Keine weiteren Gebiete in diesem Auftrag.",
+  "final_review_A10_A14": {
+    "reviewer": "gegenpruefung",
+    "commit": "88eeddd137fe5ff4dfd60b28074147e0b56af015",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle 14 Belegreferenzen korrekt. Alle Berichte bytegleich mit ihren Prüfrevisionen, je 12 eindeutige Kriterien, 14 Paketzeilen, 124 D-Pfade/OIDs, 11’694 Zeilen, 583’370 Bytes, 33 eindeutige Befunde (5 P1, 28 P2). 72 PASS, 85 FINDING, 10 BLOCKED, 1 N/A. Grenzen gemäss Einzelurteilen, keine technische Freigabe."
+  }
 }
