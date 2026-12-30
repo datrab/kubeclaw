@@ -69,9 +69,9 @@
     },
     {
       "id": "A22-P018",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T09/A22-P018.md",
-      "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+      "evidence_commit": "930b43b9b4a3f16aeb16f8e84e983c3e94c8ed23",
       "criteria": [
         "PASS",
         "PASS",
@@ -80,22 +80,15 @@
         "PASS",
         "PASS",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "PASS",
         "FINDING",
         "FINDING",
         "PASS"
       ],
-      "blocked": [
-        "K08"
-      ],
-      "rest": "**Vorschlag IMPROVE** · Die Auswahl- und Rückbauproben als deterministischen kleinen Bibliothekstest erhalten und eine reale root-Prüfung getrennt benennen, falls der Katalog erneut verbindlich wird. Keinen alten Baum für den Reader ergänzen. Offen bleibt die Entscheidung über künftigen Katalogbesitz und die Linux-Linkprobe.",
-      "review": {
-        "reviewer": "gegenpruefung",
-        "result": "CROSS_CHECKED",
-        "commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
-        "scope": "5 Pakete, 12 Dateien, 1395 Zeilen, 60 Kriterien. D-OIDs, Register und Originale abgeglichen. Wiederholt ENOENT P018, P032 beide Hashes, P042 28 statt 5, P050 Windows 2/4 EPERM, P051 3/3 mit zwei Rückständen und Mutant 2/2 rot. Nicht wiederholt Ersatz-Fixture, Selektorsuite, Python/Go-Läufe, Linux/Nova, Doctor, flock/Supervisor-Integration."
-      }
+      "blocked": [],
+      "rest": "**Vorschlag IMPROVE** · Die Auswahl- und Rückbauproben als deterministischen kleinen Bibliothekstest erhalten und eine reale root-Prüfung getrennt benennen, falls der Katalog erneut verbindlich wird. Keinen alten Baum für den Reader ergänzen. Offen bleibt die Entscheidung über künftigen Katalogbesitz.",
+      "review": null
     },
     {
       "id": "A22-P032",
@@ -361,12 +354,25 @@
     },
     {
       "id": "A22-P156",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P156.md",
+      "evidence_commit": "930b43b9b4a3f16aeb16f8e84e983c3e94c8ed23",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "rest": "Belege ausstehend",
+      "rest": "KEEP des Paares bis zur expliziten Abkündigung von v1. IMPROVE der README durch Verweis auf den vorhandenen Producer und nachvollziehbare Capture-Anleitung. Offen bleibt der originäre Capture-Lauf unter en_US.UTF-8.",
       "review": null
     }
   ],
