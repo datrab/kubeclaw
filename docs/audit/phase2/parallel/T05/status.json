@@ -568,6 +568,13 @@
   },
   "cleanup": {
     "nova": "Entfernung bestätigt",
-    "windows": "Executor während Bereinigung ausgefallen. Löschstand der aufgabeneigenen Verzeichnisse .t05root, .t05d, .t05v und T05Kontrolle-a65d4702-d95f-4c2d-9724-570d49181291 im FamilyOS-Arbeitsordner unbestätigt. Bei erneutem Zugriff nur eigene temporäre Kopien nach Pfadprüfung entfernen."
+    "windows": "Die vier temporären T05-Verzeichnisse aus 238257fc wurden nach Prüfung der absoluten Pfade und auf Verknüpfungen entfernt. Test-Path für alle vier danach False."
+  },
+  "final_review_confirmation": {
+    "reviewer": "schlusspruefung",
+    "commit": "238257fcd78ea4d5f282ccb583a6041f7d3c3f4d",
+    "result": "CROSS_CHECKED",
+    "scope": "Keine Beanstandung. Das Gesamturteil ist korrekt an 985ecc0aac25fb62f63139fc101929a7aad06c9e gebunden. Der Folgecommit änderte ausschliesslich Abschlussfelder in status.json. Alle 16 Berichte stimmen mit den vier Belegständen überein. 85 OIDs direkt an D abgeglichen, 10’735 Zeilen, 691’998 Bytes, 16 Einheiten. Alle 192 Kriterien und BLOCKED-Listen stimmen überein. 102 PASS, 58 FINDING, 18 BLOCKED, 14 N/A. Vier CSV-Teilregister mit Originalspalten, 22 eindeutige neue Befunde mit 5 P1, 15 P2, 2 P3. Alle Referenzen aufgelöst. DELIVERY-E2E-001 bleibt VERIFY.",
+    "not_repeated": "Keine erneuten Produkt-, Integrations- oder Live-Läufe. Die bereits bestätigten Gegenproben und Grenzen des unveränderten Belegstands gelten fort. Keine globale Freigabe."
   }
 }
