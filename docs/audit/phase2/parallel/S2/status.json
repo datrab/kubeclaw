@@ -498,23 +498,37 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "Fachprüfung läuft, explizite Gegenprüfung nach Belegcommit.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
       "id": "A09-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A09-P002.md",
       "review": null,
-      "remaining": "Fachprüfung läuft, explizite Gegenprüfung nach Belegcommit.",
-      "evidence_commit": null
+      "remaining": "Unabhängige Kontrolle am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A"
+      ]
     },
     {
       "id": "A09-P005",
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "Fachprüfung läuft, explizite Gegenprüfung nach Belegcommit.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1424,7 +1438,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1432,7 +1446,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1440,7 +1454,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 89 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1448,7 +1462,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 89 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1456,7 +1470,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 89 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1464,7 +1478,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 89 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1472,7 +1486,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1480,7 +1494,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1488,7 +1502,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1496,7 +1510,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1504,7 +1518,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1512,7 +1526,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1520,7 +1534,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1528,7 +1542,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1536,7 +1550,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1544,7 +1558,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1552,7 +1566,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1560,7 +1574,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1568,7 +1582,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1576,7 +1590,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1584,23 +1598,37 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "Fachprüfung läuft, explizite Gegenprüfung nach Belegcommit.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
       "id": "A21-P117",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A21-P117.md",
       "review": null,
-      "remaining": "Fachprüfung läuft, explizite Gegenprüfung nach Belegcommit.",
-      "evidence_commit": null
+      "remaining": "Unabhängige Kontrolle am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A21-P120",
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "Fachprüfung läuft, explizite Gegenprüfung nach Belegcommit.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -1608,7 +1636,7 @@
       "status": "IN_PROGRESS",
       "report": null,
       "review": null,
-      "remaining": "D vollständig gelesen. 93 Dokumente in Reihenfolge mit apiVersion, Art, Name, Owner sowie allen gelisteten Images, Secret-Namen und Schlüsseln verglichen. Alle drei Rollen mit URL, SHA und effektivem Codecommit. Historische Reproduktion und Review separat abschliessen.",
+      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
       "evidence_commit": null
     },
     {
@@ -2143,24 +2171,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 47,
-    "files": 267,
-    "lines": 25236,
-    "bytes": 1300224,
-    "blocks": 47,
-    "new_findings": 65,
+    "reviewed": 49,
+    "files": 270,
+    "lines": 25389,
+    "bytes": 1311964,
+    "blocks": 49,
+    "new_findings": 67,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 47,
     "criteria": {
-      "PASS": 363,
-      "FINDING": 148,
+      "PASS": 375,
+      "FINDING": 157,
       "BLOCKED": 40,
-      "N/A": 13
+      "N/A": 16
     },
-    "pending_review": 0
+    "pending_review": 2
   },
   "review_summary": {
     "R2": {
@@ -2580,7 +2608,7 @@
       "A23"
     ]
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "resume": "Nur A09/A21. Offene Belege prüfen und nach Gegenprüfung anhalten.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -5979,19 +6007,18 @@
       "A21-P123"
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 1,
+    "reviewed": 3,
     "cross_checked": 1,
-    "pending_review": 0,
+    "pending_review": 2,
     "criteria": {
-      "PASS": 9,
-      "FINDING": 2,
-      "N/A": 1
+      "PASS": 21,
+      "N/A": 4,
+      "FINDING": 11
     },
-    "new_findings": 1,
-    "files": 1,
-    "bytes": 100,
-    "blocks": 1,
-    "lines": 7,
-    "interim": "D 21 Receipts, 63 Manifestdateien bis EOF, 1937 Dokumente. P011/P054/P059 pro retainedBaseline beide übernommenen Gruppen samt Daten und Inventar (bis auf Pfad) gleich, Buster jeweils verändert. Noch keine technische Freigabe."
+    "new_findings": 3,
+    "files": 4,
+    "bytes": 11840,
+    "blocks": 3,
+    "lines": 160
   }
 }

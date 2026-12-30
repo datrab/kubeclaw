@@ -46,3 +46,5 @@ A20-P017,A20,cmd/buster-namespace-controller,9,2103,83766,STANDARD,1,REVIEWED,A1
 A20-P021,A20,gitops/platform/bootstrap,12,372,10283,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S2/A20-P021.md,Gegenprüfung gemäss status.json
 A20-P029,A20,gitops/production,4,140,3659,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S2/A20-P029.md,Gegenprüfung gemäss status.json
 A21-P006,A21,Artefakte · scripts/generated,1,7,100,ARTIFACT,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S2/A21-P006.md,Gegenprüfung gemäss status.json
+A09-P002,A09,skills/nova/plugins/architecture-validator,1,11,215,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S2/A09-P002.md,Gegenprüfung gemäss status.json
+A21-P117,A21,scripts/install,2,142,11525,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S2/A21-P117.md,Gegenprüfung gemäss status.json
