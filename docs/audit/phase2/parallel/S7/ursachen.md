@@ -18,7 +18,7 @@ Ein Generator hängt nach Vorprüfungen Zugänge an. Nur Nova prüft nochmals de
 
 [S1-A20-P033-F01](https://github.com/datrab/kubeclaw/blob/d8647aa2d02e4afdd4bd628e86e64c4c9f7c085a/docs/audit/phase2/parallel/S1/findings.csv#L54) · [S2-A20-P029-F01](https://github.com/datrab/kubeclaw/blob/e7b13662719dfd6237e6f4fdffc4e0bf082f8730/docs/audit/phase2/parallel/S2/findings.csv#L66) · [S3-A20-P030-F01](https://github.com/datrab/kubeclaw/blob/7a43560939e6c5a4e120ba54b2857d4cba663ab7/docs/audit/phase2/parallel/S3/findings.csv#L63)
 
-D · [scripts/gitops-continuous.mjs:57-97,174-179](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/scripts/gitops-continuous.mjs#L57-L97) · [gitops/production/config.json:1-12](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/gitops/production/config.json#L1-L12)
+D · [scripts/gitops-continuous.mjs:57-97,174-179](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/scripts/gitops-continuous.mjs#L57-L97) · [gitops/production/config.json:1-19](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/gitops/production/config.json#L1-L19)
 
 **REFACTOR** · GitOps prüft den fertigen Satz vor Ausgabe einmal nach Zielidentität. Jede Reihenfolge und beide Schalter gegen vorhandene und neue Kinder testen. Lokale Prüfung erst bei null durchgelassenen Kollisionen und unverändertem Normalrender ablösen. Vorigen Satz samt Generator pinnen.
 
@@ -34,7 +34,7 @@ D · [skills/common/plugin-runtime/foundation/config/platform.schema.json:95](ht
 
 ## U04 · Ursache
 
-Zwei Empfänger mit je fünf Versuchen teilen die Sperre für Folgeevents desselben Runs. Der Aufrufer verwirft das Drain-Ergebnis. Separat verwechselt der Host leeren Fehlertext mit Erfolg und zählt Checkpoint-Rekonstruktion als Lieferung.
+Die beiden Plugins verwenden dieselbe Fünf-Versuche-Regel. Jede Observer-Registrierung führt im jeweiligen Drain eine eigene Sperrmenge für betroffene Runs. Der Aufrufer verwirft das Drain-Ergebnis. Separat verwechselt der Host leeren Fehlertext mit Erfolg und zählt Checkpoint-Rekonstruktion als Lieferung.
 
 [S2-A17-P005-F02](https://github.com/datrab/kubeclaw/blob/e7b13662719dfd6237e6f4fdffc4e0bf082f8730/docs/audit/phase2/parallel/S2/findings.csv#L50) · [S3-A17-P010-F01](https://github.com/datrab/kubeclaw/blob/7a43560939e6c5a4e120ba54b2857d4cba663ab7/docs/audit/phase2/parallel/S3/findings.csv#L39) · [S1-A17-P014-F01](https://github.com/datrab/kubeclaw/blob/d8647aa2d02e4afdd4bd628e86e64c4c9f7c085a/docs/audit/phase2/parallel/S1/findings.csv#L38) · [S1-A17-P014-F02](https://github.com/datrab/kubeclaw/blob/d8647aa2d02e4afdd4bd628e86e64c4c9f7c085a/docs/audit/phase2/parallel/S1/findings.csv#L39)
 
