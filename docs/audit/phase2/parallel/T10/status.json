@@ -49,7 +49,7 @@
     },
     {
       "id": "A22-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P013.md",
       "criteria": [
         "PASS",
@@ -73,16 +73,16 @@
       ],
       "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Pakete, 5 OIDs, 762 Zeilen, alle 48 K, 4 Befunde und Register. Wiederholt P013 Hash und Einstieg, P014 Standard und simulierte leere Auswahl, P023 Standardserializer, deploy.sh und Zeilenanker, P058 isoliert, leere Kontexte und verkürzte Liste. Nicht wiederholt vollständige Linux-, Schema-, Go- und Cacheläufe, fehlende Go-Pfadvariante, Node-Ersatz, optionale Serializerfälle und reale Archive."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P014.md",
       "criteria": [
         "PASS",
@@ -104,16 +104,16 @@
       ],
       "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Pakete, 5 OIDs, 762 Zeilen, alle 48 K, 4 Befunde und Register. Wiederholt P013 Hash und Einstieg, P014 Standard und simulierte leere Auswahl, P023 Standardserializer, deploy.sh und Zeilenanker, P058 isoliert, leere Kontexte und verkürzte Liste. Nicht wiederholt vollständige Linux-, Schema-, Go- und Cacheläufe, fehlende Go-Pfadvariante, Node-Ersatz, optionale Serializerfälle und reale Archive."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P023",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P023.md",
       "criteria": [
         "PASS",
@@ -137,10 +137,10 @@
       ],
       "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Pakete, 5 OIDs, 762 Zeilen, alle 48 K, 4 Befunde und Register. Wiederholt P013 Hash und Einstieg, P014 Standard und simulierte leere Auswahl, P023 Standardserializer, deploy.sh und Zeilenanker, P058 isoliert, leere Kontexte und verkürzte Liste. Nicht wiederholt vollständige Linux-, Schema-, Go- und Cacheläufe, fehlende Go-Pfadvariante, Node-Ersatz, optionale Serializerfälle und reale Archive."
       },
       "decision": "IMPROVE"
     },
@@ -243,7 +243,7 @@
     },
     {
       "id": "A22-P058",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P058.md",
       "criteria": [
         "PASS",
@@ -265,10 +265,10 @@
       ],
       "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Pakete, 5 OIDs, 762 Zeilen, alle 48 K, 4 Befunde und Register. Wiederholt P013 Hash und Einstieg, P014 Standard und simulierte leere Auswahl, P023 Standardserializer, deploy.sh und Zeilenanker, P058 isoliert, leere Kontexte und verkürzte Liste. Nicht wiederholt vollständige Linux-, Schema-, Go- und Cacheläufe, fehlende Go-Pfadvariante, Node-Ersatz, optionale Serializerfälle und reale Archive."
       },
       "decision": "IMPROVE"
     },
@@ -459,10 +459,11 @@
   ],
   "next": "A22-P064",
   "counts": {
-    "PENDING_REVIEW": 12,
+    "PENDING_REVIEW": 8,
     "PASS": 90,
     "FINDING": 44,
     "BLOCKED": 5,
+    "CROSS_CHECKED": 4,
     "IN_PROGRESS": 4,
     "N/A": 5
   },
