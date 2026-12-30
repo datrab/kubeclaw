@@ -271,16 +271,11 @@
     },
     {
       "id": "A09-P006",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P006.md",
-      "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
-      "review": {
-        "reviewer": "release · unabhängig",
-        "commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
-        "result": "CROSS_CHECKED",
-        "scope": "8 OIDs, 305 Zeilen, K01–12 und F01/02, Register. In V8 D-Funktionen nach Typentfernung mit festem Digest, beide Fehlerpfade, höchster Versuch, doppelt und leer, Zeit +86400 und Referenz-/Dauerablehnungen. Kein zweiter Node-/TLS-/Go-/tsc-Lauf."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "af3551296235c091ed1214d45303aa5e3396692b",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A09-P010",
