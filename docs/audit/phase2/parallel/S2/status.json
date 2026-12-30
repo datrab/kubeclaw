@@ -503,16 +503,11 @@
     },
     {
       "id": "A09-P002",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A09-P002.md",
-      "review": {
-        "reviewer": "review",
-        "commit": "4b01741631c7775d9915e25e6b7aa64b89bb0fea",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–12 inkl. korrigierter K06/K11, OID und Register. TS 6.0.3 --showConfig wiederholt, drei Wurzeln und Optionen bestätigt. npm/Emit nicht wiederholt. AC-X danach unabhängig mit TS 6.0.3 wiederholt. Nur src mit TS2375 Spalte 7 und TS2322 Spalte 41, abgeschwächt keine Diagnose. Sauberer direkter tsc --noEmit erfolgreich."
-      },
-      "remaining": "Kein erfolgreicher npm-Sammelbuild aus AC-E abgeleitet.",
-      "evidence_commit": "4b01741631c7775d9915e25e6b7aa64b89bb0fea",
+      "review": null,
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
       "criteria": [
         "PASS",
         "PASS",
@@ -1456,11 +1451,25 @@
     },
     {
       "id": "A21-P019",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P019.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A21-P024",
@@ -2181,24 +2190,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 49,
-    "files": 270,
-    "lines": 25389,
-    "bytes": 1311964,
-    "blocks": 49,
-    "new_findings": 67,
+    "reviewed": 50,
+    "files": 274,
+    "lines": 46758,
+    "bytes": 2078746,
+    "blocks": 50,
+    "new_findings": 68,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 49,
+    "cross_checked": 48,
     "criteria": {
-      "PASS": 375,
-      "FINDING": 157,
+      "PASS": 383,
+      "FINDING": 161,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 0
+    "pending_review": 2
   },
   "review_summary": {
     "R2": {
@@ -6017,19 +6026,20 @@
       "A21-P123"
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 3,
-    "cross_checked": 3,
-    "pending_review": 0,
+    "reviewed": 4,
+    "cross_checked": 2,
+    "pending_review": 2,
     "criteria": {
-      "PASS": 21,
-      "N/A": 4,
-      "FINDING": 11
+      "PASS": 29,
+      "FINDING": 15,
+      "BLOCKED": 0,
+      "N/A": 4
     },
-    "new_findings": 3,
-    "files": 4,
-    "bytes": 11840,
-    "blocks": 3,
-    "lines": 160,
-    "interim": "D 21 Receipts, 63 Manifestdateien bis EOF, 1937 Dokumente. P011/P054/P059 pro retainedBaseline beide übernommenen Gruppen samt Daten und Inventar (bis auf Pfad) gleich, Buster jeweils verändert. Noch keine technische Freigabe. P001/P005/P110/P120 Entwürfe. Restläufe, abschliessende Registerübernahme und Review offen. P002 4b017416 bestätigt. Vollständige unabhängige Helm-Reproduktion aller 21 Ordner, P011/P059 nur mit Übernahme bytegleich. D-Planer 19 historische Ziele, P019 Chart-Drift und P123 bereits ausgewählt. Eigene Export- und Indexproben laufen, kein Paketabschluss daraus."
+    "new_findings": 4,
+    "files": 8,
+    "bytes": 778622,
+    "blocks": 4,
+    "lines": 21529,
+    "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
