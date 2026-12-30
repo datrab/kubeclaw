@@ -284,16 +284,11 @@
     },
     {
       "id": "A09-P010",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
-      "evidence_commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
-      "review": {
-        "reviewer": "release · unabhängig",
-        "commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12 und Register geprüft. D-Schleifenkörper in V8 mit virtuellen Eingaben inklusive leerer Liste, Kommentar und Klammeraufruf. Nachtrag AC-010-A erneut geprüft. Registry-Import zweimal fehlgeschlagen, Ursache offen. Node, tsc, Registry und Deklarationslauf nicht selbst wiederholt."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "e77a34b834ac3f49b29a9e0732c1cf81358cbeda",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A09-P012",
