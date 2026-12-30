@@ -372,7 +372,7 @@
     },
     {
       "id": "A22-P132",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P132.md",
       "evidence_commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
       "criteria": [
@@ -394,8 +394,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-OIDs, 411 Zeilen, 24 K und drei Befunde. AC-132-3 JS mit Prozess-/Konsolendoppel, doppelte Ausgabe und Listenerabbau bestätigt. AST-Guards statisch. AC-157-1 Original an b06c06dc mit gleicher OID acca2d41. R:45–65 und D-Leser geprüft. Nicht wiederholt TS-/Node-Suites, Dateisystem-, Digest-, Shard- und Crashproben."
       }
     },
     {
@@ -415,7 +415,7 @@
     },
     {
       "id": "A22-P157",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P157.md",
       "evidence_commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
       "criteria": [
@@ -437,20 +437,19 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "6 D-OIDs, 411 Zeilen, 24 K und drei Befunde. AC-132-3 JS mit Prozess-/Konsolendoppel, doppelte Ausgabe und Listenerabbau bestätigt. AST-Guards statisch. AC-157-1 Original an b06c06dc mit gleicher OID acca2d41. R:45–65 und D-Leser geprüft. Nicht wiederholt TS-/Node-Suites, Dateisystem-, Digest-, Shard- und Crashproben."
       }
     }
   ],
-  "next": "A22-P132",
+  "next": "A22-P129",
   "counts": {
-    "CROSS_CHECKED": 11,
+    "CROSS_CHECKED": 13,
     "PASS": 89,
     "BLOCKED": 8,
     "FINDING": 51,
     "N/A": 8,
-    "IN_PROGRESS": 3,
-    "PENDING_REVIEW": 2
+    "IN_PROGRESS": 3
   },
   "context": {
     "S6": "046457ff47c95ebc4386645160bf6f3a6731421d",
@@ -485,5 +484,52 @@
     },
     "reviewer": "kontrolle",
     "interruptions": "Werkzeughänger bei kontrolle (node_repl) und e2e (Cleanup). Agenten fortgesetzt, einschliesslich integration. Keine Ersatzfreigabe. Integration bestätigte ebenfalls Executor-Hänger, Prüfung danach fortgesetzt."
+  },
+  "main_delta": {
+    "ahead": 4,
+    "changed_paths": 39,
+    "own": [],
+    "paths": [
+      "charts/kubeclaw/files/config/knip.json",
+      "charts/kubeclaw/templates/_registry-clients.tpl",
+      "charts/kubeclaw/templates/buster-namespace-controller.yaml",
+      "charts/kubeclaw/templates/buster-preview-egress.yaml",
+      "charts/kubeclaw/values.yaml",
+      "cmd/buster-namespace-controller/main.go",
+      "cmd/buster-namespace-controller/preview-egress.go",
+      "cmd/buster-namespace-controller/preview-egress_test.go",
+      "docker/buster-runtime-entrypoint.sh",
+      "docs/use/native-worker-hosts.md",
+      "docs/use/workflows/tailnet-exposure.md",
+      "gitops/production/apps/applications.yaml",
+      "gitops/production/overlays/buster-ax41.yaml",
+      "gitops/production/selection.json",
+      "ops/pod/test/agent-authority.test.mjs",
+      "ops/pod/test/native-mcp.test.mjs",
+      "releases/gitops/runtime-52406064124-1/bundle.receipt",
+      "releases/gitops/runtime-52406064124-1/buster/resources.yaml",
+      "releases/gitops/runtime-52406064124-1/nova/resources.yaml",
+      "releases/gitops/runtime-52406064124-1/prism/resources.yaml",
+      "releases/runtime-code.json",
+      "releases/runtime-images.json",
+      "releases/values/buster.yaml",
+      "releases/values/nova.yaml",
+      "releases/values/prism-agent.yaml",
+      "releases/values/prism.yaml",
+      "scripts/generate-knip-config.mjs",
+      "scripts/gitops-bundle.mjs",
+      "scripts/gitops.mjs",
+      "skills/buster/engine/test-gates/browser-playwright-runtime.ts",
+      "skills/buster/engine/test-gates/network-http-runtime.ts",
+      "skills/buster/engine/test-gates/playwright-job-worker.ts",
+      "skills/buster/engine/test-gates/playwright-job.ts",
+      "skills/buster/engine/test-gates/production.ts",
+      "skills/buster/engine/test-gates/remote-plan-service.ts",
+      "tests/verification/deployment/ax41-buster-overlay.test.mjs",
+      "tests/verification/deployment/buster-cgroup-ownership.mjs",
+      "tests/verification/reliability/http-authority.test.mts",
+      "tests/verification/reliability/playwright-job.test.mts"
+    ],
+    "note": "Keine Änderung der eigenen 93 Pfade. Angrenzende Quellen wie Namespace-Controller und Runtime-Entrypoint geändert. Urteile gelten nur für D."
   }
 }
