@@ -1737,16 +1737,11 @@
     },
     {
       "id": "A21-P107",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A21-P107.md",
-      "evidence_commit": "72c11fc36e734d0fb020f2a408350db1b983a3d9",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "72c11fc36e734d0fb020f2a408350db1b983a3d9",
-        "scope": "Unabhängig durch preflight an 72c11fc3. 12 D-OIDs, 943 Zeilen, 51597 Bytes, 1 Block, 12 K, 2 P2, K08 BLOCKED. V8 mit D-Objektbildung, 20 Services, Ops, Lua, Versionen und eigenem Serializer 35/35 Ausgaben mit 42613 Zeichen identisch, fünf weitere D-Pfade abgegrenzt. Reader über Objekte, Override und Buster inkl. doppeltem Container und CPU-Widerspruch wiederholt. SPIRE und Rollenpfade statisch, 261er-Inventar fehlt. Keine Remote-Anwendung."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1757,7 +1752,7 @@
         "FINDING",
         "BLOCKED",
         "FINDING",
-        "PASS",
+        "FINDING",
         "FINDING",
         "PASS"
       ],
@@ -1799,7 +1794,7 @@
       "id": "A21-P109",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A21-P109.md",
-      "evidence_commit": "9d6f4d6e285efc02209d15f59ceac8f4bb42135a",
+      "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
       "review": null,
       "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
@@ -1820,16 +1815,11 @@
     },
     {
       "id": "A21-P112",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A21-P112.md",
-      "evidence_commit": "2f63d58136bbf338717669db8f2cd4a872940c8b",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "2f63d58136bbf338717669db8f2cd4a872940c8b",
-        "scope": "Unabhängig durch bundles an 2f63d581. 12 D-Blobs, Titel, Grenzen, Register, 12 K (5 PASS, 7 FINDING), 3 Findings. AC1 Bash CLI negativer synthetischer Reply rc1 meldet agent_wake ok, JSON true, rc0. AC2 Pool/PVC positiv sowie UID, PID, Phase und Eigner negativ. AC3 registryHost. AC4 20 annotierte Objekte mit 17349 Zeichen identisch. AC5 fehlende drei Pfade und Ledgerzugriff. Kein realer Versand, PostgreSQL-Restore, Host-, Helm-, Native- oder Gesamttest. Watchdog hier nicht wiederholt."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1848,16 +1838,11 @@
     },
     {
       "id": "A21-P114",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A21-P114.md",
-      "evidence_commit": "1456a551955ef4ff8588a254679bc67c09e683d6",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "1456a551955ef4ff8588a254679bc67c09e683d6",
-        "scope": "Unabhängig durch preflight. 3 D-OIDs, CSV, 337 Zeilen, 23120 Bytes, 1 Block, 12 K (6/5/1/0), zwei P2. AC114-A V8 Originalfunktionen mit Inventar und Pfad-/URL-Double 82 checked, changed=[], Codex 0.179.0. B Drift, changed:true, Drift. C alle fünf Fälle, nur Ordinal null bei zwei Repliken bestätigt. deploy.sh 1083/1086. Kein zweiter Tool-Lock-Lauf, Bestands-, API- oder Clusterlauf."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4931,7 +4916,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 14,
+    "confirmed": 11,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -4951,7 +4936,7 @@
       "N/A": 4
     }
   },
-  "review_summary": "14/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "11/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
