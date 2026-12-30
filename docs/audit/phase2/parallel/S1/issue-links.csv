@@ -26,3 +26,4 @@ DELIVERY-REFS-001,open,A09,VERIFY,A09-P012 lokale Commits und Archiv belegt,Abru
 GITHUB-7,open,A21,VERIFY,A21-P113 AC-P113-E 31 von 32 sichtbaren Zuordnungen passen zu D,Vollständiges Run-Artefakt an E prüfen und D gesondert behandeln
 DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P113 Registry und lokale Attestierung,Remote-Revision und Brokerbetrieb samt Rückweg beobachten
 DOC-AP03-GITOPS-001,open,A21,VERIFY,A21-P101 Prism in D aktiv unter eigener Pfadrevision,Argo-Sync und Gesundheit derselben Revision korrelieren
+"PCR-BUSTER-ENGINE-004","partially-implemented","A12","VERIFY","A12-P009 AC-R. Wiederanlauf überspringt terminale Header. Ohne Quieszenz hält Retention zurück.","Echten Prozessneustart mit Besitzabgleich, Belegerhalt und späterer Bereinigung prüfen."
