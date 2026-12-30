@@ -1,0 +1,4 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P097,A22,tests/verification/contracts/support,2,178,10460,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P097.md,
+A22-P104,A22,tests/verification/deployment,5,406,27605,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P104.md,
+A22-P128,A22,tests/verification/helpers,1,68,4449,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T04/A22-P128.md,
