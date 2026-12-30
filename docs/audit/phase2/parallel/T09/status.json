@@ -44,7 +44,7 @@
     },
     {
       "id": "A22-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P006.md",
       "evidence_commit": "281c463ddb6956455a53bc4f1ef703e24e9de3a5",
       "criteria": [
@@ -65,11 +65,16 @@
         "K08"
       ],
       "rest": "KEEP für Tree und Registry-Abgleich, IMPROVE für Diagnose je Boolean-Feld und Bindung des Renders an Werte und Version. VERIFY für die historischen Mutationseinstiege, zuerst aktuelle Verbraucher und Eigentümer feststellen. Kein externer Chartabruf, Docker- oder Live-Lauf. Vollständige Abnahme der Charts bleibt offen.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "281c463ddb6956455a53bc4f1ef703e24e9de3a5",
+        "scope": "24 Dateien 2914 Zeilen, 24 Kriterien und fünf neue IDs, DELIVERY-E2E-001 bleibt offen. Tree gleich/ungleich, Publisher 1/1 + beide Timeouts und alter Trigger als current, Import current/old/fehlend inkl. Typfehler wiederholt. Nicht wiederholt Linux, AST/Helm, Matrix, YAML, Live."
+      }
     },
     {
       "id": "A22-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P018.md",
       "evidence_commit": "930b43b9b4a3f16aeb16f8e84e983c3e94c8ed23",
       "criteria": [
@@ -88,7 +93,12 @@
       ],
       "blocked": [],
       "rest": "**Vorschlag IMPROVE** · Die Auswahl- und Rückbauproben als deterministischen kleinen Bibliothekstest erhalten und eine reale root-Prüfung getrennt benennen, falls der Katalog erneut verbindlich wird. Keinen alten Baum für den Reader ergänzen. Offen bleibt die Entscheidung über künftigen Katalogbesitz.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "930b43b9b4a3f16aeb16f8e84e983c3e94c8ed23",
+        "scope": "3 Dateien, 24 Kriterien. D, vier Linkfälle und 14er-Zähler im Quellpfad geprüft, Unicode-Paar, Consumer, README und fehlender Capture abgeglichen. en/sv Sortierung wiederholt, Linux-Linklauf und Originalgenerator nicht wiederholt."
+      }
     },
     {
       "id": "A22-P032",
@@ -213,7 +223,7 @@
     },
     {
       "id": "A22-P060",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P060.md",
       "evidence_commit": "9e2871b9a6a83fc51e07b85dd72ab6f46032f746",
       "criteria": [
@@ -234,7 +244,12 @@
         "K08"
       ],
       "rest": "IMPROVE · Skill-Fälle mit Ausführungszahl und Skip-Grund auswerten. KEEP für direkten Spec-Vergleich. Live-Wiederholung erst nach Abgleich der npm-Hooks konsolidieren. Ungeprüft bleiben der komplette Pluginlauf (Windows ohne npm, Linux nur mit synthetischem Paket), effektive Rechte und CI-Ausführung.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "9e2871b9a6a83fc51e07b85dd72ab6f46032f746",
+        "scope": "D-Skripte und AC-060-3 Doppelstart durch npm-test plus Direktaufruf bestätigt, Linux/npm nicht wiederholt. Vorprüfung Skill ok/skip/Fehler 0/0/1 wiederholt, Python nicht wiederholt."
+      }
     },
     {
       "id": "A22-P080",
@@ -291,7 +306,7 @@
     },
     {
       "id": "A22-P108",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P108.md",
       "evidence_commit": "281c463ddb6956455a53bc4f1ef703e24e9de3a5",
       "criteria": [
@@ -312,7 +327,12 @@
         "K08"
       ],
       "rest": "IMPROVE · Validierten Import nach Job und Entscheidung eindeutig auswählen, Materialisierung teilen, pro Versuch eine eigene Wurzel und garantierten Abbau verwenden. KEEP für Checkpoint-Gegenprobe und HTTP-Interaktion. VERIFY für Endabnahme mit Release- und Laufbezug. Keine Aussage über spätere Playwright-Jobs auf main.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "281c463ddb6956455a53bc4f1ef703e24e9de3a5",
+        "scope": "24 Dateien 2914 Zeilen, 24 Kriterien und fünf neue IDs, DELIVERY-E2E-001 bleibt offen. Tree gleich/ungleich, Publisher 1/1 + beide Timeouts und alter Trigger als current, Import current/old/fehlend inkl. Typfehler wiederholt. Nicht wiederholt Linux, AST/Helm, Matrix, YAML, Live."
+      }
     },
     {
       "id": "A22-P123",
@@ -371,7 +391,7 @@
       "id": "A22-P146",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T09/A22-P146.md",
-      "evidence_commit": "9e2871b9a6a83fc51e07b85dd72ab6f46032f746",
+      "evidence_commit": "cc25834726326fa5fb4f46e20b8bd44f26bf5ea9",
       "criteria": [
         "PASS",
         "PASS",
@@ -394,7 +414,7 @@
     },
     {
       "id": "A22-P156",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P156.md",
       "evidence_commit": "930b43b9b4a3f16aeb16f8e84e983c3e94c8ed23",
       "criteria": [
@@ -413,9 +433,14 @@
       ],
       "blocked": [],
       "rest": "KEEP des Paares bis zur expliziten Abkündigung von v1. IMPROVE der README durch Verweis auf den vorhandenen Producer und nachvollziehbare Capture-Anleitung. Offen bleibt der originäre Capture-Lauf unter en_US.UTF-8.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "930b43b9b4a3f16aeb16f8e84e983c3e94c8ed23",
+        "scope": "3 Dateien, 24 Kriterien. D, vier Linkfälle und 14er-Zähler im Quellpfad geprüft, Unicode-Paar, Consumer, README und fehlender Capture abgeglichen. en/sv Sortierung wiederholt, Linux-Linklauf und Originalgenerator nicht wiederholt."
+      }
     }
   ],
   "overall": null,
-  "next": "A22-P006"
+  "next": "A22-P100"
 }
