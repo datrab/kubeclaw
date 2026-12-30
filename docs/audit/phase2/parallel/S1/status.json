@@ -407,17 +407,47 @@
     },
     {
       "id": "A14-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A14-P001.md",
+      "evidence_commit": "988b179f599a1a2d7c2e5d9560070de6558bbe9f",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A14-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A14-P004.md",
+      "evidence_commit": "5ccd03c048e98af80c30b34741bcaa94e6b9a69e",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A15-P007",
@@ -1681,7 +1711,7 @@
       "review": null
     }
   ],
-  "next": "A12 und A14. A11 nach A10 aller Stränge, A13 nach A12.",
+  "next": "A12. A14 in Gegenprüfung. A11 nach A10, A13 nach A12.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
