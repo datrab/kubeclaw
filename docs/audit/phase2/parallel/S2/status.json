@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A21-P084",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -1829,11 +1829,16 @@
     },
     {
       "id": "A21-P074",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P074.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "b02371f8a123eca213a91c688830a087a395f63f",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, Register, 12 OIDs/67’973 Zeilen, Direktreproduktion, 279 Ressourcen, 27 Ablehnungen und Memory bestätigt. P104 aktiver Prism-Pfadinhalt identisch, Plan und Staging wiederholt. Kein unabhängiger vollständiger CLI-Nachlauf für diese drei."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "b02371f8a123eca213a91c688830a087a395f63f",
       "criteria": [
         "PASS",
         "PASS",
@@ -1851,8 +1856,35 @@
     },
     {
       "id": "A21-P079",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P079.md",
+      "review": {
+        "reviewer": "review",
+        "commit": "b02371f8a123eca213a91c688830a087a395f63f",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, Register, 12 OIDs/67’973 Zeilen, Direktreproduktion, 279 Ressourcen, 27 Ablehnungen und Memory bestätigt. P104 aktiver Prism-Pfadinhalt identisch, Plan und Staging wiederholt. Kein unabhängiger vollständiger CLI-Nachlauf für diese drei."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "b02371f8a123eca213a91c688830a087a395f63f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
+    },
+    {
+      "id": "A21-P084",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A21-P084.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
       "evidence_commit": null,
@@ -1872,44 +1904,83 @@
       ]
     },
     {
-      "id": "A21-P084",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S2/A21-P084.md",
-      "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
-    },
-    {
       "id": "A21-P089",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S2/A21-P089.md",
-      "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
-    },
-    {
-      "id": "A21-P094",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S2/A21-P094.md",
-      "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
-    },
-    {
-      "id": "A21-P099",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S2/A21-P099.md",
-      "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
-    },
-    {
-      "id": "A21-P104",
       "status": "PENDING_REVIEW",
-      "report": "docs/audit/phase2/parallel/S2/A21-P104.md",
+      "report": "docs/audit/phase2/parallel/S2/A21-P089.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
       "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
+    },
+    {
+      "id": "A21-P094",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A21-P094.md",
+      "review": null,
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
+    },
+    {
+      "id": "A21-P099",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A21-P099.md",
+      "review": null,
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
+    },
+    {
+      "id": "A21-P104",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S2/A21-P104.md",
+      "review": {
+        "reviewer": "review",
+        "commit": "b02371f8a123eca213a91c688830a087a395f63f",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, Register, 12 OIDs/67’973 Zeilen, Direktreproduktion, 279 Ressourcen, 27 Ablehnungen und Memory bestätigt. P104 aktiver Prism-Pfadinhalt identisch, Plan und Staging wiederholt. Kein unabhängiger vollständiger CLI-Nachlauf für diese drei."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "b02371f8a123eca213a91c688830a087a395f63f",
       "criteria": [
         "PASS",
         "PASS",
@@ -2555,24 +2626,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 70,
-    "files": 386,
-    "lines": 406831,
-    "bytes": 15189577,
-    "blocks": 70,
+    "reviewed": 74,
+    "files": 402,
+    "lines": 497646,
+    "bytes": 18488887,
+    "blocks": 74,
     "new_findings": 78,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 65,
+    "cross_checked": 68,
     "criteria": {
-      "PASS": 555,
-      "FINDING": 229,
+      "PASS": 591,
+      "FINDING": 241,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 5
+    "pending_review": 6
   },
   "review_summary": {
     "R2": {
@@ -2992,7 +3063,7 @@
       "A23"
     ]
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "resume": "Nur A09/A21. Offene Belege prüfen und nach Gegenprüfung anhalten.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -6391,20 +6462,20 @@
       "A21-P123"
     ],
     "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
-    "reviewed": 24,
-    "cross_checked": 19,
-    "pending_review": 5,
+    "reviewed": 28,
+    "cross_checked": 22,
+    "pending_review": 6,
     "criteria": {
-      "PASS": 201,
-      "FINDING": 83,
+      "PASS": 237,
+      "FINDING": 95,
       "BLOCKED": 0,
       "N/A": 4
     },
     "new_findings": 14,
-    "files": 120,
-    "bytes": 13889453,
-    "blocks": 24,
-    "lines": 381602,
+    "files": 136,
+    "bytes": 17188763,
+    "blocks": 28,
+    "lines": 472417,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
