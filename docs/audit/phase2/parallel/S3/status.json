@@ -481,16 +481,11 @@
     },
     {
       "id": "A09-P007",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S3/A09-P007.md",
-      "evidence_commit": "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
-      "review": {
-        "commit": "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
-        "result": "CROSS_CHECKED",
-        "reviewer": "kontrolle",
-        "scope": "12 Dateien, K01–12, 5 PASS, 6 FINDING, K09 BLOCKED, F01/F02. Node 24 Unit, Boundary und Architektur einschliesslich durable evidence. Wait-Store 40 ms Abstand, DELIVERY_TIMEOUT / WAIT_IDEMPOTENCY_CONFLICT / DELIVERY_TIMEOUT, zwei Persistenzen und Zustellversuche. Live-Funktion nach Auflösung der Workspaces vor Zustellung REGISTRY_IMPORT_SIDE_EFFECT mit exit null bei architecture-approval. Keine Aussage über tatsächlichen Seiteneffekt, externen Versand oder Core-Retry."
-      },
-      "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
+      "evidence_commit": null,
+      "review": null,
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1583,11 +1578,29 @@
     },
     {
       "id": "A21-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P013.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P017",
@@ -1639,27 +1652,81 @@
     },
     {
       "id": "A21-P047",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P047.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P052",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P052.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P057",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P057.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P062",
@@ -2499,14 +2566,14 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 59,
-    "files": 305,
-    "lines": 257439,
-    "bytes": 9999191,
+    "packages": 63,
+    "files": 321,
+    "lines": 347180,
+    "bytes": 13253745,
     "criteria": {
-      "FINDING": 255,
-      "PASS": 348,
-      "BLOCKED": 95,
+      "FINDING": 271,
+      "PASS": 372,
+      "BLOCKED": 103,
       "N/A": 10
     },
     "findings": 75
@@ -2857,14 +2924,14 @@
       "findings": 5
     },
     "A21": {
-      "packages": 13,
-      "files": 54,
-      "lines": 227439,
-      "bytes": 8276300,
+      "packages": 17,
+      "files": 70,
+      "lines": 317180,
+      "bytes": 11530854,
       "criteria": {
-        "PASS": 77,
-        "FINDING": 55,
-        "BLOCKED": 24
+        "PASS": 101,
+        "FINDING": 71,
+        "BLOCKED": 32
       },
       "findings": 6
     }
