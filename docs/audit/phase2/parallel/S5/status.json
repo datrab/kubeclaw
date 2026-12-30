@@ -424,27 +424,72 @@
     },
     {
       "id": "A09-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A09-P009.md",
+      "evidence_commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A09-P014",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A09-P014.md",
+      "evidence_commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A09-P015",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A09-P015.md",
+      "evidence_commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A10-P005",
