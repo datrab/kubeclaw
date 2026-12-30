@@ -424,11 +424,16 @@
     },
     {
       "id": "A09-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A09-P009.md",
       "evidence_commit": "f90ff7f58fe53d44988627e3016e263415810473",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "f90ff7f58fe53d44988627e3016e263415810473",
+        "scope": "Erstprüfung 987e, Ergänzung 45df90ba und erneute Prüfung nach Korrektur am Belegcommit. Alle 12 Kriterien, OIDs, Register und F03 geprüft. Vier Timeouts und elf Assertions mit ausschliesslich diagnostisch erhöhtem Timeout anhand der Logs bestätigt. Keine erneute Ausführung der langen Suite."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -5045,7 +5050,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A09-P009",
+  "next": null,
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -5218,7 +5223,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 26,
+    "confirmed": 27,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -5242,7 +5247,7 @@
     "test_supplement": "Nachlauf über alle Bundle-Berichte. Die dortigen Hinweise auf die zunächst unterbrochene Gesamtsuite gelten für den jeweiligen Erststand. node --test tests/verification/deployment/gitops-release.test.mjs auf D in getrennter Arbeitskopie jetzt 7/7 bestanden, kein Skip. Synthetische Inputs, Export und Bootstrap, Eigentum, Korruption, Aktivierung, Abbau. Vollständiger gitops-buster-scope.test.mjs 10/11, siehe P050-F01. P109 unabhängige CLI --refresh-extracted mit rückprojizierten Altwerten 1905310 Bytes exakt, getrennt vom nicht aktuellen Inventar. P108 preflight wiederholte zusätzlich alle fünf Syntaxproben, Rollout und Zielwahl, PVC-Auswahl und Archivdefaults.",
     "active_limit": "Keine Produktfreigabe. A21-P002 K08/K09, P107 K08, P108 K09, P114 K08 offen wegen realer Berechtigungen oder fehlender Betriebsbudgets. Restgrenzen in den jeweiligen Berichten."
   },
-  "review_summary": "26/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "27/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
