@@ -1156,11 +1156,16 @@
     },
     {
       "id": "A20-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P004.md",
-      "evidence_commit": "640d11a25d18e016a91c7818648c5427ceb3ed69",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "evidence_commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+      "review": {
+        "reviewer": "S5 independent chart",
+        "result": "CROSS_CHECKED",
+        "commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. Helm 3.22.2, AC04-A–D, Nova 0/1/2/3, Prism-Agent 1/3, Buster-Gegenkontrolle, Release und Beispiele. Kein Mount- oder Live-Nachweis."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1177,15 +1182,21 @@
       ],
       "blocked": [
         "K08"
-      ]
+      ],
+      "original_commit": "640d11a25d18e016a91c7818648c5427ceb3ed69"
     },
     {
       "id": "A20-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P016.md",
-      "evidence_commit": "e593eed942fa56a5da9e59e23df649ec74fb5f7d",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "evidence_commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+      "review": {
+        "reviewer": "S5 independent controller",
+        "result": "CROSS_CHECKED",
+        "commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. Go 1.27.5, Node 26.15.0, AC16-A–E. Bestand 75/159, Zusatzproben insgesamt 79/163. 503 vor und nach Anlage, 409, Freigabe, Wartezeiten, Rollenrender. Race P016 11/31 ohne Meldung, Gesamt-Race rot in Testfixture S3 A20-P015. Keine Live-RBAC oder allgemeine Race-Garantie."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1200,15 +1211,21 @@
         "PASS",
         "PASS"
       ],
-      "blocked": []
+      "blocked": [],
+      "original_commit": "e593eed942fa56a5da9e59e23df649ec74fb5f7d"
     },
     {
       "id": "A20-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P020.md",
-      "evidence_commit": "1d0536d22a7fcad5e580f4bf386ded718d5f220f",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "evidence_commit": "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+      "review": {
+        "reviewer": "S5 independent chart",
+        "result": "CROSS_CHECKED",
+        "commit": "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. AC20-A–D, Regeneration, alle zehn Driftfälle und beide manuellen Ausnahmen, PostgreSQL 18.11.3 und separater Bootstrap. Historische Suite 1/6. Kein externer Bridge-Sync, keine Admission oder Laufmessung."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1227,15 +1244,21 @@
         "K06",
         "K08",
         "K09"
-      ]
+      ],
+      "original_commit": "1d0536d22a7fcad5e580f4bf386ded718d5f220f"
     },
     {
       "id": "A20-P022",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P022.md",
-      "evidence_commit": "b418b93017a29953abe935648fa9c1c2f2b870dc",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "evidence_commit": "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+      "review": {
+        "reviewer": "S5 independent chart",
+        "result": "CROSS_CHECKED",
+        "commit": "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. AC22-A–C, drei Driftfälle, 42 Plattformressourcen und negativer Webhook-Vergleich, Tailscale 1.102.3 und 1.106.6. Kein Restore, Operatorlauf oder Kapazitätsnachweis."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1254,20 +1277,26 @@
         "K06",
         "K08",
         "K09"
-      ]
+      ],
+      "original_commit": "b418b93017a29953abe935648fa9c1c2f2b870dc"
     },
     {
       "id": "A20-P025",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P025.md",
-      "evidence_commit": "9900ef0d7b2c40ba72ce93ef0670e28ea48b3311",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "evidence_commit": "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+      "review": {
+        "reviewer": "S5 independent infra",
+        "result": "CROSS_CHECKED",
+        "commit": "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. AC25-A–C, 42 Plattformressourcen, Selector-Kontrolle und beide Installationsquellen verglichen. K04 korrigiert. Keine Live-ACL, Last oder Wiederherstellung."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
         "PASS",
-        "PASS",
+        "FINDING",
         "FINDING",
         "FINDING",
         "FINDING",
@@ -1280,15 +1309,21 @@
       "blocked": [
         "K08",
         "K09"
-      ]
+      ],
+      "original_commit": "9900ef0d7b2c40ba72ce93ef0670e28ea48b3311"
     },
     {
       "id": "A20-P026",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P026.md",
       "evidence_commit": "329f4a72b4a3e1d9f9a00051d67ee147895bd7fa",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "review": {
+        "reviewer": "S5 independent infra",
+        "result": "CROSS_CHECKED",
+        "commit": "329f4a72b4a3e1d9f9a00051d67ee147895bd7fa",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. AC26-A 4/4 mit Node 24.24.0 und 26.15.0, Helm 3.22.2 und AC26-B inkl. AX41 und Bundle. IFR-04-001 bleibt VERIFY. Kein operativer Alias-, Netzwerk-, Operator- oder Lastnachweis."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1309,15 +1344,21 @@
         "K08",
         "K09",
         "K11"
-      ]
+      ],
+      "original_commit": "329f4a72b4a3e1d9f9a00051d67ee147895bd7fa"
     },
     {
       "id": "A20-P034",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A20-P034.md",
-      "evidence_commit": "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac",
-      "review": null,
-      "questions": "Gegenprüfung am Belegcommit ausstehend.",
+      "evidence_commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+      "review": {
+        "reviewer": "S5 independent infra",
+        "result": "CROSS_CHECKED",
+        "commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "scope": "Originalbeleg und finaler D-Abgleich, OIDs, K01–K12, CSV, Verbraucher und Grenzen. AC34-A–G, drei Imagewechsel, 2900m ohne Buster-Fixture, 5/8 Bestand, isoliert Ingestion 2/3 und mit geändertem Orakel 3/3, Q006/Q017. Keine Rotation, vollständige Bootstrap-Wiederaufnahme oder Lastmessung."
+      },
+      "questions": "Offene Nachweise und Empfehlungen im Paketbericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1336,7 +1377,8 @@
         "K06",
         "K08",
         "K09"
-      ]
+      ],
+      "original_commit": "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac"
     },
     {
       "id": "A21-P002",
@@ -1952,10 +1994,10 @@
     "lines": 31643,
     "bytes": 1424211,
     "packages": 40,
-    "findings": 70,
+    "findings": 72,
     "criteria": {
-      "PASS": 233,
-      "FINDING": 151,
+      "PASS": 232,
+      "FINDING": 152,
       "BLOCKED": 86,
       "N/A": 10
     }
@@ -2681,10 +2723,10 @@
       "lines": 6277,
       "bytes": 224190,
       "packages": 7,
-      "findings": 12,
+      "findings": 14,
       "criteria": {
-        "PASS": 36,
-        "FINDING": 31,
+        "PASS": 35,
+        "FINDING": 32,
         "BLOCKED": 17,
         "N/A": 0
       }
@@ -4429,9 +4471,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "PENDING_REVIEW",
-  "next": "A20-P004",
-  "resume": "Nur sieben A20-Pakete am jeweiligen evidence_commit unabhängig mit D prüfen. K01–12, 36 Dateien, 6277 Zeilen, Register und Proben einschliesslich P016 CAS, P034 und Plattform-Render. Beanstandungen erneut bestätigen lassen. Danach Status sichern und anhalten.",
+  "state": "STOPPED",
+  "next": null,
+  "resume": "Auftragsgrenze erreicht. Alle sieben S5-A20-Pakete unabhängig bestätigt. Keine weiteren Pakete ohne neuen Auftrag. Offene Nachweise gemäss den Berichten.",
   "history_R4": {
     "current_section": {
       "files": 54,
@@ -4517,32 +4559,32 @@
       [
         "audit/phase-0-fc0d0764",
         "7c07daa1c9af1c3225fdb651c5def62c90726156",
-        "docs(audit): verify phase 2.2.1 evidence and record remaining CI depen"
+        "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
       ],
       [
         "audit/p2-7c07daa1-s1",
-        "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
-        "S1 · Prüfstand und Belegzuordnung (36 Pakete)"
+        "14805f425513495d57413cfed23d637731b65892",
+        "S1 A20 – unabhängige Schlussprüfung bestätigt, acht Pakete CROSS_CHECKED und HALT"
       ],
       [
         "audit/p2-7c07daa1-s2",
-        "079df7789a7161062477be5189da4e3ab144447f",
-        "S2 · Abschluss A07 A16 A17 A18"
+        "102b147561812eae2d7594ab80c2abf355997622",
+        "audit(S2): sieben A20-Pakete unabhängig bestätigt, Stopp nach Auftrag"
       ],
       [
         "audit/p2-7c07daa1-s3",
-        "89461540d2d685c5088cc105ca5c2c8d3a10576c",
-        "S3 · Auftragsgrenze und Abschlussprüfungen"
+        "f42a43d2ce73f5b5b89e0a777a3806298e082421",
+        "S3 · A08/A20 · Acht Pakete unabhängig CROSS_CHECKED, Auftragsgrenze erreicht"
       ],
       [
         "audit/p2-7c07daa1-s4",
-        "2901a3e4dae0466c88dd62b67db2f08976524b70",
-        "S4 · A07/A16/A17/A18 unabhängig CROSS_CHECKED · 34 von 147 · Auftragsg"
+        "153effa3436b319c931a0ad9e469aa44f2a22926",
+        "S4 · A08 und A20 · 8 Pakete unabhängig CROSS_CHECKED · 42/147 · Stopp"
       ],
       [
         "audit/p2-7c07daa1-s5",
-        "926349967999b3e41ff3ead4ee059367d42e4597",
-        "S5 · 8 von acht Paketen unabhängig bestätigt · Auftragsgrenze erreicht"
+        "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "S5 · Controller-Recovery und Race-Gegenprobe, drei Rollen-Overlays und isolierte Prism-Abnahme"
       ]
     ],
     "verified": "A01/A02 zentral REVIEWED, K08 A01-P001 bleibt separat S1. Alle fünf Stränge ab 7c07daa1 auf D. 176 eindeutige CROSS_CHECKED, review.commit = evidence_commit, result bestätigt, Vorfahr und git diff --quiet bis zur jeweiligen Spitze pro Bericht. A03/04/05/06/07/15/16/17/18/19 vollständig 28/28/7/3/6/30/5/14/21/34. A08 verlangt A05+A07, A20 A18+A19. Keine entscheidungsrelevante Abweichung. D→E separat, betroffen values.yaml und main.go (Preview/Playwright)."
@@ -4552,10 +4594,10 @@
     "lines": 7278,
     "bytes": 298603,
     "packages": 8,
-    "findings": 14,
+    "findings": 16,
     "criteria": {
-      "PASS": 42,
-      "FINDING": 36,
+      "PASS": 41,
+      "FINDING": 37,
       "BLOCKED": 18,
       "N/A": 0
     },
@@ -4569,7 +4611,7 @@
       "A20-P026",
       "A20-P034"
     ],
-    "confirmed": 1,
+    "confirmed": 8,
     "heads_before_status": [
       [
         "main",
@@ -4579,12 +4621,12 @@
       [
         "audit/phase-0-fc0d0764",
         "7c07daa1c9af1c3225fdb651c5def62c90726156",
-        "docs(audit): verify phase 2.2.1 evidence and record remaining CI depen"
+        "docs(audit): verify phase 2.2.1 evidence and record remaining CI dependency"
       ],
       [
         "audit/p2-7c07daa1-s1",
-        "3247c9b733641500d8a1db995cb091dcdff86dd1",
-        "S1 A20-P014 – Prism-Identitäten, Dienste und Workloads auf D, Gegenprü"
+        "14805f425513495d57413cfed23d637731b65892",
+        "S1 A20 – unabhängige Schlussprüfung bestätigt, acht Pakete CROSS_CHECKED und HALT"
       ],
       [
         "audit/p2-7c07daa1-s2",
@@ -4593,22 +4635,22 @@
       ],
       [
         "audit/p2-7c07daa1-s3",
-        "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
-        "S3 · A20-P036 · Speicher, Registry und Identitätsdienste"
+        "f42a43d2ce73f5b5b89e0a777a3806298e082421",
+        "S3 · A08/A20 · Acht Pakete unabhängig CROSS_CHECKED, Auftragsgrenze erreicht"
       ],
       [
         "audit/p2-7c07daa1-s4",
-        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
-        "S4 · Ausführungsreihenfolge und Retry präzisiert · zehn Vorgänge abgeg"
+        "153effa3436b319c931a0ad9e469aa44f2a22926",
+        "S4 · A08 und A20 · 8 Pakete unabhängig CROSS_CHECKED · 42/147 · Stopp"
       ],
       [
         "audit/p2-7c07daa1-s5",
-        "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac",
-        "S5 · A20-P034 · Rollen und Standort-Overlays"
+        "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "S5 · Controller-Recovery und Race-Gegenprobe, drei Rollen-Overlays und isolierte Prism-Abnahme"
       ]
     ],
-    "predecessors": "Seit Start S1–3 Fortschritt ohne Änderung der 176 Vorgängerberichte und ihrer Zuordnungen in diesen Strängen. S4 zehn Bestätigungen auf 5659fb60a87b23e5d545c916eef1c4a78312c7ee, alle CROSS_CHECKED, gültiger Vorfahr ohne nachfolgende Berichtsänderung bis 6f35f054. Nur A18-P013 ergänzt, bestätigt A08-P002 F02 zur Node-26-Importgrenze. Bei Konsolidierung zusammenführen. main und Basis unverändert.",
-    "review_limit": "Vor Executor-Ausfall unabhängig wiederholte Teilproben zu Go, Helm, Nova, LiteLLM und Generator. Kein unabhängiges Urteil am A20-Beleg. Wiederholte Reaktivierung des Prüfers fehlgeschlagen (CCA). P016 aus Ergebnissen und D rekonstruiert. CSV REVIEWED bezeichnet die Erstprüfung. counts umfasst auch PENDING_REVIEW. 33 CROSS_CHECKED, 7 PENDING_REVIEW, 92 OPEN."
+    "predecessors": "Erneut 176/176 eindeutige Vorgängerberichte auf fünf Arbeitsbranches. Jeweils CROSS_CHECKED, review.commit und evidence_commit identisch, erreichbar, gleicher Berichtsblob. A18 21/21, A19 34/34. main E, gemeinsame Basis und D unverändert. Zwei direkte D→E-Treffer in den sieben Paketen siehe P004 und P016.",
+    "review_limit": "Bewertet werden sieben A20-Berichte auf D. A08 bleibt unverändert. Technische Abnahmegrenzen gemäss Einzelberichten. Keine Live-Eingriffe und keine technische Gesamtfreigabe."
   },
   "review_summary": {
     "A08-P002": {
@@ -4617,6 +4659,314 @@
       "result": "CROSS_CHECKED",
       "scope": "Unabhängig am Beleg. 12 D-OIDs, K01–12, Register, AC1/3 und Fan-in, zweite Lauf-ID und Wiedererwerb. AC2 Node 26.15.0 2/23 und 21 Aktivierungsfehler, AC4 Marker 24.24.0 gegen nextTick vor Import bei 26.15.0 bestätigt. Keine vollständige 24er-Suite, unbeschränkte Abbrüche, echte Adapter- oder 10-GB-Last wiederholt."
     },
-    "A20": "Vor Executor-Ausfall unabhängig wiederholte Teilproben zu Go, Helm, Nova, LiteLLM und Generator. Kein unabhängiges Urteil am A20-Beleg. Wiederholte Reaktivierung des Prüfers fehlgeschlagen (CCA). P016 aus Ergebnissen und D rekonstruiert. CSV REVIEWED bezeichnet die Erstprüfung. counts umfasst auch PENDING_REVIEW. 33 CROSS_CHECKED, 7 PENDING_REVIEW, 92 OPEN."
+    "A20": {
+      "commit": "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+      "reviewer": "S5 independent chart, controller, infra",
+      "result": "CROSS_CHECKED",
+      "scope": "7 Pakete, 36 D-Dateien, 6277 Zeilen, 224190 Bytes. 84 Bewertungen, 35 PASS, 32 FINDING, 17 BLOCKED. 14 Befunde (2 P1, 9 P2, 3 P3). Unabhängige Einzelurteile und Einschränkungen in packages[].review. Erststand in history_A20_initial."
+    }
+  },
+  "history_A20_initial": {
+    "state": "PENDING_REVIEW",
+    "next": "A20-P004",
+    "resume": "Nur sieben A20-Pakete am jeweiligen evidence_commit unabhängig mit D prüfen. K01–12, 36 Dateien, 6277 Zeilen, Register und Proben einschliesslich P016 CAS, P034 und Plattform-Render. Beanstandungen erneut bestätigen lassen. Danach Status sichern und anhalten.",
+    "review_summary": {
+      "A08-P002": {
+        "reviewer": "independent S5 review",
+        "commit": "90508b2088bb14d36980b9f79ec5cb53d9dbb264",
+        "result": "CROSS_CHECKED",
+        "scope": "Unabhängig am Beleg. 12 D-OIDs, K01–12, Register, AC1/3 und Fan-in, zweite Lauf-ID und Wiedererwerb. AC2 Node 26.15.0 2/23 und 21 Aktivierungsfehler, AC4 Marker 24.24.0 gegen nextTick vor Import bei 26.15.0 bestätigt. Keine vollständige 24er-Suite, unbeschränkte Abbrüche, echte Adapter- oder 10-GB-Last wiederholt."
+      },
+      "A20": "Vor Executor-Ausfall unabhängig wiederholte Teilproben zu Go, Helm, Nova, LiteLLM und Generator. Kein unabhängiges Urteil am A20-Beleg. Wiederholte Reaktivierung des Prüfers fehlgeschlagen (CCA). P016 aus Ergebnissen und D rekonstruiert. CSV REVIEWED bezeichnet die Erstprüfung. counts umfasst auch PENDING_REVIEW. 33 CROSS_CHECKED, 7 PENDING_REVIEW, 92 OPEN."
+    },
+    "dependency_check": {
+      "heads": [
+        [
+          "main",
+          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "Update production Argo applications"
+        ],
+        [
+          "audit/phase-0-fc0d0764",
+          "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "docs(audit): verify phase 2.2.1 evidence and record remaining CI depen"
+        ],
+        [
+          "audit/p2-7c07daa1-s1",
+          "a9f1277abe0fe484f38a6b5b55d4885e16d62c39",
+          "S1 · Prüfstand und Belegzuordnung (36 Pakete)"
+        ],
+        [
+          "audit/p2-7c07daa1-s2",
+          "079df7789a7161062477be5189da4e3ab144447f",
+          "S2 · Abschluss A07 A16 A17 A18"
+        ],
+        [
+          "audit/p2-7c07daa1-s3",
+          "89461540d2d685c5088cc105ca5c2c8d3a10576c",
+          "S3 · Auftragsgrenze und Abschlussprüfungen"
+        ],
+        [
+          "audit/p2-7c07daa1-s4",
+          "2901a3e4dae0466c88dd62b67db2f08976524b70",
+          "S4 · A07/A16/A17/A18 unabhängig CROSS_CHECKED · 34 von 147 · Auftragsg"
+        ],
+        [
+          "audit/p2-7c07daa1-s5",
+          "926349967999b3e41ff3ead4ee059367d42e4597",
+          "S5 · 8 von acht Paketen unabhängig bestätigt · Auftragsgrenze erreicht"
+        ]
+      ],
+      "verified": "A01/A02 zentral REVIEWED, K08 A01-P001 bleibt separat S1. Alle fünf Stränge ab 7c07daa1 auf D. 176 eindeutige CROSS_CHECKED, review.commit = evidence_commit, result bestätigt, Vorfahr und git diff --quiet bis zur jeweiligen Spitze pro Bericht. A03/04/05/06/07/15/16/17/18/19 vollständig 28/28/7/3/6/30/5/14/21/34. A08 verlangt A05+A07, A20 A18+A19. Keine entscheidungsrelevante Abweichung. D→E separat, betroffen values.yaml und main.go (Preview/Playwright)."
+    },
+    "current_section": {
+      "files": 48,
+      "lines": 7278,
+      "bytes": 298603,
+      "packages": 8,
+      "findings": 14,
+      "criteria": {
+        "PASS": 42,
+        "FINDING": 36,
+        "BLOCKED": 18,
+        "N/A": 0
+      },
+      "ids": [
+        "A08-P002",
+        "A20-P004",
+        "A20-P016",
+        "A20-P020",
+        "A20-P022",
+        "A20-P025",
+        "A20-P026",
+        "A20-P034"
+      ],
+      "confirmed": 1,
+      "heads_before_status": [
+        [
+          "main",
+          "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+          "Update production Argo applications"
+        ],
+        [
+          "audit/phase-0-fc0d0764",
+          "7c07daa1c9af1c3225fdb651c5def62c90726156",
+          "docs(audit): verify phase 2.2.1 evidence and record remaining CI depen"
+        ],
+        [
+          "audit/p2-7c07daa1-s1",
+          "3247c9b733641500d8a1db995cb091dcdff86dd1",
+          "S1 A20-P014 – Prism-Identitäten, Dienste und Workloads auf D, Gegenprü"
+        ],
+        [
+          "audit/p2-7c07daa1-s2",
+          "102b147561812eae2d7594ab80c2abf355997622",
+          "audit(S2): sieben A20-Pakete unabhängig bestätigt, Stopp nach Auftrag"
+        ],
+        [
+          "audit/p2-7c07daa1-s3",
+          "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
+          "S3 · A20-P036 · Speicher, Registry und Identitätsdienste"
+        ],
+        [
+          "audit/p2-7c07daa1-s4",
+          "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+          "S4 · Ausführungsreihenfolge und Retry präzisiert · zehn Vorgänge abgeg"
+        ],
+        [
+          "audit/p2-7c07daa1-s5",
+          "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac",
+          "S5 · A20-P034 · Rollen und Standort-Overlays"
+        ]
+      ],
+      "predecessors": "Seit Start S1–3 Fortschritt ohne Änderung der 176 Vorgängerberichte und ihrer Zuordnungen in diesen Strängen. S4 zehn Bestätigungen auf 5659fb60a87b23e5d545c916eef1c4a78312c7ee, alle CROSS_CHECKED, gültiger Vorfahr ohne nachfolgende Berichtsänderung bis 6f35f054. Nur A18-P013 ergänzt, bestätigt A08-P002 F02 zur Node-26-Importgrenze. Bei Konsolidierung zusammenführen. main und Basis unverändert.",
+      "review_limit": "Vor Executor-Ausfall unabhängig wiederholte Teilproben zu Go, Helm, Nova, LiteLLM und Generator. Kein unabhängiges Urteil am A20-Beleg. Wiederholte Reaktivierung des Prüfers fehlgeschlagen (CCA). P016 aus Ergebnissen und D rekonstruiert. CSV REVIEWED bezeichnet die Erstprüfung. counts umfasst auch PENDING_REVIEW. 33 CROSS_CHECKED, 7 PENDING_REVIEW, 92 OPEN."
+    },
+    "packages": [
+      {
+        "id": "A20-P004",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P004.md",
+        "evidence_commit": "640d11a25d18e016a91c7818648c5427ceb3ed69",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "FINDING",
+          "PASS",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "BLOCKED",
+          "FINDING",
+          "PASS",
+          "PASS",
+          "FINDING"
+        ],
+        "blocked": [
+          "K08"
+        ]
+      },
+      {
+        "id": "A20-P016",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P016.md",
+        "evidence_commit": "e593eed942fa56a5da9e59e23df649ec74fb5f7d",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "PASS",
+          "PASS"
+        ],
+        "blocked": []
+      },
+      {
+        "id": "A20-P020",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P020.md",
+        "evidence_commit": "1d0536d22a7fcad5e580f4bf386ded718d5f220f",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "FINDING",
+          "BLOCKED",
+          "PASS",
+          "BLOCKED",
+          "BLOCKED",
+          "PASS",
+          "PASS",
+          "FINDING"
+        ],
+        "blocked": [
+          "K06",
+          "K08",
+          "K09"
+        ]
+      },
+      {
+        "id": "A20-P022",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P022.md",
+        "evidence_commit": "b418b93017a29953abe935648fa9c1c2f2b870dc",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "FINDING",
+          "PASS",
+          "FINDING",
+          "FINDING",
+          "BLOCKED",
+          "PASS",
+          "BLOCKED",
+          "BLOCKED",
+          "PASS",
+          "PASS",
+          "FINDING"
+        ],
+        "blocked": [
+          "K06",
+          "K08",
+          "K09"
+        ]
+      },
+      {
+        "id": "A20-P025",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P025.md",
+        "evidence_commit": "9900ef0d7b2c40ba72ce93ef0670e28ea48b3311",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "FINDING",
+          "FINDING",
+          "FINDING",
+          "BLOCKED",
+          "BLOCKED",
+          "PASS",
+          "FINDING",
+          "PASS"
+        ],
+        "blocked": [
+          "K08",
+          "K09"
+        ]
+      },
+      {
+        "id": "A20-P026",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P026.md",
+        "evidence_commit": "329f4a72b4a3e1d9f9a00051d67ee147895bd7fa",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "BLOCKED",
+          "BLOCKED",
+          "BLOCKED",
+          "BLOCKED",
+          "PASS",
+          "BLOCKED",
+          "PASS"
+        ],
+        "blocked": [
+          "K06",
+          "K07",
+          "K08",
+          "K09",
+          "K11"
+        ]
+      },
+      {
+        "id": "A20-P034",
+        "status": "PENDING_REVIEW",
+        "report": "docs/audit/phase2/parallel/S5/A20-P034.md",
+        "evidence_commit": "448005ef9f3c796f8e6019b42c0ec6bdf0a4d5ac",
+        "review": null,
+        "questions": "Gegenprüfung am Belegcommit ausstehend.",
+        "criteria": [
+          "PASS",
+          "FINDING",
+          "PASS",
+          "FINDING",
+          "FINDING",
+          "BLOCKED",
+          "FINDING",
+          "BLOCKED",
+          "BLOCKED",
+          "FINDING",
+          "FINDING",
+          "FINDING"
+        ],
+        "blocked": [
+          "K06",
+          "K08",
+          "K09"
+        ]
+      }
+    ]
   }
 }
