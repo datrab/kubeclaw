@@ -24,61 +24,113 @@
   "packages": [
     {
       "id": "A22-P045",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P045.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "Offen bleiben reale Provisionierung und Wiederanlauf nach Teilwirkung, ausserhalb des Fakes.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P048",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P048.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "Entscheidung offen, welche Familien je Profil Pflicht sind. Die Mutation ist kein Nachweis eines Ausfalls in D.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P054",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P054.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+      "criteria": [
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "Vor Ausmusterung direkte externe Nutzer und historische Reproduktionspflicht klären. Kein heutiger Docs-CI-Fehler daraus abgeleitet.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P061",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P061.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+      "criteria": [
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "Externe Direktaufrufer vor einer späteren Entfernung erfassen.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
@@ -263,5 +315,12 @@
       }
     }
   ],
-  "next": "A22-P045"
+  "next": "A22-P067",
+  "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
+  "criteria_counts": {
+    "PASS": 19,
+    "FINDING": 20,
+    "N/A": 9
+  },
+  "findings": 5
 }
