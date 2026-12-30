@@ -1677,11 +1677,26 @@
     },
     {
       "id": "A21-P109",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P109.md",
+      "evidence_commit": "9d6f4d6e285efc02209d15f59ceac8f4bb42135a",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P112",
