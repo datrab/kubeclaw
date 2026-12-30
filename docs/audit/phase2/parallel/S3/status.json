@@ -1455,11 +1455,28 @@
     },
     {
       "id": "A21-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P003.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A21-P005",
@@ -1631,11 +1648,28 @@
     },
     {
       "id": "A21-P115",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P115.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ]
     },
     {
       "id": "A21-P116",
@@ -2193,17 +2227,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 43,
-    "files": 225,
-    "lines": 27639,
-    "bytes": 1635077,
+    "packages": 45,
+    "files": 238,
+    "lines": 28421,
+    "bytes": 1675421,
     "criteria": {
-      "PASS": 258,
-      "FINDING": 180,
-      "BLOCKED": 69,
+      "FINDING": 194,
+      "PASS": 266,
+      "BLOCKED": 71,
       "N/A": 9
     },
-    "findings": 64
+    "findings": 68
   },
   "gate": {
     "scope": "A09 A21 · A01/A02 zentral REVIEWED. A01-P001 K08 bleibt S1. 731 eindeutige Zuweisungen.",
@@ -2536,6 +2570,26 @@
         "BLOCKED": 16
       },
       "findings": 11
+    },
+    "A09": {
+      "packages": 0,
+      "files": 0,
+      "lines": 0,
+      "bytes": 0,
+      "criteria": {},
+      "findings": 0
+    },
+    "A21": {
+      "packages": 2,
+      "files": 13,
+      "lines": 782,
+      "bytes": 40344,
+      "criteria": {
+        "PASS": 8,
+        "FINDING": 14,
+        "BLOCKED": 2
+      },
+      "findings": 4
     }
   },
   "gate_notice": {

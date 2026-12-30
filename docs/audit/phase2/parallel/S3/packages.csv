@@ -42,3 +42,5 @@ A20-P036,A20,my-values/infra,8,459,12222,STANDARD,1,REVIEWED,A18 A19,K01-K12,pha
 A20-P003,A20,charts/gitops/templates,1,65,2000,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S3/A20-P003.md,Gegenprüfung siehe status.json
 A20-P030,A20,gitops/production/apps,1,288,7184,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S3/A20-P030.md,Gegenprüfung siehe status.json
 A20-P032,A20,gitops/production/overlays,5,229,9968,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S3/A20-P032.md,Gegenprüfung siehe status.json
+A21-P003,A21,.github/workflows,5,426,19924,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P003.md,Gegenprüfung siehe status.json
+A21-P115,A21,scripts/ci,8,356,20420,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P115.md,Gegenprüfung siehe status.json
