@@ -5049,9 +5049,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "IN_PROGRESS",
-  "next": "Unabhängige Schlussprüfung A09 und A21",
-  "resume": "Nur Abschlussprüfung dieses Abschnitts. Keine weiteren Gebiete beginnen.",
+  "state": "HALT",
+  "next": null,
+  "resume": "A09 und A21 vollständig gegengeprüft. Keine weiteren Gebiete beginnen.",
   "history_R4": {
     "current_section": {
       "files": 54,
@@ -5395,9 +5395,15 @@
         "6177fcb43cb5737f240d06d2f2f091eff4948f4d",
         "S5 · A09-P009 · CROSS_CHECKED"
       ]
-    ]
+    ],
+    "final_review": {
+      "reviewer": "review",
+      "commit": "06aeca73d08490b9ee1a6288c1f9c9151e47507d",
+      "result": "CROSS_CHECKED",
+      "scope": "Keine verbleibende Beanstandung der S5-Lieferung. 27 Berichte unverändert an ihren Belegcommits, 137 D-Dateien, 433101 Zeilen, 37 Einheiten, 324 Kriterien, 26 Befunde (1 P1, 17 P2, 8 P3). 166 eindeutige Vorgänger einschliesslich 76 direkter Voraussetzungen bis zu den erfassten Spitzen bestätigt. 18 historische Exportwiederholungen mit echten Helm-Versionen und temporärem Aufrufadapter, 72/72 Dateien bytegleich, 1656 Objekte, 18 positive und 36 negative Leserproben. P109 alle elf Abschnitte, fünf Wertabweichungen, zwei fehlende Felder, 187 abweichende Versionsbezüge und 75 ungenau abgegrenzte Kontexte bestätigt. Keine vollständige unabhängige Wiederholung der historischen Shell-Kette und sämtlicher Bestandssuites. PostgreSQL am unveränderten Originalskript, Test und Laufprotokollen geprüft. Fünf betriebliche Kriterien offen. Keine Produktfreigabe."
+    }
   },
-  "review_summary": "Alle 27 Pakete einzeln unabhängig bestätigt, 137 Dateien und 37 Einheiten. Gesamtprüfung ausstehend.",
+  "review_summary": "27/27 CROSS_CHECKED einschliesslich unabhängiger Schlussprüfung. Fünf betriebliche Kriterien bleiben offen. Keine Produktfreigabe.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
