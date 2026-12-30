@@ -2,9 +2,9 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "previous_status": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+  "previous_status": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
   "state": "IN_PROGRESS",
-  "next_package": "A21-P010",
+  "next_package": "A21-P043",
   "packages": [
     {
       "id": "A03-P020",
@@ -1560,59 +1560,175 @@
     },
     {
       "id": "A21-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P010.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": [
+        "S4-A21-P010-F01",
+        "S4-A21-P010-F02",
+        "S4-A21-P010-F03"
+      ]
     },
     {
       "id": "A21-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P014.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": []
     },
     {
       "id": "A21-P018",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P018.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": []
     },
     {
       "id": "A21-P023",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P023.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": []
     },
     {
       "id": "A21-P028",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P028.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": []
     },
     {
       "id": "A21-P033",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P033.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": []
     },
     {
       "id": "A21-P038",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S4/A21-P038.md",
+      "evidence_commit": "7814ee1d3a01bd11021d0c7012adf1700aeba36e",
       "review": null,
-      "remaining": "Fachprüfung und unabhängiger Abgleich an D"
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "findings": []
     },
     {
       "id": "A21-P043",
@@ -2311,7 +2427,7 @@
     "files": 789,
     "cross_checked": 48,
     "open": 78,
-    "pending_review": 0,
+    "pending_review": 13,
     "checked_files": 307,
     "lines": 42676,
     "bytes": 1586659,
@@ -2321,7 +2437,7 @@
       "FINDING": 156,
       "BLOCKED": 26
     },
-    "in_progress": 21
+    "in_progress": 14
   },
   "last_heads_before_status": [
     "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
