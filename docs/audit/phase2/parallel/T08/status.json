@@ -53,43 +53,117 @@
     },
     {
       "id": "A22-P020",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P020.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "remaining": "IMPROVE. Selektor- und Weitergabeproben behalten, die Nullkombination für completions am Originalcode prüfen. Für ein verbindliches Kubernetes-Kompatibilitätsurteil explizit den belegten Upstream-Lauf verlangen. Können die sechs Vektoren auch im vollständigen Recovery-Rendering mit passenden Charts bestätigt werden?",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A22-P040",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P040.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "remaining": "IMPROVE. Isolierte VM-Tests für Callback und Modus behalten. Für Statusfehler einen vollständigen Umschlag, für Duplikate alle Pflichtnamen liefern und jeweils konkrete Fehler prüfen. Bis wohin soll der Producer die innere Struktur garantieren?",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A22-P055",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P055.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K11"
+      ],
+      "remaining": "IMPROVE. Renderkontrolle behalten, Feldvertrag als JSON über den tatsächlichen Schlüssel lesen und Cleanup an konkrete Service-Zeilen binden. Welche Felder müssen einen eigenen Diagnoseverweis tragen?",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A22-P056",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P056.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "remaining": "IMPROVE. Zuerst festlegen, ob nur ASCII-IDs, UTF-16 oder echte Codepunkte zugesagt sind. Den positiven Sortiertest behalten, um gegensätzlich sortierende Zeichen und einen getrennten Summen-/Drifttest erweitern. Keine Freigabeentscheidung aus einem gerenderten Report.",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "4e172dbb88789c446432198f3f653f98b2e4a0b0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3, 5/5 D-OIDs, 48 Kriterien, 11 F-IDs und Teilregister. Vier gepinnte Go-Blobs und Assertions wiederholt, Completions entfernt bleibt grün, CronJob-Aufruf entfernt rot. Node 24.24 VM-Ausschnitte 14/14, 14/14, 14/14, 12/14 plus Array-Hülle. P055 beide Textmutationen und Kommentargegenprobe reproduziert. P056 echter temporärer CLI-Test Original/umgekehrt/999 ergibt 1/0/1 bestandene Tests, 65536 vor 57344, stale 1/0/0/1. Keine Wiederholung kompletter YAML-, Selector-, Helm-, Register- oder CI-Läufe. P055 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A22-P062",
@@ -313,12 +387,12 @@
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
   "delta": "D → main 4 Commits, 39 Pfade, keine T08-Datei betroffen. Änderungen u.a. Buster, GitOps und Tests separat, keine Übernahme.",
   "totals": {
-    "IN_PROGRESS": 9,
+    "IN_PROGRESS": 5,
     "PENDING_REVIEW": 0,
-    "CROSS_CHECKED": 7,
-    "PASS": 48,
-    "FINDING": 27,
-    "BLOCKED": 5,
-    "N/A": 4
+    "CROSS_CHECKED": 11,
+    "PASS": 76,
+    "FINDING": 42,
+    "BLOCKED": 6,
+    "N/A": 8
   }
 }
