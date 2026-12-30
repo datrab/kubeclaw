@@ -284,11 +284,16 @@
     },
     {
       "id": "A09-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
       "evidence_commit": "3bcf20642de3797faa28e3e8303dcdf3c3f02862",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "3bcf20642de3797faa28e3e8303dcdf3c3f02862",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12 und Register geprüft. D-Schleifenkörper in V8 mit virtuellen Eingaben inklusive leerer Liste, Kommentar und Klammeraufruf. Nachtrag AC-010-A erneut geprüft. Registry-Import zweimal fehlgeschlagen, Ursache offen. Node, tsc, Registry und Deklarationslauf nicht selbst wiederholt. Nachprüfung am neuen Belegstand. Zuerst an e77a34b834ac3f49b29a9e0732c1cf81358cbeda sieben Importe, Frist und Adaptertimeout geprüft. Am neuen Beleg pf-cache Exit 0 und D Z.103–147 mit 3 passed, 3 request_fix, 5 blocked, Katalog ≥5. F01 einschliesslich package.json bestätigt, K11 FINDING. Keine vollständige Katalogzuordnung und kein unabhängiger neuer Node-Lauf."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A09-P012",
@@ -905,7 +910,7 @@
         "reviewer": "projekt · unabhängig",
         "commit": "9691cadad7eb5ec87e2ce7d6e3c8d30322552fee",
         "result": "CROSS_CHECKED",
-        "scope": "K01–K12, OID und Teilregister. 17 Workflows, 124 externe und sechs lokale Verweise, Tag-Kommentare, 29 Git-Blobs und SHA256 der Anbieter, falsche Prüfsumme akzeptiert, fehlender Checkout abgelehnt, Rückkehr bestätigt. V8 mit js-yaml 4.1.0. Node-Tests und doppelter Schlüssel nicht wiederholt. Nachtrag des Prüfers, Original-Node-Prüfer mit beiden Mutationen und Rückkehr sowie beide Bestandstests in eigener Git-Kopie bestanden."
+        "scope": "K01–K12, OID und Teilregister. 17 Workflows, 124 externe und sechs lokale Verweise, Tag-Kommentare, 29 Git-Blobs und SHA256 der Anbieter, falsche Prüfsumme akzeptiert, fehlender Checkout abgelehnt, Rückkehr bestätigt. V8 mit js-yaml 4.1.0. Zunächst Node-Tests und doppelter Schlüssel nicht wiederholt. Nachtrag des Prüfers, Original-Node-Prüfer mit beiden Mutationen und Rückkehr sowie beide Bestandstests in eigener Git-Kopie bestanden."
       },
       "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
@@ -1656,7 +1661,7 @@
       "review": null
     }
   ],
-  "next": "A09-P010 nachgeprüft. Ergebnisse der noch laufenden Prüfungen von Projektdefinition, Handoff und Release übernehmen und geänderte Berichte erneut prüfen. Keine weiteren Pakete.",
+  "next": "A09 Nachträge für P006 und P010 geprüft. Ausstehende Wiederholung Handoff, CLI-Diagnose und P012 einarbeiten und unabhängig nachprüfen. Keine neuen Pakete.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -4066,7 +4071,8 @@
       ]
     },
     "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert.",
-    "recheck": "Alle 61 fremden Vorgänger an neuen Spitzen unverändert CROSS_CHECKED, unveränderte Beleg- und Reviewreferenzen, Compare ohne Berichtsänderung. 15 eigene in S1 unverändert."
+    "recheck": "Alle 61 fremden Vorgänger an neuen Spitzen unverändert CROSS_CHECKED, unveränderte Beleg- und Reviewreferenzen, Compare ohne Berichtsänderung. 15 eigene in S1 unverändert.",
+    "closing": "Erneuter Vergleich mit den Ausgangsspitzen. S1–S5 ausschliesslich eigene Berichtsänderungen, keine der 76 Vorgängerdateien verändert, 61 externe Beleg- und Prüfreferenzen erneut bestätigt. Gemeinsamer Branch e1822d0a seit 7c07daa1 nur docs/audit/HANDOVER.md. D und E unverändert."
   },
   "counts_A09_A21": {
     "packages": 28,
@@ -4102,6 +4108,16 @@
     "deployment": "node --test --test-concurrency=1 tests/verification/deployment/{release-configuration,gitops-adoption-shape,gitops-buster-scope}.test.mjs nach Ergänzung der Release-Eingaben 15/16. Reproduzierbar scheitert gitops-buster-scope Z.67 an der unveränderten impliziten Nova-Quelle. Explizite Abweichung in beiden Rollen sowie Löschung in Prism abgelehnt, siehe S1-A21-P008-F02.",
     "argo": "gitops-bootstrap, gitops-continuous, gitops-health aus demselben Verzeichnis mit lokalem Chart argo-cd 10.8.0, redis-ha 4.38.0, simuliertem Installer und lokalem Helm 8/9. Lua 5.4.9 ohne setfenv. Nachtest gitops-health mit LUA_BIN auf Lua 5.1.5 1/1 erfolgreich, damit 9/9 verschiedene Fälle.",
     "ops": "KUBE_CONTEXT=render-only OPS_DISCOVERY_VALUES=$PWD/fixture.json bash scripts/deploy-ops-pod.sh render, API-CIDR 192.0.2.1/32. Beide ausgewählten Digests im Ergebnis, Null-Dokumente beim Auslesen ausgefiltert. OPS_CODEX_IMAGE mit ops-mcp-Referenz ergibt Exit 1 und Selected release image slot changed or missing StatefulSet/codex-ops/containers/codex. Lokale Zuordnung der Chartquelle wie im P004-Nachtrag.",
-    "control": "D-Referenz runtime-52357462678-1 ergänzend als Abhängigkeit. Buster 271755, Prism 302256, Nova 223815 Bytes und Receipt exakt reproduziert. Keine Erweiterung der Paketmenge."
-  }
+    "control": "D-Referenz runtime-52357462678-1 ergänzend als Abhängigkeit. Buster 271755, Prism 302256, Nova 223815 Bytes und Receipt exakt reproduziert. Keine Erweiterung der Paketmenge.",
+    "release": "Erster Sammellauf node --test --test-concurrency=2 tests/verification/deployment/*.mjs mit noch unvollständiger Kopie 23/41, darunter deployment-release 8/9 und gitops-release 4/7. Nach Ergänzung von scripts/deploy-ops-pod.sh und serieller Wiederholung mit NODE_COMPILE_CACHE, GOMAXPROCS=1, unveränderten Fristen und --test-name-pattern='original deployment render|real selected-release|committed bundle corruption|activation preflight requires' alle vier zuvor fehlenden oder abgebrochenen Fälle positiv. Originale Rollen- und Sidecar-Auswahl, Gruppenexport, Erkennung von Bundle-/Auswahldrift und Aktivierungsvoraussetzungen in lokalen Testumgebungen. Damit über die acht Dateien nach gezielten Nachtests 40/41 unterschiedliche Fälle erfolgreich. F02 bleibt reproduzierbar. Kein einzelner grüner Gesamtlauf."
+  },
+  "heads_after_recheck": [
+    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6",
+    "1b361a8c77413e081b715c16af150e85ff57fed6",
+    "b02371f8a123eca213a91c688830a087a395f63f",
+    "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
+    "c5402159dbcec8bc6af5f4ac8e8a10eb2967586f",
+    "625a8548fc6900dfe2a5d11068614770ceff49a3"
+  ]
 }
