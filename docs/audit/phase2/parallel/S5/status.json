@@ -1529,35 +1529,95 @@
     },
     {
       "id": "A21-P030",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P030.md",
+      "evidence_commit": "695cf9b9d2609c98706311efe437880888098320",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P035",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P035.md",
+      "evidence_commit": "695cf9b9d2609c98706311efe437880888098320",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P040",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P040.md",
+      "evidence_commit": "695cf9b9d2609c98706311efe437880888098320",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P045",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P045.md",
+      "evidence_commit": "695cf9b9d2609c98706311efe437880888098320",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P050",
