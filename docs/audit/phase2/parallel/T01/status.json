@@ -493,5 +493,10 @@
     }
   ],
   "next": null,
-  "final_review": null
+  "final_review": {
+    "reviewer": "review",
+    "commit": "978276bf454957cec21fad005cf8e29f9364125e",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle 16 Berichte unverändert zu fünf Belegcommits, Review und evidence_commit identisch, 89 OIDs an D, 10’177 Zeilen, 17 Einheiten. Alle 192 K einzeln deckungsgleich (115 PASS, 56 FINDING, 11 BLOCKED, 10 N/A), 26 Befunde (3 P1, 23 P2), vier CSV mit Originalspalten und korrekten Verweisen, DELIVERY-E2E-001 offen. Keine Beanstandung. P1 erneut V8 an D: Baselines HTTP 0/E2E 30 akzeptiert bei fünf fehlenden Quellen, Capability T/T/F/T/T, pre-forge T/F/T/T. Zuvor Node und reale Journaldateien identisch. Nicht nochmals wiederholt wurden bei der Schlussprüfung alle anderen Gruppenproben (P003/015/017/047, P011/033/138, P072/073/082, P085 ausser Baselines, P095/103, P107 ausser AC3/4, P121/131). Für die Einzelwiederholungen und nicht ausgeführten Autorenläufe gelten die fünf scopes. Keine Live-/Linux-/Clusterfreigabe."
+  }
 }
