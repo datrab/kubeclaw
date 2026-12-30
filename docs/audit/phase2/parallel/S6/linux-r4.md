@@ -25,6 +25,8 @@ Eingabe war dieselbe Attempt-ID id mit Versuch 1 und einer bestandenen Testentsc
 
 Beide Wiederholungen lieferten passed und zwei Referenzen. Der erste Schreibschlüssel blieb `buster-quality:g:decision:1`, der Payload-Digest `efd0e001766f22d0560dd67d738aeb45f41e4cfc9789922d705b37c86ed5d81f`. Zur Entscheidung über den Effektbesitz fehlt das Replay mit echtem Journal und zählendem Empfänger. Die Stage allein begrenzt die Anforderungen in dieser Probe nicht auf einen Dispatch.
 
+Die offene Journalfrage dieser Teilprobe wird in [R4-E2](replay-r4.md) nachgeprüft.
+
 ## R4-L02 · A13-P011/K06 · AC-3
 
 `docs/audit/phase2/parallel/S5/A13-P011.md` Z. 77 am Belegcommit `a9c534665e209ee5c4b60953315ba81b9e4d4eaa`.
@@ -36,6 +38,8 @@ Beide Wiederholungen lieferten passed und zwei Referenzen. Der erste Schreibschl
 `docs/audit/phase2/parallel/S3/A14-P009.md` Z. 42 am Belegcommit `73107669651ff66100ed3952a20132f7003b30d5`.
 
 `lint` verwendet einen blockierenden Befund und beendet vor der ersten Schreibquittung. Soll im Gesamtsystem sind genau eine wirksame Ablage und eine gültige Referenz. In der Teilprobe müssen nach erneutem Aufruf mit identischem Versuch Schlüssel und Digest unverändert sein und request_fix mit einer Referenz zurückkommen. Beobachtet wurden zweimal lint.execute und zweimal artifacts.write mit identischem Schreibschlüssel und Digest, danach request_fix mit einer Referenz. Der Beleg stammt im Test aus dem Doppel. Ein erfolgreicher put_json vor Ausfall und der Abgleich mit dem realen Journal bleiben nachzuweisen.
+
+Die offene Journalfrage dieser Teilprobe wird in [R4-E3](replay-r4.md) nachgeprüft.
 
 ## link.mjs
 
