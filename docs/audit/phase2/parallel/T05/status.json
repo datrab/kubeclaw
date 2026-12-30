@@ -91,19 +91,34 @@
     },
     {
       "id": "A22-P022",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P022.md",
+      "evidence_commit": "553ea407f884bf0651ef3b577740635479f6f402",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K11"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K11 BLOCKED Lockgetreuer Übergang Bash → Node → js-yaml 4.3.3 nicht ausgeführt. Lokales npm fehlt, Linux-Werkzeuge nur 5.6.0, Ersatz B/C. Für Kompatibilitätsentscheid nach D-Installation beide Tests unverändert wiederholen."
       ],
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "553ea407f884bf0651ef3b577740635479f6f402",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Dateien, 166 Zeilen, 3 Einheiten, 36 K (23 PASS, 6 FINDING, 2 BLOCKED, 5 N/A), drei neue IDs, Register und Vorzeilen konsistent. Wiederholt Override-CLI mit getrennten Werten, Default und Fehlfall, P037 Objekt-Walk v1/v2 jeweils 2/2, P041 Original und leere evidence je 5/5 bei 45 Originaleinträgen und min. 3 Quellen. D-Bash-Positionen, Chartpin und Versionen geprüft. Nicht wiederholt Linux/Bash-YAML-Läufe und Vertauschung, Archivzählung und Helm-Render. Keine Beanstandung."
       }
     },
     {
@@ -136,36 +151,62 @@
     },
     {
       "id": "A22-P037",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P037.md",
+      "evidence_commit": "553ea407f884bf0651ef3b577740635479f6f402",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K11"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K11 BLOCKED Lokaler Windows-Runner ohne Helm, URL.pathname statt fileURLToPath, getrenntes Linux-Helm 3.22.2 ohne D-Archiv vor Ort. A und B ersetzen keine reale Objektliste. Für Abdeckung Nachlauf C erforderlich."
       ],
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "553ea407f884bf0651ef3b577740635479f6f402",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Dateien, 166 Zeilen, 3 Einheiten, 36 K (23 PASS, 6 FINDING, 2 BLOCKED, 5 N/A), drei neue IDs, Register und Vorzeilen konsistent. Wiederholt Override-CLI mit getrennten Werten, Default und Fehlfall, P037 Objekt-Walk v1/v2 jeweils 2/2, P041 Original und leere evidence je 5/5 bei 45 Originaleinträgen und min. 3 Quellen. D-Bash-Positionen, Chartpin und Versionen geprüft. Nicht wiederholt Linux/Bash-YAML-Läufe und Vertauschung, Archivzählung und Helm-Render. Keine Beanstandung."
       }
     },
     {
       "id": "A22-P041",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": [
-        "Erstprüfung und Gegenprüfung"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P041.md",
+      "evidence_commit": "553ea407f884bf0651ef3b577740635479f6f402",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
       ],
+      "blocked": [],
+      "remaining": [],
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "553ea407f884bf0651ef3b577740635479f6f402",
+        "result": "CROSS_CHECKED",
+        "scope": "4 Dateien, 166 Zeilen, 3 Einheiten, 36 K (23 PASS, 6 FINDING, 2 BLOCKED, 5 N/A), drei neue IDs, Register und Vorzeilen konsistent. Wiederholt Override-CLI mit getrennten Werten, Default und Fehlfall, P037 Objekt-Walk v1/v2 jeweils 2/2, P041 Original und leere evidence je 5/5 bei 45 Originaleinträgen und min. 3 Quellen. D-Bash-Positionen, Chartpin und Versionen geprüft. Nicht wiederholt Linux/Bash-YAML-Läufe und Vertauschung, Archivzählung und Helm-Render. Keine Beanstandung."
       }
     },
     {
@@ -255,52 +296,99 @@
     },
     {
       "id": "A22-P098",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T05/A22-P098.md",
+      "evidence_commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K06 BLOCKED Frischer und wiederholter Start sind für Eigentümer 0/1000 und Cache-Proof tatsächlich als Fälle modelliert. Windows bietet keinen isolierten Linux-Supervisor mit Produktionsrechten. Reine Pool-/Guard-Proben prüfen diese Zustände nicht. Zusätzlich scheiterte Git-init in AC-098a. Vor Übernahme der Wiederanlaufaussage die drei Ownership-Dateien im isolierten passenden Buster-Image mit Launcher und leeren Testdaten sowie den Scope-Test mit beschreibbarem Git-Temp wiederholen. Dateien, Eigentümer und Modi nach zweitem Start belegen.",
+        "- K08 BLOCKED AC-098a bestätigt nur Ablehnung synthetischer Dienstzustände. where.exe helm und bash ohne Treffer, lokale Modulsuche ohne js-yaml, Registry ENOTFOUND. Für die gerenderten Grenzen archviewer-policy-provider und ax41-buster-overlay mit D-Lock und CI-Werkzeugen isoliert erneut ausführen, inklusive abgewiesenem Provider und abgewiesener Overlay-Option. Erst dann Renderaussage übernehmen. Keine Live-Isolation behauptet."
       ],
       "review": {
         "reviewer": null,
-        "commit": null,
         "result": null,
+        "commit": null,
         "scope": null
       }
     },
     {
       "id": "A22-P099",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T05/A22-P099.md",
+      "evidence_commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K09 BLOCKED Konkrete Parallelitätsaussage für die nativen Proben offen. Temporäres Root je Fall und feste Localhost-Ports 9901/19000 im nativen Runner aus L14,50,68 belegt. Im Windows-Executor fehlen Helm und Bash, lokale Paketsuche ohne js-yaml/yaml und npm-Endpunkt ENOTFOUND. Die Ersatzprobe AC-099c prüft keine Ports oder Laufzeit. Vor Parallelfreigabe mit isoliertem Netzwerk je Runner, D-Lock und festem Envoy 1.39.0 kontrolliert einzeln wiederholen, Portfreigabe nach Abbruch dokumentieren. Keine gemeinsamen Lastversuche."
       ],
       "review": {
         "reviewer": null,
-        "commit": null,
         "result": null,
+        "commit": null,
         "scope": null
       }
     },
     {
       "id": "A22-P133",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T05/A22-P133.md",
+      "evidence_commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K08 BLOCKED Job-Manifeste trennen ServiceAccounts und deaktivieren Token-Automount. Echte Ablehnung im Zielcluster erfordert aktive Eingriffe, die der Auftrag ausschliesst. AC-133a prüft nur lokale Freigabe. Vor Übernahme der Vertrauensaussage unabhängige, autorisierte isolierte Clusterbelege mit Run-ID und eindeutigem Ablehnungsgrund auswerten."
       ],
       "review": {
         "reviewer": null,
-        "commit": null,
         "result": null,
+        "commit": null,
         "scope": null
       }
     },
