@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A12-P007",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -711,10 +711,15 @@
     },
     {
       "id": "A12-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A12-P007.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "S2-Gesamtprüfung am Register d04f4342 inkl. P015 unverändert: 15 D-OIDs, 4882 Zeilen, 227059 Bytes, 36 K (15 PASS, 15 FINDING, 3 BLOCKED, 3 N/A), 5 Befunde. D-Ausschnitte Status 429/400/400/409, Finalizer Null/Skip/Erfolg/failed/errored, Retention 0/1/14/15 bestätigt. Original-run mit kontrolliertem Promise: normal Cleanup 2 Fixtures, bei Rejection Cleanup 0 vor b. Retry errored/failed ja, cancelled nein. Nova direkte AC08-G sechs Fälle identisch, leer/fehlgeschlagen/errored im Report jeweils request_fix, Ausführungsfehler blocked, skipped ohne Coverage passed. Resolvergrenzen geprüft. Kein injizierter Storefehler, kein Launcher-, Last-, Timeout-, Sweep-, Netz-, Boundary- oder gesamter Suite-Nachlauf. Vorige P015-Emit-Bestätigung gilt.",
+        "commit": "dff4e9adf310a3f99cfae3535b35b4dd56d8f439"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "dff4e9adf310a3f99cfae3535b35b4dd56d8f439",
       "criteria": [
         "PASS",
@@ -733,10 +738,15 @@
     },
     {
       "id": "A12-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A12-P008.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "S2-Gesamtprüfung am Register d04f4342 inkl. P015 unverändert: 15 D-OIDs, 4882 Zeilen, 227059 Bytes, 36 K (15 PASS, 15 FINDING, 3 BLOCKED, 3 N/A), 5 Befunde. D-Ausschnitte Status 429/400/400/409, Finalizer Null/Skip/Erfolg/failed/errored, Retention 0/1/14/15 bestätigt. Original-run mit kontrolliertem Promise: normal Cleanup 2 Fixtures, bei Rejection Cleanup 0 vor b. Retry errored/failed ja, cancelled nein. Nova direkte AC08-G sechs Fälle identisch, leer/fehlgeschlagen/errored im Report jeweils request_fix, Ausführungsfehler blocked, skipped ohne Coverage passed. Resolvergrenzen geprüft. Kein injizierter Storefehler, kein Launcher-, Last-, Timeout-, Sweep-, Netz-, Boundary- oder gesamter Suite-Nachlauf. Vorige P015-Emit-Bestätigung gilt.",
+        "commit": "f2d825961e21f0af738f727edf57c5c590a3d40b"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "f2d825961e21f0af738f727edf57c5c590a3d40b",
       "criteria": [
         "PASS",
@@ -2846,14 +2856,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 82,
+    "cross_checked": 84,
     "criteria": {
       "PASS": 639,
       "FINDING": 299,
       "BLOCKED": 49,
       "N/A": 21
     },
-    "pending_review": 2
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -3280,7 +3290,7 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
+  "state": "CROSS_CHECKED",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
