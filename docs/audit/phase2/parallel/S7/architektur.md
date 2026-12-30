@@ -91,3 +91,49 @@ Die Queue hängt am Kontext, pro Signal entsteht eine neue Hülle. Startabstand,
 D · [skills/common/plugins/runtime-dispatch/src/openclaw.ts:185-243,270,282-300](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/common/plugins/runtime-dispatch/src/openclaw.ts#L185-L243) · [skills/common/plugins/runtime-dispatch/src/openclaw-cleanup.ts:7-14](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/common/plugins/runtime-dispatch/src/openclaw-cleanup.ts#L7-L14) · [skills/common/plugins/runtime-dispatch/src/openclaw-session.ts:73-93,123-131,150-159](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/common/plugins/runtime-dispatch/src/openclaw-session.ts#L73-L93) · [tests/verification/e2e/run-v2-production-pipeline.mts:92-124,241-401](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/tests/verification/e2e/run-v2-production-pipeline.mts#L92-L124)
 
 **REFACTOR** · Dispatch verwaltet Startabstand je Controller, Nova das Gesamtbudget. Je Rolle nur vereinbarte Ziele. Ein langsamer Controller darf einen zweiten nicht anhalten. Vor Ersatz durch Job-Admission gemeinsame und getrennte Controller, Abbruch und fremdes Ergebnis testen. Null Unterschreitungen und keine Abnahme fremder Identität. Bei Rücknahme neue Starts drosseln und bestehende Sessions abgleichen.
+
+## J10 · Graphbildung und Dateibesitz
+
+J01 und P01 beginnen schon vor der Laufzeit. Der Compiler prüft Besitzpräfixe und Anforderungsbezüge, sortiert Module stabil und verbindet die nächste Implementierung mit dem vorherigen Test. Die Breite ist 1. Der HTTP-Testgraph kann unabhängige Module hinter der vorigen Forge einordnen. Beide Wege publizieren über einen gemeinsamen Stand. Die Abgabe verlangt dagegen den Endstand je Modul. Q004, R2S1/A09-P012.md 24–32,56.
+
+Belege · S3-A08-P003-F01 · S2-A03-P004-F01
+
+D · `skills/nova/project/compiler.ts:56-85,89-150,180-192` · `skills/nova/project/coverage.ts:41-66` · `tests/verification/e2e/run-v2-production-pipeline.mts:181-192,594-657` · `contracts/delivery-manifest/v3/src/index.ts:126-135`
+
+**REFACTOR** · Nova plant harte Verträge, Schreibkonflikte einschliesslich gemeinsamer Lockfiles und Publikationsfolge getrennt. Erst Prüfungen unveränderlicher Modulstände in eigenen Jobs überlappen. Forge schreibt, Echo und Buster prüfen separat mit vorab festgelegten AC und unabhängig entwickelten Tests. Spezialgraph erst bei gleicher HTTP-Abnahme, eindeutigem Integrationsdigest und null Starts vor erfüllten Kanten abbauen. Bei Konflikten neue Runs seriell starten.
+
+## J11 · Reparatur nach Finalprüfung
+
+R2S1/A09-P012.md 31,57 meldet bei injiziertem request_fix für Blueprint und drei Finalstufen achtmal STAGE_REMEDIATION_UNDECLARED in Erstentscheidung und Replay. test-api besitzt einen Rückweg. Q014. Davon getrennt ersetzt Sync fehlende Arrays durch leere. Preflight kann früher ablehnen. Kein realer Fehlerlauf belegt.
+
+Belege · S3-A09-P003-F01 · Q003 · S5-A07-P005-F01
+
+D · `skills/nova/project/compiler.ts:73-85` · `skills/nova/project/coverage.ts:44-56` · `skills/nova/project/source.ts:49-65` · `skills/nova/plugins/blueprint-sync/src/stage.ts:27-28,56-59` · `skills/nova/core/lifecycle/reducer.ts:86-89` · `skills/nova/core/lifecycle/recovery-state.ts:50-70`
+
+**IMPROVE** · Nova validiert zulässige Rückwege vor Dispatch. Fehlende Pflichtbelege blockieren. Nur bei fachlich mehrdeutigem Ziel entscheidet ein Reviewer, niemals automatisch das letzte Modul. Alle acht Varianten plus fehlende und leere Arrays gegen Erstlauf und Replay prüfen. Bei Abweichung Journal sperren, vorherigen Graph samt Leser behalten.
+
+## J12 · Projektfreigabe und Wiederanlauf
+
+Die Architekturfreigabe führt bei Findings in einen Wait. Erneute Berechnung von expiresAt verändert die Anfrage. Nach simulierter Publikationsstörung scheitert gleicher Schlüssel am Vergleich, neuer Schlüssel erzeugt zweiten Wait. Direkte Adapterprobe R2S3/A09-P007.md 28, kein Beleg automatischer Wiederholung. J03 betrifft die andere Seite des Commits.
+
+Belege · S3-A09-P007-F01 · S3-A09-P007-F02 · S1-A07-P003-F01 · S3-A08-P003-F02
+
+D · `skills/nova/project/source.ts:49-65` · `skills/nova/plugins/human-approval/src/architecture-approval.ts:87-98,113-133` · `skills/nova/plugins/human-approval/src/stage.ts:19-54` · `skills/common/plugins/wait-store/src/adapter.ts:213-222`
+
+**REFACTOR** · Nova liest bestehenden Wait samt Frist, Version und Entscheid wieder und gleicht Publikation ab. Kein Job-Retry darf einen zweiten Entscheid auslösen. Erst nach Antwortverlust und Neustart genau ein Wait und ein gültiger Entscheid oder explizite Sperre. Bei Regression ursprünglichen Schlüssel und manuelle Klärung erhalten.
+
+## J13 · Projektimport und Graphänderung
+
+Das Scaffold akzeptiert im Test Selbstkante und fehlende Reihenfolge. Der Compiler weist die Selbstkante ab. Import verlangt Version 1 und neue Run-ID, verwirft Laufzeitstatus. Resume prüft gespeicherte Modi und den Graph. Q010/Q011, R2S1/A09-P012.md 26,32,58 und R2S5/A09-P014.md 39–40. Historischer Leser und Neulauf haben verschiedene Verbraucher.
+
+Belege · S3-A09-P013-F01 · S5-A09-P014-F01 · S5-A09-P014-F03 · S5-A09-P014-F04 · S3-A08-P003-F01
+
+D · `skills/nova/project_setup/tools/progress-scaffold-validation.ts:70-83,111-114,154-174` · `skills/nova/project/compiler.ts:137-150` · `skills/nova/project/legacy-import.ts:26-43,48-74` · `skills/nova/project/cli.ts:14-16,33-37` · `skills/nova/project/recovery.ts:36-51` · `skills/nova/project_setup/progress-json.md:28-47` · `skills/nova/core/execution/engine-run.ts:21-33`
+
+**KEEP** · Der versionierte Resume-Leser erhält bestehende Runs. Übernahme fremder Laufzeitdaten beim Import würde diese Garantie aufheben. Neue Graphversion nur mit explizit weiterverwendbaren, invalidierten und laufenden Versuchen zulassen. Selbstkante, Nullmodul, geänderte Kante und Neustart prüfen. Decoder erst nach null fortsetzbaren Altständen und Archiv-Restore entfernen. Vorherigen Leser mit Originalsnapshots zurückspielen.
+
+### S7-AC7 · Gegenprobe zur Planung
+
+Zu J10, Q004 und S3-A08-P003-F01. D skills/nova/project/compiler.ts:137–150 in V8 ohne Typangaben und Non-null-Assertion. Zwei Maps mit ui,api und api,ui ohne Kanten. Erwartete und tatsächliche Reihenfolge beide Male api,ui. api mit Abhängigkeit api liefert PROJECT_DEPENDENCY_CYCLE, mit unknown PROJECT_DEPENDENCY_UNKNOWN:unknown. Das beweist die Sortierung. Die serielle Verkettung entsteht anschliessend in Zeilen 180–190.
+
+Zusätzliche Grenzprobe zu J10 ohne neue Fremd-ID. D skills/nova/project/compiler.ts:116–118 begrenzt Module auf 128. skills/nova/project/source.ts:37–42 vereinigt Pflichtdateien und FORGE.md, skills/common/plugin-runtime/sdk/src/review-subject.ts:26–35 erlaubt 128 eindeutige Pfade. Isolierte V8-Probe des Compilerprüfers mit m0 bis m126 bzw. m127 ohne Substeps, jeweils ohne und mit arch.md. Ist 127, 128, 128, REVIEW_SOURCE_INVALID, wie nach Pfadgrenze erwartet. Kein vollständiger Projektlauf. **IMPROVE** · Vor Planung effektive Pfadzahl ausweisen. Erst nach Prüfung von Duplikaten, Substeps und 127/128/129 Pfaden bisherige generische Diagnose ablösen. Grenze beibehalten und keine Pfade abschneiden.
