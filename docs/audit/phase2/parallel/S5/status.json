@@ -536,10 +536,15 @@
     },
     {
       "id": "A11-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A11-P002.md",
       "evidence_commit": "304b8916fed88cc5c90ccb9968f93aacd8819cf5",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "304b8916fed88cc5c90ccb9968f93aacd8819cf5",
+        "scope": "Gegenprüfung an 19bf74f0c48a1486db2d6633e97287a50f1a26e2. 15 D-Dateien, 1144 Zeilen und 24 Kriterien, 6 Befunde, Register, OIDs und Querverweise bestätigt. AC2-B lokal und AC2-C auf Nova reproduziert, Temp entfernt. AC16-A 11/12 Windows mit EPERM fsync. AC16-B/C inkl. after und before reproduziert. Keine Wiederholung der Linux-Coverage oder AC2-A."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -575,10 +580,15 @@
     },
     {
       "id": "A11-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A11-P016.md",
       "evidence_commit": "564e9d64cdfabfc910c23e23de7503350e43fd17",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "564e9d64cdfabfc910c23e23de7503350e43fd17",
+        "scope": "Gegenprüfung an 19bf74f0c48a1486db2d6633e97287a50f1a26e2. 15 D-Dateien, 1144 Zeilen und 24 Kriterien, 6 Befunde, Register, OIDs und Querverweise bestätigt. AC2-B lokal und AC2-C auf Nova reproduziert, Temp entfernt. AC16-A 11/12 Windows mit EPERM fsync. AC16-B/C inkl. after und before reproduziert. Keine Wiederholung der Linux-Coverage oder AC2-A."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -5260,7 +5270,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A11-P011 und P012",
+  "next": "A11-P011 und P012 · Abschlussprüfung ausstehend",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5399,7 +5409,7 @@
       "A14-P008",
       "A14-P010"
     ],
-    "confirmed": 6,
+    "confirmed": 8,
     "expected": {
       "files": 114,
       "lines": 11365,
@@ -5420,7 +5430,7 @@
       "N/A": 6
     }
   },
-  "review_summary": "6/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
+  "review_summary": "8/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
