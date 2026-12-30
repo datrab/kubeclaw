@@ -17,53 +17,143 @@
   "packages": [
     {
       "id": "A22-P025",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P025.md",
+      "evidence_commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+        "scope": "Alle D-Pfade, zwölf Kriterien, Befundverweise und Register geprüft. AP09 7/7, nach entfernter Exitkontrolle 6/7, wiederhergestellt 7/7. Keine vollständige Event-Suite."
+      }
     },
     {
       "id": "A22-P026",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P026.md",
+      "evidence_commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+        "scope": "Alle D-Pfade, zwölf Kriterien, Befundverweise und Register geprüft. Windows ohne unterstütztes Go-Ziel. CI-Auswahl, Version und Altpfade statisch geprüft. Vollständige Reader-, Browser- und Go-Läufe nicht wiederholt."
+      }
     },
     {
       "id": "A22-P028",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P028.md",
+      "evidence_commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "N/A"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+        "scope": "Alle D-Pfade, zwölf Kriterien, Befundverweise und Register geprüft. Python 3.12 mit falschem Parserdoppel regulär rot, optimiert 4/4. Kein vollständiger Go- oder Timeout-Lauf."
+      }
     },
     {
       "id": "A22-P030",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P030.md",
+      "evidence_commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+        "scope": "Alle D-Pfade, zwölf Kriterien, Befundverweise und Register geprüft. Linux Node 24.24 und TS 6.0.3 19/23, verdoppelte VM-Antwort bestätigt. Leerfilterprobe nicht wiederholt."
+      }
     },
     {
       "id": "A22-P044",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P044.md",
+      "evidence_commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "e20623ae5897c51a44541fd94d3965628c9519f6",
+        "scope": "Alle D-Pfade, zwölf Kriterien, Befundverweise und Register geprüft. 9/19 abweichende Pins und Erstfehler, 7/7 Generatorausgaben zweimal bestätigt. Keine vollständige Observer-Suite."
+      }
     },
     {
       "id": "A22-P053",
@@ -262,18 +352,18 @@
     }
   ],
   "counts": {
-    "packages": 5,
-    "files": 26,
-    "lines": 2174,
-    "units": 5,
-    "criteria": 60,
-    "findings": 7,
-    "PASS": 42,
-    "FINDING": 15,
-    "N/A": 0,
+    "packages": 10,
+    "files": 53,
+    "lines": 4407,
+    "units": 10,
+    "criteria": 120,
+    "findings": 15,
+    "PASS": 68,
+    "FINDING": 48,
+    "N/A": 1,
     "BLOCKED": 3,
-    "cross_checked": 5
+    "cross_checked": 10
   },
-  "next": "A22-P025",
+  "next": "A22-P053",
   "overall_review": null
 }
