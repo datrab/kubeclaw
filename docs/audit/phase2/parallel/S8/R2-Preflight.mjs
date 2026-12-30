@@ -11,7 +11,7 @@ let mode,scenario
 cp.execFile=(bin,args,options,cb)=>{
  assert.equal(bin,'openclaw')
  const {name}=JSON.parse(args[args.indexOf('--params')+1])
- const item={runId:scenario==='foreign'?'other':'run',status:scenario==='failed'?'failed':'completed',output:scenario==='valid'?'PREFLIGHT_OK':'WRONG'}
+ const item={runId:scenario==='foreign'?'other':'run',status:scenario==='failed'?'failed':'completed',output:['valid','foreign'].includes(scenario)?'PREFLIGHT_OK':'WRONG'}
  const tasks=scenario==='empty'?[]:[item]
  const details=name==='sessions_spawn'?{status:'accepted',runId:'run',childSessionKey:'key'}:name==='agents_wait'?{completed:tasks}:{tasks}
  cb(null,{stdout:JSON.stringify({ok:true,output:{details}})})
