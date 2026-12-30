@@ -13,152 +13,310 @@
   "packages": [
     {
       "id": "A22-P016",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P016.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ],
+      "questions": [
+        "- K10 BLOCKED Reale Chartauswahl und Fehlererkennung an Originalproduzenten siehe AC-016-H. AC-016-S bestätigt nur den Selektor. Keine Aussage zur ausführbaren CRD-Abnahme bis zum vollständigen Linux-Lauf."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+        "result": "CROSS_CHECKED",
+        "scope": "25 D-Dateien, 3271 Zeilen, 40 PASS/19 FINDING/1 BLOCKED, 10 neue IDs. Q011 und DELIVERY-E2E-001 mit Release, GitOps und HTTP getrennt geprüft. V8 AC-016-S alle drei Eingaben, AC-024-V Paketdigest und fehlende Versionsdatei, AC-027-Leer, Pin-Links 25/4/4/9/4, Status-Pfadabweichung, AC-038-B 9/9 Byteabweichungen und einziger passender Anweisungsdigest namespace-controller. Quellenabgleich Helm-Override und fehlende Frist. Nicht wiederholt Node/Linux-Gesamtläufe, Helm, Typed-AST, Chart-/Git-Integrationen, 22 Upstream-Hashes, VM-Neupin. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P024",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P024.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+        "result": "CROSS_CHECKED",
+        "scope": "25 D-Dateien, 3271 Zeilen, 40 PASS/19 FINDING/1 BLOCKED, 10 neue IDs. Q011 und DELIVERY-E2E-001 mit Release, GitOps und HTTP getrennt geprüft. V8 AC-016-S alle drei Eingaben, AC-024-V Paketdigest und fehlende Versionsdatei, AC-027-Leer, Pin-Links 25/4/4/9/4, Status-Pfadabweichung, AC-038-B 9/9 Byteabweichungen und einziger passender Anweisungsdigest namespace-controller. Quellenabgleich Helm-Override und fehlende Frist. Nicht wiederholt Node/Linux-Gesamtläufe, Helm, Typed-AST, Chart-/Git-Integrationen, 22 Upstream-Hashes, VM-Neupin. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P027",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P027.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+        "result": "CROSS_CHECKED",
+        "scope": "25 D-Dateien, 3271 Zeilen, 40 PASS/19 FINDING/1 BLOCKED, 10 neue IDs. Q011 und DELIVERY-E2E-001 mit Release, GitOps und HTTP getrennt geprüft. V8 AC-016-S alle drei Eingaben, AC-024-V Paketdigest und fehlende Versionsdatei, AC-027-Leer, Pin-Links 25/4/4/9/4, Status-Pfadabweichung, AC-038-B 9/9 Byteabweichungen und einziger passender Anweisungsdigest namespace-controller. Quellenabgleich Helm-Override und fehlende Frist. Nicht wiederholt Node/Linux-Gesamtläufe, Helm, Typed-AST, Chart-/Git-Integrationen, 22 Upstream-Hashes, VM-Neupin. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P036",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P036.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+        "result": "CROSS_CHECKED",
+        "scope": "25 D-Dateien, 3271 Zeilen, 40 PASS/19 FINDING/1 BLOCKED, 10 neue IDs. Q011 und DELIVERY-E2E-001 mit Release, GitOps und HTTP getrennt geprüft. V8 AC-016-S alle drei Eingaben, AC-024-V Paketdigest und fehlende Versionsdatei, AC-027-Leer, Pin-Links 25/4/4/9/4, Status-Pfadabweichung, AC-038-B 9/9 Byteabweichungen und einziger passender Anweisungsdigest namespace-controller. Quellenabgleich Helm-Override und fehlende Frist. Nicht wiederholt Node/Linux-Gesamtläufe, Helm, Typed-AST, Chart-/Git-Integrationen, 22 Upstream-Hashes, VM-Neupin. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P038",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P038.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "01ffa603267eaebe8eaefeb39c843c30392f7915",
+        "result": "CROSS_CHECKED",
+        "scope": "25 D-Dateien, 3271 Zeilen, 40 PASS/19 FINDING/1 BLOCKED, 10 neue IDs. Q011 und DELIVERY-E2E-001 mit Release, GitOps und HTTP getrennt geprüft. V8 AC-016-S alle drei Eingaben, AC-024-V Paketdigest und fehlende Versionsdatei, AC-027-Leer, Pin-Links 25/4/4/9/4, Status-Pfadabweichung, AC-038-B 9/9 Byteabweichungen und einziger passender Anweisungsdigest namespace-controller. Quellenabgleich Helm-Override und fehlende Frist. Nicht wiederholt Node/Linux-Gesamtläufe, Helm, Typed-AST, Chart-/Git-Integrationen, 22 Upstream-Hashes, VM-Neupin. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P046",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P046.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+        "result": "CROSS_CHECKED",
+        "scope": "22 D-Dateien, 4343 Zeilen, 36 PASS/21 FINDING/3 BLOCKED, 8 neue IDs, S3-A04-P005-F02 verifiziert. Wiederholt P046 Node 10/10 Schema-Teilmenge, CLI-Quellenabgleich, P057 bsdtar 3.8.9 1/3 (CRLF und fehlendes --occurrence, GNU-Grenze bestätigt), P066 V8 Fragmentvergleich true/false/true/false, P076 OIDs/Index/3 Stanzas mit Mutationen und Mengentest, P091 Node drei ENOENT, Cutover 404, leere Visual-Liste und proof:[] grün, fehlender Proof rot, Unit 0/0 grün und 1/0 rot in V8. Nicht wiederholt Linux/GNU-Test, Gesamtplugins, Worker-Läufe, GPG/DEB/SQL, Provider/Scheduler/Browser. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P057",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P057.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+        "result": "CROSS_CHECKED",
+        "scope": "22 D-Dateien, 4343 Zeilen, 36 PASS/21 FINDING/3 BLOCKED, 8 neue IDs, S3-A04-P005-F02 verifiziert. Wiederholt P046 Node 10/10 Schema-Teilmenge, CLI-Quellenabgleich, P057 bsdtar 3.8.9 1/3 (CRLF und fehlendes --occurrence, GNU-Grenze bestätigt), P066 V8 Fragmentvergleich true/false/true/false, P076 OIDs/Index/3 Stanzas mit Mutationen und Mengentest, P091 Node drei ENOENT, Cutover 404, leere Visual-Liste und proof:[] grün, fehlender Proof rot, Unit 0/0 grün und 1/0 rot in V8. Nicht wiederholt Linux/GNU-Test, Gesamtplugins, Worker-Läufe, GPG/DEB/SQL, Provider/Scheduler/Browser. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P066",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P066.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "questions": [
+        "- K06 BLOCKED AC066-3 · Echte Persistenz und Wiederanlauf nach Kill nicht bestätigt. AC066-1 belegt Reihenfolge, keine fsync-Wirkung."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+        "result": "CROSS_CHECKED",
+        "scope": "22 D-Dateien, 4343 Zeilen, 36 PASS/21 FINDING/3 BLOCKED, 8 neue IDs, S3-A04-P005-F02 verifiziert. Wiederholt P046 Node 10/10 Schema-Teilmenge, CLI-Quellenabgleich, P057 bsdtar 3.8.9 1/3 (CRLF und fehlendes --occurrence, GNU-Grenze bestätigt), P066 V8 Fragmentvergleich true/false/true/false, P076 OIDs/Index/3 Stanzas mit Mutationen und Mengentest, P091 Node drei ENOENT, Cutover 404, leere Visual-Liste und proof:[] grün, fehlender Proof rot, Unit 0/0 grün und 1/0 rot in V8. Nicht wiederholt Linux/GNU-Test, Gesamtplugins, Worker-Läufe, GPG/DEB/SQL, Provider/Scheduler/Browser. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P076",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P076.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Restgrenzen und Empfehlungen gemäss Bericht."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+        "result": "CROSS_CHECKED",
+        "scope": "22 D-Dateien, 4343 Zeilen, 36 PASS/21 FINDING/3 BLOCKED, 8 neue IDs, S3-A04-P005-F02 verifiziert. Wiederholt P046 Node 10/10 Schema-Teilmenge, CLI-Quellenabgleich, P057 bsdtar 3.8.9 1/3 (CRLF und fehlendes --occurrence, GNU-Grenze bestätigt), P066 V8 Fragmentvergleich true/false/true/false, P076 OIDs/Index/3 Stanzas mit Mutationen und Mengentest, P091 Node drei ENOENT, Cutover 404, leere Visual-Liste und proof:[] grün, fehlender Proof rot, Unit 0/0 grün und 1/0 rot in V8. Nicht wiederholt Linux/GNU-Test, Gesamtplugins, Worker-Läufe, GPG/DEB/SQL, Provider/Scheduler/Browser. Keine Korrekturen."
       }
     },
     {
       "id": "A22-P091",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P091.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "questions": [
+        "- K06 BLOCKED AC091-4 unten · Persistierter Report und Recovery nur als Assertions verfolgt.",
+        "- K08 BLOCKED AC091-4 · Tokenprüfungen und geplante Denial-Assertions ersetzen keine isolierte Laufkontrolle."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "500546b219bb58ffe89b62774caaa8bb171dbc2c",
+        "result": "CROSS_CHECKED",
+        "scope": "22 D-Dateien, 4343 Zeilen, 36 PASS/21 FINDING/3 BLOCKED, 8 neue IDs, S3-A04-P005-F02 verifiziert. Wiederholt P046 Node 10/10 Schema-Teilmenge, CLI-Quellenabgleich, P057 bsdtar 3.8.9 1/3 (CRLF und fehlendes --occurrence, GNU-Grenze bestätigt), P066 V8 Fragmentvergleich true/false/true/false, P076 OIDs/Index/3 Stanzas mit Mutationen und Mengentest, P091 Node drei ENOENT, Cutover 404, leere Visual-Liste und proof:[] grün, fehlender Proof rot, Unit 0/0 grün und 1/0 rot in V8. Nicht wiederholt Linux/GNU-Test, Gesamtplugins, Worker-Läufe, GPG/DEB/SQL, Provider/Scheduler/Browser. Keine Korrekturen."
       }
     },
     {
@@ -326,17 +484,31 @@
       }
     }
   ],
-  "next_package": "A22-P016",
+  "next_package": null,
   "counts": {
-    "packages": 5,
-    "files": 35,
-    "lines": 3254,
-    "units": 5,
-    "criteria": 60,
-    "PASS": 39,
-    "FINDING": 12,
-    "BLOCKED": 7,
+    "packages": 15,
+    "files": 82,
+    "lines": 10868,
+    "units": 15,
+    "criteria": 180,
+    "PASS": 115,
+    "FINDING": 52,
+    "BLOCKED": 11,
     "N/A": 2,
-    "findings": 5
+    "findings": 23
+  },
+  "main_delta": {
+    "head": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "ahead": 4,
+    "changed": 39,
+    "own_paths_changed": 0,
+    "note": "Getrennt von D. Browser- und HTTP-Runtime, Remote-Plan-Service, Rollenauslieferung und Chart geändert. Keine Übertragung der Prüfungen auf main."
+  },
+  "team": {
+    "Atlas": "P016,024,027,036,038",
+    "Lumen": "P046,057,066,076,091",
+    "Hauptagent": "P096,101,109,116,152, P076 Index und Signatur, P091 Baselines, Integration",
+    "Iris": "Unabhängige Gegenprüfung, keine Autorenschaft",
+    "recovery": "Executorstillstand bei allen drei Subagenten. Aufrufe abgebrochen und über andere Werkzeuge fortgesetzt. Beim Aufräumen lokaler Windows-Executor nicht mehr erreichbar. Löschung t06work unbestätigt. Remote-Tempdaten entfernt. AC066-3 ohne Retry. Keine t06lumen-Verzeichnisse oder sichtbaren CWD-Treffer, 149 CWD nicht lesbar, Prozessende unbestätigt."
   }
 }
