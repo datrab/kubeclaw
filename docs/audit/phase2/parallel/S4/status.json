@@ -2,9 +2,9 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "previous_status": "c05c57aa14b27110eb6be71a400a53734e9006fa",
-  "state": "PENDING_REVIEW",
-  "next_package": "A11-P006",
+  "previous_status": "61beba7bf487bddd98498672907c814d720e74ea",
+  "state": "CROSS_CHECKED",
+  "next_package": null,
   "packages": [
     {
       "id": "A03-P020",
@@ -550,11 +550,16 @@
     },
     {
       "id": "A11-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A11-P006.md",
       "evidence_commit": "c05c57aa14b27110eb6be71a400a53734e9006fa",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung offen.",
+      "review": {
+        "reviewer": "review",
+        "commit": "c05c57aa14b27110eb6be71a400a53734e9006fa",
+        "result": "CROSS_CHECKED",
+        "scope": "review · A11-P006 bestätigt, 5 PASS/7 FINDING. Auf Nova Q 1/1 und 1/2, E alle Varianten, G drei --check und Parität 15/9/8/4 wiederholt. Keine separaten Generator-Mutationen, AJV-Einzelprüfungen, S oder Modell. A11 gesamt 4 Pakete, 39 Dateien, 5245 Zeilen, 26 PASS 22 FINDING, 7 P2 3 P3."
+      },
+      "remaining": "Grenzen und Befunde gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -750,7 +755,7 @@
         "reviewer": "review",
         "commit": "f424dec6994fe918ad7137410d949ade0e84103d",
         "result": "CROSS_CHECKED",
-        "scope": "review · 1 D-OID/8 Zeilen, 4 PASS 4 FINDING 4 N/A, 1 P3. Eigener R zeigt 16/16 und 23/32 inkl. 9 weitere, Builder/Worker/Rolle und Q019 abgeglichen, kein Bundle gebaut."
+        "scope": "review · Gesamtprüfung 6099af03725960d399f920ce6bc074088b56de5b. Vier unveränderte Belege samt Registern, 26 D-OIDs/1157 Zeilen, 23 PASS 21 FINDING 4 N/A, 10 F (7 P2 3 P3). Nova AC1301-R und AC1306-V mit AJV gegen Parser wiederholt. Buster Node 26.15.0 isoliert AC1313-R realer Playwright-CLI-Reporter inkl. Pflichtliste, Umsortierung und synthetischer Gegenfälle, AC1318-V alle vier Vektoren, je vier Dateien, 30000 statt 2000 ms bestätigt. Keine erneuten Chromium-/Go-/tsc-/HEAD-Suiten dieser Gruppe, keine Jobausführung."
       },
       "remaining": "Grenzen und Befunde gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -774,11 +779,16 @@
     },
     {
       "id": "A13-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A13-P006.md",
       "evidence_commit": "59b4023be1a5fbff3f44ce03747dacce3c3b5d5b",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung offen.",
+      "review": {
+        "reviewer": "review",
+        "commit": "59b4023be1a5fbff3f44ce03747dacce3c3b5d5b",
+        "result": "CROSS_CHECKED",
+        "scope": "review · Gesamtprüfung 6099af03725960d399f920ce6bc074088b56de5b. Vier unveränderte Belege samt Registern, 26 D-OIDs/1157 Zeilen, 23 PASS 21 FINDING 4 N/A, 10 F (7 P2 3 P3). Nova AC1301-R und AC1306-V mit AJV gegen Parser wiederholt. Buster Node 26.15.0 isoliert AC1313-R realer Playwright-CLI-Reporter inkl. Pflichtliste, Umsortierung und synthetischer Gegenfälle, AC1318-V alle vier Vektoren, je vier Dateien, 30000 statt 2000 ms bestätigt. Keine erneuten Chromium-/Go-/tsc-/HEAD-Suiten dieser Gruppe, keine Jobausführung."
+      },
+      "remaining": "Grenzen und Befunde gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -801,11 +811,16 @@
     },
     {
       "id": "A13-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A13-P013.md",
       "evidence_commit": "6764f35796f6b4b55f285ebba189cada2868d0b7",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung offen.",
+      "review": {
+        "reviewer": "review",
+        "commit": "6764f35796f6b4b55f285ebba189cada2868d0b7",
+        "result": "CROSS_CHECKED",
+        "scope": "review · Gesamtprüfung 6099af03725960d399f920ce6bc074088b56de5b. Vier unveränderte Belege samt Registern, 26 D-OIDs/1157 Zeilen, 23 PASS 21 FINDING 4 N/A, 10 F (7 P2 3 P3). Nova AC1301-R und AC1306-V mit AJV gegen Parser wiederholt. Buster Node 26.15.0 isoliert AC1313-R realer Playwright-CLI-Reporter inkl. Pflichtliste, Umsortierung und synthetischer Gegenfälle, AC1318-V alle vier Vektoren, je vier Dateien, 30000 statt 2000 ms bestätigt. Keine erneuten Chromium-/Go-/tsc-/HEAD-Suiten dieser Gruppe, keine Jobausführung."
+      },
+      "remaining": "Grenzen und Befunde gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -829,11 +844,16 @@
     },
     {
       "id": "A13-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A13-P018.md",
       "evidence_commit": "6099af03725960d399f920ce6bc074088b56de5b",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung offen.",
+      "review": {
+        "reviewer": "review",
+        "commit": "6099af03725960d399f920ce6bc074088b56de5b",
+        "result": "CROSS_CHECKED",
+        "scope": "review · Gesamtprüfung 6099af03725960d399f920ce6bc074088b56de5b. Vier unveränderte Belege samt Registern, 26 D-OIDs/1157 Zeilen, 23 PASS 21 FINDING 4 N/A, 10 F (7 P2 3 P3). Nova AC1301-R und AC1306-V mit AJV gegen Parser wiederholt. Buster Node 26.15.0 isoliert AC1313-R realer Playwright-CLI-Reporter inkl. Pflichtliste, Umsortierung und synthetischer Gegenfälle, AC1318-V alle vier Vektoren, je vier Dateien, 30000 statt 2000 ms bestätigt. Keine erneuten Chromium-/Go-/tsc-/HEAD-Suiten dieser Gruppe, keine Jobausführung."
+      },
+      "remaining": "Grenzen und Befunde gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -3079,16 +3099,16 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 79,
+    "cross_checked": 83,
     "open": 64,
-    "pending_review": 4,
-    "checked_files": 471,
-    "lines": 518861,
-    "bytes": 18979556,
+    "pending_review": 0,
+    "checked_files": 508,
+    "lines": 522302,
+    "bytes": 19141388,
     "criteria": {
-      "PASS": 577,
+      "PASS": 601,
       "N/A": 70,
-      "FINDING": 276,
+      "FINDING": 300,
       "BLOCKED": 25
     },
     "in_progress": 0
@@ -3096,10 +3116,10 @@
   "last_heads_before_status": {
     "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
     "audit/phase-0-fc0d0764": "ae155b027b878603d8168cd9b0152c967f895708",
-    "audit/p2-7c07daa1-s1": "bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c",
+    "audit/p2-7c07daa1-s1": "77767165b908d904c6348c09318573d543c5d4d1",
     "audit/p2-7c07daa1-s2": "6b644b6e15077df8999b29751d6e81c62560f827",
     "audit/p2-7c07daa1-s3": "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
-    "audit/p2-7c07daa1-s4": "c05c57aa14b27110eb6be71a400a53734e9006fa",
+    "audit/p2-7c07daa1-s4": "61beba7bf487bddd98498672907c814d720e74ea",
     "audit/p2-7c07daa1-s5": "a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6"
   },
   "review_summary_previous": "Unabhängiges Gesamturteil CROSS_CHECKED für alle 24 S4-Berichte und Register am gemeinsamen Stand fd41a95da7396b5ec6f923662c8327e3c918822f. K11 und Verlauf A04-P013 korrigiert, übrige 30 geprüfte Dateien einschliesslich Neubewertung und vier CSV unverändert zu 73d9d21d. 135/135 D-OIDs direkt über GitHub gegen Basis, 29’182 Zeilen, 900’002 Bytes, vollständige Pfade, 288 K, 191 PASS / 45 FINDING / 24 BLOCKED / 28 N/A, 20 lokale Befunde und 7 Issue-Verweise. Alle Urteilsänderungen nachgezählt. Nachbarspitzen c26e248e/edca84fb/f7ddba43/15be9100 unverändert, nach S4-Bestätigung A03 28/28, A04 28/28, A05 7/7, A06 3/3. DT-Labs-Urteile tragen im ausdrücklich begrenzten Umfang, Jobvorschläge bleiben Empfehlungen. Unabhängig wiederholt u.a. Generator/Drift, Ajv-Fehler und Aliaslauf, TS/Go, alle 48 Erweiterungen, Profile, Manifest, 9 Upgradekombinationen, Diagnostik, Registry, Blob/Fencing, Inventory, zuvor ACK, Journal, CLI, PGlite/Fachproben. Neu PGlite Projekt not_started und fehlendes Projekt/Session ohne Auftrag, Go-Falschpin Exit 1 ohne Meldung und ohne Ziel, lokale runc 1.6.0 mit Tags und kubeconform v0.8.0, npm-Baumgrössen. Nicht wiederholt sämtliche 38 AC13-R2-Ausführungen, komplette Worker-/Prism-Suiten, DB-Dump/Restore, Helm, npm-Neuinstallation und alle Go-Builds. Kein Live-, Last-, Image-, Kernelpool- oder Clusterbeleg. Keine fachliche Gesamtfreigabe.",
@@ -4059,23 +4079,114 @@
     "heads": {
       "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
       "audit/phase-0-fc0d0764": "ae155b027b878603d8168cd9b0152c967f895708",
-      "audit/p2-7c07daa1-s1": "bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c",
+      "audit/p2-7c07daa1-s1": "77767165b908d904c6348c09318573d543c5d4d1",
       "audit/p2-7c07daa1-s2": "6b644b6e15077df8999b29751d6e81c62560f827",
       "audit/p2-7c07daa1-s3": "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
-      "audit/p2-7c07daa1-s4": "c05c57aa14b27110eb6be71a400a53734e9006fa",
+      "audit/p2-7c07daa1-s4": "61beba7bf487bddd98498672907c814d720e74ea",
       "audit/p2-7c07daa1-s5": "a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6"
     },
     "central_reviewed": [
       "A01",
       "A02"
     ],
-    "result": "353/353 eindeutige Vorgänger A03–09 und A15–21. 119/119 Belegcommits aufgelöst, Prüfurteil und SHA abgeglichen. A01-P001 K08 verbleibt bei S1.",
+    "result": "353/353 eindeutige Vorgänger A03–09 und A15–21. 119/119 Belegcommits aufgelöst, Prüfurteil und SHA abgeglichen. A01-P001 K08 verbleibt bei S1. Commitvergleich an den Einstiegsspitzen bestätigt Abstammung und unveränderte Berichte. A10 5/5 und A12 15/15 separat gegen Beleg-SHA und Berichtsinhalt geprüft.",
     "missing_by_area": {
       "A10": [],
       "A12": []
     },
     "drift": "D → 09a8fe8d betrifft im Auftrag network-http-runtime.ts und production.ts. Keine Übertragung auf E.",
-    "recheck": "A11 nach A10, A13 nach A12. Keine A22–24."
+    "recheck": "HALT nach angefordertem S4-Teilumfang. Keine weiteren Gebiete begonnen.",
+    "initial_heads": {
+      "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "audit/phase-0-fc0d0764": "7c7895ff8dbcde3c8ac7b89e19ec2dd822e0f415",
+      "audit/p2-7c07daa1-s1": "858f3252cdd54deff4ac4f05b171067a333e0d1f",
+      "audit/p2-7c07daa1-s2": "025aade606b2e9e41bb994a9978f2ccbdacb247a",
+      "audit/p2-7c07daa1-s3": "6365dedba6bcc09f759143ab95ec4ff4910613fe",
+      "audit/p2-7c07daa1-s4": "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+      "audit/p2-7c07daa1-s5": "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
+    },
+    "confirmed": {
+      "A10-P004": {
+        "report": "docs/audit/phase2/parallel/S2/A10-P004.md",
+        "commit": "20d28839ef64f9cb3b343143be6f2a8280f3d5be"
+      },
+      "A12-P007": {
+        "report": "docs/audit/phase2/parallel/S2/A12-P007.md",
+        "commit": "dff4e9adf310a3f99cfae3535b35b4dd56d8f439"
+      },
+      "A12-P008": {
+        "report": "docs/audit/phase2/parallel/S2/A12-P008.md",
+        "commit": "f2d825961e21f0af738f727edf57c5c590a3d40b"
+      },
+      "A12-P015": {
+        "report": "docs/audit/phase2/parallel/S2/A12-P015.md",
+        "commit": "e2e79ff5f9ac2546ddb4bfcda82a9a8d68c69524"
+      },
+      "A10-P002": {
+        "report": "docs/audit/phase2/parallel/S3/A10-P002.md",
+        "commit": "30a55826d56c3bcd9dc296faf0b2c307fdd1d0da"
+      },
+      "A12-P001": {
+        "report": "docs/audit/phase2/parallel/S3/A12-P001.md",
+        "commit": "20a9b4b54c7f8c88b0af0af2d77b66345eeec327"
+      },
+      "A12-P010": {
+        "report": "docs/audit/phase2/parallel/S3/A12-P010.md",
+        "commit": "4f65f5a50f07892086f2c494049e9c1f54ac8b38"
+      },
+      "A12-P011": {
+        "report": "docs/audit/phase2/parallel/S3/A12-P011.md",
+        "commit": "4e60e6fc6b86a68db6eddc537b7b50614e27bec6"
+      },
+      "A10-P001": {
+        "report": "docs/audit/phase2/parallel/S1/A10-P001.md",
+        "commit": "4c3ab39616edeac602d4a7772312549f12712041"
+      },
+      "A12-P002": {
+        "report": "docs/audit/phase2/parallel/S1/A12-P002.md",
+        "commit": "0941741a13d66cce8186f0248ec3a46441272492"
+      },
+      "A12-P005": {
+        "report": "docs/audit/phase2/parallel/S1/A12-P005.md",
+        "commit": "932564017f192b1447e75cb29e2a4b758424bb74"
+      },
+      "A12-P009": {
+        "report": "docs/audit/phase2/parallel/S1/A12-P009.md",
+        "commit": "356e9c8db4bdee8f95618b83ba882f485af2e6ae"
+      },
+      "A10-P003": {
+        "report": "docs/audit/phase2/parallel/S4/A10-P003.md",
+        "commit": "2a839dc4317f735aa58617f90209b509a7b706cc"
+      },
+      "A12-P006": {
+        "report": "docs/audit/phase2/parallel/S4/A12-P006.md",
+        "commit": "3370c0e216a8726e4a2dd33e304e04273e14f820"
+      },
+      "A12-P013": {
+        "report": "docs/audit/phase2/parallel/S4/A12-P013.md",
+        "commit": "3ac1c1e171e9178ec051cc307b54c7d0ee353ec8"
+      },
+      "A12-P014": {
+        "report": "docs/audit/phase2/parallel/S4/A12-P014.md",
+        "commit": "1f09b13e474dfdd808bda781558f4d40ae0d3512"
+      },
+      "A10-P005": {
+        "report": "docs/audit/phase2/parallel/S5/A10-P005.md",
+        "commit": "743385578e9e65131bdbbb8c77020882d5e7fdc8"
+      },
+      "A12-P003": {
+        "report": "docs/audit/phase2/parallel/S5/A12-P003.md",
+        "commit": "a1dbe53bbf2332973ad2cdc169ebfb83da85daad"
+      },
+      "A12-P004": {
+        "report": "docs/audit/phase2/parallel/S5/A12-P004.md",
+        "commit": "70d0292ab559fee5caa272f1f247af32a0a8b79f"
+      },
+      "A12-P012": {
+        "report": "docs/audit/phase2/parallel/S5/A12-P012.md",
+        "commit": "bd311be4889d00da778dbd856bf4755e98e311d8"
+      }
+    }
   },
   "review_summary": {
     "cba44d590f9a08cfd353d0745a6b05add43097e6": "GESAMTURTEIL BESTÄTIGT an cba44d590f9a08cfd353d0745a6b05add43097e6, Zuordnung im Status c5402159 geprüft. 27/27 Berichte, 137 D-OIDs, 471143 Zeilen, 17124334 Bytes, 324/324 K (198 PASS, 102 FINDING, 24 N/A, 0 BLOCKED), Register mit 2 P1, 13 P2, 4 P3. Alle Beanstandungen einschliesslich K03 Retention, K06 Replay und AC-T erledigt. Selbst wiederholt: AC-H alle 210 Paare, AC-V 84 Projektionen, AC-R 63 Manifeste+21 Quittungen samt 12 kontrafaktischen Feldern, AC-I 1931 Ressourcen und alle 252 Negativkontrollen, AC-T 12/13 und sechs isolierte Fälle, AC-W statisch. A09 alle drei Live-Function-Tests unverändert erfolgreich, Case-Protokoll und Zusatzreferenz, 685-Zeichen-Duplikat, Grenztest flach/verschachtelt, Delivery-Integration samt v2/v3, falscher Quittung, doppelt/leer. A21 P007 R/M/D/V, P111 O alle sechs Fälle und C, Native unter UID1000 3/5 und isoliert UID0 5/5, P119-R/W und drei originale Release-Tests inkl. Helm bestätigt. Nicht separat wiederholt TSC, alle weiteren Mutationsvarianten, P111-N API/Ops, vollständige CLI ausser P122/P103 (je ETIMEDOUT), keine Live-/Registry-/Recovery-Proben. Dein golog zeigt mittlerweile zusätzlich P088 timeout und P083 CLI erfolgreich ohne Delta. Keine offene Beanstandung, keine Produktfreigabe."
@@ -4084,16 +4195,20 @@
     "210df383c9c6263baffcf3aeec0c26b8ef5b22d1": "27/27 D-OIDs, 36/36 K, 8 Befunde, Querreferenzen und CSV kontrolliert. K07/08 und V-Korrektur bestätigt. R/M/D aus vollständigen D-Quellen, 12+3 Einzelentnahmen V, W (4 vs. 3 Schreibziele), R (Slottausch, leeres Paar mit/ohne Pflichtbundle) in V8 mit JSON-Adapter, Redirectzweige mit Fake-Transport nachvollzogen. P111-O foreign in beiden Modi mit eigener Bash-Attrappe auf Node 24.24.0 passed 1/1. Nicht wiederholt O positiv/failed, C/N/T, P119-T und reale Registry-, Cluster- oder Deploymentprüfungen. Kein Produktfreigabeurteil.",
     "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c": "26 D-OIDs, 36 Kriterien, 8 Befunde, CSV und korrigierte Querverweise bestätigt. Eigene Node-Wiederholungen für Case-Protocol und Marker, 685-Zeichen-Duplikat, flach gegenüber verschachtelt bei P008 und Delivery-Integration P011 mit v2/v3, +1 Byte, doppelt und leer, vier Implementierungsreads. Kein Core-Retry, keine weiteren TSC/HTTP/Adapterläufe. P004 K06 bleibt BLOCKED."
   },
-  "delivery": "14 Berichte gesichert · Gegenprüfung der letzten vier Belege und Gruppenabschluss offen",
+  "delivery": "A10–A14 · 14/14 unabhängig bestätigt · 83/147 · HALT",
   "completed_scope": [
     "A10-P003",
     "A11-P004",
+    "A11-P006",
     "A11-P008",
     "A11-P015",
     "A12-P006",
     "A12-P013",
     "A12-P014",
     "A13-P001",
+    "A13-P006",
+    "A13-P013",
+    "A13-P018",
     "A14-P002",
     "A14-P006"
   ],
@@ -4180,5 +4295,44 @@
     "review_summary": {
       "cba44d590f9a08cfd353d0745a6b05add43097e6": "GESAMTURTEIL BESTÄTIGT an cba44d590f9a08cfd353d0745a6b05add43097e6, Zuordnung im Status c5402159 geprüft. 27/27 Berichte, 137 D-OIDs, 471143 Zeilen, 17124334 Bytes, 324/324 K (198 PASS, 102 FINDING, 24 N/A, 0 BLOCKED), Register mit 2 P1, 13 P2, 4 P3. Alle Beanstandungen einschliesslich K03 Retention, K06 Replay und AC-T erledigt. Selbst wiederholt: AC-H alle 210 Paare, AC-V 84 Projektionen, AC-R 63 Manifeste+21 Quittungen samt 12 kontrafaktischen Feldern, AC-I 1931 Ressourcen und alle 252 Negativkontrollen, AC-T 12/13 und sechs isolierte Fälle, AC-W statisch. A09 alle drei Live-Function-Tests unverändert erfolgreich, Case-Protokoll und Zusatzreferenz, 685-Zeichen-Duplikat, Grenztest flach/verschachtelt, Delivery-Integration samt v2/v3, falscher Quittung, doppelt/leer. A21 P007 R/M/D/V, P111 O alle sechs Fälle und C, Native unter UID1000 3/5 und isoliert UID0 5/5, P119-R/W und drei originale Release-Tests inkl. Helm bestätigt. Nicht separat wiederholt TSC, alle weiteren Mutationsvarianten, P111-N API/Ops, vollständige CLI ausser P122/P103 (je ETIMEDOUT), keine Live-/Registry-/Recovery-Proben. Dein golog zeigt mittlerweile zusätzlich P088 timeout und P083 CLI erfolgreich ohne Delta. Keine offene Beanstandung, keine Produktfreigabe."
     }
+  },
+  "scope_A10_A14": {
+    "ids": [
+      "A10-P003",
+      "A12-P006",
+      "A12-P013",
+      "A12-P014",
+      "A14-P002",
+      "A14-P006",
+      "A11-P004",
+      "A11-P006",
+      "A11-P008",
+      "A11-P015",
+      "A13-P001",
+      "A13-P006",
+      "A13-P013",
+      "A13-P018"
+    ],
+    "files": 117,
+    "lines": 11154,
+    "blocks": 14,
+    "criteria": {
+      "PASS": 81,
+      "FINDING": 81,
+      "N/A": 6,
+      "BLOCKED": 0
+    },
+    "findings": {
+      "P1": 3,
+      "P2": 27,
+      "P3": 9
+    },
+    "review": {
+      "commit": "c05c57aa14b27110eb6be71a400a53734e9006fa",
+      "result": "CROSS_CHECKED",
+      "reviewer": "review",
+      "scope": "Alle 14 Originalbelege unverändert inkl. korrigiertem A14-P006, 117 D-OIDs, 11154 Zeilen, 14 Einheiten, 168 K = 81 PASS 81 FINDING 6 N/A 0 BLOCKED. CSV eindeutige 14/117/39/8 Schlüssel und Spalten korrekt, 3 P1 27 P2 9 P3, 31 REPRODUCED 8 STATIC. Keine technische Freigabe. Einzelwiederholungen und Grenzen im jeweiligen review.scope."
+    },
+    "remaining": "Keine Produktfreigabe. Q012 bei Konsolidierung als bestätigte Vertragslücke übertragen. Historische BLOCKED bleiben bestehen. Grenzen je Bericht, darunter zwei Ops-Timeouts bei A14."
   }
 }
