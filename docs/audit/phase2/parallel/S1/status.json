@@ -885,10 +885,11 @@
     },
     {
       "id": "A21-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A21-P001.md",
+      "evidence_commit": "9691cadad7eb5ec87e2ce7d6e3c8d30322552fee",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P004",
@@ -1493,7 +1494,7 @@
       "review": null
     }
   ],
-  "next": "A09-P006 und A21-P001/004. Nur 28 Pakete A09/A21. 129/129 D-Blobs geprüft. Keine Konsolidierung.",
+  "next": "Gegenprüfung A21-P001. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
