@@ -1,5 +1,9 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
 A22-P002,A22,Artefakte · tests/verification/e2e/fixtures/nginx-project/.swarm/visual,1,0,23727,ARTIFACT,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P002.md,Gegenprüfung siehe status.json
+A22-P020,A22,scripts/tests/cronjob,2,120,8845,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P020.md,Gegenprüfung siehe status.json
+A22-P040,A22,scripts/tests/local,1,43,3863,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P040.md,Gegenprüfung siehe status.json
+A22-P055,A22,scripts/tests/service,1,21,1345,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P055.md,Gegenprüfung siehe status.json
+A22-P056,A22,scripts/tests/suite,1,28,1215,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P056.md,Gegenprüfung siehe status.json
 A22-P062,A22,tests/documentation,12,1411,94353,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P062.md,Gegenprüfung siehe status.json
 A22-P065,A22,tests/fixtures,12,221,12810,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P065.md,Gegenprüfung siehe status.json
 A22-P150,A22,tests/verification/reliability/fixtures/legacy-review-cache,4,390,24613,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T08/A22-P150.md,Gegenprüfung siehe status.json
