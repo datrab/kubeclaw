@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+DELIVERY-E2E-001,open,A22,VERIFY,"Standard und E2E haben unterschiedliche Prüfketten (1.1 und 1.5).","T01 A22-P107 und A22-P121. Wiederverwendete Capability-Ergebnisse und Fixture-Marker belegen keinen externen Erfolg derselben Revision. Freigabe-Digest an Deployment und beobachtete Funktion binden. Kein Live-Lauf."
