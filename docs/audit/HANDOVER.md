@@ -27,14 +27,21 @@ Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 End
 
 ## AX41 · Folgeauftrag für Phase 6, Umsetzung nach separater Freigabe
 
+Wir bereinigen den bestehenden AX41 im laufenden Bestand. ClawDeck und Kinea haben Vorrang vor einem Serverwechsel oder einer Installer-Generalprobe.
+
 Ziel ist ein bereinigter Host, auf dem Kubernetes die verfügbare Workload-Kapazität steuert. Die bisherige manuelle Aufteilung zwischen Host-Workern und Kubernetes soll nach der Migration entfallen. Die cgroups von Betriebssystem, Kubelet und Container-Runtime bleiben erhalten.
 
-1. Vor Änderungen die wirksamen CPU- und RAM-Grenzen, systemd-Slices, Kubelet-Reservierungen, Host-Prozesse und ihre Konfigurationsquellen erfassen. Verbraucher, aktuelle Node-Kapazität, Allocatable und Lastspitzen dokumentieren. Frühere Zahlen nicht ungeprüft übernehmen.
-2. Jeden verbliebenen Host-Worker und seine Timer, Startskripte und Daten einem Verantwortlichen zuordnen. Erst nach belegtem Ersatz und abgearbeiteten Aufträgen stilllegen. Betriebssystem, Kubernetes-Dienste und notwendige Reserven für Lastspitzen berücksichtigen.
-3. Nach gesichertem Rückweg obsolete Sonderlimits an der wirksamen Quelle entfernen. Zugehörige Konfigurationen, Automatisierungen, Anleitungen und Fallbacks nach erfolgreicher Migration bereinigen. Keine zweite Ressourcenverwaltung einführen.
-4. Vorher und nachher Allocatable, Job-Parallelität, Wartezeiten, Speicherdruck und Stabilität der Systemdienste unter vergleichbarer Last prüfen. Nach Neustart prüfen, dass keine Altlimits zurückkehren. Bei instabilen Systemdiensten oder verlorenen Jobs auf den gesicherten Stand zurückgehen.
+1. Den Host-Agenten für die Verwaltung des AX41 über den bestehenden Ops-MCP einrichten. Benötigte Verwaltungsaktionen und Rechte festlegen. Als Abnahme einen Statusabruf, eine reversible Verwaltungsaktion und eine abgewiesene unzulässige Aktion über MCP prüfen. Akteur, Host, Aktion und Ergebnis müssen nachvollziehbar sein. Den Host-Agenten beim Abbau der bisherigen Pipeline-Worker erhalten.
+2. Vor Änderungen die wirksamen CPU- und RAM-Grenzen, systemd-Slices, Kubelet-Reservierungen, Host-Prozesse und ihre Konfigurationsquellen erfassen. Verbraucher, aktuelle Node-Kapazität, Allocatable und Lastspitzen dokumentieren. Frühere Zahlen nicht ungeprüft übernehmen.
+3. Jeden verbliebenen Host-Worker und seine Timer, Startskripte und Daten einem Verantwortlichen zuordnen. Erst nach belegtem Ersatz und abgearbeiteten Aufträgen stilllegen. Betriebssystem, Kubernetes-Dienste und notwendige Reserven für Lastspitzen berücksichtigen.
+4. Nach gesichertem Rückweg obsolete Sonderlimits an der wirksamen Quelle entfernen. Zugehörige Konfigurationen, Automatisierungen, Anleitungen und Fallbacks nach erfolgreicher Migration bereinigen. Keine zweite Ressourcenverwaltung einführen.
+5. Vorher und nachher Allocatable, Job-Parallelität, Wartezeiten, Speicherdruck und Stabilität der Systemdienste unter vergleichbarer Last prüfen. Nach Neustart prüfen, dass keine Altlimits zurückkehren. Bei instabilen Systemdiensten oder verlorenen Jobs auf den gesicherten Stand zurückgehen.
 
 Dies ist ein Planungsauftrag. Während des Audits bleiben Host und Cluster unverändert.
+
+### Späterer Serverwechsel · zurückgestellt
+
+Erst wenn die Kinea-Plattform stabil läuft, Backups eingerichtet sind und die Wiederherstellung geprüft ist, den Wechsel separat planen. Einen neuen Server automatisiert über die Infrastruktur provisionieren, die Umgebung parallel aufbauen und Daten sowie Funktionen prüfen. Erst nach erfolgreicher Abnahme und geklärtem Rückweg umschalten. Der bestehende AX41 bleibt bis dahin in Betrieb. Diese Arbeiten sind keine Voraussetzung für ClawDeck, Kinea oder die AX41-Bereinigung.
 
 ## Phase 2 · zentraler Basisstand vor der Parallelisierung
 
