@@ -577,7 +577,7 @@
       "id": "A11-P016",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A11-P016.md",
-      "evidence_commit": "a1b2a9d52861b530d396439768b5dfa63b36ed39",
+      "evidence_commit": "564e9d64cdfabfc910c23e23de7503350e43fd17",
       "review": null,
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
@@ -5260,7 +5260,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A11-P011 / P012",
+  "next": "A11-P011 und P012",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
