@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A09-P007",
+  "next": "A21-P009",
   "packages": [
     {
       "id": "A03-P002",
@@ -451,8 +451,38 @@
     },
     {
       "id": "A09-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A09-P003.md",
+      "evidence_commit": "f7a6962ac068e53b67c5be1489df3f8a3a7167a1",
+      "review": {
+        "commit": "f7a6962ac068e53b67c5be1489df3f8a3a7167a1",
+        "result": "CROSS_CHECKED",
+        "reviewer": "kontrolle",
+        "scope": "K01–12, 5 PASS, 6 FINDING, K09 BLOCKED. F01, Q014 und D-OIDs abgeglichen. Node 24.24 mit künstlichem invoke. Leere Ergebnisse und Änderung jeweils zweimal succeeded, Reihenfolge git.commit → state.append → artifacts.write, Teilmenge request_fix und zweimal STAGE_REMEDIATION_UNDECLARED:sync. Duplikat und fehlende Bindung abgelehnt. AC-D an operations.ts und stage.ts gegengeprüft, kein zweiter echter Git-Lauf. Eigene Integration vor Aktivierung an Workspace-Auflösung gescheitert."
+      },
+      "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K09"
+      ]
+    },
+    {
+      "id": "A09-P007",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A09-P007.md",
       "evidence_commit": null,
       "review": null,
       "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
@@ -475,20 +505,27 @@
       ]
     },
     {
-      "id": "A09-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
-    },
-    {
       "id": "A09-P013",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A09-P013.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A10-P002",
@@ -2272,17 +2309,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 47,
-    "files": 249,
-    "lines": 28793,
-    "bytes": 1690394,
+    "packages": 49,
+    "files": 265,
+    "lines": 30862,
+    "bytes": 1765253,
     "criteria": {
-      "FINDING": 200,
-      "PASS": 281,
-      "BLOCKED": 74,
-      "N/A": 9
+      "FINDING": 214,
+      "PASS": 289,
+      "BLOCKED": 75,
+      "N/A": 10
     },
-    "findings": 69
+    "findings": 73
   },
   "gate": {
     "scope": "A09 A21 · A01/A02 zentral REVIEWED. A01-P001 K08 bleibt S1. 731 eindeutige Zuweisungen.",
@@ -2617,16 +2654,17 @@
       "findings": 11
     },
     "A09": {
-      "packages": 1,
-      "files": 10,
-      "lines": 292,
-      "bytes": 12955,
+      "packages": 3,
+      "files": 26,
+      "lines": 2361,
+      "bytes": 87814,
       "criteria": {
-        "PASS": 5,
-        "FINDING": 6,
-        "BLOCKED": 1
+        "PASS": 13,
+        "FINDING": 20,
+        "BLOCKED": 2,
+        "N/A": 1
       },
-      "findings": 1
+      "findings": 5
     },
     "A21": {
       "packages": 3,
