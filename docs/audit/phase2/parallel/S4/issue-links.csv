@@ -29,3 +29,6 @@ PCR-BUSTER-ENGINE-001,in-progress,A12,VERIFY,A12-P006 AC1206-C trennt synthetisc
 PCR-BUSTER-ENGINE-004,partially-implemented,A12,VERIFY,"A12-P006 J belegt Fixture-Recovery, nicht Remote-Terminal.",Remote-Neustart nach Terminal vor Quieszenz prüfen.
 REGISTRY-TLS-001,open,A12,VERIFY,"A12-P006 H betrifft Health, nicht den Scanner.",HTTPS und Digest-Scan im Scanner nachweisen.
 DOC-AP08-BOUNDARY-CHECK-001,open,A12,S4-A12-P013-F01,"AC1213-B zeigt Ablehnung der Stage trotz erfolgreichem Build, SDK positiv und fs negativ.","Coverage-Export und Stage ausrichten, Root-Check und Negativfall wiederholen."
+DELIVERY-CACHE-001,open,A12,VERIFY,"AC1214-E prüft Import-Reopen, keine Cachetreffer.","Quellarchiv, getrennte Worktrees und Cleanup im Remote-Service prüfen."
+DOC-AP08-RUNTIME-CHECKS-003,open,A12,VERIFY,AC1214-E bestätigt HTTP-Import mit Vertragsvektoren.,"Runner, Reportadapter, Bundle und Publisher getrennt nachweisen."
+IFR-10-001,open,A12,VERIFY,"AC1214-N prüft Bildherkunft, keine BuildKit-Laufzeit.",Ressourcen je Job und Ende nach Cancel isoliert messen.
