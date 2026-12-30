@@ -2,7 +2,7 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "previous_status": "efeb2380c9a12693b3c7eb1342d83e41931c7d1c",
+  "previous_status": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
   "state": "IN_PROGRESS",
   "next_package": "A21-P010",
   "packages": [
@@ -388,11 +388,16 @@
     },
     {
       "id": "A09-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A09-P004.md",
-      "evidence_commit": "efeb2380c9a12693b3c7eb1342d83e41931c7d1c",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+      "review": {
+        "reviewer": "review",
+        "commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+        "result": "CROSS_CHECKED",
+        "scope": "Siehe review_summary[9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c]"
+      },
+      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -418,11 +423,16 @@
     },
     {
       "id": "A09-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A09-P008.md",
-      "evidence_commit": "efeb2380c9a12693b3c7eb1342d83e41931c7d1c",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+      "review": {
+        "reviewer": "review",
+        "commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+        "result": "CROSS_CHECKED",
+        "scope": "Siehe review_summary[9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c]"
+      },
+      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -445,11 +455,16 @@
     },
     {
       "id": "A09-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A09-P011.md",
-      "evidence_commit": "efeb2380c9a12693b3c7eb1342d83e41931c7d1c",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+      "review": {
+        "reviewer": "review",
+        "commit": "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c",
+        "result": "CROSS_CHECKED",
+        "scope": "Siehe review_summary[9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c]"
+      },
+      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -2294,17 +2309,17 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 45,
+    "cross_checked": 48,
     "open": 78,
-    "pending_review": 6,
-    "checked_files": 281,
-    "lines": 41904,
-    "bytes": 1539181,
+    "pending_review": 0,
+    "checked_files": 307,
+    "lines": 42676,
+    "bytes": 1586659,
     "criteria": {
-      "PASS": 335,
-      "N/A": 41,
-      "FINDING": 139,
-      "BLOCKED": 25
+      "PASS": 351,
+      "N/A": 43,
+      "FINDING": 156,
+      "BLOCKED": 26
     },
     "in_progress": 21
   },
@@ -3336,6 +3351,7 @@
     "A21-P122"
   ],
   "review_summary": {
-    "210df383c9c6263baffcf3aeec0c26b8ef5b22d1": "27/27 D-OIDs, 36/36 K, 8 Befunde, Querreferenzen und CSV kontrolliert. K07/08 und V-Korrektur bestätigt. R/M/D aus vollständigen D-Quellen, 12+3 Einzelentnahmen V, W (4 vs. 3 Schreibziele), R (Slottausch, leeres Paar mit/ohne Pflichtbundle) in V8 mit JSON-Adapter, Redirectzweige mit Fake-Transport nachvollzogen. P111-O foreign in beiden Modi mit eigener Bash-Attrappe auf Node 24.24.0 passed 1/1. Nicht wiederholt O positiv/failed, C/N/T, P119-T und reale Registry-, Cluster- oder Deploymentprüfungen. Kein Produktfreigabeurteil."
+    "210df383c9c6263baffcf3aeec0c26b8ef5b22d1": "27/27 D-OIDs, 36/36 K, 8 Befunde, Querreferenzen und CSV kontrolliert. K07/08 und V-Korrektur bestätigt. R/M/D aus vollständigen D-Quellen, 12+3 Einzelentnahmen V, W (4 vs. 3 Schreibziele), R (Slottausch, leeres Paar mit/ohne Pflichtbundle) in V8 mit JSON-Adapter, Redirectzweige mit Fake-Transport nachvollzogen. P111-O foreign in beiden Modi mit eigener Bash-Attrappe auf Node 24.24.0 passed 1/1. Nicht wiederholt O positiv/failed, C/N/T, P119-T und reale Registry-, Cluster- oder Deploymentprüfungen. Kein Produktfreigabeurteil.",
+    "9af482a490eb0565b7fa1a5c07a837ec5d5c4e2c": "26 D-OIDs, 36 Kriterien, 8 Befunde, CSV und korrigierte Querverweise bestätigt. Eigene Node-Wiederholungen für Case-Protocol und Marker, 685-Zeichen-Duplikat, flach gegenüber verschachtelt bei P008 und Delivery-Integration P011 mit v2/v3, +1 Byte, doppelt und leer, vier Implementierungsreads. Kein Core-Retry, keine weiteren TSC/HTTP/Adapterläufe. P004 K06 bleibt BLOCKED."
   }
 }
