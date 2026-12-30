@@ -507,7 +507,7 @@
       "report": "docs/audit/phase2/parallel/S2/A09-P002.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "0755ca1da8dff362809de81ad5ad8e0b5757eff1",
       "criteria": [
         "PASS",
         "PASS",
@@ -1435,11 +1435,25 @@
     },
     {
       "id": "A21-P011",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P011.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P015",
@@ -1455,7 +1469,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P019.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "0755ca1da8dff362809de81ad5ad8e0b5757eff1",
       "criteria": [
         "PASS",
         "PASS",
@@ -2190,24 +2204,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 50,
-    "files": 274,
-    "lines": 46758,
-    "bytes": 2078746,
-    "blocks": 50,
-    "new_findings": 68,
+    "reviewed": 51,
+    "files": 278,
+    "lines": 69253,
+    "bytes": 2895552,
+    "blocks": 51,
+    "new_findings": 69,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 48,
     "criteria": {
-      "PASS": 383,
-      "FINDING": 161,
+      "PASS": 391,
+      "FINDING": 165,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 2
+    "pending_review": 3
   },
   "review_summary": {
     "R2": {
@@ -6026,20 +6040,20 @@
       "A21-P123"
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 4,
+    "reviewed": 5,
     "cross_checked": 2,
-    "pending_review": 2,
+    "pending_review": 3,
     "criteria": {
-      "PASS": 29,
-      "FINDING": 15,
+      "PASS": 37,
+      "FINDING": 19,
       "BLOCKED": 0,
       "N/A": 4
     },
-    "new_findings": 4,
-    "files": 8,
-    "bytes": 778622,
-    "blocks": 4,
-    "lines": 21529,
+    "new_findings": 5,
+    "files": 12,
+    "bytes": 1595428,
+    "blocks": 5,
+    "lines": 44024,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
