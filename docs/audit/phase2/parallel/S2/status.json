@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A21-P074",
+  "next": "A21-P084",
   "packages": [
     {
       "id": "A03-P004",
@@ -522,11 +522,16 @@
     },
     {
       "id": "A09-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A09-P002.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
+        "result": "CROSS_CHECKED",
+        "scope": "13 OIDs und 67856 Zeilen, 48 Kriterien, Register. 279 Ressourcen, 27 Ablehnungen, Memory und direkte Reproduktion, P123 Mischpfad und ROLLBACK_ALREADY_SELECTED. P002 tsc und AC-X wiederholt, npm-Wrapper und Emit nur nachvollzogen. Kein erneuter CLI- oder Indexlauf pro Paket."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
       "criteria": [
         "PASS",
         "PASS",
@@ -1770,11 +1775,16 @@
     },
     {
       "id": "A21-P064",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P064.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
+        "result": "CROSS_CHECKED",
+        "scope": "13 OIDs und 67856 Zeilen, 48 Kriterien, Register. 279 Ressourcen, 27 Ablehnungen, Memory und direkte Reproduktion, P123 Mischpfad und ROLLBACK_ALREADY_SELECTED. P002 tsc und AC-X wiederholt, npm-Wrapper und Emit nur nachvollzogen. Kein erneuter CLI- oder Indexlauf pro Paket."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
       "criteria": [
         "PASS",
         "PASS",
@@ -1792,8 +1802,35 @@
     },
     {
       "id": "A21-P069",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P069.md",
+      "review": {
+        "reviewer": "review",
+        "commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
+        "result": "CROSS_CHECKED",
+        "scope": "13 OIDs und 67856 Zeilen, 48 Kriterien, Register. 279 Ressourcen, 27 Ablehnungen, Memory und direkte Reproduktion, P123 Mischpfad und ROLLBACK_ALREADY_SELECTED. P002 tsc und AC-X wiederholt, npm-Wrapper und Emit nur nachvollzogen. Kein erneuter CLI- oder Indexlauf pro Paket."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
+    },
+    {
+      "id": "A21-P074",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A21-P074.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
       "evidence_commit": null,
@@ -1813,20 +1850,26 @@
       ]
     },
     {
-      "id": "A21-P074",
-      "status": "IN_PROGRESS",
-      "report": "docs/audit/phase2/parallel/S2/A21-P074.md",
-      "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
-    },
-    {
       "id": "A21-P079",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P079.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P084",
@@ -1862,11 +1905,25 @@
     },
     {
       "id": "A21-P104",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P104.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P110",
@@ -1941,11 +1998,16 @@
     },
     {
       "id": "A21-P123",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P123.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
+        "result": "CROSS_CHECKED",
+        "scope": "13 OIDs und 67856 Zeilen, 48 Kriterien, Register. 279 Ressourcen, 27 Ablehnungen, Memory und direkte Reproduktion, P123 Mischpfad und ROLLBACK_ALREADY_SELECTED. P002 tsc und AC-X wiederholt, npm-Wrapper und Emit nur nachvollzogen. Kein erneuter CLI- oder Indexlauf pro Paket."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
       "criteria": [
         "PASS",
         "PASS",
@@ -2493,24 +2555,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 67,
-    "files": 374,
-    "lines": 338858,
-    "bytes": 12719454,
-    "blocks": 67,
+    "reviewed": 70,
+    "files": 386,
+    "lines": 406831,
+    "bytes": 15189577,
+    "blocks": 70,
     "new_findings": 78,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 61,
+    "cross_checked": 65,
     "criteria": {
-      "PASS": 528,
-      "FINDING": 220,
+      "PASS": 555,
+      "FINDING": 229,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 6
+    "pending_review": 5
   },
   "review_summary": {
     "R2": {
@@ -6329,20 +6391,20 @@
       "A21-P123"
     ],
     "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
-    "reviewed": 21,
-    "cross_checked": 15,
-    "pending_review": 6,
+    "reviewed": 24,
+    "cross_checked": 19,
+    "pending_review": 5,
     "criteria": {
-      "PASS": 174,
-      "FINDING": 74,
+      "PASS": 201,
+      "FINDING": 83,
       "BLOCKED": 0,
       "N/A": 4
     },
     "new_findings": 14,
-    "files": 108,
-    "bytes": 11419330,
-    "blocks": 21,
-    "lines": 313629,
+    "files": 120,
+    "bytes": 13889453,
+    "blocks": 24,
+    "lines": 381602,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
