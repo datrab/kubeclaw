@@ -22,3 +22,6 @@ CILIUM-POLICY-EMPTY-001,open,A20,VERIFY,my-values/infra/cilium-cluster-policies.
 DELIVERY-ESO-001,in-progress,A20,VERIFY,"charts/kubeclaw/templates/deployment.yaml:1542,1684 schaltet Reader bedingt zu, Overlay in 1.7 deaktiviert ihn.","AC2005-R prüft nur den Brokervertrag. Rotation und wirksame Bindung separat abnehmen."
 DELIVERY-COST-001,open,A20,VERIFY,Rollenlimits und getrennte Sidecars (1.7) sind keine Verbrauchsmessung.,"AC2010-B ergibt 135m und 352Mi Requests der drei dauerhaften Komponenten. Last und Idle messen."
 DELIVERY-PARALLEL-001,open,A08,VERIFY,N/core/test-gates/remote-dispatch.ts:27 und Ressourcen in 1.6 begrenzen Transport und Ausführung.,"AC0801-S bestätigt Breite und Batch-Barriere. 10-GB-Lastprobe und Snapshotkosten offen."
+GITHUB-7,open,A21,VERIFY,GitHub #7 am 30.12.2026 weiterhin offen. A21-P007 und AC-I belegen nur die Digestauswahl.,Aktuelle Rescan-Ergebnisse den gewählten Images zuordnen.
+DOC-AP03-GITOPS-001,open,A21,VERIFY,AC-H unterscheidet historische Auswahl und aktive Child-Pfade. A21-P007 bestätigt Prism-Übernahme.,Gesundheit und Revision desselben Sync separat belegen.
+DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P007 und AC-W zeigen aktive Codeauswahl und eine unvollständige Rückwegübergabe.,Vor Entfernung alte Verbraucher und Loginpfade sowie Datenrückweg nachweisen.
