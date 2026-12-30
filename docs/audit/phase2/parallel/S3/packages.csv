@@ -44,3 +44,5 @@ A20-P030,A20,gitops/production/apps,1,288,7184,STANDARD,1,REVIEWED,A18 A19,K01-K
 A20-P032,A20,gitops/production/overlays,5,229,9968,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S3/A20-P032.md,Gegenprüfung siehe status.json
 A21-P003,A21,.github/workflows,5,426,19924,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P003.md,Gegenprüfung siehe status.json
 A21-P115,A21,scripts/ci,8,356,20420,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P115.md,Gegenprüfung siehe status.json
+A09-P003,A09,skills/nova/plugins/blueprint-sync,10,292,12955,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S3/A09-P003.md,Gegenprüfung siehe status.json
+A21-P005,A21,Artefakte · releases/values,1,80,2018,ARTIFACT,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P005.md,Gegenprüfung siehe status.json

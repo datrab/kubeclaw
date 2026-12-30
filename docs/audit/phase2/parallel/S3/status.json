@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A09-P003",
+  "next": "A09-P007",
   "packages": [
     {
       "id": "A03-P002",
@@ -451,11 +451,28 @@
     },
     {
       "id": "A09-P003",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A09-P003.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K09"
+      ]
     },
     {
       "id": "A09-P007",
@@ -1455,11 +1472,16 @@
     },
     {
       "id": "A21-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A21-P003.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "evidence_commit": "717af687bc91988cdca565e19dc43ef3b67211ff",
+      "review": {
+        "commit": "717af687bc91988cdca565e19dc43ef3b67211ff",
+        "result": "CROSS_CHECKED",
+        "reviewer": "kontrolle",
+        "scope": "24 Kriterien, 13 OIDs, 782 Zeilen, 40344 B. 8 PASS, 14 FINDING, 2 BLOCKED. 1 P1, 3 P2. Register, GITHUB-7, remove und core/Modulo. Ziel 1234/D, neun Pfade 0e5427a9 mit Staging 8/7 und E 7/10, 138 eindeutige Einträge, 98 Gewichte, [1,9]→9, [1,9,1]→1, Ablehnung success=false, Observer-Stub 0/1/0/0 und ohne npm vier null, Exit 1. Keine Wiederholung der 15 Bestandstests, Bootstrap /dev/null, npm ci, externer Runner-, App- oder Cachetests. Pfadvergleich ohne lokalen Gesamtplan."
+      },
+      "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1480,11 +1502,29 @@
     },
     {
       "id": "A21-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P005.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P009",
@@ -1648,11 +1688,16 @@
     },
     {
       "id": "A21-P115",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A21-P115.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "evidence_commit": "717af687bc91988cdca565e19dc43ef3b67211ff",
+      "review": {
+        "commit": "717af687bc91988cdca565e19dc43ef3b67211ff",
+        "result": "CROSS_CHECKED",
+        "reviewer": "kontrolle",
+        "scope": "24 Kriterien, 13 OIDs, 782 Zeilen, 40344 B. 8 PASS, 14 FINDING, 2 BLOCKED. 1 P1, 3 P2. Register, GITHUB-7, remove und core/Modulo. Ziel 1234/D, neun Pfade 0e5427a9 mit Staging 8/7 und E 7/10, 138 eindeutige Einträge, 98 Gewichte, [1,9]→9, [1,9,1]→1, Ablehnung success=false, Observer-Stub 0/1/0/0 und ohne npm vier null, Exit 1. Keine Wiederholung der 15 Bestandstests, Bootstrap /dev/null, npm ci, externer Runner-, App- oder Cachetests. Pfadvergleich ohne lokalen Gesamtplan."
+      },
+      "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -2227,17 +2272,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 45,
-    "files": 238,
-    "lines": 28421,
-    "bytes": 1675421,
+    "packages": 47,
+    "files": 249,
+    "lines": 28793,
+    "bytes": 1690394,
     "criteria": {
-      "FINDING": 194,
-      "PASS": 266,
-      "BLOCKED": 71,
+      "FINDING": 200,
+      "PASS": 281,
+      "BLOCKED": 74,
       "N/A": 9
     },
-    "findings": 68
+    "findings": 69
   },
   "gate": {
     "scope": "A09 A21 · A01/A02 zentral REVIEWED. A01-P001 K08 bleibt S1. 731 eindeutige Zuweisungen.",
@@ -2572,22 +2617,26 @@
       "findings": 11
     },
     "A09": {
-      "packages": 0,
-      "files": 0,
-      "lines": 0,
-      "bytes": 0,
-      "criteria": {},
-      "findings": 0
+      "packages": 1,
+      "files": 10,
+      "lines": 292,
+      "bytes": 12955,
+      "criteria": {
+        "PASS": 5,
+        "FINDING": 6,
+        "BLOCKED": 1
+      },
+      "findings": 1
     },
     "A21": {
-      "packages": 2,
-      "files": 13,
-      "lines": 782,
-      "bytes": 40344,
+      "packages": 3,
+      "files": 14,
+      "lines": 862,
+      "bytes": 42362,
       "criteria": {
-        "PASS": 8,
+        "PASS": 18,
         "FINDING": 14,
-        "BLOCKED": 2
+        "BLOCKED": 4
       },
       "findings": 4
     }
