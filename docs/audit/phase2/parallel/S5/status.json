@@ -5647,7 +5647,7 @@
       "result": "CROSS_CHECKED",
       "scope": "A13 und gesamte S5-Lieferung dieser Runde an 36bcd981a240daabbdf4e33572711c43df53f937 CROSS_CHECKED. Vorprüfung a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6. Registerkorrektur S5-A13-P016-F01 auf package.json an der Wurzel in fe749cf2ccab82e3e11b9aa2a698f244376da131 bestätigt. Alle 13 Berichte identisch mit ihren Belegcommits und der Vorprüfung. Inventar, Paketregister und Vorgangsverweise unverändert. 114 Dateien, 11365 Zeilen, 156 Kriterien mit 77 PASS, 68 FINDING, 5 BLOCKED und 6 N/A. 42 Befunde mit 1 P1, 26 P2 und 15 P3. Container-, Lighthouse- und Grössenproben lokal wiederholt. Auf Buster HTTP-Deadline, Size-Budget-Bestandstest, Locale-Abweichung sowie Lighthouse SEO (82, 11 Referenzen, 2 Fehler) bestätigt. Keine erneute TypeScript-, Performance- oder Fremdorigin-Prüfung. Kein Build oder Push von Images. Keine weiteren Beanstandungen. Technische Vorprüfungen und Grenzen gelten weiter. Keine Produktfreigabe."
     },
-    "cleanup": "Eigene Ops-Tempverzeichnisse nach den abgeschlossenen Prüfungen als entfernt bestätigt. Windows-Umgebung während lokaler Bereinigung getrennt. .s5agents30, .s5check30, .s5light30, .s5provider30 und .s5root30 im FamilyOS-Arbeitsbereich lokal nachkontrollieren."
+    "cleanup": "Eigene Ops-Tempverzeichnisse entfernt. Nach Wiederverbindung die Entfernung aller fünf lokalen Prüfverzeichnisse .s5agents30, .s5check30, .s5light30, .s5provider30 und .s5root30 im FamilyOS-Arbeitsbereich bestätigt."
   },
   "review_summary": "13/13 CROSS_CHECKED einschliesslich unabhängiger Schlussprüfung. Fünf technische Kriterien offen. Kein Produktfreigabeurteil.",
   "history_A20_initial": {
