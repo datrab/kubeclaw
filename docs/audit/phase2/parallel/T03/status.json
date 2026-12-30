@@ -20,106 +20,207 @@
   "packages": [
     {
       "id": "A22-P001",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P001.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "KEEP als offline überprüfbaren Snapshot. Archivverfügbarkeit, serverVersionNum, acht SQL-Fälle und Cleanup bedürfen separater CI-Laufdaten.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P010",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P010.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung",
+      "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K03",
+        "K06",
+        "K08",
+        "K11"
+      ],
+      "remaining": "IMPROVE. Eng begrenzte Änderungen an Child-Optionen, Fixture- und Negativfälle behalten. Für K03/K06/K08/K11 an D mit beiden Lockfiles, vorbereitetem Reader, Go-/YAML-Werkzeugen und isolierten Tempwurzeln A erneut ausführen, Abbruch und Cleanup sowie Ablehnungen und echte Reader-Ausgabe prüfen. Bis dahin keine Publikationsabnahme.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P035",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P035.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung",
+      "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "IMPROVE. Auswahl- und Änderungsfälle behalten. K06 unter Linux mit D-Workspace, versions.json, unveränderten Rollen-/Formquellen und verifizierten docs-prepare-go-parsers-Binärdateien erneut prüfen. Ohne das bleibt die Invalidierung offen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P052",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P052.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "KEEP für gezielte Statusproben ohne Modell. IO- und State-Gesamtlauf unter Linux separat prüfen. Zeitstempel variabel, keine Bytegleichheit versprochen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P069",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P069.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "IMPROVE. Szenario und explizite Capability-Grenze behalten. Wo wird das versionierte Bundle bereitgestellt? Dort Original, falschen Hash und falschen Commit vor Import prüfen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P078",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P078.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung",
+      "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "remaining": "IMPROVE. Seed und echte Recovery-Grenzen erhalten. Für K06/K08 den obigen Test unter Linux mit D-SDK und Foundation samt Negativgrant ausführen. Erst dann Wiederherstellung und Zugriff beurteilen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P079",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P079.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "IMPROVE. Fünf echte historische Regressionen beibehalten, beide Pfadmengen und eindeutige Paare prüfen. Gesamtreplay mit installiertem Workspace bleibt separat.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
@@ -259,5 +360,13 @@
       }
     }
   ],
-  "next": "A22-P001"
+  "next": "A22-P001",
+  "counts": {
+    "PENDING_REVIEW": 7,
+    "PASS": 53,
+    "BLOCKED": 7,
+    "FINDING": 20,
+    "N/A": 4,
+    "IN_PROGRESS": 9
+  }
 }
