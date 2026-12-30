@@ -310,7 +310,7 @@
     },
     {
       "id": "A10-P001",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -338,21 +338,21 @@
     },
     {
       "id": "A12-P002",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A12-P005",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A12-P009",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -387,14 +387,14 @@
     },
     {
       "id": "A14-P001",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A14-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -1661,7 +1661,7 @@
       "review": null
     }
   ],
-  "next": "HALT nach A09 und A21. Keine weiteren Gebiete, keine Konsolidierung oder Gesamtfreigabe.",
+  "next": "A10, A12 und A14. A11 wartet auf A10, A13 auf A12.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1685,7 +1685,7 @@
     },
     "findings": 74
   },
-  "state": "CROSS_CHECKED",
+  "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -4169,5 +4169,27 @@
       "projekt": "A21-P001/004/113/118, 48 Kriterien, acht Befunde, drei A21-Links. Alle 72 geprüften S1-Berichte und Register nachgezählt. 40/41 Integrationsfälle nach Nachtests, F02 bleibt. P113 Kontrolllauf ohne 15-s-Frist nicht unabhängig wiederholt, keine Parallelitätsbestätigung.",
       "limits": "Keine technische Freigabe. Einzelne offene Nachweise und nicht wiederholte Prüfungen in den Berichten und Prüfurteilen."
     }
+  },
+  "gate_A10_A14": {
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c7895ff8dbcde3c8ac7b89e19ec2dd822e0f415",
+      "858f3252cdd54deff4ac4f05b171067a333e0d1f",
+      "025aade606b2e9e41bb994a9978f2ccbdacb247a",
+      "6365dedba6bcc09f759143ab95ec4ff4910613fe",
+      "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+      "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
+    ],
+    "order": [
+      "main",
+      "audit/phase-0-fc0d0764",
+      "audit/p2-7c07daa1-s1",
+      "audit/p2-7c07daa1-s2",
+      "audit/p2-7c07daa1-s3",
+      "audit/p2-7c07daa1-s4",
+      "audit/p2-7c07daa1-s5"
+    ],
+    "central": "A01/A02 9 REVIEWED. 353 eindeutige CROSS_CHECKED, 130 Vergleiche Belegcommit gegen jeweilige Spitze, keine Berichtsdeltas. A03/04/05/09 78 von 78. A21 123 von 123.",
+    "drift": []
   }
 }
