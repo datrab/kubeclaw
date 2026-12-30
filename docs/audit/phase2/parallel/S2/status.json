@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": null,
+  "next": "A10-P004",
   "packages": [
     {
       "id": "A03-P004",
@@ -576,11 +576,25 @@
     },
     {
       "id": "A10-P004",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A10-P004.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A10",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "20d28839ef64f9cb3b343143be6f2a8280f3d5be",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A11-P001",
@@ -2656,24 +2670,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 74,
-    "files": 402,
-    "lines": 497646,
-    "bytes": 18488887,
-    "blocks": 74,
-    "new_findings": 79,
+    "reviewed": 75,
+    "files": 404,
+    "lines": 497698,
+    "bytes": 18490777,
+    "blocks": 75,
+    "new_findings": 80,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 74,
     "criteria": {
-      "PASS": 591,
-      "FINDING": 241,
+      "PASS": 596,
+      "FINDING": 246,
       "BLOCKED": 40,
-      "N/A": 16
+      "N/A": 18
     },
-    "pending_review": 0
+    "pending_review": 1
   },
   "review_summary": {
     "R2": {
@@ -3100,8 +3114,8 @@
       "A23"
     ]
   },
-  "state": "CROSS_CHECKED",
-  "resume": "Anhalten. S2 A09/A21 abgeschlossen. Kein weiteres Gebiet beginnen.",
+  "state": "PENDING_REVIEW",
+  "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -6536,6 +6550,22 @@
       "Rollback mit vollständigem Receipt-Satz vor Einsatz erneut prüfen. Datenmigration, Image- und Archivverfügbarkeit sowie tatsächliche Argo-Gesundheit bleiben ungetestet.",
       "Nova-Fixture und veraltete Helm-Inventarbindung klären. Testfristen und Diagnose auf entlastetem Host prüfen. Keine Laufzeitfreigabe aus isolierten Wiederholungen.",
       "D-Befunde nicht ohne erneuten Abgleich auf main übertragen. Keine Produktänderungen und keine Deployments."
+    ]
+  },
+  "wave10": {
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "858f3252cdd54deff4ac4f05b171067a333e0d1f",
+      "025aade606b2e9e41bb994a9978f2ccbdacb247a",
+      "6365dedba6bcc09f759143ab95ec4ff4910613fe",
+      "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+      "dc6a8d168dfff28da3448d7649a97500b85dfcbc",
+      "7c7895ff8dbcde3c8ac7b89e19ec2dd822e0f415"
+    ],
+    "predecessors": "A01/A02 zentral REVIEWED, A01-P001 K08 separat S1. 353/353 eindeutige CROSS_CHECKED A03–09 und A15–21, 119 Belegstände jeweils Vorfahr und Berichte unverändert per Vergleich. A03/04/05/09 decken previous und depends_on.",
+    "drift": "D → main 39 Pfade, in S2 betroffen A12-P007 remote-plan-service.ts. Urteile nur D.",
+    "packages": [
+      "A10-P004"
     ]
   }
 }
