@@ -342,31 +342,61 @@
     },
     {
       "id": "A22-P129",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P129.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung",
+      "evidence_commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "remaining": "K09 BLOCKED. Win32 mit Node 24 hat weder Go im PATH noch die Linux-Runtime-Roots der nativen Probe. Nova besitzt TypeScript, Buster ein installiertes SDK, aber keine nachgewiesene isolierte D-Gesamtinstallation. Keine Last oder Providerprozesse auf geteilten Agenten. AC-129-1/2 liefern Teilbelege. Auf disponibler D-Linux-Kopie mit Workspace-Abhängigkeiten, Go und gebauter Sandbox `npm run test:native-artifacts --prefix skills/buster/plugins/direct-command`, `npm test --prefix skills/buster/plugins/demo-auth-smoke` und `node --test tests/verification/integration/evidence-discovery-adapter.test.mts` ausführen. Temporäre Roots und Restprozesse vor/nach Fehlstart sowie Laufzeit gegen Prozessbudget prüfen. Bis dahin keine Aussage zur Betriebsreife.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P130",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P130.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung",
+      "evidence_commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "remaining": "K09 BLOCKED. Lokal fehlten im PATH etcd, kube-apiserver, kubectl, Helm und Distribution. Die angebotenen Agenten sind geteilte Laufzeitumgebungen ohne nachgewiesene isolierte envtest-Installation. AC-130-1/2 decken den Funktionskern ab. Auf einem separaten Linux-Runner mit geprüften envtest-v1.35.0-Binaries, Helm und OpenSSL `KUBEBUILDER_ASSETS=/opt/envtest NATIVE_EVIDENCE_DIR=$(mktemp -d) node tests/verification/integration/product-native-api.mjs` und separat mit Distribution 3.0.0 `KUBECLAW_REGISTRY_BINARY=/opt/registry npm run verify:registry-local:native` prüfen. Abbruch, Prozessende und frische Matrixen mit 24 Statusoperationen kontrollieren. Vorher keine Aussage zum nativen Cleanup unter Zeitdruck.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
@@ -400,16 +430,29 @@
     },
     {
       "id": "A22-P139",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P139.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "Die gesamte Linux-Crash-, cgroup-, Git-/flock- und HTTP-Matrix wurde nicht ausgeführt. Lokale Win32-Kopie ohne entsprechende Linux-Semantik, keine parallelen Last- oder Crashversuche auf geteilten Agenten. In isolierter D-CI-Kopie mit gebautem Sandbox-Launcher die vier Core-Gruppen `node scripts/reliability-tests.mjs core N 4` mit N=1 bis 4, native im vorgesehenen delegierten CI-Scope und den Vertrag `node tests/verification/contracts/check-pipeline-remote-plan-runtime.mts` prüfen. Je Datei Testzahl, Skips, Sperren und zurückbleibende Prozesse erfassen. Die Bewertung betrifft die Testlogik, keine Freigabe der Laufzeit.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
@@ -445,17 +488,19 @@
   "next": "A22-P129",
   "counts": {
     "CROSS_CHECKED": 13,
-    "PASS": 89,
-    "BLOCKED": 8,
-    "FINDING": 51,
+    "PASS": 111,
+    "BLOCKED": 10,
+    "FINDING": 63,
     "N/A": 8,
-    "IN_PROGRESS": 3
+    "PENDING_REVIEW": 3
   },
   "context": {
     "S6": "046457ff47c95ebc4386645160bf6f3a6731421d",
     "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
     "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
-    "scope": "Separate Vorschläge. Keine Übernahme in T03. D ist die Produktbasis. main separat."
+    "scope": "Separate Vorschläge. Keine Übernahme in T03. D ist die Produktbasis. main separat.",
+    "S6_R4": "096858b2778d70645730f40025361d61b0f4cd71",
+    "delta": "Nur S6-Teilproben, status.json unverändert. 205 Vorgänger und D unverändert."
   },
   "agents": {
     "authors": {
@@ -483,7 +528,7 @@
       ]
     },
     "reviewer": "kontrolle",
-    "interruptions": "Werkzeughänger bei kontrolle (node_repl) und e2e (Cleanup). Agenten fortgesetzt, einschliesslich integration. Keine Ersatzfreigabe. Integration bestätigte ebenfalls Executor-Hänger, Prüfung danach fortgesetzt."
+    "interruptions": "Werkzeughänger bei kontrolle (node_repl) und e2e (Cleanup). Agenten fortgesetzt, einschliesslich integration. Keine Ersatzfreigabe. Integration bestätigte ebenfalls Executor-Hänger, Prüfung danach fortgesetzt. Zweiter Hänger bei integration und kontrolle aufgelöst. Prüfungen und Register erhalten."
   },
   "main_delta": {
     "ahead": 4,
