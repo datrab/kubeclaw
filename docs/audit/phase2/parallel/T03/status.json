@@ -22,7 +22,7 @@
   "packages": [
     {
       "id": "A22-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P001.md",
       "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
       "criteria": [
@@ -44,13 +44,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, Kriterien und CSV-Anker bestätigt. Schlüsselhash und Byteänderung, InRelease-Zuordnung, AC35-C, AC78-C, AC79-B wiederholt. P010 Deklarationen, Receiver und Kinder statisch. Nicht wiederholt gpgv, Entpackung, DB, volle Reader-, Go-, Cache- und historische Suites, AC10-B/B2, AC35-B, AC78-B."
       }
     },
     {
       "id": "A22-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P010.md",
       "evidence_commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
       "criteria": [
@@ -77,13 +77,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, Kriterien und CSV-Anker bestätigt. Schlüsselhash und Byteänderung, InRelease-Zuordnung, AC35-C, AC78-C, AC79-B wiederholt. P010 Deklarationen, Receiver und Kinder statisch. Nicht wiederholt gpgv, Entpackung, DB, volle Reader-, Go-, Cache- und historische Suites, AC10-B/B2, AC35-B, AC78-B."
       }
     },
     {
       "id": "A22-P035",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P035.md",
       "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
       "criteria": [
@@ -107,8 +107,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, Kriterien und CSV-Anker bestätigt. Schlüsselhash und Byteänderung, InRelease-Zuordnung, AC35-C, AC78-C, AC79-B wiederholt. P010 Deklarationen, Receiver und Kinder statisch. Nicht wiederholt gpgv, Entpackung, DB, volle Reader-, Go-, Cache- und historische Suites, AC10-B/B2, AC35-B, AC78-B."
       }
     },
     {
@@ -169,7 +169,7 @@
     },
     {
       "id": "A22-P078",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P078.md",
       "evidence_commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
       "criteria": [
@@ -194,13 +194,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, Kriterien und CSV-Anker bestätigt. Schlüsselhash und Byteänderung, InRelease-Zuordnung, AC35-C, AC78-C, AC79-B wiederholt. P010 Deklarationen, Receiver und Kinder statisch. Nicht wiederholt gpgv, Entpackung, DB, volle Reader-, Go-, Cache- und historische Suites, AC10-B/B2, AC35-B, AC78-B."
       }
     },
     {
       "id": "A22-P079",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P079.md",
       "evidence_commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
       "criteria": [
@@ -222,13 +222,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D, OIDs, Kriterien und CSV-Anker bestätigt. Schlüsselhash und Byteänderung, InRelease-Zuordnung, AC35-C, AC78-C, AC79-B wiederholt. P010 Deklarationen, Receiver und Kinder statisch. Nicht wiederholt gpgv, Entpackung, DB, volle Reader-, Go-, Cache- und historische Suites, AC10-B/B2, AC35-B, AC78-B."
       }
     },
     {
       "id": "A22-P086",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P086.md",
       "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
       "criteria": [
@@ -252,13 +252,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "25 OIDs, 4491 Zeilen, 48 K, 11 Befunde und VERIFY geprüft. AC86-E beide Lookup-Funktionen, AC111-D alle sechs Kombinationen, AC86-B/C, AC114-C Originalassertionen und AC113 Glob kontrolliert. Keine erneute Voll-Fixture, Typcompiler-, übrige Runner-, Adapter-, Legacy- oder Live-Proben."
       }
     },
     {
       "id": "A22-P111",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P111.md",
       "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
       "criteria": [
@@ -280,13 +280,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "25 OIDs, 4491 Zeilen, 48 K, 11 Befunde und VERIFY geprüft. AC86-E beide Lookup-Funktionen, AC111-D alle sechs Kombinationen, AC86-B/C, AC114-C Originalassertionen und AC113 Glob kontrolliert. Keine erneute Voll-Fixture, Typcompiler-, übrige Runner-, Adapter-, Legacy- oder Live-Proben."
       }
     },
     {
       "id": "A22-P113",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P113.md",
       "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
       "criteria": [
@@ -308,13 +308,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "25 OIDs, 4491 Zeilen, 48 K, 11 Befunde und VERIFY geprüft. AC86-E beide Lookup-Funktionen, AC111-D alle sechs Kombinationen, AC86-B/C, AC114-C Originalassertionen und AC113 Glob kontrolliert. Keine erneute Voll-Fixture, Typcompiler-, übrige Runner-, Adapter-, Legacy- oder Live-Proben."
       }
     },
     {
       "id": "A22-P114",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P114.md",
       "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
       "criteria": [
@@ -336,8 +336,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "25 OIDs, 4491 Zeilen, 48 K, 11 Befunde und VERIFY geprüft. AC86-E beide Lookup-Funktionen, AC111-D alle sechs Kombinationen, AC86-B/C, AC114-C Originalassertionen und AC113 Glob kontrolliert. Keine erneute Voll-Fixture, Typcompiler-, übrige Runner-, Adapter-, Legacy- oder Live-Proben."
       }
     },
     {
@@ -372,16 +372,29 @@
     },
     {
       "id": "A22-P132",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P132.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "Kein kompletter Workspace- oder CI-Lauf. Bei Änderung zusätzlich `npm run verify:migration:package-boundaries` mit realen Paketgraphen und separaten Fehlerprozess mit synthetischem Marker prüfen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
@@ -402,29 +415,42 @@
     },
     {
       "id": "A22-P157",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P157.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "Der gesamte R-Lauf mit echter Prozessunterbrechung bleibt ungemessen. Lokale Windows-Kopie ohne Linux-SIGKILL und vollständige Workspace-Abhängigkeiten, Ops-Pods ohne fertige D-Tests. Keine Crashversuche im geteilten Agenten. Zur Betriebsabnahme auf isoliertem Linux mit D-Workspace und gebauter Sandbox `node --test --test-name-pattern=v2 tests/verification/reliability/runtime-dispatch-native-profile.test.mjs` ausführen und alle fünf v2-Fälle ohne Skip samt Präfix und POST-Zahl prüfen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "dd82c6e3c01b184250fb4830c6551f42a2af1731",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     }
   ],
-  "next": "A22-P001",
+  "next": "A22-P132",
   "counts": {
-    "PENDING_REVIEW": 9,
-    "PASS": 74,
+    "CROSS_CHECKED": 11,
+    "PASS": 89,
     "BLOCKED": 8,
-    "FINDING": 42,
-    "CROSS_CHECKED": 2,
+    "FINDING": 51,
     "N/A": 8,
-    "IN_PROGRESS": 5
+    "IN_PROGRESS": 3,
+    "PENDING_REVIEW": 2
   },
   "context": {
     "S6": "046457ff47c95ebc4386645160bf6f3a6731421d",
@@ -458,6 +484,6 @@
       ]
     },
     "reviewer": "kontrolle",
-    "interruptions": "Werkzeughänger bei kontrolle (node_repl) und e2e (Cleanup). Agenten fortgesetzt, einschliesslich integration. Keine Ersatzfreigabe."
+    "interruptions": "Werkzeughänger bei kontrolle (node_repl) und e2e (Cleanup). Agenten fortgesetzt, einschliesslich integration. Keine Ersatzfreigabe. Integration bestätigte ebenfalls Executor-Hänger, Prüfung danach fortgesetzt."
   }
 }
