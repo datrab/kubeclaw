@@ -226,61 +226,115 @@
     },
     {
       "id": "A22-P086",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P086.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung",
+      "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "IMPROVE. Positive/negative Providerfälle und Lease-Ablauf erhalten. K08 erst mit freigegebenem isoliertem Clusterbeleg für dieselbe Buster-Revision, Ablehnung und Cleanup entscheiden. Keine Produktionsfreigabe oder automatische Entfernung der historischen Vergleiche.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P111",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P111.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "DELIVERY-E2E-001 offen. Vollständige isolierte Linux-Ausführung mit aufgebautem Workspace, tatsächlicher Recovery und verknüpften Release-/HTTP-Belegen fehlt. Bei späterer Korrektur D bis H erneut mit Positiv- und Fehlerfällen ausführen.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P113",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P113.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "Vollständiger Projektlauf mit D-Workspace und Node-Typen offen. Kein Nachweis eines CI-Laufs oder einer E2E-Freigabe.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
     {
       "id": "A22-P114",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P114.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "N/A"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung",
+      "remaining": "DELIVERY-E2E-001 bleibt offen. Erreichbarkeit des gepinnten Mirrors und externe Wirkung des tatsächlich gebauten Digests sind nicht belegt.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
+        "reviewer": "kontrolle",
+        "commit": "ebb615e144ce6303dde37ffb24842adc28775f51",
+        "result": "PENDING_REVIEW",
         "scope": null
       }
     },
@@ -362,11 +416,11 @@
   ],
   "next": "A22-P001",
   "counts": {
-    "PENDING_REVIEW": 7,
-    "PASS": 53,
-    "BLOCKED": 7,
-    "FINDING": 20,
-    "N/A": 4,
-    "IN_PROGRESS": 9
+    "PENDING_REVIEW": 11,
+    "PASS": 74,
+    "BLOCKED": 8,
+    "FINDING": 42,
+    "N/A": 8,
+    "IN_PROGRESS": 5
   }
 }
