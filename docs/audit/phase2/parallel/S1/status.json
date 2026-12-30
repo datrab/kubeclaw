@@ -351,10 +351,15 @@
     },
     {
       "id": "A11-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A11-P018.md",
       "evidence_commit": "2a88930047f41380346fb6a7867e5f0f6360e084",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "2a88930047f41380346fb6a7867e5f0f6360e084",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A11-P018 2a88930047f41380346fb6a7867e5f0f6360e084, 12 D-OIDs, 851 Zeilen, 47283 Bytes, 1 Einheit, F01 und CSV bestätigt. Alle K01–12, 7 PASS, 5 FINDING, 0 BLOCKED, 0 N/A. Eigene Buster-Kopie mit 156 D-Blobprüfungen. Alle zwölf Tests einzeln erfolgreich auf Node 26.15.0. Gegenprobe variants={} meldet ok:true, nichtleere ungültige Variante führt zu Assertion und Exit 1. Evaluator, pre-/posttest und README am Code überprüft. Kein eigener Promptplan- oder stale-Digest-Lauf, keine Modelljobs oder Gesamt-CI."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -1808,17 +1813,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 409,
-    "packages": 78,
-    "lines": 502990,
-    "bytes": 18758876,
+    "files": 421,
+    "packages": 79,
+    "lines": 503841,
+    "bytes": 18806159,
     "criteria": {
-      "PASS": 424,
-      "FINDING": 278,
+      "PASS": 431,
+      "FINDING": 283,
       "BLOCKED": 205,
       "N/A": 29
     },
-    "findings": 89
+    "findings": 90
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
