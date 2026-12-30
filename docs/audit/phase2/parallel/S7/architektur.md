@@ -114,23 +114,23 @@ D · `skills/nova/project/compiler.ts:73-85` · `skills/nova/project/coverage.ts
 
 ## J12 · Projektfreigabe und Wiederanlauf
 
-Die Architekturfreigabe führt bei Findings in einen Wait. Erneute Berechnung von expiresAt verändert die Anfrage. Nach simulierter Publikationsstörung scheitert gleicher Schlüssel am Vergleich, neuer Schlüssel erzeugt zweiten Wait. Direkte Adapterprobe R2S3/A09-P007.md 28, kein Beleg automatischer Wiederholung. J03 betrifft die andere Seite des Commits.
+Ein bestandener Bericht mit nicht blockierenden Findings führt in den Freigabepfad. Blocking wird zuvor abgewiesen. Bei Findings erfordert approved einen Grund, den das generische Beispiel nicht erläutert. Erneute Berechnung von expiresAt verändert die Anfrage. Nach simulierter Publikationsstörung scheitert gleicher Schlüssel am Vergleich, neuer Schlüssel erzeugt zweiten Wait. Direkte Adapterprobe R2S3/A09-P007.md 28, kein Beleg automatischer Wiederholung. J03 betrifft die andere Seite des Commits.
 
 Belege · S3-A09-P007-F01 · S3-A09-P007-F02 · S1-A07-P003-F01 · S3-A08-P003-F02
 
-D · `skills/nova/project/source.ts:49-65` · `skills/nova/plugins/human-approval/src/architecture-approval.ts:87-98,113-133` · `skills/nova/plugins/human-approval/src/stage.ts:19-54` · `skills/common/plugins/wait-store/src/adapter.ts:213-222`
+D · `skills/nova/project/source.ts:49-65` · `skills/nova/plugins/human-approval/src/architecture-approval.ts:51-60,87-98,113-133` · `skills/nova/plugins/human-approval/README.md:23-48` · `skills/nova/plugins/human-approval/src/stage.ts:19-54` · `skills/common/plugins/wait-store/src/adapter.ts:213-222`
 
 **REFACTOR** · Nova liest bestehenden Wait samt Frist, Version und Entscheid wieder und gleicht Publikation ab. Kein Job-Retry darf einen zweiten Entscheid auslösen. Erst nach Antwortverlust und Neustart genau ein Wait und ein gültiger Entscheid oder explizite Sperre. Bei Regression ursprünglichen Schlüssel und manuelle Klärung erhalten.
 
 ## J13 · Projektimport und Graphänderung
 
-Das Scaffold akzeptiert im Test Selbstkante und fehlende Reihenfolge. Der Compiler weist die Selbstkante ab. Import verlangt Version 1 und neue Run-ID, verwirft Laufzeitstatus. Resume prüft gespeicherte Modi und den Graph. Q010/Q011, R2S1/A09-P012.md 26,32,58 und R2S5/A09-P014.md 39–40. Historischer Leser und Neulauf haben verschiedene Verbraucher.
+Die Scaffold-Prüfung baut Modul- und Gate-Mengen pro Modul neu auf. Das Scaffold akzeptiert im Test Selbstkante und fehlende Reihenfolge. Der Compiler weist die Selbstkante ab. Import verlangt Version 1 und neue Run-ID, verwirft Laufzeitstatus. Resume prüft gespeicherte Modi und den Graph. Q010/Q011, R2S1/A09-P012.md 26,32,58 und R2S5/A09-P014.md 39–40. Historischer Leser und Neulauf haben verschiedene Verbraucher.
 
 Belege · S3-A09-P013-F01 · S5-A09-P014-F01 · S5-A09-P014-F03 · S5-A09-P014-F04 · S3-A08-P003-F01
 
-D · `skills/nova/project_setup/tools/progress-scaffold-validation.ts:70-83,111-114,154-174` · `skills/nova/project/compiler.ts:137-150` · `skills/nova/project/legacy-import.ts:26-43,48-74` · `skills/nova/project/cli.ts:14-16,33-37` · `skills/nova/project/recovery.ts:36-51` · `skills/nova/project_setup/progress-json.md:28-47` · `skills/nova/core/execution/engine-run.ts:21-33`
+D · `skills/nova/project_setup/tools/progress-scaffold-validation.ts:70-83,111-118,154-174` · `skills/nova/project/compiler.ts:137-150` · `skills/nova/project/legacy-import.ts:26-43,48-74` · `skills/nova/project/cli.ts:14-16,33-37` · `skills/nova/project/recovery.ts:36-51` · `skills/nova/project_setup/progress-json.md:28-47` · `skills/nova/core/execution/engine-run.ts:21-33`
 
-**KEEP** · Der versionierte Resume-Leser erhält bestehende Runs. Übernahme fremder Laufzeitdaten beim Import würde diese Garantie aufheben. Neue Graphversion nur mit explizit weiterverwendbaren, invalidierten und laufenden Versuchen zulassen. Selbstkante, Nullmodul, geänderte Kante und Neustart prüfen. Decoder erst nach null fortsetzbaren Altständen und Archiv-Restore entfernen. Vorherigen Leser mit Originalsnapshots zurückspielen.
+**KEEP** · Die beiden Mengen können je Eingabe einmal gebildet werden, sofern identische Diagnosen erhalten bleiben. Der versionierte Resume-Leser erhält bestehende Runs. Übernahme fremder Laufzeitdaten beim Import würde diese Garantie aufheben. Neue Graphversion nur mit explizit weiterverwendbaren, invalidierten und laufenden Versuchen zulassen. Selbstkante, Nullmodul, geänderte Kante und Neustart prüfen. Decoder erst nach null fortsetzbaren Altständen und Archiv-Restore entfernen. Vorherigen Leser mit Originalsnapshots zurückspielen.
 
 ### S7-AC7 · Gegenprobe zur Planung
 
