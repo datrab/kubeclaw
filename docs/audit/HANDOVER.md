@@ -4,7 +4,7 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Koordination · 30.12.2026 · Stand der verlinkten Commits
 
-**Phase 2 · 566 von 740 Paketen einzeln bestätigt (76,5 %)**. Neun zentral REVIEWED, 420 CROSS_CHECKED auf S1–S5 und 137 CROSS_CHECKED auf T01–T10. Teamabschluss und technische Freigabe separat prüfen. [progress.json](progress.json) zeigt den zentral übernommenen Stand. main 09a8fe8d bleibt separat von D.
+**Phase 2 · 586 von 740 Paketen bestätigt (79,2 %)**. Neun zentral REVIEWED, 420 CROSS_CHECKED auf S1–S5 und 157 CROSS_CHECKED auf T01–T10. Seit ff6104e0 sind 20 Paketbestätigungen und vier Schlussurteile hinzugekommen. [progress.json](progress.json) zeigt den zentral übernommenen Stand. main 09a8fe8d bleibt separat von D.
 
 Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 Ende-zu-Ende und Wiederanlauf, 5 Gegenprüfung und 6 Zielbild mit priorisiertem Backlog. Phase 7 (Umbau) ist nicht freigegeben.
 
@@ -19,28 +19,32 @@ Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 End
 
 **A10–A14 abgeschlossen.** Alle 67 Berichte stimmen mit den Belegcommits überein. 573 Dateien, 59’443 Zeilen, 804 Kriterien mit 371 PASS, 375 FINDING, 38 BLOCKED und 20 N/A. Lokale Gegenproben auf D bestätigen zusätzlich S3-A13-P009-F01 und S5-A13-P016-F03. Bei tests=1 und failures=1 mit einem erfolgreichen Detailfall meldet der JUnit-Finalizer passed. Eine echte failure im Fall führt zu failed. Der Size-Budget-Provider meldet advisory ohne Regel einen bestandenen Check. Bei drei Bytes bestehen drei erlaubte Bytes und zwei scheitern. Keine Live-Ausführung.
 
-### Zwischenprüfung A22
+### Zentrale Abschlussprüfung A22 bestanden
 
-Alle 205 Vorgängerpakete sind bestätigt. Für A22 ersetzt [die Zuteilung T01–T10](phase2/auftraege/A22.md) die bisherigen offenen Zuordnungen auf S1–S5. Nur die zehn Branches audit/p2-a22-t01 bis -t10 für A22 auswerten. Die offenen Platzhalter auf S1–S5 nie doppelt zählen. Alle 157 IDs, 848 Dateien, 160 Prüfeinheiten und 1’884 Kriterien vor Freigabe von A23 gemeinsam abgleichen. A23 und A24 bleiben bei den ursprünglichen Strängen und gesperrt. Bei der späteren Konsolidierung A22-Berichte und Register aus T01–T10 übernehmen.
+Die [Zuteilung T01–T10](phase2/auftraege/A22.md) ist für A22 verbindlich. Bei der späteren Konsolidierung die T-Berichte und Teilregister übernehmen und die offenen A22-Platzhalter auf S1–S5 ausnehmen. Alle 205 Vorgänger bleiben unverändert.
 
-| Stand | Pakete bestätigt | Gesamturteil | Offene Paketnummern |
+| Stand | Pakete | Gesamturteil | geprüfter Stand |
 |---|---:|---|---|
-| [T01 · 5060d88c](https://github.com/datrab/kubeclaw/blob/5060d88cfb6173c56e55f4929322778ed83cd47f/docs/audit/phase2/parallel/T01/status.json) | 16/16 | CROSS_CHECKED | – |
-| [T02 · a199a547](https://github.com/datrab/kubeclaw/blob/a199a547b7ac12b9827a281c43b3e72a5d987108/docs/audit/phase2/parallel/T02/status.json) | 16/16 | CROSS_CHECKED | – |
-| [T03 · 82f92442](https://github.com/datrab/kubeclaw/blob/82f924426cbdc99425db01cf7295c5a0c80981e8/docs/audit/phase2/parallel/T03/status.json) | 16/16 | CROSS_CHECKED | – |
-| [T04 · 3434e0b4](https://github.com/datrab/kubeclaw/blob/3434e0b42a6b8949f011101ebb8ad80e5d1be715/docs/audit/phase2/parallel/T04/status.json) | 15/15 | CROSS_CHECKED | – |
-| [T05 · 985ecc0a](https://github.com/datrab/kubeclaw/blob/985ecc0aac25fb62f63139fc101929a7aad06c9e/docs/audit/phase2/parallel/T05/status.json) | 16/16 | offen | – |
-| [T06 · 500546b2](https://github.com/datrab/kubeclaw/blob/500546b219bb58ffe89b62774caaa8bb171dbc2c/docs/audit/phase2/parallel/T06/status.json) | 5/15 | offen | 016, 024, 027, 036, 038, 046, 057, 066, 076, 091 |
-| [T07 · 46881cfe](https://github.com/datrab/kubeclaw/blob/46881cfe5abb18e566126e11aba25717bbc5f680/docs/audit/phase2/parallel/T07/status.json) | 11/16 | offen | 089, 106, 110, 119, 124 |
-| [T08 · 6debe08a](https://github.com/datrab/kubeclaw/blob/6debe08a5ae1a63bc09e64a3d37339601a26736c/docs/audit/phase2/parallel/T08/status.json) | 11/16 | offen | 009, 093, 094, 102, 142 |
-| [T09 · 6bdd3aa3](https://github.com/datrab/kubeclaw/blob/6bdd3aa388777b0e01221fbad93e1c76ec9e49c1/docs/audit/phase2/parallel/T09/status.json) | 15/15 | CROSS_CHECKED | – |
-| [T10 · 80946ff4](https://github.com/datrab/kubeclaw/blob/80946ff4434aaa157401b37d50a53047f7eb1a34/docs/audit/phase2/parallel/T10/status.json) | 16/16 | CROSS_CHECKED | – |
+| [T01 · 5060d88c](https://github.com/datrab/kubeclaw/blob/5060d88cfb6173c56e55f4929322778ed83cd47f/docs/audit/phase2/parallel/T01/status.json) | 16/16 | CROSS_CHECKED | [978276bf](https://github.com/datrab/kubeclaw/commit/978276bf454957cec21fad005cf8e29f9364125e) |
+| [T02 · a199a547](https://github.com/datrab/kubeclaw/blob/a199a547b7ac12b9827a281c43b3e72a5d987108/docs/audit/phase2/parallel/T02/status.json) | 16/16 | CROSS_CHECKED | [5ae3207b](https://github.com/datrab/kubeclaw/commit/5ae3207b629f3ffed53d41794e1c2a4a161aeb09) |
+| [T03 · 82f92442](https://github.com/datrab/kubeclaw/blob/82f924426cbdc99425db01cf7295c5a0c80981e8/docs/audit/phase2/parallel/T03/status.json) | 16/16 | CROSS_CHECKED | [db9b96ec](https://github.com/datrab/kubeclaw/commit/db9b96ec73cd1343b2787b9c34fbe873e865e677) |
+| [T04 · 3434e0b4](https://github.com/datrab/kubeclaw/blob/3434e0b42a6b8949f011101ebb8ad80e5d1be715/docs/audit/phase2/parallel/T04/status.json) | 15/15 | CROSS_CHECKED | [fd766f76](https://github.com/datrab/kubeclaw/commit/fd766f7638cd5312b5e96518d94edbc60a30af8f) |
+| [T05 · 724bc2d4](https://github.com/datrab/kubeclaw/blob/724bc2d464c5da4543f983a2624f27f32b7ef3f5/docs/audit/phase2/parallel/T05/status.json) | 16/16 | CROSS_CHECKED | [238257fc](https://github.com/datrab/kubeclaw/commit/238257fcd78ea4d5f282ccb583a6041f7d3c3f4d) |
+| [T06 · e021e2f4](https://github.com/datrab/kubeclaw/blob/e021e2f4a5ea76602c8697ad3b40b1cecd4f8e28/docs/audit/phase2/parallel/T06/status.json) | 15/15 | CROSS_CHECKED | [82915eac](https://github.com/datrab/kubeclaw/commit/82915eac4a2224a37caff7ef4a0a8e2a72d328a5) |
+| [T07 · 61f61f63](https://github.com/datrab/kubeclaw/blob/61f61f63e0d92313b5f3675cf8daa67c354ad0a2/docs/audit/phase2/parallel/T07/status.json) | 16/16 | CROSS_CHECKED | [4ef27a33](https://github.com/datrab/kubeclaw/commit/4ef27a33bbefab3e296f37f11d677ba9c7bccdf8) |
+| [T08 · 0f28e69f](https://github.com/datrab/kubeclaw/blob/0f28e69ff0505fb99766a6c24d2298c401bd1ca4/docs/audit/phase2/parallel/T08/status.json) | 16/16 | CROSS_CHECKED | [272444ff](https://github.com/datrab/kubeclaw/commit/272444ff2fb82511224027aa5a7e9dfad6a84ef0) |
+| [T09 · 6bdd3aa3](https://github.com/datrab/kubeclaw/blob/6bdd3aa388777b0e01221fbad93e1c76ec9e49c1/docs/audit/phase2/parallel/T09/status.json) | 15/15 | CROSS_CHECKED | [646495e6](https://github.com/datrab/kubeclaw/commit/646495e61cd1244b9bab4d6d52a587407261b7d9) |
+| [T10 · 80946ff4](https://github.com/datrab/kubeclaw/blob/80946ff4434aaa157401b37d50a53047f7eb1a34/docs/audit/phase2/parallel/T10/status.json) | 16/16 | CROSS_CHECKED | [d13e595f](https://github.com/datrab/kubeclaw/commit/d13e595f92651131db5ebac21b7d6c4b528ec389) |
 
-Die zehn Stände enthalten 157 eindeutige Berichte mit 848 Inventarobjekten, 106’389 Zeilen und 1’884 K-Werten. 137 Berichte stimmen mit ihren unabhängigen Belegständen überein. Die übrigen 20 zuerst im jeweiligen Team gegen aktuelle Commits prüfen lassen. Bei T05 fehlt nur das Gesamturteil. Keine parallelen Schreiber starten. Für A23 erst alle zehn Schlussurteile und sämtliche Paketbestätigungen prüfen.
+157 eindeutige Pakete, 848 Pfade und OIDs, 106’389 Zeilen, 160 Prüfeinheiten. Berichte und Register gegen Sollbestand abgeglichen. Alle 1’884 K-Werte und BLOCKED-Listen stimmen mit den Statusdateien überein. 1’115 PASS, 589 FINDING, 99 BLOCKED, 81 N/A. 255 eindeutige Befund-IDs (19 P1, 207 P2, 29 P3). Keine Änderungen der Berichte seit den 44 referenzierten Gruppenständen. Nach den Schlussprüfungen nur Status und bei T09 zusätzlich das Schlussprotokoll. Alle zehn Branches ändern ausschliesslich eigene Auditpfade.
+
+**Offen bleibt DELIVERY-E2E-001.** Die zehn Teilregister betreffen denselben Vorgang. T02 führt konkrete Paketverweise im Feld audit_link. Bei der Konsolidierung als einen offenen Vorgang mit allen Nachweisen erhalten. Für die tatsächliche Auslieferung fehlt die durchgängige Verbindung von Freigabe, Image-Digest und beobachteter externer Wirkung derselben Revision.
+
+**Pause nach A22.** Die fachliche Voraussetzung für A23 ist erfüllt. A23 (133 Pakete) erst nach Wiederaufnahme beginnen, A24 (21 Pakete) erst nach A23. S6–S8 um A22 zu erweitern bleibt ein eigener Auftrag. Keine technische Betriebsfreigabe.
 
 **T04 · Nachkontrolle auf Nova.** Vor dem Eingriff 27 Prozesse mit den beiden temporären Testpfaden in den Argumenten. Nach autorisiertem SIGTERM an das Gateway startete Kubernetes den Container kubeclaw einmal neu. Pod Running und alle drei Container Ready, beide Begleitcontainer unverändert bei null Neustarts. Danach keine Treffer für die beiden Pfade. Die Prüfung erfasst nur Prozesse mit sichtbarem Pfadbezug.
 
-**QA-Stichproben an D.** T01-A22-P107-F01 bestätigt in der isolierten Originalfunktion. Ein negativer Check zusammen mit leerer Fehlerliste liefert Erfolg. T04-A22-P128-F01 per SHA-256 des Loaders bestätigt. Bei T07-A22-P106-F03 bestehen alle fünf Capture-Tests, während ein geteiltes UTF-8-Zeichen sechs statt zwei Bytes ergibt. T07-P106 bleibt bis zur unabhängigen Gruppenprüfung vorläufig. Die 255 A22-Registerzeilen enthalten 19 P1, 207 P2 und 29 P3 einschliesslich unbestätigter Pakete.
+**QA-Stichproben an D.** T01-A22-P107-F01 bestätigt in der isolierten Originalfunktion. Ein negativer Check zusammen mit leerer Fehlerliste liefert Erfolg. T04-A22-P128-F01 per SHA-256 des Loaders bestätigt. Bei T07-A22-P106-F03 bestehen alle fünf Capture-Tests, während ein geteiltes UTF-8-Zeichen sechs statt zwei Bytes ergibt. T06-A22-P091-F02 an D mit synthetischen Eingaben bestätigt. Die Visual-Baseline akzeptiert 0 erwartete und 0 gelieferte Fälle, lehnt 1/0 ab und akzeptiert 1/1. T08-A22-P094-F02 an den isolierten Originalassertionen mit echtem Prozess-Timeout bestätigt. Bei fehlender Ausgabedatei bestehen sowohl Exit 1 als auch ETIMEDOUT mit Status null. Keine vollständige Wiederholung der Teamläufe.
 
 **Befunde.** 583 Zeilen auf S1–S5 (P1 57, P2 384, P3 142). Davon 167 in A10–A14. Befund-IDs, Kriterien und Ursachen separat zählen.
 
@@ -55,7 +59,7 @@ Die zehn Stände enthalten 157 eindeutige Berichte mit 848 Inventarobjekten, 106
 
 Für S6–S8 gelten weiterhin die eigenen Branches und Unterverzeichnisse, keine Änderungen an S1–S5. Zusatzprüfungen zählen keine weiteren Pakete. A09/A21 waren nicht Teil des ursprünglichen Zusatzumfangs.
 
-**Aktualisierung je Kontrollrunde.** In datrab/kubeclaw main, audit/phase-0-fc0d0764 und audit/p2-7c07daa1-s1 bis -s8 auf konkrete SHAs auflösen. Produktbasis D und Auftragsbasis 7c07daa1 bleiben fest. Unter docs/audit/phase2/parallel/S{Nr}/ je Branch status.json und Teilregister lesen. Jede Soll-ID einmal zählen, erneute Nachprüfung abziehen, Änderungen gegenüber dem vorherigen Stand benennen. Vor Freigabe eines Folgegebiets review.commit, evidence_commit und unveränderte Berichte gegen die Sollmenge prüfen. Die Zähler beruhen auf Registerangaben. Bei Statusupdates nur die Koordination ersetzen, frühere Stände bleiben in Git.
+**Aktualisierung je Kontrollrunde.** In datrab/kubeclaw main, audit/phase-0-fc0d0764 sowie audit/p2-7c07daa1-s1 bis -s8 und audit/p2-a22-t01 bis -t10 auf konkrete SHAs auflösen. Produktbasis D und Auftragsbasis 7c07daa1 bleiben fest. Unter docs/audit/phase2/parallel/S{Nr}/ je Branch status.json und Teilregister lesen. Jede Soll-ID einmal zählen, erneute Nachprüfung abziehen, Änderungen gegenüber dem vorherigen Stand benennen. Vor Freigabe eines Folgegebiets review.commit, evidence_commit und unveränderte Berichte gegen die Sollmenge prüfen. Die Zähler beruhen auf Registerangaben. Bei Statusupdates nur die Koordination ersetzen, frühere Stände bleiben in Git.
 
 ## Pipeline-Core · Funktionsumfang sichern und schrittweise aufbauen
 
