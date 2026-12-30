@@ -1883,11 +1883,16 @@
     },
     {
       "id": "A21-P084",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P084.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
+        "result": "CROSS_CHECKED",
+        "scope": "16 OIDs, 48 Kriterien, 372 Ressourcen, 36 Negativtests, Register und Git-Auswahl. P099 Vollrender und Übernahme identisch, export-buster passt. Unabhängige Direktreproduktion, kein zweiter kompletter CLI-Durchlauf."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
       "criteria": [
         "PASS",
         "PASS",
@@ -1905,11 +1910,16 @@
     },
     {
       "id": "A21-P089",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P089.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
+        "result": "CROSS_CHECKED",
+        "scope": "16 OIDs, 48 Kriterien, 372 Ressourcen, 36 Negativtests, Register und Git-Auswahl. P099 Vollrender und Übernahme identisch, export-buster passt. Unabhängige Direktreproduktion, kein zweiter kompletter CLI-Durchlauf."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
       "criteria": [
         "PASS",
         "PASS",
@@ -1927,11 +1937,16 @@
     },
     {
       "id": "A21-P094",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P094.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
+        "result": "CROSS_CHECKED",
+        "scope": "16 OIDs, 48 Kriterien, 372 Ressourcen, 36 Negativtests, Register und Git-Auswahl. P099 Vollrender und Übernahme identisch, export-buster passt. Unabhängige Direktreproduktion, kein zweiter kompletter CLI-Durchlauf."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
       "criteria": [
         "PASS",
         "PASS",
@@ -1949,11 +1964,16 @@
     },
     {
       "id": "A21-P099",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P099.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
+        "result": "CROSS_CHECKED",
+        "scope": "16 OIDs, 48 Kriterien, 372 Ressourcen, 36 Negativtests, Register und Git-Auswahl. P099 Vollrender und Übernahme identisch, export-buster passt. Unabhängige Direktreproduktion, kein zweiter kompletter CLI-Durchlauf."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "65a2e55207f85f12a17ca270b1d9a5ec69653040",
       "criteria": [
         "PASS",
         "PASS",
@@ -2002,7 +2022,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P110.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+      "evidence_commit": null,
       "criteria": [
         "PASS",
         "PASS",
@@ -2051,7 +2071,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P120.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+      "evidence_commit": null,
       "criteria": [
         "PASS",
         "PASS",
@@ -2631,19 +2651,19 @@
     "lines": 497646,
     "bytes": 18488887,
     "blocks": 74,
-    "new_findings": 78,
+    "new_findings": 79,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 68,
+    "cross_checked": 72,
     "criteria": {
       "PASS": 591,
       "FINDING": 241,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 6
+    "pending_review": 2
   },
   "review_summary": {
     "R2": {
@@ -6463,15 +6483,15 @@
     ],
     "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
     "reviewed": 28,
-    "cross_checked": 22,
-    "pending_review": 6,
+    "cross_checked": 26,
+    "pending_review": 2,
     "criteria": {
       "PASS": 237,
       "FINDING": 95,
       "BLOCKED": 0,
       "N/A": 4
     },
-    "new_findings": 14,
+    "new_findings": 15,
     "files": 136,
     "bytes": 17188763,
     "blocks": 28,
