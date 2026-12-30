@@ -2018,11 +2018,16 @@
     },
     {
       "id": "A21-P110",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P110.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "b1afb341a80ceaa958b03cf4e7d3a47bb05308c2",
+        "result": "CROSS_CHECKED",
+        "scope": "24 K und Register, Gegenproben und Protokolle 118/123 mit isolierten Nachläufen. Kein zweiter vollständiger Bestandslauf. F04 unabhängig mit ENOENT, 273 Blättern, 269 Feldern, 5 Wertänderungen und vollständigem Generatorlauf über 12 Charts und 1’188 Template-Kontexte bestätigt."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "b1afb341a80ceaa958b03cf4e7d3a47bb05308c2",
       "criteria": [
         "PASS",
         "PASS",
@@ -2067,11 +2072,16 @@
     },
     {
       "id": "A21-P120",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P120.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "b1afb341a80ceaa958b03cf4e7d3a47bb05308c2",
+        "result": "CROSS_CHECKED",
+        "scope": "24 K und Register, Gegenproben und Protokolle 118/123 mit isolierten Nachläufen. Kein zweiter vollständiger Bestandslauf. F04 unabhängig mit ENOENT, 273 Blättern, 269 Feldern, 5 Wertänderungen und vollständigem Generatorlauf über 12 Charts und 1’188 Template-Kontexte bestätigt."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "b1afb341a80ceaa958b03cf4e7d3a47bb05308c2",
       "criteria": [
         "PASS",
         "PASS",
@@ -2089,16 +2099,11 @@
     },
     {
       "id": "A21-P123",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P123.md",
-      "review": {
-        "reviewer": "review",
-        "commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
-        "result": "CROSS_CHECKED",
-        "scope": "13 OIDs und 67856 Zeilen, 48 Kriterien, Register. 279 Ressourcen, 27 Ablehnungen, Memory und direkte Reproduktion, P123 Mischpfad und ROLLBACK_ALREADY_SELECTED. P002 tsc und AC-X wiederholt, npm-Wrapper und Emit nur nachvollzogen. Kein erneuter CLI- oder Indexlauf pro Paket."
-      },
-      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
-      "evidence_commit": "ffcf63093836874a5fe92dd26eafa8262c68af09",
+      "review": null,
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
       "criteria": [
         "PASS",
         "PASS",
@@ -2656,14 +2661,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 72,
+    "cross_checked": 73,
     "criteria": {
       "PASS": 591,
       "FINDING": 241,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 2
+    "pending_review": 1
   },
   "review_summary": {
     "R2": {
@@ -6483,8 +6488,8 @@
     ],
     "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
     "reviewed": 28,
-    "cross_checked": 26,
-    "pending_review": 2,
+    "cross_checked": 27,
+    "pending_review": 1,
     "criteria": {
       "PASS": 237,
       "FINDING": 95,
