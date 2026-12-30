@@ -670,11 +670,11 @@
     },
     {
       "id": "A13-P015",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A13-P015.md",
+      "evidence_commit": "6ff4cb682edd64000f4a19dc739c0c8ad279aef7",
       "review": null,
-      "remaining": "S3 A10/A11/A12/A14 unabhängig abgeschlossen. A13 wartet auf S2 A12-P007 und A12-P008. Beide OPEN ohne Beleg und Urteil. Keine technische Freigabe."
+      "remaining": "Unabhängige Prüfung am Belegcommit"
     },
     {
       "id": "A14-P003",
@@ -2905,17 +2905,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 84,
-    "files": 474,
-    "lines": 511228,
-    "bytes": 19411074,
+    "packages": 85,
+    "files": 480,
+    "lines": 511619,
+    "bytes": 19437363,
     "criteria": {
-      "FINDING": 384,
-      "PASS": 488,
-      "BLOCKED": 125,
+      "FINDING": 388,
+      "PASS": 494,
+      "BLOCKED": 127,
       "N/A": 11
     },
-    "findings": 110
+    "findings": 112
   },
   "gate": {
     "heads": {
@@ -2980,7 +2980,7 @@
       "audit/phase-0-fc0d0764": "a4eaab37cdba91e112ba8a94cfc6c3c33a328446",
       "audit/p2-7c07daa1-s1": "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
       "audit/p2-7c07daa1-s2": "6b644b6e15077df8999b29751d6e81c62560f827",
-      "audit/p2-7c07daa1-s3": "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
+      "audit/p2-7c07daa1-s3": "6ff4cb682edd64000f4a19dc739c0c8ad279aef7",
       "audit/p2-7c07daa1-s4": "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
       "audit/p2-7c07daa1-s5": "a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6"
     },
@@ -3213,17 +3213,17 @@
       "findings": 8
     },
     "A13": {
-      "packages": 3,
-      "files": 22,
-      "lines": 1595,
-      "bytes": 94065,
+      "packages": 4,
+      "files": 28,
+      "lines": 1986,
+      "bytes": 120354,
       "criteria": {
-        "PASS": 16,
-        "FINDING": 18,
-        "BLOCKED": 2,
+        "PASS": 22,
+        "FINDING": 22,
+        "BLOCKED": 4,
         "N/A": 0
       },
-      "findings": 8
+      "findings": 10
     }
   },
   "gate_notice": {
@@ -5042,17 +5042,17 @@
     }
   },
   "scope_A10_A14": {
-    "packages": 13,
-    "files": 118,
-    "lines": 11303,
-    "bytes": 557081,
+    "packages": 14,
+    "files": 124,
+    "lines": 11694,
+    "bytes": 583370,
     "criteria": {
-      "PASS": 66,
-      "FINDING": 81,
-      "BLOCKED": 8,
+      "PASS": 72,
+      "FINDING": 85,
+      "BLOCKED": 10,
       "N/A": 1
     },
-    "findings": 31,
+    "findings": 33,
     "count_basis": "Einschliesslich PENDING_REVIEW. S3-A10-P002-F03 deckungsgleich mit S1-A10-P001-F01, bei Konsolidierung einmal zählen."
   },
   "resume": "Offene Gegenprüfungen A13 und P015 abschliessen."
