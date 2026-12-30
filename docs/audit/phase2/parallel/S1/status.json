@@ -271,16 +271,11 @@
     },
     {
       "id": "A09-P006",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P006.md",
-      "evidence_commit": "af3551296235c091ed1214d45303aa5e3396692b",
-      "review": {
-        "reviewer": "release · unabhängig",
-        "commit": "af3551296235c091ed1214d45303aa5e3396692b",
-        "result": "CROSS_CHECKED",
-        "scope": "8 OIDs, 305 Zeilen, K01–12 und F01/02, Register. In V8 D-Funktionen nach Typentfernung mit festem Digest, beide Fehlerpfade, höchster Versuch, doppelt und leer, Zeit +86400 und Referenz-/Dauerablehnungen. Kein zweiter Node-/TLS-/Go-/tsc-Lauf. Nachprüfung am neuen Belegstand. Beide Handoff-Protokolle, Journal 69, 10 s, tsc-768 und sieben src-Dateien sowie direct.mjs, direct.log, Go-Test und 60-s-Grenze geprüft. Transport getrennt, K06 und K08 BLOCKED."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "6ede772287310bad80f344f4cd357c08f2a55432",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A09-P010",
@@ -297,16 +292,11 @@
     },
     {
       "id": "A09-P012",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P012.md",
-      "evidence_commit": "7ebeb5b057f0efcaa279503f7d9f2ebaa912cbb4",
-      "review": {
-        "reviewer": "release · unabhängig",
-        "commit": "7ebeb5b057f0efcaa279503f7d9f2ebaa912cbb4",
-        "result": "CROSS_CHECKED",
-        "scope": "12 OIDs, 831 Zeilen, 67836 Bytes, K01–12 nach Korrektur von AC-D und K09. D orderedModules typbereinigt, a/b/c, unbekannte Abhängigkeit und Zyklus, vier Reparaturentscheidungen ohne Ziel und Positivfall test-api. Fixture, Recovery, Legacy und Produktionsgraph statisch verfolgt. Keine erneute Gesamt-CLI, Node-, tsc- oder Provider-Ausführung."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "6ede772287310bad80f344f4cd357c08f2a55432",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A10-P001",
