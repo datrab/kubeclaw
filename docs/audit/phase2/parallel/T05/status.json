@@ -1,0 +1,343 @@
+{
+  "strand": "T05",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "predecessors": [
+    "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+    "6b644b6e15077df8999b29751d6e81c62560f827",
+    "9c66b7efaf47949de257775dee3224b9e8411854",
+    "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+    "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+  ],
+  "intake": "205/205 eindeutige Pakete, S1–S5 unverändert, CROSS_CHECKED und review.result CROSS_CHECKED, review.commit = evidence_commit. 85/85 OIDs D. S6–8 Vorschläge separat.",
+  "packages": [
+    {
+      "id": "A22-P008",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P012",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P012.md",
+      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ],
+      "remaining": [
+        "K10 BLOCKED Vollständige Originalkette offen, siehe AC012-E. B–D bestätigen sechs gezielt ausgewählte Tests mit reduziertem Graph."
+      ],
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "result": "CROSS_CHECKED",
+        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+      }
+    },
+    {
+      "id": "A22-P019",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P019.md",
+      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": [],
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "result": "CROSS_CHECKED",
+        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+      }
+    },
+    {
+      "id": "A22-P022",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P034",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P034.md",
+      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": [],
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "result": "CROSS_CHECKED",
+        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+      }
+    },
+    {
+      "id": "A22-P037",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P041",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P077",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P090",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P092",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P092.md",
+      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "remaining": [
+        "K06 BLOCKED AC092-F. Eingangsbindung in E geprüft, der erzwungene Abbruch mit genau einer Quittierung und kontrollierter Wiederaufnahme ist ohne vollständige lokale Installation nicht bestätigt.",
+        "K08 BLOCKED AC092-F. Ablehnungen für fremde Zuordnung in E und unpassende Worker-Bindung in A sind positive Teilbelege. Die vollständigen Lease- und Grant-Kontrollen der Pluginfälle sind in D nicht bis zur Fallmenge ausführbar."
+      ],
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "result": "CROSS_CHECKED",
+        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+      }
+    },
+    {
+      "id": "A22-P098",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P099",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P133",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P134",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P149",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P154",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Erstprüfung und Gegenprüfung"
+      ],
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    }
+  ],
+  "next": "A22-P008"
+}
