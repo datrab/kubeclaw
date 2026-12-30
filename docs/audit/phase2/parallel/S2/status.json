@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": null,
+  "next": "A14-P005",
   "packages": [
     {
       "id": "A03-P004",
@@ -702,19 +702,47 @@
     },
     {
       "id": "A14-P005",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A14-P005.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A14",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "3e31130ac091bc50bde55a3d1ddc5bb44f67e602",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "BLOCKED"
+      ]
     },
     {
       "id": "A14-P007",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A14-P007.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A14",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "d098b06f9a77d8c54f6476cdf962bcc465ad965c",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "BLOCKED"
+      ]
     },
     {
       "id": "A15-P002",
@@ -2694,24 +2722,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 76,
-    "files": 405,
-    "lines": 497703,
-    "bytes": 18490915,
-    "blocks": 76,
-    "new_findings": 81,
+    "reviewed": 78,
+    "files": 429,
+    "lines": 499377,
+    "bytes": 18572295,
+    "blocks": 78,
+    "new_findings": 84,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 76,
     "criteria": {
-      "PASS": 601,
-      "FINDING": 250,
-      "BLOCKED": 40,
+      "PASS": 609,
+      "FINDING": 261,
+      "BLOCKED": 45,
       "N/A": 21
     },
-    "pending_review": 0
+    "pending_review": 2
   },
   "review_summary": {
     "R2": {
@@ -3138,7 +3166,7 @@
       "A23"
     ]
   },
-  "state": "CROSS_CHECKED",
+  "state": "PENDING_REVIEW",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -6590,7 +6618,9 @@
     "drift": "D → main 39 Pfade, in S2 betroffen A12-P007 remote-plan-service.ts. Urteile nur D.",
     "packages": [
       "A10-P004",
-      "A12-P015"
+      "A12-P015",
+      "A14-P005",
+      "A14-P007"
     ]
   }
 }
