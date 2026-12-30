@@ -543,7 +543,7 @@
         "reviewer": "gegenpruefung",
         "result": "CROSS_CHECKED",
         "commit": "304b8916fed88cc5c90ccb9968f93aacd8819cf5",
-        "scope": "Gegenprüfung an 19bf74f0c48a1486db2d6633e97287a50f1a26e2. 15 D-Dateien, 1144 Zeilen und 24 Kriterien, 6 Befunde, Register, OIDs und Querverweise bestätigt. AC2-B lokal und AC2-C auf Nova reproduziert, Temp entfernt. AC16-A 11/12 Windows mit EPERM fsync. AC16-B/C inkl. after und before reproduziert. Keine Wiederholung der Linux-Coverage oder AC2-A."
+        "scope": "Schlussprüfung 8909d66970fd604fc8909fe0b53e62da3a64356f. 39 D-Dateien, 5131 Zeilen, 48 Kriterien, 13 Befunde, OIDs, Register und DELIVERY-OUTPUTS-001 bestätigt. 13 lokale Bestandstests, P011-B/C und P012-B reproduziert. Buster Prompt-Test und P011-D eine Reservierung bei null Starts und falsche Kontextdiagnose. P012-C lokal EPERM bei Verzeichnis-fsync, Linux-Abruf nicht unabhängig wiederholt. Crash zwischen Bundle und Bericht offen. Vorprüfung P002/P016 an 19bf74f0 inkl. AC2-B und C, AC16-A lokal 11/12, AC16-B/C bestätigt. Keine unabhängige Wiederholung von AC2-A und Linux-Coverage."
       },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
@@ -564,10 +564,15 @@
     },
     {
       "id": "A11-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A11-P011.md",
       "evidence_commit": "95b7e088220e227bf1f4787cfa58f28b9f17d906",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "95b7e088220e227bf1f4787cfa58f28b9f17d906",
+        "scope": "Schlussprüfung 8909d66970fd604fc8909fe0b53e62da3a64356f. 39 D-Dateien, 5131 Zeilen, 48 Kriterien, 13 Befunde, OIDs, Register und DELIVERY-OUTPUTS-001 bestätigt. 13 lokale Bestandstests, P011-B/C und P012-B reproduziert. Buster Prompt-Test und P011-D eine Reservierung bei null Starts und falsche Kontextdiagnose. P012-C lokal EPERM bei Verzeichnis-fsync, Linux-Abruf nicht unabhängig wiederholt. Crash zwischen Bundle und Bericht offen. Vorprüfung P002/P016 an 19bf74f0 inkl. AC2-B und C, AC16-A lokal 11/12, AC16-B/C bestätigt. Keine unabhängige Wiederholung von AC2-A und Linux-Coverage."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -587,10 +592,15 @@
     },
     {
       "id": "A11-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A11-P012.md",
       "evidence_commit": "872c3e9ecf87e18e0d0d59b709cc50e83c172b39",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "872c3e9ecf87e18e0d0d59b709cc50e83c172b39",
+        "scope": "Schlussprüfung 8909d66970fd604fc8909fe0b53e62da3a64356f. 39 D-Dateien, 5131 Zeilen, 48 Kriterien, 13 Befunde, OIDs, Register und DELIVERY-OUTPUTS-001 bestätigt. 13 lokale Bestandstests, P011-B/C und P012-B reproduziert. Buster Prompt-Test und P011-D eine Reservierung bei null Starts und falsche Kontextdiagnose. P012-C lokal EPERM bei Verzeichnis-fsync, Linux-Abruf nicht unabhängig wiederholt. Crash zwischen Bundle und Bericht offen. Vorprüfung P002/P016 an 19bf74f0 inkl. AC2-B und C, AC16-A lokal 11/12, AC16-B/C bestätigt. Keine unabhängige Wiederholung von AC2-A und Linux-Coverage."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -619,7 +629,7 @@
         "reviewer": "gegenpruefung",
         "result": "CROSS_CHECKED",
         "commit": "564e9d64cdfabfc910c23e23de7503350e43fd17",
-        "scope": "Gegenprüfung an 19bf74f0c48a1486db2d6633e97287a50f1a26e2. 15 D-Dateien, 1144 Zeilen und 24 Kriterien, 6 Befunde, Register, OIDs und Querverweise bestätigt. AC2-B lokal und AC2-C auf Nova reproduziert, Temp entfernt. AC16-A 11/12 Windows mit EPERM fsync. AC16-B/C inkl. after und before reproduziert. Keine Wiederholung der Linux-Coverage oder AC2-A."
+        "scope": "Schlussprüfung 8909d66970fd604fc8909fe0b53e62da3a64356f. 39 D-Dateien, 5131 Zeilen, 48 Kriterien, 13 Befunde, OIDs, Register und DELIVERY-OUTPUTS-001 bestätigt. 13 lokale Bestandstests, P011-B/C und P012-B reproduziert. Buster Prompt-Test und P011-D eine Reservierung bei null Starts und falsche Kontextdiagnose. P012-C lokal EPERM bei Verzeichnis-fsync, Linux-Abruf nicht unabhängig wiederholt. Crash zwischen Bundle und Bericht offen. Vorprüfung P002/P016 an 19bf74f0 inkl. AC2-B und C, AC16-A lokal 11/12, AC16-B/C bestätigt. Keine unabhängige Wiederholung von AC2-A und Linux-Coverage."
       },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
@@ -744,11 +754,26 @@
     },
     {
       "id": "A13-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A13-P016.md",
+      "evidence_commit": "839685968af6bb246e2e79e132ea7117da8ebb0a",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A14-P008",
@@ -2735,15 +2760,15 @@
     }
   ],
   "counts": {
-    "files": 484,
-    "lines": 474605,
-    "bytes": 18937731,
-    "packages": 77,
-    "blocks": 87,
-    "findings": 127,
+    "files": 491,
+    "lines": 475236,
+    "bytes": 18970331,
+    "packages": 78,
+    "blocks": 88,
+    "findings": 132,
     "criteria": {
-      "PASS": 519,
-      "FINDING": 272,
+      "PASS": 525,
+      "FINDING": 278,
       "BLOCKED": 94,
       "N/A": 39
     }
@@ -3558,6 +3583,20 @@
         "PASS": 29,
         "FINDING": 18,
         "BLOCKED": 1,
+        "N/A": 0
+      }
+    },
+    "A13": {
+      "files": 7,
+      "packages": 1,
+      "blocks": 1,
+      "lines": 631,
+      "bytes": 32600,
+      "findings": 5,
+      "criteria": {
+        "PASS": 6,
+        "FINDING": 6,
+        "BLOCKED": 0,
         "N/A": 0
       }
     }
@@ -5302,7 +5341,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A13-P004 / P011 / P016",
+  "next": "A13-P004 und P011",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5515,7 +5554,7 @@
       "A14-P008",
       "A14-P010"
     ],
-    "confirmed": 8,
+    "confirmed": 10,
     "expected": {
       "files": 114,
       "lines": 11365,
@@ -5523,20 +5562,20 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 90,
-    "packages": 10,
-    "blocks": 10,
-    "lines": 9861,
-    "bytes": 509380,
-    "findings": 29,
+    "files": 97,
+    "packages": 11,
+    "blocks": 11,
+    "lines": 10492,
+    "bytes": 541980,
+    "findings": 34,
     "criteria": {
-      "PASS": 62,
-      "FINDING": 49,
+      "PASS": 68,
+      "FINDING": 55,
       "BLOCKED": 3,
       "N/A": 6
     }
   },
-  "review_summary": "8/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
+  "review_summary": "10/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
