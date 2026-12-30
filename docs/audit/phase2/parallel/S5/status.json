@@ -738,10 +738,15 @@
     },
     {
       "id": "A13-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A13-P004.md",
       "evidence_commit": "d58ded5045ffd3ec96de1102e8ceea256c2c9ca9",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "d58ded5045ffd3ec96de1102e8ceea256c2c9ca9",
+        "scope": "A13 und gesamte S5-Lieferung dieser Runde an 36bcd981a240daabbdf4e33572711c43df53f937 CROSS_CHECKED. Vorprüfung a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6. Registerkorrektur S5-A13-P016-F01 auf package.json an der Wurzel in fe749cf2ccab82e3e11b9aa2a698f244376da131 bestätigt. Alle 13 Berichte identisch mit ihren Belegcommits und der Vorprüfung. Inventar, Paketregister und Vorgangsverweise unverändert. 114 Dateien, 11365 Zeilen, 156 Kriterien mit 77 PASS, 68 FINDING, 5 BLOCKED und 6 N/A. 42 Befunde mit 1 P1, 26 P2 und 15 P3. Container-, Lighthouse- und Grössenproben lokal wiederholt. Auf Buster HTTP-Deadline, Size-Budget-Bestandstest, Locale-Abweichung sowie Lighthouse SEO (82, 11 Referenzen, 2 Fehler) bestätigt. Keine erneute TypeScript-, Performance- oder Fremdorigin-Prüfung. Kein Build oder Push von Images. Keine weiteren Beanstandungen. Technische Vorprüfungen und Grenzen gelten weiter. Keine Produktfreigabe."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -763,10 +768,15 @@
     },
     {
       "id": "A13-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A13-P011.md",
       "evidence_commit": "a9c534665e209ee5c4b60953315ba81b9e4d4eaa",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "a9c534665e209ee5c4b60953315ba81b9e4d4eaa",
+        "scope": "A13 und gesamte S5-Lieferung dieser Runde an 36bcd981a240daabbdf4e33572711c43df53f937 CROSS_CHECKED. Vorprüfung a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6. Registerkorrektur S5-A13-P016-F01 auf package.json an der Wurzel in fe749cf2ccab82e3e11b9aa2a698f244376da131 bestätigt. Alle 13 Berichte identisch mit ihren Belegcommits und der Vorprüfung. Inventar, Paketregister und Vorgangsverweise unverändert. 114 Dateien, 11365 Zeilen, 156 Kriterien mit 77 PASS, 68 FINDING, 5 BLOCKED und 6 N/A. 42 Befunde mit 1 P1, 26 P2 und 15 P3. Container-, Lighthouse- und Grössenproben lokal wiederholt. Auf Buster HTTP-Deadline, Size-Budget-Bestandstest, Locale-Abweichung sowie Lighthouse SEO (82, 11 Referenzen, 2 Fehler) bestätigt. Keine erneute TypeScript-, Performance- oder Fremdorigin-Prüfung. Kein Build oder Push von Images. Keine weiteren Beanstandungen. Technische Vorprüfungen und Grenzen gelten weiter. Keine Produktfreigabe."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -788,10 +798,15 @@
     },
     {
       "id": "A13-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A13-P016.md",
       "evidence_commit": "fe749cf2ccab82e3e11b9aa2a698f244376da131",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "fe749cf2ccab82e3e11b9aa2a698f244376da131",
+        "scope": "A13 und gesamte S5-Lieferung dieser Runde an 36bcd981a240daabbdf4e33572711c43df53f937 CROSS_CHECKED. Vorprüfung a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6. Registerkorrektur S5-A13-P016-F01 auf package.json an der Wurzel in fe749cf2ccab82e3e11b9aa2a698f244376da131 bestätigt. Alle 13 Berichte identisch mit ihren Belegcommits und der Vorprüfung. Inventar, Paketregister und Vorgangsverweise unverändert. 114 Dateien, 11365 Zeilen, 156 Kriterien mit 77 PASS, 68 FINDING, 5 BLOCKED und 6 N/A. 42 Befunde mit 1 P1, 26 P2 und 15 P3. Container-, Lighthouse- und Grössenproben lokal wiederholt. Auf Buster HTTP-Deadline, Size-Budget-Bestandstest, Locale-Abweichung sowie Lighthouse SEO (82, 11 Referenzen, 2 Fehler) bestätigt. Keine erneute TypeScript-, Performance- oder Fremdorigin-Prüfung. Kein Build oder Push von Images. Keine weiteren Beanstandungen. Technische Vorprüfungen und Grenzen gelten weiter. Keine Produktfreigabe."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -5374,9 +5389,9 @@
     "state": "WARTET",
     "next": "A07-P005"
   },
-  "state": "IN_PROGRESS",
-  "next": "Unabhängige Schlussprüfung A13 und S5 dieser Runde",
-  "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
+  "state": "HALT",
+  "next": null,
+  "resume": "A10 bis A14 für S5 abgeschlossen. Keine weiteren Gebiete in diesem Auftrag.",
   "history_R4": {
     "current_section": {
       "files": 54,
@@ -5600,7 +5615,7 @@
       "A14-P008",
       "A14-P010"
     ],
-    "confirmed": 10,
+    "confirmed": 13,
     "expected": {
       "files": 114,
       "lines": 11365,
@@ -5625,9 +5640,16 @@
       "P2": 26,
       "P3": 15
     },
-    "scope_limit": "Nur A10–14 im Auftrag. Kein Produktivbetrieb, keine technische Freigabe. Prüf- und Wiederanlaufgrenzen in den Berichten."
+    "scope_limit": "Nur A10–14 im Auftrag. Kein Produktivbetrieb, keine technische Freigabe. Prüf- und Wiederanlaufgrenzen in den Berichten.",
+    "final_review": {
+      "reviewer": "gegenpruefung",
+      "commit": "36bcd981a240daabbdf4e33572711c43df53f937",
+      "result": "CROSS_CHECKED",
+      "scope": "A13 und gesamte S5-Lieferung dieser Runde an 36bcd981a240daabbdf4e33572711c43df53f937 CROSS_CHECKED. Vorprüfung a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6. Registerkorrektur S5-A13-P016-F01 auf package.json an der Wurzel in fe749cf2ccab82e3e11b9aa2a698f244376da131 bestätigt. Alle 13 Berichte identisch mit ihren Belegcommits und der Vorprüfung. Inventar, Paketregister und Vorgangsverweise unverändert. 114 Dateien, 11365 Zeilen, 156 Kriterien mit 77 PASS, 68 FINDING, 5 BLOCKED und 6 N/A. 42 Befunde mit 1 P1, 26 P2 und 15 P3. Container-, Lighthouse- und Grössenproben lokal wiederholt. Auf Buster HTTP-Deadline, Size-Budget-Bestandstest, Locale-Abweichung sowie Lighthouse SEO (82, 11 Referenzen, 2 Fehler) bestätigt. Keine erneute TypeScript-, Performance- oder Fremdorigin-Prüfung. Kein Build oder Push von Images. Keine weiteren Beanstandungen. Technische Vorprüfungen und Grenzen gelten weiter. Keine Produktfreigabe."
+    },
+    "cleanup": "Eigene Ops-Tempverzeichnisse nach den abgeschlossenen Prüfungen als entfernt bestätigt. Windows-Umgebung während lokaler Bereinigung getrennt. .s5agents30, .s5check30, .s5light30, .s5provider30 und .s5root30 im FamilyOS-Arbeitsbereich lokal nachkontrollieren."
   },
-  "review_summary": "10/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
+  "review_summary": "13/13 CROSS_CHECKED einschliesslich unabhängiger Schlussprüfung. Fünf technische Kriterien offen. Kein Produktfreigabeurteil.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
