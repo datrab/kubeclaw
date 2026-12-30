@@ -35,6 +35,24 @@ Für S6–S8 gelten weiterhin die eigenen Branches und Unterverzeichnisse, keine
 
 **Aktualisierung je Kontrollrunde.** In datrab/kubeclaw main, audit/phase-0-fc0d0764 und audit/p2-7c07daa1-s1 bis -s8 auf konkrete SHAs auflösen. Produktbasis D und Auftragsbasis 7c07daa1 bleiben fest. Unter docs/audit/phase2/parallel/S{Nr}/ je Branch status.json und Teilregister lesen. Jede Soll-ID einmal zählen, erneute Nachprüfung abziehen, Änderungen gegenüber dem vorherigen Stand benennen. Vor Freigabe eines Folgegebiets review.commit, evidence_commit und unveränderte Berichte gegen die Sollmenge prüfen. Die Zähler beruhen auf Registerangaben. Bei Statusupdates nur die Koordination ersetzen, frühere Stände bleiben in Git.
 
+## Pipeline-Core · Funktionsumfang sichern und schrittweise aufbauen
+
+**Arbeitsrichtung vom 30.12.2026.** Wir bevorzugen einen neuen Core mit gezielter Wiederverwendung geeigneter Komponenten. Nach dem Audit entscheiden wir den Umfang anhand der Befunde und der benötigten Funktionen. Phase 7 bleibt separat freizugeben. Die Agenten arbeiten vorerst über die bestehende authentifizierte OpenClaw-Umgebung. Kubernetes Jobs für Agenten sind keine Voraussetzung. Für Tests, Builds und Linting die Eignung getrennt bewerten.
+
+### Wie wir Funktionsverluste erkennen
+
+- **Phase 2 und 3.** Auch funktionierende Abläufe ohne Befund erfassen. Von CLI, MCP, Plugins, Prompts und automatisch ausgelösten Vorgängen bis zum beobachtbaren Ergebnis gehen. Optionale Module, deaktivierte Pfade, externe Verbraucher und bestehende Daten berücksichtigen. Code auf D belegt den Ist-Zustand. Das gewünschte Verhalten aus den Anforderungen ableiten und Widersprüche offen ausweisen.
+- **Phase 4.** Je Funktion im bestehenden Audit eine Referenz auf Einstieg und Verbraucher, Sollverhalten, Abweichungen, zuständige Komponente und unabhängige Abnahmetests verknüpfen. Je nach Risiko auch Abbruch, Wiederanlauf, manuelle Freigabe, fehlende Ergebnisse und Diagnose prüfen. Bestätigte Fehler als Regressionstests mit dem korrigierten Soll erfassen.
+- **Phase 5 und 6.** In beide Richtungen abgleichen. Jede Bestandsfunktion braucht eine begründete Entscheidung über Erhalt, Ersatz oder bewussten Entfall. Jede neue Komponente braucht eine Anforderung. Unbekannte Verbraucher und offene Entscheidungen sichtbar lassen. Die Prüfung aller Dateien allein belegt keine vollständige Funktionsabdeckung.
+
+### Reihenfolge und Wechsel
+
+Zuerst einen kleinen vollständigen Ablauf spezifizieren und erproben. Dafür Identität von Lauf und Versuch, Zustandsübergänge, verbindliches Ergebnis und Verhalten bei unklarer Speicherung festlegen. Gegenprobe mit einem bereits geschriebenen Ergebnis, dessen Bestätigung ausbleibt. Vor einem erneuten Aufruf muss der tatsächliche Stand geklärt sein.
+
+Danach eine zweite fachlich andere Komponente über dieselben Verträge anschliessen. Prüfen, ob sie ohne neue Sonderfälle im Core auskommt. Nötige Vertragsänderungen anhand konkreter Anforderungen begründen und die bisherigen Abläufe erneut testen. Je Komponente Funktion, Integration, Diagnose und Dokumentation abschliessen.
+
+Vor dem Wechsel muss für jede erhaltene oder ersetzte Funktion der Abnahmenachweis vorliegen. Bewusste Streichungen samt betroffenen Verbrauchern dokumentieren und bestätigen lassen. Den Umgang mit laufenden und pausierten Aufträgen, gespeicherten Daten und Rückkehr zum letzten funktionierenden Stand erproben. Erst nach bestätigtem Übergang die alten Pfade entfernen.
+
 ## Phase 6 · Eine Versionsquelle für die Pipeline-Images
 
 **Entscheidung vom 30.12.2026.** Für alle Pipeline-Images soll eine einzige manuell gepflegte Versionsquelle genügen. Die bestehende `versions.json` und die Befehle `versions:sync` und `versions:check` erweitern. Zuständigkeit bei Build und Release. Keine zweite Versionsliste, keine Umstellung während des Audits.
