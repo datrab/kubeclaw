@@ -8,7 +8,9 @@ A22-P050,A22,scripts/tests/recover,2,111,6919,STANDARD,1,REVIEWED,A09 A10 A11 A1
 A22-P051,A22,scripts/tests/repository,7,606,34334,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P051.md,status.json
 A22-P060,A22,scripts/verify,4,217,8607,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P060.md,status.json
 A22-P080,A22,tests/fixtures/test-gate,1,82,6318,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P080.md,status.json
+A22-P100,A22,tests/verification/deployment,12,1425,103652,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P100.md,status.json
 A22-P108,A22,tests/verification/e2e,12,1022,65980,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P108.md,status.json
 A22-P123,A22,tests/verification/e2e/fixtures/nginx-project/src/integration,1,21,472,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P123.md,status.json
+A22-P145,A22,tests/verification/reliability,12,1165,92202,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P145.md,status.json
 A22-P146,A22,tests/verification/reliability,12,810,58994,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P146.md,status.json
 A22-P156,A22,tests/verification/reliability/fixtures/legacy-source-snapshots/unicode,2,2,960,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P156.md,status.json
