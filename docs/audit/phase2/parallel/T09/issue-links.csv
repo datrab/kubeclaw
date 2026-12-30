@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+DELIVERY-E2E-001,open,A22,VERIFY,"P108 Q015 und T09-A22-P108-F01. D trennt BuildKit und E2E. P123 prüft nur Komposition.","Gleichen Release-Digest vom Build über Deployment bis zu extern beobachteter Antwort mit Run-Bezug belegen. Keine Live-Freigabe."
