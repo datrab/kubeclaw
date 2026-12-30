@@ -14,7 +14,7 @@
   "packages": [
     {
       "id": "A22-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P005.md",
       "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
       "criteria": [
@@ -35,7 +35,12 @@
         "K08"
       ],
       "rest": "**Vorschlag IMPROVE** · Die begrenzten Tabellen- und Fehlerklassifikationsprüfungen behalten. Altverbraucher vor Stilllegung gesondert entscheiden. Leerauswahl und Parserfehler hart ablehnen, effektive Quellen statt fester Nummern verwenden und Rückbau über normale Funktionsrückkehr erzwingen. Offen bleiben vollständiger Compilerlauf unter TS 6.0.3, echte Helm-Render und der Auftrag für alte Kataloge.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+        "scope": "4 Pakete, 18 Dateien, 2501 Zeilen, 48 Kriterien, D und CSV geprüft. Wiederholt P005 Fokus 1/0 beide PASS, CNI leer/grün und Cilium rot, deploy.sh-Zeilen, P060 ok/skip/Fehler 0/0/1, P080 completed wortgleich, P123 Original und Duplikat grün, Schlüsselreihenfolge rot. Nicht wiederholt AST- und ganze Mutationstreiber, Helm, Python/Pluginläufe, Schema/Ajv, falsche Route, Live."
+      }
     },
     {
       "id": "A22-P006",
@@ -215,7 +220,7 @@
     },
     {
       "id": "A22-P060",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P060.md",
       "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
       "criteria": [
@@ -236,11 +241,16 @@
         "K08"
       ],
       "rest": "IMPROVE · Skill-Fälle mit Ausführungszahl und Skip-Grund auswerten. KEEP für direkten Spec-Vergleich. Live-Wiederholung erst nach Abgleich der npm-Hooks konsolidieren. Ungeprüft bleiben der komplette Pluginlauf (lokal fehlt npm, isolierte Teiltests statt Installation fremder Hooks), effektive Rechte und CI-Ausführung.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+        "scope": "4 Pakete, 18 Dateien, 2501 Zeilen, 48 Kriterien, D und CSV geprüft. Wiederholt P005 Fokus 1/0 beide PASS, CNI leer/grün und Cilium rot, deploy.sh-Zeilen, P060 ok/skip/Fehler 0/0/1, P080 completed wortgleich, P123 Original und Duplikat grün, Schlüsselreihenfolge rot. Nicht wiederholt AST- und ganze Mutationstreiber, Helm, Python/Pluginläufe, Schema/Ajv, falsche Route, Live."
+      }
     },
     {
       "id": "A22-P080",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P080.md",
       "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
       "criteria": [
@@ -259,7 +269,12 @@
       ],
       "blocked": [],
       "rest": "REFACTOR · Gemeinsam generieren, die Erwartungen im Importtest eigenständig halten. KEEP für den kleinen deterministischen v1-Fall. Vor Konsolidierung unterschiedliche Varianten von plan vergleichen und Cleanup-, Fehler- und Reportfälle erneut durch den Importer prüfen.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+        "scope": "4 Pakete, 18 Dateien, 2501 Zeilen, 48 Kriterien, D und CSV geprüft. Wiederholt P005 Fokus 1/0 beide PASS, CNI leer/grün und Cilium rot, deploy.sh-Zeilen, P060 ok/skip/Fehler 0/0/1, P080 completed wortgleich, P123 Original und Duplikat grün, Schlüsselreihenfolge rot. Nicht wiederholt AST- und ganze Mutationstreiber, Helm, Python/Pluginläufe, Schema/Ajv, falsche Route, Live."
+      }
     },
     {
       "id": "A22-P100",
@@ -298,7 +313,7 @@
     },
     {
       "id": "A22-P123",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P123.md",
       "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
       "criteria": [
@@ -317,7 +332,12 @@
       ],
       "blocked": [],
       "rest": "KEEP für die Karte und die falsche Route als Regression. IMPROVE beim Leser durch vollständigen Strukturvergleich mit exakter Länge und schlüsselunabhängigem Objektvergleich. Externe Auslieferung derselben Revision bleibt DELIVERY-E2E-001 in P108.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+        "scope": "4 Pakete, 18 Dateien, 2501 Zeilen, 48 Kriterien, D und CSV geprüft. Wiederholt P005 Fokus 1/0 beide PASS, CNI leer/grün und Cilium rot, deploy.sh-Zeilen, P060 ok/skip/Fehler 0/0/1, P080 completed wortgleich, P123 Original und Duplikat grün, Schlüsselreihenfolge rot. Nicht wiederholt AST- und ganze Mutationstreiber, Helm, Python/Pluginläufe, Schema/Ajv, falsche Route, Live."
+      }
     },
     {
       "id": "A22-P145",
@@ -351,5 +371,5 @@
     }
   ],
   "overall": null,
-  "next": "A22-P005"
+  "next": "A22-P006"
 }
