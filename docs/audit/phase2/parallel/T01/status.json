@@ -1,0 +1,393 @@
+{
+  "strand": "T01",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a22-t01",
+  "predecessors": "205 eindeutige Soll-IDs aus packages.csv gegen S1–S5 gemäss A22.md. Branchspitzen bei Eingang gleich Pins. Alle CROSS_CHECKED mit review.result CROSS_CHECKED und review.commit = evidence_commit. S6–S8 separat, keine Übernahme. main 09a8fe8d und Folgeänderungen nicht in D eingerechnet.",
+  "packages": [
+    {
+      "id": "A22-P003",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P003.md",
+      "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P003.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P011",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T01/A22-P011.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining_questions": "Erstprüfung läuft",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P015",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P015.md",
+      "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining_questions": [
+        "K06 BLOCKED Für die Entscheidung zu Release bei Abbruch fehlt der VM-Lauf. TypeScript 6.0.3 und YAML 2.9.1 lokal nicht auflösbar, Registry ENOTFOUND, Ops hat D nicht als Commit. Quellprüfung des catchBody und Teilprobe oben. Mit Lockfile und Bash beide Dateien per node --test erneut starten und Stub-Identitäten prüfen."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P017",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P017.md",
+      "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ],
+      "remaining_questions": [
+        "K10 BLOCKED Zwei Archivfälle im Originalrunner offen. yaml 2.9.1 lokal fehlt, npm-Registry ENOTFOUND und isolierter Ops-Aufruf bad_command. Hash und tar sowie fünf Fälle oben belegt. Unter Linux mit Lockfile node --test scripts/tests/clusterspiffeid-selected-receiver.test.mjs wiederholen, 7/7 vor Bestätigung des YAML-Orakels verlangen. archive.pathname ist auf Windows kein nativer Dateipfad."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P033",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T01/A22-P033.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining_questions": "Erstprüfung läuft",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P047",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P047.md",
+      "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P047.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P072",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P072.md",
+      "evidence_commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P072.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P073",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P073.md",
+      "evidence_commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P073.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P082",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P082.md",
+      "evidence_commit": "5477e3ff213069d9397ca73e29ebcf5044d12645",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P082.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P085",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P085.md",
+      "evidence_commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining_questions": [
+        "K08 BLOCKED Native Ablehnungen für Direct Command benötigen Linux-Isolation, gebaute Sandbox und Linux-Lesewurzeln. Lokale Windows-Umgebung ohne Bash, /lib64 und installierten npm-Workspace. AC-3 und AC-4 belegen nur Konstruktor bzw. isolierte Ergebnislogik, simulierte Ablehnungen wären keine Messung. In isolierter Linux-Kopie D mit Node 24, npm ci und npm run plugin-system:sandbox:build den Direct-Command-Test ausführen, Marker und Fehlercodes L40–98 verifizieren. Bis dahin keine Bestätigung der nativen Isolation."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P095",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P095.md",
+      "evidence_commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P095.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P103",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T01/A22-P103.md",
+      "evidence_commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P103.md",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P107",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T01/A22-P107.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining_questions": "Erstprüfung läuft",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P121",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T01/A22-P121.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining_questions": "Erstprüfung läuft",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P131",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T01/A22-P131.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining_questions": "Erstprüfung läuft",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    },
+    {
+      "id": "A22-P138",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T01/A22-P138.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining_questions": "Erstprüfung läuft",
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Ausstehend"
+      }
+    }
+  ],
+  "next": "A22-P003",
+  "final_review": null
+}
