@@ -4,30 +4,32 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Koordination · 30.12.2026 · Stand der verlinkten Commits
 
-**Phase 2 · 405 von 740 Paketen (54,7 %)**. Neun zentral REVIEWED und 396 CROSS_CHECKED auf S1–S5. Seit der letzten Momentaufnahme sind 43 Pakete hinzugekommen. [progress.json](progress.json) zeigt den zentral übernommenen Stand.
+**Phase 2 · 422 von 740 Paketen (57,0 %)**. Neun zentral REVIEWED und 413 CROSS_CHECKED auf S1–S5. Seit ae155b02 sind 17 bestätigte Pakete hinzugekommen. [progress.json](progress.json) zeigt den zentral übernommenen Stand. main 09a8fe8d bleibt separat von D.
 
 Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 Ende-zu-Ende und Wiederanlauf, 5 Gegenprüfung und 6 Zielbild mit priorisiertem Backlog. Phase 7 (Umbau) ist nicht freigegeben.
 
 | Statusbeleg | Soll | Bestätigt | Gegenprüfung offen | In Arbeit | Offen | A10 | A11 | A12 | A13 | A14 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [S1 · 1205bd42](https://github.com/datrab/kubeclaw/blob/1205bd423479ee439fe083837dc908e0b863ac8a/docs/audit/phase2/parallel/S1/status.json) | 147 | 81 | 0 | 0 | 66 | 1/1 | 3/3 | 3/3 | 0/4 | 2/2 |
-| [S2 · d04f4342](https://github.com/datrab/kubeclaw/blob/d04f43425569724aafa29f06fd3f15612b2936c9/docs/audit/phase2/parallel/S2/status.json) | 153 | 82 | 2 | 0 | 69 | 1/1 | 4/4 | 1/3 | 0/3 | 2/2 |
+| [S1 · 4370f69c](https://github.com/datrab/kubeclaw/blob/4370f69cee6ab2cc60c94564cb58cd1fff3c3c16/docs/audit/phase2/parallel/S1/status.json) | 147 | 85 | 0 | 0 | 62 | 1/1 | 3/3 | 3/3 | 4/4 | 2/2 |
+| [S2 · 6b644b6e](https://github.com/datrab/kubeclaw/blob/6b644b6e15077df8999b29751d6e81c62560f827/docs/audit/phase2/parallel/S2/status.json) | 153 | 87 | 0 | 0 | 66 | 1/1 | 4/4 | 3/3 | 3/3 | 2/2 |
 | [S3 · 06ab6089](https://github.com/datrab/kubeclaw/blob/06ab608901af8ba85bdf06c1f34876acfcb7cecc/docs/audit/phase2/parallel/S3/status.json) | 152 | 81 | 0 | 0 | 71 | 1/1 | 4/4 | 3/3 | 0/4 | 2/2 |
-| [S4 · acc8a81e](https://github.com/datrab/kubeclaw/blob/acc8a81e62c5cff8bd572fd232ad108747ed1d86/docs/audit/phase2/parallel/S4/status.json) | 147 | 77 | 0 | 0 | 70 | 1/1 | 2/4 | 3/3 | 0/4 | 2/2 |
-| [S5 · 41b1352b](https://github.com/datrab/kubeclaw/blob/41b1352b77784cf79985cd036d9ace3d9adf76cf/docs/audit/phase2/parallel/S5/status.json) | 132 | 75 | 0 | 2 | 55 | 1/1 | 2/4 | 3/3 | 0/3 | 2/2 |
-| Gesamt | 731 | 396 | 2 | 2 | 331 | 5/5 | 15/19 | 13/15 | 0/18 | 10/10 |
+| [S4 · 9f2a526f](https://github.com/datrab/kubeclaw/blob/9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0/docs/audit/phase2/parallel/S4/status.json) | 147 | 83 | 0 | 0 | 64 | 1/1 | 4/4 | 3/3 | 4/4 | 2/2 |
+| [S5 · a4b3617e](https://github.com/datrab/kubeclaw/blob/a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6/docs/audit/phase2/parallel/S5/status.json) | 132 | 77 | 3 | 0 | 52 | 1/1 | 4/4 | 3/3 | 0/3 | 2/2 |
+| Gesamt | 731 | 413 | 3 | 0 | 315 | 5/5 | 19/19 | 15/15 | 11/18 | 10/10 |
 
-**Wiedereinstieg.** A09 und A21 abgeschlossen. Für A13 fehlen im Snapshot die unabhängigen Bestätigungen für S2 A12-P007 und A12-P008. S3 wartet auf A13. Vor Fortsetzung Belege aktualisieren. Kein zweiter Schreiber auf einem aktiven Branch.
+**Wiedereinstieg.** A10–A14 sind zu 60 von 67 Paketen gegengeprüft. A12 ist vollständig bestätigt. S3 kann nach Aktualisierung der Vorgängerbelege A13-P008, P009, P012 und P015 bearbeiten. S5 muss die unabhängige Gegenprüfung von A13-P004, P011 und P016 abschliessen. Kein zweiter Schreiber auf einem aktiven Branch.
+
+Alle 63 vorliegenden Berichte dieser Runde stimmen mit ihren Belegcommits überein. Die 60 bestätigten Pakete umfassen 521 Dateien und 720 Kriterien (334 PASS, 334 FINDING, 32 BLOCKED, 20 N/A). Zwei lokale Gegenproben auf D bestätigen S1-A13-P005-F01 und S2-A13-P002-F01. Bei LF=2 und LH=1 ergibt ein fehlender DA-Eintrag für die ungetroffene Zeile 100 % statt 50 %. Eine simulierte HTTP-500-Antwort besteht ohne Erwartung und scheitert bei erwartetem Status 200. Keine Live-Ausführung.
 
 ### Nächster Auftrag S1–S5
 
 Lies den zu deiner Nummer gehörenden [Originalauftrag](https://github.com/datrab/kubeclaw/tree/0c5d2ddde4bd783cf0aba57eba541213c237a7cd/docs/audit/phase2/auftraege) vollständig. Beginne auf dem bestehenden eigenen Branch beim letzten Status. Prüfe aktuelle Vorgänger gemäss areas.csv und packages.csv. Bearbeite ausschliesslich deinen Anteil A10–A14 (zusammen 67 Pakete). A10 und A12 priorisieren, unabhängige Bestätigungen sofort sichern, A14 parallel nutzen. Erst nach bestätigtem A10 und A09 mit A11 beginnen, A13 nach A12. Danach anhalten. A22–A24 bleiben zurückgestellt. Nutze dt-labs-engineering, zwei Teilprüfer und einen unabhängigen Schlussprüfer. Tatsächliche Starts und Ausfälle melden. K01–K12 nachweisen, PASS an beobachteter Wirkung messen, KEEP und Ersatz für das Job-Zielbild begründen. Nur Auditänderungen. Keine Deployments.
 
-**Befunde.** 522 Registerzeilen in S1–S5 (P1 50, P2 344, P3 128) inklusive vorläufiger Meldungen. Mit 38 zentralen IDs und zwei Überschneidungen (Q003, Q005) sind das 558 IDs einschliesslich Hypothesen. Gemeinsame Ursachen vor einer Fehlerzählung abgleichen.
+**Befunde.** 573 Registerzeilen in S1–S5 (P1 55, P2 376, P3 142) inklusive vorläufiger Meldungen. Mit 38 zentralen IDs und zwei Überschneidungen (Q003, Q005) sind das 609 IDs einschliesslich Hypothesen. Gemeinsame Ursachen vor einer Fehlerzählung abgleichen.
 
 ### Zusatzprüfungen mit unterschiedlichen Bezugsständen
 
-- [S6 · 90e71b09](https://github.com/datrab/kubeclaw/blob/90e71b095ebdc1662c2df5738ce7a73b447ddb51/docs/audit/phase2/parallel/S6/README.md) · PARTIAL. Teillieferung unabhängig bestätigt. Von 355 ursprünglich blockierten Kriterien wurden sechs PASS und fünf FINDING vorgeschlagen. 344 bleiben offen. Bei Fortsetzung zuerst die 275 ohne eigenen Lauf nach lokal verfügbaren Nachweisen gruppieren. README, status.json und results.csv fortführen. Keine Wiederholung unveränderter bestätigter Nachweise. Eine verbleibende externe Voraussetzung konkret dokumentieren. Geänderte Belege unabhängig prüfen lassen.
+- [S6 · 206bb5a0](https://github.com/datrab/kubeclaw/blob/206bb5a09784b5540097198ac4278cbfc171cce4/docs/audit/phase2/parallel/S6/status.json) · PARTIAL. Runde 2 unabhängig bestätigt. Für 355 ursprünglich blockierte Kriterien aus 215 Paketen liegen 21 PASS- und acht FINDING-Vorschläge vor. 326 bleiben in 33 Gruppen offen. Runde 3 hat erste Belege, die Bilanz bleibt bis zur Prüfung vorläufig auf Stand Runde 2.
 - [S7 · 38c09569](https://github.com/datrab/kubeclaw/blob/38c09569b521a1a6517f062988e5d90e1ed08fd0/docs/audit/phase2/parallel/S7/schlussurteil.md) · Runde 2 bis A09 und A21 mit offenen technischen Nachweisen angenommen. 62 Empfehlungen bei der Konsolidierung bewerten.
 - [S8 · 3f80da81](https://github.com/datrab/kubeclaw/blob/3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7/docs/audit/phase2/parallel/S8/R2-Schlusspruefung.md) · Runde 2 abgeschlossen. Nach dem Prüfcommit fe7df61a kam nur das Schlussprotokoll hinzu. 353 Pakete, 4’236 Originalurteile. 15 Vorschläge zur Konsolidierung einschliesslich der 13 aus Runde 1. Originalberichte unverändert.
   - S1 A21-P008 K10 PASS → FINDING vorgeschlagen. S1-A21-P008-F02 zuordnen. Der Inventartest bleibt belegt. Die Negativprobe entfernt ein bereits fehlendes Nova-Feld.
