@@ -45,7 +45,6 @@ A20-P032,A20,gitops/production/overlays,5,229,9968,STANDARD,1,REVIEWED,A18 A19,K
 A21-P003,A21,.github/workflows,5,426,19924,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P003.md,Gegenprüfung siehe status.json
 A21-P115,A21,scripts/ci,8,356,20420,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P115.md,Gegenprüfung siehe status.json
 A09-P003,A09,skills/nova/plugins/blueprint-sync,10,292,12955,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S3/A09-P003.md,Gegenprüfung siehe status.json
-A09-P013,A09,skills/nova/project_setup,4,1139,40808,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S3/A09-P013.md,Gegenprüfung siehe status.json
 A21-P005,A21,Artefakte · releases/values,1,80,2018,ARTIFACT,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P005.md,Gegenprüfung siehe status.json
 A21-P062,A21,releases/gitops/runtime-41107130975-1,4,22560,820374,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P062.md,Gegenprüfung siehe status.json
 A21-P067,A21,releases/gitops/runtime-41239241350-1,4,22565,820551,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P067.md,Gegenprüfung siehe status.json
@@ -65,3 +64,9 @@ A21-P057,A21,releases/gitops/runtime-40295044835-1,4,22455,814159,BUNDLE,1,REVIE
 A21-P116,A21,scripts/generate,7,1424,154807,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P116.md,Gegenprüfung siehe status.json
 A21-P037,A21,releases/gitops/runtime-39581128822-1,4,21899,788319,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P037.md,Gegenprüfung siehe status.json
 A21-P042,A21,releases/gitops/runtime-39747800068-1,4,22217,805732,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P042.md,Gegenprüfung siehe status.json
+A09-P013,A09,skills/nova/project_setup,4,1139,40808,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S3/A09-P013.md,Gegenprüfung siehe status.json
+A21-P009,A21,releases/gitops/ax41-initial-35208467907,4,21233,763410,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P009.md,Gegenprüfung siehe status.json
+A21-P017,A21,releases/gitops/runtime-35231644743-1,4,21360,766544,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P017.md,Gegenprüfung siehe status.json
+A21-P022,A21,releases/gitops/runtime-35573997952-1,4,21383,767362,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P022.md,Gegenprüfung siehe status.json
+A21-P027,A21,releases/gitops/runtime-37922000533-1,4,21446,769056,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P027.md,Gegenprüfung siehe status.json
+A21-P032,A21,releases/gitops/runtime-37933425783-1,4,21783,785018,BUNDLE,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S3/A21-P032.md,Gegenprüfung siehe status.json

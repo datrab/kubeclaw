@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A21-P009",
+  "next": null,
   "packages": [
     {
       "id": "A03-P002",
@@ -1570,11 +1570,29 @@
     },
     {
       "id": "A21-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P009.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P013",
@@ -1604,35 +1622,107 @@
     },
     {
       "id": "A21-P017",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P017.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P022",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P022.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P027",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P027.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P032",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P032.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P037",
@@ -2617,14 +2707,14 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 66,
-    "files": 336,
-    "lines": 392720,
-    "bytes": 15002603,
+    "packages": 71,
+    "files": 356,
+    "lines": 499925,
+    "bytes": 18853993,
     "criteria": {
-      "FINDING": 289,
-      "PASS": 386,
-      "BLOCKED": 107,
+      "FINDING": 303,
+      "PASS": 422,
+      "BLOCKED": 117,
       "N/A": 10
     },
     "findings": 79
@@ -2815,7 +2905,7 @@
     },
     "recheck": "156/156 eindeutige, unabhängig bestätigte Belege. Abstammung, Review-Commit und Bericht-Blob am jeweiligen HEAD stimmen. 131 D-OIDs bestätigt. E separat, 39 geänderte Pfade einschliesslich apps, Auswahl, Values und GitOps-Exporter."
   },
-  "state": "IN_PROGRESS",
+  "state": "PENDING_REVIEW",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -2975,14 +3065,14 @@
       "findings": 5
     },
     "A21": {
-      "packages": 20,
-      "files": 85,
-      "lines": 362720,
-      "bytes": 13279712,
+      "packages": 25,
+      "files": 105,
+      "lines": 469925,
+      "bytes": 17131102,
       "criteria": {
-        "PASS": 115,
-        "FINDING": 89,
-        "BLOCKED": 36
+        "PASS": 151,
+        "FINDING": 103,
+        "BLOCKED": 46
       },
       "findings": 10
     }
