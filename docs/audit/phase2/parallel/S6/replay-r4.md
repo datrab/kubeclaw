@@ -387,3 +387,346 @@ sha256:b15b0361f217add98766cf4e370d73a2081a88653e7fe1ca643e189f806657d5
 ```
 
 Beide Vorschläge PASS für die jeweilige Wiederanlauffrage. Durch Assertions nachgewiesen sind vollständige Journalquittungen und je Gate-Szenario genau test.plan.execute, artifacts.write, runtime.dispatch, artifacts.write. Pro Lint-Szenario genau lint.execute, artifacts.write. Referenzen mit Originaladapter geöffnet und Digest gegen die gelesenen Bytes verglichen. Testdispatch legt den synthetischen Bescheid vor Exit 42 ab. Der Lauf ohne sichtbare Quittung endet kontrolliert nach Prüfung auf EFFECT_RECOVERY_RECEIPT_MISSING. Bei vorhandener Quittung wird die Effekt-ID verglichen. Der Vergleich mit R4-L01/L03 zeigt, welche Garantie erst der persistente Koordinator liefert. Keine Entwarnung für die in A14-P009/K12 verlangte Disziplin- und Live-Suite oder für fehlende Pflichtwerkzeuge.
+
+## R4-B · Buster mit echtem Linux-Prozessverhalten
+
+Eigene temporäre Kopie wie R4-E auf agent-buster-7d9f5fd965-tqqbp (buster-v2-runtime), gleicher geprüfter SHA-256, Node 26.15.0 und Git 2.39.5. Nova erreichte beim Import der Buster-Engine fehlendes ws, dann @axe-core/playwright und lighthouse. Die Bereitstellung einzelner Lockpakete in der Nova-Kopie belegte keinen Start. Auf Buster lagen die Abhängigkeiten bereits vor. Das Skript verlinkt nur in der eigenen Kopie. lighthouse 13.8.0, chrome-launcher 1.2.3, playwright 1.66.0, @axe-core/playwright 4.14.1, ajv 8.20.0, ajv-formats 3.0.1, js-yaml 4.3.3, ws 8.23.2, pngjs 7.0.0, pixelmatch 8.0.0 und tiktoken 1.0.22. Wie in E je Block ab temporärem Elternverzeichnis.
+
+### R4-B1 · A12-P002/K03,K09,K10 und Kontext zu A12-P001/K09
+
+Soll AC04. Vollständiger Import mit Originalpaketen, Konfigurationsgegenfälle, lokale Bereitschaft und Stopp. Ohne tiktoken scheiterte der Erstimport aus runtime-dispatch. Danach mit dem vorhandenen Paket erfolgreich.
+
+```sh
+top=kubeclaw-ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9; tar -xzf d.tgz --strip-components=1 -C src "$top/skills" "$top/contracts" "$top/tests" "$top/package.json" "$top/tsconfig.base.json" "$top/scripts";cd src;mkdir -p node_modules/@kubeclaw node_modules/@axe-core; for n in ajv ajv-formats typescript js-yaml lighthouse chrome-launcher playwright playwright-core @axe-core/playwright ws pngjs pixelmatch yaml;do ln -s /app/node_modules/$n node_modules/$n;done
+node --input-type=commonjs <<'EOF'
+let fs=require('fs'),path=require('path')
+for(let p of fs.globSync(['skills/**/package.json','contracts/**/package.json'])){
+ let n=JSON.parse(fs.readFileSync(p)).name
+ if(n?.startsWith('@kubeclaw/')&&!fs.existsSync('node_modules/'+n))
+ fs.symlinkSync(path.resolve(path.dirname(p)),'node_modules/'+n)
+}
+for(let n of ['ajv','ajv-formats'])console.log(n,require('./node_modules/'+n+'/package.json').version)
+EOF
+rc=0;node tests/verification/contracts/check-pipeline-remote-runtime-config.mts >../rt 2>&1 || rc=$?;echo $rc;head -c 480 ../rt
+```
+
+
+```sh
+cd src;ln -s /app/node_modules/tiktoken node_modules/tiktoken;rc=0;node tests/verification/contracts/check-pipeline-remote-runtime-config.mts >../rt 2>&1 || rc=$?;echo $rc;head -c 480 ../rt
+```
+
+
+```text
+1.0.22
+0
+{"ok":true,"phase":"7-runtime-config","secrets":"token-and-local-ed25519","transport":"http-or-https"}
+```
+
+Das unveränderte Testprogramm startet und stoppt vier lokale Laufzeitvarianten. Für den CLI-Nachweis das Setup bis zur Basis-Konfiguration übernehmen. Keine externen Adapter aktiv. Nur eigene Prozesse auf Loopback. watch.mjs misst das bisherige Prozessmaximum und begrenzt die Fixture. Es ersetzt keine Importe und registriert keinen Signalhandler. Pro Prozess sind Modus, Exit, Signal, Sendeerfolg, Bereitschaft, Revisionsfehler, maxRSS KiB bei geordnetem Ende, ms bis zur Ausgabe und weitere ms bis zur Schliessung ausgewiesen. Beim Fehlerfall enthält die letzte Spalte die Gesamtdauer.
+
+```sh
+cd src
+test -d /app/node_modules/tiktoken && echo cached || echo pinned
+cat >watch.mjs <<'EOF'
+import {writeSync} from 'node:fs'
+setTimeout(()=>process.exit(89),6000).unref()
+process.on('exit',()=>writeSync(2,'peak '+process.resourceUsage().maxRSS+'\n'))
+if(process.env.EARLY==='yes')writeSync(1,'initializing\n')
+EOF
+sed '/^  const runtime = loadProductionBusterRemotePlanRuntime/,$d' tests/verification/contracts/check-pipeline-remote-runtime-config.mts >startup.mts
+cat >>startup.mts <<'EOF'
+ const {spawn}=await import('node:child_process')
+ for(const mode of ['early','ready','repeat','invalid']){
+   const start=performance.now()
+   const p=spawn(process.execPath,['--import','./watch.mjs','skills/buster/engine/remote-plan-cli.ts','--config',busterConfig],{env:{...process.env,EARLY:mode==='early'?'yes':'no',KUBECLAW_BUILD_REVISION:mode==='invalid'?'bad':'ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9',[tokenName]:token,[sourcePublicKeyName]:sourceAttestationPublicKey}})
+   let stdout='',stderr='',sent=false,at=0
+   p.stdout.on('data',buf=>{
+    stdout+=buf.toString()
+    if(!sent&&stdout.includes('\n')){
+      at=performance.now()
+      try{sent=p.kill('SIGTERM')}catch(e){console.log(e.code)}
+    }
+   })
+   p.stderr.on('data',buf=>stderr+=buf.toString())
+   const [rc,signal]=await new Promise(resolve=>p.on('close',(...a)=>resolve(a)))
+   console.log(mode,rc,signal,sent,stdout.includes('buster-remote-runtime-ready.v1'),stderr.includes('BUSTER_REMOTE_WORKER_REVISION_INVALID'),stderr.match(/peak [0-9]+/)?.[0],(at?at-start:0).toFixed(2),(performance.now()-(at||start)).toFixed(2))
+   if(mode==='invalid'){assert.equal(rc,1);assert.match(stderr,/BUSTER_REMOTE_WORKER_REVISION_INVALID/);assert.equal(stdout,'')}
+   else if(mode==='early'){assert.equal(signal,'SIGTERM');assert(!stdout.includes('ready'))}
+   else{assert.equal(rc,0);assert.equal(JSON.parse(stdout).host,'127.0.0.1');assert(JSON.parse(stdout).port>0)}
+ }
+}finally{fs.rmSync(temporary,{recursive:true,force:true})}
+EOF
+node startup.mts >../sout 2>&1 || echo $?;head -c 680 ../sout
+```
+
+
+```text
+cached
+1
+early null SIGTERM true false false undefined 30.96 1.09
+ready 0 null true true false peak 281336 1311.04 51.49
+repeat null SIGTERM true true false undefined 2096.28 0.58
+```
+
+Das erwartete reguläre Ende wurde beim zweiten Signal unmittelbar nach ready verfehlt. Die Assertion stoppte den ersten Vergleich. Zwei separate Kontrollen mit Timer und sofortiger Zustellung
+
+```sh
+cd src
+sed -e "s/'early','ready','repeat','invalid'/'invalid','now','now','later','later'/" -e "s/try{sent=p.kill('SIGTERM')}catch(e){console.log(e.code)}/setTimeout(()=>{if(p.exitCode===null \&\& p.signalCode===null)sent=p.kill('SIGTERM')},mode==='later'?100:0)/" -e "s/else{assert.equal(rc,0);/else{if(mode==='later')assert.equal(rc,0);/" startup.mts >delay.mts
+node delay.mts >../s2 2>&1 || echo $?;head -c 640 ../s2
+```
+
+
+```text
+invalid 1 null false false true peak 274196 0.00 1070.99
+now 0 null true true false peak 288164 1335.00 56.61
+now 0 null true true false peak 285740 1634.96 48.97
+later 0 null true true false peak 283136 1272.27 140.82
+later 0 null true true false peak 280692 1371.50 143.23
+```
+
+
+```sh
+cd src; sed -e "s/'early','ready','repeat','invalid'/'direct','direct','direct','direct'/" -e 's/else{assert.equal(rc,0);/else{assert(rc===0||signal==="SIGTERM");/' startup.mts >direct.mts;node direct.mts >../s3 2>&1 || echo $?;head -c 620 ../s3
+```
+
+
+```text
+direct 0 null true true false peak 286340 1256.09 54.66
+direct null SIGTERM true true false undefined 1209.19 0.65
+direct 0 null true true false peak 286872 1216.97 50.53
+direct null SIGTERM true true false undefined 1252.51 0.64
+```
+
+Drei von sechs direkten SIGTERM nach der Ausgabe endeten per Signal. Bei null und 100 ms Timeraufschub je zwei geordnete Abschlüsse. Die CLI schreibt ready vor process.once. Dies stützt das Zeitfenster aus S1-A12-P002-F02 unter K06, ohne eine feste Eintrittswahrscheinlichkeit oder ein verwaistes Kind zu behaupten. early wurde vor dem Import gesendet. Kein gezielter Unterbruch mitten in recover. K03 und K10 als PASS für unveränderte Importauflösung und aussagekräftigen Starttest mit Gegenfall vorgeschlagen. Keine Behauptung einer fehlerfreien Abschaltung. K09 bleibt ohne Retention unter Arbeit, verzögerten Adapter und Zielbudget offen. Kein endgültiges Job-Image.
+
+### R4-B2 · A14-P007/K06,K09,K12 · AC07-C
+
+Soll unter lokaler procfs-Sicht erst nach Schliessung und bestätigtem Gruppenende den nächsten Versuch starten. Die reale Gruppe mit Leader und Kind muss zunächst als lebend erkannt werden. Danach über die Originalklasse stoppen. Jeder Neustart erfolgt in einem eigenen Prozess. Die Fixture ist selbstterminierend. Getrennte Kontrolle mit Signal 0 für beide PIDs und die gesamte Gruppe verlangt ESRCH. Keine Signale an fremde Prozesse.
+
+```sh
+cd src
+cat >group.mjs <<'EOF'
+import {spawn} from 'node:child_process'
+import {once} from 'node:events'
+import assert from 'node:assert/strict'
+import {ProcessTermination} from './skills/nova/plugins/lint/src/engine/process-termination.ts'
+import {captureLinuxProcessGroup,waitForLinuxGroupExit} from './skills/nova/plugins/lint/src/engine/linux-process-group.ts'
+if(process.argv[2]==='leader'){
+ process.on('SIGTERM',()=>{})
+ const q=spawn(process.execPath,['-e',"process.stdout.write('up');setTimeout(()=>{},1800)"],{stdio:['ignore','pipe','ignore']})
+ q.stdout.once('data',()=>process.stdout.write(String(q.pid)+'\n'))
+ q.once('close',()=>process.exit(0))
+}else{
+ const p=spawn(process.execPath,['group.mjs','leader'],{detached:true,stdio:['ignore','pipe','ignore']})
+ const closed=once(p,'close').then(x=>x[0])
+ const term=new ProcessTermination(p);term.capture()
+ const child=Number((await once(p.stdout,'data'))[0].toString())
+ const pg=captureLinuxProcessGroup(p.pid)
+ assert.equal(pg,p.pid);assert(child>1)
+ await assert.rejects(waitForLinuxGroupExit(pg,Date.now()+5),/LINT_PROCESS_GROUP_EXIT_TIMEOUT/)
+ const t=performance.now();term.stop('fixture');const status=await term.finish(closed)
+ console.log('finished',status,term.error?.code,(performance.now()-t).toFixed(2),process.resourceUsage().maxRSS)
+ await waitForLinuxGroupExit(pg,Date.now()+40)
+ for(const x of [p.pid,child,-p.pid])assert.throws(()=>process.kill(x,0),e=>e.code==='ESRCH')
+ assert.equal(term.error,undefined)
+ console.log('empty')
+}
+EOF
+for n in 1 2; do node group.mjs >../pg 2>&1 || { head -c 520 ../pg;exit 1; };cat ../pg;done
+```
+
+
+```text
+finished 0 undefined 252.35 69008
+empty
+finished 0 undefined 250.82 69528
+empty
+```
+
+Status, Fehler, Dauer ab stop in ms, bisheriger maxRSS des Prüfers in KiB. Ergänzende Originalfälle
+
+```sh
+cd src/skills/nova/plugins/lint; node --test --test-name-pattern='native timeout, failed start|local procfs' tests/remediation.test.mjs >../p7 2>&1 || echo $?;head -c 590 ../p7;sed -n '222,242p' tests/remediation.test.mjs
+```
+
+
+```text
+✔ native timeout, failed start, ordinary nonzero, and output overflow remain distinct (623.497002ms)
+✔ local procfs identifies an owned detached leader without namespace link access (7.551712ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 828.084853
+```
+
+README der Lint-Komponente, Execution boundary. TERM, Eskalation nach 250 ms, Leader-Close und Kernelbestätigung gemeinsam, andernfalls expliziter Fehler nach 1500 ms. Beide Originalfälle erfolgreich, darunter eingeschränkter Namespace-Link bei lokaler procfs-Montage. K06 und K12 im lokalen Umfang positiv. Keine Qualifikation fremder PID-Namespaces oder abgesetzter Prozesse. K09 ausserhalb dieser kleinen Gruppe offen.
+
+### R4-B3 · A12-P009/K10 AC05 und A04-P015/K10,K11 AC15-Linux
+
+Nachweis der Signalzustellung im eigenen Teilprozess aus B2 vor den Originaltests. Beide unverändert und ohne Ersatzargument. Soll fünf Eingangsfälle, acht Gruppen mit je drei Nachfahren, eigene Supervisor-Quittung und begrenzte explizite Fehlermeldung bei einer ausserhalb der Gruppe gehaltenen Pipe. 
+
+```sh
+cd src/skills/buster/engine/test-gates/tests
+for f in process-input.test.ts process-input-lifecycle.test.ts;do git hash-object "$f"; node "$f" >"$HOME/log" 2>&1 && echo passed || echo $?;head -c 520 "$HOME/log";done
+grep -A12 'process groups receive' ../../../../nova/plugins/lint/README.md || :
+```
+
+
+```text
+f128241e7f8294ea201862e61765cc50136152cc
+passed
+{"ok":true,"suite":"process-input","transport":"native-process","checks":5}
+b4dc4f6a580af8073ba63c271d4ecc845059a492
+passed
+{"ok":true,"iterations":8,"descendants":24,"escapedPipe":"bounded-explicit-failure","supervisorTerm":"acknowledged"}
+```
+
+Zusatz zur offenen R3-Frage. Der Launcher beobachtet die Streams der originalen spawn-Rückgabe, der Aufruf wird unverändert weitergereicht. Das abgesetzte Kind ist kurzlebig und beendet sich selbst. Die Zeitprüfung des Originalfalls bleibt 2500 ms. 
+
+```sh
+cd src
+cat >pipe.mjs <<'EOF'
+import cp from 'node:child_process'
+import {syncBuiltinESMExports} from 'node:module'
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+let t=Date.now(),events={},pid
+const spawn=cp.spawn
+cp.spawn=(...args)=>{
+ const c=spawn(...args)
+ for(let k of ['close','exit'])c.on(k,()=>events[k]=Date.now()-t)
+ for(let k of ['stdout','stderr'])c[k].on('close',()=>events[k]=Date.now()-t)
+ return c
+}
+syncBuiltinESMExports()
+const {runProcessInput}=await import('./skills/buster/engine/test-gates/process-input.ts')
+const sub="require('fs').writeFileSync('up',JSON.stringify([process.pid,Date.now()]));setTimeout(()=>{},2100)"
+const leader="require('child_process').spawn(process.execPath,['-e',"+JSON.stringify(sub)+"],{detached:true,stdio:['ignore','inherit','inherit']}).unref()"
+t=Date.now()
+let err
+try{await runProcessInput(process.execPath,['-e',leader],{prefix:'LIFETIME',timeoutMs:100,maximumOutputBytes:4096})}catch(e){err=e}
+events.settled=Date.now()-t
+const [p,ready]=JSON.parse(fs.readFileSync('up'))
+events.ready=ready-t
+const live=()=>{try{return !['Z','X'].includes(fs.readFileSync('/proc/'+p+'/stat','utf8').split(') ')[1][0])}catch(e){if(e.code==='ENOENT')return false;throw e}}
+events.active=live()
+while(live()&&Date.now()-t<3500)await new Promise(r=>setTimeout(r,20))
+events.stopped=Date.now()-t
+console.log(events,err?.message,err?.errors?.map(x=>x.message),live())
+assert(err?.message==='LIFETIME_CLEANUP_FAILED')
+assert(events.ready<100&&events.settled<2500&&events.stdout<2500&&events.stderr<2500&&!live())
+EOF
+node pipe.mjs
+```
+
+
+```text
+{
+  exit: 40,
+  settled: 1546,
+  ready: 58,
+  active: true,
+  stderr: 1546,
+  close: 1546,
+  stdout: 1546,
+  stopped: 2176
+} LIFETIME_CLEANUP_FAILED [ 'LIFETIME_TIMEOUT', 'PROCESS_INPUT_CLEANUP_TIMEOUT' ] false
+```
+
+Der Leader ging nach 40 ms, das Kind meldete sich nach 58 ms vor der 100-ms-Frist. Die lokalen Pipe-Enden schlossen nach 1546 ms mit der vollständigen Fehlerkette. Das Kind war dann noch aktiv und wurde nach 2176 ms als nicht laufend gemessen. Genau deshalb ist die Fehlermeldung korrekt. Der erfolgreiche Linux-Lauf und der getrennte Zeitbeleg ergänzen die Originalprüfungen des Command Runners aus AC15-Linux. Keine Garantie einer stabilen Laufzeit bei beliebiger Hostlast.
+
+### R4-B4 · A04-P011/K06,K10 · AC11-D
+
+Erstmals hier Buster auf dem Pin mit zuvor bestätigten Kindersignalen und echten Dateisperren. Soll alle vier Originalfälle einschliesslich SIGKILL und konkurrierender Publikation, kein angenommener Mischstand.
+
+```sh
+cd src; git hash-object tests/skills/nova/project_setup/scaffold-publication.test.mjs; rc=0;timeout -k 1 19 node --test tests/skills/nova/project_setup/scaffold-publication.test.mjs >../pair4 2>&1 || rc=$?;echo $rc;head -c 890 ../pair4
+```
+
+
+```text
+3080effa1156a5f80630f99e359ec3289b6823d1
+0
+✔ second-target EISDIR rejects before changing either member or committed generation (838.198817ms)
+✔ SIGKILL after first materialization cannot execute a mixed pair; explicit apply reconciles (1905.513189ms)
+✔ published corruption, traversal, symlinks and missing marker reject without loose-file fallback (1192.271527ms)
+✔ concurrent publishers serialize complete generations and an interrupted first publication reconciles (855.007924ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5072.757256
+```
+
+Beide PASS vorgeschlagen. Keine Aussage über den 64-MiB-Kostenfall K09 oder ein verteiltes Dateisystem.
+
+### R4-B5 · A12-P005/K04 · S6-R4-F01
+
+**Neue Abweichung.** Der lokale Prozessaufruf aus kubernetes-runtime-security.ts:72–103 hat eine eigene Abbruch- und Ausgabegrenze neben runProcessInput. Bei identischem künstlichem Kind und gleicher Frist sollten beide die Ursache erkennen und den tatsächlichen Abschluss ausweisen. Einzige Anpassung in der Kopie ist der Export zum direkten Aufruf. Keine Kubernetes-API, keine echten kubectl-Aufrufe. Das Kind bestätigt TERM durch einen um 110 ms verzögerten Exit.
+
+```sh
+cd src
+sed 's/^async function kubectl(/export async function kubectl(/' skills/buster/engine/test-gates/kubernetes-runtime-security.ts >cmd.ts
+cat >compare.mjs <<'EOF'
+import cp from 'node:child_process'
+import {syncBuiltinESMExports} from 'node:module'
+import assert from 'node:assert/strict'
+let end,done,child
+const original=cp.spawn
+cp.spawn=(...a)=>{
+ child=original(...a)
+ done=new Promise(r=>child.once('close',()=>{end=performance.now();r()}))
+ return child
+}
+syncBuiltinESMExports()
+const {kubectl}=await import('./cmd.ts')
+const {runProcessInput}=await import('./skills/buster/engine/test-gates/process-input.ts')
+for(const mode of ['ok','slow','slow'])for(const name of ['paired','single']){
+ end=undefined
+ const args=['-e',mode==='ok'?"process.stdout.write('ok')":"process.once('SIGTERM',()=>setTimeout(()=>process.exit(0),110));process.stdout.write('started');setTimeout(()=>{},1500)"]
+ let t=performance.now(),error='',out
+ const cpu=process.cpuUsage()
+ try{out=name==='single'?await kubectl(process.execPath,args,400,1024,new AbortController().signal):(await runProcessInput(process.execPath,args,{prefix:'PAIR',timeoutMs:400,maximumOutputBytes:1024})).stdout}catch(e){error=e.message}
+ const settled=performance.now(),closed=end!==undefined,running=child.exitCode===null&&child.signalCode===null
+ await done
+ const used=process.cpuUsage(cpu)
+ console.log(name,mode,error||out.toString(),closed,running,Math.round(settled-t),Math.round(end-t),used.user+used.system,process.resourceUsage().maxRSS)
+ if(mode==='ok')assert.equal(out.toString(),'ok')
+ else assert.match(error,/TIMEOUT/)
+}
+EOF
+node compare.mjs
+```
+
+
+```text
+paired ok ok true false 31 30 8506 79596
+single ok ok true false 29 29 2627 79724
+paired slow PAIR_TIMEOUT true false 520 518 11241 80108
+single slow KUBERNETES_RUNTIME_SECURITY_TIMEOUT false true 404 518 2770 80108
+paired slow PAIR_TIMEOUT true false 520 518 8860 80492
+single slow KUBERNETES_RUNTIME_SECURITY_TIMEOUT false true 404 518 2963 80492
+```
+
+
+```sh
+cd src;sed -e "s/\['ok','slow','slow'\]/['limit']/" -e "s@const args=.*@const args=['-e',\"process.stdout.write('a'.repeat(1025));setTimeout(()=>{},1000)\"]@" -e 's@else assert.match(error,/TIMEOUT/)@else assert(error)@' compare.mjs >limit.mjs
+node limit.mjs
+cd skills/nova/plugins/lint;grep -nE '^test\(' tests/remediation.test.mjs |head -16
+```
+
+
+```text
+paired limit PAIR_OUTPUT_LIMIT true false 30 29 11294 80504
+single limit KUBERNETES_RUNTIME_SECURITY_TIMEOUT false true 28 28 3560 80632
+```
+
+Spalten Aufrufer, Fall, Ergebnis, Close bei Rückgabe, Kind noch aktiv, ms bis Rückgabe, ms bis Close, CPU des Elternprozesses in µs und bisheriger maxRSS KiB. Keine unabhängige Messung des Kind-RSS. Die Einzelausführung meldet zweimal nach 404 ms einen Fehler vor Close bei 518 ms. Beim Grenzfall 1025 Bytes unter einem 1024-Byte-Limit meldet sie nach 28 ms einen Timeout trotz 400-ms-Frist. controller.abort() liegt vor finish mit dem vorgesehenen Output-Limit-Fehler. Der error-Handler kann nach gesetztem Abort zuerst die Timeoutmeldung festschreiben. Der andere Aufrufer liefert den Limitfehler und wartet auf Close. Dieser Unterschied betrifft die doppelte Lebenszykluslogik selbst. Kein Nachweis einer tatsächlichen Clusterwirkung. Empfehlung gemeinsame Prozessbeendigung mit getrennter Übersetzung der fachlichen Fehler. Den Test gegen Ausgabelimit und verspätetes Close als Übernahmebedingung sichern.
