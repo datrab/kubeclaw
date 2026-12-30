@@ -310,10 +310,30 @@
     },
     {
       "id": "A10-P001",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A10-P001.md",
+      "evidence_commit": "4c3ab39616edeac602d4a7772312549f12712041",
+      "review": {
+        "reviewer": "review",
+        "commit": "4c3ab39616edeac602d4a7772312549f12712041",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A10-P001 an 4c3ab39616edeac602d4a7772312549f12712041. 1 Einheit, 12 D-Pfade/OIDs, 976 Zeilen, 48 862 Bytes, Teilregister und F01–03 konsistent. K01–12 einzeln geprüft, 6 PASS, 6 FINDING, 0 BLOCKED, 0 N/A. Forge-Stage → SDK → Git und Verantwortungsgrenzen bestätigt. Eigene Linux-Kopie auf Nova mit 39 verifizierten D-Blobs, Node 24.24.0. AC01 grün, AC02/03 beide Exit 1 kill EACCES in runner.ts:71, F01 P1 bestätigt. Lokal Pin korrekt, anderer Commit GIT_MERGE_SOURCE_MOVED bzw. REVIEW_SUBJECT_STALE mit Git-Antwortdouble. F02 im remove-Pfad und F03 durch 4/6-Dateiabgleich bestätigt. AC04/05 nicht vollständig wiederholt, kein Live- oder Mehrprozessnachweis, spätere Assertions nach EACCES offen. Keine Beanstandung der Auditlieferung."
+      },
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A11-P007",
@@ -1661,7 +1681,7 @@
       "review": null
     }
   ],
-  "next": "A10, A12 und A14. A11 wartet auf A10, A13 auf A12.",
+  "next": "A12 und A14. A11 nach A10 aller Stränge, A13 nach A12.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1673,17 +1693,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 364,
-    "packages": 72,
-    "lines": 497406,
-    "bytes": 18496147,
+    "files": 376,
+    "packages": 73,
+    "lines": 498382,
+    "bytes": 18545009,
     "criteria": {
-      "PASS": 392,
-      "FINDING": 250,
+      "PASS": 398,
+      "FINDING": 256,
       "BLOCKED": 195,
       "N/A": 27
     },
-    "findings": 74
+    "findings": 77
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
