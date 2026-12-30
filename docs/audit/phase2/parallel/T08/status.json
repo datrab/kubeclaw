@@ -1,0 +1,178 @@
+{
+  "team": "T08",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "prerequisites": {
+    "refs": [
+      "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+      "6b644b6e15077df8999b29751d6e81c62560f827",
+      "9c66b7efaf47949de257775dee3224b9e8411854",
+      "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+      "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+    ],
+    "result": "205/205 eindeutige Vorgänger, CROSS_CHECKED und review.result CROSS_CHECKED, review.commit = evidence_commit. 105 Belegstände ohne spätere Berichtsänderung im jeweiligen Vergleich. S6–S8 Vorschläge separat."
+  },
+  "packages": [
+    {
+      "id": "A22-P002",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P002.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P009",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P009.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P020",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P020.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P040",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P040.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P055",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P055.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P056",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P056.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P062",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P062.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P065",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P065.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P093",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P093.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P094",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P094.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P102",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P102.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P142",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P142.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P150",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P150.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P151",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P151.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P153",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P153.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    },
+    {
+      "id": "A22-P155",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T08/A22-P155.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und Gegenprüfung",
+      "review": null
+    }
+  ],
+  "next": "A22-P150,151,153,155"
+}
