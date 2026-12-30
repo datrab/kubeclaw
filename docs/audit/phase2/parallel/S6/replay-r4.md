@@ -870,3 +870,87 @@ same as first false
 ```
 
 Beide Antworten passed mit dem jeweiligen Digest. Die erneute Auswertung liefert veränderte Daten und muss separat versioniert werden. Der Vergleich liegt im Testprogramm. Die unveränderte Lease-Datei ist kein realer Controller und die Beobachtung stammt vom Testadapter. Die Übernahmeentscheidung des echten Runners bei Wiederanlauf bleibt offen. Keine Live-Prüfung oder Bewertung wirksamer Richtlinien.
+
+### R4-B7 · A12-P007/K09,K12 · AC07-S
+
+Buster wie B6, Node 26.15.0, Launcher von D. Soll bei langsamem Adapter REPORT_ADAPTER_TIMEOUT und nach bestätigtem Ende kein Snapshot. Originalbefehl in src `node tests/verification/contracts/check-pipeline-report-adapter-runtime.mts` Exit 1 an Zeile 185. Statt des erwarteten Codes kommt REPORT_ADAPTER_CANCELLED. Der alte Host hatte zusätzlich CLEANUP_FAILED mit EACCES. Hier liegen zwei Wiederholungen mit verschiedenen Fristen und dem Beobachter aus B6 vor. Erzeuge die Datei mit Zeilen 1–184 und 186–192 um die Ersatzschleife. Eine erste Kopie ohne Schlusszeile war syntaktisch unvollständig und zählt nicht.
+
+```sh
+cd src;f=tests/verification/contracts
+head -184 "$f/check-pipeline-report-adapter-runtime.mts" >"$f/r4.mts"
+cat >>"$f/r4.mts" <<'EOF'
+for(const ms of [50,150]){
+ const t=performance.now()
+ const err=await runtime.adapt(slow,artifact,{...limits,timeoutMs:ms}).then(()=>null,e=>e)
+ console.log(ms,err?.message,err?.cause?.message,Math.round(performance.now()-t),fs.readdirSync(runtimeRoot).length)
+ assert(err)
+ assert.equal(fs.readdirSync(runtimeRoot).length,0)
+}
+EOF
+sed -n '186,192p' "$f/check-pipeline-report-adapter-runtime.mts" >>"$f/r4.mts"
+tail -6 "$f/r4.mts";node --import ./j-watch.mjs "$f/r4.mts" >../ad2 2>&1 || echo $?;head -c 500 ../ad2
+```
+
+```text
+close 0 null
+close 0 null
+close 1 null
+close null SIGTERM
+50 REPORT_ADAPTER_CANCELLED REPORT_ADAPTER_TIMEOUT 63 0
+close null SIGTERM
+150 REPORT_ADAPTER_CANCELLED REPORT_ADAPTER_TIMEOUT 162 0
+children 5 284508
+```
+
+**FINDING K09 · S6-R4-F02.** Der äussere Timer in skills/buster/engine/test-gates/report-adapter-runtime.ts L257–261 löst abort mit TIMEOUT aus. Die Übergabe L335–345 führt über process-input.ts L69 zur Klassifikation als CANCELLED mit TIMEOUT als cause. Bei 50 und 150 ms jeweils SIGTERM, nach 63 und 162 ms kein Rest im Snapshotverzeichnis und nach dem Lauf ESRCH für fünf beobachtete Kinder. Eine Fristüberschreitung kann so in der Zählung externer Abbrüche landen. Empfehlung für D4 ist eine getrennte Erfassung von Ursache und bestätigter Bereinigung. Kein Nachweis für unbestätigtes Cleanup oder ein Ressourcenbudget. K12 bleibt bis zum separaten Bundle- und Publisherbeleg offen.
+
+### R4-B8 · A14-P005/K09,K12 · AC05-D
+
+Buster, D wie B1, Node 26.15.0, npm 12.2.3, Git 2.39.5. Nur im temporären Verzeichnis, privates HOME und TMPDIR, Testrepo ohne Remote. ESLint 10.17.0 gemäss Lock, npm meldete ENOENT-Warnungen im temporären Cache, Installation erfolgreich. Erster Lauf 8/9, tsconfig-Fixture meldete tsc not found in PATH. Mit TypeScript 6.0.3 gemäss Lock bestanden alle neun einschliesslich echtem Policy-Timeout, Ausgabelimit, Fehlerarten und procfs. Kein übersprungener Fall, Exit 0 in 4798 ms und null lint-remediation-Verzeichnisse. Zweite Messung der vier Abbrüche mit rein protokollierendem Wrapper.
+
+```sh
+npm install --prefix "$PWD/el" --no-audit --no-fund --ignore-scripts --fetch-retries=0 --fetch-timeout=3500 eslint@10.17.0
+tar xzf d.tgz --strip-components=1 -C src kubeclaw-ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/charts/kubeclaw/files/config
+npm install --prefix "$PWD/el" --no-audit --no-fund --ignore-scripts --fetch-retries=0 --fetch-timeout=3500 typescript@6.0.3 >ei2 2>&1;export PATH="$PWD/el/node_modules/.bin:$PATH"; tsc -v;export PATH="$PWD/el/node_modules/.bin:$PATH";eslint --version;git --version;cd src;rc=0; node --test skills/nova/plugins/lint/tests/remediation.test.mjs >../er2 2>&1 || rc=$?;echo "$rc";grep -E "^[✔✖ℹ]" ../er2;tail -c 410 ../er2;find "$TMPDIR" -name 'lint-remediation-*'|wc -l
+cd ..
+export PATH="$PWD/el/node_modules/.bin:$PATH";cd src
+cat >watch-lint.mjs <<'EOF'
+const orig=process.kill
+process.kill=function(pid,sig){if(sig==='SIGTERM'||sig==='SIGKILL') console.log('INTENT',pid,sig);return orig.apply(this,arguments)}
+EOF
+node --import ./watch-lint.mjs --test --test-name-pattern='running ' skills/nova/plugins/lint/tests/remediation.test.mjs >../trace-lint 2>&1 || echo $?
+grep -E 'INTENT|^[✔✖ℹ]' ../trace-lint|tail -40
+```
+
+```text
+INTENT -314843 SIGTERM
+INTENT -314843 SIGKILL
+INTENT 314843 SIGKILL
+INTENT 314860 SIGKILL
+✔ running abort stops actual ESLint and its TERM-resistant descendant (469.598671ms)
+INTENT -314872 SIGTERM
+INTENT -314872 SIGKILL
+INTENT 314872 SIGKILL
+INTENT 314890 SIGKILL
+✔ running shutdown stops actual ESLint and its TERM-resistant descendant (443.902248ms)
+INTENT -314908 SIGTERM
+INTENT -314908 SIGKILL
+INTENT 314908 SIGKILL
+INTENT 314921 SIGKILL
+✔ running candidate stops actual ESLint and its TERM-resistant descendant (620.508678ms)
+INTENT -314937 SIGTERM
+INTENT -314937 SIGKILL
+INTENT 314939 SIGKILL
+INTENT 314940 SIGKILL
+✔ running git stops actual Git checkout and its smudge filter (330.792001ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2064.732312
+```
+
+**PASS K09 und K12 für AC05-D.** Soll je Abort, Shutdown, Kandidat und Git LINT_CANCELLED unter 2000 ms ab Abbruch, zuvor aktive Eltern und Kinder danach inaktiv, temporäre Kandidatenverzeichnisse weg. Alle vier Originalassertionsgruppen bestanden. Negative PIDs zeigen die dokumentierte Abfolge TERM vor KILL, positive KILL-Aufrufe gehören zum finally der Fixture nach den Prüfungen. Gesamtzeiten pro Test sind keine Signallatenzen. Kein Versprechen für fremde PID-Sichten, der Test wertet Zombies als inaktiv. Das frühere Hostproblem bleibt dokumentiert.
