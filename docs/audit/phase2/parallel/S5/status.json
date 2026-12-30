@@ -447,11 +447,16 @@
     },
     {
       "id": "A09-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A09-P014.md",
       "evidence_commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
+        "scope": "Ergänzende Gegenprüfung an 45df90ba nach Erstprüfung an bc84e bzw. 809ff86. Alle Kriterien, D-Abgleich und Protokolle geprüft. P014 33/33, P112 native Tests und Skript bytegleich D, Timeout, fehlende 28P01 und SCRAM-Erfolg mit 1012 Spalten und 217 Indizes samt Stopps bestätigt. Keine erneute Ausführung der langen Suites durch Reviewer."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -2055,11 +2060,16 @@
     },
     {
       "id": "A21-P112",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P112.md",
       "evidence_commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
+        "scope": "Ergänzende Gegenprüfung an 45df90ba nach Erstprüfung an bc84e bzw. 809ff86. Alle Kriterien, D-Abgleich und Protokolle geprüft. P014 33/33, P112 native Tests und Skript bytegleich D, Timeout, fehlende 28P01 und SCRAM-Erfolg mit 1012 Spalten und 217 Indizes samt Stopps bestätigt. Keine erneute Ausführung der langen Suites durch Reviewer."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -5208,7 +5218,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 24,
+    "confirmed": 26,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -5232,7 +5242,7 @@
     "test_supplement": "Nachlauf über alle Bundle-Berichte. Die dortigen Hinweise auf die zunächst unterbrochene Gesamtsuite gelten für den jeweiligen Erststand. node --test tests/verification/deployment/gitops-release.test.mjs auf D in getrennter Arbeitskopie jetzt 7/7 bestanden, kein Skip. Synthetische Inputs, Export und Bootstrap, Eigentum, Korruption, Aktivierung, Abbau. Vollständiger gitops-buster-scope.test.mjs 10/11, siehe P050-F01. P109 unabhängige CLI --refresh-extracted mit rückprojizierten Altwerten 1905310 Bytes exakt, getrennt vom nicht aktuellen Inventar. P108 preflight wiederholte zusätzlich alle fünf Syntaxproben, Rollout und Zielwahl, PVC-Auswahl und Archivdefaults.",
     "active_limit": "Keine Produktfreigabe. A21-P002 K08/K09, P107 K08, P108 K09, P114 K08 offen wegen realer Berechtigungen oder fehlender Betriebsbudgets. Restgrenzen in den jeweiligen Berichten."
   },
-  "review_summary": "24/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "26/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
