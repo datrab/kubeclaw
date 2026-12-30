@@ -452,16 +452,11 @@
     },
     {
       "id": "A09-P014",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A09-P014.md",
-      "evidence_commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
-        "scope": "Unabhängig durch bundles an 987e23e0. 18/18 D-OIDs, 2076 Zeilen, 99441 Bytes, 3 Pakete, 18 Inventarzeilen, 6 Findings, 36 Kriterien (18 PASS, 14 FINDING, 4 N/A). V8 ohne Typannotationen, 12 Ablehnungen, beide Stufen mit simuliertem Subject, README/missing/Schreibfehler, 128/129 und Schema. P014 gültiges Gerüst, fehlende Kante abgewiesen, Selbstbezug und leere Liste akzeptiert, 5 K8s-Diagnosen und 10/20→11/21. P015 npm-Aufruf, Includes und fehlende Shim-Referenz. Kein zweiter SDK-/Live-Runner, CLI-Publish, Wiederanlauf, tsc oder Node-Gesamtlauf."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "bc84edaa4592890952bb66a3861ed3ff4a5a8e15",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4587,7 +4582,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A21-P020",
+  "next": "A09-P014",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -4712,14 +4707,14 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 4,
+    "confirmed": 3,
     "expected": {
       "files": 137,
       "packages": 27,
       "blocks": 37
     }
   },
-  "review_summary": "4/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "3/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
