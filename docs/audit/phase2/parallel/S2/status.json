@@ -499,7 +499,7 @@
       "report": "docs/audit/phase2/parallel/S2/A09-P001.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "41ddb9a7f5dd66620ddc3f4b1e212728008b8d8f",
       "criteria": [
         "PASS",
         "PASS",
@@ -3089,7 +3089,7 @@
     ]
   },
   "state": "PENDING_REVIEW",
-  "resume": "Nur A09/A21. Offene Belege prüfen und nach Gegenprüfung anhalten.",
+  "resume": "Nur Schlussprüfung A09/A21 und Status sichern. Danach anhalten.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -4089,15 +4089,15 @@
   },
   "last_heads_before_status": [
     "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "7c07daa1c9af1c3225fdb651c5def62c90726156",
-    "ef47d3d000c2d5d9fe9d2db8cbb29ce9cbc9eedc",
-    "c08259630d75bc29d42e37c52e012b42444687d3",
-    "89ccd5a032a5ac41e84834a128a390f84f91cf3e",
-    "7402e6178b1845fd3a042bbab9100455ccbb7576",
-    "e593eed942fa56a5da9e59e23df649ec74fb5f7d"
+    "b1297823237588bfcf80e403c7d35d54eab5f290",
+    "858f3252cdd54deff4ac4f05b171067a333e0d1f",
+    "41ddb9a7f5dd66620ddc3f4b1e212728008b8d8f",
+    "6365dedba6bcc09f759143ab95ec4ff4910613fe",
+    "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+    "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
   ],
   "recheck_required": [],
-  "scope_note": "R2 bleibt für die ersten 29 Pakete gültig. Ergänzung nur S2 A07, A16, A17, A18 auf D. REVIEWED in CSV bezeichnet die Inhaltsprüfung. Unabhängige Urteile und Belegstände hier. Keine technische Freigabe.",
+  "scope_note": "Aktueller Auftrag ausschliesslich S2 A09 und A21 auf D. R2, A20 und ältere Gates dokumentieren frühere Stände. REVIEWED bedeutet Inhaltsprüfung, CROSS_CHECKED unabhängige Gegenprüfung. Keine technische Freigabe.",
   "historical_review": {
     "head": "2d14a160922d04e8042367e531e5a6d3a261875c",
     "counts": {
@@ -6501,6 +6501,29 @@
     "bytes": 17188763,
     "blocks": 28,
     "lines": 472417,
-    "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
+    "final_gate": {
+      "heads": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "b1297823237588bfcf80e403c7d35d54eab5f290",
+        "858f3252cdd54deff4ac4f05b171067a333e0d1f",
+        "41ddb9a7f5dd66620ddc3f4b1e212728008b8d8f",
+        "6365dedba6bcc09f759143ab95ec4ff4910613fe",
+        "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+        "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
+      ],
+      "order": "main, gemeinsamer Audit-Branch, S1 bis S5 vor Schlussprüfung",
+      "cross_checked": 352,
+      "proof": "Keine Überschneidung. Alle CROSS_CHECKED mit identischem Berichtsblob, Belegcommit als Vorfahr, gleichem review.commit und Prüfurteil. A06 3/3, A08 3/3, A19 34/34, A20 36/36. Gemeinsame Fortschrittsregister unverändert. HANDOVER ergänzt AX41-Planung. Keine Auftragsänderung."
+    },
+    "priorities": {
+      "P1": 1,
+      "P2": 10,
+      "P3": 4
+    },
+    "open": [
+      "Rollback mit vollständigem Receipt-Satz vor Einsatz erneut prüfen. Datenmigration, Image- und Archivverfügbarkeit sowie tatsächliche Argo-Gesundheit bleiben ungetestet.",
+      "Nova-Fixture und veraltete Helm-Inventarbindung klären. Testfristen und Diagnose auf entlastetem Host prüfen. Keine Laufzeitfreigabe aus isolierten Wiederholungen.",
+      "D-Befunde nicht ohne erneuten Abgleich auf main übertragen. Keine Produktänderungen und keine Deployments."
+    ]
   }
 }
