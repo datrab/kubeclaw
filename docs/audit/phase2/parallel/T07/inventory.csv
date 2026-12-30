@@ -1,0 +1,5 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+scripts/tests/ops-bootstrap-environment-contracts.test.mjs,100644,blob,5ccdd3c7bcc3c252c5f845f01c1f62620f9c0f0e,8038,149,A22,TEST,scripts/tests/ops,A22-P045,CLASSIFIED,PENDING_REVIEW,Bericht · Vertrag und Ist,Bericht · AC und K03,phase2/parallel/T07/A22-P045.md
+scripts/tests/prometheus-selected-receiver.test.mjs,100644,blob,c925199f66aadec3ca3bae71b5d9eaabccd0f1a1,6111,59,A22,TEST,scripts/tests/prometheus,A22-P048,CLASSIFIED,PENDING_REVIEW,Bericht · Vertrag und Ist,Bericht · AC und K03,phase2/parallel/T07/A22-P048.md
+scripts/tests/schema-field-drift.test.mjs,100644,blob,36d3ba974d8a444957f8c350b9f3d14431f39089,9812,70,A22,TEST,scripts/tests/schema,A22-P054,CLASSIFIED,PENDING_REVIEW,Bericht · Vertrag und Ist,Bericht · AC und K03,phase2/parallel/T07/A22-P054.md
+tests/README.md,100644,blob,3088e6d53621af75fa9bf4a59a666349d3bb5207,918,34,A22,DOC,tests,A22-P061,CLASSIFIED,PENDING_REVIEW,Bericht · Vertrag und Ist,Bericht · AC und K03,phase2/parallel/T07/A22-P061.md
