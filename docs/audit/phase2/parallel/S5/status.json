@@ -1617,11 +1617,16 @@
     },
     {
       "id": "A21-P107",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P107.md",
       "evidence_commit": "72c11fc36e734d0fb020f2a408350db1b983a3d9",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "72c11fc36e734d0fb020f2a408350db1b983a3d9",
+        "scope": "Unabhängig durch preflight an 72c11fc3. 12 D-OIDs, 943 Zeilen, 51597 Bytes, 1 Block, 12 K, 2 P2, K08 BLOCKED. V8 mit D-Objektbildung, 20 Services, Ops, Lua, Versionen und eigenem Serializer 35/35 Ausgaben mit 42613 Zeichen identisch, fünf weitere D-Pfade abgegrenzt. Reader über Objekte, Override und Buster inkl. doppeltem Container und CPU-Widerspruch wiederholt. SPIRE und Rollenpfade statisch, 261er-Inventar fehlt. Keine Remote-Anwendung."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4739,14 +4744,14 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 6,
+    "confirmed": 7,
     "expected": {
       "files": 137,
       "packages": 27,
       "blocks": 37
     }
   },
-  "review_summary": "6/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "7/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
