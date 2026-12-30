@@ -522,7 +522,7 @@
       "decision": "IMPROVE"
     }
   ],
-  "next": "Unabhängige Gesamtprüfung T10",
+  "next": null,
   "counts": {
     "CROSS_CHECKED": 16,
     "PASS": 127,
@@ -557,5 +557,13 @@
     "skripte": "P007,013,014,023,031,049,058",
     "verifikation": "P088,137,144",
     "gegenpruefung": "unabhängige Kontrolle aller Gruppen und Schlussprüfung"
+  },
+  "final_review": {
+    "reviewer": "gegenpruefung",
+    "commit": "d13e595f92651131db5ebac21b7d6c4b528ec389",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle 16 Berichte bytegleich zu den vier Belegcommits. 61 D-OIDs und Bytes per Git-Blobabgleich, 11’994 Zeilen, 17 Einheiten, 205 Vorgänger, vier Register mit Originalspalten, alle 192 K einschliesslich Reihenfolge, Status, Reviewbindung, Restfragen und ID-Verweisen bestätigt. 127 PASS, 55 FINDING, 5 BLOCKED, 5 N/A. 20 Befunde (19 P2, 1 P3). AC-064 umfasst AC-064-R und -S, AC-029 umfasst -M. DELIVERY-E2E-001 offen. Keine Korrektur erforderlich. Keine Produktfreigabe.",
+    "repeated": "P014 simulierte Leerauswahl 3/3, P058 isoliert leer 6/6 vs verkürzt 5/6, P117 falscher Selektor und P120 hidden je 32 grün, P029 optimize=1 entfernt --wrong, P137 0 pass/1 skip success:true, P144 falsches JSON 2/2.",
+    "limits": "Weitere Proben nur gemäss den vier Gruppenurteilen. Nicht wiederholt die dort genannten Restläufe, insbesondere 96 historische Konfigurationswerte wegen Transport closed, Nova-/Prism-Renderer und CLI, Linux-, Go-, Helm-, Image-, SDK-Gesamt-, Crash-, Locale-, Browser-, Cluster- und CI-Läufe, Python 3.11/3.13/3.14."
   }
 }
