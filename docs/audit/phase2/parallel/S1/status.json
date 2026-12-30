@@ -297,11 +297,16 @@
     },
     {
       "id": "A09-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P012.md",
       "evidence_commit": "7ebeb5b057f0efcaa279503f7d9f2ebaa912cbb4",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "7ebeb5b057f0efcaa279503f7d9f2ebaa912cbb4",
+        "result": "CROSS_CHECKED",
+        "scope": "12 OIDs, 831 Zeilen, 67836 Bytes, K01–12 nach Korrektur von AC-D und K09. D orderedModules typbereinigt, a/b/c, unbekannte Abhängigkeit und Zyklus, vier Reparaturentscheidungen ohne Ziel und Positivfall test-api. Fixture, Recovery, Legacy und Produktionsgraph statisch verfolgt. Keine erneute Gesamt-CLI, Node-, tsc- oder Provider-Ausführung."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A10-P001",
@@ -905,7 +910,7 @@
         "reviewer": "projekt · unabhängig",
         "commit": "9691cadad7eb5ec87e2ce7d6e3c8d30322552fee",
         "result": "CROSS_CHECKED",
-        "scope": "K01–K12, OID und Teilregister. 17 Workflows, 124 externe und sechs lokale Verweise, Tag-Kommentare, 29 Git-Blobs und SHA256 der Anbieter, falsche Prüfsumme akzeptiert, fehlender Checkout abgelehnt, Rückkehr bestätigt. V8 mit js-yaml 4.1.0. Node-Tests und doppelter Schlüssel nicht wiederholt."
+        "scope": "K01–K12, OID und Teilregister. 17 Workflows, 124 externe und sechs lokale Verweise, Tag-Kommentare, 29 Git-Blobs und SHA256 der Anbieter, falsche Prüfsumme akzeptiert, fehlender Checkout abgelehnt, Rückkehr bestätigt. V8 mit js-yaml 4.1.0. Node-Tests und doppelter Schlüssel nicht wiederholt. Nachtrag des Prüfers, Original-Node-Prüfer mit beiden Mutationen und Rückkehr sowie beide Bestandstests in eigener Git-Kopie bestanden."
       },
       "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
@@ -1551,7 +1556,7 @@
       "review": null
     }
   ],
-  "next": "Gegenprüfung A09-P006, A09-P012, A21-P118. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
+  "next": "21 Bundles A21-P008 bis P106 gemäss Auftragsliste nach Helm-Wiederholung vervollständigen. Neue Testergebnisse zu A09 und P118 einarbeiten und erneut prüfen lassen.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
