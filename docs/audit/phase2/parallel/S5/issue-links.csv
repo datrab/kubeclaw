@@ -11,3 +11,4 @@ DELIVERY-ESO-001,in-progress,A20,VERIFY,"charts/kubeclaw/templates/deployment.ya
 DELIVERY-COST-001,open,A20,VERIFY,Rollenlimits und getrennte Sidecars (1.7) sind keine Verbrauchsmessung.,A20-P034 · Requests im Render summiert. Leerlauf und realen Verbrauch je Modul und Attempt separat messen.
 GITHUB-7,open,A21,VERIFY,A21-P002 · Vor Promotion wird gescannt. Kein vollständiger Abgleich aktueller Digests mit späterem Rescan.,Abnahme gemäss phase2/parallel/S5/A21-P002.md
 DOC-AP03-GITOPS-001,open,A21,VERIFY,A21-P002 · Push folgt prepare/check. Gesunde Argo-Revision und Reconciliation damit unbelegt.,Abnahme gemäss phase2/parallel/S5/A21-P002.md
+DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P108 · Lokale Auswahl und Helm-Kette belegen keinen Remote-Abruf oder Rückweg.,Abnahme gemäss phase2/parallel/S5/A21-P108.md
