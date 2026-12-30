@@ -929,171 +929,256 @@
     },
     {
       "id": "A21-P008",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P008.md",
-      "evidence_commit": null,
+      "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P012",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P012.md",
-      "evidence_commit": null,
+      "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P016",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P016.md",
-      "evidence_commit": null,
+      "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P021",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P021.md",
-      "evidence_commit": null,
+      "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P026",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P026.md",
       "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "a404e11d767cf70290642327a443aef5113d4731",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P031",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P031.md",
       "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "a404e11d767cf70290642327a443aef5113d4731",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P036",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P036.md",
       "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "a404e11d767cf70290642327a443aef5113d4731",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P041",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P041.md",
       "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "a404e11d767cf70290642327a443aef5113d4731",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P046",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P046.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P051",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P051.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P056",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P056.md",
       "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "a404e11d767cf70290642327a443aef5113d4731",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P061",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P061.md",
       "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "a404e11d767cf70290642327a443aef5113d4731",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P066",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P066.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P071",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P071.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P076",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P076.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P081",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P081.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P086",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P086.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P091",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P091.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P096",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P096.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P101",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P101.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P106",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P106.md",
       "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Register, Pfade, OIDs, historische Quellen und Vollausgaben am jeweiligen Beleg und abschliessend a404e11d767cf70290642327a443aef5113d4731. 15/17 direkt, P056/061 mit übernommenen Rollen. Sechs Diffs mit Zielhash nachgespielt. Nachprüfung K02 und knip. Wiederholungen und Grenzen im Gruppenvermerk A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P113",
@@ -1556,7 +1641,7 @@
       "review": null
     }
   ],
-  "next": "Gegenprüfung A21-P026, A21-P031, A21-P036, A21-P041, A21-P046, A21-P051, A21-P056, A21-P061, A21-P066, A21-P071, A21-P076, A21-P081, A21-P086, A21-P091, A21-P096, A21-P101, A21-P106. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
+  "next": "Gegenprüfung A21-P008, A21-P012, A21-P016, A21-P021. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -3985,5 +4070,6 @@
     "P113 Scanner-Kontrollkopie ohne 15-s-Timeout meldet 1, aber Start/Ende statt Start/Start. Überlappung und Vollständigkeit nicht bestätigt.",
     "P118 V8-Ausgabe 8560/8560 Bytes identisch zum ersten Helm-Lauf.",
     "P004 Ops zusätzlich mit node scripts/updates/materialize-release.mjs --family=ops --check in isoliertem Git-Teilbaum mit lokalem Alias für die per Compare bestätigten Chartdaten. Kommentar führt zu Drift, Wiederherstellung ergibt D-OID."
-  ]
+  ],
+  "review_A09_A21": "Unabhängig durch release an den 21 historischen Ausgabeständen. 84/84 Dateien mit D und Inventar verglichen. 21 Compare-Paare für my-values und Charts. Zwei V8-Durchläufe der 84 Rollenwerte, js-yaml 4.1.0, selectedCode auf Receiptvalidierung begrenzt, Quellbindung separat. 25 Image-Differenzpaare und 36 Bundle-Prädikatsprüfungen auf beiden Pfadständen. Kein unabhängiger vollständiger git ls-tree/changedBundles-Lauf. 63/63 Roundtrips ab YAML und 21/21 Receipts, 1933 Ressourcen, 675 Slots, 452 Secret-Referenzeinträge. 192 Image-Ersetzungen, AC-C in allen Rollen bestätigt. Buster-CPU durchgehend 1000m in Release-Values, 250m im Overlay und 250m beim Container kubeclaw. Eigene Helm-Wiederholung P008/016/061/106, alle übrigen Renderausgaben vollständig verglichen. Alle Baseline-Rollen und retainedGitOpsGroups nachgeprüft. Keine erneute Live-, Shell-Gesamt- oder Deploymentprüfung."
 }
