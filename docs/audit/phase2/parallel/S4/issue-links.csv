@@ -28,3 +28,4 @@ DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P007 und AC-W zeigen aktive Codeauswahl
 PCR-BUSTER-ENGINE-001,in-progress,A12,VERIFY,A12-P006 AC1206-C trennt synthetische Host- und Kindkosten.,Reale Capability und Gesamtlimit im isolierten Job messen.
 PCR-BUSTER-ENGINE-004,partially-implemented,A12,VERIFY,"A12-P006 J belegt Fixture-Recovery, nicht Remote-Terminal.",Remote-Neustart nach Terminal vor Quieszenz prüfen.
 REGISTRY-TLS-001,open,A12,VERIFY,"A12-P006 H betrifft Health, nicht den Scanner.",HTTPS und Digest-Scan im Scanner nachweisen.
+DOC-AP08-BOUNDARY-CHECK-001,open,A12,S4-A12-P013-F01,"AC1213-B zeigt Ablehnung der Stage trotz erfolgreichem Build, SDK positiv und fs negativ.","Coverage-Export und Stage ausrichten, Root-Check und Negativfall wiederholen."
