@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": null,
+  "next": "A11-P001",
   "packages": [
     {
       "id": "A03-P004",
@@ -603,35 +603,91 @@
     },
     {
       "id": "A11-P001",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A11-P001.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A11",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "1ccc5a95f4eea8a23e47dc547fab94801000cef9",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A11-P010",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A11-P010.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A11",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "96c3c4d455b1acca944f4d0848e569c9e5b648b8",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A11-P013",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A11-P013.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A11",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "de4bd306c333a5923a1753c4d40c9c0bde172bcf",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A11-P019",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A11-P019.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A11",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "f056e7d6f0e0a8443655ccf792e62b744690dd4f",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A12-P007",
@@ -2732,24 +2788,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 78,
-    "files": 429,
-    "lines": 499377,
-    "bytes": 18572295,
-    "blocks": 78,
-    "new_findings": 84,
+    "reviewed": 82,
+    "files": 468,
+    "lines": 504581,
+    "bytes": 18850987,
+    "blocks": 82,
+    "new_findings": 90,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 78,
     "criteria": {
-      "PASS": 609,
-      "FINDING": 261,
-      "BLOCKED": 45,
+      "PASS": 629,
+      "FINDING": 288,
+      "BLOCKED": 46,
       "N/A": 21
     },
-    "pending_review": 0
+    "pending_review": 4
   },
   "review_summary": {
     "R2": {
@@ -3176,7 +3232,7 @@
       "A23"
     ]
   },
-  "state": "CROSS_CHECKED",
+  "state": "PENDING_REVIEW",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -6630,7 +6686,48 @@
       "A10-P004",
       "A12-P015",
       "A14-P005",
-      "A14-P007"
+      "A14-P007",
+      "A11-P001",
+      "A11-P010",
+      "A11-P013",
+      "A11-P019"
+    ],
+    "A10": [
+      [
+        "A10-P001",
+        "0941741a13d66cce8186f0248ec3a46441272492",
+        "4c3ab39616edeac602d4a7772312549f12712041",
+        true,
+        "476e76580383e34bb730ad5a5d8abc222e0dcea8"
+      ],
+      [
+        "A10-P004",
+        "7a8565078ebe5975b3b83059f536990ce0fbfc04",
+        "20d28839ef64f9cb3b343143be6f2a8280f3d5be",
+        true,
+        "3ecd0c8471e05fcf1d9ab9002c3647a0093b6a66"
+      ],
+      [
+        "A10-P002",
+        "ed3a0ecfecb411a0b74bb18bf3201ba79406a293",
+        "30a55826d56c3bcd9dc296faf0b2c307fdd1d0da",
+        true,
+        "b14a36558b464651879cdbc13d62c01a3226cfb4"
+      ],
+      [
+        "A10-P003",
+        "1f09b13e474dfdd808bda781558f4d40ae0d3512",
+        "2a839dc4317f735aa58617f90209b509a7b706cc",
+        true,
+        "c8377bc509df90beb7fc5aa5274429de40b876dd"
+      ],
+      [
+        "A10-P005",
+        "ec5a2504479d9c9248780df93f6b38a0ce1a2c8d",
+        "743385578e9e65131bdbbb8c77020882d5e7fdc8",
+        true,
+        "57fd73e4b530546adeb9eee4e12f5e3438fbd38b"
+      ]
     ]
   }
 }
