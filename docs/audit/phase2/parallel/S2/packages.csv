@@ -75,5 +75,5 @@ A21-P094,A21,releases/gitops/runtime-52012369645-1,4,22695,824501,BUNDLE,1,CROSS
 A21-P099,A21,releases/gitops/runtime-52252485783-1,4,22725,825672,BUNDLE,1,CROSS_CHECKED,A19 A20,K01-K12,phase2/parallel/S2/A21-P099.md,Gegenprüfung gemäss status.json
 A10-P004,A10,skills/nova/plugins/implementation-agent,2,52,1890,STANDARD,1,CROSS_CHECKED,A04 A09,K01-K12,phase2/parallel/S2/A10-P004.md,Gegenprüfung gemäss status.json
 A12-P015,A12,skills/nova/plugins/remote-test-gate,1,5,138,STANDARD,1,CROSS_CHECKED,A03 A05 A09,K01-K12,phase2/parallel/S2/A12-P015.md,Gegenprüfung gemäss status.json
-A14-P005,A14,skills/nova/plugins/lint,12,831,33674,STANDARD,1,PENDING_REVIEW,A04 A09,K01-K12,phase2/parallel/S2/A14-P005.md,Gegenprüfung gemäss status.json
-A14-P007,A14,skills/nova/plugins/lint,12,843,47706,STANDARD,1,PENDING_REVIEW,A04 A09,K01-K12,phase2/parallel/S2/A14-P007.md,Gegenprüfung gemäss status.json
+A14-P005,A14,skills/nova/plugins/lint,12,831,33674,STANDARD,1,CROSS_CHECKED,A04 A09,K01-K12,phase2/parallel/S2/A14-P005.md,Gegenprüfung gemäss status.json
+A14-P007,A14,skills/nova/plugins/lint,12,843,47706,STANDARD,1,CROSS_CHECKED,A04 A09,K01-K12,phase2/parallel/S2/A14-P007.md,Gegenprüfung gemäss status.json

@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A14-P005",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -702,10 +702,15 @@
     },
     {
       "id": "A14-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A14-P005.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "Beide am Register f9a207a4 unverändert. 24 D-OIDs, 1674 Zeilen, 81380 Bytes, 24 K (8 PASS/11 FINDING/5 BLOCKED), drei Befunde und Register geprüft. Node 24.24.0 isolierte D-Funktionsauszüge: Hadolint-Decoder [] und {} beide 0, Array mit Fehler 1. GET ok/leer/null, TRACE {}, leere ID+responses [] ergeben 0/2/0/0/0. Zukünftige Baseline-Genehmigung akzeptiert, Ablauf am Folgetag verweigert, Dateiauswahl true/false/false. Zusätzlich statisch Trivy-Kubernetes Z.89ff mit analog tolerantem Results-Fallback bei Exit 0, keine Aussage über gültige native Leerform. Keine erneuten nativen Tools, Git-/Prozess-, Timeout-, npm- oder vollständigen Chartläufe. Prozessende bleibt BLOCKED.",
+        "commit": "3e31130ac091bc50bde55a3d1ddc5bb44f67e602"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "3e31130ac091bc50bde55a3d1ddc5bb44f67e602",
       "criteria": [
         "PASS",
@@ -724,10 +729,15 @@
     },
     {
       "id": "A14-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A14-P007.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "Beide am Register f9a207a4 unverändert. 24 D-OIDs, 1674 Zeilen, 81380 Bytes, 24 K (8 PASS/11 FINDING/5 BLOCKED), drei Befunde und Register geprüft. Node 24.24.0 isolierte D-Funktionsauszüge: Hadolint-Decoder [] und {} beide 0, Array mit Fehler 1. GET ok/leer/null, TRACE {}, leere ID+responses [] ergeben 0/2/0/0/0. Zukünftige Baseline-Genehmigung akzeptiert, Ablauf am Folgetag verweigert, Dateiauswahl true/false/false. Zusätzlich statisch Trivy-Kubernetes Z.89ff mit analog tolerantem Results-Fallback bei Exit 0, keine Aussage über gültige native Leerform. Keine erneuten nativen Tools, Git-/Prozess-, Timeout-, npm- oder vollständigen Chartläufe. Prozessende bleibt BLOCKED.",
+        "commit": "d098b06f9a77d8c54f6476cdf962bcc465ad965c"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "d098b06f9a77d8c54f6476cdf962bcc465ad965c",
       "criteria": [
         "PASS",
@@ -2732,14 +2742,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 76,
+    "cross_checked": 78,
     "criteria": {
       "PASS": 609,
       "FINDING": 261,
       "BLOCKED": 45,
       "N/A": 21
     },
-    "pending_review": 2
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -3166,7 +3176,7 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
+  "state": "CROSS_CHECKED",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
