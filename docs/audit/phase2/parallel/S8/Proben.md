@@ -46,6 +46,19 @@ Vorschlag für spätere Umsetzung nach Prüfung aller Leser und des erwarteten M
 
 Die README unter docker/runtime-binaries beschreibt Go-Locks, zentralen Compiler, Regeneration, Ausführung und Scan. build.sh enthält eigene Zweige für kubectl, rootlesskit, shfmt und tflint. kubectl und RootlessKit sind ausdrücklich erwähnt, für die beiden anderen gilt die allgemeine Anleitung zu den Modulverzeichnissen. Die Probe widerlegt nur den Ausschluss des Vergleichs. Für ein belastbares Gesamturteil fehlen die dokumentierte Aktualisierungsfolge und ihre Resultate je Werkzeug. Die vier BLOCKED-Vorschläge halten diese Prüfung offen. Sie behaupten keinen falschen Build.
 
+### Vorhandene Nachweise in den Partnerpaketen
+
+Die vier K12-Ausschlüsse in S1 unterscheiden sich von der Behandlung der zugehörigen Modulpartner in S2. Das jeweilige K12-PASS in S2 gilt für den bezeichneten Teil der Anleitung. S8 verlangt keine historische Rekonstruktion. Die Prüfung soll den heute beschriebenen Aktualisierungsweg auf D schliessen.
+
+| Werkzeug | S1 | S2 | Bereits belegt |
+|---|---|---|---|
+| kubectl | P008 | P027 | Identischer Einstieg, zwei Versionsziele und ausführbare Ausgabe im eigenen Verzeichnis |
+| rootlesskit | P028 | P009 | Modulbindung, Versionsvergleich und Abweichungsprüfung R-Lock-A/B |
+| shfmt | P030 | P011 | Versionsprüfung und lokale Summenbindung, 28 Sätze im Neuaufbau |
+| tflint | P031 | P012 | Versionsprüfung und lokalisierte Abweichung, 1127 Sätze im Neuaufbau |
+
+Für jedes Paar die vorhandenen Ergebnisse gemeinsam referenzieren. Noch offene Schritte der Regeneration samt Ausführung und Scan am gleichen Werkzeugstand nachvollziehen. Ein vollständiger Partnernachweis kann eine Wiederholung ersetzen. Die Möglichkeit der Wiederverwendung ist der Grund, die vier Zellen als Nachweisaufgaben offenzuhalten.
+
 ## Grenzen
 
 Die GitHub-Anbindung lieferte Dateien und Vergleichsdaten. Git über den lokalen Netzwerkzugang, die npm-Registry und go.dev waren per DNS nicht erreichbar. Kein Standard-npm-Cache, kein lokales npm oder Go im PATH. Die Installationsgegenproben aus pass.csv bleiben offen. Aus vorhandenen statischen Vergleichen folgt keine Ablehnung beim Installer. Keine produktiven Zugriffe, kein Helm- oder Clusterlauf und kein unabhängiger Neuaufbau der Images durch S8. Bei Wiederaufnahme zuerst die vier Installerfälle mit vollständigen Eingaben auf D testen, danach den K12-Vergleich einschliesslich Regeneration abschliessen.
