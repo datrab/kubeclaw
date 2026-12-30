@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A12-P001",
+  "next": "A11-P003",
   "packages": [
     {
       "id": "A03-P002",
@@ -555,19 +555,19 @@
     },
     {
       "id": "A11-P003",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A11-P003.md",
+      "evidence_commit": "340538fc9ade55b661949449f1bd5ec1eb1a3ffa",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Unabhängige Prüfung am Belegcommit"
     },
     {
       "id": "A11-P005",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A11-P005.md",
+      "evidence_commit": "eb685afdf78093c1bf269f4e0c91bfb855bff687",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Unabhängige Prüfung am Belegcommit"
     },
     {
       "id": "A11-P009",
@@ -587,27 +587,42 @@
     },
     {
       "id": "A12-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A12-P001.md",
       "evidence_commit": "20a9b4b54c7f8c88b0af0af2d77b66345eeec327",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "20a9b4b54c7f8c88b0af0af2d77b66345eeec327",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle drei Berichte unverändert ggü. geprüften Commits. 22 D-OIDs/2521 Zeilen, 36 Kriterien (16 PASS, 17 FINDING, 2 BLOCKED, 1 N/A), 7 Befunde. P010 Registerkorrektur verifiziert. C/D/E/F Timer-Fall und separate Skip-Kontrolle auf Nova vollständig bestätigt. A/B, CLI-Usage und G nicht erneut ausgeführt. Nova P001 A 5.5-F, B 51=51 identische Exporte, C isoliert ERR_MODULE_NOT_FOUND. P011 D-094, D 6 Varianten inkl. unbekanntem Modus und 128MiB+1, E sechs Bindungsfehler und Löschung des eigenen Blobs reproduziert (readVerifiedResult passed, completed DURABLE_BLOB_NOT_FOUND). npm pack, Bundle, Konfigurations-Gesamtsuite, Import-Gesamtsuite und Wrapper nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A12-P010",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S3/A12-P010.md",
+      "evidence_commit": "4f65f5a50f07892086f2c494049e9c1f54ac8b38",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "4f65f5a50f07892086f2c494049e9c1f54ac8b38",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle drei Berichte unverändert ggü. geprüften Commits. 22 D-OIDs/2521 Zeilen, 36 Kriterien (16 PASS, 17 FINDING, 2 BLOCKED, 1 N/A), 7 Befunde. P010 Registerkorrektur verifiziert. C/D/E/F Timer-Fall und separate Skip-Kontrolle auf Nova vollständig bestätigt. A/B, CLI-Usage und G nicht erneut ausgeführt. Nova P001 A 5.5-F, B 51=51 identische Exporte, C isoliert ERR_MODULE_NOT_FOUND. P011 D-094, D 6 Varianten inkl. unbekanntem Modus und 128MiB+1, E sechs Bindungsfehler und Löschung des eigenen Blobs reproduziert (readVerifiedResult passed, completed DURABLE_BLOB_NOT_FOUND). npm pack, Bundle, Konfigurations-Gesamtsuite, Import-Gesamtsuite und Wrapper nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A12-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A12-P011.md",
       "evidence_commit": "4e60e6fc6b86a68db6eddc537b7b50614e27bec6",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "4e60e6fc6b86a68db6eddc537b7b50614e27bec6",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle drei Berichte unverändert ggü. geprüften Commits. 22 D-OIDs/2521 Zeilen, 36 Kriterien (16 PASS, 17 FINDING, 2 BLOCKED, 1 N/A), 7 Befunde. P010 Registerkorrektur verifiziert. C/D/E/F Timer-Fall und separate Skip-Kontrolle auf Nova vollständig bestätigt. A/B, CLI-Usage und G nicht erneut ausgeführt. Nova P001 A 5.5-F, B 51=51 identische Exporte, C isoliert ERR_MODULE_NOT_FOUND. P011 D-094, D 6 Varianten inkl. unbekanntem Modus und 128MiB+1, E sechs Bindungsfehler und Löschung des eigenen Blobs reproduziert (readVerifiedResult passed, completed DURABLE_BLOB_NOT_FOUND). npm pack, Bundle, Konfigurations-Gesamtsuite, Import-Gesamtsuite und Wrapper nicht wiederholt."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A13-P008",
@@ -2870,17 +2885,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 76,
-    "files": 392,
-    "lines": 502147,
-    "bytes": 18958233,
+    "packages": 79,
+    "files": 428,
+    "lines": 507276,
+    "bytes": 19187507,
     "criteria": {
-      "FINDING": 334,
-      "PASS": 445,
-      "BLOCKED": 122,
+      "FINDING": 353,
+      "PASS": 461,
+      "BLOCKED": 123,
       "N/A": 11
     },
-    "findings": 90
+    "findings": 98
   },
   "gate": {
     "heads": {
@@ -3109,17 +3124,17 @@
       "findings": 3
     },
     "A12": {
-      "packages": 2,
-      "files": 10,
-      "lines": 443,
-      "bytes": 21847,
+      "packages": 3,
+      "files": 22,
+      "lines": 2521,
+      "bytes": 136993,
       "criteria": {
-        "PASS": 11,
-        "FINDING": 10,
+        "PASS": 16,
+        "FINDING": 17,
         "BLOCKED": 2,
         "N/A": 1
       },
-      "findings": 3
+      "findings": 7
     },
     "A14": {
       "packages": 2,
@@ -3133,6 +3148,19 @@
         "N/A": 0
       },
       "findings": 5
+    },
+    "A11": {
+      "packages": 2,
+      "files": 24,
+      "lines": 3051,
+      "bytes": 114128,
+      "criteria": {
+        "PASS": 11,
+        "FINDING": 12,
+        "BLOCKED": 1,
+        "N/A": 0
+      },
+      "findings": 4
     }
   },
   "gate_notice": {
@@ -4951,17 +4979,17 @@
     }
   },
   "scope_A10_A14": {
-    "packages": 5,
-    "files": 36,
-    "lines": 2222,
-    "bytes": 104240,
+    "packages": 8,
+    "files": 72,
+    "lines": 7351,
+    "bytes": 333514,
     "criteria": {
-      "PASS": 23,
-      "FINDING": 31,
-      "BLOCKED": 5,
+      "PASS": 39,
+      "FINDING": 50,
+      "BLOCKED": 6,
       "N/A": 1
     },
-    "findings": 11,
+    "findings": 19,
     "count_basis": "Einschliesslich PENDING_REVIEW. S3-A10-P002-F03 deckungsgleich mit S1-A10-P001-F01, bei Konsolidierung einmal zählen."
   }
 }
