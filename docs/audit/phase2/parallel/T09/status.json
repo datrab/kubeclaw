@@ -266,12 +266,27 @@
     },
     {
       "id": "A22-P100",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "rest": "Belege ausstehend",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P100.md",
+      "evidence_commit": "13d7a1a71e56813beaff08f74a07f3a08217b561",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "rest": "IMPROVE vor prepareAdoptionShape unabhängige tiefe Kopie von spec als Erwartung festhalten, dann beide Mutationen rot verlangen. KEEP die Handler-Gegenprobe und den unabhängigen Retain-Vergleich. Zusätzliche Black-Box-Abnahme am resultierenden Bundle möglich, ohne Modell. Offene Frage ist die Verbindlichkeit der sieben nicht direkt gewählten Tests und der CRD-Validierung.",
       "review": null
     },
     {
@@ -329,12 +344,27 @@
     },
     {
       "id": "A22-P145",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "rest": "Belege ausstehend",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P145.md",
+      "evidence_commit": "13d7a1a71e56813beaff08f74a07f3a08217b561",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "rest": "REFACTOR gemeinsam mit P140. Reine fixture-Funktion in ein nicht als Test erkanntes Modul verschieben, Approval-Test einzeln behalten und Verbraucher umstellen. Ziel genau eine benannte Approval-Registrierung pro Gesamtaufruf. KEEP versionsgebundene Byte- und Replayfälle, bis die Lesepfade auslaufen.",
       "review": null
     },
     {
