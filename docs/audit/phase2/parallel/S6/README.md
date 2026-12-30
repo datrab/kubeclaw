@@ -1,3 +1,87 @@
+# S6 · Runde 4 · Entscheidungsgrundlage für 420 Pakete
+
+**Vor der Architekturwahl fehlen 25 Nachweise zu sechs Entscheidungen.** Am wichtigsten ist die Grenze zwischen einer wiederholbaren Berechnung und einer bereits ausgelösten Wirkung. Erst wenn der zuständige Empfänger, der verbindliche Stand und die Abnahme feststehen, lässt sich entscheiden, welche Arbeit parallel oder in separaten Prozessen laufen darf.
+
+[Originalinventar](blocked.csv) · [Einzelentscheidungen](results.csv) · [Herkunft](pins.json) · [Bilanz und Prüfurteil](status.json) · [Vorstand](https://github.com/datrab/kubeclaw/tree/046457ff47c95ebc4386645160bf6f3a6731421d/docs/audit/phase2/parallel/S6/)
+
+## Ist-Stand an D `ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9`
+
+| Bestand | Pakete | Kriterien | PASS | FINDING | BLOCKED | N/A |
+|---|---:|---:|---:|---:|---:|---:|
+| A03–08 und A15–20 | 215 | 2580 | 1382 | 731 | 355 | 97 |
+| A09–14 und A21 | 205 | 2460 | 1356 | 880 | 151 | 73 |
+| Originalberichte | 420 | 5040 | 2738 | 1611 | 506 | 170 |
+| S6-Vorschläge nur für ursprüngliche Blockaden | | 506 | 38 | 11 | 457 | 0 |
+
+Die 205 bestätigten Berichte verteilen sich auf S1–S5 mit 41/41/42/41/40 Paketen. Auswertung K01–K12 am Belegcommit und Abgleich mit den Branchständen und den unabhängigen Bestätigungen. 105 verschiedene Belegcommits. Die 151 zusätzlichen Blockaden aus 81 Paketen verteilen sich auf A09 bis A14 mit 6/0/3/14/10/11 und A21 mit 107. Die 215 bisherigen Pakete bleiben an ihren historischen Belegen verankert. S7 und S8 decken am fixierten Stand 353 Pakete ab. Für die 67 Pakete A10–A14 gibt es dort keine Bestätigung. S1–S5 und S7/S8 beim erneuten Branchabgleich unverändert.
+
+| Priorität | Offen nach R3 | Hinzu | In R4 aufgelöst | Offen |
+|---|---:|---:|---:|---:|
+| P1 vor Architekturentscheidung | 15 | 15 | 5 | 25 |
+| P2 vor Wiederverwendung | 34 | 36 | 10 | 60 |
+| P3 während der Implementierung | 103 | 9 | 3 | 109 |
+| P4 später | 172 | 91 | 0 | 263 |
+
+Von P4 betreffen 74 die Betriebsfreigabe und 189 nur die tatsächliche Übernahme. Die Priorität bezeichnet den Zeitpunkt des benötigten Nachweises. Sie bestimmt keinen Befundschweregrad. 324 + 151 = 475 Eingänge. Vier alte und elf neue PASS sowie drei neue FINDING-Vorschläge. 52 Schlüssel mit neuer Probe oder Kontext, davon 34 weiterhin offen.
+
+## Was Davide entscheiden muss
+
+Die Nummern bezeichnen offene Fragen. Die folgenden Regeln sind Empfehlungen. Eine konkrete Plattform oder die Stilllegung eines Bausteins ist nicht beschlossen.
+
+1. **D1 · Wer darf nach einer Unterbrechung erneut handeln?** Für Nachricht, Freigabe, Reparatur und Image-Push jeweils bestimmen, ob eine doppelte Wirkung zulässig ist und wer einen unbekannten Ausgang auflöst. Empfehlung für nicht wiederholbare Wirkungen ist ein dauerhafter Versuch mit Rücklesung beim Empfänger. Fehlt die Bestätigung, bleibt der Versuch gesperrt. Prozessende und fachliche Quittung getrennt prüfen.
+2. **D2 · Welche Arbeit erfordert Trennung und welche Identität darf welches Ziel wählen?** Rollen für Auftrag, Codeausführung, Provider und Operator sowie erlaubte Ziele festlegen. Vertrauenswürdige Datenprüfungen lokal halten, ausführbaren Fremdcode nur in nachgewiesen getrennter Umgebung zulassen. Agent-Authentifizierung bleibt offen. Die Eignung temporärer Kubernetes Jobs hängt auch davon ab, wie ihnen eine auftragsgebundene Identität zugeteilt und wieder entzogen wird.
+3. **D3 · Welcher Zustand muss einen Ausfall überleben?** Umfang der Demo, Verbindlichkeit von Freigaben und tolerierbaren Datenverlust festlegen. DB, Objektverweise und Auswahlrevision gemeinsam prüfen. Eine abgebrochene Sicherung darf den letzten vollständigen Stand nicht verdrängen. Ein lokaler Dateitest klärt weder Volume-Besitz noch die Rücklesung durch Nova.
+4. **D4 · Was zählt als fachlicher Beleg und wer darf Diagnosen lesen?** Empfänger, Pflichtfelder, erlaubte Inhalte und Verlusttoleranz je Ereignis festlegen. Empfehlung für jeden Versuch sind Graph-, Modul-, Test- und Artefaktrevision, Ursache, Frist, Prozessende, Bereinigungsstatus und fachlicher Endzustand. B5 und B7 zeigen, warum eine einzelne Fehlermeldung als Grundlage für Wiederholung und Betriebsstatistik nicht reicht.
+5. **D5 · Wann entsteht ein neuer Ausführungsstand?** Änderungen am Graphen während eines Auftrags erlauben oder erst ab dem nächsten Lauf wirksam machen. Bei Zulassung eine neue unveränderliche Revision mit Elternbezug erzeugen, betroffene Nachfolger neu bewerten und frühere Abnahmen erhalten. Unveränderte Schritte nur bei identischen Eingaben, Werkzeugen und Verträgen wiederverwenden. N02 prüft Ordnung. V2 zeigt abweichende Beobachtungen trotz gleicher Lease. Beides lässt die Gültigkeit alter Resultate offen. Serielle Publikation und parallele Berechnung getrennt entscheiden.
+6. **D6 · Wer definiert, ändert und bestätigt die Abnahme?** Bestimmen, welche Tests unabhängig von der Implementierung entstehen müssen und wer eine Änderung der Erwartungen freigeben darf. Testplan, erwartete Ergebnisse und Testdaten vor dem Lauf versionieren. Wiederholung mit eingefrorenen Eingaben und Werkzeugen ohne erneuten Modellaufruf ermöglichen. Eine neue Modellantwort oder Beobachtung erhält einen eigenen Stand. P1 betrifft konkret die wirksame Freigaberolle. Die Unabhängigkeit der Testentwicklung ist eine zusätzliche fachliche Anforderung, aus App-Rechten allein nicht ableitbar.
+
+D5 ergänzt D1 um die Frage, ob dieselbe Arbeit überhaupt noch vorliegt. D6 ergänzt D2 um die fachliche Hoheit über das Prüforakel. S7 J10–J13 und U10 verbinden Modulübergabe, Freigabe und Auswahl. Die dortigen Legacy-Kandidaten L10–L12 sind Prüfaufträge. Fehlende heutige Nutzung belegt keine Entbehrlichkeit.
+
+| Entscheidung | P1 | Offene Schlüssel mit Einzelabnahme in results.csv |
+|---|---:|---|
+| D1 | 7 | A05-P005/K06, A07-P005/K08, A16-P002/K06, A16-P002/K11, A20-P004/K08, A09-P006/K06, A13-P004/K06 |
+| D2 | 9 | A04-P012/K08, A05-P005/K08, A08-P003/K08, A16-P001/K08, A16-P004/K08, A09-P012/K08, A12-P004/K08, A12-P005/K08, A13-P014/K08 |
+| D3 | 4 | A15-P017/K06, A15-P018/K06, A20-P015/K11, A21-P118/K06 |
+| D4 | 2 | A03-P003/K08, A17-P008/K08 |
+| D5 | 2 | A09-P012/K09, A13-P015/K06 |
+| D6 | 1 | A21-P002/K08 |
+
+## Technische Ergebnisse und Grenzen der Übernahme
+
+[Quellen und Reproduktion](replay-r4.md) · [Planung und CI](node-r4.md) · [Engineering und Provider](linux-r4.md)
+
+- **Journal und Wiederanlauf.** E1–E3 schliessen A11-P012, A12-P012 und A14-P009 jeweils K06. Gleiche Attempt-ID, echte Persistenz und beobachtbare Quittung sind Teil des Aufbaus. Die direkten Aufrufe L01 und L03 hatten diese Garantie nicht. Als Kandidaten die Journalmechanik und die Unterbrechungstests erhalten. L02 lässt die Auswahl des Lighthouse-Belegs offen. V1 mit temporärem Dateisystem ersetzt kein erneutes Einhängen eines Volumes.
+- **Start und Ende.** B1 bestätigt Import und Start in A12-P002 K03/K10. Drei von sechs unmittelbaren Signalen nach ready führten zum Signalende. Den bestehenden K06-Befund bei der Übernahme berücksichtigen. B2 bestätigt A14-P007 K06/K12, B3 A12-P009 K10 und A04-P015 K10/K11, B4 A04-P011 K06/K10 einschliesslich SIGKILL und zwei Autoren. B8 bestätigt A14-P005 K09/K12 mit neun Originaltests und vier protokollierten Abbrüchen. Prozessgruppenprüfungen übernehmen, ihre Voraussetzungen an procfs und Signalrechte explizit machen. Keine pauschale Freigabe für beliebige Hosts.
+- **Ergebnisqualität.** B6 bestätigt A13-P009 K08 am Launcher mit JUnit, zwei Fällen, Pfadgegenprobe und Prozessende. Die RSS-Grenze bleibt offen. Für jede negative Kontrolle prüfen, dass die Mutation den Eingang tatsächlich verändert und die erwartete Ablehnung auslöst. Pflichtprofile und übersprungene Fälle gesondert ausweisen. Eine vollständige Drei-Browser-Abnahme braucht die vorgesehene Deployment-Fixture.
+- **Zwei neue Abweichungen.** A12-P005 K04, B5 meldet bei 1025 Bytes und 1024 Bytes Limit nach 28 ms Timeout trotz 400 ms Frist. In zwei weiteren Fällen erfolgt die Rückgabe vor Close. A12-P007 K09, B7 meldet bei 50 und 150 ms CANCELLED mit TIMEOUT als Ursache. Gemeinsame Prozesssteuerung prüfen, Fehlerursachen und fachliche Entscheidung getrennt halten. Beide Fälle als Regressionen sichern.
+- **Release und Auswahl.** S8 A21-P016 K06 von BLOCKED auf FINDING wird durch G1 gestützt. Der Git-Index enthält sieben der acht geplanten Änderungen. Bekannte Ursache, kein dritter eigenständiger Defekt. Ein einziger versionierter Satz aus Quellbaum, Image, Code, Rollen und Auswahl sollte vor Veröffentlichung gegen den echten Index geprüft werden. K02 zur CPU-Exportregel bleibt offen. G2 prüft 21 Vergleichsstände, davon nur einer mit passender Auswahl. Die übrigen 20 brauchen bei Übernahme eigene Restore-Belege. S8 A21-P008 K10 von PASS auf FINDING ist durch G3 gestützt und bleibt ausserhalb der 506. Keine historische Bewertung überschrieben.
+- **Kosten.** N02 und N03 liefern für Ressourcenfragen nur Kontext. Weder 87 synthetische Prüfungen noch gültige Reihenfolgen belegen Runnerkosten oder die nötige Aufbewahrung. N01 ersetzt keine Empfängerquittung. Kein historischer Lasttest und keine erfundene Leistungsgrenze.
+
+## Minimaler künftiger Prüfaufbau
+
+Zuerst Rollen, Vergleichsprofile und synthetische Endzustände festlegen. Vorhandene Werkzeuge auf Nova und Buster genügen für kleine Replay-, Browser- und Renderproben. Für kontrollierte Signale und gleichzeitige Autoren reicht als nächster Schritt ein isolierter Linux-Worker mit privatem temporärem Speicher, lokaler Gegenstelle und messbaren Prozessgrenzen. Dort auch den Builder betreiben. Container erst für Image- und Browserfragen ergänzen. Für D3 und D4 zeitweise PostgreSQL, Objektablage und Redis mit Testdaten zuschalten. Vorhandene bereinigte Freigabebelege können eigene Plattformläufe ersparen.
+
+Ein separater Testnamespace mit temporären Jobs lohnt sich erst, wenn echte Controller, exklusiver Volume-Zugriff oder eine gewählte Identitätsbindung die Frage bestimmen. Ein lokaler Zähladapter ist für Replay günstiger, kann Plattformrechte aber nicht belegen. Keine Infrastruktur eingerichtet. Schätzungen in Personentagen je Einzelprüfung stehen im Register. Gemeinsamen Aufbau nur einmal ansetzen. Die Gruppen zählen jeweils die erste Voraussetzung, weitere Abhängigkeiten stehen in der Einzelzeile.
+
+| Gruppe | P1 | P2 | P3 | P4 | Primäre Voraussetzung |
+|---|---:|---:|---:|---:|---|
+| HOST | 11 | 15 | 12 | 7 | Auftragsrollen, quittierender Empfänger und freigegebene Zielbelege |
+| POOLTEST | 4 | 6 | 16 | 8 | Eigener Linux-Worker mit procfs, delegierten Grenzen und zwei Testidentitäten |
+| PG | 2 | 5 | 10 | 5 | PostgreSQL mit D-Erweiterungen und privater Objektablage |
+| STREAM | 2 | 1 | 10 | 0 | Redis und getrennte Leser synthetischer Streams |
+| LAB | 5 | 3 | 12 | 73 | Wegwerfziel mit Controller, Volume oder Testregistry je Frage |
+| BUILD | 1 | 23 | 21 | 143 | Linux-Builder mit fixierten Werkzeugen und vergleichbaren Laufprofilen |
+| LOCAL | 0 | 1 | 10 | 7 | Temporäre Dateien, Journal und lokaler Zähladapter |
+| CONTAINER | 0 | 5 | 10 | 11 | Separates Image mit Launcher und Browsern |
+| CHOICE | 0 | 1 | 8 | 4 | Freigegebene Ziele, Vergleichsbestände und Aufbewahrungsentscheid |
+| RUN | 0 | 0 | 0 | 5 | Autorisierte Betriebsdaten des gewählten Ziels |
+
+**Leseschlüssel.** In pins.json ergänzt round4 die historischen Pins. blocked.csv enthält den ursprünglichen Wortlaut. In results.csv gelten proposal und reference aktuell. r3_proposal und r3_reference frieren den vorherigen Stand der 355 Schlüssel ein. r3_function bis r3_decision führen die Methode für neue Schlüssel fort. r3_rebuild liefert die fallbezogene Begründung, r3_requirement und r3_acceptance den minimalen Prüfaufbau und Sollzustand. VERIFY bedeutet mögliche Übernahme unter Nachweisvorbehalt. Eine Entscheidungsnummer unterhalb P1 beschreibt nur einen Bezug. r4_evidence nennt auch Teilbelege. R4-N liegt im Planungsbericht, R4-L im Engineeringbericht, die übrigen in replay-r4.md. Die vollständige unabhängige Kontrolle ist in status.json verzeichnet. Die vormals unbestätigte temporäre Windows-Kopie aus Runde 3 wurde in Runde 4 kontrolliert entfernt.
+
+---
+
+## Archiv · Zahlen und Aussagen ab hier gelten zum jeweiligen früheren Abschluss
+
 # S6 · Runde 3 · Vor dem Neubau
 
 **Vier Entscheidungen bestimmen, welche Architektur tragfähig ist.** Wer darf nach einer Unterbrechung weiterarbeiten? Welche Arbeit braucht eine eigene Laufzeit und wer darf sie auslösen? Was muss gemeinsam wiederherstellbar sein? Welche Ereignisse dienen der Diagnose und welche bestätigen eine Wirkung? Für diese Fragen fehlen 15 Nachweise. Die übrigen 311 Eingangskriterien verhindern für sich genommen keinen Architekturentwurf.
