@@ -1752,11 +1752,16 @@
     },
     {
       "id": "A21-P107",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P107.md",
       "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+        "scope": "review an 809ff86c. 48 K, D-OIDs, CSV. P107 SHA256 D 5bada621 vs Pin 0e20765f, Vorgabelänge 10813 vs 11599. testlog, tests2, tests3, cfglog3 bestätigen Zähler und Importgrenze. P109 alle elf F/R/C/P/V/W-Zeilen und Deltas gegen D, 269+2, 187 Versionsbezüge, 75/227/34 und ENOENT wiederholt. Unabhängige Archivrekonstruktion durch preflight. P112 Originalskript 285ee3ed, pgloop, pgout2/3, render112 und retryself belegen Summe 83, Ablehnungen und Stopps. P114 zusätzlich fünf plus vier Tests anhand Protokoll. Kein erneuter Datenbank-, Gesamt- oder Helm-Lauf durch review."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1807,11 +1812,16 @@
     },
     {
       "id": "A21-P109",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P109.md",
       "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+        "scope": "review an 809ff86c. 48 K, D-OIDs, CSV. P107 SHA256 D 5bada621 vs Pin 0e20765f, Vorgabelänge 10813 vs 11599. testlog, tests2, tests3, cfglog3 bestätigen Zähler und Importgrenze. P109 alle elf F/R/C/P/V/W-Zeilen und Deltas gegen D, 269+2, 187 Versionsbezüge, 75/227/34 und ENOENT wiederholt. Unabhängige Archivrekonstruktion durch preflight. P112 Originalskript 285ee3ed, pgloop, pgout2/3, render112 und retryself belegen Summe 83, Ablehnungen und Stopps. P114 zusätzlich fünf plus vier Tests anhand Protokoll. Kein erneuter Datenbank-, Gesamt- oder Helm-Lauf durch review."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1830,11 +1840,16 @@
     },
     {
       "id": "A21-P112",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P112.md",
       "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+        "scope": "review an 809ff86c. 48 K, D-OIDs, CSV. P107 SHA256 D 5bada621 vs Pin 0e20765f, Vorgabelänge 10813 vs 11599. testlog, tests2, tests3, cfglog3 bestätigen Zähler und Importgrenze. P109 alle elf F/R/C/P/V/W-Zeilen und Deltas gegen D, 269+2, 187 Versionsbezüge, 75/227/34 und ENOENT wiederholt. Unabhängige Archivrekonstruktion durch preflight. P112 Originalskript 285ee3ed, pgloop, pgout2/3, render112 und retryself belegen Summe 83, Ablehnungen und Stopps. P114 zusätzlich fünf plus vier Tests anhand Protokoll. Kein erneuter Datenbank-, Gesamt- oder Helm-Lauf durch review."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1853,11 +1868,16 @@
     },
     {
       "id": "A21-P114",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P114.md",
       "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
+        "scope": "review an 809ff86c. 48 K, D-OIDs, CSV. P107 SHA256 D 5bada621 vs Pin 0e20765f, Vorgabelänge 10813 vs 11599. testlog, tests2, tests3, cfglog3 bestätigen Zähler und Importgrenze. P109 alle elf F/R/C/P/V/W-Zeilen und Deltas gegen D, 269+2, 187 Versionsbezüge, 75/227/34 und ENOENT wiederholt. Unabhängige Archivrekonstruktion durch preflight. P112 Originalskript 285ee3ed, pgloop, pgout2/3, render112 und retryself belegen Summe 83, Ablehnungen und Stopps. P114 zusätzlich fünf plus vier Tests anhand Protokoll. Kein erneuter Datenbank-, Gesamt- oder Helm-Lauf durch review."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4931,7 +4951,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 11,
+    "confirmed": 15,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -4951,7 +4971,7 @@
       "N/A": 4
     }
   },
-  "review_summary": "11/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "15/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
