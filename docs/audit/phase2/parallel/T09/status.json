@@ -64,7 +64,7 @@
     },
     {
       "id": "A22-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P018.md",
       "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
       "criteria": [
@@ -85,11 +85,16 @@
         "K08"
       ],
       "rest": "**Vorschlag IMPROVE** · Die Auswahl- und Rückbauproben als deterministischen kleinen Bibliothekstest erhalten und eine reale root-Prüfung getrennt benennen, falls der Katalog erneut verbindlich wird. Keinen alten Baum für den Reader ergänzen. Offen bleibt die Entscheidung über künftigen Katalogbesitz und die Linux-Linkprobe.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+        "scope": "5 Pakete, 12 Dateien, 1395 Zeilen, 60 Kriterien. D-OIDs, Register und Originale abgeglichen. Wiederholt ENOENT P018, P032 beide Hashes, P042 28 statt 5, P050 Windows 2/4 EPERM, P051 3/3 mit zwei Rückständen und Mutant 2/2 rot. Nicht wiederholt Ersatz-Fixture, Selektorsuite, Python/Go-Läufe, Linux/Nova, Doctor, flock/Supervisor-Integration."
+      }
     },
     {
       "id": "A22-P032",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P032.md",
       "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
       "criteria": [
@@ -108,11 +113,16 @@
       ],
       "blocked": [],
       "rest": "**Vorschlag IMPROVE** · Schnelle Selektortests separat behalten. Vor Nutzung als Abnahme erst geänderten deploy.sh-Vertrag und Operationen fachlich vergleichen, keine blosse Hash-Erneuerung. Anschliessend vollständige Discovery und beide echten Transformationen mit gepinnten Abhängigkeiten erneut ausführen. Offen bleibt, ob der alte Katalog nach dem Reader-Wechsel noch eigenständig beauftragt wird.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+        "scope": "5 Pakete, 12 Dateien, 1395 Zeilen, 60 Kriterien. D-OIDs, Register und Originale abgeglichen. Wiederholt ENOENT P018, P032 beide Hashes, P042 28 statt 5, P050 Windows 2/4 EPERM, P051 3/3 mit zwei Rückständen und Mutant 2/2 rot. Nicht wiederholt Ersatz-Fixture, Selektorsuite, Python/Go-Läufe, Linux/Nova, Doctor, flock/Supervisor-Integration."
+      }
     },
     {
       "id": "A22-P042",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P042.md",
       "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
       "criteria": [
@@ -133,11 +143,16 @@
         "K03"
       ],
       "rest": "**Vorschlag IMPROVE** · AST- und Mutationsregressionen behalten. Supervisor-Operation gegen die fachlich zugesagte Ausgabe prüfen, Menge identitätsbezogen versionieren, Python und Go mit expliziter Auswahl und Zeitgrenzen getrennt abnehmen. Offen sind geltender Legacy-Vertrag, Go-Nachweis und zulässige Laufgrenze.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+        "scope": "5 Pakete, 12 Dateien, 1395 Zeilen, 60 Kriterien. D-OIDs, Register und Originale abgeglichen. Wiederholt ENOENT P018, P032 beide Hashes, P042 28 statt 5, P050 Windows 2/4 EPERM, P051 3/3 mit zwei Rückständen und Mutant 2/2 rot. Nicht wiederholt Ersatz-Fixture, Selektorsuite, Python/Go-Läufe, Linux/Nova, Doctor, flock/Supervisor-Integration."
+      }
     },
     {
       "id": "A22-P050",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P050.md",
       "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
       "criteria": [
@@ -158,11 +173,16 @@
         "K06"
       ],
       "rest": "**Vorschlag IMPROVE** · Echte Migration neben schneller Byteprüfung behalten. Vor jedem Versuch Variante, Nummer und Scope-Anzahlen protokollieren. Fixture-Aufbewahrung explizit und zeitlich begrenzt machen. Erstfehler bleibt offen, kein Live-Betriebsnachweis.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+        "scope": "5 Pakete, 12 Dateien, 1395 Zeilen, 60 Kriterien. D-OIDs, Register und Originale abgeglichen. Wiederholt ENOENT P018, P032 beide Hashes, P042 28 statt 5, P050 Windows 2/4 EPERM, P051 3/3 mit zwei Rückständen und Mutant 2/2 rot. Nicht wiederholt Ersatz-Fixture, Selektorsuite, Python/Go-Läufe, Linux/Nova, Doctor, flock/Supervisor-Integration."
+      }
     },
     {
       "id": "A22-P051",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P051.md",
       "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
       "criteria": [
@@ -186,7 +206,12 @@
         "K11"
       ],
       "rest": "**Vorschlag IMPROVE** · Terminal- und Legacy-Regressionen behalten, die Operations-Fixture mit Rückbau versehen, den Signalzeitpunkt über beobachtbaren Zustand statt Schlafdauer festlegen. Restfragen sind die Linux-Pfade K06–08/11. Keine Freigabe des Betriebs.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+        "scope": "5 Pakete, 12 Dateien, 1395 Zeilen, 60 Kriterien. D-OIDs, Register und Originale abgeglichen. Wiederholt ENOENT P018, P032 beide Hashes, P042 28 statt 5, P050 Windows 2/4 EPERM, P051 3/3 mit zwei Rückständen und Mutant 2/2 rot. Nicht wiederholt Ersatz-Fixture, Selektorsuite, Python/Go-Läufe, Linux/Nova, Doctor, flock/Supervisor-Integration."
+      }
     },
     {
       "id": "A22-P060",
