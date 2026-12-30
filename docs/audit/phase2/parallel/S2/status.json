@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A12-P015",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -651,10 +651,15 @@
     },
     {
       "id": "A12-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A12-P015.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "1 D-OID/5 Zeilen/138 Bytes, K01–12 (5 PASS, 4 FINDING, 3 N/A), F01, Manifest, Skripte, Testassertionen und Register 1d3e885c geprüft. Auf Nova D-OID per git hash-object verifiziert, TS 6.0.3 --showConfig genau sieben Dateien strict/noEmit, zentraler Emit mit eigenem temporärem outDir wiederholt: TS5011 (3,3), Exit 2 trotz vier src- und drei tests-JS. Eigene Ausgabe per EXIT-Trap entfernt. Keine Wiederholung von npm test, reinem noEmit, TS2322 oder rootDir-Variante.",
+        "commit": "e2e79ff5f9ac2546ddb4bfcda82a9a8d68c69524"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "e2e79ff5f9ac2546ddb4bfcda82a9a8d68c69524",
       "criteria": [
         "PASS",
@@ -2699,14 +2704,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 75,
+    "cross_checked": 76,
     "criteria": {
       "PASS": 601,
       "FINDING": 250,
       "BLOCKED": 40,
       "N/A": 21
     },
-    "pending_review": 1
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -3133,7 +3138,7 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
+  "state": "CROSS_CHECKED",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
