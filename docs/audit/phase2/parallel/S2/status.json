@@ -549,16 +549,11 @@
     },
     {
       "id": "A09-P005",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A09-P005.md",
-      "review": {
-        "reviewer": "review",
-        "commit": "e7b13662719dfd6237e6f4fdffc4e0bf082f8730",
-        "result": "CROSS_CHECKED",
-        "scope": "24 OIDs und 902 Zeilen, K01–12 pro Paket, drei Altverweise und Register. Validator Unit, Boundary, live-function (zunächst exit null), Arrays, Write und 128/129, Demo-Compiler, TLS und Auswahl [1,2,1] wiederholt. Kein eigener vollständiger AC-D oder Live-Betrieb. Nachläufe gesondert."
-      },
-      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
-      "evidence_commit": "e7b13662719dfd6237e6f4fdffc4e0bf082f8730",
+      "review": null,
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
       "criteria": [
         "PASS",
         "PASS",
@@ -2103,7 +2098,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P123.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "ad0994ff59a0a2f4a43bf83f2aa3a06d6fd4eac6",
       "criteria": [
         "PASS",
         "PASS",
@@ -2661,14 +2656,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 73,
+    "cross_checked": 72,
     "criteria": {
       "PASS": 591,
       "FINDING": 241,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 1
+    "pending_review": 2
   },
   "review_summary": {
     "R2": {
@@ -6488,8 +6483,8 @@
     ],
     "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
     "reviewed": 28,
-    "cross_checked": 27,
-    "pending_review": 1,
+    "cross_checked": 26,
+    "pending_review": 2,
     "criteria": {
       "PASS": 237,
       "FINDING": 95,
