@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+DELIVERY-E2E-001,open,A22,VERIFY,"Standard und E2E haben unterschiedliche Prüfketten (1.1,1.5).",P002 AC-Gate belegt v1-Abbruch vor Capture. Externe Wirkung desselben Freigabe-Digests bleibt offen.
