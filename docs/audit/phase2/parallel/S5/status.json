@@ -738,19 +738,53 @@
     },
     {
       "id": "A13-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A13-P004.md",
+      "evidence_commit": "d58ded5045ffd3ec96de1102e8ceea256c2c9ca9",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ]
     },
     {
       "id": "A13-P011",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A13-P011.md",
+      "evidence_commit": "a9c534665e209ee5c4b60953315ba81b9e4d4eaa",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ]
     },
     {
       "id": "A13-P016",
@@ -2760,16 +2794,16 @@
     }
   ],
   "counts": {
-    "files": 491,
-    "lines": 475236,
-    "bytes": 18970331,
-    "packages": 78,
-    "blocks": 88,
-    "findings": 132,
+    "files": 508,
+    "lines": 476109,
+    "bytes": 19021070,
+    "packages": 80,
+    "blocks": 90,
+    "findings": 140,
     "criteria": {
-      "PASS": 525,
-      "FINDING": 278,
-      "BLOCKED": 94,
+      "PASS": 534,
+      "FINDING": 291,
+      "BLOCKED": 96,
       "N/A": 39
     }
   },
@@ -3587,16 +3621,16 @@
       }
     },
     "A13": {
-      "files": 7,
-      "packages": 1,
-      "blocks": 1,
-      "lines": 631,
-      "bytes": 32600,
-      "findings": 5,
+      "files": 24,
+      "packages": 3,
+      "blocks": 3,
+      "lines": 1504,
+      "bytes": 83339,
+      "findings": 13,
       "criteria": {
-        "PASS": 6,
-        "FINDING": 6,
-        "BLOCKED": 0,
+        "PASS": 15,
+        "FINDING": 19,
+        "BLOCKED": 2,
         "N/A": 0
       }
     }
@@ -5341,7 +5375,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A13-P004 und P011",
+  "next": "Unabhängige Schlussprüfung A13 und S5 dieser Runde",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5536,6 +5570,18 @@
           "bd311be4889d00da778dbd856bf4755e98e311d8"
         ]
       ]
+    },
+    "before_final": {
+      "heads": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "ae155b027b878603d8168cd9b0152c967f895708",
+        "6f7af9881070fd80e7ff4594ad49e88562ec3174",
+        "33f0c098e48e20bdebb80df0b8548e8cf7402826",
+        "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
+        "59b4023be1a5fbff3f44ce03747dacce3c3b5d5b",
+        "d58ded5045ffd3ec96de1102e8ceea256c2c9ca9"
+      ],
+      "result": "98/98 A03/04/05/09/10/12 an Beleg und Branchspitze identisch. Inventar, Pakete, Gebiete und Prüfkatalog zentral unverändert."
     }
   },
   "current_section": {
@@ -5562,18 +5608,24 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 97,
-    "packages": 11,
-    "blocks": 11,
-    "lines": 10492,
-    "bytes": 541980,
-    "findings": 34,
+    "files": 114,
+    "packages": 13,
+    "blocks": 13,
+    "lines": 11365,
+    "bytes": 592719,
+    "findings": 42,
     "criteria": {
-      "PASS": 68,
-      "FINDING": 55,
-      "BLOCKED": 3,
+      "PASS": 77,
+      "FINDING": 68,
+      "BLOCKED": 5,
       "N/A": 6
-    }
+    },
+    "priorities": {
+      "P1": 1,
+      "P2": 26,
+      "P3": 15
+    },
+    "scope_limit": "Nur A10–14 im Auftrag. Kein Produktivbetrieb, keine technische Freigabe. Prüf- und Wiederanlaufgrenzen in den Berichten."
   },
   "review_summary": "10/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
   "history_A20_initial": {
