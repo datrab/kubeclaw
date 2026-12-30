@@ -16,123 +16,261 @@
   "packages": [
     {
       "id": "A22-P007",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P007.md",
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "questions": [
+        "K09 in isolierter Linux-Umgebung mit vorliegenden D-Images und versions.json über check-built-runtime-image.sh für nova, prism-agent und buster-gateway wiederholen, Zeiten und Abbruchkontrolle je Modus erfassen. Keine Live-Adoption."
+      ],
+      "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P013",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P013.md",
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "questions": [
+        "K09 und vollständige Suite im isolierten Linux-Checkout D mit npm ci --ignore-scripts --include=dev, vendorten Chartarchiven und Node 24 wiederholen, Kindprozesse und temporären Bedarf erfassen."
+      ],
+      "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P014",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P014.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Mit Go gemäss go.mod im isolierten D-Checkout die drei HTTP-Tests einzeln über go test -json -count=1 prüfen und Namen, Skips und Ergebnisse abgleichen."
+      ],
+      "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P023",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P023.md",
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "questions": [
+        "K09 im vollständigen Linux-D-Checkout mit npm ci --ignore-scripts --include=dev, Bash und Symlink-Unterstützung wiederholen. Laufzeit, Kopiermenge und Restdateien nach Abbruch erfassen."
+      ],
+      "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P029",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P029.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Welcher verbindliche Runner prüft Interpretervertrag und aktivierte Assertions vor dem Start?"
+      ],
+      "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P031",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P031.md",
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "questions": [
+        "K09 auf Linux mit Node 24, npm ci --ignore-scripts --include=dev, Python, sh und vorhandenem Projekt-Helm wiederholen. Zuerst den Schleifentest isoliert und in der Gesamtreihenfolge prüfen, dann die beiden Helm-Läufe mit Zeit- und Rückbaukontrolle."
+      ],
+      "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "REFACTOR"
     },
     {
       "id": "A22-P049",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P049.md",
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K10"
+      ],
+      "questions": [
+        "K10 auf Linux-D-Kopie mit npm ci --ignore-scripts --include=dev, sh/bash und python3 3.14 samt annotationlib gegen 3.12 wiederholen. Diagnosen der nativen Fälle auf Skip und konkrete Schlüssel abgleichen."
+      ],
+      "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P058",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P058.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Schemafall mit npm ci --ignore-scripts --include=dev und realem passenden Archivpaar am D-Stand wiederholen. Keine reale Belegqualität aus AC02 abgeleitet."
+      ],
+      "evidence_commit": "c20b1024594406dc0e5d597ea2ca99d71aa184ed",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P064",
@@ -166,63 +304,127 @@
     },
     {
       "id": "A22-P115",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P115.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Wann wird die browsergebundene v2-Referenz unabhängig genehmigt?"
+      ],
+      "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "KEEP"
     },
     {
       "id": "A22-P117",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P117.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Erreicht der freigegebene Digest im selben Lauf tatsächlich die erwartete HTTP-Antwort?"
+      ],
+      "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P120",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P120.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Wird der sichtbare Inhalt mit einer konkreten Lauf-ID im ausgelieferten Build abgeglichen?"
+      ],
+      "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P126",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T10/A22-P126.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
+      "questions": [
+        "Welche nachgelagerte Validierung garantiert numerische Minuten vor dem ersten zeitabhängigen Schritt?"
+      ],
+      "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
         "reviewer": null,
         "commit": null,
         "result": null,
         "scope": null
-      }
+      },
+      "decision": "IMPROVE"
     },
     {
       "id": "A22-P137",
@@ -255,5 +457,19 @@
       }
     }
   ],
-  "next": "A22-P115"
+  "next": "A22-P064",
+  "counts": {
+    "PENDING_REVIEW": 12,
+    "PASS": 90,
+    "FINDING": 44,
+    "BLOCKED": 5,
+    "IN_PROGRESS": 4,
+    "N/A": 5
+  },
+  "totals": {
+    "packages": 16,
+    "reports": 12,
+    "files": 24,
+    "findings": 14
+  }
 }
