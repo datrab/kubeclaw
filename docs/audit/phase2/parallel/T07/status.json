@@ -284,7 +284,7 @@
       "id": "A22-P106",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P106.md",
-      "evidence_commit": "b5be26ae466575482531c3f824f6aa14466bff33",
+      "evidence_commit": "b7b59cf874b07565cdb2f4c62ae109d89685421e",
       "criteria": [
         "PASS",
         "PASS",
@@ -310,7 +310,7 @@
     },
     {
       "id": "A22-P110",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P110.md",
       "evidence_commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
       "criteria": [
@@ -333,14 +333,14 @@
       "remaining": "DELIVERY-E2E-001 bleibt offen. Die finale Suite prüft u.a. fünf benannte Knoten, dabei zählt auch advisory_failure zur ID-Menge. Decision-Digest und Blob-Digest belegen nicht die öffentliche Funktion am freigegebenen Image. Q005, Q007 und Q015 getrennt lassen.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
+        "result": "CROSS_CHECKED",
+        "scope": "14 D-OIDs/3365 Zeilen/36 K, 8 IDs. P110 Args, Provider, Evidenz 10/10, other-run, Tool-Paarung, Manifest A→B und P119-Ablehnung. P119 Original/Port/Selector und HTTP-Kommentar. P124 Seed/Marker/Parent, falsche Revision, doppelte ID, ungültige Registry und EEXIST. Nicht wiederholt restliche Modulvarianten, dirty Checkout, echte externe Bereinigung, CI/Live."
       }
     },
     {
       "id": "A22-P119",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P119.md",
       "evidence_commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
       "criteria": [
@@ -361,14 +361,14 @@
       "remaining": "DELIVERY-E2E-001 offen. Wirkung am deployten Digest und zweiter Request sind hier nicht beobachtbar.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
+        "result": "CROSS_CHECKED",
+        "scope": "14 D-OIDs/3365 Zeilen/36 K, 8 IDs. P110 Args, Provider, Evidenz 10/10, other-run, Tool-Paarung, Manifest A→B und P119-Ablehnung. P119 Original/Port/Selector und HTTP-Kommentar. P124 Seed/Marker/Parent, falsche Revision, doppelte ID, ungültige Registry und EEXIST. Nicht wiederholt restliche Modulvarianten, dirty Checkout, echte externe Bereinigung, CI/Live."
       }
     },
     {
       "id": "A22-P124",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P124.md",
       "evidence_commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
       "criteria": [
@@ -389,9 +389,9 @@
       "remaining": "DELIVERY-E2E-001 bleibt offen. Extern beobachtetes Build-Ergebnis, tatsächliche Überlappung, zwei Request-IDs und Ablauf der Lease sind keine Seed-Wirkungen.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "commit": "9464b4505a1a9d76651b9b24f0fcccc444638ed1",
+        "result": "CROSS_CHECKED",
+        "scope": "14 D-OIDs/3365 Zeilen/36 K, 8 IDs. P110 Args, Provider, Evidenz 10/10, other-run, Tool-Paarung, Manifest A→B und P119-Ablehnung. P119 Original/Port/Selector und HTTP-Kommentar. P124 Seed/Marker/Parent, falsche Revision, doppelte ID, ungültige Registry und EEXIST. Nicht wiederholt restliche Modulvarianten, dirty Checkout, echte externe Bereinigung, CI/Live."
       }
     },
     {
@@ -486,7 +486,7 @@
       }
     }
   ],
-  "next": "Gesamtprüfung",
+  "next": "G4 P089/P106 und Gesamtprüfung",
   "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
   "criteria_counts": {
     "PASS": 108,
@@ -495,5 +495,5 @@
     "BLOCKED": 8
   },
   "findings": 33,
-  "confirmed": 11
+  "confirmed": 14
 }
