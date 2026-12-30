@@ -472,7 +472,7 @@
       }
     }
   ],
-  "next": "Gesamtprüfung",
+  "next": "HALT",
   "totals": {
     "packages": 16,
     "files": 75,
@@ -504,5 +504,13 @@
     },
     "independent": "kontrolle"
   },
-  "register_review": "d1046326ccaec0c572f41d98cc1942d16386f223"
+  "register_review": "d1046326ccaec0c572f41d98cc1942d16386f223",
+  "final_review": {
+    "reviewer": "kontrolle",
+    "result": "CROSS_CHECKED",
+    "commit": "5ae3207b629f3ffed53d41794e1c2a4a161aeb09",
+    "scope": "Keine Korrekturen erforderlich. T02-Zeile, D, 16 eindeutige IDs, alle Berichte bytegleich zu den vier Belegcommits, review.commit=evidence_commit, 75 Git-Blobs aus eigenem D-Archiv erneut per git hash-object identisch, 11084 Zeilen, 17 Einheiten, alle 192 Kriterien in Reihenfolge (116 PASS, 55 FINDING, 3 BLOCKED K08 P004/021/147, 18 N/A), Status/Restfragen, Registerpfade und Originalspalten, 29 IDs (1 P1/26 P2/2 P3), K-/Q-/S-Verweise, DELIVERY-E2E-001 offen. 205 eindeutige Vorgänger CROSS_CHECKED mit Commitgleichheit bestätigt.",
+    "repeated": "Linux: P112 Matrix 18/18, B und M inkl. P1 falscher Beleg trotz Fehler akzeptiert, 0/7 Skips, Fehlbelege und SIGTERM erkannt, D/Q007 viermal blocked/stop am Originalbudget, P127 9 rot Loader-Pin, P105 zz_extra PG18.6 alle 8 fälschlich grün je 3 Zeilen, P083 JUnit/HTTP/Store grün, P004 Drift 1→2, Receiver 24/2/1, P147 SKIP success:true.",
+    "limits": "Nicht alle 205 Vorgängerberichte im Schlusslauf erneut verglichen. Alle übrigen ACs im Schlusslauf nicht nochmals ausgeführt, insbesondere keine vollständigen Crash-, Browser-, Helm-, nginx-, Image-, Live-Scope-, K8s-Originalquellen-, CI- oder Live-Läufe. Gruppenwiederholungen und Grenzen in review.scope. Keine technische oder globale Freigabe."
+  }
 }
