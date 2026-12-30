@@ -201,37 +201,78 @@
     },
     {
       "id": "A22-P140",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P140.md",
+      "evidence_commit": "99ad219a0844bd4116a9cd7a3bf7961cf1b1e9c3",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "99ad219a0844bd4116a9cd7a3bf7961cf1b1e9c3",
+        "scope": "Iris prüfte alle Kriterien, Quellen, Zähler und Verweise, bestätigte die Shards mit Originalselektor sowie leere Core- und fehlende Native-Fälle. Importregistrierung dreifach isoliert simuliert. AC02–05 Originalintegrationen einschliesslich Matrix nicht wiederholt. Maschinenidentität und Prozessfreigabe offen."
+      }
     },
     {
       "id": "A22-P148",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P148.md",
+      "evidence_commit": "99ad219a0844bd4116a9cd7a3bf7961cf1b1e9c3",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "99ad219a0844bd4116a9cd7a3bf7961cf1b1e9c3",
+        "scope": "Iris bestätigte Quellen, Kriterien und Register, beide historischen Quellen und Digests sowie fehlerhafte Modusauswahl per VM mit simuliertem IPC. AC02–04 Locale-, Forge- und Crash-Integration nicht wiederholt. Prozessfreigabe offen."
+      }
     }
   ],
   "counts": {
-    "packages": 3,
-    "files": 8,
-    "lines": 652,
-    "units": 3,
-    "criteria": 36,
-    "findings": 3,
-    "PASS": 28,
-    "FINDING": 8,
+    "packages": 5,
+    "files": 26,
+    "lines": 2174,
+    "units": 5,
+    "criteria": 60,
+    "findings": 7,
+    "PASS": 42,
+    "FINDING": 15,
     "N/A": 0,
-    "BLOCKED": 0,
-    "cross_checked": 3
+    "BLOCKED": 3,
+    "cross_checked": 5
   },
   "next": "A22-P025",
   "overall_review": null
