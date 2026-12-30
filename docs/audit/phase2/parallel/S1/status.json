@@ -885,19 +885,29 @@
     },
     {
       "id": "A21-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P001.md",
       "evidence_commit": "9691cadad7eb5ec87e2ce7d6e3c8d30322552fee",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "projekt · unabhängig",
+        "commit": "9691cadad7eb5ec87e2ce7d6e3c8d30322552fee",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, OID und Teilregister. 17 Workflows, 124 externe und sechs lokale Verweise, Tag-Kommentare, 29 Git-Blobs und SHA256 der Anbieter, falsche Prüfsumme akzeptiert, fehlender Checkout abgelehnt, Rückkehr bestätigt. V8 mit js-yaml 4.1.0. Node-Tests und doppelter Schlüssel nicht wiederholt."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P004.md",
       "evidence_commit": "c20d3fdf8d3a4ee4fb299945dbc076a4d46e76da",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "projekt · unabhängig",
+        "commit": "c20d3fdf8d3a4ee4fb299945dbc076a4d46e76da",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, OIDs, Register, 5/5 Projektionen mit V8 und js-yaml 4.1.0, 4 Kommentarabweichungen und Rückkehr, Compare 12/123 und Drift 3+1, Ops, Dokumentation, Leser und Rücknahme. Keine Git-CLI-Wiederholung der Quellprüfung, Image-Downloads, Deployments, Restore, Live-Grants oder Last."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P008",
@@ -1495,7 +1505,7 @@
       "review": null
     }
   ],
-  "next": "Gegenprüfung A21-P004. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
+  "next": "A09 und übrige A21-Pakete in Arbeit. Bundle-Roundtrip 63/63 in V8 und 84/84 historische OIDs abgeglichen. Vollständige historische Exporte und unabhängige Schlussprüfung ausstehend.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1507,17 +1517,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 235,
-    "packages": 44,
-    "lines": 25274,
-    "bytes": 1307718,
+    "files": 240,
+    "packages": 46,
+    "lines": 26386,
+    "bytes": 1348589,
     "criteria": {
-      "PASS": 231,
-      "FINDING": 136,
-      "BLOCKED": 135,
+      "PASS": 243,
+      "FINDING": 143,
+      "BLOCKED": 140,
       "N/A": 26
     },
-    "findings": 60
+    "findings": 63
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -3905,5 +3915,19 @@
       ]
     },
     "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
-  }
+  },
+  "counts_A09_A21": {
+    "packages": 2,
+    "files": 5,
+    "bytes": 40871,
+    "lines": 1112,
+    "criteria": {
+      "PASS": 12,
+      "FINDING": 7,
+      "BLOCKED": 5,
+      "N/A": 0
+    },
+    "findings": 3
+  },
+  "review_process_A09_A21": "review hat Vorprüfung durchgeführt, danach nicht reaktivierbar. projekt prüft P001/P004/P113/P118, release prüft A09 und Bundles. Keine Selbstabnahme."
 }
