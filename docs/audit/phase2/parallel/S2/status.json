@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": null,
+  "next": "A12-P007",
   "packages": [
     {
       "id": "A03-P004",
@@ -711,19 +711,47 @@
     },
     {
       "id": "A12-P007",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A12-P007.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A12",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "dff4e9adf310a3f99cfae3535b35b4dd56d8f439",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "BLOCKED"
+      ]
     },
     {
       "id": "A12-P008",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A12-P008.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A12",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "f2d825961e21f0af738f727edf57c5c590a3d40b",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A12-P015",
@@ -2808,24 +2836,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 82,
-    "files": 468,
-    "lines": 504581,
-    "bytes": 18850987,
-    "blocks": 82,
-    "new_findings": 90,
+    "reviewed": 84,
+    "files": 482,
+    "lines": 509458,
+    "bytes": 19077908,
+    "blocks": 84,
+    "new_findings": 94,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 82,
     "criteria": {
-      "PASS": 629,
-      "FINDING": 288,
-      "BLOCKED": 46,
+      "PASS": 639,
+      "FINDING": 299,
+      "BLOCKED": 49,
       "N/A": 21
     },
-    "pending_review": 0
+    "pending_review": 2
   },
   "review_summary": {
     "R2": {
@@ -3252,7 +3280,7 @@
       "A23"
     ]
   },
-  "state": "CROSS_CHECKED",
+  "state": "PENDING_REVIEW",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -6710,7 +6738,9 @@
       "A11-P001",
       "A11-P010",
       "A11-P013",
-      "A11-P019"
+      "A11-P019",
+      "A12-P007",
+      "A12-P008"
     ],
     "A10": [
       [

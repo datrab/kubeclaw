@@ -27,3 +27,10 @@ DELIVERY-PREP-001,open,A09,VERIFY,"D A09-P001 AC-E bestätigt Wurzelprüfung im 
 DELIVERY-BLUEPRINT-001,open,A09,VERIFY,"D A09-P001 AC-E reicht beide vorgewählten Architektur-Refs bis Sync weiter. Quellreview beurteilt keine Rangfolge zweier Alternativen.",Eignungsentscheidung mit festen Kriterien bleibt offen.
 DELIVERY-REFS-001,open,A09,VERIFY,"D A09-P001 AC-E belegt per D-094 identische Commitarchive sowie frische Extraktion ohne Arbeitsbaumänderung. Git-Objektabruf durch entfernten Worker ungeprüft.",Worker ohne lokales Original mit freigegebener Quelle und exakt derselben Revision prüfen.
 DELIVERY-OUTPUTS-001,open,A11,VERIFY,A11-P019 AC19-B und A11-P013 bestätigen lokale Ablehnung falscher Producer und Digests.,Beide Endartefakte mit Run und Attempt aus unabhängigem Store erneut abrufen und gegen Digest prüfen.
+PCR-BUSTER-ENGINE-001,in-progress,A12,VERIFY,P008 Worker-Messung ohne externe Gesamtzuordnung,Separater Runner mit Provider- und Capabilitymessung
+PCR-BUSTER-ENGINE-004,partially-implemented,A12,VERIFY,P007 AC07-T hält nicht ruhende Jobs und P008 AC08-A belegt den lokalen Cleanup,Stillstand nach Neustart nachweisen und kontrolliert freigeben
+IFR-10-001,open,A12,VERIFY,P007 AC07-R negativer BuildKit-Bereitschaftspfad,BuildKit-Zuordnung und Ende nach Jobabbruch isoliert messen
+DOC-AP08-BOUNDARY-CHECK-001,open,A12,VERIFY,P008 AC08-H reproduziert unzulässigen Rootimport und prüft erlaubte Alternative,Stagevertrag korrigieren und vollständigen Check erneut ausführen
+DOC-AP08-RUNTIME-CHECKS-003,open,A12,VERIFY,P007 AC07-S Cleanupfehler kill EACCES und AC07-J JUnit-Rekonstruktion,Adapter auf isoliertem Runner mit Prozessrechten sowie Bundle und Publisher prüfen
+DELIVERY-CACHE-001,open,A12,VERIFY,P007 safeExtract und Kompaktierung getrennt von Cachewirkung,Unabhängige Arbeitskopien bei Cachetreffer und Abbruch testen
+REGISTRY-TLS-001,open,A12,VERIFY,P008 AC08-E prüft Transportoption ohne Netz,HTTPS und Digestabruf vor Rückbau der Ausnahme bestätigen
