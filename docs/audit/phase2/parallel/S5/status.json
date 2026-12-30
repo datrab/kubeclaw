@@ -621,11 +621,28 @@
     },
     {
       "id": "A12-P012",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A12-P012.md",
+      "evidence_commit": "bd311be4889d00da778dbd856bf4755e98e311d8",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ]
     },
     {
       "id": "A13-P004",
@@ -2596,16 +2613,16 @@
     }
   ],
   "counts": {
-    "files": 419,
-    "lines": 467402,
-    "bytes": 18595322,
-    "packages": 70,
-    "blocks": 80,
-    "findings": 107,
+    "files": 431,
+    "lines": 467942,
+    "bytes": 18619583,
+    "packages": 71,
+    "blocks": 81,
+    "findings": 109,
     "criteria": {
-      "PASS": 474,
-      "FINDING": 238,
-      "BLOCKED": 92,
+      "PASS": 479,
+      "FINDING": 244,
+      "BLOCKED": 93,
       "N/A": 36
     }
   },
@@ -3367,16 +3384,16 @@
       }
     },
     "A12": {
-      "files": 13,
-      "packages": 2,
-      "blocks": 2,
-      "lines": 1781,
-      "bytes": 121925,
-      "findings": 5,
+      "files": 25,
+      "packages": 3,
+      "blocks": 3,
+      "lines": 2321,
+      "bytes": 146186,
+      "findings": 7,
       "criteria": {
-        "PASS": 12,
-        "FINDING": 8,
-        "BLOCKED": 1,
+        "PASS": 17,
+        "FINDING": 14,
+        "BLOCKED": 2,
         "N/A": 3
       }
     },
@@ -5135,7 +5152,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A12-P012",
+  "next": "A14-P008 und P010",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5248,16 +5265,16 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 25,
-    "packages": 3,
-    "blocks": 3,
-    "lines": 2658,
-    "bytes": 166971,
-    "findings": 9,
+    "files": 37,
+    "packages": 4,
+    "blocks": 4,
+    "lines": 3198,
+    "bytes": 191232,
+    "findings": 11,
     "criteria": {
-      "PASS": 17,
-      "FINDING": 15,
-      "BLOCKED": 1,
+      "PASS": 22,
+      "FINDING": 21,
+      "BLOCKED": 2,
       "N/A": 3
     }
   },
