@@ -1,0 +1,300 @@
+{
+  "strand": "T09",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "entry": "205 eindeutige Vorgänger aus A09–14 und A21, alle CROSS_CHECKED und review.result CROSS_CHECKED, review.commit=evidence_commit. 105 Compare-Abgleiche zum jeweiligen Stand ohne nachträglichen Berichtswechsel, S1–5 unverändert. S6–8 Vorschläge separat. D→main 4 Commits, keine T09-Datei betroffen, Playwright Jobs und neue Runtime separat.",
+  "predecessors": [
+    "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+    "6b644b6e15077df8999b29751d6e81c62560f827",
+    "9c66b7efaf47949de257775dee3224b9e8411854",
+    "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+    "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+  ],
+  "packages": [
+    {
+      "id": "A22-P005",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P005.md",
+      "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "rest": "**Vorschlag IMPROVE** · Die begrenzten Tabellen- und Fehlerklassifikationsprüfungen behalten. Altverbraucher vor Stilllegung gesondert entscheiden. Leerauswahl und Parserfehler hart ablehnen, effektive Quellen statt fester Nummern verwenden und Rückbau über normale Funktionsrückkehr erzwingen. Offen bleiben vollständiger Compilerlauf unter TS 6.0.3, echte Helm-Render und der Auftrag für alte Kataloge.",
+      "review": null
+    },
+    {
+      "id": "A22-P006",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "rest": "Belege ausstehend",
+      "review": null
+    },
+    {
+      "id": "A22-P018",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P018.md",
+      "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "rest": "**Vorschlag IMPROVE** · Die Auswahl- und Rückbauproben als deterministischen kleinen Bibliothekstest erhalten und eine reale root-Prüfung getrennt benennen, falls der Katalog erneut verbindlich wird. Keinen alten Baum für den Reader ergänzen. Offen bleibt die Entscheidung über künftigen Katalogbesitz und die Linux-Linkprobe.",
+      "review": null
+    },
+    {
+      "id": "A22-P032",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P032.md",
+      "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "rest": "**Vorschlag IMPROVE** · Schnelle Selektortests separat behalten. Vor Nutzung als Abnahme erst geänderten deploy.sh-Vertrag und Operationen fachlich vergleichen, keine blosse Hash-Erneuerung. Anschliessend vollständige Discovery und beide echten Transformationen mit gepinnten Abhängigkeiten erneut ausführen. Offen bleibt, ob der alte Katalog nach dem Reader-Wechsel noch eigenständig beauftragt wird.",
+      "review": null
+    },
+    {
+      "id": "A22-P042",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P042.md",
+      "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K03"
+      ],
+      "rest": "**Vorschlag IMPROVE** · AST- und Mutationsregressionen behalten. Supervisor-Operation gegen die fachlich zugesagte Ausgabe prüfen, Menge identitätsbezogen versionieren, Python und Go mit expliziter Auswahl und Zeitgrenzen getrennt abnehmen. Offen sind geltender Legacy-Vertrag, Go-Nachweis und zulässige Laufgrenze.",
+      "review": null
+    },
+    {
+      "id": "A22-P050",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P050.md",
+      "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "rest": "**Vorschlag IMPROVE** · Echte Migration neben schneller Byteprüfung behalten. Vor jedem Versuch Variante, Nummer und Scope-Anzahlen protokollieren. Fixture-Aufbewahrung explizit und zeitlich begrenzt machen. Erstfehler bleibt offen, kein Live-Betriebsnachweis.",
+      "review": null
+    },
+    {
+      "id": "A22-P051",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P051.md",
+      "evidence_commit": "973d5bee66edca0fb7d4ecbc958cb11f14d7cc6e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K07",
+        "K08",
+        "K11"
+      ],
+      "rest": "**Vorschlag IMPROVE** · Terminal- und Legacy-Regressionen behalten, die Operations-Fixture mit Rückbau versehen, den Signalzeitpunkt über beobachtbaren Zustand statt Schlafdauer festlegen. Restfragen sind die Linux-Pfade K06–08/11. Keine Freigabe des Betriebs.",
+      "review": null
+    },
+    {
+      "id": "A22-P060",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P060.md",
+      "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "rest": "IMPROVE · Skill-Fälle mit Ausführungszahl und Skip-Grund auswerten. KEEP für direkten Spec-Vergleich. Live-Wiederholung erst nach Abgleich der npm-Hooks konsolidieren. Ungeprüft bleiben der komplette Pluginlauf (lokal fehlt npm, isolierte Teiltests statt Installation fremder Hooks), effektive Rechte und CI-Ausführung.",
+      "review": null
+    },
+    {
+      "id": "A22-P080",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P080.md",
+      "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "rest": "REFACTOR · Gemeinsam generieren, die Erwartungen im Importtest eigenständig halten. KEEP für den kleinen deterministischen v1-Fall. Vor Konsolidierung unterschiedliche Varianten von plan vergleichen und Cleanup-, Fehler- und Reportfälle erneut durch den Importer prüfen.",
+      "review": null
+    },
+    {
+      "id": "A22-P100",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "rest": "Belege ausstehend",
+      "review": null
+    },
+    {
+      "id": "A22-P108",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "rest": "Belege ausstehend",
+      "review": null
+    },
+    {
+      "id": "A22-P123",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P123.md",
+      "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "rest": "KEEP für die Karte und die falsche Route als Regression. IMPROVE beim Leser durch vollständigen Strukturvergleich mit exakter Länge und schlüsselunabhängigem Objektvergleich. Externe Auslieferung derselben Revision bleibt DELIVERY-E2E-001 in P108.",
+      "review": null
+    },
+    {
+      "id": "A22-P145",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "rest": "Belege ausstehend",
+      "review": null
+    },
+    {
+      "id": "A22-P146",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "rest": "Belege ausstehend",
+      "review": null
+    },
+    {
+      "id": "A22-P156",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "rest": "Belege ausstehend",
+      "review": null
+    }
+  ],
+  "overall": null,
+  "next": "A22-P005"
+}
