@@ -18,9 +18,9 @@
     "r2_source_checks_only": 219
   },
   "proposed": {
-    "BLOCKED": 326,
+    "PASS": 23,
     "FINDING": 8,
-    "PASS": 21,
+    "BLOCKED": 324,
     "N/A": 0
   },
   "new_observations": [
@@ -29,13 +29,10 @@
     "S6-R01"
   ],
   "review": {
-    "result": "CROSS_CHECKED",
-    "reviewer": "review (unabhängiger Subagent)",
-    "commit": "d392dc737bb4c04559a534ab00a508db2bbac111",
-    "scope": "Gesamte Teillieferung Runde 2. 12 Commits, 11 S6-Dateien, alle 355 Zuordnungen und 18 Änderungen. 326 Restpositionen in 33 Gruppen. Beanstandung zur Trennung der Projektkontexte mit R2-P5 behoben.",
-    "limits": "Gruppenprüfungen mit lokalen Wiederholungen. Linux, Go, Helm und Browser anhand D, Skripten und Ergebnissen geprüft, ohne unabhängige Wiederholung auf den Zielsystemen. Keine Aussage zur Unvermeidbarkeit der 326 offenen Positionen."
+    "result": "PENDING_REVIEW",
+    "scope": "Runde 3, Gesamtsicht. Gruppenprüfungen zu I01–I06 und N1–N12 erfolgt."
   },
-  "next": "Restfragen nach results.csv und README, keine weitere Phase gestartet.",
+  "next": "D1–D4 entscheiden. Kein Folgeauftrag gestartet.",
   "round1": {
     "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
     "activity": {
@@ -107,6 +104,174 @@
       "4": 121,
       "5": 5
     },
-    "scope": "Nur BLOCKED aus Runde 1. Keine Übernahme in die Originalbewertungen."
+    "scope": "Nur BLOCKED aus Runde 1. Keine Übernahme in die Originalbewertungen.",
+    "review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "review (unabhängiger Subagent)",
+      "commit": "d392dc737bb4c04559a534ab00a508db2bbac111",
+      "scope": "Gesamte Teillieferung Runde 2. 12 Commits, 11 S6-Dateien, alle 355 Zuordnungen und 18 Änderungen. 326 Restpositionen in 33 Gruppen. Beanstandung zur Trennung der Projektkontexte mit R2-P5 behoben.",
+      "limits": "Gruppenprüfungen mit lokalen Wiederholungen. Linux, Go, Helm und Browser anhand D, Skripten und Ergebnissen geprüft, ohne unabhängige Wiederholung auf den Zielsystemen. Keine Aussage zur Unvermeidbarkeit der 326 offenen Positionen."
+    },
+    "proposed": {
+      "BLOCKED": 326,
+      "FINDING": 8,
+      "PASS": 21,
+      "N/A": 0
+    },
+    "delivery": "8036044fd01cf08961d95aea6ed2e590e6ea1992"
+  },
+  "round3": {
+    "input": 326,
+    "input_packages": 139,
+    "source": "8036044fd01cf08961d95aea6ed2e590e6ea1992",
+    "s7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "s8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
+    "priority": {
+      "P2": 36,
+      "P1": 15,
+      "P3": 103,
+      "P4": 172
+    },
+    "when": {
+      "Vor Wiederverwendung": 36,
+      "Vor Architekturentscheidung": 15,
+      "Während der Implementierung": 103,
+      "Nur bei tatsächlicher Übernahme erforderlich": 103,
+      "Vor Betriebsfreigabe": 69
+    },
+    "priority_remaining": {
+      "P2": 34,
+      "P1": 15,
+      "P3": 103,
+      "P4": 172
+    },
+    "primary_remaining_P1_to_P4": {
+      "BUILD": [
+        0,
+        19,
+        21,
+        97
+      ],
+      "STREAM": [
+        2,
+        0,
+        9,
+        0
+      ],
+      "LOCAL": [
+        0,
+        0,
+        9,
+        7
+      ],
+      "POOLTEST": [
+        3,
+        4,
+        15,
+        8
+      ],
+      "HOST": [
+        6,
+        3,
+        12,
+        7
+      ],
+      "CONTAINER": [
+        0,
+        3,
+        9,
+        11
+      ],
+      "PG": [
+        2,
+        5,
+        10,
+        5
+      ],
+      "CHOICE": [
+        0,
+        0,
+        7,
+        2
+      ],
+      "LAB": [
+        2,
+        0,
+        11,
+        30
+      ],
+      "RUN": [
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    "r2_group_remaining": {
+      "DEC": 6,
+      "QUEUE": 5,
+      "MAX": 3,
+      "GATE": 4,
+      "CODEX": 9,
+      "IMAGE": 26,
+      "SDK": 8,
+      "PAIR": 3,
+      "PROC": 14,
+      "INSTALL": 1,
+      "NRI": 16,
+      "CLI": 1,
+      "JOURNAL": 5,
+      "DISPATCH": 2,
+      "WAIT": 2,
+      "PRISM": 6,
+      "POOL": 20,
+      "PG": 11,
+      "DATA": 2,
+      "WEB": 3,
+      "HOST": 4,
+      "CTRL": 12,
+      "ROLE": 6,
+      "RETIRE": 7,
+      "REDIS": 6,
+      "OPSBUILD": 20,
+      "STORAGE": 5,
+      "LAB": 38,
+      "OPS": 10,
+      "RELAY": 3,
+      "GOBUILD": 60,
+      "OPER": 5,
+      "RENDER": 1
+    },
+    "r2_category_remaining": {
+      "1": 169,
+      "2": 2,
+      "3": 28,
+      "4": 120,
+      "5": 5
+    },
+    "probe_or_context_reference": {
+      "P2": 32,
+      "P1": 14,
+      "P3": 8,
+      "P4": 1
+    },
+    "changes": {
+      "A07-P002/K10": "PASS R3-N2",
+      "A20-P006/K10": "PASS R3-N12"
+    },
+    "new_independent_findings": 0,
+    "remaining": 324,
+    "register_commit": "9d1b209a0bfd8a96b6e14c16cf2c869dc1bf8dc0",
+    "decisions": {
+      "D1": 5,
+      "D2": 5,
+      "D3": 3,
+      "D4": 2
+    },
+    "cleanup": {
+      "nova": "confirmed",
+      "buster": "confirmed",
+      "windows_contract": "unconfirmed after disconnect"
+    }
   }
 }
