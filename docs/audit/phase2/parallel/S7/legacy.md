@@ -81,3 +81,79 @@ Outbox verarbeitet ein falsch typisiertes ACK als Bestätigung. Separat akzeptie
 D · [skills/common/plugin-runtime/foundation/observability/durable-delivery.ts:111-123,366,394-397,406,432-435](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/common/plugin-runtime/foundation/observability/durable-delivery.ts#L111-L123) · [skills/nova/core/state/read-run-evidence.ts:61-230](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/nova/core/state/read-run-evidence.ts#L61-L230)
 
 **IMPROVE** · Foundation prüft Hülle vor Mutation, Nova Ereignisfolge vor Projektion. Ungültiges ACK muss Record erhalten. Vertauschung und Duplikat müssen eindeutig diagnostiziert werden. Alte Decoder erst nach erfolgreichem Replay aller Bestandsversionen entfernen. Bei Fehler Journal unverändert sperren.
+
+## L09 · Alte Suite und lokale Typen
+
+Das Setup führt trotz abgelöster Auswahl Kubernetes-Sonderregeln. Die lokale Node-Deklaration steht ausserhalb des aktiven TS-Projekts. Fehlende externe Leser sind damit nicht bewiesen.
+
+Belege · S3-A09-P013-F02 · S5-A09-P014-F02 · S5-A09-P015-F01
+
+D · `skills/nova/project_setup/tools/progress-scaffold-values.ts:53-54` · `skills/nova/project_setup/tools/progress-scaffold-discovery.ts:36-37,92-95,473-474` · `skills/nova/project_setup/tools/progress-scaffold-test-config.ts:62-90` · `skills/nova/project_setup/types/node-shim.d.ts:1-24` · `skills/nova/project_setup/tsconfig.json:1-13`
+
+**REMOVE** · Zwei getrennte Kandidaten. Setup-Autoren prüfen alle CLI-Aufrufer und alten Beispiele gegen aktuelle Providerpläne. Typdatei erst bei null zusätzlichen tsconfig- oder Build-Lesern und gleichem Typcheck ohne Shim entfernen. Alte Selektoren erst nach vollständiger Umstellung streichen. Bisherige Autorenversion und alte Eingaben zurückholen.
+
+## L10 · Gespeicherte Manifeste und tatsächliche Auswahl
+
+Die Erzeugung schreibt drei Rollen selbst bei Übernahme. Der Leser bindet Pfad, Welle, Digest, Ressourcen, Images und Besitzer. Der kontinuierliche Generator kann ältere Rollenpfade behalten. Die Auswahl benennt ein Bundle, kein vollständiges Verzeichnis aller aktiven Argo-Quellen. Die Einzelbelege und Mengen folgen unten.
+
+Belege · S2-A21-P011-F01 · S1-A21-P016-F01 · S2-A21-P019-F01 · S2-A21-P110-F01
+
+D · `scripts/gitops-bundle.mjs:66-86,102-131` · `scripts/gitops.mjs:17-41` · `scripts/gitops-continuous.mjs:101-147,168-179` · `gitops/production/selection.json:1-3` · `gitops/production/apps/applications.yaml:67-77,103-113,139-149` · `scripts/gitops-rollback.mjs:14-50`
+
+**KEEP** · Die konkreten Rollenbytes für aktive Anwendungen und freigegebene Rückkehrziele bleiben erforderlich. Ein späterer Helm-Lauf setzt alte Charts, Eingaben und Auswahlregeln voraus. Erst nach identischer Wiederherstellung, vollständigem Verbraucherabgleich und zugesagter Wiederherstellungszeit eine alte Materialisierung entlassen. Vorige v1-Verzeichnisse samt Quittungen bis dahin verfügbar halten.
+
+## L11 · Kopien und Herkunftsketten
+
+Die Gleichheit des gerenderten Inhalts entscheidet nicht über die Gleichheit der Quittung. Rollen können aus früheren Quellen stammen. Der Baseline-Leser trennt Code und Runtime. Weitere Quellenprüfung bleibt ausdrücklich erforderlich.
+
+Belege · S2-A21-P011-F01 · S1-A21-P016-F01 · S4-A21-P007-F01
+
+D · `scripts/gitops-buster-scope.mjs:9-16,53-89` · `scripts/updates/retained-baseline.mjs:4-13` · `scripts/updates/verify-release-source.mjs:12-21,50-72` · `scripts/gitops.mjs:17-23` · `releases/gitops/runtime-40000895109-1/bundle.receipt:21-33` · `releases/gitops/runtime-40014910703-1/bundle.receipt:21-33` · `releases/gitops/runtime-41227505980-1/bundle.receipt:73-96` · `releases/gitops/runtime-41229560345-1/bundle.receipt:73-96`
+
+**VERIFY** · Zuerst prüfen, ob ein neuer Export bei identischer Rollenherkunft und identischen Bytes überhaupt nötig ist. Alternativ je neuer Quittung vorhandene unveränderliche Rollenpfade referenzieren. Das erfordert eine versionierte Pfadregel in Export, Leser, CI, Argo und Rücknahme. Nur bei null fehlenden Referenzen, gleicher Identität und messbar geringerem Checkout- oder Prüfaufwand umstellen. Kein zusätzlicher Dienst. Rückweg vollständiger v1-Export, keine unbegrenzte Doppelschreibung.
+
+## L12 · Historische Helm-Autorität
+
+Ein integrer historischer Snapshot liefert keine aktuelle Konfigurationsautorität. R2S5/A21-P109.md 29–37 trennt neun abweichende Profile von 187 betroffenen Feldbezügen. SPIRE direkt verwendet ohne Override 0.30.0. Längere Bezeichner können die Treffermenge erweitern. Der Inventarprozess und die aktive Auswahl sind getrennt zu prüfen.
+
+Belege · S5-A21-P109-F01 · S5-A21-P109-F02 · S5-A21-P109-F03 · S2-A21-P110-F04 · S3-A21-P116-F04
+
+D · `scripts/external-helm-authority-snapshots.json:1-118,8735-8745,11316-11326` · `scripts/external-helm-authority-snapshots.sha256:1` · `scripts/generate-local-helm-authorities.mjs:18-36,874-900` · `scripts/deploy.sh:94-95,1105-1113` · `gitops/platform/bootstrap/spire.yaml:10-22`
+
+**REFACTOR** · Plattform leitet Bindungen je Profil aus der effektiven Auswahl ab. Statische Feldtabelle nur als datierten Nachweis behalten. Alle 15 Profile vergleichen und ähnlich benannte Felder gezielt ausschliessen. Alte Projektion erst nach reproduzierbarem Inventar ohne unerklärte Differenzen stilllegen. Vorherigen Snapshot mit damaliger Quelle lesbar halten.
+
+## L13 · Historische Werkzeuge
+
+Branch-Bereiniger benötigt ein historisches Inventar. Dem Paritätsbericht fehlen Eingaben. Die separate Kopierabnahme scheitert laut R2S5/A21-P107.md 53–57 an früheren Pins für Builder und Rollenbesitz. Das beweist keinen defekten Laufzeitbuild.
+
+Belege · S5-A21-P107-F01 · S5-A21-P112-F03 · S5-A21-P107-F03
+
+D · `scripts/cleanup-consolidated-branches.py:18-28` · `scripts/pipeline-unit-parity-report.mjs:1-22` · `scripts/docs-runtime-bundle-copy-custody.mjs:32-54` · `scripts/build-runtime-role-bundle.mjs:225-259`
+
+**VERIFY** · Repository-Verantwortliche prüfen npm-Einstiege, CI und externe Aufrufer. Einmalwerkzeuge erst bei null aktiven Verbrauchern und archiviertem Nachweis aus dem aktuellen Ablauf nehmen. Kopierabnahme mit positivem und negativem Orakel für D neu qualifizieren, keine blosse Aktualisierung der Pins. Historische Prüfung nur am passenden Commit wiederherstellen.
+
+## S7-AC10 · Wie viel Releasehistorie ist erforderlich?
+
+**Datenbasis.** BASIS docs/audit/inventory.csv 921–1328, pro D-Datei Paket, OID, Bytes und Zeilen. In [abdeckung.csv](abdeckung.csv) stehen die 102 Quittungspfade mit Bereichen und den jeweils drei Digestzeilen. Der Manifestpfad ist groups[].path plus /resources.yaml. Jede Rolle steht hier für eine Auslieferungsgruppe. Sie kann mehrere Helm-Releases umfassen. Referenzen L10, L11, U10 und U11.
+
+| Gegenstand | Pfade | verschiedene Git-Blobs | Zeilen über alle Pfade |
+|---|---:|---:|---:|
+| Buster | 102 | 84 | 745 612 |
+| Nova | 102 | 68 | 610 927 |
+| Prism | 102 | 58 | 833 764 |
+| resources.yaml gesamt | 306 | 210 | 2 190 303 |
+| bundle.receipt | 102 | 102 | 85 340 |
+
+**Eigene Vollprobe.** Jede der 306 Dateien über GitHub an D als UTF-8 gelesen, Blob-ID mit dem Inventar verglichen, SHA-256 in V8 neu berechnet und gegen den zugehörigen manifestDigest geprüft. Kontrolle abc ergab ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad. Reproduzierbar an einem unveränderten D-Baum mit git show D:Pfad als binärem Eingang für sha256sum, ohne Zeilenumwandlung. Soll je Pfad genau ein Treffer, Ist 306/306. 210 verschiedene Digests zu 210 OIDs. Das bestätigt Inhaltsgleichheit zu den Quittungen. Signatur, Pullbarkeit, Helm-Reproduktion und Restore sind getrennte Prüfungen.
+
+**Redundanz.** Eine Datei je OID ergibt 1 490 133 Zeilen und 54 183 705 Bytes gegenüber 79 832 543 Bytes im vollständigen Renderbestand. 96 zusätzliche Pfade entsprechen 700 170 Zeilen und 25 648 838 Bytes im ausgecheckten Baum. Daraus folgt keine gleich grosse Ersparnis in Git-Packs. Es bleiben 100 verschiedene Dreiergruppen der Rollen-Digests. Die Paare A21-P045/P046 und P065/P066 haben je gleiche Rollenbytes, aber verschiedene Code-Commits und Run-IDs in den Quittungen (L11). Selbst vollständige Rendergleichheit rechtfertigt keinen Verlust der Herkunft.
+
+**Heutige Verbraucher.** Die D-Auswahl runtime-52357462678-1 gilt für die Erzeugung. In den Argo-Quellen zeigen Buster und Nova auf P123, Prism auf P101 runtime-52265382692-1. P101 Zeile 324 und P123 Zeile 329 haben denselben Prism-Digest 185ba7b9… und beide Dateien die OID 85de4cff… . Der Pfaderhalt prüft bei gleicher Rolle und Repository beide Dateien byteweise (scripts/gitops-continuous.mjs:101–121). Dies ist die gewünschte Git-Konfiguration, keine Beobachtung laufender Pods.
+
+**Übernommene Inhalte.** 102 Quittungen mit Code, 69 mit imageSources, 14 mit retainedBaseline auf acht vorhandene Basisverzeichnisse. Die Spalte Basisreferenz_D enthält Zeile und Ziel. Beispiel A21-P010 → P016 → P058 → P057 → P056 → P055 → P054 → P053 → P045. Diese Kette beschreibt Herkunft. Der Leser in scripts/updates/retained-baseline.mjs:4–13 liest eine unmittelbare Basis. Eine rekursive Laufzeitabhängigkeit ist hiermit nicht belegt.
+
+**Reproduzierbarkeit.** Die gegengeprüften Exporte R2S2/A21-P123.md 20–24 und R2S1/A21-P101.md 18–20 treffen den gespeicherten Stand. R2S1/A21-P016.md 18–20 brauchte eine Mischprobe mit 40 neuen Prism-Dokumenten, neun übernommenen Agent-Dokumenten und übernommener Nova-Gruppe. Das ist kein Nachweis des ursprünglichen Befehls. R2S2/A21-P011.md 20–24 zeigt die weitere Grenze bei eingefrorenen Rollen. Ein pauschaler Neuaufbau aus den aktuellen Values wäre unbelegt.
+
+**Aufbewahrung und Rücknahme.** .github/workflows/publish-image-receipts.yaml:49–61 bewahrt Imagequittungen als Release über die CI-Artefaktfrist hinaus. Daraus folgt keine Frist für gerenderte Dateien. scripts/gitops-rollback.mjs:14–50 erlaubt previous über die erste Elternlinie oder einen expliziten Vorfahren mit abweichender Auswahl. Er prüft Scope und unveränderte Quittung samt drei Manifesten in HEAD. scripts/gitops.mjs:34–41 prüft zusätzlich den Chart. Ein früherer Stand ist kein Gesundheitsnachweis. Weder ein verbindliches Zeitfenster noch die Zahl der weiterhin zugesagten Ziele ist aus diesen Verträgen ableitbar.
+
+**Offene Entscheidung zu L10/L11.** Vor einer Bereinigung muss der Betreiber das Rückkehrfenster und seine externen Nachweispflichten festlegen. Je Ziel sind aktive und manuelle Pfade, Baselines, Codearchive, Images, Chartstand, Datenkompatibilität und Restore-Dauer gegen eine isolierte Wiederherstellung zu prüfen. Auch ein nicht aktuell gewählter Pfad bleibt bis zur Klärung geschützt. Erst die Differenz zum vollständig belegten Bedarf ist ein möglicher Entfernungskandidat. Kein Manifest wurde entfernt.
