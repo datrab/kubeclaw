@@ -510,5 +510,15 @@
     "Hauptagent": "P096,101,109,116,152, P076 Index und Signatur, P091 Baselines, Integration",
     "Iris": "Unabhängige Gegenprüfung, keine Autorenschaft",
     "recovery": "Executorstillstand bei allen drei Subagenten. Aufrufe abgebrochen und über andere Werkzeuge fortgesetzt. Beim Aufräumen lokaler Windows-Executor nicht mehr erreichbar. Löschung t06work unbestätigt. Remote-Tempdaten entfernt. AC066-3 ohne Retry. Keine t06lumen-Verzeichnisse oder sichtbaren CWD-Treffer, 149 CWD nicht lesbar, Prozessende unbestätigt."
-  }
+  },
+  "final_review": {
+    "reviewer": "Iris",
+    "commit": "82915eac4a2224a37caff7ef4a0a8e2a72d328a5",
+    "result": "CROSS_CHECKED",
+    "scope": "Ausschliesslich T06, ohne Korrekturbedarf. 15/15 Berichte bytegleich mit ihren drei geprüften Belegcommits, vier CSV unverändert seit 500546b2, Originalspalten und Referenzen geprüft. Alle 82 GitHub-Blobs erneut direkt an D gegen OID, Bytes, Zeilen, Pfad und Bericht geprüft. 15 Einheiten, 10868 Zeilen, 699500 B. Status, Review, Fragen, K-Reihenfolge, 11 Blockaden und Zähler korrekt. 180 = 115 PASS + 52 FINDING + 11 BLOCKED + 2 N/A, 23 neue IDs (2 P1, 21 P2). 205 eindeutige bestätigte Vorgänger an S1–5 mit übereinstimmenden Review-/Belegcommits.",
+    "repeated": "V8 P027 leere Seiten, P076 Leer-/Doppelwahl, P091 Visual 0/0 und proof:[] grün, fehlender Pfad und Duplikate rot, P109 alle vier every-Prädikate inkl. leer und doppelt, P096 Workflow-Differenz. Frühere eigene Gruppenwiederholungen laut review.scope gelten unverändert.",
+    "limits": "Nicht erneut ausgeführt Linux-/Node-Gesamtläufe, Helm/GNU tar, Typed-AST, 22 historische Upstream-Hashes, VM-Neupin, reale Worker/Crash, GPG/DEB/SQL/Restore, OCI/Reset/Ops, Provider/Scheduler/Browser, historische CLI, CI und Live. Die 205 fremden Berichte nicht nochmals byteweise verglichen. AC066-3 Prozessende und lokale Bereinigung zum Prüfzeitpunkt unbestätigt. Keine technische oder globale Freigabe."
+  },
+  "state": "CROSS_CHECKED",
+  "cleanup": "Nach dem Gesamturteil lokale Verbindung wieder verfügbar. Ausschliesslich t06work mit den vier eigenen Unterverzeichnissen entfernt, Test-Path False bestätigt. AC066-3 Prozessende weiter unbestätigt."
 }
