@@ -1,0 +1,4 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+"A22-P052","A22","scripts/tests/review","1","31","1864","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P052.md",""
+"A22-P069","A22","tests/fixtures/clawdeck","1","13","583","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P069.md",""
+"A22-P079","A22","tests/fixtures/runtime-regressions","7","334","176679","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P079.md",""
