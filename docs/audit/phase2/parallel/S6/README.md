@@ -8,18 +8,19 @@ Alle 215 Pakete aus A03–A08 und A15–A20, 1’237 Inventarpfade und 2’580 K
 
 | Bearbeitung | Kriterien | Ergebnis |
 |---|---:|---|
-| Fachliche Gegenproben und konkrete Testversuche | 49 | 5 PASS, 5 FINDING, 39 BLOCKED |
+| Fachliche Gegenproben und konkrete Testversuche | 54 | 6 PASS, 5 FINDING, 43 BLOCKED |
 | Ergänzender Vergleich des Go-Modulbestands | 26 | 26 BLOCKED |
-| Originalbeleg und technische Voraussetzungen geprüft, ohne eigenen produktspezifischen Lauf | 280 | 280 BLOCKED |
-| Gesamt | 355 | 10 vorgeschlagene Auflösungen, 345 BLOCKED, 0 N/A |
+| Originalbeleg und technische Voraussetzungen geprüft, ohne eigenen produktspezifischen Lauf | 275 | 275 BLOCKED |
+| Gesamt | 355 | 11 vorgeschlagene Auflösungen, 344 BLOCKED, 0 N/A |
 
-Die zehn Auflösungen betreffen die Bewertbarkeit. Bei fünf davon ist eine Abweichung belegt. Die Zahl 49 ist eine Kriterienzahl, keine Zahl erfolgreicher Tests. Ein gemeinsamer Lauf kann mehrere Kriterien berühren. Die lokale Nachprüfung ist unvollständig. Für die 280 Positionen ohne eigenen Lauf bleibt die Originalblockade bestehen. Die reine Belegprüfung beweist nicht, dass jede weitere lokale Teilprobe unmöglich wäre.
+Die elf Auflösungen betreffen die Bewertbarkeit. Bei fünf davon ist eine Abweichung belegt. Die Zahl 54 ist eine Kriterienzahl, keine Zahl erfolgreicher Tests. Ein gemeinsamer Lauf kann mehrere Kriterien berühren. Die lokale Nachprüfung ist unvollständig. Für die 275 Positionen ohne eigenen Lauf bleibt die Originalblockade bestehen. Die reine Belegprüfung beweist nicht, dass jede weitere lokale Teilprobe unmöglich wäre.
 
 ## Vorschläge
 
 | Paket/K | Vorschlag | Technischer Grund | Nachweis |
 |---|---|---|---|
 | A03-P019/K07 | FINDING S6-L01 | Warnungen für Queue und Konfiguration ohne Vorgangszuordnung trotz Run-ID | [Logger](diagnostics.md) |
+| A04-P012/K05 | PASS | Neuer Eventtyp und definierte Frame-Ablehnung über acht Prozesspaarungen | [Nachprüfung](followup.md) |
 | A04-P014/K05 | PASS | Vier Registrierungsarten über vier Modulendungen bis Discovery | [Erweiterungsfixture](node.md) |
 | A04-P014/K06 | FINDING S6-N01 | Gleichzeitige Installation scheitert beim Rename, Abbruch hinterlässt Staging | [Installationsversuche](node.md) |
 | A04-P020/K03 | FINDING AC420-C | Bekannter Standard-Buildfehler im vorgelagerten SDK trotz funktionierendem Zusatzprofil | [Build](node.md) |
@@ -36,6 +37,7 @@ Drei neue S6-Beobachtungen L01, N01 und R01 gegenüber den zugeordneten K-Belege
 
 [Fixierte Stände](pins.json) · [Originalauszüge](blocked.csv) · [Vollständige Zuordnung](results.csv). Schlüssel ist Paket plus K. source enthält den Bericht am jeweiligen Belegcommit. original_gap dokumentiert Ausgangslage und Restfrage, required_evidence das unveränderte zentrale K-Ziel. Die konkreten Wiedereinstiege und AC gelten zusammen mit dem verlinkten Originalbericht, insbesondere bei Kurzverweisen. A20-P006 enthält die K-Werte in einer Sammelzeile. results.csv ergänzt dazu den zugehörigen Absatz. Der Status in pins.json beschreibt den Zeitpunkt der Fixierung. Die unabhängige Schlussprüfung wird separat gegen den vollständigen Belegcommit dokumentiert.
 
+* [Nachtrag zur ersten Gegenprüfung](followup.md) enthält die zusätzlichen Prüfungen von Eventtypen, SDK-Kosten, Journal, Projektionsfällen und Plugin-Auswahl.
 * [Node](node.md) betrifft 21 Kriterien, darunter Ajv-Referenzauflösung, TTL, 64 MiB und ein Byte mehr, 4096/4097 Dateien, Abbruch und Journal. Keine Heraufstufung der Go-Übergabe durch isolierte Typprüfung.
 * [Prozesse und Integrationen](linux.md) enthält Aufrufe, Kindprozesse und den Versuch zur Werkzeugbeschaffung. Zwei Observer-Originaltests wurden auch im [Modulvergleich](modules.md) ausgeführt. Wiederholungen nicht als zusätzliche Abdeckung zählen.
 * [Messungen](measurements.md) enthält zehn Zuordnungsprüfungen bis 10’000 IDs und die drei gespeicherten Rendergruppen. [Build](build.md) umfasst sechs Vertragsfälle und vier Grenzprozesse, vier von sechs Chartfällen bestanden.
