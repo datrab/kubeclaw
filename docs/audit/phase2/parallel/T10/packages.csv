@@ -1,0 +1,5 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P013,A22,scripts/tests/argocd,1,464,29861,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P013.md,
+A22-P014,A22,scripts/tests/auth,1,31,2880,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P014.md,
+A22-P023,A22,scripts/tests/deployment,2,198,15119,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P023.md,
+A22-P058,A22,scripts/tests/webhook,1,69,6425,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T10/A22-P058.md,

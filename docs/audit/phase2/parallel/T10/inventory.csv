@@ -1,0 +1,6 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+scripts/tests/argocd-checked-artifacts.test.mjs,100644,blob,200b40a2a3b21ee784165f3ce8ff40993b4b7626,29861,464,A22,TEST,scripts/tests/argocd,A22-P013,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,phase2/parallel/T10/A22-P013.md
+scripts/tests/auth-delete-receiver.test.mjs,100644,blob,ba24cfad2c26ed0bf27d1f31a3c43f150f58c791,2880,31,A22,TEST,scripts/tests/auth,A22-P014,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,phase2/parallel/T10/A22-P014.md
+scripts/tests/deployment-config-output-custody.test.mjs,100644,blob,ac64b5e27a7655f6424913d887abf9a383400528,3547,54,A22,TEST,scripts/tests/deployment,A22-P023,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,phase2/parallel/T10/A22-P023.md
+scripts/tests/deployment-scalar-occurrence-custody.test.mjs,100644,blob,1fdf65d39ca14b4a30f3ff6c370ab8635d589dee,11572,144,A22,TEST,scripts/tests/deployment,A22-P023,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,phase2/parallel/T10/A22-P023.md
+scripts/tests/webhook-selected-receiver.test.mjs,100644,blob,f56828d6a2e31828d41b07e23f4084ac97bb607c,6425,69,A22,TEST,scripts/tests/webhook,A22-P058,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,phase2/parallel/T10/A22-P058.md
