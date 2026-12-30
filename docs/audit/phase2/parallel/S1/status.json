@@ -893,10 +893,11 @@
     },
     {
       "id": "A21-P004",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A21-P004.md",
+      "evidence_commit": "c20d3fdf8d3a4ee4fb299945dbc076a4d46e76da",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P008",
@@ -1494,7 +1495,7 @@
       "review": null
     }
   ],
-  "next": "Gegenprüfung A21-P001. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
+  "next": "Gegenprüfung A21-P004. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -3903,6 +3904,6 @@
         "docs/audit/phase2/parallel/S5/A20-P034.md"
       ]
     },
-    "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang alle vier Values P004. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
+    "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
   }
 }
