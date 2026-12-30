@@ -15,7 +15,7 @@
   "packages": [
     {
       "id": "A22-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P002.md",
       "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
       "criteria": [
@@ -35,10 +35,10 @@
       "blocked": [],
       "remaining": "KEEP für das reproduzierte Bild. IMPROVE für gemeinsame, überprüfte Veröffentlichung des Paars mit expliziter v2-Freigabe und einem lokalen Preflight-Test vor dem Remotejob. Wer bestätigt die Browserversion und liefert für DELIVERY-E2E-001 den korrelierten Live-Beleg?",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+        "reviewer": "gegenpruefung",
+        "commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED."
       }
     },
     {
@@ -93,7 +93,7 @@
     },
     {
       "id": "A22-P062",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P062.md",
       "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
       "criteria": [
@@ -115,15 +115,15 @@
       ],
       "remaining": "IMPROVE. Zuerst klären, welche Operator- und historischen Sprachzusagen der Reader noch schuldet. Diese Tests beim zuständigen Einstieg registrieren, historische Fälle mit expliziten Git-Objekten trennen. AC-Link und die Wert-Gegenproben behalten. Keine pauschale Löschung oder Übernahme aller Altpfade.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+        "reviewer": "gegenpruefung",
+        "commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED."
       }
     },
     {
       "id": "A22-P065",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P065.md",
       "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
       "criteria": [
@@ -146,10 +146,10 @@
       ],
       "remaining": "IMPROVE. Vor Reserve und Spool-Eröffnung die erlaubten Modi prüfen. Bereitschaft als vollständige Zeile gegen Exit und Frist abwarten, bei Fehler das Kind im Elternprozess schliessen. Journal- und Kernelproben behalten. Welche isolierte Linux-Umgebung liefert das fehlende Signal- und Ressourcenprotokoll?",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+        "reviewer": "gegenpruefung",
+        "commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2, 25/25 D-Pfade und OIDs, 36 K-Werte, 7 Befunde samt Register. Wiederholt PNG CRC/Inflate/Digests und Bitfehler sowie v1/v2/v3, Browserabweichung, AC-Link positiv/119→2 statt 3, RSS, early-RPC, sealed/accepted/typo, D-Originalauswahl mit Gewichten 32/32/32/33 für beide Gruppen inkl. aller genannten Eltern. CLI-Verben und docs:test an D bestätigt. Kein Browser- oder Struktur-Rerun, kein kompletter Docs-, SDK-, TS-, Kernel-, DB-, Signal- oder CI-Lauf. P062 K06 und P065 K06/08 bleiben BLOCKED."
       }
     },
     {
@@ -309,13 +309,13 @@
       }
     }
   ],
-  "next": "A22-P002",
+  "next": "A22-P009",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
   "delta": "D → main 4 Commits, 39 Pfade, keine T08-Datei betroffen. Änderungen u.a. Buster, GitOps und Tests separat, keine Übernahme.",
   "totals": {
     "IN_PROGRESS": 9,
-    "PENDING_REVIEW": 3,
-    "CROSS_CHECKED": 4,
+    "PENDING_REVIEW": 0,
+    "CROSS_CHECKED": 7,
     "PASS": 48,
     "FINDING": 27,
     "BLOCKED": 5,
