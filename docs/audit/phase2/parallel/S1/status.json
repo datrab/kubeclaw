@@ -271,11 +271,16 @@
     },
     {
       "id": "A09-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P006.md",
       "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
+        "result": "CROSS_CHECKED",
+        "scope": "8 OIDs, 305 Zeilen, K01–12 und F01/02, Register. In V8 D-Funktionen nach Typentfernung mit festem Digest, beide Fehlerpfade, höchster Versuch, doppelt und leer, Zeit +86400 und Referenz-/Dauerablehnungen. Kein zweiter Node-/TLS-/Go-/tsc-Lauf."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A09-P010",
@@ -294,7 +299,7 @@
       "id": "A09-P012",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P012.md",
-      "evidence_commit": "358817b9bb38135536a990e17d032ea1d50681b4",
+      "evidence_commit": "7ebeb5b057f0efcaa279503f7d9f2ebaa912cbb4",
       "review": null,
       "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
@@ -1100,11 +1105,16 @@
     },
     {
       "id": "A21-P118",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P118.md",
       "evidence_commit": "358817b9bb38135536a990e17d032ea1d50681b4",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "projekt · unabhängig",
+        "commit": "358817b9bb38135536a990e17d032ea1d50681b4",
+        "result": "CROSS_CHECKED",
+        "scope": "6 OIDs, 414 Zeilen, K01–12, Register, A21-Vorgänge, F01–03. Nach Korrektur der Fehlercodes erneut geprüft. V8 plus js-yaml 4.1.0, 8560 Bytes und 15 Dokumente, 5 Labeländerungen, Ingress-Varianten, LiteLLM und Registry, Mount, 3 Modi und 3 Ablehnungen, AX41 9 Dateien, Recovery 6 Dokumente und RPO-Ablehnung. Keine unabhängige Wiederholung von Helm, UID-Namespace, API-Probe, Cluster oder Bestandstests."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A22-P002",
@@ -3965,5 +3975,10 @@
     },
     "findings": 11
   },
-  "review_process_A09_A21": "review hat Vorprüfung durchgeführt, danach nicht reaktivierbar. projekt prüft P001/P004/P113/P118, release prüft A09 und Bundles. Keine Selbstabnahme."
+  "review_process_A09_A21": "review hat Vorprüfung durchgeführt, danach nicht reaktivierbar. projekt prüft P001/P004/P113/P118, release prüft A09 und Bundles. Keine Selbstabnahme.",
+  "additional_A21": [
+    "P113 Scanner-Kontrollkopie ohne 15-s-Timeout meldet 1, aber Start/Ende statt Start/Start. Überlappung und Vollständigkeit nicht bestätigt.",
+    "P118 V8-Ausgabe 8560/8560 Bytes identisch zum ersten Helm-Lauf.",
+    "P004 Ops zusätzlich mit node scripts/updates/materialize-release.mjs --family=ops --check in isoliertem Git-Teilbaum mit lokalem Alias für die per Compare bestätigten Chartdaten. Kommentar führt zu Drift, Wiederherstellung ergibt D-OID."
+  ]
 }
