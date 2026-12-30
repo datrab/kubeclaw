@@ -499,31 +499,91 @@
     },
     {
       "id": "A13-P005",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A13-P005.md",
+      "evidence_commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A13-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A13-P007.md",
+      "evidence_commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A13-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A13-P014.md",
+      "evidence_commit": "bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A13-P017",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A13-P017.md",
+      "evidence_commit": "85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72",
+      "review": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A14-P001",
@@ -1841,7 +1901,7 @@
       "review": null
     }
   ],
-  "next": "A13-P005/007/014/017, danach Halt.",
+  "next": "Unabhängiger Schlussabgleich A13 und Gesamtumfang der 13 S1-Pakete.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
