@@ -587,11 +587,11 @@
     },
     {
       "id": "A12-P001",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A12-P001.md",
+      "evidence_commit": "20a9b4b54c7f8c88b0af0af2d77b66345eeec327",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Unabhängige Prüfung am Belegcommit"
     },
     {
       "id": "A12-P010",
@@ -643,19 +643,29 @@
     },
     {
       "id": "A14-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A14-P003.md",
       "evidence_commit": "52e12fd0252c9f4169781ffec83f0f97a18bc6c3",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "52e12fd0252c9f4169781ffec83f0f97a18bc6c3",
+        "result": "CROSS_CHECKED",
+        "scope": "24 D-OIDs/1737 Zeilen/24 K (7 PASS,14 FINDING,3 BLOCKED), 5 Befunde und Register stimmig. Nova P003 package-boundary, beide Fixtures roh/flach/+FROM, Elternpfad, ADAPTER_CANCELLED, null vs echter COPY erneut bestätigt. P009 C alle fünf Varianten und E 6 SDK-Identitäten wiederholt, leerer Bericht tatsächlich passed trotz strikter Ablehnung. Keine Wiederholung Live/Timeout/Prozessprüfungen, Rest von B/D bzw. Copy-Matrix, ESLint und vollständige Adapter-Suiten. Kein allgemeines Laufzeiturteil."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A14-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A14-P009.md",
       "evidence_commit": "73107669651ff66100ed3952a20132f7003b30d5",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "73107669651ff66100ed3952a20132f7003b30d5",
+        "result": "CROSS_CHECKED",
+        "scope": "24 D-OIDs/1737 Zeilen/24 K (7 PASS,14 FINDING,3 BLOCKED), 5 Befunde und Register stimmig. Nova P003 package-boundary, beide Fixtures roh/flach/+FROM, Elternpfad, ADAPTER_CANCELLED, null vs echter COPY erneut bestätigt. P009 C alle fünf Varianten und E 6 SDK-Identitäten wiederholt, leerer Bericht tatsächlich passed trotz strikter Ablehnung. Keine Wiederholung Live/Timeout/Prozessprüfungen, Rest von B/D bzw. Copy-Matrix, ESLint und vollständige Adapter-Suiten. Kein allgemeines Laufzeiturteil."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A15-P010",
@@ -2860,17 +2870,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 75,
-    "files": 390,
-    "lines": 502136,
-    "bytes": 18957933,
+    "packages": 76,
+    "files": 392,
+    "lines": 502147,
+    "bytes": 18958233,
     "criteria": {
-      "FINDING": 331,
-      "PASS": 439,
-      "BLOCKED": 120,
-      "N/A": 10
+      "FINDING": 334,
+      "PASS": 445,
+      "BLOCKED": 122,
+      "N/A": 11
     },
-    "findings": 89
+    "findings": 90
   },
   "gate": {
     "heads": {
@@ -2911,7 +2921,8 @@
       "A10-P003": "2a839dc4317f735aa58617f90209b509a7b706cc",
       "A10-P004": "20d28839ef64f9cb3b343143be6f2a8280f3d5be",
       "A10-P005": "743385578e9e65131bdbbb8c77020882d5e7fdc8"
-    }
+    },
+    "A10": "5/5 unveränderte Berichte an ed3a0ecf S3 und Nachbarständen laut external_A10. A11 frei."
   },
   "state": "IN_PROGRESS",
   "by_area": {
@@ -3098,17 +3109,17 @@
       "findings": 3
     },
     "A12": {
-      "packages": 1,
-      "files": 8,
-      "lines": 432,
-      "bytes": 21547,
+      "packages": 2,
+      "files": 10,
+      "lines": 443,
+      "bytes": 21847,
       "criteria": {
-        "PASS": 5,
-        "FINDING": 7,
-        "BLOCKED": 0,
-        "N/A": 0
+        "PASS": 11,
+        "FINDING": 10,
+        "BLOCKED": 2,
+        "N/A": 1
       },
-      "findings": 2
+      "findings": 3
     },
     "A14": {
       "packages": 2,
@@ -4940,17 +4951,17 @@
     }
   },
   "scope_A10_A14": {
-    "packages": 4,
-    "files": 34,
-    "lines": 2211,
-    "bytes": 103940,
+    "packages": 5,
+    "files": 36,
+    "lines": 2222,
+    "bytes": 104240,
     "criteria": {
-      "PASS": 17,
-      "FINDING": 28,
-      "BLOCKED": 3,
-      "N/A": 0
+      "PASS": 23,
+      "FINDING": 31,
+      "BLOCKED": 5,
+      "N/A": 1
     },
-    "findings": 10,
+    "findings": 11,
     "count_basis": "Einschliesslich PENDING_REVIEW. S3-A10-P002-F03 deckungsgleich mit S1-A10-P001-F01, bei Konsolidierung einmal zählen."
   }
 }
