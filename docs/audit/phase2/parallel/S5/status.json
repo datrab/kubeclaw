@@ -480,16 +480,11 @@
     },
     {
       "id": "A09-P015",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A09-P015.md",
-      "evidence_commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
-        "scope": "Unabhängig durch bundles an 987e23e0. 18/18 D-OIDs, 2076 Zeilen, 99441 Bytes, 3 Pakete, 18 Inventarzeilen, 6 Findings, 36 Kriterien (18 PASS, 14 FINDING, 4 N/A). V8 ohne Typannotationen, 12 Ablehnungen, beide Stufen mit simuliertem Subject, README/missing/Schreibfehler, 128/129 und Schema. P014 gültiges Gerüst, fehlende Kante abgewiesen, Selbstbezug und leere Liste akzeptiert, 5 K8s-Diagnosen und 10/20→11/21. P015 npm-Aufruf, Includes und fehlende Shim-Referenz. Kein zweiter SDK-/Live-Runner, CLI-Publish, Wiederanlauf, tsc oder Node-Gesamtlauf."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "364b4e2bb2b27bf2378822f3a2f43e9fc5286e90",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1442,16 +1437,11 @@
     },
     {
       "id": "A21-P002",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A21-P002.md",
-      "evidence_commit": "6b8461c1e64b7765e4e18561566cf669d4e897a9",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "6b8461c1e64b7765e4e18561566cf669d4e897a9",
-        "scope": "Unabhängig durch preflight, 12/12 D-OIDs, 1638 Zeilen, 71233 Bytes, 1 Block, Bericht und CSV, alle K (7/3/2/0), F01/F02, Q038. AC02-A strukturierte Zeilenauswertung 35 Jobs, 14 Timeouts, sechs Delegationen, Pflichtinputs, 95 Pins und needs. B Originalbedingung V8 mit process-Double, {} und Teilmenge Erfolg, failure/skipped/cancelled abgewiesen. C vier Kombinationen 2/1/1/0 Meldungen und Job 162490921453. D Priorität, Tag und fehlender Abgleich bestätigt. Kein zweiter Bash-/PyYAML-Lauf, Rechte-, Publish- oder Lasttest."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "364b4e2bb2b27bf2378822f3a2f43e9fc5286e90",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4830,7 +4820,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A21-P055",
+  "next": "A09-P015",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -5003,7 +4993,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 16,
+    "confirmed": 14,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -5024,7 +5014,7 @@
     },
     "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt."
   },
-  "review_summary": "16/27 unabhängige Paketprüfungen, Details und Grenzen je Paket. Keine technische Gesamtfreigabe.",
+  "review_summary": "14/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
