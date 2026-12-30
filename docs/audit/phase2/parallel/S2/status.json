@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A13-P002",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -792,10 +792,15 @@
     },
     {
       "id": "A13-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A13-P002.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "24 D-OIDs/1413 Zeilen/89957 Bytes, K 19 PASS, 16 FINDING, 1 BLOCKED. Nova API-Provider mit 500-Double ohne expect/{}/200/500 → passed/passed/failed/passed. Ajv WebSocket+101 akzeptiert, Provider verwirft. Buster echter Chromium und Axe auf /good, wcag2a 11/11 und s2-nonexistent 0/0 beide passed. Fixture-Originaltest bis Ende, drei Diagnosecodes mit 1 Byte Budget alle failed/1, budget-exceeded nach Korrektur zuerst fehlender synthetischer Manifestdatei. Keine vollständigen HTTP-/Browser-Suiten, 3-Engine-Preflight, Cluster-, Last- oder Live-Tests wiederholt. Eigene Temp-Verzeichnisse entfernt.",
+        "commit": "354cbe6c3e9c940e67ac7dadeef3096ac6f46207"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "354cbe6c3e9c940e67ac7dadeef3096ac6f46207",
       "criteria": [
         "PASS",
@@ -814,10 +819,15 @@
     },
     {
       "id": "A13-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A13-P003.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "24 D-OIDs/1413 Zeilen/89957 Bytes, K 19 PASS, 16 FINDING, 1 BLOCKED. Nova API-Provider mit 500-Double ohne expect/{}/200/500 → passed/passed/failed/passed. Ajv WebSocket+101 akzeptiert, Provider verwirft. Buster echter Chromium und Axe auf /good, wcag2a 11/11 und s2-nonexistent 0/0 beide passed. Fixture-Originaltest bis Ende, drei Diagnosecodes mit 1 Byte Budget alle failed/1, budget-exceeded nach Korrektur zuerst fehlender synthetischer Manifestdatei. Keine vollständigen HTTP-/Browser-Suiten, 3-Engine-Preflight, Cluster-, Last- oder Live-Tests wiederholt. Eigene Temp-Verzeichnisse entfernt.",
+        "commit": "c761da29ffbd1490ca194d0f6837d4a784174d0a"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "c761da29ffbd1490ca194d0f6837d4a784174d0a",
       "criteria": [
         "PASS",
@@ -836,10 +846,15 @@
     },
     {
       "id": "A13-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A13-P010.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "24 D-OIDs/1413 Zeilen/89957 Bytes, K 19 PASS, 16 FINDING, 1 BLOCKED. Nova API-Provider mit 500-Double ohne expect/{}/200/500 → passed/passed/failed/passed. Ajv WebSocket+101 akzeptiert, Provider verwirft. Buster echter Chromium und Axe auf /good, wcag2a 11/11 und s2-nonexistent 0/0 beide passed. Fixture-Originaltest bis Ende, drei Diagnosecodes mit 1 Byte Budget alle failed/1, budget-exceeded nach Korrektur zuerst fehlender synthetischer Manifestdatei. Keine vollständigen HTTP-/Browser-Suiten, 3-Engine-Preflight, Cluster-, Last- oder Live-Tests wiederholt. Eigene Temp-Verzeichnisse entfernt.",
+        "commit": "33f0c098e48e20bdebb80df0b8548e8cf7402826"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "33f0c098e48e20bdebb80df0b8548e8cf7402826",
       "criteria": [
         "PASS",
@@ -2898,14 +2913,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 84,
+    "cross_checked": 87,
     "criteria": {
       "PASS": 658,
       "FINDING": 315,
       "BLOCKED": 50,
       "N/A": 21
     },
-    "pending_review": 3
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -2951,6 +2966,12 @@
       "result": "CROSS_CHECKED",
       "scope": "Alle 28 Belegblobs identisch. 27 frühere Gegenprüfungen unverändert, P001 separat gegen Quelltext und Protokolle geprüft. 136 D-Objekte mit Pfad, Modus, OID, 17’188’763 Bytes und 472’417 Zeilen. 336 K, 237 PASS, 95 FINDING, 4 N/A, 0 BLOCKED. 15 neue Befunde P1/P2/P3 1/10/4. Register, Verweise und Zähler konsistent. 352 vorgängige Urteile an fünf fixierten Ständen bestätigt. Unabhängig 21 Direktreproduktionen, Vergleich aller CLI-Verzeichnisse, 1’937 Ressourcen und 189 Ablehnungen, Helm-Fixture mit 269 Feldern.",
       "limits": "Keine zweite vollständige CLI- und Indexserie (Index P059/P104), keine vollständige Wiederholung der 22er- und 123er-Suiten. AC-I und AC-D anhand Quellen und Protokollen. Keine erneute kubectl-Simulation. Einzelgrenzen gelten. Keine Live-, Asset- oder Deploymentfreigabe."
+    },
+    "A10_A14": {
+      "commit": "53db3b47ca241e5aa512fa105f2aea20c852e0a2",
+      "reviewer": "gegenpruefung",
+      "result": "CROSS_CHECKED",
+      "scope": "Unabhängiges Gesamturteil CROSS_CHECKED S2 A10–14 @53db3b47ca241e5aa512fa105f2aea20c852e0a2. Frühere zehn Belegcommits unverändert, alle 13 Berichtblobs identisch zu evidence_commit. 104 Inventareinträge/13225 Zeilen/678978 Bytes. 156 K = 67 PASS, 74 FINDING, 10 BLOCKED, 5 N/A. 20 neue Befunde (12 P1, 8 P2). 8 VERIFY-Altvorgänge. A10+A12 20/20 eindeutige und bestätigte Belege aller fünf Stränge erneut identisch an den Branchspitzen, A03–09 und A21 zuvor 213/213. Register summieren sich vor Statuswechsel auf 87 Pakete, 84 CROSS_CHECKED + 3 PENDING, 506 eindeutige Dateien und 99 S2-Findings + Q003/Q005. K kumuliert 658/315/50/21. Technische Grenzen aller Teilurteile bestehen fort, keine Freigabe von Produkt oder Gesamtaudit."
     }
   },
   "gate": {
@@ -3332,7 +3353,7 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
+  "state": "CROSS_CHECKED",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -3353,15 +3374,15 @@
   },
   "last_heads_before_status": [
     "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-    "b1297823237588bfcf80e403c7d35d54eab5f290",
-    "858f3252cdd54deff4ac4f05b171067a333e0d1f",
-    "41ddb9a7f5dd66620ddc3f4b1e212728008b8d8f",
-    "6365dedba6bcc09f759143ab95ec4ff4910613fe",
-    "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
-    "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
+    "ae155b027b878603d8168cd9b0152c967f895708",
+    "6f7af9881070fd80e7ff4594ad49e88562ec3174",
+    "53db3b47ca241e5aa512fa105f2aea20c852e0a2",
+    "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
+    "59b4023be1a5fbff3f44ce03747dacce3c3b5d5b",
+    "d58ded5045ffd3ec96de1102e8ceea256c2c9ca9"
   ],
   "recheck_required": [],
-  "scope_note": "Nur S2 A10–A14, 13 Pakete, 104 Dateien, 13225 Zeilen. Stop nach Gegenprüfung. Frühere Gates, A09_A21, review_summary und Abhängigkeitslisten sind historische Momentaufnahmen. Keine technische Freigabe.",
+  "scope_note": "Nur S2 A10–A14, 13 Pakete, 104 Dateien, 13225 Zeilen. Stop nach Gegenprüfung. Frühere Gates, A09_A21, review_summary und Abhängigkeitslisten sind historische Momentaufnahmen. Keine technische Freigabe. Gesamturteil siehe review_summary.A10_A14. HANDOVER auf ae155b02 zeigt noch den früheren Stand d04f4342. A12 vollständig bestätigt seit 5c61f828.",
   "historical_review": {
     "head": "2d14a160922d04e8042367e531e5a6d3a261875c",
     "counts": {
@@ -5986,10 +6007,12 @@
     ],
     "contributors": [
       "Hauptagent: eigene Prüfung und GitHub",
-      "reparatur: A10, A11 P010/P013, ergänzend A12-P008",
+      "reparatur: A10, A11 P010/P013, ergänzend A12-P008, A13-P010",
       "tests: A12-P007/P008 Quellenabgleich, fachliche Übernahme durch Hauptagent",
       "gegenpruefung: unabhängige Schlussurteile"
-    ]
+    ],
+    "cleanup": "Eigene Nova- und Buster-Kopien entfernt und Abwesenheit geprüft.",
+    "state": "HALT"
   },
   "historical_missing_before_wave10": {
     "A07": {},
