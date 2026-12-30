@@ -1658,11 +1658,16 @@
     },
     {
       "id": "A21-P112",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P112.md",
       "evidence_commit": "2f63d58136bbf338717669db8f2cd4a872940c8b",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "2f63d58136bbf338717669db8f2cd4a872940c8b",
+        "scope": "Unabhängig durch bundles an 2f63d581. 12 D-Blobs, Titel, Grenzen, Register, 12 K (5 PASS, 7 FINDING), 3 Findings. AC1 Bash CLI negativer synthetischer Reply rc1 meldet agent_wake ok, JSON true, rc0. AC2 Pool/PVC positiv sowie UID, PID, Phase und Eigner negativ. AC3 registryHost. AC4 20 annotierte Objekte mit 17349 Zeichen identisch. AC5 fehlende drei Pfade und Ledgerzugriff. Kein realer Versand, PostgreSQL-Restore, Host-, Helm-, Native- oder Gesamttest. Watchdog hier nicht wiederholt."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4734,14 +4739,14 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 5,
+    "confirmed": 6,
     "expected": {
       "files": 137,
       "packages": 27,
       "blocks": 37
     }
   },
-  "review_summary": "5/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "6/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
