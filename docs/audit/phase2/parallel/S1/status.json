@@ -271,21 +271,21 @@
     },
     {
       "id": "A09-P006",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A09-P010",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A09-P012",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -885,175 +885,175 @@
     },
     {
       "id": "A21-P001",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P008",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P012",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P016",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P021",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P026",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P031",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P036",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P041",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P046",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P051",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P056",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P061",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P066",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P071",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P076",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P081",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P086",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P091",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P096",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P101",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P106",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P113",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A21-P118",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -1493,7 +1493,7 @@
       "review": null
     }
   ],
-  "next": "HALT nach acht A20-Paketen gemäss Auftrag. Keine weiteren Pakete oder Konsolidierung.",
+  "next": "A09-P006 und A21-P001/004. Nur 28 Pakete A09/A21. 129/129 D-Blobs geprüft. Keine Konsolidierung.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1517,7 +1517,7 @@
     },
     "findings": 60
   },
-  "state": "HALT",
+  "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -3509,5 +3509,399 @@
     "result": "CROSS_CHECKED",
     "scope": "Beide Gegenprüfer bestätigen 8 unveränderte Berichtsblobs und 24 CSV-Teilmengen gegenüber den jeweiligen Belegcommits. 44 Dateien, 4630 Zeilen, 196914 Bytes, 96 Kriterien (49 PASS, 34 FINDING, 13 BLOCKED, null N/A), 17 neue Befunde, neun A20-Vorgänge sowie IFR-26-001. S1 235 Inventarzeilen, 44 geprüfte Pakete, 60 Befunde, 21 Vorgänge, 103 Pakete OPEN. Keine technische oder globale Freigabe.",
     "reviewers": "review unabhängig für Vorgänger. Nach Executor-Ausfall nicht erneut startbar. Gegenseitige unabhängige Fachprüfung durch prism für P007/008/019/027/028 und bootstrap für P007/008/012/014/033. Beide bestätigen Gesamtbindung, Register und Zähler ohne Beanstandung. Keine Selbstabnahme. Wiederholungen in V8 und an GitHub D, keine erneuten nativen Läufe oder Clusterprüfungen."
+  },
+  "gate_A09_A21": {
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "7c07daa1c9af1c3225fdb651c5def62c90726156",
+      "14805f425513495d57413cfed23d637731b65892",
+      "102b147561812eae2d7594ab80c2abf355997622",
+      "f42a43d2ce73f5b5b89e0a777a3806298e082421",
+      "153effa3436b319c931a0ad9e469aa44f2a22926",
+      "1b2d337ffe435ee7196e32ed42ba53b7d075dff0"
+    ],
+    "direct": {
+      "A19-P008": [
+        1,
+        "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "docs/audit/phase2/parallel/S1/A19-P008.md"
+      ],
+      "A19-P014": [
+        1,
+        "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+        "docs/audit/phase2/parallel/S1/A19-P014.md"
+      ],
+      "A19-P022": [
+        1,
+        "86ee08b6cdfa2bb664005be658536393b46f66e4",
+        "docs/audit/phase2/parallel/S1/A19-P022.md"
+      ],
+      "A19-P028": [
+        1,
+        "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "docs/audit/phase2/parallel/S1/A19-P028.md"
+      ],
+      "A19-P030": [
+        1,
+        "86ee08b6cdfa2bb664005be658536393b46f66e4",
+        "docs/audit/phase2/parallel/S1/A19-P030.md"
+      ],
+      "A19-P031": [
+        1,
+        "20d6b7b22a27640b8e0c515f8608b91e604feb96",
+        "docs/audit/phase2/parallel/S1/A19-P031.md"
+      ],
+      "A19-P033": [
+        1,
+        "50e941e8eeaf5f4dd11cf14567d017c726d4c143",
+        "docs/audit/phase2/parallel/S1/A19-P033.md"
+      ],
+      "A20-P007": [
+        1,
+        "0e1d08d607171cdec1d293e957fd431e61328221",
+        "docs/audit/phase2/parallel/S1/A20-P007.md"
+      ],
+      "A20-P008": [
+        1,
+        "310120457e3902d060800117f88877e69713c96e",
+        "docs/audit/phase2/parallel/S1/A20-P008.md"
+      ],
+      "A20-P012": [
+        1,
+        "f2ce0c2c8a81e3e37276a71aa9627d8bc2b1cc53",
+        "docs/audit/phase2/parallel/S1/A20-P012.md"
+      ],
+      "A20-P014": [
+        1,
+        "3247c9b733641500d8a1db995cb091dcdff86dd1",
+        "docs/audit/phase2/parallel/S1/A20-P014.md"
+      ],
+      "A20-P019": [
+        1,
+        "ef47d3d000c2d5d9fe9d2db8cbb29ce9cbc9eedc",
+        "docs/audit/phase2/parallel/S1/A20-P019.md"
+      ],
+      "A20-P027": [
+        1,
+        "f64880bfe27f95ad807a38add762c30dfa615c0a",
+        "docs/audit/phase2/parallel/S1/A20-P027.md"
+      ],
+      "A20-P028": [
+        1,
+        "7a2e699e2d6978056c8015c07a40bb6e8312e7dc",
+        "docs/audit/phase2/parallel/S1/A20-P028.md"
+      ],
+      "A20-P033": [
+        1,
+        "a6e3a1aad625cadbc97658d087f8a4bd87edeaeb",
+        "docs/audit/phase2/parallel/S1/A20-P033.md"
+      ],
+      "A19-P005": [
+        2,
+        "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "docs/audit/phase2/parallel/S2/A19-P005.md"
+      ],
+      "A19-P009": [
+        2,
+        "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "docs/audit/phase2/parallel/S2/A19-P009.md"
+      ],
+      "A19-P011": [
+        2,
+        "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "docs/audit/phase2/parallel/S2/A19-P011.md"
+      ],
+      "A19-P012": [
+        2,
+        "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "docs/audit/phase2/parallel/S2/A19-P012.md"
+      ],
+      "A19-P015": [
+        2,
+        "7256a51f557fcc7223d85463951cc26563cfc727",
+        "docs/audit/phase2/parallel/S2/A19-P015.md"
+      ],
+      "A19-P017": [
+        2,
+        "7256a51f557fcc7223d85463951cc26563cfc727",
+        "docs/audit/phase2/parallel/S2/A19-P017.md"
+      ],
+      "A19-P027": [
+        2,
+        "b0ba4896ee702e5caf02da3a0e7cb112b63b20a8",
+        "docs/audit/phase2/parallel/S2/A19-P027.md"
+      ],
+      "A20-P001": [
+        2,
+        "9a185a2b6aadd7602008f5d4ac0284e61de5ca6f",
+        "docs/audit/phase2/parallel/S2/A20-P001.md"
+      ],
+      "A20-P009": [
+        2,
+        "6fe78b2929fb1bade0521fcb4e8bb96b445322d8",
+        "docs/audit/phase2/parallel/S2/A20-P009.md"
+      ],
+      "A20-P011": [
+        2,
+        "6996e08e7849c2301fb23a7af35d81c6e7aa73dd",
+        "docs/audit/phase2/parallel/S2/A20-P011.md"
+      ],
+      "A20-P013": [
+        2,
+        "aa510d3df72285fff50a61747ed172ae8fb35108",
+        "docs/audit/phase2/parallel/S2/A20-P013.md"
+      ],
+      "A20-P017": [
+        2,
+        "e7f0cc2f262efa62b7b05b0955cbaf54167caa6a",
+        "docs/audit/phase2/parallel/S2/A20-P017.md"
+      ],
+      "A20-P021": [
+        2,
+        "bfdb22461ec88621bd4a1c9bfb92893ac1db1327",
+        "docs/audit/phase2/parallel/S2/A20-P021.md"
+      ],
+      "A20-P029": [
+        2,
+        "aea00adb072b904435f4ba913ad07cd6fa3d3dba",
+        "docs/audit/phase2/parallel/S2/A20-P029.md"
+      ],
+      "A06-P003": [
+        3,
+        "95c7acff9981c35a6ef91b46ebf7ae00fbf33b36",
+        "docs/audit/phase2/parallel/S3/A06-P003.md"
+      ],
+      "A08-P003": [
+        3,
+        "ffc289ed17b278959d7561546c7660ed1b345b5a",
+        "docs/audit/phase2/parallel/S3/A08-P003.md"
+      ],
+      "A19-P001": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P001.md"
+      ],
+      "A19-P013": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P013.md"
+      ],
+      "A19-P018": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P018.md"
+      ],
+      "A19-P019": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P019.md"
+      ],
+      "A19-P020": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P020.md"
+      ],
+      "A19-P025": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P025.md"
+      ],
+      "A19-P034": [
+        3,
+        "5f3eb26da5dd1bd5754ec5b901b33e031badad35",
+        "docs/audit/phase2/parallel/S3/A19-P034.md"
+      ],
+      "A20-P003": [
+        3,
+        "5f3fcaafd60eed53d0d7513182e60d00546948f2",
+        "docs/audit/phase2/parallel/S3/A20-P003.md"
+      ],
+      "A20-P015": [
+        3,
+        "32f0d5d3519443bb8e1ead5e93f7756e9d0ff6f8",
+        "docs/audit/phase2/parallel/S3/A20-P015.md"
+      ],
+      "A20-P018": [
+        3,
+        "71a4dfbc6cb9ef733d6de50f6919f44941d1ea9a",
+        "docs/audit/phase2/parallel/S3/A20-P018.md"
+      ],
+      "A20-P030": [
+        3,
+        "5f3fcaafd60eed53d0d7513182e60d00546948f2",
+        "docs/audit/phase2/parallel/S3/A20-P030.md"
+      ],
+      "A20-P032": [
+        3,
+        "13987249db802880cfbb1ac424b93756cf504fdb",
+        "docs/audit/phase2/parallel/S3/A20-P032.md"
+      ],
+      "A20-P035": [
+        3,
+        "7e5001228ccf6d48f807624f206d436ec2d66524",
+        "docs/audit/phase2/parallel/S3/A20-P035.md"
+      ],
+      "A20-P036": [
+        3,
+        "2e57ca5f6e56672fdb01955c0bd1ed5520d332ac",
+        "docs/audit/phase2/parallel/S3/A20-P036.md"
+      ],
+      "A06-P002": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A06-P002.md"
+      ],
+      "A08-P001": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A08-P001.md"
+      ],
+      "A19-P002": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P002.md"
+      ],
+      "A19-P003": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P003.md"
+      ],
+      "A19-P004": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P004.md"
+      ],
+      "A19-P010": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P010.md"
+      ],
+      "A19-P016": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P016.md"
+      ],
+      "A19-P023": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P023.md"
+      ],
+      "A19-P026": [
+        4,
+        "fd41a95da7396b5ec6f923662c8327e3c918822f",
+        "docs/audit/phase2/parallel/S4/A19-P026.md"
+      ],
+      "A20-P002": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P002.md"
+      ],
+      "A20-P005": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P005.md"
+      ],
+      "A20-P006": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P006.md"
+      ],
+      "A20-P010": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P010.md"
+      ],
+      "A20-P023": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P023.md"
+      ],
+      "A20-P024": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P024.md"
+      ],
+      "A20-P031": [
+        4,
+        "6f35f0544d0bc2c79fe1b2ec0000b090e059a8dd",
+        "docs/audit/phase2/parallel/S4/A20-P031.md"
+      ],
+      "A06-P001": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A06-P001.md"
+      ],
+      "A08-P002": [
+        5,
+        "90508b2088bb14d36980b9f79ec5cb53d9dbb264",
+        "docs/audit/phase2/parallel/S5/A08-P002.md"
+      ],
+      "A19-P006": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A19-P006.md"
+      ],
+      "A19-P007": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A19-P007.md"
+      ],
+      "A19-P021": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A19-P021.md"
+      ],
+      "A19-P024": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A19-P024.md"
+      ],
+      "A19-P029": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A19-P029.md"
+      ],
+      "A19-P032": [
+        5,
+        "adf179fba4245c7abbdf6a96b0bd27f67a91c151",
+        "docs/audit/phase2/parallel/S5/A19-P032.md"
+      ],
+      "A20-P004": [
+        5,
+        "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "docs/audit/phase2/parallel/S5/A20-P004.md"
+      ],
+      "A20-P016": [
+        5,
+        "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "docs/audit/phase2/parallel/S5/A20-P016.md"
+      ],
+      "A20-P020": [
+        5,
+        "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+        "docs/audit/phase2/parallel/S5/A20-P020.md"
+      ],
+      "A20-P022": [
+        5,
+        "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+        "docs/audit/phase2/parallel/S5/A20-P022.md"
+      ],
+      "A20-P025": [
+        5,
+        "0cab9d82f061b4415d6ca63e1d87da0e16d66900",
+        "docs/audit/phase2/parallel/S5/A20-P025.md"
+      ],
+      "A20-P026": [
+        5,
+        "329f4a72b4a3e1d9f9a00051d67ee147895bd7fa",
+        "docs/audit/phase2/parallel/S5/A20-P026.md"
+      ],
+      "A20-P034": [
+        5,
+        "eb9e7226770a6588851e7a73b0fe3ea79a9fd48b",
+        "docs/audit/phase2/parallel/S5/A20-P034.md"
+      ]
+    },
+    "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang alle vier Values P004. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
   }
 }
