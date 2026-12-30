@@ -40,3 +40,6 @@ A20-P025,A20,gitops/platform/litellm,1,80,1854,STANDARD,1,REVIEWED,A18 A19,K01-K
 A20-P026,A20,gitops/platform/nova-argocd-access,2,50,1527,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S5/A20-P026.md,S5 status.json
 A20-P034,A20,my-values,5,1835,66293,STANDARD,1,REVIEWED,A18 A19,K01-K12,phase2/parallel/S5/A20-P034.md,S5 status.json
 A21-P002,A21,.github/workflows,12,1638,71233,STANDARD,1,REVIEWED,A19 A20,K01-K12,phase2/parallel/S5/A21-P002.md,S5 status.json
+A09-P009,A09,skills/nova/plugins/preflight-contract,12,635,27507,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S5/A09-P009.md,S5 status.json
+A09-P014,A09,skills/nova/project_setup/tools,5,1417,71520,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S5/A09-P014.md,S5 status.json
+A09-P015,A09,skills/nova/project_setup/types,1,24,414,STANDARD,1,REVIEWED,A06 A08,K01-K12,phase2/parallel/S5/A09-P015.md,S5 status.json
