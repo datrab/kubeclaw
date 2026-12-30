@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A09-P001",
+  "next": "A21-P024",
   "packages": [
     {
       "id": "A03-P004",
@@ -495,11 +495,25 @@
     },
     {
       "id": "A09-P001",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A09-P001.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A09-P002",
@@ -534,7 +548,7 @@
       "report": "docs/audit/phase2/parallel/S2/A09-P005.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": "d82e0ff7357a9f54a26374ba1a48e97cfb62e032",
+      "evidence_commit": null,
       "criteria": [
         "PASS",
         "PASS",
@@ -1454,11 +1468,16 @@
     },
     {
       "id": "A21-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P011.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": "74911e02944676d83a2356d363f96e7f3947e08c",
+      "review": {
+        "reviewer": "review",
+        "commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 Kriterien, OIDs, Register, Direktrender, Speicher und 54 Ablehnungen. P011 Selektor und Vollvergleich, P039 Recovery-Jobs und P049 Teilpfad überprüft. CLI-Exporte, Überschreibungsablehnung und einzelne Indexproben dieser sechs nicht erneut ausgeführt, Staging separat P059/P104."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1476,11 +1495,16 @@
     },
     {
       "id": "A21-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P015.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 Kriterien, OIDs, Register, Direktrender, Speicher und 54 Ablehnungen. P011 Selektor und Vollvergleich, P039 Recovery-Jobs und P049 Teilpfad überprüft. CLI-Exporte, Überschreibungsablehnung und einzelne Indexproben dieser sechs nicht erneut ausgeführt, Staging separat P059/P104."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1541,11 +1565,16 @@
     },
     {
       "id": "A21-P034",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P034.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 Kriterien, OIDs, Register, Direktrender, Speicher und 54 Ablehnungen. P011 Selektor und Vollvergleich, P039 Recovery-Jobs und P049 Teilpfad überprüft. CLI-Exporte, Überschreibungsablehnung und einzelne Indexproben dieser sechs nicht erneut ausgeführt, Staging separat P059/P104."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1563,11 +1592,16 @@
     },
     {
       "id": "A21-P039",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P039.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 Kriterien, OIDs, Register, Direktrender, Speicher und 54 Ablehnungen. P011 Selektor und Vollvergleich, P039 Recovery-Jobs und P049 Teilpfad überprüft. CLI-Exporte, Überschreibungsablehnung und einzelne Indexproben dieser sechs nicht erneut ausgeführt, Staging separat P059/P104."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1585,11 +1619,16 @@
     },
     {
       "id": "A21-P044",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P044.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 Kriterien, OIDs, Register, Direktrender, Speicher und 54 Ablehnungen. P011 Selektor und Vollvergleich, P039 Recovery-Jobs und P049 Teilpfad überprüft. CLI-Exporte, Überschreibungsablehnung und einzelne Indexproben dieser sechs nicht erneut ausgeführt, Staging separat P059/P104."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1607,11 +1646,16 @@
     },
     {
       "id": "A21-P049",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P049.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 72 Kriterien, OIDs, Register, Direktrender, Speicher und 54 Ablehnungen. P011 Selektor und Vollvergleich, P039 Recovery-Jobs und P049 Teilpfad überprüft. CLI-Exporte, Überschreibungsablehnung und einzelne Indexproben dieser sechs nicht erneut ausgeführt, Staging separat P059/P104."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1721,7 +1765,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P110.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -1770,7 +1814,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P120.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "6f757d7e72fde7f3949b3ab0c686a6d401f22667",
       "criteria": [
         "PASS",
         "PASS",
@@ -2326,24 +2370,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 59,
-    "files": 334,
-    "lines": 182578,
-    "bytes": 7057805,
-    "blocks": 59,
-    "new_findings": 76,
+    "reviewed": 60,
+    "files": 346,
+    "lines": 183092,
+    "bytes": 7081040,
+    "blocks": 60,
+    "new_findings": 78,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 50,
+    "cross_checked": 56,
     "criteria": {
-      "PASS": 457,
-      "FINDING": 195,
+      "PASS": 463,
+      "FINDING": 201,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 9
+    "pending_review": 4
   },
   "review_summary": {
     "R2": {
@@ -6162,20 +6206,20 @@
       "A21-P123"
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 13,
-    "cross_checked": 4,
-    "pending_review": 9,
+    "reviewed": 14,
+    "cross_checked": 10,
+    "pending_review": 4,
     "criteria": {
-      "PASS": 103,
-      "FINDING": 49,
+      "PASS": 109,
+      "FINDING": 55,
       "BLOCKED": 0,
       "N/A": 4
     },
-    "new_findings": 12,
-    "files": 68,
-    "bytes": 5757681,
-    "blocks": 13,
-    "lines": 157349,
+    "new_findings": 14,
+    "files": 80,
+    "bytes": 5780916,
+    "blocks": 14,
+    "lines": 157863,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
