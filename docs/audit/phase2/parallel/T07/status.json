@@ -19,7 +19,8 @@
     ],
     "result": "205/205 eindeutig CROSS_CHECKED, review.result identisch, review.commit = evidence_commit (105 verschiedene Belegcommits). Alle fünf Branchköpfe unverändert. D gegen main +4 Commits, 39 Pfade ohne direkten Treffer. S6–8 bleiben Vorschläge.",
     "oid_check": "88/88 D GitHub Blobs und Zeilen gegen inventory.csv",
-    "issue": "DELIVERY-E2E-001 bleibt offen bis zur Zuordnung einer externen Wirkung zum Freigabe-Digest."
+    "issue": "DELIVERY-E2E-001 bleibt offen bis zur Zuordnung einer externen Wirkung zum Freigabe-Digest.",
+    "recheck": "105 Belegcommits gegen fünf S-Stände verglichen. Alle Vorfahren, maximal 45 geänderte Pfade pro Vergleich, kein betroffener Paketbericht geändert. S1–S5 unverändert, main identisch zu 09a8fe8d2d75a5148c74cba195b39fff7728d0c5."
   },
   "packages": [
     {
@@ -252,7 +253,7 @@
     },
     {
       "id": "A22-P089",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P089.md",
       "evidence_commit": "b5be26ae466575482531c3f824f6aa14466bff33",
       "criteria": [
@@ -275,14 +276,14 @@
       "remaining": "K06 nach AC89-C. Kein externer Freigabedigest, keine vollständige vertikale Abnahme. Offene historische Pflichtmenge und Soll für leere Baseline klären.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "commit": "b5be26ae466575482531c3f824f6aa14466bff33",
+        "result": "CROSS_CHECKED",
+        "scope": "G4 24 D-OIDs/3209 Zeilen, 24 K, 9 IDs. K04/F01/CSV korrigiert und geprüft. Wiederholt P089 remote-result-import (7 gemeldet), Registry 2/3/2, Rollenoberflächen, fehlende Inputs, 0/0 grün vs. 0/1 rot, beide Helm-Render. P106 Approval 6/6 Linux, Output 5/5 Windows, UTF-8 2→6 Bytes, Matrix 2/2 mit 92 Fällen, leere Auswahl grün und Legacy-Override-Ablehnung. Nicht wiederholt übrige Provider-/Restart-/Sandbox- und Signalläufe, instrumentierte 8er-Zählung (statisch geprüft), P106 Capabilities, CI/Live."
       }
     },
     {
       "id": "A22-P106",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P106.md",
       "evidence_commit": "b7b59cf874b07565cdb2f4c62ae109d89685421e",
       "criteria": [
@@ -303,9 +304,9 @@
       "remaining": "DELIVERY-E2E-001 bleibt offen. Bestehenden, freigegebenen Lauf mit identischer Image-ID, Run, Zeitfenster und externer Beobachtung prüfen. Keine Freigabe aus Fixture, Mock oder CLI.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "commit": "b7b59cf874b07565cdb2f4c62ae109d89685421e",
+        "result": "CROSS_CHECKED",
+        "scope": "G4 24 D-OIDs/3209 Zeilen, 24 K, 9 IDs. K04/F01/CSV korrigiert und geprüft. Wiederholt P089 remote-result-import (7 gemeldet), Registry 2/3/2, Rollenoberflächen, fehlende Inputs, 0/0 grün vs. 0/1 rot, beide Helm-Render. P106 Approval 6/6 Linux, Output 5/5 Windows, UTF-8 2→6 Bytes, Matrix 2/2 mit 92 Fällen, leere Auswahl grün und Legacy-Override-Ablehnung. Nicht wiederholt übrige Provider-/Restart-/Sandbox- und Signalläufe, instrumentierte 8er-Zählung (statisch geprüft), P106 Capabilities, CI/Live."
       }
     },
     {
@@ -486,8 +487,8 @@
       }
     }
   ],
-  "next": "G4 P089/P106 und Gesamtprüfung",
-  "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
+  "next": "Unabhängige Gesamtprüfung",
+  "register_note": "Teilregister nach Paketprüfung. evidence_commit und review.commit bezeichnen den damaligen Belegstand. Schlussprüfung separat.",
   "criteria_counts": {
     "PASS": 108,
     "FINDING": 63,
@@ -495,5 +496,20 @@
     "BLOCKED": 8
   },
   "findings": 33,
-  "confirmed": 14
+  "confirmed": 16,
+  "reviewed": 88,
+  "reviewed_packages": 16,
+  "reviewed_blocks": 16,
+  "reviewed_lines": 10539,
+  "reviewed_bytes": 655901,
+  "verified": 0,
+  "finding_records": 33,
+  "existing_issues": 1,
+  "team": {
+    "root": "Integration, P045/048/054/061/067/068/070/089/106 und Übernahme P110/119/124",
+    "e2e": "Nach OID- und Zeilenabgleich unterbrochen (Node-REPL). Keine Freigaben.",
+    "reliability": "P081/136/141/143",
+    "kontrolle": "Unabhängige Gegenprüfung, nach Executor-Ausfall auf GitHub fortgesetzt"
+  },
+  "cleanup": "Eigene temporäre Kopien auf Nova, Buster und lokal entfernt. Keine Live-Pipeline."
 }
