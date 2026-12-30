@@ -4,6 +4,7 @@
   "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
   "gate": {
+    "s6_followup": "8f965a607676ce0a4ce649133314dcb30d7f6f75 · Runde 4, A21-P016/K06 separater Vorschlag. Auch S6 154fa589 zu A09–A14/A21 ohne Änderung der T04-Quellen.",
     "pins": [
       "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
       "6b644b6e15077df8999b29751d6e81c62560f827",
@@ -35,7 +36,7 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Historische Zweckprüfungen und Q022/023 vor Wiederverwendung korrigieren.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -63,7 +64,7 @@
         "FINDING"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Go-Pin und abgelöste CI-Pfade klären. Vollständige Publikationsbeispiele offen.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -91,7 +92,7 @@
         "N/A"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Optimierten Interpreter und Aufrufzeit begrenzen.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -119,7 +120,7 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Elternhash klären und Ergebnismenge statt Länge abgleichen.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -147,7 +148,7 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Neun Pins und gültige Ausgangslage klären.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -157,53 +158,150 @@
     },
     {
       "id": "A22-P053",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P053.md",
+      "evidence_commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "K08 · Rollen- und Aliasprüfung nach bestätigter Builder-Bindung wiederholen.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+        "scope": "Iris bestätigte zwölf Kriterien, D-OIDs, Register und Befundbezüge. Linux 5/5 und Mutation 2/5. Kein Vollimport von AC053-C."
+      }
     },
     {
       "id": "A22-P063",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P063.md",
+      "evidence_commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Weitere Verbraucher des stillgelegten Inventars vor Bereinigung prüfen.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+        "scope": "Iris bestätigte zwölf Kriterien, D-OIDs, Register und Befundbezüge. Parserausschnitt und zusätzliche Workflow-Eingabe geprüft. Kein Vollimport."
+      }
     },
     {
       "id": "A22-P071",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P071.md",
+      "evidence_commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "remaining": "K06/K08 · Zwei isolierte PostgreSQL-Instanzen, Restore und Rechteprüfung offen.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+        "scope": "Iris bestätigte zwölf Kriterien, D-OIDs, Register und Befundbezüge. DDL 77 Tabellen, 1012 Spalten, Digest und Bildabweichung geprüft. Prisma-Generierung, PG und Restore nicht wiederholt."
+      }
     },
     {
       "id": "A22-P084",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P084.md",
+      "evidence_commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "K06 · Neustart mit isolierter Registry und BuildKit, zusätzlich Provider-Cleanup offen.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+        "scope": "Iris bestätigte zwölf Kriterien, D-OIDs, Register und Befundbezüge. AC084-B/E mit künstlichen Eingaben. BuildKit, Snapshot und vollständige Provider nicht wiederholt."
+      }
     },
     {
       "id": "A22-P087",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T04/A22-P087.md",
+      "evidence_commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Bericht und Gegenprüfung offen",
-      "review": null
+      "remaining": "Pfadablehnung, Pflichtberichte und Zuordnung der Attempts separat absichern.",
+      "review": {
+        "reviewer": "Iris",
+        "result": "CROSS_CHECKED",
+        "commit": "a3e073f02f007620c1007eb7ee0064b47dff8a42",
+        "scope": "Iris bestätigte zwölf Kriterien, D-OIDs, Register und Befundbezüge. Lighthouse-, Manifest-Zähler und yamllint-Auswertung mit künstlichen Daten. Keine vollständigen Lint-, Browser-, ClawDeck- oder Go-Läufe."
+      }
     },
     {
       "id": "A22-P097",
@@ -225,7 +323,7 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Initialisierungsabbruch und Diagnose, keine Vollschema-Abnahme.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -253,7 +351,7 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Externe Auswahl der drei nicht im Update-Pfad belegten Dateien klären.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -281,7 +379,7 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "Loader-Pin und neun Providerfälle auf isoliertem Runner prüfen.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -312,7 +410,7 @@
         "K06",
         "K08"
       ],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "K06/K08 · Besitzerabbruch und CLI auf Runner mit Prozesskontrolle und Hostidentität wiederholen.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -342,7 +440,7 @@
       "blocked": [
         "K06"
       ],
-      "remaining": "Siehe AC, K und Restgrenzen im Paketbericht. Keine Produktfreigabe.",
+      "remaining": "K06 · Freigabe und Abschluss der Kindprozesse unter Prozesskontrolle nachweisen.",
       "review": {
         "reviewer": "Iris",
         "result": "CROSS_CHECKED",
@@ -352,18 +450,18 @@
     }
   ],
   "counts": {
-    "packages": 10,
-    "files": 53,
-    "lines": 4407,
-    "units": 10,
-    "criteria": 120,
-    "findings": 15,
-    "PASS": 68,
-    "FINDING": 48,
+    "packages": 15,
+    "files": 85,
+    "lines": 10673,
+    "units": 15,
+    "criteria": 180,
+    "findings": 24,
+    "PASS": 100,
+    "FINDING": 72,
     "N/A": 1,
-    "BLOCKED": 3,
-    "cross_checked": 10
+    "BLOCKED": 7,
+    "cross_checked": 15
   },
-  "next": "A22-P053",
+  "next": "Gesamtgegenprüfung",
   "overall_review": null
 }
