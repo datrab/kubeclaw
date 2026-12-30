@@ -8,3 +8,6 @@ A22-P075,A22,tests/fixtures/postgresql-native,1,1967,188825,SLICE,2,REVIEWED,A09
 A22-P083,A22,tests/verification/contracts,12,920,66978,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P083.md,status.json
 A22-P105,A22,tests/verification/docs,3,386,22015,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P105.md,status.json
 A22-P127,A22,tests/verification/fixtures/evidence-discovery,3,25,1245,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P127.md,status.json
+A22-P004,A22,scripts/check,12,1083,60034,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P004.md,status.json
+A22-P135,A22,tests/verification/reliability,12,1285,101240,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P135.md,status.json
+A22-P147,A22,tests/verification/reliability,8,801,47985,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P147.md,status.json
