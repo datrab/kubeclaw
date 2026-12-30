@@ -1,3 +1,48 @@
+# S8 · Runde 2 · Projektplanung, CI und Releases
+
+**138 zusätzliche Pakete mit 670 Dateien und 1’656 Originalurteilen sind vollständig zugeordnet. Zwei Bewertungen sollten geändert werden.** Die Gegenprüfung der Berichte trägt keine Freigabe für einen produktiven Rollout. Die 215 Pakete aus [Runde 1](https://github.com/datrab/kubeclaw/tree/ba7f6e2972aaeea6eed6bd9d5abb22028da866b9/docs/audit/phase2/parallel/S8) sind übernommen.
+
+| Originalbestand | Pakete | Dateien | K01–K12 | PASS | FINDING | BLOCKED | N/A |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Runde 1 | 215 | 1’237 | 2’580 | 1’397 | 731 | 355 | 97 |
+| A09 und A21 | 138 | 670 | 1’656 | 985 | 505 | 113 | 53 |
+| Gesamt | 353 | 1’907 | 4’236 | 2’382 | 1’236 | 468 | 150 |
+
+## Entscheidungsbedarf
+
+1. **S1 A21-P008 K10, PASS → FINDING.** Die Inventarprobe ist belastbar. Der zugehörige Test löscht bei Nova ein bereits fehlendes Feld und erwartet einen Fehler. Die negative Kontrolle muss tatsächlich einen abweichenden Zustand herstellen. S1-A21-P008-F02 unter K10 ausweisen.
+2. **S1 A21-P016 K06, BLOCKED → FINDING.** Der Commit enthält beim isolierten Staging nicht die geplante Codeauswahl. Der Wiederanlauf ist zusätzlich offen. Für K02 bleibt BLOCKED richtig. Die nachgebildete Mischung aus 40 und neun Prism-Dokumenten verrät nicht die ursprüngliche Erzeugungsweise. Den dokumentierten fehlenden Exportweg aus F01 daneben erhalten.
+
+Damit bleiben 984 PASS im jeweils benannten Umfang, alle 53 N/A und 112 BLOCKED bestehen. Die 505 FINDING wurden auf Zuordnung geprüft. Die sechs neuen lokalen P1 und die zentralen Q004 und Q014 wurden zusätzlich fachlich nachverfolgt. Keine flächendeckende Neubewertung sämtlicher P2 und P3. Die beiden Vorschläge ergeben zusammen mit Runde 1 insgesamt 15 abweichende Zellen. Keine Änderung der Ursprungsurteile.
+
+**Zuerst bearbeiten** sollte das Release-Team die gemeinsame Ursache dreier P1 im Rollback und die Abgrenzung eigener PVCs beim Abbau. Ausserdem können eine falsche Antwort oder ein fremder Abschluss den Kapazitätstest bestehen. Der SDK-Abgleich erreicht mit der dokumentierten Installation den Typvergleich nicht. Eine leere Pflichtmenge im isolierten CI-Schritt kann Erfolg melden. Eine tatsächliche Freigabe durch GitHub ist damit nicht nachgewiesen.
+
+## Prüfnachweise
+
+- [Revisionen](R2-Revisionen.json), [Integrität](R2-Integritaet.md) und [Originalvektoren](integrity.csv). Alle 39 Belegcommits und 138 Berichte geprüft. 373 FINDING-Zellen sind aus der lokalen check-Spalte allein nicht ableitbar. Alle ausgeschriebenen Befund- und Q-Verweise lösen auf. Die sechs offenen Vorgänge bleiben offen.
+- [Alle Vorschläge](Abweichungen.csv) und [PASS-Änderungen](pass.csv). Die Strangregister [S1](S1.csv), [S2](S2.csv), [S3](S3.csv), [S4](S4.csv) und [S5](S5.csv) enthalten zusammen 2’532 Original-PASS und N/A mit Abwägung. Sie sind auf diese beiden Ausgangsurteile beschränkt. Die neuen [BLOCKED-Entscheidungen](R2-Blockaden.csv) stehen separat.
+- Neue Einzelprüfungen in [K01–03](Belege01-03.csv) 406, [K04/05/12](Belege04-05-12.csv) 293, [K06–11](Belege06-11.csv) 286 und [N/A](Belege-NA.csv) 53. Zeilen beziehen sich auf die jeweilige Paketdatei im zugehörigen Strang. Prüftiefe Belegprüfung bedeutet Auswertung des vorgelegten Nachweises. Eigene Wiederholungen sind nachfolgend separat dokumentiert. Die Massenprüfung verbindet individuell gemessene Daten mit gemeinsamen Regeln für gleichartige Aussagen.
+- [Planung, Replay, CI und Leser](R2-Technik.md) sowie [P1, Git-Index, Preflight und generierte Quellen](R2-Gegenproben.md). [306 Rollen](R2-Bundles.csv) mit 9’388 Ressourcen und [P109](R2-P109.json) mit elf Einheiten vollständig strukturell geprüft. Kein alleiniger Schluss von Hash oder Exitcode auf die Wirkung. Kein vollständiger erneuter Helm-Bau aller historischen Stände, keine produktiven Zugriffe und keine Deployments.
+- [Methodenvergleich und Folgeaufträge](Vergleich.md) im Abschnitt Runde 2. REVIEWED und CROSS_CHECKED beschreiben Bearbeitung und Gegenprüfung. VERIFIED gilt nur für die jeweils tatsächlich belegte Eigenschaft.
+
+## Arbeitsteilung und spätere Stände
+
+integrity2 prüfte die Register, Historie, Querverweise, 261 weitere Produkt-OIDs und P109. technical2 prüfte die 286 PASS aus K06–K11 und führte die in R2-Technik beschriebenen Kontrollläufe durch. Die Hauptprüfung verantwortet die übrigen 699 PASS, 53 N/A, 113 BLOCKED, den Strangvergleich, die P1-Synthese und eigene Gegenproben einschliesslich der 409 weiteren Produktdateien. review2 prüfte unabhängig die Quellen und übernimmt die Schlusskontrolle. Das zugehörige Protokoll wird nach Abschluss separat als R2-Schlusspruefung.md gespeichert.
+
+Während der Arbeit liefen die fünf Stränge weiter. Folgende spätere Vergleichsstände enthalten laut GitHub-Diff keine geänderten A09/A21-Paketberichte. In den geänderten CSV wurden alle Zeilen mit A09- oder A21-Paket-ID erneut verglichen, ohne Abweichung. Die fortgeschriebenen Gesamtstatus dieser späteren Stände sind ausserhalb der fixierten Prüfung.
+
+- S1 5a585537fc03728032c505273c65fd360e8e9379
+- S2 7a8565078ebe5975b3b83059f536990ce0fbfc04
+- S3 73107669651ff66100ed3952a20132f7003b30d5
+- S4 1f09b13e474dfdd808bda781558f4d40ae0d3512
+- S5 ec5a2504479d9c9248780df93f6b38a0ce1a2c8d
+
+---
+
+## Archiv · Ursprünglicher Bericht der Runde 1
+
+Die folgenden Angaben und Ausschlüsse beziehen sich ausschliesslich auf den damaligen Stand.
+
 # S8 · Unabhängige Qualitätskontrolle
 
 **Die 215 Berichte sind vollständig zugeordnet. Für acht PASS und fünf N/A schlage ich eine andere Bewertung vor.** Die 13 Zellen betreffen zehn Pakete. Vier Zellen beruhen auf derselben neu beobachteten Kopplung in Prism. Keine Änderungen an den fünf Ursprungsregistern, am Produkt oder an Deployments. Keine technische Gesamtfreigabe.
