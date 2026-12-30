@@ -56,7 +56,7 @@ Genau ein POST je Szenario. Das beweist keine globale Einmalzustellung. Der Konf
 
 ## R3-I06 · A16-P001/K09 A16-P002/K09
 
-AC16-L. P2. quota.mjs begrenzt das Senderjournal auf vier Datensätze. Bei zwei gleichzeitig gestarteten Aufträgen und 40 ms kontrollierter Wartezeit am Testempfänger wurden zwei offene Sendungen gemessen. Der erste Auftrag wurde nach Sendebeginn abgebrochen, der zweite erfolgreich quittiert. Dauer zusammen 139,20 ms, kumulativer Spitzen-RSS 87848 KiB. Der Bestand von 2299 Bytes enthält genau zwei Anfragen, eine Fehlermeldung und eine Quittung. Keine offene Reservierung. Die dritte Anfrage scheiterte vor dem Versand mit DURABLE_RECORD_STORE_FULL und liess die Datei unverändert. Für die Zielabnahme fehlen ein realer Socketabbruch, gemessene Verbindungsfreigabe, Rollenlauf und ein vereinbartes Zeit- und Speicherbudget.
+AC16-L. P2. Der erste Versuch zählte die POST-Aufrufe ohne Zuordnung zum Auftrag. Die wiederholte Probe quota.mjs begrenzt das Journal auf vier Datensätze und hält beide Sendevorgänge am Testempfänger an. Vor dem Abbruch wurden die beiden POST-IDs first und second und die beiden zugehörigen offenen Reservierungen im Journal per Assertion nachgewiesen. Erst dann wurde first abgebrochen. Nach Freigabe und 40 ms zusätzlicher Wartezeit meldete first ADAPTER_CANCELLED und second Erfolg. Dauer zusammen 154,95 ms mit einer kumulativen RSS-Spitze von 88008 KiB. Bei 2299 Bytes blieben genau zwei Anfragen, eine Fehlermeldung für first, eine Quittung für second und keine offene Reservierung. Die dritte Anfrage scheiterte vor dem Versand mit DURABLE_RECORD_STORE_FULL und liess die Datei unverändert. Für die Zielabnahme fehlen ein realer Socketabbruch, gemessene Verbindungsfreigabe, Rollenlauf und ein vereinbartes Zeit- und Speicherbudget.
 
 ## Ausgeführte Skripte
 
@@ -342,10 +342,17 @@ registerHooks({load(u,c,n){
 }})
 const {activate}=await import('./skills/common/plugins/operator-messaging/src/adapter.ts')
 const root=fs.mkdtempSync('quota-')
+const observed=new Set()
+const gate=Promise.withResolvers()
 let posts=0,peak=0,active=0
 const net=async (cap,x)=>{
  if(cap==='secrets.read')return {value:'fixture-only'}
+ assert.equal(x.payload.method,'POST')
+ const id=x.payload.headers['idempotency-key']
+ assert.ok(['first','second'].includes(id)&&!observed.has(id))
+ observed.add(id)
  posts++;peak=Math.max(peak,++active)
+ await gate.promise
  await new Promise(r=>setTimeout(r,40))
  active--;return {status:202,body:{messageId:'m'}}
 }
@@ -355,8 +362,14 @@ const first=new AbortController(),second=new AbortController()
 const t=performance.now()
 const jobs=[call('first',first.signal),call('second',second.signal)]
 const done=Promise.allSettled(jobs)
-for(let i=0;i<200&&posts<1;i++)await new Promise(r=>setTimeout(r,1))
+for(let i=0;i<500&&observed.size<2;i++)await new Promise(r=>setTimeout(r,2))
+assert.deepEqual(observed,new Set(['first','second']))
+assert.equal(active,2)
+const rows=()=>JSON.parse(fs.readFileSync(path.join(root,'sender/records/store.json'))).records.map(r=>r.payload)
+const byType=s=>rows().filter(x=>x.schemaVersion==='notification-delivery-'+s)
+assert.deepEqual(byType('reservation.v1').map(x=>x.attempt.attemptId).sort(),['first','second'])
 first.abort()
+gate.resolve()
 const results=await done
 console.log(results.map(x=>x.reason?.message||x.status),peak,posts,(performance.now()-t).toFixed(2))
 assert.equal(results[0].reason.message,'ADAPTER_CANCELLED')
@@ -366,6 +379,11 @@ const full=fs.readFileSync(file)
 await assert.rejects(call('third',second.signal),/DURABLE_RECORD_STORE_FULL/)
 assert.deepEqual(fs.readFileSync(file),full)
 assert.equal(posts,2)
+assert.equal(active,0)
+assert.equal(byType('reservation.v1').length,0)
+assert.equal(byType('request.v2').length,2)
+assert.deepEqual(byType('failure.v1').map(x=>x.attempt.attemptId),['first'])
+assert.deepEqual(byType('receipt.v1').map(x=>x.attempt.attemptId),['second'])
 console.log(full.length,JSON.parse(full).records.map(x=>x.payload.schemaVersion),process.resourceUsage().maxRSS)
 await a.shutdown()
 ```
