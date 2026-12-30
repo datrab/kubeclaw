@@ -1473,11 +1473,16 @@
     },
     {
       "id": "A21-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P020.md",
       "evidence_commit": "1392e9f354c2659c2a44c3b8d2b24cf3573371e4",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "1392e9f354c2659c2a44c3b8d2b24cf3573371e4",
+        "scope": "review an 1392e9f3. 24 K, acht OIDs, F01, 178 Objekte, Besitzer, Namespace, Images, Secret-Referenzen und Register. Eigener leerer Export mit korrigiertem Adapter, Helm und Materialisierer je 4/4 bytegleich, Wiederholung abgewiesen. Leserfehler im D-Code. Unveränderte Gesamt-CLI, Leseraufrufe und Vorgängerdiff nicht erneut ausgeführt."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1496,11 +1501,16 @@
     },
     {
       "id": "A21-P025",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P025.md",
       "evidence_commit": "1392e9f354c2659c2a44c3b8d2b24cf3573371e4",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "1392e9f354c2659c2a44c3b8d2b24cf3573371e4",
+        "scope": "review an 1392e9f3. 24 K, acht OIDs, F01, 178 Objekte, Besitzer, Namespace, Images, Secret-Referenzen und Register. Eigener leerer Export mit korrigiertem Adapter, Helm und Materialisierer je 4/4 bytegleich, Wiederholung abgewiesen. Leserfehler im D-Code. Unveränderte Gesamt-CLI, Leseraufrufe und Vorgängerdiff nicht erneut ausgeführt."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4715,7 +4725,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A21-P020",
+  "next": "A21-P030",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -4841,7 +4851,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 8,
+    "confirmed": 10,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -4861,7 +4871,7 @@
       "N/A": 4
     }
   },
-  "review_summary": "8/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "10/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
