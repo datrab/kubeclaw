@@ -294,9 +294,9 @@
       "id": "A09-P012",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P012.md",
-      "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
+      "evidence_commit": "358817b9bb38135536a990e17d032ea1d50681b4",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A10-P001",
@@ -1102,9 +1102,9 @@
       "id": "A21-P118",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P118.md",
-      "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
+      "evidence_commit": "358817b9bb38135536a990e17d032ea1d50681b4",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A22-P002",
@@ -1553,17 +1553,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 254,
-    "packages": 48,
-    "lines": 27666,
-    "bytes": 1413797,
+    "files": 280,
+    "packages": 51,
+    "lines": 29216,
+    "bytes": 1542192,
     "criteria": {
-      "PASS": 252,
-      "FINDING": 151,
-      "BLOCKED": 146,
+      "PASS": 267,
+      "FINDING": 165,
+      "BLOCKED": 153,
       "N/A": 27
     },
-    "findings": 66
+    "findings": 71
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -3953,17 +3953,17 @@
     "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
   },
   "counts_A09_A21": {
-    "packages": 4,
-    "files": 19,
-    "bytes": 106079,
-    "lines": 2392,
+    "packages": 7,
+    "files": 45,
+    "bytes": 234474,
+    "lines": 3942,
     "criteria": {
-      "PASS": 21,
-      "FINDING": 15,
-      "BLOCKED": 11,
+      "PASS": 36,
+      "FINDING": 29,
+      "BLOCKED": 18,
       "N/A": 1
     },
-    "findings": 6
+    "findings": 11
   },
   "review_process_A09_A21": "review hat Vorprüfung durchgeführt, danach nicht reaktivierbar. projekt prüft P001/P004/P113/P118, release prüft A09 und Bundles. Keine Selbstabnahme."
 }
