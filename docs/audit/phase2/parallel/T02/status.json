@@ -1,0 +1,261 @@
+{
+  "strand": "T02",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "predecessors": {
+    "refs": [
+      "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+      "6b644b6e15077df8999b29751d6e81c62560f827",
+      "9c66b7efaf47949de257775dee3224b9e8411854",
+      "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+      "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+    ],
+    "unique": 205,
+    "unchanged_reports": 205,
+    "review_commit_equals_evidence": 205
+  },
+  "packages": [
+    {
+      "id": "A22-P004",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P004.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P021",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P021.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P039",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P039.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P043",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P043.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P059",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P059.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P074",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P074.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P075",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P075.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P083",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P083.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P105",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P105.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P112",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P112.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P118",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P118.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P122",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P122.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P125",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P125.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P127",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P127.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P135",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P135.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P147",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A22-P147.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    }
+  ],
+  "next": "A22-P021"
+}
