@@ -141,3 +141,249 @@ prism explicit true accepted
 prism changed false GITOPS_BUSTER_SCOPE_CODE_CHANGED:prism
 ```
 
+
+## R4-E · Gemeinsame Linux-Umgebung
+
+Über namespace_overview und ops_agent_exec in agent-nova-5c56968fc4-vf5fz, Container kubeclaw. Je Aufruf maximal 27 s, 65536 Bytes Ausgabe, keine automatische Timeout-Wiederholung. Node 24.24.0 statt 26.15.0, Git 2.47.3, Ajv 8.20.0, ajv-formats 3.0.1, TypeScript 6.0.3. Direktes Laden von TS. Jeder nachfolgende Shellblock startet im selben isolierten Tempordner unter env -i mit PATH, HOME=$PWD/home, TMPDIR=$PWD/tmp, LANG=C.UTF-8 und nice -n 15. Installation unverändert. Vorbereitung
+
+```sh
+umask 077; d=$(mktemp -d /tmp/s6r4-XXXXXXXX);echo "$d"; cd "$d";mkdir src home tmp;node -v;git --version;curl -fsS --max-time 18 https://codeload.github.com/datrab/kubeclaw/tar.gz/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9 -o d.tgz;sha256sum d.tgz
+```
+
+SHA-256 d.tgz fe38d5c6c8fce43ac99465e6e97e08d1b9b8157cd475185338a4c6063c1a20c4 wie R3.
+
+```sh
+top=kubeclaw-ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9; tar -xzf d.tgz --strip-components=1 -C src "$top/skills" "$top/contracts" "$top/tests" "$top/package.json" "$top/tsconfig.base.json" "$top/scripts";cd src;mkdir -p node_modules/@kubeclaw; for n in ajv ajv-formats typescript js-yaml;do ln -s /opt/kubeclaw-tools/node_modules/$n node_modules/$n;done
+node --input-type=commonjs <<'EOF'
+let fs=require('fs'),path=require('path')
+for(let p of fs.globSync(['skills/**/package.json','contracts/**/package.json'])){
+ let n=JSON.parse(fs.readFileSync(p)).name
+ if(n?.startsWith('@kubeclaw/')&&!fs.existsSync('node_modules/'+n))
+ fs.symlinkSync(path.resolve(path.dirname(p)),'node_modules/'+n)
+}
+for(let n of ['ajv','ajv-formats','typescript'])console.log(n,require('./node_modules/'+n+'/package.json').version)
+EOF
+find skills -iname '*effect*journal*';grep -rl 'FileEffectJournal' tests/verification |head; node --test tests/verification/reliability/review-report-storage-boundary.test.mjs >../out 2>&1 || :;head -c 450 ../out
+```
+
+Originaltest 1/1 einschliesslich Gegenfällen zu Getter und Besitzer. Git-Blob-IDs aus git hash-object für review-report-flow.ts, buster-quality-gate/src/stage.ts, lint/src/stage.ts, effects/journal.ts und effects/coordinator.ts in Reihenfolge
+
+```text
+skills/nova/core/execution/adapter-startup.ts:112:        return await this.#options.invocationContext.run({ adapterId, phase, signal, request, confidential: invocation.confidential === true, attempt: request.attempt, executionKey: request.idempotencyKey },
+skills/nova/core/execution/adapter-startup.ts:120:        const result = await this.#options.invocationContext.run({ adapterId, phase, signal: lifecycle.signal, request, confidential: false, attempt: request.attempt, executionKey: request.idempotencyKey },
+skills/nova/core/execution/adapters.ts:52:  async invoke(capability: string, attempt: AttemptIdentity, idempotencyKey: string, request: CapabilityInvocation, signal: AbortSignal, deliveryId?: string): Promise<Readonly<Record<string, unknown>>> {
+skills/nova/core/execution/engine-admin.ts:58:    const prior = decisions.records().find(({ entry }) => entry.decisionId === this.#decision.decisionId || entry.idempotencyKey === this.#decision.idempotencyKey)?.entry;
+skills/nova/core/execution/engine-run.ts:111:    const duplicate = records.find(({ entry }) => entry.idempotencyKey === signal.idempotencyKey)?.entry;
+skills/nova/core/effects/coordinator.ts
+skills/nova/core/execution/adapters.ts
+skills/nova/core/execution/engine-runtime.ts
+skills/nova/core/src/index.ts
+lint.execute
+artifacts.write
+test.plan.execute
+artifacts.write
+runtime.dispatch
+artifacts.write
+test.plan.execute
+artifacts.write
+runtime.dispatch
+artifacts.write
+351f962a53e840429759f3e3bb51f3ee4028b0ec
+18d523c5b080d4ce0aeb2f604ef9d7fbb7753486
+f289382a58e7490a00f38557d764af77e8c74c0a
+c17cbe961426e5fd87facb492b20d867c2eb9473
+687cca4537209dd1c0cbb5f9ed1b66e7d3f1b630
+```
+
+**Aussagegrenze für alle drei Fälle.** Echte getrennte Node-Prozesse, FileEffectJournal, EffectCoordinator, Dateispeicher und Original-Fachfunktionen. Der Versuch, die stabile Nummerierung der Idempotenzschlüssel, die Sperren im Speicher, Adapteridentität und die externen Ergebnisse sind Testvorgaben. Kein Beleg für die Vergabe durch den Scheduler, isolierte Dienste, fremde Rollen, Wiederaufnahme auf einem anderen Host, neue Versuchs-IDs oder tatsächliche Modellkosten. Kein Aufruf einer echten Pipeline. Die hier vorgeschlagenen PASS beziehen sich ausschliesslich auf die explizite Unterbrechung und Wiederaufnahme desselben Versuchs im Originalbericht.
+
+### R4-E1 · A11-P012/K06 · AC11-C
+
+Soll nach Quittierung des Bundles und Prozessende vor dem Bericht bei gleicher Attempt-ID ein einziges Bundle und genau ein zugehöriger Bericht. Der Aufrufer zählt die tatsächlichen Adapterwirkungen getrennt von den Kontextaufrufen. Vollständige Objektgleichheit beider gespeicherter Inhalte und Digests bei zwei Wiederöffnungen, genau zwei abgeschlossene Journaleinträge und genau zwei gemessene Adapteraufrufe mit übereinstimmenden Effekt-IDs. Veränderte Nutzlast bei gleicher Identität muss scheitern.
+
+Der erste Block enthält zur Nachvollziehbarkeit den verworfenen Aufbau. Unvollständige Policy ergab REVIEW_POLICY_OWNER_MODE_MISMATCH vor der ersten Wirkung, Exit 1. Der zweite Block stellt über eine eigene Fixture-Kopie die aufgelöste Originalpolicy, Findings und Governor bereit. Keine Änderung der Fachfunktion.
+
+```sh
+cd src
+cat >verify.mjs <<'EOF'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import {activate} from './skills/common/plugins/artifact-store/src/adapter.ts'
+import {FileEffectJournal} from './skills/nova/core/effects/journal.ts'
+import {MemoryResourceLockManager,EffectCoordinator} from './skills/nova/core/effects/coordinator.ts'
+import {persistReviewOutcome} from './skills/nova/plugins/review/src/review-report-flow.ts'
+import {reportFixture} from './tests/verification/reliability/review-report-locale-fixture.mjs'
+import {gateCoverageDigest} from '@kubeclaw/pipeline-test-gate-contract'
+import {sha256Text,PORTABLE_JSON_ENCODING} from '@kubeclaw/plugin-sdk'
+ function coverage(kind){const value={schemaVersion:'gate-coverage.v1',projectId:'app',kind,baseRevision:'1'.repeat(40),
+  modules:[{moduleId:'app',ownedPaths:['src'],requirements:[{id:'works',statement:'Application works.'}]}],integrationRequirements:[],requiredChecks:[{checkId:'works',requirementRefs:[{moduleId:'app',requirementId:'works'}],nodeIds:['unit']}]};
+  return {...value,policyDigest:gateCoverageDigest(value)};
+ }
+const mode=process.argv[2]
+const {value,snapshot}=reportFixture(coverage('cumulative'))
+const attempt={runId:'run:report-hex',stageId:'review',attemptId:'attempt-hex',attemptNumber:1}
+const a=activate({config:{artifactRoot:process.cwd()+'/cas'}});await a.ready()
+const j=new FileEffectJournal('effects.log'), c=new EffectCoordinator(j,undefined,undefined,new MemoryResourceLockManager())
+const owner={pluginId:'kubeclaw.artifact-store',packageVersion:'1.0.0'}
+const sink={invoke:x=>{fs.appendFileSync('calls',x.request.effectId+'\n');return a.invoke(x)}}
+let seq=0
+const context={contract:{lease:{attempt}},invoke:async(capability,q)=>{
+ const idempotencyKey='r4:'+ ++seq
+ if(mode==='conflict'&&seq===2)q={...q,payload:{...q.payload,changed:true}}
+ const r=await c.invoke(sink,owner,{capability,...q,attempt,idempotencyKey},new AbortController().signal)
+ assert.equal(r.status,'completed',JSON.stringify(r.error))
+ if(mode==='cut'&&seq===1){console.log('cut',r.effectId);process.exit(43)}
+ return r.result
+}}
+const args={snapshot,context,policy:{digest:snapshot.bundle.policyDigest},parsed:{ok:false,error:'not needed'},semantic:{findings:Object.values(value.items)},governor:value.governor,reportArtifactEncoding:PORTABLE_JSON_ENCODING,result:{schemaVersion:'stage-result.v2',outcome:'passed',reason:{code:'fixture',message:'Typed report fixture.'},artifacts:[]}}
+const result=await persistReviewOutcome(args)
+console.log(mode,result.outcome,result.reason?.message?.slice(0,210),seq)
+if(mode==='conflict'){
+ assert.match(result.reason.message,/EFFECT_IDEMPOTENCY_CONFLICT/)
+}else{
+ assert.equal(result.outcome,'passed')
+ assert.equal(result.artifacts.length,2)
+ for(const [i,r] of result.artifacts.entries()){
+ const got=await a.invoke({confidential:true,signal:new AbortController().signal,request:{attempt,capability:'artifacts.read',idempotencyKey:'read'+i,operation:'get_json_bytes',resource:{type:'artifact.object',canonicalId:r.artifactId},payload:{reference:r,namespace:r.namespace,digest:r.digest}}})
+ assert.equal(sha256Text(got.jsonBytes),r.digest)
+ assert.deepEqual(got.value,i===0?snapshot.bundle:value)
+ console.log(r.digest)
+ }
+}
+let entries=await j.recoveryEntries()
+assert.equal(entries.length,2);assert(entries.every(e=>e.receiptStatus==='completed'))
+assert.deepEqual(fs.readFileSync('calls','utf8').trim().split('\n'),entries.map(e=>e.request.effectId))
+await a.shutdown()
+EOF
+node verify.mjs cut >../vr 2>&1 || echo $?;head -c 460 ../vr
+```
+
+
+```sh
+cd src
+sed -e 's/return {value,snapshot};/return {value,snapshot,policy,findings,governor:makeReviewGovernor(snapshot.bundle.revisions.changedManifestDigest,"within_scope",policy.digest)};/' tests/verification/reliability/review-report-locale-fixture.mjs > tests/verification/reliability/r4.mjs
+sed -i "s/review-report-locale-fixture.mjs/r4.mjs/;s/{value,snapshot}=reportFixture/{value,snapshot,policy,findings,governor}=reportFixture/;s/policy:{digest:snapshot.bundle.policyDigest}/policy/;s/findings:Object.values(value.items)/findings/;s/governor:value.governor/governor/" verify.mjs
+for m in cut resume replay conflict;do rc=0;node verify.mjs "$m" >../v$m 2>&1 || rc=$?;echo $rc;head -c 375 ../v$m;if [ "$m" = cut ];then test "$rc" = 43;else test "$rc" = 0;fi;done
+```
+
+
+```text
+43
+cut effect:json-utf16-v1:d3b499af792660ea0ba12936fe51c06fd8e7ac9d85439e90b352167b63ed1824
+0
+resume passed Typed report fixture. 2
+sha256:c6eb2bc4ef65fcdf6256576dd7c713963252229e711f8acfd61aea66155e82f8
+sha256:29478acc16a250f8764054438e01431d3f0291e2bf7a666f24483975579b151e
+0
+replay passed Typed report fixture. 2
+sha256:c6eb2bc4ef65fcdf6256576dd7c713963252229e711f8acfd61aea66155e82f8
+sha256:29478acc16a250f8764054438e01431d3f0291e2bf7a666f24483975579b151e
+0
+conflict blocked Required review report persistence failed: EFFECT_IDEMPOTENCY_CONFLICT:r4:2 2
+```
+
+Vorschlag PASS. Die beiden Writes sind weiterhin keine gemeinsame Transaktion. Bei fehlender Wiederaufnahme ist ein Zwischenstand möglich.
+
+### R4-E2 · A12-P012/K06 · AC12-B
+### R4-E3 · A14-P009/K06 · C/D
+
+Für das Gate sollen nach einer Unterbrechung nach dem ersten Write und in einem separaten Versuch nach der simulierten Bewertung vor der Quittierung dieselbe Entscheidung und dieselbe Bewertung zurückkommen. Ohne erkennbare Quittung darf kein neuer Dispatch erfolgen. Beim Lint soll nach put_json und vor Rückkehr zur Stage genau eine lesbare Referenz auf den Bericht bestehen. Die Test-Fixture enthält einen blockierenden Lint-Treffer, die erwartete Entscheidung ist request_fix.
+
+Der erste Übertragungsversuch des vollständigen Skripts ergab INVALID_ARGUMENT. Abwesenheit von g.mjs vor getrennter Übertragung geprüft. Die beiden folgenden Blöcke gemeinsam als eine Datei oder an der Stelle vor const run mit neuem Heredoc weiterführen.
+
+```sh
+cd src
+f=skills/nova/plugins/lint/tests
+sed '/^function hostile/,$d' "$f/report-contract.test.mjs" >"$f/r4.mjs";echo 'export {report}' >>"$f/r4.mjs"
+cat >g.mjs <<'EOF'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import {activate} from './skills/common/plugins/artifact-store/src/adapter.ts'
+import {FileEffectJournal} from './skills/nova/core/effects/journal.ts'
+import {MemoryResourceLockManager,EffectCoordinator} from './skills/nova/core/effects/coordinator.ts'
+import {execute} from './skills/nova/plugins/buster-quality-gate/src/stage.ts'
+import {remotePlanDigest} from './contracts/pipeline-test-gate/v1/src/digest.ts'
+import {executeFull} from './skills/nova/plugins/lint/src/stage.ts'
+import {report} from './skills/nova/plugins/lint/tests/r4.mjs'
+import {sha256Text} from '@kubeclaw/plugin-sdk'
+const [group,mode]=process.argv.slice(2),lint=group==='lint'
+const attempt={runId:'r',stageId:group,attemptId:'try1',attemptNumber:1}
+const a=activate({config:{artifactRoot:process.cwd()+'/'+group+'cas'}});await a.ready()
+const j=new FileEffectJournal(group+'.log'),c=new EffectCoordinator(j,undefined,undefined,new MemoryResourceLockManager())
+const d={schemaVersion:'test-gate-decision.v1',jobId:'j',planId:'p',runId:'r',state:'passed',nodes:[{nodeId:'n',kind:'test',mode:'blocking',effect:'passed',reason:'fixture'}],reviews:[],resultDigest:'sha256:'+'0'.repeat(64)}
+let seq=0
+const context={contract:{config:{agent:'a',policyPath:'p',policyProject:'fixture'},lease:{attempt}},invoke:async(capability,q)=>{
+ const sink={invoke:async x=>{
+ x.fence.assertCurrent()
+ fs.appendFileSync(group+'.calls',capability+'\n')
+ if(capability==='artifacts.write')return a.invoke(x)
+ if(capability==='test.plan.execute')return {...d,decisionDigest:remotePlanDigest(d)}
+ if(capability==='lint.execute')return {report:report()}
+ assert.equal(capability,'runtime.dispatch')
+ const result={result:{outcome:'passed',failureClass:'none',summary:'fixture',findings:[]}}
+ fs.writeFileSync(group+'.ack',JSON.stringify({key:x.request.effectId,result}))
+ if(mode==='lost')process.exit(42)
+ return result
+ },receipt:async req=>{
+ if(mode==='missing')return undefined
+ const ack=JSON.parse(fs.readFileSync(group+'.ack'))
+ assert.equal(req.effectId,ack.key);return ack.result
+ }}
+ const r=await c.invoke(sink,{pluginId:'fixture',packageVersion:'1.0.0'},{...q,attempt,capability,idempotencyKey:group+':'+ ++seq},new AbortController().signal)
+ assert.equal(r.status,'completed',JSON.stringify(r.error))
+ if(mode==='cut'&&seq===2)process.exit(41)
+ return r.result
+}}
+const run=()=>lint?executeFull({project:'fixture',workingDirectory:'.',changedFiles:['src/input.js']},context):execute({task:'T',gateId:'g',providerPlan:{repositoryRoot:'/repo',revision:'a'.repeat(40),plan:{planId:'p'}}},context)
+if(mode==='missing'){await assert.rejects(run(),/EFFECT_RECOVERY_RECEIPT_MISSING/);console.log('missing blocked')}else{
+const result=await run()
+console.log(group,mode,result.outcome,result.artifacts.length)
+assert.equal(result.outcome,lint?'request_fix':'passed')
+assert.equal(result.artifacts.length,lint?1:2)
+for(let r of result.artifacts){
+ const got=await a.invoke({confidential:true,signal:new AbortController().signal,request:{attempt,capability:'artifacts.read',idempotencyKey:'read'+r.artifactId,operation:'get_json_bytes',resource:{type:'artifact.object',canonicalId:r.artifactId},payload:{reference:r,namespace:r.namespace,digest:r.digest}}})
+ assert.equal(sha256Text(got.jsonBytes),r.digest)
+ console.log(r.digest)
+}
+const calls=fs.readFileSync(group+'.calls','utf8').trim().split('\n')
+assert.deepEqual(calls,lint?['lint.execute','artifacts.write']:['test.plan.execute','artifacts.write','runtime.dispatch','artifacts.write'])
+const entries=await j.recoveryEntries()
+assert.equal(entries.length,calls.length);assert(entries.every(e=>e.receiptStatus==='completed'))
+}
+await a.shutdown()
+EOF
+for pair in 'lint cut' 'lint resume' 'lint replay' 'gate cut' 'gate resume' 'gate replay' 'wire lost' 'wire missing' 'wire recover' 'wire replay'; do rc=0;node g.mjs $pair >../o 2>&1 || rc=$?;echo "$pair $rc";head -c 420 ../o;case "$pair" in *cut) test "$rc" = 41;; *lost) test "$rc" = 42;; *) test "$rc" = 0;;esac; done
+```
+
+
+```text
+lint cut 41
+lint resume 0
+lint resume request_fix 1
+sha256:e8dcd365ec3f04ea4e40bdb1a87e1ec7641b7d086c4a9168cbeca0b4e8eaa321
+lint replay 0
+lint replay request_fix 1
+sha256:e8dcd365ec3f04ea4e40bdb1a87e1ec7641b7d086c4a9168cbeca0b4e8eaa321
+gate cut 41
+gate resume 0
+gate resume passed 2
+sha256:7e0edeac8394a11883d5335c84e1653115ce54cce3ffef67b7e663a60d2a5419
+sha256:b15b0361f217add98766cf4e370d73a2081a88653e7fe1ca643e189f806657d5
+gate replay 0
+gate replay passed 2
+sha256:7e0edeac8394a11883d5335c84e1653115ce54cce3ffef67b7e663a60d2a5419
+sha256:b15b0361f217add98766cf4e370d73a2081a88653e7fe1ca643e189f806657d5
+wire lost 42
+wire missing 0
+missing blocked
+wire recover 0
+wire recover passed 2
+sha256:7e0edeac8394a11883d5335c84e1653115ce54cce3ffef67b7e663a60d2a5419
+sha256:b15b0361f217add98766cf4e370d73a2081a88653e7fe1ca643e189f806657d5
+wire replay 0
+wire replay passed 2
+sha256:7e0edeac8394a11883d5335c84e1653115ce54cce3ffef67b7e663a60d2a5419
+sha256:b15b0361f217add98766cf4e370d73a2081a88653e7fe1ca643e189f806657d5
+```
+
+Beide Vorschläge PASS für die jeweilige Wiederanlauffrage. Durch Assertions nachgewiesen sind vollständige Journalquittungen und je Gate-Szenario genau test.plan.execute, artifacts.write, runtime.dispatch, artifacts.write. Pro Lint-Szenario genau lint.execute, artifacts.write. Referenzen mit Originaladapter geöffnet und Digest gegen die gelesenen Bytes verglichen. Testdispatch legt den synthetischen Bescheid vor Exit 42 ab. Der Lauf ohne sichtbare Quittung endet kontrolliert nach Prüfung auf EFFECT_RECOVERY_RECEIPT_MISSING. Bei vorhandener Quittung wird die Effekt-ID verglichen. Der Vergleich mit R4-L01/L03 zeigt, welche Garantie erst der persistente Koordinator liefert. Keine Entwarnung für die in A14-P009/K12 verlangte Disziplin- und Live-Suite oder für fehlende Pflichtwerkzeuge.
