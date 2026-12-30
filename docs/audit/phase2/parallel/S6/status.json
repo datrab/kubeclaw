@@ -7,9 +7,9 @@
   "inventory": "blocked.csv",
   "proposals": "results.csv",
   "summary": "README.md",
-  "packages_cross_checked": 215,
-  "criteria": 2580,
-  "initial_blocked": 355,
+  "packages_cross_checked": 420,
+  "criteria": 5040,
+  "initial_blocked": 506,
   "activity": {
     "r2_input": 344,
     "r2_packages": 142,
@@ -18,25 +18,22 @@
     "r2_source_checks_only": 219
   },
   "proposed": {
-    "PASS": 23,
-    "FINDING": 8,
-    "BLOCKED": 324,
+    "BLOCKED": 457,
+    "FINDING": 11,
+    "PASS": 38,
     "N/A": 0
   },
   "new_observations": [
     "S6-L01",
     "S6-N01",
-    "S6-R01"
+    "S6-R01",
+    "S6-R4-F01",
+    "S6-R4-F02"
   ],
   "review": {
-    "result": "CROSS_CHECKED",
-    "reviewer": "review (unabhängiger Subagent)",
-    "commit": "a0005ef4e62562a92b2c3576cc6497df41f3c483",
-    "full_review": "0b0c16f2f8e2b67cf2f82e8cd2278bee1ee89801",
-    "scope": "12 Commits, sechs S6-Dateien. 355 Schlüssel, 326 Entscheidungen, S7/S8, 63 Nachweisverweise für 55 Kriterien, beide PASS und sämtliche Zählungen bestätigt. Nachprüfung der 14 ergänzten Messzeilen in C01, alle 15 Fälle vollständig und plausibel. Zehn Annahmen und fünf erwartete Ablehnungen.",
-    "limits": "Unabhängige GitHub-Prüfung ohne eigene Laufzeitwiederholung. Windows-Bereinigung unbestätigt. Keine Betriebsfreigabe oder Bestätigung der Unvermeidbarkeit aller Restblockaden."
+    "result": "PENDING_REVIEW"
   },
-  "next": "D1–D4 entscheiden. Kein Folgeauftrag gestartet.",
+  "next": "D1–D6 klären. Keine weitere Phase gestartet.",
   "round1": {
     "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
     "activity": {
@@ -276,6 +273,232 @@
       "nova": "confirmed",
       "buster": "confirmed",
       "windows_contract": "unconfirmed after disconnect"
+    },
+    "review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "review (unabhängiger Subagent)",
+      "commit": "a0005ef4e62562a92b2c3576cc6497df41f3c483",
+      "full_review": "0b0c16f2f8e2b67cf2f82e8cd2278bee1ee89801",
+      "scope": "12 Commits, sechs S6-Dateien. 355 Schlüssel, 326 Entscheidungen, S7/S8, 63 Nachweisverweise für 55 Kriterien, beide PASS und sämtliche Zählungen bestätigt. Nachprüfung der 14 ergänzten Messzeilen in C01, alle 15 Fälle vollständig und plausibel. Zehn Annahmen und fünf erwartete Ablehnungen.",
+      "limits": "Unabhängige GitHub-Prüfung ohne eigene Laufzeitwiederholung. Windows-Bereinigung unbestätigt. Keine Betriebsfreigabe oder Bestätigung der Unvermeidbarkeit aller Restblockaden."
+    },
+    "proposed": {
+      "PASS": 23,
+      "FINDING": 8,
+      "BLOCKED": 324,
+      "N/A": 0
+    },
+    "revision": "046457ff47c95ebc4386645160bf6f3a6731421d"
+  },
+  "round4": {
+    "source": "046457ff47c95ebc4386645160bf6f3a6731421d",
+    "revision_D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "register_commit": "0d017675e011b7b95bd0f022c98868f6bf164e83",
+    "original": {
+      "PASS": 2738,
+      "FINDING": 1611,
+      "BLOCKED": 506,
+      "N/A": 170
+    },
+    "additional": {
+      "packages": 205,
+      "criteria": 2460,
+      "PASS": 1356,
+      "FINDING": 880,
+      "BLOCKED": 151,
+      "N/A": 73
+    },
+    "input": 475,
+    "probe_or_context_keys": 52,
+    "proposed": {
+      "BLOCKED": 457,
+      "FINDING": 11,
+      "PASS": 38
+    },
+    "new_original": {
+      "P2": 36,
+      "P1": 15,
+      "P3": 9,
+      "P4": 91
+    },
+    "new_proposed": {
+      "BLOCKED": 137,
+      "PASS": 11,
+      "FINDING": 3
+    },
+    "old_remaining": {
+      "P2": 30,
+      "P1": 15,
+      "P3": 103,
+      "P4": 172
+    },
+    "new_remaining": {
+      "P2": 30,
+      "P1": 10,
+      "P3": 6,
+      "P4": 91
+    },
+    "remaining": {
+      "P2": 60,
+      "P1": 25,
+      "P3": 109,
+      "P4": 263
+    },
+    "when": {
+      "Vor Wiederverwendung": 60,
+      "Vor Architekturentscheidung": 25,
+      "Während der Implementierung": 109,
+      "Nur bei tatsächlicher Übernahme erforderlich": 189,
+      "Vor Betriebsfreigabe": 74
+    },
+    "by_requirement": {
+      "BUILD": {
+        "P2": 23,
+        "P4": 143,
+        "P3": 21,
+        "P1": 1
+      },
+      "STREAM": {
+        "P1": 2,
+        "P3": 10,
+        "P2": 1
+      },
+      "LOCAL": {
+        "P3": 10,
+        "P4": 7,
+        "P2": 1
+      },
+      "POOLTEST": {
+        "P3": 16,
+        "P1": 4,
+        "P4": 8,
+        "P2": 6
+      },
+      "HOST": {
+        "P1": 11,
+        "P3": 12,
+        "P4": 7,
+        "P2": 15
+      },
+      "CONTAINER": {
+        "P3": 10,
+        "P4": 11,
+        "P2": 5
+      },
+      "PG": {
+        "P4": 5,
+        "P2": 5,
+        "P3": 10,
+        "P1": 2
+      },
+      "CHOICE": {
+        "P3": 8,
+        "P4": 4,
+        "P2": 1
+      },
+      "LAB": {
+        "P4": 73,
+        "P3": 12,
+        "P1": 5,
+        "P2": 3
+      },
+      "RUN": {
+        "P4": 5
+      }
+    },
+    "decisions": {
+      "D4": 2,
+      "D2": 9,
+      "D1": 7,
+      "D3": 4,
+      "D5": 2,
+      "D6": 1
+    },
+    "changes": {
+      "A11-P012/K06": [
+        "PASS",
+        "R4-E1"
+      ],
+      "A12-P012/K06": [
+        "PASS",
+        "R4-E2"
+      ],
+      "A14-P009/K06": [
+        "PASS",
+        "R4-E3"
+      ],
+      "A12-P002/K03": [
+        "PASS",
+        "R4-B1"
+      ],
+      "A12-P002/K10": [
+        "PASS",
+        "R4-B1"
+      ],
+      "A14-P007/K06": [
+        "PASS",
+        "R4-B2"
+      ],
+      "A14-P007/K12": [
+        "PASS",
+        "R4-B2"
+      ],
+      "A12-P009/K10": [
+        "PASS",
+        "R4-B3"
+      ],
+      "A04-P015/K10": [
+        "PASS",
+        "R4-B3"
+      ],
+      "A04-P015/K11": [
+        "PASS",
+        "R4-B3"
+      ],
+      "A04-P011/K06": [
+        "PASS",
+        "R4-B4"
+      ],
+      "A04-P011/K10": [
+        "PASS",
+        "R4-B4"
+      ],
+      "A12-P005/K04": [
+        "FINDING",
+        "R4-B5"
+      ],
+      "A13-P009/K08": [
+        "PASS",
+        "R4-B6"
+      ],
+      "A12-P007/K09": [
+        "FINDING",
+        "R4-B7"
+      ],
+      "A14-P005/K09": [
+        "PASS",
+        "R4-B8"
+      ],
+      "A14-P005/K12": [
+        "PASS",
+        "R4-B8"
+      ],
+      "A21-P016/K06": [
+        "FINDING",
+        "R4-G1"
+      ]
+    },
+    "new_independent_findings": 2,
+    "cleanup": {
+      "nova": "confirmed",
+      "buster": "confirmed",
+      "windows_contract": "confirmed R4",
+      "windows_main": "confirmed",
+      "windows_linux": "confirmed"
+    },
+    "s8": {
+      "A21-P016/K06": "FINDING R4-G1, gleiche Ursache",
+      "A21-P008/K10": "PASS → FINDING R4-G3, ausserhalb Inventar"
     }
   }
 }
