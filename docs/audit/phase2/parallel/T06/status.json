@@ -1,0 +1,241 @@
+{
+  "strand": "T06",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "predecessors": [
+    "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+    "6b644b6e15077df8999b29751d6e81c62560f827",
+    "9c66b7efaf47949de257775dee3224b9e8411854",
+    "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+    "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+  ],
+  "gate": "205 eindeutige CROSS_CHECKED, S1–S5 41/41/42/41/40. review.result CROSS_CHECKED, review.commit=evidence_commit. 205 Berichte bytegleich am Beleg und Branch, Heads identisch zu Vorgaben. HANDOVER S6–S8 separat, keine Übernahme. D, nicht main.",
+  "packages": [
+    {
+      "id": "A22-P016",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P016.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P024",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P024.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P027",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P027.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P036",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P036.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P038",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P038.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P046",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P046.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P057",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P057.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P066",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P066.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P076",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P076.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P091",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P091.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P096",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P096.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P101",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P101.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P109",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P109.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P116",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P116.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P152",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T06/A22-P152.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "review": {
+        "reviewer": "Iris",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    }
+  ],
+  "next_package": "A22-P016"
+}
