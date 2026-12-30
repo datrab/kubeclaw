@@ -337,10 +337,15 @@
     },
     {
       "id": "A11-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A11-P007.md",
       "evidence_commit": "9cd9461fb294ffca837d151b227edf081e540c24",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "9cd9461fb294ffca837d151b227edf081e540c24",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A11-P007 9cd9461fb294ffca837d151b227edf081e540c24 und A11-P014 872fce6001f166c26ce5d5b7670dc2d67b1360bc, einschliesslich P018 unverändert. A11 36 Dateien, 5096 Zeilen, 267863 Bytes, K je Paket 5/7/0/0, 9/3/0/0, 7/5/0/0. Buster 26.15.0, 156 D-OIDs, 22 Tests einzeln durchlaufen inkl. Audit, Revalidierung, Echo, Stage und Simplification. Verbot eigenes verdict und SIM002 Selbstrekursion high bestätigt. AC05 getrennte eigene Kopie mit 192 D-OIDs und geprüften Skripten. Beide passed, alle drei Digests, 1455/396/207 Bytes und Korrelation exakt gleich, dreimal ARTIFACT_REFERENCE_CORRUPT bei fremder Nummer. DELIVERY-OUTPUTS-001 bleibt VERIFY. P007 AC03/04 Quittungen und Kontext, P014 Gate-Fehler und Locale-Matrix nur am Code geprüft. Keine Modell- oder Providerjobs. A11 als Gruppe bestätigt. Eigene Kopie entfernt, a10 informiert."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -359,10 +364,15 @@
     },
     {
       "id": "A11-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A11-P014.md",
       "evidence_commit": "872fce6001f166c26ce5d5b7670dc2d67b1360bc",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "872fce6001f166c26ce5d5b7670dc2d67b1360bc",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A11-P007 9cd9461fb294ffca837d151b227edf081e540c24 und A11-P014 872fce6001f166c26ce5d5b7670dc2d67b1360bc, einschliesslich P018 unverändert. A11 36 Dateien, 5096 Zeilen, 267863 Bytes, K je Paket 5/7/0/0, 9/3/0/0, 7/5/0/0. Buster 26.15.0, 156 D-OIDs, 22 Tests einzeln durchlaufen inkl. Audit, Revalidierung, Echo, Stage und Simplification. Verbot eigenes verdict und SIM002 Selbstrekursion high bestätigt. AC05 getrennte eigene Kopie mit 192 D-OIDs und geprüften Skripten. Beide passed, alle drei Digests, 1455/396/207 Bytes und Korrelation exakt gleich, dreimal ARTIFACT_REFERENCE_CORRUPT bei fremder Nummer. DELIVERY-OUTPUTS-001 bleibt VERIFY. P007 AC03/04 Quittungen und Kontext, P014 Gate-Fehler und Locale-Matrix nur am Code geprüft. Keine Modell- oder Providerjobs. A11 als Gruppe bestätigt. Eigene Kopie entfernt, a10 informiert."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -1831,7 +1841,7 @@
       "review": null
     }
   ],
-  "next": "A11 Gegenprüfung, A13 wartet auf A12-P007 und A12-P008 in S2.",
+  "next": "A13 erst nach A12 aller fünf Stränge.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1843,17 +1853,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 421,
-    "packages": 79,
-    "lines": 503841,
-    "bytes": 18806159,
+    "files": 445,
+    "packages": 81,
+    "lines": 508086,
+    "bytes": 19026739,
     "criteria": {
-      "PASS": 431,
-      "FINDING": 283,
+      "PASS": 445,
+      "FINDING": 293,
       "BLOCKED": 205,
       "N/A": 29
     },
-    "findings": 90
+    "findings": 95
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -4383,5 +4393,55 @@
     ],
     "result": "A09 und A10 20/20 eindeutig bestätigt, Belegvergleiche ohne Berichtsänderungen."
   },
-  "final_review_A12": "CROSS_CHECKED A12 gesamt. P002 0941741a13d66cce8186f0248ec3a46441272492, P009 356e9c8db4bdee8f95618b83ba882f485af2e6ae, P005 932564017f192b1447e75cb29e2a4b758424bb74. Berichte P002/P009 unverändert am letzten Stand. 21 D-OIDs, 2199 Zeilen, 139193 Bytes, drei Einheiten, Register, neun F-IDs, PCR-BUSTER-ENGINE-004 VERIFY. K01–12 je Paket P002 5/4/3/0, P009 8/3/1/0, P005 2/7/3/0, gesamt 15/14/7/0 PASS/FINDING/BLOCKED/N/A. Buster Node 26.15.0 eigener D-Invoker mit echtem js-yaml, Test-Setup und injiziertem execute, ungenutzte Prozess-/SDK-Importe ersetzt. AC125-B bestätigt, Ready-Pod a und b ergeben beide ok:true, podCount 1, Image a, Digest 70b3…178c. AC125-D Skalar diagnosed/null abgelehnt, Array und inconclusive/hypothesis akzeptiert. Pod-Readiness und Ablauf lokal geprüft. P009 provider-capabilities 6 Checks Buster, Windows ohne Abschluss abgebrochen. Terminal-Workspace 3/6, AC-R beide nativen Fälle auf Buster und extrahierte recover-Methode mit Double bestätigt. Nur running/cancelling gelesen, keine Quieszenz. Kein Realneustart, übrige Prozessgruppen-/Cleanup-Proben, vollständiger Diagnosetest, AC125-C und native Betriebsrechte nicht wiederholt. Keine Beanstandung."
+  "final_review_A12": "CROSS_CHECKED A12 gesamt. P002 0941741a13d66cce8186f0248ec3a46441272492, P009 356e9c8db4bdee8f95618b83ba882f485af2e6ae, P005 932564017f192b1447e75cb29e2a4b758424bb74. Berichte P002/P009 unverändert am letzten Stand. 21 D-OIDs, 2199 Zeilen, 139193 Bytes, drei Einheiten, Register, neun F-IDs, PCR-BUSTER-ENGINE-004 VERIFY. K01–12 je Paket P002 5/4/3/0, P009 8/3/1/0, P005 2/7/3/0, gesamt 15/14/7/0 PASS/FINDING/BLOCKED/N/A. Buster Node 26.15.0 eigener D-Invoker mit echtem js-yaml, Test-Setup und injiziertem execute, ungenutzte Prozess-/SDK-Importe ersetzt. AC125-B bestätigt, Ready-Pod a und b ergeben beide ok:true, podCount 1, Image a, Digest 70b3…178c. AC125-D Skalar diagnosed/null abgelehnt, Array und inconclusive/hypothesis akzeptiert. Pod-Readiness und Ablauf lokal geprüft. P009 provider-capabilities 6 Checks Buster, Windows ohne Abschluss abgebrochen. Terminal-Workspace 3/6, AC-R beide nativen Fälle auf Buster und extrahierte recover-Methode mit Double bestätigt. Nur running/cancelling gelesen, keine Quieszenz. Kein Realneustart, übrige Prozessgruppen-/Cleanup-Proben, vollständiger Diagnosetest, AC125-C und native Betriebsrechte nicht wiederholt. Keine Beanstandung.",
+  "final_review_A11": "CROSS_CHECKED A11-P007 9cd9461fb294ffca837d151b227edf081e540c24 und A11-P014 872fce6001f166c26ce5d5b7670dc2d67b1360bc, einschliesslich P018 unverändert. A11 36 Dateien, 5096 Zeilen, 267863 Bytes, K je Paket 5/7/0/0, 9/3/0/0, 7/5/0/0. Buster 26.15.0, 156 D-OIDs, 22 Tests einzeln durchlaufen inkl. Audit, Revalidierung, Echo, Stage und Simplification. Verbot eigenes verdict und SIM002 Selbstrekursion high bestätigt. AC05 getrennte eigene Kopie mit 192 D-OIDs und geprüften Skripten. Beide passed, alle drei Digests, 1455/396/207 Bytes und Korrelation exakt gleich, dreimal ARTIFACT_REFERENCE_CORRUPT bei fremder Nummer. DELIVERY-OUTPUTS-001 bleibt VERIFY. P007 AC03/04 Quittungen und Kontext, P014 Gate-Fehler und Locale-Matrix nur am Code geprüft. Keine Modell- oder Providerjobs. A11 als Gruppe bestätigt. Eigene Kopie entfernt, a10 informiert.",
+  "counts_A10_A14": {
+    "A10": {
+      "packages": 1,
+      "files": 12,
+      "lines": 976,
+      "bytes": 48862,
+      "findings": 3,
+      "criteria": {
+        "PASS": 6,
+        "FINDING": 6
+      }
+    },
+    "A11": {
+      "packages": 3,
+      "files": 36,
+      "lines": 5096,
+      "bytes": 267863,
+      "findings": 6,
+      "criteria": {
+        "PASS": 21,
+        "FINDING": 15
+      }
+    },
+    "A12": {
+      "packages": 3,
+      "files": 21,
+      "lines": 2199,
+      "bytes": 139193,
+      "findings": 9,
+      "criteria": {
+        "PASS": 15,
+        "BLOCKED": 7,
+        "FINDING": 14
+      }
+    },
+    "A14": {
+      "packages": 2,
+      "files": 12,
+      "lines": 2409,
+      "bytes": 74674,
+      "findings": 3,
+      "criteria": {
+        "PASS": 11,
+        "FINDING": 8,
+        "BLOCKED": 3,
+        "N/A": 2
+      }
+    }
+  }
 }
