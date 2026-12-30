@@ -163,79 +163,180 @@
     },
     {
       "id": "A22-P096",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P096.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS"
+      ],
+      "blocked": [
+        "K08",
+        "K11"
+      ],
+      "questions": [
+        "- K08 BLOCKED · D und B zeigen Prüfabsicht, tatsächlicher Grant-Entzug offen, YAML-Lauf siehe E, Wiedereinstieg oben.",
+        "- K11 BLOCKED · D Includes vollständig, Typcheck und realer Providerübergang C nicht ausgeführt, siehe Grenze."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-Blobs, 3254 Zeilen, alle 60 K-Werte, 5 IDs inkl. F02 und Teilregister geprüft. Node 24.24.0 unabhängig wiederholt AC096-B null ETIMEDOUT, AC101-C EADDRINUSE, AC109-C Diamond/Parser, AC116-A/B PNG, Mutation und Version, AC152-A alle vier Hashpaare. AC109-D vier Prädikate leer/korrekt/failed/doppelt → true/true/false/true, AC096-E Kontext beider Workflow-Zeilen und AC152-C 404 bestätigt. Nicht wiederholt: Linux-Läufe E, Observer/Provider-Simulationen, OCI/Reset/Health, Ops-Publikation, Captures, PG/Helm/CI/Live, historische CLI. Keine fachliche Korrektur erforderlich."
       }
     },
     {
       "id": "A22-P101",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P101.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "questions": [
+        "- K06 BLOCKED · D Originalskripte und Restore-Erwartungen geprüft, Wiederherstellbarkeit nicht gelaufen.",
+        "- K08 BLOCKED · B isolierte Pfadablehnung bestätigt, Symlink in E nachgeholt, effektive Rollen und Netztrennung offen."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-Blobs, 3254 Zeilen, alle 60 K-Werte, 5 IDs inkl. F02 und Teilregister geprüft. Node 24.24.0 unabhängig wiederholt AC096-B null ETIMEDOUT, AC101-C EADDRINUSE, AC109-C Diamond/Parser, AC116-A/B PNG, Mutation und Version, AC152-A alle vier Hashpaare. AC109-D vier Prädikate leer/korrekt/failed/doppelt → true/true/false/true, AC096-E Kontext beider Workflow-Zeilen und AC152-C 404 bestätigt. Nicht wiederholt: Linux-Läufe E, Observer/Provider-Simulationen, OCI/Reset/Health, Ops-Publikation, Captures, PG/Helm/CI/Live, historische CLI. Keine fachliche Korrektur erforderlich."
       }
     },
     {
       "id": "A22-P109",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P109.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "questions": [
+        "- K08 BLOCKED · A/B prüfen lokale Einschränkung, reale Berechtigungsgrenze offen wie oben."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-Blobs, 3254 Zeilen, alle 60 K-Werte, 5 IDs inkl. F02 und Teilregister geprüft. Node 24.24.0 unabhängig wiederholt AC096-B null ETIMEDOUT, AC101-C EADDRINUSE, AC109-C Diamond/Parser, AC116-A/B PNG, Mutation und Version, AC152-A alle vier Hashpaare. AC109-D vier Prädikate leer/korrekt/failed/doppelt → true/true/false/true, AC096-E Kontext beider Workflow-Zeilen und AC152-C 404 bestätigt. Nicht wiederholt: Linux-Läufe E, Observer/Provider-Simulationen, OCI/Reset/Health, Ops-Publikation, Captures, PG/Helm/CI/Live, historische CLI. Keine fachliche Korrektur erforderlich."
       }
     },
     {
       "id": "A22-P116",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P116.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "questions": [
+        "- K09 BLOCKED · C keine belegte wiederholbare Aufnahme mit identischer Umgebung. Aufwand oder Pixelstabilität nicht aus der PNG-Grösse ableiten."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-Blobs, 3254 Zeilen, alle 60 K-Werte, 5 IDs inkl. F02 und Teilregister geprüft. Node 24.24.0 unabhängig wiederholt AC096-B null ETIMEDOUT, AC101-C EADDRINUSE, AC109-C Diamond/Parser, AC116-A/B PNG, Mutation und Version, AC152-A alle vier Hashpaare. AC109-D vier Prädikate leer/korrekt/failed/doppelt → true/true/false/true, AC096-E Kontext beider Workflow-Zeilen und AC152-C 404 bestätigt. Nicht wiederholt: Linux-Läufe E, Observer/Provider-Simulationen, OCI/Reset/Health, Ops-Publikation, Captures, PG/Helm/CI/Live, historische CLI. Keine fachliche Korrektur erforderlich."
       }
     },
     {
       "id": "A22-P152",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A22-P152.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "questions": [],
+      "evidence_commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "questions": [
+        "- K06 BLOCKED · B/C keine gelaufene Wiederaufnahme, Wiedereinstieg und Konsequenz oben."
+      ],
       "review": {
         "reviewer": "Iris",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "4fef00199b56ab32badad0f0a42955b65611849e",
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-Blobs, 3254 Zeilen, alle 60 K-Werte, 5 IDs inkl. F02 und Teilregister geprüft. Node 24.24.0 unabhängig wiederholt AC096-B null ETIMEDOUT, AC101-C EADDRINUSE, AC109-C Diamond/Parser, AC116-A/B PNG, Mutation und Version, AC152-A alle vier Hashpaare. AC109-D vier Prädikate leer/korrekt/failed/doppelt → true/true/false/true, AC096-E Kontext beider Workflow-Zeilen und AC152-C 404 bestätigt. Nicht wiederholt: Linux-Läufe E, Observer/Provider-Simulationen, OCI/Reset/Health, Ops-Publikation, Captures, PG/Helm/CI/Live, historische CLI. Keine fachliche Korrektur erforderlich."
       }
     }
   ],
-  "next_package": "A22-P016"
+  "next_package": "A22-P016",
+  "counts": {
+    "packages": 5,
+    "files": 35,
+    "lines": 3254,
+    "units": 5,
+    "criteria": 60,
+    "PASS": 39,
+    "FINDING": 12,
+    "BLOCKED": 7,
+    "N/A": 2,
+    "findings": 5
+  }
 }
