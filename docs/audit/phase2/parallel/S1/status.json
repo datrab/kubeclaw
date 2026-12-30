@@ -400,10 +400,15 @@
     },
     {
       "id": "A12-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A12-P005.md",
       "evidence_commit": "932564017f192b1447e75cb29e2a4b758424bb74",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "932564017f192b1447e75cb29e2a4b758424bb74",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A12 gesamt. P002 0941741a13d66cce8186f0248ec3a46441272492, P009 356e9c8db4bdee8f95618b83ba882f485af2e6ae, P005 932564017f192b1447e75cb29e2a4b758424bb74. Berichte P002/P009 unverändert am letzten Stand. 21 D-OIDs, 2199 Zeilen, 139193 Bytes, drei Einheiten, Register, neun F-IDs, PCR-BUSTER-ENGINE-004 VERIFY. K01–12 je Paket P002 5/4/3/0, P009 8/3/1/0, P005 2/7/3/0, gesamt 15/14/7/0 PASS/FINDING/BLOCKED/N/A. Buster Node 26.15.0 eigener D-Invoker mit echtem js-yaml, Test-Setup und injiziertem execute, ungenutzte Prozess-/SDK-Importe ersetzt. AC125-B bestätigt, Ready-Pod a und b ergeben beide ok:true, podCount 1, Image a, Digest 70b3…178c. AC125-D Skalar diagnosed/null abgelehnt, Array und inconclusive/hypothesis akzeptiert. Pod-Readiness und Ablauf lokal geprüft. P009 provider-capabilities 6 Checks Buster, Windows ohne Abschluss abgebrochen. Terminal-Workspace 3/6, AC-R beide nativen Fälle auf Buster und extrahierte recover-Methode mit Double bestätigt. Nur running/cancelling gelesen, keine Quieszenz. Kein Realneustart, übrige Prozessgruppen-/Cleanup-Proben, vollständiger Diagnosetest, AC125-C und native Betriebsrechte nicht wiederholt. Keine Beanstandung."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -422,10 +427,15 @@
     },
     {
       "id": "A12-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A12-P009.md",
       "evidence_commit": "356e9c8db4bdee8f95618b83ba882f485af2e6ae",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "356e9c8db4bdee8f95618b83ba882f485af2e6ae",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A12 gesamt. P002 0941741a13d66cce8186f0248ec3a46441272492, P009 356e9c8db4bdee8f95618b83ba882f485af2e6ae, P005 932564017f192b1447e75cb29e2a4b758424bb74. Berichte P002/P009 unverändert am letzten Stand. 21 D-OIDs, 2199 Zeilen, 139193 Bytes, drei Einheiten, Register, neun F-IDs, PCR-BUSTER-ENGINE-004 VERIFY. K01–12 je Paket P002 5/4/3/0, P009 8/3/1/0, P005 2/7/3/0, gesamt 15/14/7/0 PASS/FINDING/BLOCKED/N/A. Buster Node 26.15.0 eigener D-Invoker mit echtem js-yaml, Test-Setup und injiziertem execute, ungenutzte Prozess-/SDK-Importe ersetzt. AC125-B bestätigt, Ready-Pod a und b ergeben beide ok:true, podCount 1, Image a, Digest 70b3…178c. AC125-D Skalar diagnosed/null abgelehnt, Array und inconclusive/hypothesis akzeptiert. Pod-Readiness und Ablauf lokal geprüft. P009 provider-capabilities 6 Checks Buster, Windows ohne Abschluss abgebrochen. Terminal-Workspace 3/6, AC-R beide nativen Fälle auf Buster und extrahierte recover-Methode mit Double bestätigt. Nur running/cancelling gelesen, keine Quieszenz. Kein Realneustart, übrige Prozessgruppen-/Cleanup-Proben, vollständiger Diagnosetest, AC125-C und native Betriebsrechte nicht wiederholt. Keine Beanstandung."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -1786,7 +1796,7 @@
       "review": null
     }
   ],
-  "next": "A12 Schlussprüfung. A11-P007/014 und Gegenprüfung. A13 erst nach A12.",
+  "next": "A11 abschliessen. A13 nach A12 aller Stränge.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1798,17 +1808,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 393,
-    "packages": 76,
-    "lines": 500860,
-    "bytes": 18622306,
+    "files": 409,
+    "packages": 78,
+    "lines": 502990,
+    "bytes": 18758876,
     "criteria": {
-      "PASS": 414,
-      "FINDING": 268,
-      "BLOCKED": 201,
+      "PASS": 424,
+      "FINDING": 278,
+      "BLOCKED": 205,
       "N/A": 29
     },
-    "findings": 83
+    "findings": 89
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -4337,5 +4347,6 @@
       "audit/p2-7c07daa1-s5"
     ],
     "result": "A09 und A10 20/20 eindeutig bestätigt, Belegvergleiche ohne Berichtsänderungen."
-  }
+  },
+  "final_review_A12": "CROSS_CHECKED A12 gesamt. P002 0941741a13d66cce8186f0248ec3a46441272492, P009 356e9c8db4bdee8f95618b83ba882f485af2e6ae, P005 932564017f192b1447e75cb29e2a4b758424bb74. Berichte P002/P009 unverändert am letzten Stand. 21 D-OIDs, 2199 Zeilen, 139193 Bytes, drei Einheiten, Register, neun F-IDs, PCR-BUSTER-ENGINE-004 VERIFY. K01–12 je Paket P002 5/4/3/0, P009 8/3/1/0, P005 2/7/3/0, gesamt 15/14/7/0 PASS/FINDING/BLOCKED/N/A. Buster Node 26.15.0 eigener D-Invoker mit echtem js-yaml, Test-Setup und injiziertem execute, ungenutzte Prozess-/SDK-Importe ersetzt. AC125-B bestätigt, Ready-Pod a und b ergeben beide ok:true, podCount 1, Image a, Digest 70b3…178c. AC125-D Skalar diagnosed/null abgelehnt, Array und inconclusive/hypothesis akzeptiert. Pod-Readiness und Ablauf lokal geprüft. P009 provider-capabilities 6 Checks Buster, Windows ohne Abschluss abgebrochen. Terminal-Workspace 3/6, AC-R beide nativen Fälle auf Buster und extrahierte recover-Methode mit Double bestätigt. Nur running/cancelling gelesen, keine Quieszenz. Kein Realneustart, übrige Prozessgruppen-/Cleanup-Proben, vollständiger Diagnosetest, AC125-C und native Betriebsrechte nicht wiederholt. Keine Beanstandung."
 }
