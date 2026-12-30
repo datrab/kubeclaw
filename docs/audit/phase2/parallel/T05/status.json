@@ -33,7 +33,7 @@
       "id": "A22-P012",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P012.md",
-      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -52,20 +52,20 @@
         "K10"
       ],
       "remaining": [
-        "K10 BLOCKED Vollständige Originalkette offen, siehe AC012-E. B–D bestätigen sechs gezielt ausgewählte Tests mit reduziertem Graph."
+        "- K10 BLOCKED Vollständige Originalkette offen, siehe AC012-E. B–D bestätigen sechs gezielt ausgewählte Tests mit reduziertem Graph."
       ],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
       }
     },
     {
       "id": "A22-P019",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P019.md",
-      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -84,9 +84,9 @@
       "remaining": [],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
       }
     },
     {
@@ -110,7 +110,7 @@
       "id": "A22-P034",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P034.md",
-      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -129,9 +129,9 @@
       "remaining": [],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
       }
     },
     {
@@ -172,7 +172,7 @@
       "id": "A22-P077",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P077.md",
-      "evidence_commit": "7d39e1c12cd5b40147e64da872e15ff70b662792",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -192,14 +192,14 @@
         "K11"
       ],
       "remaining": [
-        "K06 BLOCKED Commit L14–17 vor invoke L21. Der Mock beweist keine Wiederaufnahme nach fehlender Quittung. Nachlauf C für Doppelbuchung erforderlich.",
-        "K11 BLOCKED Die production artifact reference ist im Mock ersetzt. Fehlende Sandbox und Workspace verhindern die Entscheidung über Persistenz und Neubuchung, siehe C."
+        "- K06 BLOCKED Commit L14–17 vor invoke L21. Der Mock beweist keine Wiederaufnahme nach fehlender Quittung. Nachlauf C für Doppelbuchung erforderlich.",
+        "- K11 BLOCKED Die production artifact reference ist im Mock ersetzt. Fehlende Sandbox und Workspace verhindern die Entscheidung über Persistenz und Neubuchung, siehe C."
       ],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "7d39e1c12cd5b40147e64da872e15ff70b662792",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 124 Zeilen, 3 Einheiten, 36 K (25 PASS, 2 FINDING, 4 BLOCKED, 5 N/A), zwei neue IDs. CSV inkl. voriger Zeilen konsistent. Wiederholt 8/8 historische Blob- und Inhaltspaare, Git source mit retry/failed/passed und Mock, D-Shardauswahl, Originalparser dreimal vollständig und sechs Ablehnungen, sieben Producer-OIDs, v1-Digests en/sv, fehlende Herkunftspfade. Nicht wiederholt vollständige Fünfersequenz, Altproduzent und Hardlink-Ersatz, native Locale-Matrix, integrierter Core/Adapter-Replay. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 124 Zeilen, 3 Einheiten, 36 K (25 PASS, 2 FINDING, 4 BLOCKED, 5 N/A), zwei neue IDs. CSV inkl. voriger Zeilen konsistent. Wiederholt 8/8 historische Blob- und Inhaltspaare, Git source mit retry/failed/passed und Mock, D-Shardauswahl, Originalparser dreimal vollständig und sechs Ablehnungen, sieben Producer-OIDs, v1-Digests en/sv, fehlende Herkunftspfade. Nicht wiederholt vollständige Fünfersequenz, Altproduzent und Hardlink-Ersatz, native Locale-Matrix, integrierter Core/Adapter-Replay. Keine Beanstandung."
       }
     },
     {
@@ -223,7 +223,7 @@
       "id": "A22-P092",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P092.md",
-      "evidence_commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -243,14 +243,14 @@
         "K08"
       ],
       "remaining": [
-        "K06 BLOCKED AC092-F. Eingangsbindung in E geprüft, der erzwungene Abbruch mit genau einer Quittierung und kontrollierter Wiederaufnahme ist ohne vollständige lokale Installation nicht bestätigt.",
-        "K08 BLOCKED AC092-F. Ablehnungen für fremde Zuordnung in E und unpassende Worker-Bindung in A sind positive Teilbelege. Die vollständigen Lease- und Grant-Kontrollen der Pluginfälle sind in D nicht bis zur Fallmenge ausführbar."
+        "- K06 BLOCKED AC092-F. Eingangsbindung in E geprüft, der erzwungene Abbruch mit genau einer Quittierung und kontrollierter Wiederaufnahme ist ohne vollständige lokale Installation nicht bestätigt.",
+        "- K08 BLOCKED AC092-F. Ablehnungen für fremde Zuordnung in E und unpassende Worker-Bindung in A sind positive Teilbelege. Die vollständigen Lease- und Grant-Kontrollen der Pluginfälle sind in D nicht bis zur Fallmenge ausführbar."
       ],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "4f9a2f132032cf249a65dbf36cf60a26c31247d9",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 3677 Zeilen, 4 Einheiten, 48 K (28 PASS, 14 FINDING, 3 BLOCKED, 3 N/A), CSV-Köpfe, OIDs, 4 neue IDs, Q005/018/020/021 und Integrationsgrenzen geprüft. Wiederholt Swagger-Pin + granular/atomic, fehlende Map + Moduskonflikt, Windows 1/7 und POSIX 7/7, Worker-Digest und beide v4-buildRequest mit 2/4 Argumenten. Nicht wiederholt P012 vollständige Discovery, 32 Varianten und Shell-Patch, P019 Renderer, P034 genaue C-Mutationen, P092 Nova-Workerläufe, Parsermatrix, Generatorlauf und Checkpoint-CLI/Pluginlauf. Keine Beanstandung."
       }
     },
     {
@@ -325,7 +325,7 @@
       "id": "A22-P149",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P149.md",
-      "evidence_commit": "7d39e1c12cd5b40147e64da872e15ff70b662792",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -345,21 +345,21 @@
         "K11"
       ],
       "remaining": [
-        "K06 BLOCKED AC149-A bestätigt Integrität, kein vollständiger Replay. In Teilkopie fehlt coordinator.ts im Lauf, weitere Runtime-Abhängigkeiten siehe oben. C vor genau-einmal-Urteil.",
-        "K11 BLOCKED Tatsächliche Adapteraufrufe nach accepted und completed ohne installierte Runtime nicht beobachtet. AC149-C entscheidet über Wiederverwendung für Crash-Abnahme."
+        "- K06 BLOCKED AC149-A bestätigt Integrität, kein vollständiger Replay. In Teilkopie fehlt coordinator.ts im Lauf, weitere Runtime-Abhängigkeiten siehe oben. C vor genau-einmal-Urteil.",
+        "- K11 BLOCKED Tatsächliche Adapteraufrufe nach accepted und completed ohne installierte Runtime nicht beobachtet. AC149-C entscheidet über Wiederverwendung für Crash-Abnahme."
       ],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "7d39e1c12cd5b40147e64da872e15ff70b662792",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 124 Zeilen, 3 Einheiten, 36 K (25 PASS, 2 FINDING, 4 BLOCKED, 5 N/A), zwei neue IDs. CSV inkl. voriger Zeilen konsistent. Wiederholt 8/8 historische Blob- und Inhaltspaare, Git source mit retry/failed/passed und Mock, D-Shardauswahl, Originalparser dreimal vollständig und sechs Ablehnungen, sieben Producer-OIDs, v1-Digests en/sv, fehlende Herkunftspfade. Nicht wiederholt vollständige Fünfersequenz, Altproduzent und Hardlink-Ersatz, native Locale-Matrix, integrierter Core/Adapter-Replay. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 124 Zeilen, 3 Einheiten, 36 K (25 PASS, 2 FINDING, 4 BLOCKED, 5 N/A), zwei neue IDs. CSV inkl. voriger Zeilen konsistent. Wiederholt 8/8 historische Blob- und Inhaltspaare, Git source mit retry/failed/passed und Mock, D-Shardauswahl, Originalparser dreimal vollständig und sechs Ablehnungen, sieben Producer-OIDs, v1-Digests en/sv, fehlende Herkunftspfade. Nicht wiederholt vollständige Fünfersequenz, Altproduzent und Hardlink-Ersatz, native Locale-Matrix, integrierter Core/Adapter-Replay. Keine Beanstandung."
       }
     },
     {
       "id": "A22-P154",
       "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P154.md",
-      "evidence_commit": "7d39e1c12cd5b40147e64da872e15ff70b662792",
+      "evidence_commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
       "criteria": [
         "PASS",
         "PASS",
@@ -378,9 +378,9 @@
       "remaining": [],
       "review": {
         "reviewer": "kontrolle",
-        "commit": "7d39e1c12cd5b40147e64da872e15ff70b662792",
+        "commit": "4a9975db13828e68f2abc179acbfb77c812f55af",
         "result": "CROSS_CHECKED",
-        "scope": "12 D-Dateien, 124 Zeilen, 3 Einheiten, 36 K (25 PASS, 2 FINDING, 4 BLOCKED, 5 N/A), zwei neue IDs. CSV inkl. voriger Zeilen konsistent. Wiederholt 8/8 historische Blob- und Inhaltspaare, Git source mit retry/failed/passed und Mock, D-Shardauswahl, Originalparser dreimal vollständig und sechs Ablehnungen, sieben Producer-OIDs, v1-Digests en/sv, fehlende Herkunftspfade. Nicht wiederholt vollständige Fünfersequenz, Altproduzent und Hardlink-Ersatz, native Locale-Matrix, integrierter Core/Adapter-Replay. Keine Beanstandung."
+        "scope": "Alle sieben Berichte nach Entfernen der 84 Listenpräfixe exakt identisch mit 4f9a2f13 und 7d39e1c1. 24 Inventar- und sieben Paketzeilen nur REVIEWED und Belegpfade angepasst, findings.csv identisch. README-Regex 84/84, 53 PASS, 16 FINDING, 7 BLOCKED, 8 N/A. Keine neuen Läufe für reine Formatkorrektur. Bisheriger Prüfumfang folgt. 12 D-Dateien, 124 Zeilen, 3 Einheiten, 36 K (25 PASS, 2 FINDING, 4 BLOCKED, 5 N/A), zwei neue IDs. CSV inkl. voriger Zeilen konsistent. Wiederholt 8/8 historische Blob- und Inhaltspaare, Git source mit retry/failed/passed und Mock, D-Shardauswahl, Originalparser dreimal vollständig und sechs Ablehnungen, sieben Producer-OIDs, v1-Digests en/sv, fehlende Herkunftspfade. Nicht wiederholt vollständige Fünfersequenz, Altproduzent und Hardlink-Ersatz, native Locale-Matrix, integrierter Core/Adapter-Replay. Keine Beanstandung."
       }
     }
   ],
