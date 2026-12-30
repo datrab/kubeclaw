@@ -499,10 +499,15 @@
     },
     {
       "id": "A13-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A13-P005.md",
       "evidence_commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A13-P005 und P007 nach Korrektur 79d16e91e86d3446ff55d85a05c8d2e494691782, P014 bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c, P017 85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72. Einzige Änderung der beiden Berichte R494–538 vollständig und erfolgreich wiederholt, Beanstandung erledigt. K01–12 je Paket in genannter Reihenfolge 6/6/0/0, 3/9/0/0, 5/5/2/0, 7/4/1/0. 33 D-OIDs, 1325 Zeilen, 77051 Bytes, 12 Befunde. Windows eigene Kopie AC135-B/C, AC137-B/C/D und Providerteil E inkl. 4100 Bytes, AC13-L bestätigt. Beide neuen P1 reproduziert. Buster 26.15.0 alle drei zugeordneten Einzeltests, synthetisch AC14-A/B/C/E, AC17-C und beide AC17-B Loopback-Tests mit kubectl erfolgreich. AC14-D, AC17-D und Hostteil AC137-E am Code abgeglichen. Keine volle Registry- und Sandbox-Integration, keine externen Scans oder realen Deployments. Keine verbleibende Beanstandung."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -521,10 +526,15 @@
     },
     {
       "id": "A13-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A13-P007.md",
       "evidence_commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A13-P005 und P007 nach Korrektur 79d16e91e86d3446ff55d85a05c8d2e494691782, P014 bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c, P017 85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72. Einzige Änderung der beiden Berichte R494–538 vollständig und erfolgreich wiederholt, Beanstandung erledigt. K01–12 je Paket in genannter Reihenfolge 6/6/0/0, 3/9/0/0, 5/5/2/0, 7/4/1/0. 33 D-OIDs, 1325 Zeilen, 77051 Bytes, 12 Befunde. Windows eigene Kopie AC135-B/C, AC137-B/C/D und Providerteil E inkl. 4100 Bytes, AC13-L bestätigt. Beide neuen P1 reproduziert. Buster 26.15.0 alle drei zugeordneten Einzeltests, synthetisch AC14-A/B/C/E, AC17-C und beide AC17-B Loopback-Tests mit kubectl erfolgreich. AC14-D, AC17-D und Hostteil AC137-E am Code abgeglichen. Keine volle Registry- und Sandbox-Integration, keine externen Scans oder realen Deployments. Keine verbleibende Beanstandung."
+      },
       "criteria": [
         "PASS",
         "FINDING",
@@ -543,10 +553,15 @@
     },
     {
       "id": "A13-P014",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A13-P014.md",
       "evidence_commit": "bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A13-P005 und P007 nach Korrektur 79d16e91e86d3446ff55d85a05c8d2e494691782, P014 bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c, P017 85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72. Einzige Änderung der beiden Berichte R494–538 vollständig und erfolgreich wiederholt, Beanstandung erledigt. K01–12 je Paket in genannter Reihenfolge 6/6/0/0, 3/9/0/0, 5/5/2/0, 7/4/1/0. 33 D-OIDs, 1325 Zeilen, 77051 Bytes, 12 Befunde. Windows eigene Kopie AC135-B/C, AC137-B/C/D und Providerteil E inkl. 4100 Bytes, AC13-L bestätigt. Beide neuen P1 reproduziert. Buster 26.15.0 alle drei zugeordneten Einzeltests, synthetisch AC14-A/B/C/E, AC17-C und beide AC17-B Loopback-Tests mit kubectl erfolgreich. AC14-D, AC17-D und Hostteil AC137-E am Code abgeglichen. Keine volle Registry- und Sandbox-Integration, keine externen Scans oder realen Deployments. Keine verbleibende Beanstandung."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -565,10 +580,15 @@
     },
     {
       "id": "A13-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A13-P017.md",
       "evidence_commit": "85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A13-P005 und P007 nach Korrektur 79d16e91e86d3446ff55d85a05c8d2e494691782, P014 bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c, P017 85cbf8d9142c4513d1b8bea4b91bceb7ccf3cf72. Einzige Änderung der beiden Berichte R494–538 vollständig und erfolgreich wiederholt, Beanstandung erledigt. K01–12 je Paket in genannter Reihenfolge 6/6/0/0, 3/9/0/0, 5/5/2/0, 7/4/1/0. 33 D-OIDs, 1325 Zeilen, 77051 Bytes, 12 Befunde. Windows eigene Kopie AC135-B/C, AC137-B/C/D und Providerteil E inkl. 4100 Bytes, AC13-L bestätigt. Beide neuen P1 reproduziert. Buster 26.15.0 alle drei zugeordneten Einzeltests, synthetisch AC14-A/B/C/E, AC17-C und beide AC17-B Loopback-Tests mit kubectl erfolgreich. AC14-D, AC17-D und Hostteil AC137-E am Code abgeglichen. Keine volle Registry- und Sandbox-Integration, keine externen Scans oder realen Deployments. Keine verbleibende Beanstandung."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -1901,7 +1921,7 @@
       "review": null
     }
   ],
-  "next": "Unabhängiger Schlussabgleich A13 und Gesamtumfang der 13 S1-Pakete.",
+  "next": "HALT nach den 13 Paketen A10–A14. Keine weiteren Gebiete, keine Konsolidierung oder Gesamtfreigabe.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1913,19 +1933,19 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 445,
-    "packages": 81,
-    "lines": 508086,
-    "bytes": 19026739,
+    "files": 478,
+    "packages": 85,
+    "lines": 509411,
+    "bytes": 19103790,
     "criteria": {
-      "PASS": 445,
-      "FINDING": 293,
-      "BLOCKED": 205,
+      "PASS": 466,
+      "FINDING": 317,
+      "BLOCKED": 208,
       "N/A": 29
     },
-    "findings": 95
+    "findings": 107
   },
-  "state": "IN_PROGRESS",
+  "state": "CROSS_CHECKED",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -4490,6 +4510,18 @@
         "FINDING": 14
       }
     },
+    "A13": {
+      "packages": 4,
+      "files": 33,
+      "lines": 1325,
+      "bytes": 77051,
+      "findings": 12,
+      "criteria": {
+        "PASS": 21,
+        "FINDING": 24,
+        "BLOCKED": 3
+      }
+    },
     "A14": {
       "packages": 2,
       "files": 12,
@@ -4529,5 +4561,38 @@
     "reviewer": "review",
     "commit": "872fce6001f166c26ce5d5b7670dc2d67b1360bc",
     "scope": "Schlussabgleich an 872fce60: Alle neun Berichte A10/A11/A12/A14 und zugehörigen Inventar-, Paket- und Befundzeilen gegenüber Belegcommits unverändert. 9 Einheiten, 81 eindeutige D-Dateien, 10 680 Zeilen, 530 592 Bytes. 108 Kriterien = 53 PASS, 43 FINDING, 10 BLOCKED, 2 N/A. 21 neue eindeutige Befunde (3 P1, 15 P2, 3 P3), bestehende Q001 separat. Status nach Sicherung erwartet S1 kumulativ 81 Pakete, 445 Dateien, 508086 Zeilen, 19026739 Bytes, 445/293/205/29, 95 neue Befunde. Keine Beanstandung."
+  },
+  "delivery_A10_A14": {
+    "scope": [
+      "A10-P001",
+      "A11-P007",
+      "A11-P014",
+      "A11-P018",
+      "A12-P002",
+      "A12-P005",
+      "A12-P009",
+      "A13-P005",
+      "A13-P007",
+      "A13-P014",
+      "A13-P017",
+      "A14-P001",
+      "A14-P004"
+    ],
+    "review": {
+      "reviewer": "review",
+      "result": "CROSS_CHECKED",
+      "commit": "79d16e91e86d3446ff55d85a05c8d2e494691782",
+      "scope": "Unabhängiges Schlussurteil S1 an 79d16e91e86d3446ff55d85a05c8d2e494691782: CROSS_CHECKED für die 13 beauftragten Pakete. Alle 13 Berichte und Paket-, Inventar-, Befundzeilen gegenüber ihren gültigen Belegcommits identisch, beide VERIFY-Verweise unverändert. 13 Einheiten, 114 eindeutige Dateien mit D-OIDs, 12005 Zeilen, 607643 Bytes. 156 Kriterien = 74 PASS, 67 FINDING, 13 BLOCKED, 2 N/A. 33 eindeutige neue F-IDs (5 P1, 25 P2, 3 P3), Q001 separat bestehend. Erwarteter kumulativer Status S1 nach Eintrag 85 Pakete, 478 Dateien, 509411 Zeilen, 19103790 Bytes, 466/317/208/29, 107 Findings. Keine technische Freigabe. Eigene temporäre Kopien entfernt."
+    },
+    "heads_before_status": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "ae155b027b878603d8168cd9b0152c967f895708",
+      "77767165b908d904c6348c09318573d543c5d4d1",
+      "6b644b6e15077df8999b29751d6e81c62560f827",
+      "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
+      "61beba7bf487bddd98498672907c814d720e74ea",
+      "a4b3617ea63f41e15b263af0af7fe4d7a2fc38b6"
+    ],
+    "remaining": "13 technische BLOCKED laut K-Tabellen. PCR-BUSTER-ENGINE-004 und DELIVERY-OUTPUTS-001 VERIFY. Q001 bestehend."
   }
 }
