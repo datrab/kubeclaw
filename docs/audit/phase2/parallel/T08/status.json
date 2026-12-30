@@ -15,13 +15,31 @@
   "packages": [
     {
       "id": "A22-P002",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P002.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "remaining": "KEEP für das reproduzierte Bild. IMPROVE für gemeinsame, überprüfte Veröffentlichung des Paars mit expliziter v2-Freigabe und einem lokalen Preflight-Test vor dem Remotejob. Wer bestätigt die Browserversion und liefert für DELIVERY-E2E-001 den korrelierten Live-Beleg?",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     },
     {
       "id": "A22-P009",
@@ -75,23 +93,64 @@
     },
     {
       "id": "A22-P062",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P062.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "IMPROVE. Zuerst klären, welche Operator- und historischen Sprachzusagen der Reader noch schuldet. Diese Tests beim zuständigen Einstieg registrieren, historische Fälle mit expliziten Git-Objekten trennen. AC-Link und die Wert-Gegenproben behalten. Keine pauschale Löschung oder Übernahme aller Altpfade.",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     },
     {
       "id": "A22-P065",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P065.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "4728a613fb4a41e1cd1a8f4801eacf36a3b357de",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
+      "remaining": "IMPROVE. Vor Reserve und Spool-Eröffnung die erlaubten Modi prüfen. Bereitschaft als vollständige Zeile gegen Exit und Frist abwarten, bei Fehler das Kind im Elternprozess schliessen. Journal- und Kernelproben behalten. Welche isolierte Linux-Umgebung liefert das fehlende Signal- und Ressourcenprotokoll?",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     },
     {
       "id": "A22-P093",
@@ -135,44 +194,131 @@
     },
     {
       "id": "A22-P150",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P150.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "IMPROVE. Vor dem Import die erwartete Pfadmenge samt Eindeutigkeit prüfen. Archiv behalten, bis kein unterstütztes Journal mehr alte Operationen enthält. Bleiben alle Präfixe unter Linux stabil?",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     },
     {
       "id": "A22-P151",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P151.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "remaining": "IMPROVE. Die zwei realen Teilprüfungen mit ihrer Reichweite dokumentieren. Für eine vollständige Migrationszusage den alten Vergleich als versionierten Test verfügbar machen. Welcher frühere Run muss heute noch durch das CLI fortsetzbar sein?",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     },
     {
       "id": "A22-P153",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P153.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "603517cccadf3cc8142cbf50830fa3a956e700cc",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "VERIFY. Originalbytes als Vergleichsbasis behalten. Verlangt der unterstützte Versionsbereich noch eine echte Alt-CLI? Erst nach Klärung über den Archivumfang entscheiden.",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     },
     {
       "id": "A22-P155",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T08/A22-P155.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "b7ec245d3837f40077f8bfb1f5b459ee896b2ac0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "remaining": "KEEP für das Paar, IMPROVE für den Verbraucher und die Herkunftsangabe. Die historische Erzeugung ist über die angegebene Ablage nicht vollständig nachspielbar. Wo wird der Rohbeleg dauerhaft versioniert?",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": "PENDING_REVIEW",
+        "scope": "Unabhängige Kontrolle am Belegcommit ausstehend"
+      }
     }
   ],
-  "next": "A22-P150,151,153,155"
+  "next": "A22-P002",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "delta": "D → main 4 Commits, 39 Pfade, keine T08-Datei betroffen. Änderungen u.a. Buster, GitOps und Tests separat, keine Übernahme.",
+  "totals": {
+    "IN_PROGRESS": 9,
+    "PENDING_REVIEW": 7,
+    "CROSS_CHECKED": 0,
+    "PASS": 48,
+    "FINDING": 27,
+    "BLOCKED": 5,
+    "N/A": 4
+  }
 }
