@@ -499,28 +499,28 @@
     },
     {
       "id": "A13-P005",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A13-P007",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A13-P014",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
     },
     {
       "id": "A13-P017",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null
@@ -1841,7 +1841,7 @@
       "review": null
     }
   ],
-  "next": "A13 erst nach A12 aller fünf Stränge.",
+  "next": "A13-P005/007/014/017, danach Halt.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -4443,5 +4443,31 @@
         "N/A": 2
       }
     }
+  },
+  "gate_A13": {
+    "order": [
+      "main",
+      "audit/phase-0-fc0d0764",
+      "audit/p2-7c07daa1-s1",
+      "audit/p2-7c07daa1-s2",
+      "audit/p2-7c07daa1-s3",
+      "audit/p2-7c07daa1-s4",
+      "audit/p2-7c07daa1-s5"
+    ],
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "ae155b027b878603d8168cd9b0152c967f895708",
+      "1205bd423479ee439fe083837dc908e0b863ac8a",
+      "3e29e15417ab334571bac2dd2f7a91e64b333d41",
+      "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
+      "f424dec6994fe918ad7137410d949ade0e84103d",
+      "8909d66970fd604fc8909fe0b53e62da3a64356f"
+    ],
+    "result": "A12 15/15 CROSS_CHECKED, 15 unveränderte Belegvergleiche. Keine Dublette."
+  },
+  "review_9": {
+    "reviewer": "review",
+    "commit": "872fce6001f166c26ce5d5b7670dc2d67b1360bc",
+    "scope": "Schlussabgleich an 872fce60: Alle neun Berichte A10/A11/A12/A14 und zugehörigen Inventar-, Paket- und Befundzeilen gegenüber Belegcommits unverändert. 9 Einheiten, 81 eindeutige D-Dateien, 10 680 Zeilen, 530 592 Bytes. 108 Kriterien = 53 PASS, 43 FINDING, 10 BLOCKED, 2 N/A. 21 neue eindeutige Befunde (3 P1, 15 P2, 3 P3), bestehende Q001 separat. Status nach Sicherung erwartet S1 kumulativ 81 Pakete, 445 Dateien, 508086 Zeilen, 19026739 Bytes, 445/293/205/29, 95 neue Befunde. Keine Beanstandung."
   }
 }
