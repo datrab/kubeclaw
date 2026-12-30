@@ -141,3 +141,99 @@ Kapazitätsregel prüft GET und Body, Handler nur URL. Der Claim-Test zählt auc
 D · [skills/prism/server/worker-lifecycle.ts:45-50](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/prism/server/worker-lifecycle.ts#L45-L50) · [skills/prism/server/worker-service.ts:28-34,74-85](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/prism/server/worker-service.ts#L28-L34) · [charts/prism/templates/workloads.yaml:162-166](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/charts/prism/templates/workloads.yaml#L162-L166) · [skills/prism/tests/agent-startup-readiness.test.mts:6-12](https://github.com/datrab/kubeclaw/blob/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/skills/prism/tests/agent-startup-readiness.test.mts#L6-L12)
 
 **KEEP** · Prism behält zwei Bereitschaftsstufen. SQL vor Migration als Startbedingung könnte den Erststart blockieren. Gemeinsame Routenerkennung separat prüfen. POST auf ready ohne SQL, GET mit genau einer Prüfung, Bootstrap 200 bei SQL 503 und Claim nur auf richtiger Route. Zusammenlegung erst bei bewiesenem unabhängigen Erststart, sonst bisheriges Chart.
+
+## U09 · Fehler vor der Abnahme
+
+Lesen und Dispatch können wie ungültige Agentenausgabe erscheinen, ein Schreibfehler wie eine ungültige Quelle. Handoff gibt dagegen fremde Meldungen weiter. Gleiche diagnostische Lücke, verschiedene Fehlerorte.
+
+Belege · S2-A09-P001-F02 · S4-A09-P004-F02 · S5-A09-P009-F01 · S1-A09-P006-F01 · S3-A08-P003-F02
+
+D · `skills/nova/plugins/architecture-validator/src/stage.ts:10-36` · `skills/nova/plugins/case-study/src/stage.ts:6-14` · `skills/nova/plugins/preflight-contract/src/source-stage.ts:20-40` · `skills/nova/plugins/demo-handoff/src/delivery.ts:5-9` · `skills/nova/plugins/demo-handoff/src/ready.ts:6-10`
+
+**REFACTOR** · Jedes Plugin ordnet Lesen, Aufruf, Parse und Persistenz lokal zu. Operation, Run, Stage, Attempt, Wirkung und nächster Abgleich gehören in den gemeinsamen Fehlervertrag. Je Fehlerort kontrolliert scheitern lassen. Null fachliche Reparaturen allein wegen Infrastruktur. Bei unbekanntem Write bisherigen Versuch sperren, keine automatische Wiederholung.
+
+## U10 · Drei P1 für einen verlorenen Rückweg
+
+Die ersten drei IDs betreffen dieselbe fehlende Übergabe. Der Plan schreibt oder entfernt runtime-code.json bedingt. Die feste Stagingliste ignoriert den Pfad. R2S2/A21-P110.md 24–30 zeigt für 0e5427a9392396026003be5816637242021f4520 neun Planpfade, acht Änderungen, sieben übernommene Änderungen. Die Prüfung des Commits blockiert mit GITOPS_SELECTED_RECEIPT_MISMATCH. Kein Live-Fehlrollout. Andere Grenze in R2S2/A21-P019.md 34–36,47–48 ist Chartdrift trotz vorhandener Historie.
+
+Belege · S3-A21-P003-F01 · S4-A21-P010-F01 · S2-A21-P110-F01 · S2-A21-P019-F01
+
+D · `scripts/gitops-rollback.mjs:14-50` · `.github/workflows/rollback-runtime.yaml:32-39,47-64` · `scripts/gitops.mjs:37-59`
+
+**REFACTOR** · Die Release-Verantwortlichen leiten den erlaubten Änderungs- und Löschsatz aus dem Plan ab. Den Vorschlagscommit ohne Arbeitsbaumreste verifizieren. Änderung, Wegfall und unveränderte Codeauswahl müssen exakt dem Plan entsprechen. Feste Liste erst danach entfernen. Bei Drift PR sperren, bisherige Auswahl erhalten.
+
+## U11 · Übernommene Rollen und unempfindlicher Test
+
+Vier neue IDs und der A20-Testbefund beziehen sich auf dieselbe Mutation. Bei Nova fehlt source bereits. Der Löschversuch ändert nichts. Anders der Betriebsleser, der für das übernommene Prism-Archiv den globalen Commit erwartet. P123 reproduziert die Bytes und meldet trotzdem K10 FINDING. Vergleich der Massstäbe unten.
+
+Belege · S1-A21-P008-F02 · S4-A21-P010-F03 · S5-A21-P050-F01 · S3-A21-P121-F02 · S2-A20-P029-F02 · S4-A21-P007-F01
+
+D · `tests/verification/deployment/gitops-buster-scope.test.mjs:60-67` · `releases/runtime-code.json:2-28` · `scripts/updates/runtime-components.mjs:33-36` · `scripts/updates/materialize-release.mjs:42-48` · `docs/use/maintenance.md:999-1017`
+
+**IMPROVE** · Freigabetests müssen zuerst die wirksame Mutation beweisen. Die Betriebsprüfung löst explizite und geerbte Herkunft wie die Materialisierung auf. Beide mit falschem Archivstamm und falscher Revision prüfen. Erst nach echter Ablehnung alte Probe und abweichende Anleitung ersetzen. Frühere Quittungen unverändert lesen.
+
+## U12 · Leere und fremde Erfolge
+
+Die CI-Hilfslogik kann eine leere Ergebnismenge akzeptieren, der Quellencheck alle fehlenden Familien überspringen. Im Parallelitäts-Preflight genügt ein fremder Abschluss, beim Benachrichtiger ein Objekt. Ähnliche Fehlurteile an vier eigenständigen Grenzen. Kein Nachweis eines leeren produktiven Actions-Graphen.
+
+Belege · S5-A21-P002-F01 · S2-A21-P120-F01 · S4-A21-P111-F01 · S4-A21-P111-F02 · S5-A21-P112-F01 · S2-A18-P018-F01 · Q005
+
+D · `.github/workflows/pipeline-reliability.yaml:9-21` · `scripts/updates/verify-release-source.mjs:50-72` · `scripts/openclaw-concurrency-preflight.mjs:82-94,155-184` · `scripts/pipeline-light-openclaw-notify.sh:147-152`
+
+**IMPROVE** · Jede Stufe führt erwartete IDs, Pflichtmenge und Ergebnis selbst. Nova darf Exit 0 eines Jobs nur mit korreliertem Effekt anerkennen. Leere Pflichtmenge, fremde ID, Abbruch und Fehlerobjekt sperren. Optionales Fehlen als übersprungen ausweisen. Erst bei vier negativen und passenden positiven Kontrollen alte Auswertung ablösen. Zuletzt bestätigte Freigabe behalten.
+
+## U13 · Generierte SDK-Grenze
+
+Der erneute Compilerimport nach Lockinstallation bestätigt den Versionskonflikt aus P02. Ein anderes Problem ist die sequentielle Ausgabe von Bild und Manifest. Eine teilweise publizierte Baseline kann nicht aus einem erfolgreichen Einzelwrite abgeleitet werden. Beim Helm-Inventar fehlt ein eigenes Prozessbudget.
+
+Belege · S3-A21-P116-F01 · S4-A04-P002-F02 · S3-A21-P116-F02 · S3-A21-P116-F03
+
+D · `package.json:219-221` · `scripts/generate-plugin-sdk-types.mjs:1-10` · `scripts/generate-real-e2e-visual-baseline.mjs:10-14` · `scripts/generate-local-helm-authorities.mjs:18-36`
+
+**IMPROVE** · Buildteam prüft SDK aus sauberem Lock und erzeugt Baselines in isolierter Arbeitskopie. Erst beide Digests prüfen, dann gemeinsam freigeben. Unterbrechung nach Bild sowie Prozessabbruch müssen mit Phase und Ursache sichtbar bleiben. Vorige vollständige Baseline und Lock zurückholen.
+
+## D07 · Kopierte Vertragsprüfungen
+
+Die beiden validateBundle-Ausschnitte stimmen überein, ebenso die eingebettete Modulregel in zwei Preflight-Schemata. Zitatprüfung und Architektur-Enum sind dagegen verschiedene Fachregeln. R2S4/A09-P004.md 32 und R2S5/A09-P009.md 45.
+
+Belege · S4-A09-P004-F03 · S5-A09-P009-F02 · S4-A09-P004-F01 · S2-A09-P001-F01
+
+D · `skills/nova/plugins/case-study/src/protocol.ts:13-35` · `skills/nova/plugins/pipeline-review/src/protocol.ts:13-21` · `skills/nova/plugins/preflight-contract/schemas/input.schema.json:1-27` · `skills/nova/plugins/preflight-contract/schemas/source-input.schema.json:74-141` · `skills/nova/plugins/architecture-validator/src/protocol.ts:16-48` · `skills/nova/plugins/architecture-validator/src/output.ts:32-48`
+
+**REFACTOR** · Je eine gemeinsame Bundle-Prüfung und Modulquelle mit generierter Einbettung. Fachstufen behalten ihre eigene Aussage. Beide Leser mit gültigen und fehlerhaften Bundles prüfen, falsche Zitate und Array statt Enum separat ablehnen. Kopien erst bei identischen Urteilen und unverändertem Laden entfernen. Beide Paketstände gemeinsam zurücksetzen.
+
+## D08 · Grenztests und reale Buildmenge
+
+D01 betraf doppelte Dateinamen. Hier sind flache Auswahl, feste Positionen und Textsuche bei leerer Menge oder Kommentaren die Ursache. Der Preflight-Timeout ist separat zu untersuchen.
+
+Belege · S4-A09-P008-F01 · S4-A09-P008-F02 · S1-A09-P010-F01 · S5-A09-P009-F03 · S1-A16-P001-F03
+
+D · `skills/nova/plugins/human-approval/tests/package-boundary.test.mjs:6-35` · `skills/nova/plugins/preflight-contract/tests/package-boundary.test.mjs:5-14` · `skills/nova/plugins/preflight-contract/tests/live-function.test.ts:1-30`
+
+**IMPROVE** · Testverantwortliche gleichen Registrierungs-IDs und Buildquellen getrennt ab. Unterordner, zusätzliche Stage und leerer Baum müssen auffallen, Kommentar allein darf nicht scheitern. Start und Testzeit getrennt messen. Erst bei erkannten Mutationen alte Heuristik ablösen. Bis dahin vorige Probe als Diagnose behalten.
+
+## D09 · Rollenlisten und Teilpublikation
+
+Zehn Imagepositionen, drei Coderollen und vier Runtime-Values sind verschiedene Mengen. Mehrere Kataloge pflegen die Zuordnung. R2S4/A21-P119.md 33,45–47 zeigt drei Schreibaufrufe vor später Ablehnung im Double. Separat benötigt der Versionssync das vollständig generierte Ziel bereits beim Lesen.
+
+Belege · S1-A21-P004-F01 · S1-A21-P004-F02 · S4-A21-P119-F01 · S4-A21-P119-F02 · S2-A21-P120-F02 · S2-A21-P006-F01
+
+D · `scripts/updates/runtime-components.mjs:3-4` · `scripts/updates/release-images.mjs:22-32` · `scripts/updates/deployment-release.mjs:9-30` · `scripts/updates/materialize-release.mjs:20-54` · `scripts/updates/security-gate.mjs:7-9` · `scripts/scan-runtime-images.sh:112` · `scripts/versions.mjs:131-132,193-195`
+
+**REFACTOR** · Release-Build beschreibt pro Rolle die benötigten Positionen einmal und prüft die gesamte Familie vor dem ersten produktiven Write. Pro fehlendem Slot null veröffentlichte Dateien, neues generiertes Ziel aus autoritativen Eingaben rekonstruierbar. Erst bei identischen Ausgaben aller Profile Kopien abbauen. Komplette vorige Familie wiederherstellen.
+
+## D10 · Integrität und unabhängige Sollwerte
+
+Ein Vergleich zweier identischer Rolleninputs erkennt keinen Rollentausch. Ein leeres Paar hat keine Positionen zu vergleichen. Fehlender Gruppenkontext erschwert die Diagnose. Die formale Prüfung der Action-Belegverweise ist separat von der Inhaltsidentität zu bewerten.
+
+Belege · S1-A21-P008-F01 · S4-A21-P119-F04 · S3-A21-P121-F01 · S4-A21-P010-F02 · S5-A21-P020-F01 · S1-A21-P001-F01
+
+D · `scripts/gitops.mjs:17-23` · `scripts/gitops-buster-scope.mjs:60-69` · `scripts/updates/deployment-release.mjs:51-69,121-138` · `scripts/check-action-pins.mjs:14-26`
+
+**IMPROVE** · Release-Leser behalten die Byteprüfung und binden die erwarteten Rollen unabhängig an das ausgewählte Receipt. Leere, vertauschte und fehlende Positionen mit Pfad, Rolle und Revision ablehnen. Vor Entfernen des Selbstvergleichs auch echte unveränderte Auswahl akzeptieren. Bei Drift Publikation sperren, letzte belegte Familie behalten.
+
+### Verschiedene Urteile über vergleichbare Bundles
+
+R2S1/A21-P021.md 49–54, R2S3/A21-P022.md 35–38, R2S4/A21-P023.md 31–41, R2S2/A21-P024.md 47–52 und R2S5/A21-P025.md 43–48. K06 bewertet je nach Strang Restore am Ziel, Übergabe in den Commit oder lokalen Export. K08 trennt lokale Besitzerablehnung von effektiver Autorisierung. K09 beurteilt statische Archivdatei, deklarierte Containergrenzen oder realen Verbrauch. Ein positives Urteil in einer dieser Teilfragen lässt die übrigen offen. Bei K10 grenzt R2S1/A21-P008.md 22,53 den PASS auf den Inventarvergleich ein. R2S4/A21-P010.md 39 und R2S2/A21-P123.md 22,53 bewerten die unempfindliche Negativprobe aus U11. S7 übernimmt keine dieser Wertungen als umfassenden Erfolgsnachweis.
+
+**S7-AC8** · D07. Die D-Ausschnitte von export function validateBundle bis vor function citations in beiden Protokollen sind jeweils 685 Zeichen lang und identisch. Nach rekursiver Sortierung der Objektschlüssel sind die beiden JSON-Teilbäume properties.contract.properties.modules.items jeweils 629 Zeichen lang und gleich. V8-Quellvergleich durch compiler_r2, kein Laufnachweis für Parser oder fachliche Gleichheit der gesamten Stufen.
