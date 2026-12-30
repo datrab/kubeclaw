@@ -284,11 +284,16 @@
     },
     {
       "id": "A09-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
       "evidence_commit": "e77a34b834ac3f49b29a9e0732c1cf81358cbeda",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "e77a34b834ac3f49b29a9e0732c1cf81358cbeda",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12 und Register geprüft. D-Schleifenkörper in V8 mit virtuellen Eingaben inklusive leerer Liste, Kommentar und Klammeraufruf. Nachtrag AC-010-A erneut geprüft. Registry-Import zweimal fehlgeschlagen, Ursache offen. Node, tsc, Registry und Deklarationslauf nicht selbst wiederholt. Nachprüfung am neuen Belegstand. Sieben Importe, Marker, sechs D-Pluginmanifeste, Importprüfer, 30-s-Frist und Adapterdiagnose aus pf-final abgeglichen. Elf Fälle offen, K11 BLOCKED. Kein erneuter Registrylauf."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A09-P012",
@@ -1656,7 +1661,7 @@
       "review": null
     }
   ],
-  "next": "28 Paketberichte geprüft. Noch laufende technische Nachträge A09 und ergänzende Integrationsläufe abgleichen, geänderte Berichte erneut prüfen. Keine weiteren Pakete.",
+  "next": "A09-P010 nachgeprüft. Ergebnisse der noch laufenden Prüfungen von Projektdefinition, Handoff und Release übernehmen und geänderte Berichte erneut prüfen. Keine weiteren Pakete.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -4096,5 +4101,12 @@
     "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
     "2a397fdc6a4aaa10a568d09dee92439dba6a7f6e",
     "c6b895468aa006a224d9c5c53d52e079b0ed14f8"
-  ]
+  ],
+  "integration_A09_A21": {
+    "basis": "D, isolierte Arbeitskopien. Node 24.24.0, Helm 3.22.2, js-yaml 4.3.3. Keine Clusterzugriffe oder Deployments. Ergänzende Integrationsproben, keine pauschale Freigabe.",
+    "deployment": "node --test --test-concurrency=1 tests/verification/deployment/{release-configuration,gitops-adoption-shape,gitops-buster-scope}.test.mjs nach Ergänzung der Release-Eingaben 15/16. Reproduzierbar scheitert gitops-buster-scope Z.67 an der unveränderten impliziten Nova-Quelle. Explizite Abweichung in beiden Rollen sowie Löschung in Prism abgelehnt, siehe S1-A21-P008-F02.",
+    "argo": "gitops-bootstrap, gitops-continuous, gitops-health aus demselben Verzeichnis mit lokalem Chart argo-cd 10.8.0, redis-ha 4.38.0, simuliertem Installer und lokalem Helm 8/9. Lua 5.4.9 ohne setfenv. Nachtest gitops-health mit LUA_BIN auf Lua 5.1.5 1/1 erfolgreich, damit 9/9 verschiedene Fälle.",
+    "ops": "KUBE_CONTEXT=render-only OPS_DISCOVERY_VALUES=$PWD/fixture.json bash scripts/deploy-ops-pod.sh render, API-CIDR 192.0.2.1/32. Beide ausgewählten Digests im Ergebnis, Null-Dokumente beim Auslesen ausgefiltert. OPS_CODEX_IMAGE mit ops-mcp-Referenz ergibt Exit 1 und Selected release image slot changed or missing StatefulSet/codex-ops/containers/codex. Lokale Zuordnung der Chartquelle wie im P004-Nachtrag.",
+    "control": "D-Referenz runtime-52357462678-1 ergänzend als Abhängigkeit. Buster 271755, Prism 302256, Nova 223815 Bytes und Receipt exakt reproduziert. Keine Erweiterung der Paketmenge."
+  }
 }
