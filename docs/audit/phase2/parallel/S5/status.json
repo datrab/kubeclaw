@@ -1659,19 +1659,49 @@
     },
     {
       "id": "A21-P055",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P055.md",
+      "evidence_commit": "d1708d2ffcb834317d81c58a7da98eb216d5c279",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P060",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A21-P060.md",
+      "evidence_commit": "d1708d2ffcb834317d81c58a7da98eb216d5c279",
       "review": null,
-      "questions": "D prüfen und unabhängig bestätigen."
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A21-P065",
