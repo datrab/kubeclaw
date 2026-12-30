@@ -39,12 +39,27 @@
     },
     {
       "id": "A22-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "rest": "Belege ausstehend",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P006.md",
+      "evidence_commit": "281c463ddb6956455a53bc4f1ef703e24e9de3a5",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "rest": "KEEP für Tree und Registry-Abgleich, IMPROVE für Diagnose je Boolean-Feld und Bindung des Renders an Werte und Version. VERIFY für die historischen Mutationseinstiege, zuerst aktuelle Verbraucher und Eigentümer feststellen. Kein externer Chartabruf, Docker- oder Live-Lauf. Vollständige Abnahme der Charts bleibt offen.",
       "review": null
     },
     {
@@ -233,12 +248,27 @@
     },
     {
       "id": "A22-P108",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "rest": "Belege ausstehend",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P108.md",
+      "evidence_commit": "281c463ddb6956455a53bc4f1ef703e24e9de3a5",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "rest": "IMPROVE · Validierten Import nach Job und Entscheidung eindeutig auswählen, Materialisierung teilen, pro Versuch eine eigene Wurzel und garantierten Abbau verwenden. KEEP für Checkpoint-Gegenprobe und HTTP-Interaktion. VERIFY für Endabnahme mit Release- und Laufbezug. Keine Aussage über spätere Playwright-Jobs auf main.",
       "review": null
     },
     {
