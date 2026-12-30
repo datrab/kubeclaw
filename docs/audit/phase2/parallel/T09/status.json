@@ -281,7 +281,7 @@
     },
     {
       "id": "A22-P100",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P100.md",
       "evidence_commit": "13d7a1a71e56813beaff08f74a07f3a08217b561",
       "criteria": [
@@ -302,7 +302,12 @@
         "K09"
       ],
       "rest": "IMPROVE vor prepareAdoptionShape unabhängige tiefe Kopie von spec als Erwartung festhalten, dann beide Mutationen rot verlangen. KEEP die Handler-Gegenprobe und den unabhängigen Retain-Vergleich. Zusätzliche Black-Box-Abnahme am resultierenden Bundle möglich, ohne Modell. Offene Frage ist die Verbindlichkeit der sieben nicht direkt gewählten Tests und der CRD-Validierung.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "13d7a1a71e56813beaff08f74a07f3a08217b561",
+        "scope": "24 Dateien, 2590 Zeilen, CSV und Pruefumfang.md abgeglichen, acht direkte Workflowtreffer. P100 2/2 original, 2/2 falscher Storage, 1/2 falsche Retention, AC-SEL mit D-Gewichten 32/32/32/33 + 5/4, Wegfall 128/128 bzw. missing, doppelte Registrierung über Shards 1/2 bestätigt. Nicht wiederholt SDK-Lauf, vollständige S1–5 Compare-Historie, Go, Helm, Cluster, Linux-Integration."
+      }
     },
     {
       "id": "A22-P108",
@@ -364,7 +369,7 @@
     },
     {
       "id": "A22-P145",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P145.md",
       "evidence_commit": "13d7a1a71e56813beaff08f74a07f3a08217b561",
       "criteria": [
@@ -385,11 +390,16 @@
         "K09"
       ],
       "rest": "REFACTOR gemeinsam mit P140. Reine fixture-Funktion in ein nicht als Test erkanntes Modul verschieben, Approval-Test einzeln behalten und Verbraucher umstellen. Ziel genau eine benannte Approval-Registrierung pro Gesamtaufruf. KEEP versionsgebundene Byte- und Replayfälle, bis die Lesepfade auslaufen.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "13d7a1a71e56813beaff08f74a07f3a08217b561",
+        "scope": "24 Dateien, 2590 Zeilen, CSV und Pruefumfang.md abgeglichen, acht direkte Workflowtreffer. P100 2/2 original, 2/2 falscher Storage, 1/2 falsche Retention, AC-SEL mit D-Gewichten 32/32/32/33 + 5/4, Wegfall 128/128 bzw. missing, doppelte Registrierung über Shards 1/2 bestätigt. Nicht wiederholt SDK-Lauf, vollständige S1–5 Compare-Historie, Go, Helm, Cluster, Linux-Integration."
+      }
     },
     {
       "id": "A22-P146",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A22-P146.md",
       "evidence_commit": "cc25834726326fa5fb4f46e20b8bd44f26bf5ea9",
       "criteria": [
@@ -410,7 +420,12 @@
         "K09"
       ],
       "rest": "IMPROVE Control-Test um deterministische Chunk-Grenzen und fachlichen Ack-Zähler beim Empfänger, vorher zulässiges Streaming klären. KEEP reale Dateivergleiche und Replayfälle. Black-Box-Teilnutzen der externen Launcher-Sentinelprüfung ohne Modell, übrige Orakel hängen an Implementierungsobjekten.",
-      "review": null
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "cc25834726326fa5fb4f46e20b8bd44f26bf5ea9",
+        "scope": "Korrektur AC-146-2 mit EventEmitter nach Beanstandung erneut geprüft. Fixture-OID bestätigt, bei unterdrücktem Dateischreiben 200 alt, 409, 200 alt, 200 alt, 200 current. AC-146-1 0/1 Frames gleicher Endfehler, AC-SEL bestätigt. Nicht wiederholt echtes HTTP, fd3, Kernel, Journal, Deadline oder kubectl."
+      }
     },
     {
       "id": "A22-P156",
@@ -441,6 +456,18 @@
       }
     }
   ],
+  "totals": {
+    "packages": 15,
+    "files": 92,
+    "lines": 10212,
+    "units": 15,
+    "criteria": 180,
+    "PASS": 117,
+    "FINDING": 48,
+    "BLOCKED": 13,
+    "N/A": 2,
+    "new_findings": 22
+  },
   "overall": null,
-  "next": "A22-P100"
+  "next": "Gesamtprüfung"
 }
