@@ -38,7 +38,7 @@ Alle 205 Vorgängerpakete sind bestätigt. Für A22 ersetzt [die Zuteilung T01�
 
 Die zehn Stände enthalten 157 eindeutige Berichte mit 848 Inventarobjekten, 106’389 Zeilen und 1’884 K-Werten. 137 Berichte stimmen mit ihren unabhängigen Belegständen überein. Die übrigen 20 zuerst im jeweiligen Team gegen aktuelle Commits prüfen lassen. Bei T05 fehlt nur das Gesamturteil. Keine parallelen Schreiber starten. Für A23 erst alle zehn Schlussurteile und sämtliche Paketbestätigungen prüfen.
 
-**Betrieblicher Restpunkt T04.** Nova meldete in einer nachfolgenden rein lesenden Momentaufnahme noch 27 Prozesse mit einem der beiden temporären Testpfade in den Argumenten. Zuordnung und Bereinigung separat verifizieren. Keine pauschale Prozessbeendigung. Der fachliche Abschluss von T04 dokumentiert diese Grenze.
+**T04 · Nachkontrolle auf Nova.** Vor dem Eingriff 27 Prozesse mit den beiden temporären Testpfaden in den Argumenten. Nach autorisiertem SIGTERM an das Gateway startete Kubernetes den Container kubeclaw einmal neu. Pod Running und alle drei Container Ready, beide Begleitcontainer unverändert bei null Neustarts. Danach keine Treffer für die beiden Pfade. Die Prüfung erfasst nur Prozesse mit sichtbarem Pfadbezug.
 
 **QA-Stichproben an D.** T01-A22-P107-F01 bestätigt in der isolierten Originalfunktion. Ein negativer Check zusammen mit leerer Fehlerliste liefert Erfolg. T04-A22-P128-F01 per SHA-256 des Loaders bestätigt. Bei T07-A22-P106-F03 bestehen alle fünf Capture-Tests, während ein geteiltes UTF-8-Zeichen sechs statt zwei Bytes ergibt. T07-P106 bleibt bis zur unabhängigen Gruppenprüfung vorläufig. Die 255 A22-Registerzeilen enthalten 19 P1, 207 P2 und 29 P3 einschliesslich unbestätigter Pakete.
 
