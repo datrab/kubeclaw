@@ -136,61 +136,117 @@
     },
     {
       "id": "A22-P067",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P067.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "d2c7cf1e5127cc566f54a0b9e1658e60e7c70f0b",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "K06 offen. Abschaltung erst nach belegtem Ende der Leseverpflichtung historischer Journale.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P068",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P068.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "d2c7cf1e5127cc566f54a0b9e1658e60e7c70f0b",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "Bei identischem Stage-Replay Soll für unveränderte Revision klären. Kein Beleg für doppelten Produkt-Commit.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P070",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P070.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "d2c7cf1e5127cc566f54a0b9e1658e60e7c70f0b",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "Erreichbarkeit einer echten Registry und Release-Digest sind eigenständige Abnahmen.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P081",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P081.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "d2c7cf1e5127cc566f54a0b9e1658e60e7c70f0b",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "| K06 | BLOCKED | AC-081-B. Kein Abschluss des realen Crash-Fensters trotz positiver Korruptions- und Wiederanlaufproben. |",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
@@ -315,13 +371,14 @@
       }
     }
   ],
-  "next": "A22-P067",
+  "next": "A22-P089",
   "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
   "criteria_counts": {
-    "PASS": 19,
-    "FINDING": 20,
-    "N/A": 9
+    "PASS": 54,
+    "FINDING": 29,
+    "N/A": 11,
+    "BLOCKED": 2
   },
-  "findings": 5,
+  "findings": 10,
   "confirmed": 4
 }
