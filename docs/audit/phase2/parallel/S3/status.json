@@ -451,11 +451,17 @@
     },
     {
       "id": "A09-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A09-P003.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Nachträge und Gesamtprüfung am konsolidierten Stand offen.",
+      "evidence_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, Q014 und F01. Unabhängig mit Node 24 künstliches invoke, leere Ergebnisse und Änderung zweimal succeeded, Auftrag git.commit → state.append → artifacts.write, Teilmenge request_fix und zweimal STAGE_REMEDIATION_UNDECLARED:sync. Ablehnung vor Capability bei fehlender Bindung oder Duplikat. Git-Teilcommit an operations.ts und stage.ts geprüft, kein zweiter echter AC-D-Lauf. Eigener Integrationstest unter Last blocked. Positive Nachläufe mit Originalfrist über Protokolle und Assertions geprüft.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
+      },
+      "remaining": "Fachliche Befunde und Nachweisgrenzen im Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -476,11 +482,17 @@
     },
     {
       "id": "A09-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A09-P007.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Nachträge und Gesamtprüfung am konsolidierten Stand offen.",
+      "evidence_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, F01/F02. Node 24 Unit, Boundary, Architektur und dauerhafte Evidenz. Wait-Store 40 ms Abstand mit DELIVERY_TIMEOUT, WAIT_IDEMPOTENCY_CONFLICT und DELIVERY_TIMEOUT, zwei Zustellversuche und zwei persistierte Waits. Eigener Integrationslauf unter Last Registry-Import exit null. Node-26-Nachtrag am Beleg und erfolgreiche Node-24-Wiederholungen über Protokolle und Assertions kontrolliert. Kein externer Versand.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
+      },
+      "remaining": "Fachliche Befunde und Nachweisgrenzen im Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -501,11 +513,17 @@
     },
     {
       "id": "A09-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A09-P013.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Nachträge und Gesamtprüfung am konsolidierten Stand offen.",
+      "evidence_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12. Inhalt wie 019a7b25 bis auf eine Leerzeile. AC-B2 unabhängig unter Node 24 mit 13 Stufen und fünf ignorierten Feldern. JSON 10/8/4 und drei parseDeclaration-Fälle bestätigt. Testfilter der ersten zwölf Fälle und beide CLI-Treiber per Diff bestätigt. Keine erneute Ausführung des Typechecks, der 25 Scaffold-Fälle oder der weiteren CLI-Läufe.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
+      },
+      "remaining": "Fachliche Befunde und Nachweisgrenzen im Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1511,7 +1529,8 @@
         "commit": "717af687bc91988cdca565e19dc43ef3b67211ff",
         "result": "CROSS_CHECKED",
         "reviewer": "kontrolle",
-        "scope": "24 Kriterien, 13 OIDs, 782 Zeilen, 40344 B. 8 PASS, 14 FINDING, 2 BLOCKED. 1 P1, 3 P2. Register, GITHUB-7, remove und core/Modulo. Ziel 1234/D, neun Pfade 0e5427a9 mit Staging 8/7 und E 7/10, 138 eindeutige Einträge, 98 Gewichte, [1,9]→9, [1,9,1]→1, Ablehnung success=false, Observer-Stub 0/1/0/0 und ohne npm vier null, Exit 1. Keine Wiederholung der 15 Bestandstests, Bootstrap /dev/null, npm ci, externer Runner-, App- oder Cachetests. Pfadvergleich ohne lokalen Gesamtplan."
+        "scope": "24 Kriterien, 13 OIDs, 782 Zeilen, 40344 B. 8 PASS, 14 FINDING, 2 BLOCKED. 1 P1, 3 P2. Register, GITHUB-7, remove und core/Modulo. Ziel 1234/D, neun Pfade 0e5427a9 mit Staging 8/7 und E 7/10, 138 eindeutige Einträge, 98 Gewichte, [1,9]→9, [1,9,1]→1, Ablehnung success=false, Observer-Stub 0/1/0/0 und ohne npm vier null, Exit 1. Keine Wiederholung der 15 Bestandstests, Bootstrap /dev/null, npm ci, externer Runner-, App- oder Cachetests. Pfadvergleich ohne lokalen Gesamtplan.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1534,11 +1553,17 @@
     },
     {
       "id": "A21-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A21-P005.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Nachträge und Gesamtprüfung am konsolidierten Stand offen.",
+      "evidence_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+      "review": {
+        "reviewer": "kontrolle",
+        "commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12. 2018 Bytes unabhängig aufgebaut, vier Digests, Mutation 8→9, alle 49 Dokumente und Requests. deploy.sh:1577–1595 mit invalid wiederholt, Exit 1 und Diagnose wie dokumentiert. AC-D erneut über die kombinierte Render-Ausgabe geprüft, alle 49 Objekte und 302816 Bytes stimmen. Kein eigener Durchlauf der Materialisierungs-CLI oder Deployment.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
+      },
+      "remaining": "Fachliche Befunde und Nachweisgrenzen im Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1567,7 +1592,8 @@
         "reviewer": "kontrolle",
         "commit": "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1598,7 +1624,8 @@
         "reviewer": "kontrolle",
         "commit": "aca23cb9503a1ae90e03301275d33c6a5e0d8a6a",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1629,7 +1656,8 @@
         "reviewer": "kontrolle",
         "commit": "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1660,7 +1688,8 @@
         "reviewer": "kontrolle",
         "commit": "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1691,7 +1720,8 @@
         "reviewer": "kontrolle",
         "commit": "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1722,7 +1752,8 @@
         "reviewer": "kontrolle",
         "commit": "8bd8bfb827b67bc6d51d37ddf92cc112718a0fe7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P009 git log -G ohne Treffer. AC009-D mit subprocess-Mock wiederholt, zweimal 24 Aufrufe in korrekter Reihenfolge, Exit 0/1 mit 0/20 MISSING ohne Offenlegung. AC017-D nicht separat wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1753,7 +1784,8 @@
         "reviewer": "kontrolle",
         "commit": "7a43560939e6c5a4e120ba54b2857d4cba663ab7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 24 Kriterien, acht Dateien vollständig bestätigt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 24 Kriterien, acht Dateien vollständig bestätigt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1784,7 +1816,8 @@
         "reviewer": "kontrolle",
         "commit": "7a43560939e6c5a4e120ba54b2857d4cba663ab7",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 24 Kriterien, acht Dateien vollständig bestätigt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 24 Kriterien, acht Dateien vollständig bestätigt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1815,7 +1848,8 @@
         "reviewer": "kontrolle",
         "commit": "aca23cb9503a1ae90e03301275d33c6a5e0d8a6a",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1846,7 +1880,8 @@
         "reviewer": "kontrolle",
         "commit": "aca23cb9503a1ae90e03301275d33c6a5e0d8a6a",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1877,7 +1912,8 @@
         "reviewer": "kontrolle",
         "commit": "aca23cb9503a1ae90e03301275d33c6a5e0d8a6a",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. P013/057 zusätzlich ohne Rollenübernahme gerendert, sechs Diffblöcke vollständig auf D angewandt, Ergebnis mit eigener Rekonstruktion identisch. Diagnoseänderung P013 bestätigt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1908,7 +1944,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1939,7 +1976,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -1970,7 +2008,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2001,7 +2040,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2032,7 +2072,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2063,7 +2104,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2094,7 +2136,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2125,7 +2168,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2156,7 +2200,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2187,7 +2232,8 @@
         "commit": "717af687bc91988cdca565e19dc43ef3b67211ff",
         "result": "CROSS_CHECKED",
         "reviewer": "kontrolle",
-        "scope": "24 Kriterien, 13 OIDs, 782 Zeilen, 40344 B. 8 PASS, 14 FINDING, 2 BLOCKED. 1 P1, 3 P2. Register, GITHUB-7, remove und core/Modulo. Ziel 1234/D, neun Pfade 0e5427a9 mit Staging 8/7 und E 7/10, 138 eindeutige Einträge, 98 Gewichte, [1,9]→9, [1,9,1]→1, Ablehnung success=false, Observer-Stub 0/1/0/0 und ohne npm vier null, Exit 1. Keine Wiederholung der 15 Bestandstests, Bootstrap /dev/null, npm ci, externer Runner-, App- oder Cachetests. Pfadvergleich ohne lokalen Gesamtplan."
+        "scope": "24 Kriterien, 13 OIDs, 782 Zeilen, 40344 B. 8 PASS, 14 FINDING, 2 BLOCKED. 1 P1, 3 P2. Register, GITHUB-7, remove und core/Modulo. Ziel 1234/D, neun Pfade 0e5427a9 mit Staging 8/7 und E 7/10, 138 eindeutige Einträge, 98 Gewichte, [1,9]→9, [1,9,1]→1, Ablehnung success=false, Observer-Stub 0/1/0/0 und ohne npm vier null, Exit 1. Keine Wiederholung der 15 Bestandstests, Bootstrap /dev/null, npm ci, externer Runner-, App- oder Cachetests. Pfadvergleich ohne lokalen Gesamtplan.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2217,7 +2263,8 @@
         "reviewer": "kontrolle",
         "commit": "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12. Knip 50, SDK mit D-Lock withTags und Gegenprobe 5.2.3 mit sechs Diffstellen. 19 Dateien, 1797 Felder, 3429 Proofs, sämtliche Listen, Vorlagen und Differenzen unabhängig bestätigt. Chromium-Paar dekodiert, exakt 1940 Pixel unterschiedlich, Bindungen und Regionen bestätigt. Alloy-Abbruch direkt an assertYamlAuthorityRegistry und beide SHA verifiziert. YAML 2.9.1, alle 2487 Knoten erneut traversiert. Keine erneute Browsererzeugung, Vollinventar- oder Transportläufe, kein npm ci."
+        "scope": "K01–12. Knip 50, SDK mit D-Lock withTags und Gegenprobe 5.2.3 mit sechs Diffstellen. 19 Dateien, 1797 Felder, 3429 Proofs, sämtliche Listen, Vorlagen und Differenzen unabhängig bestätigt. Chromium-Paar dekodiert, exakt 1940 Pixel unterschiedlich, Bindungen und Regionen bestätigt. Alloy-Abbruch direkt an assertYamlAuthorityRegistry und beide SHA verifiziert. YAML 2.9.1, alle 2487 Knoten erneut traversiert. Keine erneute Browsererzeugung, Vollinventar- oder Transportläufe, kein npm ci.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -2245,7 +2292,8 @@
         "reviewer": "kontrolle",
         "commit": "415f8c13e4821faffcc306de958355d9af6e1d5b",
         "result": "CROSS_CHECKED",
-        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt."
+        "scope": "K01–12, D-OIDs, CSV, Zähler. Direkte Helm-Rekonstruktion aller Rollen, alle historischen Values und Quellen, Eigentümer, Inventare, Wellen und Ablehnung aller Tag-Mutationen. Auswahl und Staging über GitHub-Quellen geprüft, keine zusätzliche CLI je Ziel und kein Live-Test. 59 PASS, 41 FINDING, 20 BLOCKED. P062 Nebenhistorie bestätigt. P121 F01 und F02 gezielt wiederholt. Nova source löschen bleibt wirkungslos, neue Herkunft und beide Prism-Varianten abgelehnt. Übrige zehn Scope-Fälle nicht wiederholt.",
+        "final_commit": "b509fb2d630f133c184d0645e667b24479a2b0eb"
       },
       "remaining": "Offene Nachweise und Befunde siehe Bericht. Keine technische Freigabe.",
       "criteria": [
@@ -3014,7 +3062,7 @@
       "audit/phase-0-fc0d0764": "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6"
     }
   },
-  "state": "PENDING_REVIEW",
+  "state": "WARTET",
   "by_area": {
     "A03": {
       "packages": 5,
@@ -4576,7 +4624,7 @@
     }
   },
   "count_basis": "Alle vorliegenden Berichte einschliesslich PENDING_REVIEW. Freigabestand je Paket ausschliesslich über status und review.",
-  "stop": "Auftragsgrenze A09 und A21. Keine anschliessenden Gebiete.",
+  "stop": "A09 und A21 im S3-Auftrag vollständig gegengeprüft. Auftragsgrenze erreicht. Keine weiteren Gebiete ohne neuen Auftrag.",
   "scope_A08_A20": {
     "packages": 8,
     "files": 43,
@@ -4798,5 +4846,12 @@
     ],
     "known": "Q014 an direktem request_fix und Reducer erneut bestätigt. Q021 für drei auf D nicht mehr bediente Generatorquellen. S3-A08-P003-F03 betrifft die Registry. Vorbestehende IDs sind nicht in den 15 neuen Befunden enthalten.",
     "review_boundary": "Nur S3. K08 und K09 der 21 Bundle-Pakete betreffen externe Rechte und Leistungsgrenzen. 19 Planproben bedeuten keine durchgeführte Rücknahme. Keine Live-Daten, kein Rollout, keine Produktänderungen."
+  },
+  "final_review_A09_A21": {
+    "reviewer": "kontrolle",
+    "commit": "b509fb2d630f133c184d0645e667b24479a2b0eb",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle 28 S3-Pakete aus A09 und A21 ohne offene Reviewbeanstandung. 24 Berichte bytegleich mit den Einzelbelegen. A09-P013 nur eine Leerzeile entfernt, Nachträge A09-P003/P007 und A21-P005 bestätigt. 131 eindeutige D-OIDs, 472286 Zeilen, 17218916 Bytes, 336 Kriterien und Blockadelisten, 164 PASS, 123 FINDING, 48 BLOCKED, 1 N/A. CSV, sechs Vorgänge und 15 Befunde (2 P1, 13 P2) sowie S3-Gesamtsummen stimmen. 84 historische Values, 59 eigene frische Renderings, vier übernommene Rollen, 1931 Ressourcen, 63 Gegenproben und sechs Kontroll-Diffs. P121-Ausgabe gegen D geprüft. GitOps über Wiederholungen 27/28, Scope-Fehler bestätigt. Bei A21-P116 alle 2487 Knoten und 723 Abweichungen einschliesslich 342 Blättern oder leeren Containern verifiziert. Alloy-Abbruch reproduziert.",
+    "limits": "19 Rücknahmepläne über Belege geprüft, keine erneute Ausführung sämtlicher Plan-CLIs. Node-24-Nachläufe für Blueprint und Human Approval anhand von Logs und Originalassertions geprüft. Die erfolgreichen Wiederholungen erklären die früheren Abbrüche nicht. Der historische P121-Export belegt keine Einhaltung der ursprünglichen Rollenfrist. Keine produktive Freigabe oder Bestätigung des Betriebsverhaltens."
   }
 }
