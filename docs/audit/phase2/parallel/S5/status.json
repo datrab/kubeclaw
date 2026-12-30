@@ -536,7 +536,7 @@
     },
     {
       "id": "A11-P002",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -544,7 +544,7 @@
     },
     {
       "id": "A11-P011",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -552,7 +552,7 @@
     },
     {
       "id": "A11-P012",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -560,7 +560,7 @@
     },
     {
       "id": "A11-P016",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -680,19 +680,49 @@
     },
     {
       "id": "A14-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A14-P008.md",
+      "evidence_commit": "03c774bbe6ab390a004a6996da751c914286a393",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": []
     },
     {
       "id": "A14-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A14-P010.md",
+      "evidence_commit": "6c7288a21625833385705ee0dd2d77cf146a150c",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A15-P011",
@@ -2623,17 +2653,17 @@
     }
   ],
   "counts": {
-    "files": 431,
-    "lines": 467942,
-    "bytes": 18619583,
-    "packages": 71,
-    "blocks": 81,
-    "findings": 109,
+    "files": 445,
+    "lines": 469474,
+    "bytes": 18689960,
+    "packages": 73,
+    "blocks": 83,
+    "findings": 114,
     "criteria": {
-      "PASS": 479,
-      "FINDING": 244,
+      "PASS": 490,
+      "FINDING": 254,
       "BLOCKED": 93,
-      "N/A": 36
+      "N/A": 39
     }
   },
   "engineering_review": {
@@ -3419,6 +3449,20 @@
         "FINDING": 7,
         "BLOCKED": 0,
         "N/A": 0
+      }
+    },
+    "A14": {
+      "files": 14,
+      "packages": 2,
+      "blocks": 2,
+      "lines": 1532,
+      "bytes": 70377,
+      "findings": 5,
+      "criteria": {
+        "PASS": 11,
+        "FINDING": 10,
+        "BLOCKED": 0,
+        "N/A": 3
       }
     }
   },
@@ -5162,7 +5206,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A14-P008 und P010",
+  "next": "A11-P002 / P011 / P012 / P016",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5249,7 +5293,41 @@
       "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
       "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
     ],
-    "method": "A01/02 zentral REVIEWED (K08 A01-P001 offen). 353 eindeutige IDs aus packages.csv in S1–5, CROSS_CHECKED mit reviewer, review.commit=evidence_commit und identischen Berichtsblobs je Spitze und Belegcommit. Darunter A03/04/05/09 direkt 78. A21 zusätzlich 123. A10/12 als Gesamtgebiete für A11/13 noch zu bestätigen."
+    "method": "A01/02 zentral REVIEWED (K08 A01-P001 offen). 353 eindeutige IDs aus packages.csv in S1–5, CROSS_CHECKED mit reviewer, review.commit=evidence_commit und identischen Berichtsblobs je Spitze und Belegcommit. Darunter A03/04/05/09 direkt 78. A21 zusätzlich 123. A10/12 als Gesamtgebiete für A11/13 noch zu bestätigen.",
+    "A11": {
+      "heads": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "619d55de38436e617497e567848493395d007b73",
+        "0941741a13d66cce8186f0248ec3a46441272492",
+        "7a8565078ebe5975b3b83059f536990ce0fbfc04",
+        "ed3a0ecfecb411a0b74bb18bf3201ba79406a293",
+        "1f09b13e474dfdd808bda781558f4d40ae0d3512",
+        "03c774bbe6ab390a004a6996da751c914286a393"
+      ],
+      "verified": "20/20 A09+A10 eindeutige bestätigte IDs und identische Belegblobs",
+      "A10": [
+        [
+          "A10-P001",
+          "4c3ab39616edeac602d4a7772312549f12712041"
+        ],
+        [
+          "A10-P004",
+          "20d28839ef64f9cb3b343143be6f2a8280f3d5be"
+        ],
+        [
+          "A10-P002",
+          "30a55826d56c3bcd9dc296faf0b2c307fdd1d0da"
+        ],
+        [
+          "A10-P003",
+          "2a839dc4317f735aa58617f90209b509a7b706cc"
+        ],
+        [
+          "A10-P005",
+          "743385578e9e65131bdbbb8c77020882d5e7fdc8"
+        ]
+      ]
+    }
   },
   "current_section": {
     "ids": [
@@ -5275,17 +5353,17 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 37,
-    "packages": 4,
-    "blocks": 4,
-    "lines": 3198,
-    "bytes": 191232,
-    "findings": 11,
+    "files": 51,
+    "packages": 6,
+    "blocks": 6,
+    "lines": 4730,
+    "bytes": 261609,
+    "findings": 16,
     "criteria": {
-      "PASS": 22,
-      "FINDING": 21,
+      "PASS": 33,
+      "FINDING": 31,
       "BLOCKED": 2,
-      "N/A": 3
+      "N/A": 6
     }
   },
   "review_summary": "4/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
