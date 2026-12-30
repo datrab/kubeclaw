@@ -16,7 +16,7 @@
   "packages": [
     {
       "id": "A22-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P007.md",
       "criteria": [
         "PASS",
@@ -40,10 +40,10 @@
       ],
       "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "748bb64676933ea377a6acdbda673b696b97eafb",
+        "result": "CROSS_CHECKED",
+        "scope": "15 D-OIDs und 4128 Zeilen, alle 48 K und sechs Befunde. Wiederholt P007 AP09-404 und ENOENT, Reportadapter vs Testprovider, Receipt-Mock 0/0,1/0,1/1. P029 3.12.14 Qualifikation und compile(optimize=0/1) für --wrong. P031 Parser und Guard mit/ohne PID. P049 Bootstrap 9/7, beide Fehler, Eager vs AST und fehlende Tabellen. Nicht wiederholt CPython 3.11/3.13/3.14, P007 AJV-Ausschnitte, vollständige YAML-, Helm-, TS-, Image- oder Livepfade."
       },
       "decision": "IMPROVE"
     },
@@ -146,7 +146,7 @@
     },
     {
       "id": "A22-P029",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P029.md",
       "criteria": [
         "PASS",
@@ -168,16 +168,16 @@
       ],
       "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "748bb64676933ea377a6acdbda673b696b97eafb",
+        "result": "CROSS_CHECKED",
+        "scope": "15 D-OIDs und 4128 Zeilen, alle 48 K und sechs Befunde. Wiederholt P007 AP09-404 und ENOENT, Reportadapter vs Testprovider, Receipt-Mock 0/0,1/0,1/1. P029 3.12.14 Qualifikation und compile(optimize=0/1) für --wrong. P031 Parser und Guard mit/ohne PID. P049 Bootstrap 9/7, beide Fehler, Eager vs AST und fehlende Tabellen. Nicht wiederholt CPython 3.11/3.13/3.14, P007 AJV-Ausschnitte, vollständige YAML-, Helm-, TS-, Image- oder Livepfade."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P031",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P031.md",
       "criteria": [
         "PASS",
@@ -201,16 +201,16 @@
       ],
       "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "748bb64676933ea377a6acdbda673b696b97eafb",
+        "result": "CROSS_CHECKED",
+        "scope": "15 D-OIDs und 4128 Zeilen, alle 48 K und sechs Befunde. Wiederholt P007 AP09-404 und ENOENT, Reportadapter vs Testprovider, Receipt-Mock 0/0,1/0,1/1. P029 3.12.14 Qualifikation und compile(optimize=0/1) für --wrong. P031 Parser und Guard mit/ohne PID. P049 Bootstrap 9/7, beide Fehler, Eager vs AST und fehlende Tabellen. Nicht wiederholt CPython 3.11/3.13/3.14, P007 AJV-Ausschnitte, vollständige YAML-, Helm-, TS-, Image- oder Livepfade."
       },
       "decision": "REFACTOR"
     },
     {
       "id": "A22-P049",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P049.md",
       "criteria": [
         "PASS",
@@ -234,10 +234,10 @@
       ],
       "evidence_commit": "748bb64676933ea377a6acdbda673b696b97eafb",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "748bb64676933ea377a6acdbda673b696b97eafb",
+        "result": "CROSS_CHECKED",
+        "scope": "15 D-OIDs und 4128 Zeilen, alle 48 K und sechs Befunde. Wiederholt P007 AP09-404 und ENOENT, Reportadapter vs Testprovider, Receipt-Mock 0/0,1/0,1/1. P029 3.12.14 Qualifikation und compile(optimize=0/1) für --wrong. P031 Parser und Guard mit/ohne PID. P049 Bootstrap 9/7, beide Fehler, Eager vs AST und fehlende Tabellen. Nicht wiederholt CPython 3.11/3.13/3.14, P007 AJV-Ausschnitte, vollständige YAML-, Helm-, TS-, Image- oder Livepfade."
       },
       "decision": "IMPROVE"
     },
@@ -304,7 +304,7 @@
     },
     {
       "id": "A22-P115",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P115.md",
       "criteria": [
         "PASS",
@@ -326,16 +326,16 @@
       ],
       "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "28b4e71fe08b7a94c821d607152c149b05391373",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs und 346 Zeilen, alle 48 K, vier Befunde und DELIVERY-E2E-001. Wiederholt 32 Checks und vier Module plus none, Breite, Bildversion 1/2, Port/Selektor, Marker/hidden und Expansion mit D-Werte-Reexport true/7/300/typo/wrong. Ohne direkte SDK-Fehlerwiederholung, Browser, CI, Cluster, Images oder Live-Digest."
       },
       "decision": "KEEP"
     },
     {
       "id": "A22-P117",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P117.md",
       "criteria": [
         "PASS",
@@ -357,16 +357,16 @@
       ],
       "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "28b4e71fe08b7a94c821d607152c149b05391373",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs und 346 Zeilen, alle 48 K, vier Befunde und DELIVERY-E2E-001. Wiederholt 32 Checks und vier Module plus none, Breite, Bildversion 1/2, Port/Selektor, Marker/hidden und Expansion mit D-Werte-Reexport true/7/300/typo/wrong. Ohne direkte SDK-Fehlerwiederholung, Browser, CI, Cluster, Images oder Live-Digest."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P120",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P120.md",
       "criteria": [
         "PASS",
@@ -388,16 +388,16 @@
       ],
       "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "28b4e71fe08b7a94c821d607152c149b05391373",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs und 346 Zeilen, alle 48 K, vier Befunde und DELIVERY-E2E-001. Wiederholt 32 Checks und vier Module plus none, Breite, Bildversion 1/2, Port/Selektor, Marker/hidden und Expansion mit D-Werte-Reexport true/7/300/typo/wrong. Ohne direkte SDK-Fehlerwiederholung, Browser, CI, Cluster, Images oder Live-Digest."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P126",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P126.md",
       "criteria": [
         "PASS",
@@ -419,10 +419,10 @@
       ],
       "evidence_commit": "28b4e71fe08b7a94c821d607152c149b05391373",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "28b4e71fe08b7a94c821d607152c149b05391373",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs und 346 Zeilen, alle 48 K, vier Befunde und DELIVERY-E2E-001. Wiederholt 32 Checks und vier Module plus none, Breite, Bildversion 1/2, Port/Selektor, Marker/hidden und Expansion mit D-Werte-Reexport true/7/300/typo/wrong. Ohne direkte SDK-Fehlerwiederholung, Browser, CI, Cluster, Images oder Live-Digest."
       },
       "decision": "IMPROVE"
     },
@@ -459,11 +459,10 @@
   ],
   "next": "A22-P064",
   "counts": {
-    "PENDING_REVIEW": 8,
+    "CROSS_CHECKED": 12,
     "PASS": 90,
     "FINDING": 44,
     "BLOCKED": 5,
-    "CROSS_CHECKED": 4,
     "IN_PROGRESS": 4,
     "N/A": 5
   },
