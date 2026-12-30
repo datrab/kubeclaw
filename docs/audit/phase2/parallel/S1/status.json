@@ -407,10 +407,15 @@
     },
     {
       "id": "A14-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A14-P001.md",
       "evidence_commit": "988b179f599a1a2d7c2e5d9560070de6558bbe9f",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "988b179f599a1a2d7c2e5d9560070de6558bbe9f",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A14-P001 988b179f599a1a2d7c2e5d9560070de6558bbe9f und A14-P004 5ccd03c048e98af80c30b34741bcaa94e6b9a69e (identischer P004-Bericht im Gruppenstand). Alle 12 D-OIDs, 2 Einheiten, 2409 Zeilen, 74 674 Bytes, Teilregister, drei neue F-IDs und bestehende Q001 geprüft. K01–12 einzeln P001 4/6/2/0 und P004 7/2/1/2 für PASS/FINDING/BLOCKED/N/A. Nova eigene Kopie P001 AC01/03 reproduziert 31 Tools, Ablauf hat Vorrang vor fehlendem bzw. falschem Pack. AC05 beide ESLint-Auslassungen bei export let und Funktionsnamen reproduziert. Chart-Listen und HTTP-Writer im D-Code bestätigt. P004 tsc 6.0.3 --showConfig exakt zwei Wurzeln, package-boundary grün, README widerspricht Skripten. Keine Wiederholung HTTP-Lauf, ganzer Lint-Serien, weiterer Scanner, vollständiger Build und Typfehlerinjektion, Registry, PVC, Last oder Live. Keine Beanstandung. Meine Kopie auf Nova ist entfernt."
+      },
       "criteria": [
         "PASS",
         "FINDING",
@@ -429,10 +434,15 @@
     },
     {
       "id": "A14-P004",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A14-P004.md",
       "evidence_commit": "5ccd03c048e98af80c30b34741bcaa94e6b9a69e",
-      "review": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "5ccd03c048e98af80c30b34741bcaa94e6b9a69e",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A14-P001 988b179f599a1a2d7c2e5d9560070de6558bbe9f und A14-P004 5ccd03c048e98af80c30b34741bcaa94e6b9a69e (identischer P004-Bericht im Gruppenstand). Alle 12 D-OIDs, 2 Einheiten, 2409 Zeilen, 74 674 Bytes, Teilregister, drei neue F-IDs und bestehende Q001 geprüft. K01–12 einzeln P001 4/6/2/0 und P004 7/2/1/2 für PASS/FINDING/BLOCKED/N/A. Nova eigene Kopie P001 AC01/03 reproduziert 31 Tools, Ablauf hat Vorrang vor fehlendem bzw. falschem Pack. AC05 beide ESLint-Auslassungen bei export let und Funktionsnamen reproduziert. Chart-Listen und HTTP-Writer im D-Code bestätigt. P004 tsc 6.0.3 --showConfig exakt zwei Wurzeln, package-boundary grün, README widerspricht Skripten. Keine Wiederholung HTTP-Lauf, ganzer Lint-Serien, weiterer Scanner, vollständiger Build und Typfehlerinjektion, Registry, PVC, Last oder Live. Keine Beanstandung. Meine Kopie auf Nova ist entfernt."
+      },
       "criteria": [
         "PASS",
         "PASS",
@@ -1711,7 +1721,7 @@
       "review": null
     }
   ],
-  "next": "A12. A14 in Gegenprüfung. A11 nach A10, A13 nach A12.",
+  "next": "A12 und A11, A13 nach vollständigem A12.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1723,17 +1733,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 376,
-    "packages": 73,
-    "lines": 498382,
-    "bytes": 18545009,
+    "files": 388,
+    "packages": 75,
+    "lines": 500791,
+    "bytes": 18619683,
     "criteria": {
-      "PASS": 398,
-      "FINDING": 256,
-      "BLOCKED": 195,
-      "N/A": 27
+      "PASS": 409,
+      "FINDING": 264,
+      "BLOCKED": 198,
+      "N/A": 29
     },
-    "findings": 77
+    "findings": 80
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
@@ -4241,5 +4251,26 @@
     ],
     "central": "A01/A02 9 REVIEWED. 353 eindeutige CROSS_CHECKED, 130 Vergleiche Belegcommit gegen jeweilige Spitze, keine Berichtsdeltas. A03/04/05/09 78 von 78. A21 123 von 123.",
     "drift": []
+  },
+  "gate_A11": {
+    "heads": [
+      "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+      "619d55de38436e617497e567848493395d007b73",
+      "0941741a13d66cce8186f0248ec3a46441272492",
+      "7a8565078ebe5975b3b83059f536990ce0fbfc04",
+      "ed3a0ecfecb411a0b74bb18bf3201ba79406a293",
+      "a09d248df158cd270d98e574deeb3fb8cc7e1a5b",
+      "03c774bbe6ab390a004a6996da751c914286a393"
+    ],
+    "order": [
+      "main",
+      "audit/phase-0-fc0d0764",
+      "audit/p2-7c07daa1-s1",
+      "audit/p2-7c07daa1-s2",
+      "audit/p2-7c07daa1-s3",
+      "audit/p2-7c07daa1-s4",
+      "audit/p2-7c07daa1-s5"
+    ],
+    "result": "A09 und A10 20/20 eindeutig bestätigt, Belegvergleiche ohne Berichtsänderungen."
   }
 }
