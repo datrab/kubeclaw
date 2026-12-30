@@ -4,26 +4,36 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Koordination · 30.12.2026 · Stand der verlinkten Commits
 
-**Phase 2 · 304 von 740 Paketen (41,1 %)**. Neun zentral REVIEWED in A01–A02 und 295 CROSS_CHECKED in S1–S5. Die Zahlen bilden den fachlichen Fortschritt ab. Technische Freigaben und offene Nachweise sind separat zu prüfen. [progress.json](progress.json) enthält den zentral übernommenen Stand.
+**Phase 2 · 362 von 740 Paketen (48,9 %)**. Neun zentral REVIEWED und 353 CROSS_CHECKED in S1–S5. Seit der letzten Momentaufnahme sind 58 weitere Pakete bestätigt. [progress.json](progress.json) bildet den zentral übernommenen Stand ab. Die technische Gesamtfreigabe bleibt offen.
 
 Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 Ende-zu-Ende und Wiederanlauf, 5 Gegenprüfung und 6 Zielbild mit priorisiertem Backlog. Phase 7 (Umbau) ist nicht freigegeben.
 
 | Statusbeleg | Soll | Gegengeprüft | Prüfung ausstehend | In Arbeit | Offen | A09 bestätigt | A21 bestätigt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [S1 · 17b2bac8](https://github.com/datrab/kubeclaw/blob/17b2bac86350525dbc84f213faf952c55d2d858d/docs/audit/phase2/parallel/S1/status.json) | 147 | 72 | 0 | 0 | 75 | 3/3 | 25/25 |
-| [S2 · ffcf6309](https://github.com/datrab/kubeclaw/blob/ffcf63093836874a5fe92dd26eafa8262c68af09/docs/audit/phase2/parallel/S2/status.json) | 153 | 61 | 6 | 7 | 79 | 2/3 | 13/25 |
-| [S3 · 019a7b25](https://github.com/datrab/kubeclaw/blob/019a7b25c2e6256b6161cd32a76214eca87d7b4a/docs/audit/phase2/parallel/S3/status.json) | 152 | 47 | 24 | 0 | 81 | 1/3 | 3/25 |
-| [S4 · ef8e5c33](https://github.com/datrab/kubeclaw/blob/ef8e5c33051bd7b4f136c53cde9fce8f859e0549/docs/audit/phase2/parallel/S4/status.json) | 147 | 48 | 21 | 0 | 78 | 3/3 | 3/24 |
-| [S5 · d070ce5c](https://github.com/datrab/kubeclaw/blob/d070ce5c545132cce1389ec5075bdfb86d0b27ba/docs/audit/phase2/parallel/S5/status.json) | 132 | 67 | 0 | 0 | 65 | 3/3 | 24/24 |
-| Gesamt | 731 | 295 | 51 | 7 | 378 | 12/15 | 68/123 |
+| [S1 · 858f3252](https://github.com/datrab/kubeclaw/blob/858f3252cdd54deff4ac4f05b171067a333e0d1f/docs/audit/phase2/parallel/S1/status.json) | 147 | 72 | 0 | 0 | 75 | 3/3 | 25/25 |
+| [S2 · 025aade6](https://github.com/datrab/kubeclaw/blob/025aade606b2e9e41bb994a9978f2ccbdacb247a/docs/audit/phase2/parallel/S2/status.json) | 153 | 74 | 0 | 0 | 79 | 3/3 | 25/25 |
+| [S3 · 6365dedb](https://github.com/datrab/kubeclaw/blob/6365dedba6bcc09f759143ab95ec4ff4910613fe/docs/audit/phase2/parallel/S3/status.json) | 152 | 71 | 0 | 0 | 81 | 3/3 | 25/25 |
+| [S4 · d9ebc467](https://github.com/datrab/kubeclaw/blob/d9ebc467c157ef745e41eb07796194eab8c9a0a1/docs/audit/phase2/parallel/S4/status.json) | 147 | 69 | 0 | 0 | 78 | 3/3 | 24/24 |
+| [S5 · dc6a8d16](https://github.com/datrab/kubeclaw/blob/dc6a8d168dfff28da3448d7649a97500b85dfcbc/docs/audit/phase2/parallel/S5/status.json) | 132 | 67 | 0 | 0 | 65 | 3/3 | 24/24 |
+| Gesamt | 731 | 353 | 0 | 0 | 378 | 15/15 | 123/123 |
 
-**Nächste Übergabe.** A09 fehlen A09-P002, A09-P007, A09-P013. A21 hat 55 ausstehende Bestätigungen. Nach Prüfung der aktuellen Vorgängerbelege gemäss [areas.csv](areas.csv) und [packages.csv](packages.csv) können A10, A12 und A14 unabhängig von A21 starten, sobald A09 vollständig bestätigt ist. A11 folgt nach A10 und A09, A13 nach A12. A22 benötigt zusätzlich A21 und alle A09–A14. Danach A23 und A24 gemäss Register. Vor Wiederverwendung eines Schreibbranchs die Übergabe des bisherigen Chats abwarten.
+**Wiedereinstieg nach App-Abbruch.** Alle 138 Berichte A09/A21 auf den fünf Branches unverändert gegenüber review.commit, alle Paket-IDs eindeutig. S3 WARTET bezeichnet die Auftragsgrenze. Keinen dieser Aufträge wiederholen. GitHub belegt gesicherte Ergebnisse, keine laufenden Sitzungen. Pro Branch nur ein schreibender Chat.
 
-**Befunde.** Die fünf findings.csv enthalten 414 Registerzeilen inklusive vorläufiger Urteile und Verweisen auf bestehende IDs (P0 0, P1 31, P2 269, P3 114). Vor einer Gesamtzählung gemeinsame Ursachen und Q-IDs abgleichen. Offene Einzelprüfungen bleiben auch bei bestätigtem Paket sichtbar.
+### Nächster Auftrag S1–S5
 
-**Zusatzprüfungen ohne zusätzliche Paketpunkte.** [S6 · 24849e5f](https://github.com/datrab/kubeclaw/blob/24849e5fd91d3433bd8582160580e75c29aab411/docs/audit/phase2/parallel/S6/blocked.csv) erfasst 355 ursprünglich blockierte Kriterien, [S7 · 78d3cde4](https://github.com/datrab/kubeclaw/blob/78d3cde4f58438b2c2f22205ae1b88b09c9d38e3/docs/audit/phase2/parallel/S7/abdeckung.csv) erfasst 215 Pakete für den Architekturabgleich, [S8 · 54038ae0](https://github.com/datrab/kubeclaw/blob/54038ae0c7126d7e454532b553c4c16e88cd7d42/docs/audit/phase2/parallel/S8/revisions.json) fixiert die Ausgangsstände der Qualitätsprüfung. Umfang A03–A08 und A15–A20. Ergebnisse gegen die jeweils geprüften Revisionen übernehmen. Spätere Änderungen und A09/A21 getrennt nachziehen.
+Lies den zu deiner Nummer gehörenden [Originalauftrag](https://github.com/datrab/kubeclaw/tree/0c5d2ddde4bd783cf0aba57eba541213c237a7cd/docs/audit/phase2/auftraege) vollständig. Beginne auf dem bestehenden eigenen Branch beim letzten Status. Prüfe aktuelle Vorgänger gemäss areas.csv und packages.csv. Bearbeite ausschliesslich deinen Anteil A10–A14 (zusammen 67 Pakete). A10 und A12 priorisieren, unabhängige Bestätigungen sofort sichern, A14 parallel nutzen. Erst nach bestätigtem A10 und A09 mit A11 beginnen, A13 nach A12. Danach anhalten. A22–A24 bleiben zurückgestellt. Nutze dt-labs-engineering, zwei Teilprüfer und einen unabhängigen Schlussprüfer. Tatsächliche Starts und Ausfälle melden. K01–K12 nachweisen, PASS an beobachteter Wirkung messen, KEEP und Ersatz für das Job-Zielbild begründen. Nur Auditänderungen. Keine Deployments.
 
-**Aktualisierung je Kontrollrunde.** In datrab/kubeclaw main, audit/phase-0-fc0d0764 und audit/p2-7c07daa1-s1 bis -s8 auf konkrete SHAs auflösen. Produktbasis D und Auftragsbasis 7c07daa1 bleiben fest. Unter docs/audit/phase2/parallel/S{Nr}/ je Branch status.json und Teilregister lesen. Jede Soll-ID einmal zählen, erneute Nachprüfung abziehen, Änderungen gegenüber dem Vorstand benennen. Vor Freigabe eines Folgegebiets review.commit, evidence_commit und unveränderte Berichte gegen die Sollmenge prüfen. Die obige Momentaufnahme beruht auf Registerangaben. Hier nur diesen Abschnitt ersetzen, frühere Stände bleiben in Git.
+**Befunde.** 416 Registerzeilen in S1–S5 (P1 31, P2 270, P3 115). Vor Gesamtzählung gemeinsame Ursachen und Q-IDs abgleichen.
+
+### Zusatzprüfungen A03–A08 und A15–A20
+
+- [S6 · 90e71b09](https://github.com/datrab/kubeclaw/blob/90e71b095ebdc1662c2df5738ce7a73b447ddb51/docs/audit/phase2/parallel/S6/README.md) · PARTIAL. Teillieferung unabhängig bestätigt. Von 355 ursprünglich blockierten Kriterien wurden sechs PASS und fünf FINDING vorgeschlagen. 344 bleiben offen. Bei Fortsetzung zuerst die 275 ohne eigenen Lauf nach lokal verfügbaren Nachweisen gruppieren. README, status.json und results.csv fortführen. Keine Wiederholung unveränderter bestätigter Nachweise. Eine verbleibende externe Voraussetzung konkret dokumentieren. Geänderte Belege unabhängig prüfen lassen.
+- [S7 · 344bc2d9](https://github.com/datrab/kubeclaw/blob/344bc2d9606345316752fc937dda4f84a72a2890/docs/audit/phase2/parallel/S7/README.md) · Architekturregister vorhanden. Kein eindeutiges unabhängiges Schlussurteil in der Übergabe belegt. Falls der bisherige Chat beendet ist, zuerst nach vorhandenem Abschlussbeleg suchen, sonst nur die unabhängige Schlussprüfung des Lieferstands nachholen, Korrekturen erneut prüfen und das Urteil samt geprüfter SHA und Grenzen im eigenen Verzeichnis sichern.
+- [S8 · ba7f6e29](https://github.com/datrab/kubeclaw/blob/ba7f6e2972aaeea6eed6bd9d5abb22028da866b9/docs/audit/phase2/parallel/S8/Schlusspruefung.md) · Schlussprüfung dokumentiert. 13 vorgeschlagene Änderungen (8 PASS und 5 N/A) bei der Konsolidierung abgleichen. Keine Wiederholung des alten Umfangs.
+
+Für S6–S8 gelten weiterhin die eigenen Branches und Unterverzeichnisse, keine Änderungen an S1–S5. Zusatzprüfungen zählen keine weiteren Pakete. A09/A21 waren nicht Teil des ursprünglichen Zusatzumfangs.
+
+**Aktualisierung je Kontrollrunde.** In datrab/kubeclaw main, audit/phase-0-fc0d0764 und audit/p2-7c07daa1-s1 bis -s8 auf konkrete SHAs auflösen. Produktbasis D und Auftragsbasis 7c07daa1 bleiben fest. Unter docs/audit/phase2/parallel/S{Nr}/ je Branch status.json und Teilregister lesen. Jede Soll-ID einmal zählen, erneute Nachprüfung abziehen, Änderungen gegenüber dem vorherigen Stand benennen. Vor Freigabe eines Folgegebiets review.commit, evidence_commit und unveränderte Berichte gegen die Sollmenge prüfen. Die Zähler beruhen auf Registerangaben. Bei Statusupdates nur die Koordination ersetzen, frühere Stände bleiben in Git.
 
 ## AX41 · Folgeauftrag für Phase 6, Umsetzung nach separater Freigabe
 
@@ -39,9 +49,13 @@ Ziel ist ein bereinigter Host, auf dem Kubernetes die verfügbare Workload-Kapaz
 
 Dies ist ein Planungsauftrag. Während des Audits bleiben Host und Cluster unverändert.
 
+### Nach ClawDeck, vor der Kinea-Plattform
+
+Als Vorbereitung auf Kinea einen neuen Server automatisiert über die Infrastruktur provisionieren. Der bestehende AX41 bleibt in Betrieb. Die Provisionierung ist ein eigener Meilenstein und löst keinen Umzug aus.
+
 ### Späterer Serverwechsel · zurückgestellt
 
-Erst wenn die Kinea-Plattform stabil läuft, Backups eingerichtet sind und die Wiederherstellung geprüft ist, den Wechsel separat planen. Einen neuen Server automatisiert über die Infrastruktur provisionieren, die Umgebung parallel aufbauen und Daten sowie Funktionen prüfen. Erst nach erfolgreicher Abnahme und geklärtem Rückweg umschalten. Der bestehende AX41 bleibt bis dahin in Betrieb. Diese Arbeiten sind keine Voraussetzung für ClawDeck, Kinea oder die AX41-Bereinigung.
+Erst wenn Kinea stabil läuft, Backups eingerichtet sind und die Wiederherstellung geprüft ist, die bisherige Umgebung parallel aufbauen und Daten sowie Funktionen prüfen. Erst nach erfolgreicher Abnahme und geklärtem Rückweg umschalten. Kein Neuaufbau des bestehenden AX41 im Rahmen der Bereinigung.
 
 ## Phase 2 · zentraler Basisstand vor der Parallelisierung
 
