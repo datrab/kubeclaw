@@ -77,7 +77,7 @@ A10-P004,A10,skills/nova/plugins/implementation-agent,2,52,1890,STANDARD,1,CROSS
 A12-P015,A12,skills/nova/plugins/remote-test-gate,1,5,138,STANDARD,1,CROSS_CHECKED,A03 A05 A09,K01-K12,phase2/parallel/S2/A12-P015.md,Gegenprüfung gemäss status.json
 A14-P005,A14,skills/nova/plugins/lint,12,831,33674,STANDARD,1,CROSS_CHECKED,A04 A09,K01-K12,phase2/parallel/S2/A14-P005.md,Gegenprüfung gemäss status.json
 A14-P007,A14,skills/nova/plugins/lint,12,843,47706,STANDARD,1,CROSS_CHECKED,A04 A09,K01-K12,phase2/parallel/S2/A14-P007.md,Gegenprüfung gemäss status.json
-A11-P001,A11,scripts,3,545,29501,STANDARD,1,PENDING_REVIEW,A09 A10,K01-K12,phase2/parallel/S2/A11-P001.md,Gegenprüfung gemäss status.json
-A11-P010,A11,skills/nova/plugins/review,12,1082,49790,STANDARD,1,PENDING_REVIEW,A09 A10,K01-K12,phase2/parallel/S2/A11-P010.md,Gegenprüfung gemäss status.json
-A11-P013,A11,skills/nova/plugins/review,12,1905,103670,STANDARD,1,PENDING_REVIEW,A09 A10,K01-K12,phase2/parallel/S2/A11-P013.md,Gegenprüfung gemäss status.json
-A11-P019,A11,skills/nova/plugins/review,12,1672,95731,STANDARD,1,PENDING_REVIEW,A09 A10,K01-K12,phase2/parallel/S2/A11-P019.md,Gegenprüfung gemäss status.json
+A11-P001,A11,scripts,3,545,29501,STANDARD,1,CROSS_CHECKED,A09 A10,K01-K12,phase2/parallel/S2/A11-P001.md,Gegenprüfung gemäss status.json
+A11-P010,A11,skills/nova/plugins/review,12,1082,49790,STANDARD,1,CROSS_CHECKED,A09 A10,K01-K12,phase2/parallel/S2/A11-P010.md,Gegenprüfung gemäss status.json
+A11-P013,A11,skills/nova/plugins/review,12,1905,103670,STANDARD,1,CROSS_CHECKED,A09 A10,K01-K12,phase2/parallel/S2/A11-P013.md,Gegenprüfung gemäss status.json
+A11-P019,A11,skills/nova/plugins/review,12,1672,95731,STANDARD,1,CROSS_CHECKED,A09 A10,K01-K12,phase2/parallel/S2/A11-P019.md,Gegenprüfung gemäss status.json

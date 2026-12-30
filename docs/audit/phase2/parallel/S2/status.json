@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A11-P001",
+  "next": null,
   "packages": [
     {
       "id": "A03-P004",
@@ -603,10 +603,15 @@
     },
     {
       "id": "A11-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A11-P001.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "39 D-OIDs, 5204 Zeilen, 278692 Bytes, alle 48 K (20 PASS, 27 FINDING, 1 BLOCKED), 6 Befunde, Register fbcbe1c6, README und Verbraucher geprüft. Lokal D-Ausschnitte queued+pending=2, defekte Folgezeile succeeded/terminal, Resume mit fremdem Heartbeat running/active, Retry- und Joblimit abgewiesen. Nova in Memory TS vs Echo @new ersetzt @old, dennoch exact old/x.ts. Preflight mit vorbereiteten parsed-Objekten bei violated/unverified ohne Vorschlag leer. Gegensätzliche Duplikate 1/0 bzw. 0/1, insufficient 0/1. Stage unverändert passed, fremder Producer, falscher Digest und Länge blocked report_write_failed. Keine Wiederholung von Echo-Parser, vollständigen Suiten/CLI, Last-, Abbruch- oder Timeoutläufen. P001-K09 bleibt BLOCKED, DELIVERY-OUTPUTS-001 offen.",
+        "commit": "1ccc5a95f4eea8a23e47dc547fab94801000cef9"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "1ccc5a95f4eea8a23e47dc547fab94801000cef9",
       "criteria": [
         "PASS",
@@ -625,10 +630,15 @@
     },
     {
       "id": "A11-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A11-P010.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "39 D-OIDs, 5204 Zeilen, 278692 Bytes, alle 48 K (20 PASS, 27 FINDING, 1 BLOCKED), 6 Befunde, Register fbcbe1c6, README und Verbraucher geprüft. Lokal D-Ausschnitte queued+pending=2, defekte Folgezeile succeeded/terminal, Resume mit fremdem Heartbeat running/active, Retry- und Joblimit abgewiesen. Nova in Memory TS vs Echo @new ersetzt @old, dennoch exact old/x.ts. Preflight mit vorbereiteten parsed-Objekten bei violated/unverified ohne Vorschlag leer. Gegensätzliche Duplikate 1/0 bzw. 0/1, insufficient 0/1. Stage unverändert passed, fremder Producer, falscher Digest und Länge blocked report_write_failed. Keine Wiederholung von Echo-Parser, vollständigen Suiten/CLI, Last-, Abbruch- oder Timeoutläufen. P001-K09 bleibt BLOCKED, DELIVERY-OUTPUTS-001 offen.",
+        "commit": "96c3c4d455b1acca944f4d0848e569c9e5b648b8"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "96c3c4d455b1acca944f4d0848e569c9e5b648b8",
       "criteria": [
         "PASS",
@@ -647,10 +657,15 @@
     },
     {
       "id": "A11-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A11-P013.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "39 D-OIDs, 5204 Zeilen, 278692 Bytes, alle 48 K (20 PASS, 27 FINDING, 1 BLOCKED), 6 Befunde, Register fbcbe1c6, README und Verbraucher geprüft. Lokal D-Ausschnitte queued+pending=2, defekte Folgezeile succeeded/terminal, Resume mit fremdem Heartbeat running/active, Retry- und Joblimit abgewiesen. Nova in Memory TS vs Echo @new ersetzt @old, dennoch exact old/x.ts. Preflight mit vorbereiteten parsed-Objekten bei violated/unverified ohne Vorschlag leer. Gegensätzliche Duplikate 1/0 bzw. 0/1, insufficient 0/1. Stage unverändert passed, fremder Producer, falscher Digest und Länge blocked report_write_failed. Keine Wiederholung von Echo-Parser, vollständigen Suiten/CLI, Last-, Abbruch- oder Timeoutläufen. P001-K09 bleibt BLOCKED, DELIVERY-OUTPUTS-001 offen.",
+        "commit": "de4bd306c333a5923a1753c4d40c9c0bde172bcf"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "de4bd306c333a5923a1753c4d40c9c0bde172bcf",
       "criteria": [
         "PASS",
@@ -669,10 +684,15 @@
     },
     {
       "id": "A11-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A11-P019.md",
-      "review": null,
-      "remaining": "Unabhängiges Urteil ausstehend",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "scope": "39 D-OIDs, 5204 Zeilen, 278692 Bytes, alle 48 K (20 PASS, 27 FINDING, 1 BLOCKED), 6 Befunde, Register fbcbe1c6, README und Verbraucher geprüft. Lokal D-Ausschnitte queued+pending=2, defekte Folgezeile succeeded/terminal, Resume mit fremdem Heartbeat running/active, Retry- und Joblimit abgewiesen. Nova in Memory TS vs Echo @new ersetzt @old, dennoch exact old/x.ts. Preflight mit vorbereiteten parsed-Objekten bei violated/unverified ohne Vorschlag leer. Gegensätzliche Duplikate 1/0 bzw. 0/1, insufficient 0/1. Stage unverändert passed, fremder Producer, falscher Digest und Länge blocked report_write_failed. Keine Wiederholung von Echo-Parser, vollständigen Suiten/CLI, Last-, Abbruch- oder Timeoutläufen. P001-K09 bleibt BLOCKED, DELIVERY-OUTPUTS-001 offen.",
+        "commit": "f056e7d6f0e0a8443655ccf792e62b744690dd4f"
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil. Keine technische Freigabe.",
       "evidence_commit": "f056e7d6f0e0a8443655ccf792e62b744690dd4f",
       "criteria": [
         "PASS",
@@ -2798,14 +2818,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 78,
+    "cross_checked": 82,
     "criteria": {
       "PASS": 629,
       "FINDING": 288,
       "BLOCKED": 46,
       "N/A": 21
     },
-    "pending_review": 4
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -3232,7 +3252,7 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
+  "state": "CROSS_CHECKED",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
