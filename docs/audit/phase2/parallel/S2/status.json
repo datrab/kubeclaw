@@ -503,11 +503,16 @@
     },
     {
       "id": "A09-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A09-P002.md",
-      "review": null,
-      "remaining": "K06/K11 präzisiert, erneute Gegenprüfung am geänderten Bericht.",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "4b01741631c7775d9915e25e6b7aa64b89bb0fea",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12 inkl. korrigierter K06/K11, OID und Register. TS 6.0.3 --showConfig wiederholt, drei Wurzeln und Optionen bestätigt. npm/Emit nicht wiederholt. AC-X danach unabhängig mit TS 6.0.3 wiederholt. Nur src mit TS2375 Spalte 7 und TS2322 Spalte 41, abgeschwächt keine Diagnose. Sauberer direkter tsc --noEmit erfolgreich."
+      },
+      "remaining": "Kein erfolgreicher npm-Sammelbuild aus AC-E abgeleitet.",
+      "evidence_commit": "4b01741631c7775d9915e25e6b7aa64b89bb0fea",
       "criteria": [
         "PASS",
         "PASS",
@@ -2186,14 +2191,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 48,
+    "cross_checked": 49,
     "criteria": {
       "PASS": 375,
       "FINDING": 157,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 1
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -2613,7 +2618,7 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
+  "state": "IN_PROGRESS",
   "resume": "Nur A09/A21. Offene Belege prüfen und nach Gegenprüfung anhalten.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -6013,8 +6018,8 @@
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
     "reviewed": 3,
-    "cross_checked": 2,
-    "pending_review": 1,
+    "cross_checked": 3,
+    "pending_review": 0,
     "criteria": {
       "PASS": 21,
       "N/A": 4,
@@ -6025,6 +6030,6 @@
     "bytes": 11840,
     "blocks": 3,
     "lines": 160,
-    "interim": "D 21 Receipts, 63 Manifestdateien bis EOF, 1937 Dokumente. P011/P054/P059 pro retainedBaseline beide übernommenen Gruppen samt Daten und Inventar (bis auf Pfad) gleich, Buster jeweils verändert. Noch keine technische Freigabe. P001/P005/P110/P120 Entwürfe. Restläufe, abschliessende Registerübernahme und Review offen."
+    "interim": "D 21 Receipts, 63 Manifestdateien bis EOF, 1937 Dokumente. P011/P054/P059 pro retainedBaseline beide übernommenen Gruppen samt Daten und Inventar (bis auf Pfad) gleich, Buster jeweils verändert. Noch keine technische Freigabe. P001/P005/P110/P120 Entwürfe. Restläufe, abschliessende Registerübernahme und Review offen. P002 4b017416 bestätigt. Vollständige unabhängige Helm-Reproduktion aller 21 Ordner, P011/P059 nur mit Übernahme bytegleich. D-Planer 19 historische Ziele, P019 Chart-Drift und P123 bereits ausgewählt. Eigene Export- und Indexproben laufen, kein Paketabschluss daraus."
   }
 }
