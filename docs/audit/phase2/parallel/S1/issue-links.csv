@@ -27,3 +27,4 @@ GITHUB-7,open,A21,VERIFY,A21-P113 AC-P113-E 31 von 32 sichtbaren Zuordnungen pas
 DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P113 Registry und lokale Attestierung,Remote-Revision und Brokerbetrieb samt Rückweg beobachten
 DOC-AP03-GITOPS-001,open,A21,VERIFY,A21-P101 Prism in D aktiv unter eigener Pfadrevision,Argo-Sync und Gesundheit derselben Revision korrelieren
 "PCR-BUSTER-ENGINE-004","partially-implemented","A12","VERIFY","A12-P009 AC-R. Wiederanlauf überspringt terminale Header. Ohne Quieszenz hält Retention zurück.","Echten Prozessneustart mit Besitzabgleich, Belegerhalt und späterer Bereinigung prüfen."
+"DELIVERY-OUTPUTS-001","open","A11","VERIFY","Getrennter Prozess liest echten Disk-Store. Report und Gate-V1-Entscheidung an Run, Produzent, Versuch, Digest und Revision über Begleitbeleg bestätigt. Versuch 99 abgelehnt.","Gate-V2-Coverage und tatsächliche Provider-Ausführung bleiben offen. Gate-Quittung per Typassertion im fremden Produzenten abgleichen."
