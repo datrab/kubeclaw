@@ -284,16 +284,11 @@
     },
     {
       "id": "A09-P010",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
-      "evidence_commit": "cadb1668120a2a11e9280515c1da0d7406421f55",
-      "review": {
-        "reviewer": "release · unabhängig",
-        "commit": "cadb1668120a2a11e9280515c1da0d7406421f55",
-        "result": "CROSS_CHECKED",
-        "scope": "2 OIDs, 25 Zeilen, 876 Bytes. K01–K12, F01, Register, Quellen inkl. elf validate-Fälle. D-Schleifenkörper in V8 mit virtuellen Dateien, alle AC-010-B-Varianten einschliesslich leerer Eingabe, Kommentar und Klammeraufruf bestätigt. Kein erneuter Node-Start, Deklarationstest, tsc oder Registry-Lauf."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A09-P012",
@@ -1110,16 +1105,11 @@
     },
     {
       "id": "A21-P118",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P118.md",
-      "evidence_commit": "358817b9bb38135536a990e17d032ea1d50681b4",
-      "review": {
-        "reviewer": "projekt · unabhängig",
-        "commit": "358817b9bb38135536a990e17d032ea1d50681b4",
-        "result": "CROSS_CHECKED",
-        "scope": "6 OIDs, 414 Zeilen, K01–12, Register, A21-Vorgänge, F01–03. Nach Korrektur der Fehlercodes erneut geprüft. V8 plus js-yaml 4.1.0, 8560 Bytes und 15 Dokumente, 5 Labeländerungen, Ingress-Varianten, LiteLLM und Registry, Mount, 3 Modi und 3 Ablehnungen, AX41 9 Dateien, Recovery 6 Dokumente und RPO-Ablehnung. Keine unabhängige Wiederholung von Helm, UID-Namespace, API-Probe, Cluster oder Bestandstests."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A22-P002",
