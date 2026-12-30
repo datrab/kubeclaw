@@ -1,0 +1,263 @@
+{
+  "strand": "T03",
+  "base": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "predecessors": {
+    "commits": [
+      "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+      "6b644b6e15077df8999b29751d6e81c62560f827",
+      "9c66b7efaf47949de257775dee3224b9e8411854",
+      "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+      "80cc714b450ad4f40fc7961d9dec059f6cc9b333"
+    ],
+    "expected": 205,
+    "unique": 205,
+    "CROSS_CHECKED": 205,
+    "matching_review_and_evidence": 205,
+    "changed_heads": 0
+  },
+  "packages": [
+    {
+      "id": "A22-P001",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P001.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P010",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P010.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P035",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P035.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P052",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P052.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P069",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P069.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P078",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P078.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P079",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P079.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P086",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P086.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P111",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P111.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P113",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P113.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P114",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P114.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P129",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P129.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P130",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P130.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P132",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P132.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P139",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P139.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A22-P157",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T03/A22-P157.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Erstprüfung",
+      "review": {
+        "reviewer": null,
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    }
+  ],
+  "next": "A22-P001"
+}
