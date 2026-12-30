@@ -424,16 +424,11 @@
     },
     {
       "id": "A09-P009",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A09-P009.md",
-      "evidence_commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "987e23e0ef64cb82644f502bda80102c5ed73dfc",
-        "scope": "Unabhängig durch bundles an 987e23e0. 18/18 D-OIDs, 2076 Zeilen, 99441 Bytes, 3 Pakete, 18 Inventarzeilen, 6 Findings, 36 Kriterien (18 PASS, 14 FINDING, 4 N/A). V8 ohne Typannotationen, 12 Ablehnungen, beide Stufen mit simuliertem Subject, README/missing/Schreibfehler, 128/129 und Schema. P014 gültiges Gerüst, fehlende Kante abgewiesen, Selbstbezug und leere Liste akzeptiert, 5 K8s-Diagnosen und 10/20→11/21. P015 npm-Aufruf, Includes und fehlende Shim-Referenz. Kein zweiter SDK-/Live-Runner, CLI-Publish, Wiederanlauf, tsc oder Node-Gesamtlauf."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -444,7 +439,7 @@
         "FINDING",
         "PASS",
         "PASS",
-        "PASS",
+        "FINDING",
         "FINDING",
         "PASS"
       ],
@@ -452,16 +447,11 @@
     },
     {
       "id": "A09-P014",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A09-P014.md",
-      "evidence_commit": "bc84edaa4592890952bb66a3861ed3ff4a5a8e15",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "bc84edaa4592890952bb66a3861ed3ff4a5a8e15",
-        "scope": "Unabhängig durch bundles an bc84edaa. Alle 12 K, fünf D-Dateien und vier Befunde. AC6 Validator direkt in V8 mit modules.web=null, TypeError reading stages ohne diagnostics bestätigt. AC2–5 wie Gegenprüfung 987e23e0, Selbstbezug und leere Liste akzeptiert. Keine Wiederholung von Publisher-Schreibzugriffen oder TS-Gesamtlauf."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -2065,16 +2055,11 @@
     },
     {
       "id": "A21-P112",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S5/A21-P112.md",
-      "evidence_commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
-      "review": {
-        "reviewer": "S5 unabhängige Gegenprüfung",
-        "result": "CROSS_CHECKED",
-        "commit": "809ff86c8dd6d708d30901bc38f471f831e189c5",
-        "scope": "review an 809ff86c. 48 K, D-OIDs, CSV. P107 SHA256 D 5bada621 vs Pin 0e20765f, Vorgabelänge 10813 vs 11599. testlog, tests2, tests3, cfglog3 bestätigen Zähler und Importgrenze. P109 alle elf F/R/C/P/V/W-Zeilen und Deltas gegen D, 269+2, 187 Versionsbezüge, 75/227/34 und ENOENT wiederholt. Unabhängige Archivrekonstruktion durch preflight. P112 Originalskript 285ee3ed, pgloop, pgout2/3, render112 und retryself belegen Summe 83, Ablehnungen und Stopps. P114 zusätzlich fünf plus vier Tests anhand Protokoll. Kein erneuter Datenbank-, Gesamt- oder Helm-Lauf durch review."
-      },
-      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
+      "evidence_commit": "45df90bafe96377c106d774a96e126c6f9d7ebb0",
+      "review": null,
+      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
       "criteria": [
         "PASS",
         "PASS",
@@ -5050,7 +5035,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "Schlussabgleich A09/A21",
+  "next": "A09-P009",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -5223,7 +5208,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 27,
+    "confirmed": 24,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -5247,7 +5232,7 @@
     "test_supplement": "Nachlauf über alle Bundle-Berichte. Die dortigen Hinweise auf die zunächst unterbrochene Gesamtsuite gelten für den jeweiligen Erststand. node --test tests/verification/deployment/gitops-release.test.mjs auf D in getrennter Arbeitskopie jetzt 7/7 bestanden, kein Skip. Synthetische Inputs, Export und Bootstrap, Eigentum, Korruption, Aktivierung, Abbau. Vollständiger gitops-buster-scope.test.mjs 10/11, siehe P050-F01. P109 unabhängige CLI --refresh-extracted mit rückprojizierten Altwerten 1905310 Bytes exakt, getrennt vom nicht aktuellen Inventar. P108 preflight wiederholte zusätzlich alle fünf Syntaxproben, Rollout und Zielwahl, PVC-Auswahl und Archivdefaults.",
     "active_limit": "Keine Produktfreigabe. A21-P002 K08/K09, P107 K08, P108 K09, P114 K08 offen wegen realer Berechtigungen oder fehlender Betriebsbudgets. Restgrenzen in den jeweiligen Berichten."
   },
-  "review_summary": "27 Erst- und Gruppenprüfungen abgeschlossen. Ergänzende Testprotokolle und unabhängiger Schlussabgleich noch offen.",
+  "review_summary": "24/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
