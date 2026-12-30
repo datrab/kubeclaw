@@ -7,7 +7,7 @@
   "packages": [
     {
       "id": "A22-P003",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P003.md",
       "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
       "criteria": [
@@ -28,14 +28,14 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P003.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Dateien, 48 K, P015 K06 und P017 K10 bleiben BLOCKED. P003 leer/unbekannt/stale und P047 Original/Projekt vs Root mit channel='stale' wiederholt. P015 Chart und Pin-Abweichungen sowie P017 Archivassertionen an D geprüft, keine Wiederholung der Buster- oder SPIFFEID-Tests, tar oder Browser."
       }
     },
     {
       "id": "A22-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P011.md",
       "evidence_commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
       "criteria": [
@@ -62,14 +62,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
+        "result": "CROSS_CHECKED",
+        "scope": "14 Dateien, 15 Einheiten, 36 K. P011 138 Deklarationszeilen und Metadaten-Assertions abgeglichen, P033 vier Digestwerte wiederholt, P138 Readiness 4/4, konstanter Mutant rot, Netzwerk 3/3 auch nach TypeError-Mutation bestätigt. Metadaten-Teilextraktion, Reporter, Secrets, Shards und vollständige Parser-/Linuxläufe nicht wiederholt."
       }
     },
     {
       "id": "A22-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P015.md",
       "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
       "criteria": [
@@ -94,14 +94,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Dateien, 48 K, P015 K06 und P017 K10 bleiben BLOCKED. P003 leer/unbekannt/stale und P047 Original/Projekt vs Root mit channel='stale' wiederholt. P015 Chart und Pin-Abweichungen sowie P017 Archivassertionen an D geprüft, keine Wiederholung der Buster- oder SPIFFEID-Tests, tar oder Browser."
       }
     },
     {
       "id": "A22-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P017.md",
       "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
       "criteria": [
@@ -126,14 +126,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Dateien, 48 K, P015 K06 und P017 K10 bleiben BLOCKED. P003 leer/unbekannt/stale und P047 Original/Projekt vs Root mit channel='stale' wiederholt. P015 Chart und Pin-Abweichungen sowie P017 Archivassertionen an D geprüft, keine Wiederholung der Buster- oder SPIFFEID-Tests, tar oder Browser."
       }
     },
     {
       "id": "A22-P033",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P033.md",
       "evidence_commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
       "criteria": [
@@ -160,14 +160,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
+        "result": "CROSS_CHECKED",
+        "scope": "14 Dateien, 15 Einheiten, 36 K. P011 138 Deklarationszeilen und Metadaten-Assertions abgeglichen, P033 vier Digestwerte wiederholt, P138 Readiness 4/4, konstanter Mutant rot, Netzwerk 3/3 auch nach TypeError-Mutation bestätigt. Metadaten-Teilextraktion, Reporter, Secrets, Shards und vollständige Parser-/Linuxläufe nicht wiederholt."
       }
     },
     {
       "id": "A22-P047",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P047.md",
       "evidence_commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
       "criteria": [
@@ -188,9 +188,9 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P047.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "306f28459f9ec3011516f08d8ae965d64a1154f8",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Dateien, 48 K, P015 K06 und P017 K10 bleiben BLOCKED. P003 leer/unbekannt/stale und P047 Original/Projekt vs Root mit channel='stale' wiederholt. P015 Chart und Pin-Abweichungen sowie P017 Archivassertionen an D geprüft, keine Wiederholung der Buster- oder SPIFFEID-Tests, tar oder Browser."
       }
     },
     {
@@ -279,7 +279,7 @@
     },
     {
       "id": "A22-P085",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P085.md",
       "evidence_commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
       "criteria": [
@@ -304,14 +304,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Dateien, 36 K einschliesslich P085 K08 BLOCKED. P1 alle fünf Erstlesequellen fehlen an D. Wiederholt beide Baselines ENOENT und synthetisch grün 0/30, P095 leeres Paket plugins:1 grün, P103 Reihenfolge 5985<6173 und −1<6089 wahr. Keine Wiederholung übriger Autorenläufe (Build, HTTP, Trust, Archiv, Python, Shards, Release, Cluster)."
       }
     },
     {
       "id": "A22-P095",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P095.md",
       "evidence_commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
       "criteria": [
@@ -332,14 +332,14 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P095.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Dateien, 36 K einschliesslich P085 K08 BLOCKED. P1 alle fünf Erstlesequellen fehlen an D. Wiederholt beide Baselines ENOENT und synthetisch grün 0/30, P095 leeres Paket plugins:1 grün, P103 Reihenfolge 5985<6173 und −1<6089 wahr. Keine Wiederholung übriger Autorenläufe (Build, HTTP, Trust, Archiv, Python, Shards, Release, Cluster)."
       }
     },
     {
       "id": "A22-P103",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P103.md",
       "evidence_commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
       "criteria": [
@@ -360,9 +360,9 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P103.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "081221d5c65bd3fcc224befcdd786eb80dbe2ebf",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Dateien, 36 K einschliesslich P085 K08 BLOCKED. P1 alle fünf Erstlesequellen fehlen an D. Wiederholt beide Baselines ENOENT und synthetisch grün 0/30, P095 leeres Paket plugins:1 grün, P103 Reihenfolge 5985<6173 und −1<6089 wahr. Keine Wiederholung übriger Autorenläufe (Build, HTTP, Trust, Archiv, Python, Shards, Release, Cluster)."
       }
     },
     {
@@ -412,7 +412,7 @@
     },
     {
       "id": "A22-P138",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P138.md",
       "evidence_commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
       "criteria": [
@@ -439,12 +439,12 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "09719c22c9043f12f5dafcc985f884b5d669dbcb",
+        "result": "CROSS_CHECKED",
+        "scope": "14 Dateien, 15 Einheiten, 36 K. P011 138 Deklarationszeilen und Metadaten-Assertions abgeglichen, P033 vier Digestwerte wiederholt, P138 Readiness 4/4, konstanter Mutant rot, Netzwerk 3/3 auch nach TypeError-Mutation bestätigt. Metadaten-Teilextraktion, Reporter, Secrets, Shards und vollständige Parser-/Linuxläufe nicht wiederholt."
       }
     }
   ],
-  "next": "A22-P003",
+  "next": "A22-P107",
   "final_review": null
 }
