@@ -1,3 +1,104 @@
+# S6 · Runde 3 · Vor dem Neubau
+
+**Vier Entscheidungen bestimmen, welche Architektur tragfähig ist.** Wer darf nach einer Unterbrechung weiterarbeiten? Welche Arbeit braucht eine eigene Laufzeit und wer darf sie auslösen? Was muss gemeinsam wiederherstellbar sein? Welche Ereignisse dienen der Diagnose und welche bestätigen eine Wirkung? Für diese Fragen fehlen 15 Nachweise. Die übrigen 311 Eingangskriterien verhindern für sich genommen keinen Architekturentwurf.
+
+Stand D `ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9`. [S6 vor dieser Runde](https://github.com/datrab/kubeclaw/tree/8036044fd01cf08961d95aea6ed2e590e6ea1992/docs/audit/phase2/parallel/S6/) · [S7](https://github.com/datrab/kubeclaw/tree/38c09569b521a1a6517f062988e5d90e1ed08fd0/docs/audit/phase2/parallel/S7/) · [S8](https://github.com/datrab/kubeclaw/tree/3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7/docs/audit/phase2/parallel/S8/). S7 und S8 beim Registerabschluss unverändert. Grundlage bleiben die ursprünglichen Berichtspins in [pins.json](pins.json). Nur A03–A08 und A15–A20. Keine Kundenmigration unterstellt. Sämtliche Empfehlungen sind vorläufig.
+
+## Bestand und Qualität
+
+[Einzelentscheidungen in results.csv](results.csv) · [Originalinventar](blocked.csv) · [Bilanz und unabhängiges Urteil](status.json)
+
+| Prüfzeitpunkt | Priorität | Eingang | Mit neuem Versuch oder Kontextbeleg | Noch offen |
+|---|---|---:|---:|---:|
+| Vor Architekturentscheidung | P1 | 15 | 14 | 15 |
+| Vor Wiederverwendung | P2 | 36 | 32 | 34 |
+| Während der Implementierung | P3 | 103 | 8 | 103 |
+| Vor Betriebsfreigabe | P4 | 69 | 0 | 69 |
+| Nur bei tatsächlicher Übernahme erforderlich | P4 | 103 | 1 | 103 |
+| Gesamt | | 326 | 55 | 324 |
+
+355 eindeutige Originalschlüssel. 29 frühere Vorschläge unverändert. Neu zwei PASS, kein neues FINDING oder N/A. Gesamt 23 PASS, 8 FINDING, 324 BLOCKED. 139 Pakete mit Eingangskriterien in Runde 3. Weiterhin 33 Ursprungsgruppen. Von den offenen Positionen entfallen nach ursprünglicher Einordnung 169 auf Umgebung, 120 auf isolierte Integration, 28 auf Zielprofile, fünf auf Betrieb und zwei auf Vergleichsdaten. Die Primärvoraussetzung für den nächsten Schritt kann davon abweichen. 271 ohne neuen Lauf. Kein Anspruch auf Vollqualifikation. Ein Versuch kann mehrere Kriterien berühren. Beispielsweise liefern N1 und N4 nur Kontext für Identität und Rechte, N12 für den P4-Export. Auch ein grüner Test kann die falsche Frage beantworten.
+
+- [N2](linux-r3.md) A07-P002/K10, AC2-A. Beide Originaltests, Typprüfung, Wiederöffnung, Sequenz und Konflikt am Pin. Testbarkeit der Speicheroperation belegt. Keine Hostautorität abgeleitet.
+- [N12](linux-r3.md) A20-P006/K10, AC2006-D. Fünf Dateien mit 15/15 Node-Fällen und separater Controller-Lauf mit 75/75 Top-Level-Fällen. Kein Skip. Registry-HTTPS, fünf Envoy-Verbraucher, Gegenfälle und Lifecycle erreicht. Keine native Cluster-Abnahme. Frühere Findings des Pakets bleiben bestehen.
+- [C01–C03](contract-r3.md) 283 Messläufe und zwei Originalprüfungen durch den Architekturagenten. [I01–I06](integration-r3.md) elf Kriterien durch den Integrationsagenten, inklusive Abbruch nach zwei konkret nachgewiesenen Reservierungen. [N1–N13](linux-r3.md) eigene Linux-, Browser-, Go- und Helm-Versuche. Der dritte Agent prüfte gruppenweise und übernimmt die Schlusskontrolle. Frühere Bewertungen werden ausschliesslich als Vorschläge fortgeschrieben.
+- Nova und Buster über Ops-MCP, je Aufruf maximal 27 Sekunden konfiguriert. Beide eigenen Pfade nach Prüfung des physischen Verzeichnisses entfernt und Abwesenheit bestätigt. Beim Windows-Verzeichnis tmp-r3-contract fiel die Verbindung während der Bereinigung aus. Löschung unbestätigt. Bericht am GitHub-Commit c12c2e4b gesichert. Keine bereitgestellte Infrastruktur, produktiven Daten oder Lastläufe.
+
+## Welche Entscheidung braucht welchen Nachweis?
+
+**D1 · Besitz und Wiederholung.** Empfehlung für Davide ist eine dauerhafte Versuchs-ID mit gebundenem Eingabestand. Eine unklare externe Wirkung bleibt sichtbar, bis der Empfänger sie bestätigt oder ein Betreiber entscheidet. Zuerst festlegen, bei welchen Aktionen eine doppelte Wirkung fachlich zulässig wäre. N1 konnte den Versuch nach zwei Unterbrechungen identifizieren und eine Abweichung ablehnen. I05 erreichte mit lokaler Quittung GET, POST, GET und ohne Quittungsdienst nur einen POST mit anschliessend ungeklärtem Zustand. Beides reicht nicht für die reale Ende-zu-Ende-Zusage. N7 rendert drei Repliken mit denselben Claims. Ein Job allein regelt weder den Besitz der Daten noch die Quittung des Empfängers. S7 J02–J07 und J10–J13 verlangen zudem einen eindeutigen Bezug zu Modulstand, Integration und Abnahme.
+
+**D2 · Ausführung und Rollen.** Festlegen, welche Aufträge fremden Code ausführen, welche Rolle freigibt und welcher Empfänger erlaubt ist. Für reine Datenprüfungen genügt möglicherweise ein lokaler Aufruf. Für fremden Code zuerst die Trennung vom steuernden Dienst nachweisen. N5 erreichte auf Node 24 genau einen erlaubten POST, bei falschem Ziel einen zusätzlichen Wait ohne POST und bei falschem Aussteller keinen weiteren Wait. Auf Node 26 brach der Registrierungsweg beim Import ab. Vor einer Übernahme müssen Zielprüfung und Behandlung angelegter Wartezustände zusammenpassen. Aus S7 J05/J09 folgt die Trennung von Startberechtigung und fachlicher Ergebnisprüfung.
+
+**D3 · Dauerhafte Produktentscheidung.** Klären, ob eine Demo-Freigabe zum Kern gehört, welche Daten nach einem Ausfall erneut verfügbar sein müssen und welche Stelle den verbindlichen Bescheid hält. N6 liefert eine Rücklesung ohne erneute Mutation mit einem SQLite-Testdouble. N8 erkennt fehlende und defekte Objekte. N12 bestätigt TS-Vektoren in Go und die Wiederholung nach unklarer Antwort an einer Test-API. Eine gemeinsame Wiederherstellung von PostgreSQL und Objekten sowie die echte Nova-Rücklesung bleiben offen. Falls keine Live-Demo benötigt wird, die historische Lease-Integration nur für konkrete Übernahme prüfen. S7 P07/P10/P13.
+
+**D4 · Ereigniszweck.** Davide muss Empfänger, erlaubte Felder und Verlusttoleranz pro Ereignisart festlegen. N4 sah pro Prozess einen XADD-Aufruf für denselben Hook. Damit ist eine dauerhafte Deduplizierung durch den Observer allein unbelegt. Der Recording-Client sagt nichts über gespeicherte Duplikate aus. S7 U04 und die bestehende fehlerhafte Erfolgsmeldung bei leerem Fehlertext sprechen dafür, Zustellquittungen separat zu prüfen. Ein eingeschränkter Betriebsstrom soll ohne private Rohinhalte auskommen. Nur wenn ein Strom fachliche Entscheidungen auslöst, sind dauerhafte Wiederholung und Empfängerabgleich dort zwingend.
+
+Die folgenden 15 Zeilen sind eine Lesesicht auf results.csv. Die Hürde gilt für die jeweilige Architekturannahme. Eine ausdrücklich enger gewählte Funktion kann die Entscheidung verändern. Die historische Blockade bleibt dokumentiert.
+
+| Entscheidung | Paket/K | Messbarer Nachweis | Ohne Nachweis |
+|---|---|---|---|
+| D1 | A05-P005/K06 | Nach Unterbrechung zwischen Reservierung, Spawn und Archiv genau ein Besitzer, keine parallele Wirkung, Abschluss erst nach leerer Gruppe | Ungeklärte Versuche sperren und vor Retry abgleichen |
+| D1 | A07-P005/K08 | Im Originaljournal genau eine zusätzliche Reparatur bei identischer Freigabe, null bei falschem Aussteller oder veraltetem Ledger, auch nach Neustart | Automatische Wiederfreigabe bis zur eindeutigen Bindung aussetzen |
+| D1 | A16-P002/K06 | Observer nach Senden vor Empfang der Antwort neu öffnen, kein zweiter POST ohne Statusabgleich und kein erledigter Checkpoint bei unklarer Wirkung | Unklare Wirkung als eigenen Zustand persistieren |
+| D1 | A16-P002/K11 | Unabhängiger Testempfänger zählt genau eine Wirkung pro ID, Statusabfrage liefert denselben Digest, geänderte Nutzlast wird abgewiesen | Keine Zusage einmaliger Wirkung über die Prozessgrenze |
+| D1 | A20-P004/K08 | Zwei gleichzeitig zugelassene Testinstanzen schreiben getrennt oder nur der aktuelle Besitzer kann schreiben, alter Besitzer nach Wechsel wirkungslos | Gemeinsame Volumes nicht als Schreibsperre behandeln |
+| D2 | A04-P012/K08 | Im eigenen delegierten Pool liegt das Kind vor Arbeitsbeginn in der zugewiesenen Gruppe, ohne Zuweisung starten null Operationen | Kein fremder Code im Prozess des Controllers |
+| D2 | A05-P005/K08 | Passende Testidentität startet genau einen Prozess, abweichende Zuordnung keinen, Endzähler und Beleg betreffen denselben Versuch | Den nativen Launcher nicht als Isolation voraussetzen |
+| D2 | A08-P003/K08 | Auf dem Pin führt eine gültige Anfrage zu einem POST mit vorangehendem Wait, ein fremdes Ziel oder ein falscher Issuer zu null weiteren POSTs | Betroffenen Registrierungspfad nicht als wirksame Rollengrenze übernehmen |
+| D2 | A16-P001/K08 | Mit zwei echten Testrollen dieselbe Zielmatrix am Adapter prüfen, genau eine erlaubte Zustellung und null Zustellungen an gesperrte Ziele | Zielauswahl zentral prüfen und keine freie Weiterleitung zulassen |
+| D2 | A16-P004/K08 | Je zwei Rollen und Ziele über das Gateway, je erlaubtem Fall eine Quittung mit Run und Versuch, sonst keine Wirkung | Dispatcher nur für explizite Rollen und Ziele vorsehen |
+| D3 | A15-P017/K06 | In leerer Testdatenbank werden alle referenzierten Objekte mit richtigem Digest gelesen, eine fehlende Referenz verhindert Freigabe | Keinen gemeinsamen Wiederherstellungspunkt für getrennte Speicher versprechen |
+| D3 | A15-P018/K06 | Nach persistierter Wirkung und verlorener Antwort im realen Store genau ein applied, derselbe Beleg bei Replay und Ablehnung eines widersprechenden Bescheids | pending sichtbar lassen und keinen Ersatzbescheid erzeugen |
+| D3 | A20-P015/K11 | Antwort nach dauerhaftem Patch verlieren, danach identische Lease-UID, Generation und Entscheidung bei Nova lesen, genau ein Patch und eine Quittung | Keine automatische erneute Mutation ohne Rücklesung |
+| D4 | A03-P003/K08 | Zwei synthetische Leser erhalten je Stream nur die freigegebenen Felder, null private Treffer im eingeschränkten Profil | Rohdaten nicht in einen gemeinsam lesbaren Ereignisvertrag aufnehmen |
+| D4 | A17-P008/K08 | Im Testgateway kommt der synthetische Marker nur beim berechtigten Rohdatenleser an, nicht beim Diagnoseprofil oder nach Entzug | Rohdaten standardmässig aus dem Betriebsstrom heraushalten |
+
+## Was lässt sich mitnehmen?
+
+1. **Als Prüfbasis übernehmen.** Referenzvektoren, Wiederöffnungsfälle, Grenzwerte aus Verträgen sowie die Gegenfälle zu Quittung und Ablehnung. Für dieselben kanonischen Bytes mit 10000 Einträgen mass N13 815,664 ms in Node und 12,149 ms in Go. Beide verweigerten 10001. Die Einzelwerte enthalten unterschiedliche Initialisierungskosten. Erst einen typischen Auftrag, einen Grenzfall, Parallelität und Zeit-/Speicherbudget festlegen. Daraus folgt noch keine Sprachentscheidung.
+2. **Gezielt verbessern.** Zustandsadapter und Controller-Tests haben nun positive Testbarkeitsbelege. Schema-Leser, Speicheradapter und die begrenzte Vorschau bleiben Kandidaten. N11 sah Verbindungsende vor Abbau in beiden Ablehnungsfällen. Ohne RSS, reale Empfängerbytes und vereinbarte Frist ist die Kostenfrage offen. S8 zeigt in A15-P013 eine Veränderung von 390 auf 17 bei gemeinsam genutztem Zustand und in A15-P006/K07 eine unklare Diagnose bei gebrochener Seitengrösse. Gemeinsame Module deshalb mit wechselnden Projekten in demselben Prozess prüfen.
+3. **Verhalten neu spezifizieren.** Für Wiederholungen, Rechte und Reparaturfreigaben je eine fachliche Entscheidungsstelle vorsehen. Getrennte Implementierungen nur bei messbarem Nutzen. S7 U10 zeigt den fehlenden Rückweg für runtime-code.json. Eine bestandene Einzelprüfung ersetzt die Kontrolle des tatsächlich übergebenen Stands nicht. Leere Pflichtprüfungen, ein falscher Versuch und ein veralteter Integrationsstand müssen im späteren Abnahmekorpus scheitern.
+4. **Entfernung erst nach Verbraucherprüfung.** Historische Helm-Buildpfade, doppelte Rollenlisten, Host-Pools und Kompatibilitätsadapter sind Kandidaten zur Vereinfachung. Vorher Export, Verbraucher und Ersatzwirkung nachweisen. Weder ein ungenutzter Testpfad noch die fehlende Kundenbasis allein rechtfertigen REMOVE. Für P3 die relevante Fachregel während der Umsetzung prüfen. Historische Image-, Overlay- und Leistungsqualifikation der P4 erst nach Variantenwahl.
+
+## Kleinste sinnvolle Testumgebung
+
+**Zuerst D1–D4 entscheiden.** Danach einen wegwerfbaren Linux-Arbeitsbereich ausserhalb des AX41 mit begrenzten Containern, Loopback und freigegebenem Paketcache vorsehen. Dort die notwendigen Empfänger und Datenbanken nur für die jeweilige Probe starten. Keine dauerhafte zweite Plattform einplanen. Die folgenden Spannen sind technische Schätzungen in Personentagen für die erste Einrichtung mit verfügbarem Rechner, ohne Beschaffung, Testimplementierung und Wartezeiten. Kleine Standardeinrichtung am unteren Ende, fehlende Testadapter und Versionsbindung am oberen. Kein Messwert und keine Freigabe zum Aufbau.
+
+Jedes verbleibende Kriterium hat genau eine primäre Voraussetzung. Mitnutzung anderer Werkzeuge ist möglich. Die Zähler zeigen Reichweite, keine zugesicherten Abschlüsse.
+
+| Primär | P1 | P2 | P3 | P4 | Was wird benötigt und welche Frage beantwortet es? | Aufbau PT und einfachere Alternative |
+|---|---:|---:|---:|---:|---|---|
+| HOST | 6 | 3 | 12 | 7 | Originaladapter, gepinnter Host und unabhängiger HTTP-Empfänger mit zwei Rollen. Bleiben Besitzer und Quittung beim Neustart gültig? Für Hubble eigenes CLI/Relay-Paar. | 1–3. I05 und N5 zuerst als lokale Verträge nutzen. |
+| POOLTEST | 3 | 4 | 15 | 8 | Delegierte cgroup v2, procfs und Signale für eigene Kinder. Wer begrenzt die Arbeit bis zum letzten Nachfahren? | 1–3. Bereits delegierter CI-Worker vor separater VM. Ein reiner Journaltest reicht nicht. |
+| PG | 2 | 5 | 10 | 5 | PostgreSQL mit D-Erweiterungen, leere Datenbank, privater Objektspeicher. Welche Entscheidung und Referenzen bleiben nach Wiederöffnung? | 1–2. N6/N8 und PGlite für den Fachablauf, native Speicherung separat. |
+| STREAM | 2 | 0 | 9 | 0 | Redis mit synthetischen Streams und Leserrollen. Sind Betriebsdaten getrennt und welche Duplikate bleiben nach Neustart? | 0,5–1. Recording-Client nur für Aufrufzahl. Erst nach D4. |
+| LAB | 2 | 0 | 11 | 30 | Testnamespace mit API, Controller und Wegwerf-Volumes. Wer schreibt nach Besitzerwechsel und was liest Nova zurück? | 2–4 bei vorhandenem Testcluster. Zunächst lokale Test-API N12. Namespace allein isoliert keine Hosteffekte. |
+| BUILD | 0 | 19 | 21 | 97 | Linux-Builder mit D-Locks, Go-Cache, Node-Pin, Helm und messbarer Prozessgrenze. Wie teuer sind Validierung und Journal? Ist der Build wiederholbar? | 0,5–2. Einzelvergleiche auf Nova/Buster, keine Last dort. |
+| CONTAINER | 0 | 3 | 9 | 11 | Lokaler Container mit Browser, eigenem Supervisor und Prozessmessung. Enden Browser und Kinder nach Abbruch? | 0,5–1. Playwright auf Buster für einzelne Interaktionen wie N11. |
+| LOCAL | 0 | 0 | 9 | 7 | Temporäre Kopie mit Testdateien für Grenzen, Imports und Artefakte | 0,25–0,5. Vorhandene Werkzeuge weiterverwenden. |
+| CHOICE | 0 | 0 | 7 | 2 | Vergleichskorpus, Verbraucher und aufzubewahrende Zustände bestimmen | 0,5–1. Synthetische Alt-/Neufälle statt kompletter Migration. |
+| RUN | 0 | 0 | 0 | 5 | Freigegebener Betriebsnachweis erst für das gewählte Ziel | 0,5–2 für Auswertung vorhandener Daten. Ohne Daten offen lassen. |
+| Summe | 15 | 34 | 103 | 172 | 324 Restfragen | Nicht als Projektplan addieren. |
+
+**Alternativen mit Überschneidung.** Nova/Buster lieferten in dieser Runde Bezüge zu 12 P1, 26 P2 und 5 P3, darunter beide neuen PASS. Diese Werkzeuge zuerst für kleine Kontrollläufe einsetzen. Temporäre Kubernetes Jobs können später die BUILD- und CONTAINER-Proben ausführen (0/22/30 P1/P2/P3 als rechnerisches Maximum bei passenden Images und Messrechten, zusätzlicher Aufwand 1–2 PT für Vorlage, Ergebnisübernahme und Bereinigung). Für die LAB-Gruppe benötigt auch ein Job API, Rollen und gegebenenfalls Speicher. Ein Job an sich schliesst kein zusätzliches Kriterium. Ein separater Worker ist erst für POOLTEST sinnvoll, wenn ein vorhandener Runner die nötige Delegation nicht bietet. Den AX41 dafür nicht umkonfigurieren.
+
+**Bewusste Grenzen der technischen Durchführung.** Unter den 51 P1/P2 hatten fünf keinen neuen Lauf. A04-P012/K08 benötigt den delegierten Unterbaum vor dem ersten Start. A15-P009 und P027 jeweils K09 benötigen Retentionsfenster, Prozessmessung und freigegebenes Profil ausserhalb des Produktionshosts. A15-P022/K10 benötigt die vollständige persistente Projekt-API. A18-P020/K03 benötigt die isolierte Registrierung mit gepinntem OpenClaw. Die Ergänzungen N1, N4 und N5 ersetzen fehlende Host- oder Leserrechte nicht. Keine Wiederholung einer zeitüberschrittenen Ops-Ausführung. Keine historischen Lastproben als Ersatz für ein Zielprofil.
+
+## Register lesen und weiterverwenden
+
+- package und criterion bilden den Schlüssel. function benennt die Komponente, source und evidence_commit den Originalbericht. original_gap, required_evidence, verification_scope und die bisherigen AC bleiben verbindlich. r2_proposal und r2_reference frieren den vorherigen Vorschlag ein. proposal und reference zeigen den aktuellen Vorschlag. Ältere Aktivitäts- und Versuchsangaben gelten für ihre jeweilige Runde.
+- r3_function, r3_case, r3_question, r3_rebuild und r3_why zusammen lesen. Der Fall ist die vorgeschlagene Eingabe für die Restprüfung. Tatsächliche neue Versuche nur gemäss r3_evidence und zugehörigem Bericht. r3_acceptance ergänzt die Originalanforderung. Bei fehlender Zielvorgabe weder Grenzwert erfinden noch PASS vergeben. r3_without beschreibt die Konsequenz, solange die Entscheidung auf den fehlenden Beleg angewiesen ist.
+- r3_provisional betrifft die Funktion im jeweiligen Paket. IMPROVE bezeichnet einen Kandidaten, REFACTOR eine zu erhaltende Fachregel mit anzupassendem Aufbau, VERIFY eine noch offene Variantenwahl. Kein Pauschalurteil für alle Dateien. r3_priority ist unabhängig vom Finding-Schweregrad. r3_when bezeichnet den spätesten fachlichen Prüfzeitpunkt auch für die beiden inzwischen belegten Fälle. r3_effort_pt schätzt die einzelne Gegenprobe bei vorhandener Umgebung. Gruppenproben nicht mehrfach veranschlagen.
+- r3_s7 verweist zeilengenau auf abdeckung.csv und nachweise.csv am S7-Pin. Analogie bezeichnet die S6-Einordnung zu J in architektur.md, P in uebergaben.md, U/D in ursachen.md und L in legacy.md. Keine Behauptung eines direkten S7-Findings. Die lokalen Entscheidungen D1–D4 sind unabhängig von S7-D01 bis D10. r3_s8 verweist auf integrity.csv, Spalte K01_to_K12 mit B an der K-Position. Alle 326 stimmen am jeweiligen Belegcommit überein. Kein unmittelbarer K-Treffer in den Änderungsvorschlägen von S8. Die Integritätsprüfung bestätigt die Zuordnung und trifft kein neues technisches Urteil.
+- Für Folgephasen zuerst pro Entscheidung einen fachlichen Verantwortlichen, zulässige Verluste und messbare Gegenfälle festlegen. Danach einen vertikalen Beispielauftrag von Eingang über Wirkung bis Rücklesung spezifizieren. Erst nach Wahl eines Kandidaten dessen P2 vor Übernahme schliessen. Die P3-Fälle in die Implementierungstests übernehmen. Keine Folgephase gestartet.
+
+---
+
+# Archiv · Unveränderter Bericht bis zum Ende der Runde 2
+
+Die nachfolgenden Zahlen und offenen Versuche beziehen sich auf den damaligen Stand. Für spätere Änderungen gelten die obige Bilanz und die aktuellen Spalten in results.csv.
+
 # S6 · Technische Nachverifikation · Runde 2
 
 **Teillieferung.** Von 344 offenen Kriterien erhalten 18 einen technisch begründeten Änderungsvorschlag. 326 bleiben offen. Kein Freigabeentscheid. Die Originalstränge sind unverändert.
