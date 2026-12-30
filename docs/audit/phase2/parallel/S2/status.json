@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A21-P024",
+  "next": "A21-P064",
   "packages": [
     {
       "id": "A03-P004",
@@ -495,11 +495,16 @@
     },
     {
       "id": "A09-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A09-P001.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "e7b13662719dfd6237e6f4fdffc4e0bf082f8730",
+        "result": "CROSS_CHECKED",
+        "scope": "24 OIDs und 902 Zeilen, K01–12 pro Paket, drei Altverweise und Register. Validator Unit, Boundary, live-function (zunächst exit null), Arrays, Write und 128/129, Demo-Compiler, TLS und Auswahl [1,2,1] wiederholt. Kein eigener vollständiger AC-D oder Live-Betrieb. Nachläufe gesondert."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "e7b13662719dfd6237e6f4fdffc4e0bf082f8730",
       "criteria": [
         "PASS",
         "PASS",
@@ -544,11 +549,16 @@
     },
     {
       "id": "A09-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A09-P005.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": "e7b13662719dfd6237e6f4fdffc4e0bf082f8730",
+        "result": "CROSS_CHECKED",
+        "scope": "24 OIDs und 902 Zeilen, K01–12 pro Paket, drei Altverweise und Register. Validator Unit, Boundary, live-function (zunächst exit null), Arrays, Write und 128/129, Demo-Compiler, TLS und Auswahl [1,2,1] wiederholt. Kein eigener vollständiger AC-D oder Live-Betrieb. Nachläufe gesondert."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
+      "evidence_commit": "e7b13662719dfd6237e6f4fdffc4e0bf082f8730",
       "criteria": [
         "PASS",
         "PASS",
@@ -1549,19 +1559,47 @@
     },
     {
       "id": "A21-P024",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P024.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P029",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P029.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P034",
@@ -1673,19 +1711,47 @@
     },
     {
       "id": "A21-P054",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P054.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P059",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P059.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P064",
@@ -2370,24 +2436,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 60,
-    "files": 346,
-    "lines": 183092,
-    "bytes": 7081040,
-    "blocks": 60,
+    "reviewed": 64,
+    "files": 362,
+    "lines": 271013,
+    "bytes": 10252968,
+    "blocks": 64,
     "new_findings": 78,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 56,
+    "cross_checked": 58,
     "criteria": {
-      "PASS": 463,
-      "FINDING": 201,
+      "PASS": 499,
+      "FINDING": 213,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 4
+    "pending_review": 6
   },
   "review_summary": {
     "R2": {
@@ -6205,21 +6271,21 @@
       "A21-P120",
       "A21-P123"
     ],
-    "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 14,
-    "cross_checked": 10,
-    "pending_review": 4,
+    "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
+    "reviewed": 18,
+    "cross_checked": 12,
+    "pending_review": 6,
     "criteria": {
-      "PASS": 109,
-      "FINDING": 55,
+      "PASS": 145,
+      "FINDING": 67,
       "BLOCKED": 0,
       "N/A": 4
     },
     "new_findings": 14,
-    "files": 80,
-    "bytes": 5780916,
-    "blocks": 14,
-    "lines": 157863,
+    "files": 96,
+    "bytes": 8952844,
+    "blocks": 18,
+    "lines": 245784,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
