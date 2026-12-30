@@ -1,13 +1,14 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-A22-P005,A22,scripts/check,12,2181,159666,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P005.md,status.json
-A22-P006,A22,scripts/check,12,1892,109697,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P006.md,status.json
-A22-P018,A22,scripts/tests/common,1,34,3017,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P018.md,status.json
-A22-P032,A22,scripts/tests/expanded,1,85,8043,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P032.md,status.json
-A22-P042,A22,scripts/tests/native,1,559,43635,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P042.md,status.json
-A22-P050,A22,scripts/tests/recover,2,111,6919,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P050.md,status.json
-A22-P051,A22,scripts/tests/repository,7,606,34334,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P051.md,status.json
-A22-P060,A22,scripts/verify,4,217,8607,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P060.md,status.json
-A22-P080,A22,tests/fixtures/test-gate,1,82,6318,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P080.md,status.json
-A22-P108,A22,tests/verification/e2e,12,1022,65980,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P108.md,status.json
-A22-P123,A22,tests/verification/e2e/fixtures/nginx-project/src/integration,1,21,472,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P123.md,status.json
-A22-P156,A22,tests/verification/reliability/fixtures/legacy-source-snapshots/unicode,2,2,960,STANDARD,1,IN_PROGRESS,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P156.md,status.json
+A22-P005,A22,scripts/check,12,2181,159666,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P005.md,status.json
+A22-P006,A22,scripts/check,12,1892,109697,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P006.md,status.json
+A22-P018,A22,scripts/tests/common,1,34,3017,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P018.md,status.json
+A22-P032,A22,scripts/tests/expanded,1,85,8043,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P032.md,status.json
+A22-P042,A22,scripts/tests/native,1,559,43635,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P042.md,status.json
+A22-P050,A22,scripts/tests/recover,2,111,6919,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P050.md,status.json
+A22-P051,A22,scripts/tests/repository,7,606,34334,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P051.md,status.json
+A22-P060,A22,scripts/verify,4,217,8607,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P060.md,status.json
+A22-P080,A22,tests/fixtures/test-gate,1,82,6318,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P080.md,status.json
+A22-P108,A22,tests/verification/e2e,12,1022,65980,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P108.md,status.json
+A22-P123,A22,tests/verification/e2e/fixtures/nginx-project/src/integration,1,21,472,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P123.md,status.json
+A22-P146,A22,tests/verification/reliability,12,810,58994,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P146.md,status.json
+A22-P156,A22,tests/verification/reliability/fixtures/legacy-source-snapshots/unicode,2,2,960,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T09/A22-P156.md,status.json
