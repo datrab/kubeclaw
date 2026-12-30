@@ -1,0 +1,6 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+scripts/tests/daemonset-template-semantics.test.mjs,100644,blob,b5b2b789b43bf6125b9b1adaa0d281ff3f1684f2,4050,50,A22,TEST,scripts/tests/daemonset,A22-P021,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,docs/audit/phase2/parallel/T02/A22-P021.md
+scripts/tests/kubernetes-workload-receiver.test.mjs,100644,blob,3d533697c47d23fb5f11f6340b56564f65167b55,3315,40,A22,TEST,scripts/tests/kubernetes,A22-P039,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,docs/audit/phase2/parallel/T02/A22-P039.md
+scripts/tests/node-root-metadata-receiver.test.mjs,100644,blob,6d5a49e96e0f046bb78fbb0960a3e4ed1b74a3a1,5057,71,A22,TEST,scripts/tests/node,A22-P043,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,docs/audit/phase2/parallel/T02/A22-P043.md
+scripts/tests/node-workloads-receiver.test.mjs,100644,blob,3d9f59c2c7c0eb6bfd7b2fd8425f9297271d7dd5,8668,107,A22,TEST,scripts/tests/node,A22-P043,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,docs/audit/phase2/parallel/T02/A22-P043.md
+scripts/tests/workload-termination-defaults.test.mjs,100644,blob,5405b4ab0c2725823d75dfadc8387a7fefd2d364,5000,68,A22,TEST,scripts/tests/workload,A22-P059,CLASSIFIED,REVIEWED,UNKNOWN,UNKNOWN,docs/audit/phase2/parallel/T02/A22-P059.md

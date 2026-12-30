@@ -1,0 +1,5 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P021,A22,scripts/tests/daemonset,1,50,4050,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P021.md,status.json
+A22-P039,A22,scripts/tests/kubernetes,1,40,3315,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P039.md,status.json
+A22-P043,A22,scripts/tests/node,2,178,13725,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P043.md,status.json
+A22-P059,A22,scripts/tests/workload,1,68,5000,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P059.md,status.json
