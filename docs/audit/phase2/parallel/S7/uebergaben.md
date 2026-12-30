@@ -78,7 +78,7 @@ Automatische Promotion erzeugt zwei lokale Commits und einen direkten Push. Manu
 
 Belege · S2-A21-P110-F03 · S5-A21-P002-F02 · S3-A21-P003-F02
 
-D · `.github/workflows/auto-promote-runtime.yaml:43-72` · `.github/workflows/promote-runtime.yaml:132-165,174-202` · `.github/workflows/publish-image-receipts.yaml:58-61` · `scripts/gitops.mjs:44-59`
+D · `.github/workflows/auto-promote-runtime.yaml:43-72` · `.github/workflows/promote-runtime.yaml:132-165,174-204` · `.github/workflows/publish-image-receipts.yaml:58-61` · `scripts/gitops.mjs:44-59`
 
 **KEEP** · Die Auswahl vor prepare erhält eine unabhängig lesbare Revision. Gemeinsame Vorbereitung kann doppelte Dateilisten ersetzen, die Freigabemodi bleiben getrennt. Erst bei gleichen Dateisätzen je Scope und korrekt abgeglichenem konkurrierendem main vereinheitlichen. Bei Antwortverlust Tag, Run, Attempt, Zielcommit und Inhalt abgleichen. Ohne Bestätigung keine erneute Publikation.
 
@@ -98,7 +98,7 @@ R2S5/A21-P108.md 19 belegt im Double die Auswahl aller übrigen Claims im Namesp
 
 Belege · S5-A21-P108-F01 · S5-A21-P108-F02 · S5-A21-P108-F03 · S5-A21-P114-F02 · S5-A20-P004-F01
 
-D · `scripts/deploy.sh:1750-1771,2764-2777,2794-2806` · `scripts/stateful-release-preflight.mjs:38-49,83-89` · `scripts/configure-prism-job-cleanup.sh:1-16`
+D · `scripts/deploy.sh:1750-1776,2764-2777,2794-2806` · `scripts/stateful-release-preflight.mjs:38-49,83-89` · `scripts/configure-prism-job-cleanup.sh:1-16`
 
 **REFACTOR** · Installer und Plattform ordnen Claims je Eigentümer und Ordinal zu. Ungeklärter Besitz sperrt Abbau. Fremder Claim bleibt erhalten, zweiter fehlender Claim stoppt Mehrreplikafall, Ausfall beim zweiten Upgrade verlangt konsistenten Versions- und Datenabgleich beider Rollen. Alte Bereinigung erst nach isoliertem Restore-Test ablösen. Rückweg letzte kompatible Versionen samt gesicherter Daten.
 
