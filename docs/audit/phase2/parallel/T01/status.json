@@ -367,12 +367,29 @@
     },
     {
       "id": "A22-P107",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T01/A22-P107.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining_questions": "Erstprüfung läuft",
+      "evidence_commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K10"
+      ],
+      "remaining_questions": [
+        "K10 BLOCKED Die vier Gateway- und sieben Checkpoint-Tests sowie AC107-3 bis 7 sind Teilbelege. Für den vollständigen Nachweis von Aktivierung, Dispatch-Konfiguration und echter persistierter Evidenz fehlen eingerichtete Workspace-Abhängigkeiten in der isolierten Kopie. Node vorhanden, npm nicht auffindbar und registry.npmjs.org ENOTFOUND, isolierte Funktionsauswertung und Mocks belegen keine Produktintegration. Keine Live- oder externen Schreibtests. Wiedereinstieg mit vorbereiteter, isolierter D-Kopie samt Lockfile-Installation und gebauten Workspace-Paketen: `node --test check-real-e2e-capabilities.test.mjs durable-evidence.test.mjs`, `node check-v2-production-contracts.mts` im isolierten Git-Checkout. Erwartet korrekte vier Konfigurationsfälle, genau ein Run-Artefakt vor Korruption, danach DURABLE_BLOB_INTEGRITY_FAILED, und übereinstimmende Runtime-Zähler im Dry-Run. Diese Nachweise vor Übernahme als Integrationsfreigabe nachholen."
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
@@ -382,12 +399,25 @@
     },
     {
       "id": "A22-P121",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T01/A22-P121.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining_questions": "Erstprüfung läuft",
+      "remaining_questions": "Grenzen und offene Befunde gemäss A22-P121.md",
       "review": {
         "reviewer": "review",
         "commit": null,
@@ -397,12 +427,29 @@
     },
     {
       "id": "A22-P131",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T01/A22-P131.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining_questions": "Erstprüfung läuft",
+      "evidence_commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K10"
+      ],
+      "remaining_questions": [
+        "K10 BLOCKED AC131-3 · Tatsächliche historische Bytegleichheit und CAS-Import über native Locales bleiben trotz AC131-1/2 entscheidungsrelevant offen. Ursache, Alternativen und Wiedereinstieg oben."
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
