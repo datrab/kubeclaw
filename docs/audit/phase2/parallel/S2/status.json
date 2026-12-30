@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": null,
+  "next": "A12-P015",
   "packages": [
     {
       "id": "A03-P004",
@@ -651,11 +651,25 @@
     },
     {
       "id": "A12-P015",
-      "status": "OPEN",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S2/A12-P015.md",
       "review": null,
-      "remaining": "Fehlende Vorgängerpakete siehe missing_by_area.A12",
-      "evidence_commit": null
+      "remaining": "Unabhängiges Urteil ausstehend",
+      "evidence_commit": "e2e79ff5f9ac2546ddb4bfcda82a9a8d68c69524",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "N/A"
+      ]
     },
     {
       "id": "A13-P002",
@@ -2675,24 +2689,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 75,
-    "files": 404,
-    "lines": 497698,
-    "bytes": 18490777,
-    "blocks": 75,
-    "new_findings": 80,
+    "reviewed": 76,
+    "files": 405,
+    "lines": 497703,
+    "bytes": 18490915,
+    "blocks": 76,
+    "new_findings": 81,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 75,
     "criteria": {
-      "PASS": 596,
-      "FINDING": 246,
+      "PASS": 601,
+      "FINDING": 250,
       "BLOCKED": 40,
-      "N/A": 18
+      "N/A": 21
     },
-    "pending_review": 0
+    "pending_review": 1
   },
   "review_summary": {
     "R2": {
@@ -3119,7 +3133,7 @@
       "A23"
     ]
   },
-  "state": "CROSS_CHECKED",
+  "state": "PENDING_REVIEW",
   "resume": "Aktuell wave10 und packages, ältere Gate- und Übergabefelder historisch.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
@@ -6570,7 +6584,8 @@
     "predecessors": "A01/A02 zentral REVIEWED, A01-P001 K08 separat S1. 353/353 eindeutige CROSS_CHECKED A03–09 und A15–21, 119 Belegstände jeweils Vorfahr und Berichte unverändert per Vergleich. A03/04/05/09 decken previous und depends_on.",
     "drift": "D → main 39 Pfade, in S2 betroffen A12-P007 remote-plan-service.ts. Urteile nur D.",
     "packages": [
-      "A10-P004"
+      "A10-P004",
+      "A12-P015"
     ]
   }
 }
