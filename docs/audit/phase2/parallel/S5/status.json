@@ -564,11 +564,26 @@
     },
     {
       "id": "A11-P011",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S5/A11-P011.md",
+      "evidence_commit": "95b7e088220e227bf1f4787cfa58f28b9f17d906",
       "review": null,
-      "questions": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten."
+      "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": []
     },
     {
       "id": "A11-P012",
@@ -713,7 +728,7 @@
     },
     {
       "id": "A13-P004",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -721,7 +736,7 @@
     },
     {
       "id": "A13-P011",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -729,7 +744,7 @@
     },
     {
       "id": "A13-P016",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": null,
       "evidence_commit": null,
       "review": null,
@@ -2720,15 +2735,15 @@
     }
   ],
   "counts": {
-    "files": 472,
-    "lines": 472298,
-    "bytes": 18829269,
-    "packages": 76,
-    "blocks": 86,
-    "findings": 124,
+    "files": 484,
+    "lines": 474605,
+    "bytes": 18937731,
+    "packages": 77,
+    "blocks": 87,
+    "findings": 127,
     "criteria": {
-      "PASS": 512,
-      "FINDING": 267,
+      "PASS": 519,
+      "FINDING": 272,
       "BLOCKED": 94,
       "N/A": 39
     }
@@ -3533,15 +3548,15 @@
       }
     },
     "A11": {
-      "files": 27,
-      "packages": 3,
-      "blocks": 3,
-      "lines": 2824,
-      "bytes": 139309,
-      "findings": 10,
+      "files": 39,
+      "packages": 4,
+      "blocks": 4,
+      "lines": 5131,
+      "bytes": 247771,
+      "findings": 13,
       "criteria": {
-        "PASS": 22,
-        "FINDING": 13,
+        "PASS": 29,
+        "FINDING": 18,
         "BLOCKED": 1,
         "N/A": 0
       }
@@ -5287,7 +5302,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A11-P011, dann Schlussprüfung A11",
+  "next": "A13-P004 / P011 / P016",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5408,6 +5423,80 @@
           "743385578e9e65131bdbbb8c77020882d5e7fdc8"
         ]
       ]
+    },
+    "A13": {
+      "heads": [
+        "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+        "ae155b027b878603d8168cd9b0152c967f895708",
+        "1205bd423479ee439fe083837dc908e0b863ac8a",
+        "5c61f828fdb22400e508eeffdf829f123402a838",
+        "06ab608901af8ba85bdf06c1f34876acfcb7cecc",
+        "d009fd160bd753c0743a2a9d595ca4326501c615",
+        "441fff3205448da8c3d555e6bf6dbe30999d24d1"
+      ],
+      "verified": "15/15 A12 eindeutige bestätigte IDs und identische Belegblobs",
+      "evidence": [
+        [
+          "A12-P002",
+          "0941741a13d66cce8186f0248ec3a46441272492"
+        ],
+        [
+          "A12-P005",
+          "932564017f192b1447e75cb29e2a4b758424bb74"
+        ],
+        [
+          "A12-P009",
+          "356e9c8db4bdee8f95618b83ba882f485af2e6ae"
+        ],
+        [
+          "A12-P007",
+          "dff4e9adf310a3f99cfae3535b35b4dd56d8f439"
+        ],
+        [
+          "A12-P008",
+          "f2d825961e21f0af738f727edf57c5c590a3d40b"
+        ],
+        [
+          "A12-P015",
+          "e2e79ff5f9ac2546ddb4bfcda82a9a8d68c69524"
+        ],
+        [
+          "A12-P001",
+          "20a9b4b54c7f8c88b0af0af2d77b66345eeec327"
+        ],
+        [
+          "A12-P010",
+          "4f65f5a50f07892086f2c494049e9c1f54ac8b38"
+        ],
+        [
+          "A12-P011",
+          "4e60e6fc6b86a68db6eddc537b7b50614e27bec6"
+        ],
+        [
+          "A12-P006",
+          "3370c0e216a8726e4a2dd33e304e04273e14f820"
+        ],
+        [
+          "A12-P013",
+          "3ac1c1e171e9178ec051cc307b54c7d0ee353ec8"
+        ],
+        [
+          "A12-P014",
+          "1f09b13e474dfdd808bda781558f4d40ae0d3512"
+        ],
+        [
+          "A12-P003",
+          "a1dbe53bbf2332973ad2cdc169ebfb83da85daad"
+        ],
+        [
+          "A12-P004",
+          "70d0292ab559fee5caa272f1f247af32a0a8b79f"
+        ],
+        [
+          "A12-P012",
+          "bd311be4889d00da778dbd856bf4755e98e311d8"
+        ]
+      ]
     }
   },
   "current_section": {
@@ -5434,15 +5523,15 @@
       "blocks": 13
     },
     "drift": "D → E 39 Pfade, direkt A12-P004 browser-playwright-runtime.ts. Kein Übertrag auf E.",
-    "files": 78,
-    "packages": 9,
-    "blocks": 9,
-    "lines": 7554,
-    "bytes": 400918,
-    "findings": 26,
+    "files": 90,
+    "packages": 10,
+    "blocks": 10,
+    "lines": 9861,
+    "bytes": 509380,
+    "findings": 29,
     "criteria": {
-      "PASS": 55,
-      "FINDING": 44,
+      "PASS": 62,
+      "FINDING": 49,
       "BLOCKED": 3,
       "N/A": 6
     }
