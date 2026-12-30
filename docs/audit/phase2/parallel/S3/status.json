@@ -481,11 +481,16 @@
     },
     {
       "id": "A09-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A09-P007.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "evidence_commit": "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+      "review": {
+        "commit": "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+        "result": "CROSS_CHECKED",
+        "reviewer": "kontrolle",
+        "scope": "12 Dateien, K01–12, 5 PASS, 6 FINDING, K09 BLOCKED, F01/F02. Node 24 Unit, Boundary und Architektur einschliesslich durable evidence. Wait-Store 40 ms Abstand, DELIVERY_TIMEOUT / WAIT_IDEMPOTENCY_CONFLICT / DELIVERY_TIMEOUT, zwei Persistenzen und Zustellversuche. Live-Funktion nach Auflösung der Workspaces vor Zustellung REGISTRY_IMPORT_SIDE_EFFECT mit exit null bei architecture-approval. Keine Aussage über tatsächlichen Seiteneffekt, externen Versand oder Core-Retry."
+      },
+      "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1539,11 +1544,16 @@
     },
     {
       "id": "A21-P005",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A21-P005.md",
-      "evidence_commit": null,
-      "review": null,
-      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "evidence_commit": "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+      "review": {
+        "commit": "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+        "result": "CROSS_CHECKED",
+        "reviewer": "kontrolle",
+        "scope": "K01–12 und Register. Alle 2018 Bytes, vier Digests, Änderung 8→9, 49 Dokumente, Referenzen und CPU. Originalfunktion deploy.sh:1577–1595 mit invalid. Exit 1, leere Ausgabe, stderr wie dokumentiert. Keine Wiederholung der Generator-CLI oder eines Deployments."
+      },
+      "remaining": "Befunde und Grenzen siehe Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1653,75 +1663,237 @@
     },
     {
       "id": "A21-P062",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P062.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P067",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P067.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P072",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P072.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P077",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P077.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P082",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P082.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P087",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P087.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P092",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P092.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P097",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P097.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P102",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P102.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A21-P115",
@@ -1763,11 +1935,29 @@
     },
     {
       "id": "A21-P121",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A21-P121.md",
       "evidence_commit": null,
       "review": null,
-      "remaining": "Quellprüfung, Gegenproben und unabhängige Prüfung"
+      "remaining": "Unabhängige Prüfung ausstehend. Grenzen siehe Bericht.",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K08",
+        "K09"
+      ]
     },
     {
       "id": "A22-P011",
@@ -2309,17 +2499,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 49,
-    "files": 265,
-    "lines": 30862,
-    "bytes": 1765253,
+    "packages": 59,
+    "files": 305,
+    "lines": 257439,
+    "bytes": 9999191,
     "criteria": {
-      "FINDING": 214,
-      "PASS": 289,
-      "BLOCKED": 75,
+      "FINDING": 255,
+      "PASS": 348,
+      "BLOCKED": 95,
       "N/A": 10
     },
-    "findings": 73
+    "findings": 75
   },
   "gate": {
     "scope": "A09 A21 · A01/A02 zentral REVIEWED. A01-P001 K08 bleibt S1. 731 eindeutige Zuweisungen.",
@@ -2667,16 +2857,16 @@
       "findings": 5
     },
     "A21": {
-      "packages": 3,
-      "files": 14,
-      "lines": 862,
-      "bytes": 42362,
+      "packages": 13,
+      "files": 54,
+      "lines": 227439,
+      "bytes": 8276300,
       "criteria": {
-        "PASS": 18,
-        "FINDING": 14,
-        "BLOCKED": 4
+        "PASS": 77,
+        "FINDING": 55,
+        "BLOCKED": 24
       },
-      "findings": 4
+      "findings": 6
     }
   },
   "gate_notice": {
