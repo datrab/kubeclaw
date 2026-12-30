@@ -24,7 +24,7 @@
   "packages": [
     {
       "id": "A22-P045",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P045.md",
       "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
       "criteria": [
@@ -45,14 +45,14 @@
       "remaining": "Offen bleiben reale Provisionierung und Wiederanlauf nach Teilwirkung, ausserhalb des Fakes.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+        "scope": "Alle 4 D-OIDs, 312 Zeilen, 48 K (19 PASS, 20 FINDING, 9 N/A), Register, 5 IDs + Q021. Wiederholt Linux 045 6/9, 048 35→0 Rules je 4/4, 054 ENOENT und lokale Pointer, 061 Inventar 129/122 und npm. Nicht wiederholt Windows-Python, prometheus.enabled=false, CI/Live. 045-B und exakte 054-B Ops nicht verfügbar, statisch geprüft."
       }
     },
     {
       "id": "A22-P048",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P048.md",
       "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
       "criteria": [
@@ -73,14 +73,14 @@
       "remaining": "Entscheidung offen, welche Familien je Profil Pflicht sind. Die Mutation ist kein Nachweis eines Ausfalls in D.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+        "scope": "Alle 4 D-OIDs, 312 Zeilen, 48 K (19 PASS, 20 FINDING, 9 N/A), Register, 5 IDs + Q021. Wiederholt Linux 045 6/9, 048 35→0 Rules je 4/4, 054 ENOENT und lokale Pointer, 061 Inventar 129/122 und npm. Nicht wiederholt Windows-Python, prometheus.enabled=false, CI/Live. 045-B und exakte 054-B Ops nicht verfügbar, statisch geprüft."
       }
     },
     {
       "id": "A22-P054",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P054.md",
       "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
       "criteria": [
@@ -101,14 +101,14 @@
       "remaining": "Vor Ausmusterung direkte externe Nutzer und historische Reproduktionspflicht klären. Kein heutiger Docs-CI-Fehler daraus abgeleitet.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+        "scope": "Alle 4 D-OIDs, 312 Zeilen, 48 K (19 PASS, 20 FINDING, 9 N/A), Register, 5 IDs + Q021. Wiederholt Linux 045 6/9, 048 35→0 Rules je 4/4, 054 ENOENT und lokale Pointer, 061 Inventar 129/122 und npm. Nicht wiederholt Windows-Python, prometheus.enabled=false, CI/Live. 045-B und exakte 054-B Ops nicht verfügbar, statisch geprüft."
       }
     },
     {
       "id": "A22-P061",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P061.md",
       "evidence_commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
       "criteria": [
@@ -129,9 +129,9 @@
       "remaining": "Externe Direktaufrufer vor einer späteren Entfernung erfassen.",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "49620940b846bd22bf105c2562d7f20d3a02469c",
+        "scope": "Alle 4 D-OIDs, 312 Zeilen, 48 K (19 PASS, 20 FINDING, 9 N/A), Register, 5 IDs + Q021. Wiederholt Linux 045 6/9, 048 35→0 Rules je 4/4, 054 ENOENT und lokale Pointer, 061 Inventar 129/122 und npm. Nicht wiederholt Windows-Python, prometheus.enabled=false, CI/Live. 045-B und exakte 054-B Ops nicht verfügbar, statisch geprüft."
       }
     },
     {
@@ -322,5 +322,6 @@
     "FINDING": 20,
     "N/A": 9
   },
-  "findings": 5
+  "findings": 5,
+  "confirmed": 4
 }
