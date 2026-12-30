@@ -503,10 +503,15 @@
     },
     {
       "id": "A09-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A09-P002.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "review": {
+        "reviewer": "review",
+        "commit": "0755ca1da8dff362809de81ad5ad8e0b5757eff1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, OID, Register. TS 6.0.3 --showConfig, tsc --noEmit, beide Diagnosen und Wegfall mit Compiler-API bestätigt. Kein erneuter Emit, npm oder identische Speicherflags."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
       "evidence_commit": "0755ca1da8dff362809de81ad5ad8e0b5757eff1",
       "criteria": [
         "PASS",
@@ -529,7 +534,7 @@
       "report": "docs/audit/phase2/parallel/S2/A09-P005.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "d82e0ff7357a9f54a26374ba1a48e97cfb62e032",
       "criteria": [
         "PASS",
         "PASS",
@@ -1471,18 +1476,37 @@
     },
     {
       "id": "A21-P015",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P015.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A21-P019.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "review": {
+        "reviewer": "review",
+        "commit": "0755ca1da8dff362809de81ad5ad8e0b5757eff1",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, 4 OIDs, 21369 Zeilen, F01 und Register. Direktvollrender 4/4, 89 Ressourcen, neun Ablehnungen, Speicherwerte und Chart-Drift bestätigt. Lua-Gegentausch nicht wiederholt, eigener CLI-Versuch ETIMEDOUT."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
       "evidence_commit": "0755ca1da8dff362809de81ad5ad8e0b5757eff1",
       "criteria": [
         "PASS",
@@ -1517,35 +1541,91 @@
     },
     {
       "id": "A21-P034",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P034.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P039",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P039.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P044",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P044.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P049",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P049.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P054",
@@ -1637,11 +1717,25 @@
     },
     {
       "id": "A21-P110",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P110.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ]
     },
     {
       "id": "A21-P117",
@@ -1672,11 +1766,25 @@
     },
     {
       "id": "A21-P120",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A21-P120.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ]
     },
     {
       "id": "A21-P123",
@@ -2218,24 +2326,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 52,
-    "files": 290,
-    "lines": 69641,
-    "bytes": 2917960,
-    "blocks": 52,
-    "new_findings": 70,
+    "reviewed": 59,
+    "files": 334,
+    "lines": 182578,
+    "bytes": 7057805,
+    "blocks": 59,
+    "new_findings": 76,
     "existing": [
       "Q003",
       "Q005"
     ],
-    "cross_checked": 48,
+    "cross_checked": 50,
     "criteria": {
-      "PASS": 402,
-      "FINDING": 166,
+      "PASS": 457,
+      "FINDING": 195,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 4
+    "pending_review": 9
   },
   "review_summary": {
     "R2": {
@@ -6054,20 +6162,20 @@
       "A21-P123"
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 6,
-    "cross_checked": 2,
-    "pending_review": 4,
+    "reviewed": 13,
+    "cross_checked": 4,
+    "pending_review": 9,
     "criteria": {
-      "PASS": 48,
-      "FINDING": 20,
+      "PASS": 103,
+      "FINDING": 49,
       "BLOCKED": 0,
       "N/A": 4
     },
-    "new_findings": 6,
-    "files": 24,
-    "bytes": 1617836,
-    "blocks": 6,
-    "lines": 44412,
+    "new_findings": 12,
+    "files": 68,
+    "bytes": 5757681,
+    "blocks": 13,
+    "lines": 157349,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
