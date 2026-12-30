@@ -275,7 +275,7 @@
     },
     {
       "id": "A22-P064",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P064.md",
       "criteria": [
         "PASS",
@@ -297,16 +297,16 @@
       ],
       "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
+        "result": "CROSS_CHECKED",
+        "scope": "37 OIDs, 6758 Zeilen, 5 Einheiten, alle 48 K und 6 IDs. P064 303 eindeutige Änderungen, Vektorhash und 207/207 historische runtimeInputs, zweite Grossdatei Transport closed. P088 JUnit echt, neue 99 rot, alte 99 grün. P137/144 AC-GROUP 32/32/32/33, Demo echt/Mutation/Skip 0/1/0, success true/false/true, Summary-Validator und Kind falsches JSON 2/2 grün vs Exit 1 rot. Nicht wiederholt 96 historische Werte, Nova-Renderer, Prism-CLI, 36 Syntaxchecks, vollständige Verticals, Journal-, Crash-, Live- und Locale-Suite."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P088",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P088.md",
       "criteria": [
         "PASS",
@@ -328,10 +328,10 @@
       ],
       "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
+        "result": "CROSS_CHECKED",
+        "scope": "37 OIDs, 6758 Zeilen, 5 Einheiten, alle 48 K und 6 IDs. P064 303 eindeutige Änderungen, Vektorhash und 207/207 historische runtimeInputs, zweite Grossdatei Transport closed. P088 JUnit echt, neue 99 rot, alte 99 grün. P137/144 AC-GROUP 32/32/32/33, Demo echt/Mutation/Skip 0/1/0, success true/false/true, Summary-Validator und Kind falsches JSON 2/2 grün vs Exit 1 rot. Nicht wiederholt 96 historische Werte, Nova-Renderer, Prism-CLI, 36 Syntaxchecks, vollständige Verticals, Journal-, Crash-, Live- und Locale-Suite."
       },
       "decision": "IMPROVE"
     },
@@ -461,7 +461,7 @@
     },
     {
       "id": "A22-P137",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P137.md",
       "criteria": [
         "PASS",
@@ -483,16 +483,16 @@
       ],
       "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
+        "result": "CROSS_CHECKED",
+        "scope": "37 OIDs, 6758 Zeilen, 5 Einheiten, alle 48 K und 6 IDs. P064 303 eindeutige Änderungen, Vektorhash und 207/207 historische runtimeInputs, zweite Grossdatei Transport closed. P088 JUnit echt, neue 99 rot, alte 99 grün. P137/144 AC-GROUP 32/32/32/33, Demo echt/Mutation/Skip 0/1/0, success true/false/true, Summary-Validator und Kind falsches JSON 2/2 grün vs Exit 1 rot. Nicht wiederholt 96 historische Werte, Nova-Renderer, Prism-CLI, 36 Syntaxchecks, vollständige Verticals, Journal-, Crash-, Live- und Locale-Suite."
       },
       "decision": "IMPROVE"
     },
     {
       "id": "A22-P144",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T10/A22-P144.md",
       "criteria": [
         "PASS",
@@ -514,21 +514,20 @@
       ],
       "evidence_commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "gegenpruefung",
+        "commit": "914d481dfbb9329c56e464a5bc9291c608272bb2",
+        "result": "CROSS_CHECKED",
+        "scope": "37 OIDs, 6758 Zeilen, 5 Einheiten, alle 48 K und 6 IDs. P064 303 eindeutige Änderungen, Vektorhash und 207/207 historische runtimeInputs, zweite Grossdatei Transport closed. P088 JUnit echt, neue 99 rot, alte 99 grün. P137/144 AC-GROUP 32/32/32/33, Demo echt/Mutation/Skip 0/1/0, success true/false/true, Summary-Validator und Kind falsches JSON 2/2 grün vs Exit 1 rot. Nicht wiederholt 96 historische Werte, Nova-Renderer, Prism-CLI, 36 Syntaxchecks, vollständige Verticals, Journal-, Crash-, Live- und Locale-Suite."
       },
       "decision": "IMPROVE"
     }
   ],
-  "next": "Gegenprüfung Gruppe 4, danach unabhängige Gesamtprüfung T10",
+  "next": "Unabhängige Gesamtprüfung T10",
   "counts": {
-    "CROSS_CHECKED": 12,
+    "CROSS_CHECKED": 16,
     "PASS": 127,
     "FINDING": 55,
     "BLOCKED": 5,
-    "PENDING_REVIEW": 4,
     "N/A": 5
   },
   "totals": {
