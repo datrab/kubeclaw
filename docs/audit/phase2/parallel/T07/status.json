@@ -327,7 +327,7 @@
     },
     {
       "id": "A22-P136",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P136.md",
       "evidence_commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
       "criteria": [
@@ -350,14 +350,14 @@
       "remaining": "| K06 | BLOCKED | AC-136-D. Normale Wiederaufnahme und ACK-Idempotenz in B tragen nur den Teilnachweis. |",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
+        "scope": "36 D-Dateien/2842 Zeilen, 36 Kriterien (23 PASS/9 FINDING/4 BLOCKED), 6 IDs. Wiederholt 136-C Skip, Browser-Cgroup und Cleanup, 141-C Widerspruch, skipped, leere Suite. 143 Original, Duplikat, bytes++, historische OIDs 218343dd und NOT_FOUND b6b2b1bf. Nicht wiederholt Kill/Crash, Redis, übrige Recovery-/Cache-/IPC- und native Fälle, Playwright CLI, CI."
       }
     },
     {
       "id": "A22-P141",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P141.md",
       "evidence_commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
       "criteria": [
@@ -380,14 +380,14 @@
       "remaining": "| K06 | BLOCKED | AC-141-D. Positives Restart- und CAS-Teilergebnis in A trägt keine Aussage über native Redis-Migration oder Tod des Sperrhalters. |",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
+        "scope": "36 D-Dateien/2842 Zeilen, 36 Kriterien (23 PASS/9 FINDING/4 BLOCKED), 6 IDs. Wiederholt 136-C Skip, Browser-Cgroup und Cleanup, 141-C Widerspruch, skipped, leere Suite. 143 Original, Duplikat, bytes++, historische OIDs 218343dd und NOT_FOUND b6b2b1bf. Nicht wiederholt Kill/Crash, Redis, übrige Recovery-/Cache-/IPC- und native Fälle, Playwright CLI, CI."
       }
     },
     {
       "id": "A22-P143",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T07/A22-P143.md",
       "evidence_commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
       "criteria": [
@@ -411,9 +411,9 @@
       "remaining": "| K03 | BLOCKED | D. Aktive Importe und gespeicherte Bytes sind belegt. Für die historische Zuordnung der zwei v1-Quellen fehlt der angegebene Git-Baum. Keine Gleichsetzung des Overlays mit einem vollständigen alten Release. | | K06 | BLOCKED | E. A bestätigt Rekonstruktion und unveränderte Snapshotbytes, keine Wiederaufnahme nach abruptem Prozessende. |",
       "review": {
         "reviewer": "kontrolle",
-        "result": "PENDING_REVIEW",
-        "commit": null,
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "commit": "d2827577cf9ac1c41a6a655637169bb3d66238a0",
+        "scope": "36 D-Dateien/2842 Zeilen, 36 Kriterien (23 PASS/9 FINDING/4 BLOCKED), 6 IDs. Wiederholt 136-C Skip, Browser-Cgroup und Cleanup, 141-C Widerspruch, skipped, leere Suite. 143 Original, Duplikat, bytes++, historische OIDs 218343dd und NOT_FOUND b6b2b1bf. Nicht wiederholt Kill/Crash, Redis, übrige Recovery-/Cache-/IPC- und native Fälle, Playwright CLI, CI."
       }
     }
   ],
@@ -426,5 +426,5 @@
     "BLOCKED": 6
   },
   "findings": 16,
-  "confirmed": 8
+  "confirmed": 11
 }
