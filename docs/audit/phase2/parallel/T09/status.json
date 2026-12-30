@@ -213,9 +213,9 @@
     },
     {
       "id": "A22-P060",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T09/A22-P060.md",
-      "evidence_commit": "8c8bb584228828e00450e35820a90e276b3c6204",
+      "evidence_commit": "9e2871b9a6a83fc51e07b85dd72ab6f46032f746",
       "criteria": [
         "PASS",
         "PASS",
@@ -233,13 +233,8 @@
       "blocked": [
         "K08"
       ],
-      "rest": "IMPROVE · Skill-Fälle mit Ausführungszahl und Skip-Grund auswerten. KEEP für direkten Spec-Vergleich. Live-Wiederholung erst nach Abgleich der npm-Hooks konsolidieren. Ungeprüft bleiben der komplette Pluginlauf (lokal fehlt npm, isolierte Teiltests statt Installation fremder Hooks), effektive Rechte und CI-Ausführung.",
-      "review": {
-        "reviewer": "gegenpruefung",
-        "result": "CROSS_CHECKED",
-        "commit": "8c8bb584228828e00450e35820a90e276b3c6204",
-        "scope": "4 Pakete, 18 Dateien, 2501 Zeilen, 48 Kriterien, D und CSV geprüft. Wiederholt P005 Fokus 1/0 beide PASS, CNI leer/grün und Cilium rot, deploy.sh-Zeilen, P060 ok/skip/Fehler 0/0/1, P080 completed wortgleich, P123 Original und Duplikat grün, Schlüsselreihenfolge rot. Nicht wiederholt AST- und ganze Mutationstreiber, Helm, Python/Pluginläufe, Schema/Ajv, falsche Route, Live."
-      }
+      "rest": "IMPROVE · Skill-Fälle mit Ausführungszahl und Skip-Grund auswerten. KEEP für direkten Spec-Vergleich. Live-Wiederholung erst nach Abgleich der npm-Hooks konsolidieren. Ungeprüft bleiben der komplette Pluginlauf (Windows ohne npm, Linux nur mit synthetischem Paket), effektive Rechte und CI-Ausführung.",
+      "review": null
     },
     {
       "id": "A22-P080",
@@ -344,12 +339,27 @@
     },
     {
       "id": "A22-P146",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "rest": "Belege ausstehend",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T09/A22-P146.md",
+      "evidence_commit": "9e2871b9a6a83fc51e07b85dd72ab6f46032f746",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K09"
+      ],
+      "rest": "IMPROVE Control-Test um deterministische Chunk-Grenzen und fachlichen Ack-Zähler beim Empfänger, vorher zulässiges Streaming klären. KEEP reale Dateivergleiche und Replayfälle. Black-Box-Teilnutzen der externen Launcher-Sentinelprüfung ohne Modell, übrige Orakel hängen an Implementierungsobjekten.",
       "review": null
     },
     {
