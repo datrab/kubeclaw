@@ -480,11 +480,16 @@
     },
     {
       "id": "A09-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A09-P015.md",
       "evidence_commit": "364b4e2bb2b27bf2378822f3a2f43e9fc5286e90",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "364b4e2bb2b27bf2378822f3a2f43e9fc5286e90",
+        "scope": "review an 364b4e2b. 24 K, 13 D-OIDs, Register, final15 fünf Werkzeuge ohne Shim. Eigene ESM-Fixture TS 6.0.3, @types/node 24.19.5, fs.noSuchMethod TS2339/rc2 ohne und rc0 mit Shim. tests2 und retryci2 bestätigen 7+1 CI-Tests. Frühere Gegenproben am d7c6d8d2-Stand einschliesslich leerer Ergebnismenge im Abschnittsprotokoll. Keine vollständige CI oder Live-App-Probe."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1437,11 +1442,16 @@
     },
     {
       "id": "A21-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P002.md",
       "evidence_commit": "364b4e2bb2b27bf2378822f3a2f43e9fc5286e90",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "364b4e2bb2b27bf2378822f3a2f43e9fc5286e90",
+        "scope": "review an 364b4e2b. 24 K, 13 D-OIDs, Register, final15 fünf Werkzeuge ohne Shim. Eigene ESM-Fixture TS 6.0.3, @types/node 24.19.5, fs.noSuchMethod TS2339/rc2 ohne und rc0 mit Shim. tests2 und retryci2 bestätigen 7+1 CI-Tests. Frühere Gegenproben am d7c6d8d2-Stand einschliesslich leerer Ergebnismenge im Abschnittsprotokoll. Keine vollständige CI oder Live-App-Probe."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "PASS",
@@ -4920,7 +4930,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A09-P015",
+  "next": "A21-P065",
   "resume": "Nur A09 und A21 gemäss current_section prüfen, je Gruppe unabhängige Gegenprüfung, nach 27 anhalten.",
   "history_R4": {
     "current_section": {
@@ -5093,7 +5103,7 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 16,
+    "confirmed": 18,
     "expected": {
       "files": 137,
       "packages": 27,
@@ -5114,7 +5124,7 @@
     },
     "drift": "D→E 39 Pfade, 0/137 direkte Treffer. E ändert den aktiven Releasebezug, AX41-Overlay, scripts/gitops-bundle.mjs und scripts/gitops.mjs. Rollen, Leserbefunde und Rückweg daher auf D begrenzt."
   },
-  "review_summary": "16/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "18/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
