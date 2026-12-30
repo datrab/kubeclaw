@@ -25,3 +25,6 @@ DELIVERY-PARALLEL-001,open,A08,VERIFY,N/core/test-gates/remote-dispatch.ts:27 un
 GITHUB-7,open,A21,VERIFY,GitHub #7 am 30.12.2026 weiterhin offen. A21-P007 und AC-I belegen nur die Digestauswahl.,Aktuelle Rescan-Ergebnisse den gewählten Images zuordnen.
 DOC-AP03-GITOPS-001,open,A21,VERIFY,AC-H unterscheidet historische Auswahl und aktive Child-Pfade. A21-P007 bestätigt Prism-Übernahme.,Gesundheit und Revision desselben Sync separat belegen.
 DELIVERY-CUTOVER-001,open,A21,VERIFY,A21-P007 und AC-W zeigen aktive Codeauswahl und eine unvollständige Rückwegübergabe.,Vor Entfernung alte Verbraucher und Loginpfade sowie Datenrückweg nachweisen.
+PCR-BUSTER-ENGINE-001,in-progress,A12,VERIFY,A12-P006 AC1206-C trennt synthetische Host- und Kindkosten.,Reale Capability und Gesamtlimit im isolierten Job messen.
+PCR-BUSTER-ENGINE-004,partially-implemented,A12,VERIFY,"A12-P006 J belegt Fixture-Recovery, nicht Remote-Terminal.",Remote-Neustart nach Terminal vor Quieszenz prüfen.
+REGISTRY-TLS-001,open,A12,VERIFY,"A12-P006 H betrifft Health, nicht den Scanner.",HTTPS und Digest-Scan im Scanner nachweisen.
