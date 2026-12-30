@@ -278,10 +278,11 @@
     },
     {
       "id": "A09-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
+      "evidence_commit": "cadb1668120a2a11e9280515c1da0d7406421f55",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A09-P012",
@@ -1058,10 +1059,11 @@
     },
     {
       "id": "A21-P113",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A21-P113.md",
+      "evidence_commit": "cadb1668120a2a11e9280515c1da0d7406421f55",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P118",
@@ -1505,7 +1507,7 @@
       "review": null
     }
   ],
-  "next": "A09 und übrige A21-Pakete in Arbeit. Bundle-Roundtrip 63/63 in V8 und 84/84 historische OIDs abgeglichen. Vollständige historische Exporte und unabhängige Schlussprüfung ausstehend.",
+  "next": "Gegenprüfung A09-P010, A21-P113. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
