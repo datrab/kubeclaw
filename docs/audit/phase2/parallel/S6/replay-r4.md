@@ -730,3 +730,143 @@ single limit KUBERNETES_RUNTIME_SECURITY_TIMEOUT false true 28 28 3560 80632
 ```
 
 Spalten Aufrufer, Fall, Ergebnis, Close bei Rückgabe, Kind noch aktiv, ms bis Rückgabe, ms bis Close, CPU des Elternprozesses in µs und bisheriger maxRSS KiB. Keine unabhängige Messung des Kind-RSS. Die Einzelausführung meldet zweimal nach 404 ms einen Fehler vor Close bei 518 ms. Beim Grenzfall 1025 Bytes unter einem 1024-Byte-Limit meldet sie nach 28 ms einen Timeout trotz 400-ms-Frist. controller.abort() liegt vor finish mit dem vorgesehenen Output-Limit-Fehler. Der error-Handler kann nach gesetztem Abort zuerst die Timeoutmeldung festschreiben. Der andere Aufrufer liefert den Limitfehler und wartet auf Close. Dieser Unterschied betrifft die doppelte Lebenszykluslogik selbst. Kein Nachweis einer tatsächlichen Clusterwirkung. Empfehlung gemeinsame Prozessbeendigung mit getrennter Übersetzung der fachlichen Fehler. Den Test gegen Ausgabelimit und verspätetes Close als Übernahmebedingung sichern.
+
+### R4-B6 · A13-P009/K08 und K09 · AC E
+
+Originalprogramm auf dem Projekt-Pin mit vollständiger Importkette und normalem Launcher im eigenen Buster-Verzeichnis. Nach dem ungeklärten früheren Versuch wurde zuerst der Start und das tatsächliche Ende lokaler Kinder auf diesem Host belegt. Soll registrierter isolierter JUnit-Leser, ein bestandener und ein fehlgeschlagener Fall mit Meldung wrong value, korrekte Quelle und leerer Snapshot-Ordner. 
+
+```sh
+cd src; command -v cc || :; cc --version |head -1 || :;node scripts/build-plugin-sandbox.mjs && { rc=0; node --max-old-space-size=256 tests/verification/contracts/check-pipeline-junit-report-adapter.mts >../j 2>&1 || rc=$?;echo $rc;head -c 520 ../j;}
+```
+
+
+```text
+/usr/bin/cc
+cc (Debian 12.2.0-14+deb12u1) 12.2.0
+0
+{"ok":true,"adapter":"junit","isolated":true,"cases":2}
+```
+
+Zusätzliche Kontrolle in separater Testkopie. Ein bytegleiches Dokument ausserhalb der vereinbarten Testablage darf nicht verwendet werden. Alle beobachteten Kindprozesse müssen geschlossen und am Prozessende verschwunden sein. Keine abgeänderte Ausführungslogik im Adapter.
+
+```sh
+cd src
+cat >j-watch.mjs <<'EOF'
+import cp from 'node:child_process'
+import {syncBuiltinESMExports} from 'node:module'
+import assert from 'node:assert/strict'
+const spawn=cp.spawn,children=[]
+cp.spawn=(...args)=>{
+ const c=spawn(...args);children.push(c)
+ c.on('close',(code,signal)=>console.log('close',code,signal))
+ return c
+}
+syncBuiltinESMExports()
+process.on('beforeExit',()=>{
+ console.log('children',children.length,process.resourceUsage().maxRSS)
+ assert(children.length>0)
+ for(const c of children)assert.throws(()=>process.kill(c.pid,0),e=>e.code==='ESRCH')
+})
+EOF
+sed '/^const result = await runtime.adapt/i const other=path.join(workspace,"copy.xml");fs.writeFileSync(other,bytes); await assert.rejects(new FileReportArtifactReader([artifacts]).read({...artifact,storageUrl:pathToFileURL(other).href},limits.maximumSourceBytes),/REPORT_ARTIFACT_PATH_FORBIDDEN/);console.log("other rejected");' tests/verification/contracts/check-pipeline-junit-report-adapter.mts >tests/verification/contracts/extra.mts
+node --import ./j-watch.mjs --max-old-space-size=256 tests/verification/contracts/extra.mts >../e 2>&1 || echo $?;head -c 550 ../e
+```
+
+
+```text
+other rejected
+close 0 null
+{"ok":true,"adapter":"junit","isolated":true,"cases":2}
+children 1 284356
+```
+
+K08 PASS im vereinbarten Lesebereich mit realem Launcher. Das Prozessmaximum in KiB enthält die Engine- und Registry-Initialisierung. Ohne repräsentativen Bericht und vereinbartes Budget bleibt K09 offen.
+
+## R4-V1 · A14-P001/K06 · AC03
+
+Nova wie E. Ausschliesslich deployment.yaml 717–750 und 760–779 mit umgebogenen Pfaden auf eigene temporäre Ordner. Soll bei explizitem Override alle 13 Dateien neu, andernfalls zwei erhalten. Nach kontrolliertem Ende vor der zweiten Kopiergruppe müssen Neustart und zweite Wiederholung in beiden Schichten zum selben Soll führen.
+
+```sh
+tar xzf d.tgz --strip-components=1 -C src kubeclaw-ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9/charts/kubeclaw/templates/deployment.yaml
+cd src
+cat >init.mjs <<'EOF'
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {createHash} from 'node:crypto'
+import {execFileSync} from 'node:child_process'
+const doc=fs.readFileSync('charts/kubeclaw/templates/deployment.yaml','utf8').split('\n')
+const script=(a,b)=>doc.slice(a-1,b).join('\n').replaceAll('/init-swarm-config/','./in/').replaceAll('/runtime-config/','./runtime/').replaceAll('/config/','./pv/')
+const files=['.semgrep.yml','eslint.config.mjs','.yamllint.yml','.tflint.hcl',...doc[740].trim().split(' in ')[1].split(';')[0].split(' '),'lint-policy.json']
+const sha=b=>createHash('sha256').update(b).digest('hex')
+for(const flag of ['true','false']){
+ const cwd='init-'+flag
+ for(const dir of ['in','pv','runtime'])fs.mkdirSync(cwd+'/'+dir,{recursive:true})
+ for(let f of files)for(let dir of ['in','pv'])fs.writeFileSync(cwd+'/'+dir+'/'+f,(dir==='in'?'new:':'old:')+f)
+ const run=s=>execFileSync('sh',['-ec',s],{cwd,env:{PATH:process.env.PATH,OVERRIDE_SWARM_CONFIG:flag}})
+ const match=(dir,expected)=>files.filter((f,i)=>sha(fs.readFileSync(cwd+'/'+dir+'/'+f))===sha(expected(i)+f)).length
+ assert.throws(()=>run(script(717,740)+'\nexit 44'),e=>e.status===44)
+ console.log(flag,'partial new',match('pv',()=> 'new:'))
+ for(let turn=1;turn<=2;turn++){
+ run(script(717,750)+'\n'+script(760,779))
+ const desired=i=>flag==='false'&&i<2?'old:':'new:'
+ for(let x of ['pv','runtime'])assert.equal(match(x,desired),13)
+ console.log(turn,files.length,match('runtime',()=> 'new:'))
+ }
+}
+EOF
+node init.mjs
+```
+
+
+```text
+true partial new 4
+1 13 13
+2 13 13
+false partial new 2
+1 13 11
+2 13 11
+```
+
+Beim Abbruch sind vier bzw. zwei Dateien aktualisiert. Nach Neustart stimmen alle 13 SHA-256-Vergleiche in Quelle der Laufzeit und Laufzeitkopie, davon 13 bzw. 11 aktualisiert. Kein atomarer Austausch. Die vorbestehende Lücke beim Default-Pack bleibt. Ohne echte PVC-Wiederanbindung und vollständige Initialisierung bleibt K06 BLOCKED.
+
+## R4-V2 · A13-P015/K06 · AC B
+
+Nova wie E. Rein synthetische Beobachtungen. Soll eine unveränderte Lease in einem neuen Prozess laden und den geänderten Ergebnisdigest vom identischen Replay unterscheiden. Das Testprogramm liest die gespeicherte Lease und vergleicht die Providerantwort mit der Baseline. Im ersten Vorversuch fehlte das Versionsargument, verworfen. Hier die wirksame Fassung
+
+```sh
+cd src
+cat >observe.mjs <<'EOF'
+import {provider} from './skills/buster/plugins/security-providers/src/kubernetes-runtime.js'
+import {createHash} from 'node:crypto'
+import fs from 'node:fs'
+import {pathToFileURL} from 'node:url'
+import assert from 'node:assert/strict'
+const bytes='kind: List\nitems: []\n'
+fs.writeFileSync('fixture.yaml',bytes)
+const hash=x=>'sha256:'+createHash('sha256').update(x).digest('hex')
+const m=hash(bytes)
+const path='lease.json'
+if(!fs.existsSync(path))fs.writeFileSync(path,JSON.stringify({schemaVersion:'kubernetes-deployment-fixture.v1',namespace:'n',leaseName:'l',immutableImage:'i',manifestDigest:m}))
+const v=JSON.parse(fs.readFileSync(path))
+const inputs=[{name:'deployment',kind:'value',schemaId:'kubeclaw.kubernetes-deployment-fixture@1',value:v},{name:'checked-manifest',kind:'artifact',artifact:{mediaType:'application/vnd.kubeclaw.checked-kubernetes-yaml',storageUrl:pathToFileURL('fixture.yaml').href,contentDigest:m}}]
+const revision=process.argv[2],resultDigest=hash('observation-'+revision)
+const answer={scanner:'kubernetes-runtime-security',leaseName:'l',namespace:'n',manifestDigest:m,findings:[],observedAt:'2026-12-30T00:00:0'+revision+'Z',resultDigest}
+const r=await provider().execute({configuration:{values:{policy:{profile:'strict-v1'}}},timeoutMs:5000,inputs},{invoke:async()=>answer})
+const json=JSON.stringify(r)
+console.log(revision,r.outcome,resultDigest, json.includes(resultDigest))
+if(fs.existsSync('baseline.json'))console.log('same as first',fs.readFileSync('baseline.json','utf8')===json)
+else fs.writeFileSync('baseline.json',json)
+EOF
+for i in 1 1 2;do node observe.mjs "$i";done
+```
+
+Letzte zwei Kontrollprozesse nach Erstellung der Baseline
+
+```text
+1 passed sha256:3f9e4298f1e6e661894b06854c6539ecbce11684310919778b618d400a1d225d true
+same as first true
+2 passed sha256:3620367257958ba31a1b52b88af53dc1f0e0fed222c07c3d3efe2f2c2e14e299 true
+same as first false
+```
+
+Beide Antworten passed mit dem jeweiligen Digest. Die erneute Auswertung liefert veränderte Daten und muss separat versioniert werden. Der Vergleich liegt im Testprogramm. Die unveränderte Lease-Datei ist kein realer Controller und die Beobachtung stammt vom Testadapter. Die Übernahmeentscheidung des echten Runners bei Wiederanlauf bleibt offen. Keine Live-Prüfung oder Bewertung wirksamer Richtlinien.
