@@ -367,7 +367,7 @@
     },
     {
       "id": "A22-P107",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P107.md",
       "evidence_commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
       "criteria": [
@@ -392,14 +392,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
+        "result": "CROSS_CHECKED",
+        "scope": "13 Dateien, 36 K, P107/P131 K10 BLOCKED. P1 F01 wiederholt true,true,false,true,true, Verbraucher 1388–1419 bestätigt. P1 F02 mit echten Journaldateien true,false,true,true. 46/46/8 und 13 Hook-Differenzen reproduziert. Checkpoints 7/7, CSS Original/leer/Kommentar 0/1/0, historischer SHA und Locale-Reihenfolge −1,+1,−1,−1 bestätigt. Keine Wiederholung Gateway, TS-Restore, komplettes Matrixsummary, 32 Checks, CAS/SDK, Dry-run, Live."
       }
     },
     {
       "id": "A22-P121",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P121.md",
       "evidence_commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
       "criteria": [
@@ -420,14 +420,14 @@
       "remaining_questions": "Grenzen und offene Befunde gemäss A22-P121.md",
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
+        "result": "CROSS_CHECKED",
+        "scope": "13 Dateien, 36 K, P107/P131 K10 BLOCKED. P1 F01 wiederholt true,true,false,true,true, Verbraucher 1388–1419 bestätigt. P1 F02 mit echten Journaldateien true,false,true,true. 46/46/8 und 13 Hook-Differenzen reproduziert. Checkpoints 7/7, CSS Original/leer/Kommentar 0/1/0, historischer SHA und Locale-Reihenfolge −1,+1,−1,−1 bestätigt. Keine Wiederholung Gateway, TS-Restore, komplettes Matrixsummary, 32 Checks, CAS/SDK, Dry-run, Live."
       }
     },
     {
       "id": "A22-P131",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T01/A22-P131.md",
       "evidence_commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
       "criteria": [
@@ -452,9 +452,9 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "Ausstehend"
+        "commit": "eb8c1ae5832ade0d79f6b984541d2c952867a3b9",
+        "result": "CROSS_CHECKED",
+        "scope": "13 Dateien, 36 K, P107/P131 K10 BLOCKED. P1 F01 wiederholt true,true,false,true,true, Verbraucher 1388–1419 bestätigt. P1 F02 mit echten Journaldateien true,false,true,true. 46/46/8 und 13 Hook-Differenzen reproduziert. Checkpoints 7/7, CSS Original/leer/Kommentar 0/1/0, historischer SHA und Locale-Reihenfolge −1,+1,−1,−1 bestätigt. Keine Wiederholung Gateway, TS-Restore, komplettes Matrixsummary, 32 Checks, CAS/SDK, Dry-run, Live."
       }
     },
     {
@@ -492,6 +492,6 @@
       }
     }
   ],
-  "next": "A22-P107",
+  "next": null,
   "final_review": null
 }
