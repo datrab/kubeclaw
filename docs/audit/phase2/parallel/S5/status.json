@@ -1647,11 +1647,16 @@
     },
     {
       "id": "A21-P108",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A21-P108.md",
       "evidence_commit": "11996e2ae3b31fb1eae29d2414254e68a7f90d16",
-      "review": null,
-      "questions": "Technische Grenzen siehe Bericht. Unabhängige Gegenprüfung ausstehend.",
+      "review": {
+        "reviewer": "S5 unabhängige Gegenprüfung",
+        "result": "CROSS_CHECKED",
+        "commit": "11996e2ae3b31fb1eae29d2414254e68a7f90d16",
+        "scope": "review an 11996e2a, sieben D-OIDs, alle 12 K, F01–03 und Register. Originalfunktion cleanup_leftover_pvcs mit Shell-Double selektiert alpha und other. Unabhängige tarfile-Prüfung aller 13 Archive mit Grössen, Digests und Pfadzahlen. Rollout-Double, Zielwahl und Chartdefaults nicht wiederholt."
+      },
+      "questions": "Betriebsgrenzen und Folgeabnahme siehe Paketbericht.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -2154,16 +2159,17 @@
     }
   ],
   "counts": {
-    "files": 257,
-    "lines": 31643,
-    "bytes": 1424211,
-    "packages": 40,
-    "findings": 72,
+    "files": 321,
+    "lines": 42592,
+    "bytes": 1974849,
+    "packages": 48,
+    "blocks": 48,
+    "findings": 91,
     "criteria": {
-      "PASS": 232,
-      "FINDING": 152,
-      "BLOCKED": 86,
-      "N/A": 10
+      "PASS": 279,
+      "FINDING": 192,
+      "BLOCKED": 91,
+      "N/A": 14
     }
   },
   "engineering_review": {
@@ -2892,6 +2898,34 @@
         "PASS": 35,
         "FINDING": 32,
         "BLOCKED": 17,
+        "N/A": 0
+      }
+    },
+    "A09": {
+      "files": 18,
+      "lines": 2076,
+      "bytes": 99441,
+      "packages": 3,
+      "blocks": 3,
+      "findings": 7,
+      "criteria": {
+        "PASS": 18,
+        "FINDING": 14,
+        "BLOCKED": 0,
+        "N/A": 4
+      }
+    },
+    "A21": {
+      "files": 46,
+      "lines": 8873,
+      "bytes": 451197,
+      "packages": 5,
+      "blocks": 5,
+      "findings": 12,
+      "criteria": {
+        "PASS": 29,
+        "FINDING": 26,
+        "BLOCKED": 5,
         "N/A": 0
       }
     }
@@ -4729,7 +4763,8 @@
       "A19": 34,
       "A20": 36
     },
-    "method": "GitHub 30.12.2026. Soll aus packages.csv gegen fünf status.json, 76 einmalige CROSS_CHECKED mit übereinstimmendem review.commit und evidence_commit, 76/76 Berichtsblobs am Belegcommit identisch zur jeweiligen Spitze. Gemeinsamer Branch 7c07daa1, kein zentraler Abschluss dieser Pakete."
+    "method": "GitHub 30.12.2026. Soll aus packages.csv gegen fünf status.json, 76 einmalige CROSS_CHECKED mit übereinstimmendem review.commit und evidence_commit, 76/76 Berichtsblobs am Belegcommit identisch zur jeweiligen Spitze. Gemeinsamer Branch 7c07daa1, kein zentraler Abschluss dieser Pakete.",
+    "transitive": "git merge-base --is-ancestor und git rev-parse für alle rekursiven Vorgänger am Einstieg. 166/166 eindeutig, Belegcommit auf Branch erreichbar, OIDs identisch, keine fremden Änderungen seit 7c07daa1. A03 28, A04 28, A05 7, A06 3, A07 6, A08 3, A18 21, A19 34, A20 36. A01/02 zentral REVIEWED."
   },
   "current_section": {
     "ids": [
@@ -4761,14 +4796,27 @@
       "A21-P112",
       "A21-P114"
     ],
-    "confirmed": 7,
+    "confirmed": 8,
     "expected": {
       "files": 137,
       "packages": 27,
       "blocks": 37
+    },
+    "additional_review": "review an d7c6d8d22208edff97549bad0f98f318ed7d27cd. 7 Berichte gegen Belegcommits, 57 D-OIDs, Register, 84 K und 16 Befunde bestätigt. Wiederholt in V8 mit Typentfernung und Doubles P009 Speicherfehler und Pfade, P014 Selbstbezug und fehlendes Modul, P015 Include 5/6, P002 leer/success/skipped/failure, P107 Overlay und Request>Limit, P114 nur Claim 0 bei 2 Replikas. P112 Originalcode, zusätzlich bundles Watchdog zweimal result=failed exit=1, beide rc0, zwei Meldungsversuche. Kein Gesamtbuild oder erneute Shell-/Generator- und Onlineprüfungen durch review dieser sieben.",
+    "files": 64,
+    "lines": 10949,
+    "bytes": 550638,
+    "packages": 8,
+    "blocks": 8,
+    "findings": 19,
+    "criteria": {
+      "PASS": 47,
+      "FINDING": 40,
+      "BLOCKED": 5,
+      "N/A": 4
     }
   },
-  "review_summary": "7/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
+  "review_summary": "8/27 unabhängig bestätigt. Einzelnachweise bei packages. Zähler der abgeschlossenen Gruppen werden bei Abschluss konsolidiert.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
