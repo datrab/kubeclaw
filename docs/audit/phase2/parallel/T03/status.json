@@ -485,7 +485,7 @@
       }
     }
   ],
-  "next": "Unabhängige Gesamtprüfung",
+  "next": null,
   "counts": {
     "CROSS_CHECKED": 16,
     "PASS": 111,
@@ -593,6 +593,9 @@
     }
   },
   "final_review": {
-    "result": "PENDING_REVIEW"
+    "reviewer": "kontrolle",
+    "commit": "db9b96ec73cd1343b2787b9c34fbe873e865e677",
+    "result": "CROSS_CHECKED",
+    "scope": "BESTÄTIGT · db9b96ec73cd1343b2787b9c34fbe873e865e677. Alle 16 Berichte stimmen unverändert mit den jeweiligen Belegcommits überein. 93 D-Pfade und OIDs, 10’220 Zeilen, 2’059’769 Bytes, 16 Einheiten, 205 eindeutige Vorgängerstatus, CSV-Teilregister, Befundverweise und Zähler stimmen. 192 Kriterien mit 111 PASS, 63 FINDING, 10 BLOCKED und 8 N/A. 22 Befunde, davon 3 P1, 17 P2 und 2 P3.\n\nAlle P1 erneut bestätigt. AC86-E verwechselt Abfragefehler mit Abwesenheit. AC111-D bestätigt alle sechs Cleanup-Kombinationen. AC-139-3 akzeptiert die ausgeführten Fehlercallbacks in Zeile 83 und 93 als Rejection. AC-130-2 bestätigt zusätzlich leeres Replay trotz erfolgreicher Matrix.\n\nKeine Wiederholung sämtlicher Bestandssuiten, der Signatur- und Archivprüfungen, vollständiger Compiler-, Linux-, Crash-, Provider-, Cluster- oder CI-Läufe. Die zehn blockierten Kriterien und DELIVERY-E2E-001 bleiben offen. Keine globale oder technische Freigabe."
   }
 }
