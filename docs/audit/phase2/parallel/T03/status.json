@@ -15,7 +15,9 @@
     "unique": 205,
     "CROSS_CHECKED": 205,
     "matching_review_and_evidence": 205,
-    "changed_heads": 0
+    "changed_heads": 0,
+    "report_blob_matches": 205,
+    "report_blob_differences": 0
   },
   "packages": [
     {
@@ -50,7 +52,7 @@
       "id": "A22-P010",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P010.md",
-      "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+      "evidence_commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
       "criteria": [
         "PASS",
         "PASS",
@@ -74,7 +76,7 @@
       "remaining": "IMPROVE. Eng begrenzte Änderungen an Child-Optionen, Fixture- und Negativfälle behalten. Für K03/K06/K08/K11 an D mit beiden Lockfiles, vorbereitetem Reader, Go-/YAML-Werkzeugen und isolierten Tempwurzeln A erneut ausführen, Abbruch und Cleanup sowie Ablehnungen und echte Reader-Ausgabe prüfen. Bis dahin keine Publikationsabnahme.",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+        "commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
         "result": "PENDING_REVIEW",
         "scope": null
       }
@@ -111,7 +113,7 @@
     },
     {
       "id": "A22-P052",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P052.md",
       "evidence_commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
       "criteria": [
@@ -133,13 +135,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D-Quellen, OIDs, K01–K12 und Verbraucher. P052 Statuspfad und Assertions statisch bestätigt, Linux/Windows-Läufe nicht wiederholt. P069 Inventar, fehlendes Bundle und Pins bestätigt. Kein Fremdimport."
       }
     },
     {
       "id": "A22-P069",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P069.md",
       "evidence_commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
       "criteria": [
@@ -161,15 +163,15 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "D-Quellen, OIDs, K01–K12 und Verbraucher. P052 Statuspfad und Assertions statisch bestätigt, Linux/Windows-Läufe nicht wiederholt. P069 Inventar, fehlendes Bundle und Pins bestätigt. Kein Fremdimport."
       }
     },
     {
       "id": "A22-P078",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P078.md",
-      "evidence_commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+      "evidence_commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
       "criteria": [
         "PASS",
         "PASS",
@@ -191,7 +193,7 @@
       "remaining": "IMPROVE. Seed und echte Recovery-Grenzen erhalten. Für K06/K08 den obigen Test unter Linux mit D-SDK und Foundation samt Negativgrant ausführen. Erst dann Wiederherstellung und Zugriff beurteilen.",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "10d59fd25bfa61d66607521b49c1b0b34c74ba05",
+        "commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
         "result": "PENDING_REVIEW",
         "scope": null
       }
@@ -200,7 +202,7 @@
       "id": "A22-P079",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T03/A22-P079.md",
-      "evidence_commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+      "evidence_commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
       "criteria": [
         "PASS",
         "PASS",
@@ -219,7 +221,7 @@
       "remaining": "IMPROVE. Fünf echte historische Regressionen beibehalten, beide Pfadmengen und eindeutige Paare prüfen. Gesamtreplay mit installiertem Workspace bleibt separat.",
       "review": {
         "reviewer": "kontrolle",
-        "commit": "2133bcfda22b42efed4233a25d7c616424e6b99f",
+        "commit": "d17fc861903adb00a65f6605d0a6a9d1eb9198db",
         "result": "PENDING_REVIEW",
         "scope": null
       }
@@ -416,11 +418,46 @@
   ],
   "next": "A22-P001",
   "counts": {
-    "PENDING_REVIEW": 11,
+    "PENDING_REVIEW": 9,
     "PASS": 74,
     "BLOCKED": 8,
     "FINDING": 42,
+    "CROSS_CHECKED": 2,
     "N/A": 8,
     "IN_PROGRESS": 5
+  },
+  "context": {
+    "S6": "046457ff47c95ebc4386645160bf6f3a6731421d",
+    "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
+    "scope": "Separate Vorschläge. Keine Übernahme in T03. D ist die Produktbasis. main separat."
+  },
+  "agents": {
+    "authors": {
+      "root": [
+        1,
+        10,
+        35,
+        52,
+        69,
+        78,
+        79,
+        86
+      ],
+      "e2e": [
+        111,
+        113,
+        114
+      ],
+      "integration": [
+        129,
+        130,
+        132,
+        139,
+        157
+      ]
+    },
+    "reviewer": "kontrolle",
+    "interruptions": "Werkzeughänger bei kontrolle (node_repl) und e2e (Cleanup). Agenten fortgesetzt, einschliesslich integration. Keine Ersatzfreigabe."
   }
 }
