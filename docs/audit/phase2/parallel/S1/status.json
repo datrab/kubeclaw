@@ -271,10 +271,11 @@
     },
     {
       "id": "A09-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A09-P006.md",
+      "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A09-P010",
@@ -291,10 +292,11 @@
     },
     {
       "id": "A09-P012",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A09-P012.md",
+      "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A10-P001",
@@ -1098,10 +1100,11 @@
     },
     {
       "id": "A21-P118",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S1/A21-P118.md",
+      "evidence_commit": "d7792f24e24600dc73711dbf829e9f1c80d407f6",
+      "review": null,
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A22-P002",
@@ -1538,7 +1541,7 @@
       "review": null
     }
   ],
-  "next": "A09-P006, A09-P012 und A21-P118 ergänzen. 21 Bundle-Entwürfe mit historischem Export abgleichen, Register erst mit fachlichem Beleg. Keine Folgegebiete.",
+  "next": "Gegenprüfung A09-P006, A09-P012, A21-P118. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
