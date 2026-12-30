@@ -680,10 +680,15 @@
     },
     {
       "id": "A14-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A14-P008.md",
       "evidence_commit": "03c774bbe6ab390a004a6996da751c914286a393",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "03c774bbe6ab390a004a6996da751c914286a393",
+        "scope": "S5 A14 Schlussprüfung 9e3ce532a365be213993cc19c378c380e90ef995. 14 D-Dateien, 1532 Zeilen, 24 K, vier P2 und ein P3, Register, Querverweise und Zähler bestätigt. AC8-A, AC10-A/C, acht Reportablehnungen und package-boundary wiederholt. AC8-B auf Nova reproduziert Ausgabe trotz Frist, Marker trotz Abbruch und keinen Marker bei Vorabbruch. Temporärkopie entfernt. Compileroptionen und 44 Quellen abgeglichen. Kein erneuter Compile, YAML-, ESLint-, Remediation-, Live- oder echter Werkzeuglauf."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -703,10 +708,15 @@
     },
     {
       "id": "A14-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S5/A14-P010.md",
       "evidence_commit": "6c7288a21625833385705ee0dd2d77cf146a150c",
-      "review": null,
+      "review": {
+        "reviewer": "gegenpruefung",
+        "result": "CROSS_CHECKED",
+        "commit": "6c7288a21625833385705ee0dd2d77cf146a150c",
+        "scope": "S5 A14 Schlussprüfung 9e3ce532a365be213993cc19c378c380e90ef995. 14 D-Dateien, 1532 Zeilen, 24 K, vier P2 und ein P3, Register, Querverweise und Zähler bestätigt. AC8-A, AC10-A/C, acht Reportablehnungen und package-boundary wiederholt. AC8-B auf Nova reproduziert Ausgabe trotz Frist, Marker trotz Abbruch und keinen Marker bei Vorabbruch. Temporärkopie entfernt. Compileroptionen und 44 Quellen abgeglichen. Kein erneuter Compile, YAML-, ESLint-, Remediation-, Live- oder echter Werkzeuglauf."
+      },
       "questions": "Restgrenzen und nächste Nachweise im Paketbericht.",
       "criteria": [
         "PASS",
@@ -5206,7 +5216,7 @@
     "next": "A07-P005"
   },
   "state": "IN_PROGRESS",
-  "next": "A11-P002 / P011 / P012 / P016",
+  "next": "A11-P002 / P011 / P012 / P016 · Belege erstellen",
   "resume": "A14 parallel, A11 erst nach A10, A13 erst nach A12. Danach anhalten.",
   "history_R4": {
     "current_section": {
@@ -5345,7 +5355,7 @@
       "A14-P008",
       "A14-P010"
     ],
-    "confirmed": 4,
+    "confirmed": 6,
     "expected": {
       "files": 114,
       "lines": 11365,
@@ -5366,7 +5376,7 @@
       "N/A": 6
     }
   },
-  "review_summary": "4/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
+  "review_summary": "6/13 CROSS_CHECKED. Einzelurteile unter packages, technische Grenzen in den Berichten.",
   "history_A20_initial": {
     "state": "PENDING_REVIEW",
     "next": "A20-P004",
