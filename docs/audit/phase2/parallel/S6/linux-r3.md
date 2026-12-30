@@ -542,3 +542,73 @@ cd src; export CGO_ENABLED=0 GOFLAGS=-p=1; go test -count=1 -parallel 1 -v ./cmd
 ```
 
 js-yaml 4.3.3, yaml 2.9.1, argparse 2.0.1. Node 24.24.0 statt früherem 26.15.0. 15/15 ohne Skip in 3014.61554 ms, unzulässiger Policy-Provider erwartungsgemäss abgewiesen. Go 1.27.5 gegenüber go.mod Sprachstand 1.22. CPU auf eine Go-Ausführung beschränkt, kein Moduldownload. 75 Top-Level PASS ohne SKIP, ok in 2.258 s. Vorlauf ohne vet 75 in 2.238 s, nicht addiert. Der reguläre TestProductDecisionCASRecoveryAndLifecycle erfasst auch uncertain_response_recovers_atomically_without_second_apply mit Test-API. TestProductTypeScriptInterop ruft den TS-Exporter auf (Teilbeleg A15-P027/K11). TestNovaDemoHandoffProducerInterop ohne Eingabebundle testet nur den Originalhandler. Build-Tag native_product verlangt eine separate Loopback-Kubernetes-API. Weder dieser Modus noch eine Pipeline wurden gestartet. Für A20-P015/K11 bleibt die reale Speichergrenze offen. Für A20-P032/K10 fehlt weiterhin der vollständige Exportvergleich.
+
+Nachzählung N12 ab src mit `grep -cE '^[[:space:]]*--- SKIP' ../finalgo` ergibt 0.
+
+## R3-N13 · A03-P005 und A03-P006 K09 · AC36-D
+
+Nova. Go 1.27.5 (go.mod 1.24), TS direkt mit Node 24.24.0, Ajv 8.20.0. In eigener Kopie mit privatem HOME einschliesslich Go-Cache. Go-Standardbibliothek aus N12. Einmal explizit Standardproxy für das im Modul fixierte Paket (json-canonicalization 19d51d7fe467), go mod verify meldete all modules verified. Ab Elternverzeichnis je Block. Beide Leser müssen dieselben kanonischen Bytes bis 10000 akzeptieren und 10001 ablehnen. Erste Kontrolle mit nicht kanonischer Feldreihenfolge scheiterte erwartungsgemäss bei TS in allen fünf Fällen, bei Go im ersten Fall mit wire JSON is not RFC 8785 canonical. Erst die zweite Messung erreicht die Mengenschranke.
+
+```sh
+cd src/contracts/pipeline-observability/v1/go;grep '^export' ../src/validation.ts |cut -c1-145;GOPROXY=https://proxy.golang.org go mod download && go mod verify
+```
+
+
+```sh
+cd src/contracts/pipeline-observability/v1/go
+cat >cost_test.go <<'EOF'
+package observabilityv1
+import ("testing";"os";"time";"fmt";"syscall")
+func TestR3(t *testing.T){
+ for _,n:=range []int{100,1000,3000,10000,10001}{
+ b,e:=os.ReadFile(fmt.Sprint(n));if e!=nil{t.Fatal(e)}
+ start:=time.Now()
+ _,e=DecodeObservabilityCompletenessStrict(b)
+ d:=time.Since(start)
+ var u syscall.Rusage;syscall.Getrusage(0,&u)
+ fmt.Println(n,e==nil,d,u.Maxrss)
+ if (e==nil)!=(n<=10000){t.Fatal(e)}
+ }
+}
+EOF
+cat >cost.mjs <<'EOF'
+import fs from 'node:fs'
+import {decodePipelineObservabilityContract as decode} from '../src/validation.ts'
+for(let n of [100,1000,3000,10000,10001]){
+ let arr=Array.from({length:n},(_,i)=>'c'+i)
+ let b=Buffer.from(JSON.stringify({schemaVersion:'observability-completeness.v1',pipelineRunId:'r',state:'complete',requiredClosureIds:arr,admittedClosureIds:arr,missingClosureIds:[],missingRanges:[],unresolvedItems:[],evaluatedAt:'2026-01-01T00:00:00Z'}))
+ fs.writeFileSync(''+n,b)
+ let t=performance.now(),ok=true
+ try{decode('observabilityCompleteness',b)}catch(e){ok=false; console.log(e.message.slice(0,100))}
+ console.log(n,ok,(performance.now()-t).toFixed(3),process.resourceUsage().maxRSS)
+}
+EOF
+node cost.mjs && CGO_ENABLED=0 go test -p 1 -run '^TestR3$' -count=1 -v .
+```
+
+
+```sh
+cd src;grep -cE '^[[:space:]]*--- SKIP' ../finalgo || :;cd contracts/pipeline-observability/v1/go;sed -i 's/as decode}/as decode,canonicalJson}/;s/JSON.stringify(/canonicalJson(/' cost.mjs;node cost.mjs && CGO_ENABLED=0 go test -p 1 -run '^TestR3$' -count=1 -v .
+```
+
+
+```text
+0
+100 true 35.794 89084
+1000 true 12.764 91772
+3000 true 71.544 91772
+10000 true 815.664 94176
+OBSERVABILITY_CONTRACT_INVALID:observabilityCompleteness:/requiredClosureIds must NOT have more than
+10001 false 533.167 95472
+=== RUN   TestR3
+100 true 248.987µs 25904
+1000 true 1.194441ms 25904
+3000 true 3.607464ms 25904
+10000 true 12.149397ms 25904
+10001 false 6.761586ms 25904
+--- PASS: TestR3 (0.02s)
+PASS
+ok  	kubeclaw.dev/pipeline-observability/go	0.027s
+```
+
+Erste Zeile Skip-Zähler N12. Spalten Anzahl, akzeptiert, Zeit (Node ms, Go mit Einheit), bisheriger maximaler Prozess-RSS KiB. Gleiche vollständige Listen required/admitted ohne Lücken. Einzelwerte inkl. Erstinitialisierung, kein Leistungsverhältnis für andere Daten oder parallele Arbeit, keine Jobgrenze vereinbart. Geteilte Konformitätsvektoren vor Wiederverwendung beibehalten. 
