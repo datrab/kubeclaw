@@ -1,0 +1,5 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A22-P045,A22,scripts/tests/ops,1,149,8038,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P045.md,siehe status.json
+A22-P048,A22,scripts/tests/prometheus,1,59,6111,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P048.md,siehe status.json
+A22-P054,A22,scripts/tests/schema,1,70,9812,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P054.md,siehe status.json
+A22-P061,A22,tests,1,34,918,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P061.md,siehe status.json
