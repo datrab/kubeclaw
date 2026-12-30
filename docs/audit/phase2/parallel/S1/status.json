@@ -271,11 +271,16 @@
     },
     {
       "id": "A09-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P006.md",
       "evidence_commit": "6ede772287310bad80f344f4cd357c08f2a55432",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "6ede772287310bad80f344f4cd357c08f2a55432",
+        "result": "CROSS_CHECKED",
+        "scope": "8 OIDs, 305 Zeilen, K01–12 und F01/02, Register. In V8 D-Funktionen nach Typentfernung mit festem Digest, beide Fehlerpfade, höchster Versuch, doppelt und leer, Zeit +86400 und Referenz-/Dauerablehnungen. Kein zweiter Node-/TLS-/Go-/tsc-Lauf. Nachprüfung am neuen Belegstand. Beide Handoff-Protokolle, Journal 69, 10 s, tsc-768 und sieben src-Dateien sowie direct.mjs, direct.log, Go-Test und 60-s-Grenze geprüft. Transport getrennt, K06 und K08 BLOCKED. Nachprüfung am neuen Belegstand. Dritter Aufruf interop-low-load Exit 1, Z.81 und Ereignisse 160/162 geprüft. Zeitabstand zum Descriptor nicht unabhängig messbar, Ursache offen."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A09-P010",
@@ -292,11 +297,16 @@
     },
     {
       "id": "A09-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P012.md",
       "evidence_commit": "6ede772287310bad80f344f4cd357c08f2a55432",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "6ede772287310bad80f344f4cd357c08f2a55432",
+        "result": "CROSS_CHECKED",
+        "scope": "12 OIDs, 831 Zeilen, 67836 Bytes, K01–12 nach Korrektur von AC-D und K09. D orderedModules typbereinigt, a/b/c, unbekannte Abhängigkeit und Zyklus, vier Reparaturentscheidungen ohne Ziel und Positivfall test-api. Fixture, Recovery, Legacy und Produktionsgraph statisch verfolgt. Keine erneute Gesamt-CLI, Node-, tsc- oder Provider-Ausführung. Nachprüfung am neuen Belegstand. 19 eindeutige positive Fälle (6 + 6 − 2 + 9), src-final und beide Approval-Pfade gegen D geprüft. Beide Diagnosedateien gegen D verglichen, nur je eine 30-s-Frist weggelassen. Beide ok, zwei Module, null Stufen. Drei Originalabbrüche Z.175 bestätigt."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A10-P001",
@@ -1651,7 +1661,7 @@
       "review": null
     }
   ],
-  "next": "A09 Nachträge für P006 und P010 geprüft. Ausstehende Wiederholung Handoff, CLI-Diagnose und P012 einarbeiten und unabhängig nachprüfen. Keine neuen Pakete.",
+  "next": "Nach unabhängiger Abschlusskontrolle der 28 Pakete anhalten. Keine weiteren Gebiete, keine Konsolidierung oder Gesamtfreigabe.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -4109,5 +4119,48 @@
     "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
     "c5402159dbcec8bc6af5f4ac8e8a10eb2967586f",
     "625a8548fc6900dfe2a5d11068614770ceff49a3"
-  ]
+  ],
+  "heads_before_final_review": [
+    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "e1822d0ad5f6e1b81ebbb8c8e140645eb177a5d6",
+    "0b050d5cd852eb9903fb9f8a34e9c7f99e8b98a4",
+    "b1afb341a80ceaa958b03cf4e7d3a47bb05308c2",
+    "019a7b25c2e6256b6161cd32a76214eca87d7b4a",
+    "d9ebc467c157ef745e41eb07796194eab8c9a0a1",
+    "dc6a8d168dfff28da3448d7649a97500b85dfcbc"
+  ],
+  "delivery_A09_A21": {
+    "scope": [
+      "A09-P006",
+      "A09-P010",
+      "A09-P012",
+      "A21-P001",
+      "A21-P004",
+      "A21-P008",
+      "A21-P012",
+      "A21-P016",
+      "A21-P021",
+      "A21-P026",
+      "A21-P031",
+      "A21-P036",
+      "A21-P041",
+      "A21-P046",
+      "A21-P051",
+      "A21-P056",
+      "A21-P061",
+      "A21-P066",
+      "A21-P071",
+      "A21-P076",
+      "A21-P081",
+      "A21-P086",
+      "A21-P091",
+      "A21-P096",
+      "A21-P101",
+      "A21-P106",
+      "A21-P113",
+      "A21-P118"
+    ],
+    "remaining": "Technische Grenzen je Bericht. Sechs Altvorgänge VERIFY. Keine Produktänderungen oder Deployments.",
+    "review": "Abschliessende Gruppenprüfung des aktualisierten Registers ausstehend."
+  }
 }
