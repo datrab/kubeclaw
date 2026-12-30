@@ -495,10 +495,15 @@
     },
     {
       "id": "A09-P001",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S2/A09-P001.md",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "review": {
+        "reviewer": "review",
+        "commit": "41ddb9a7f5dd66620ddc3f4b1e212728008b8d8f",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, D-Quellen und Originalprotokolle am Beleg, identisch zum Gesamtstand 76deba75. AC-U 21/22 Originalerfolge, erneute Freigabe nur mit verlängerten Fristen. K06 begrenzt. Keine Wiederholung der gesamten 22er-Suite."
+      },
+      "remaining": "Grenzen gemäss Bericht und Prüfurteil.",
       "evidence_commit": "41ddb9a7f5dd66620ddc3f4b1e212728008b8d8f",
       "criteria": [
         "PASS",
@@ -2661,14 +2666,14 @@
       "Q003",
       "Q005"
     ],
-    "cross_checked": 73,
+    "cross_checked": 74,
     "criteria": {
       "PASS": 591,
       "FINDING": 241,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 1
+    "pending_review": 0
   },
   "review_summary": {
     "R2": {
@@ -2707,6 +2712,13 @@
         }
       },
       "limits": "CROSS_CHECKED bewertet den fachlichen Review einschliesslich offener Nachweise. Executor offline während der Testläufe. Keine Live- oder Produktänderung."
+    },
+    "A09_A21": {
+      "reviewer": "review",
+      "commit": "76deba751459c84ced85e59a234818536356473d",
+      "result": "CROSS_CHECKED",
+      "scope": "Alle 28 Belegblobs identisch. 27 frühere Gegenprüfungen unverändert, P001 separat gegen Quelltext und Protokolle geprüft. 136 D-Objekte mit Pfad, Modus, OID, 17’188’763 Bytes und 472’417 Zeilen. 336 K, 237 PASS, 95 FINDING, 4 N/A, 0 BLOCKED. 15 neue Befunde P1/P2/P3 1/10/4. Register, Verweise und Zähler konsistent. 352 vorgängige Urteile an fünf fixierten Ständen bestätigt. Unabhängig 21 Direktreproduktionen, Vergleich aller CLI-Verzeichnisse, 1’937 Ressourcen und 189 Ablehnungen, Helm-Fixture mit 269 Feldern.",
+      "limits": "Keine zweite vollständige CLI- und Indexserie (Index P059/P104), keine vollständige Wiederholung der 22er- und 123er-Suiten. AC-I und AC-D anhand Quellen und Protokollen. Keine erneute kubectl-Simulation. Einzelgrenzen gelten. Keine Live-, Asset- oder Deploymentfreigabe."
     }
   },
   "gate": {
@@ -3088,8 +3100,8 @@
       "A23"
     ]
   },
-  "state": "PENDING_REVIEW",
-  "resume": "Nur Schlussprüfung A09/A21 und Status sichern. Danach anhalten.",
+  "state": "CROSS_CHECKED",
+  "resume": "Anhalten. S2 A09/A21 abgeschlossen. Kein weiteres Gebiet beginnen.",
   "gate_initial": {
     "commit": "f317fae3ad4e24134dfcc6bc81593794d560ad22",
     "A03": 28,
@@ -6488,8 +6500,8 @@
     ],
     "drift": "Vollbaumvergleich D 3896 gegen E 3906. 39 Pfade (auch diff --name-status -M), direkte Schnittmenge scripts/gitops.mjs und scripts/gitops-bundle.mjs. E ändert ProxyGroup, Produktions-Overlay und Auswahl. Resultate gelten nur für D.",
     "reviewed": 28,
-    "cross_checked": 27,
-    "pending_review": 1,
+    "cross_checked": 28,
+    "pending_review": 0,
     "criteria": {
       "PASS": 237,
       "FINDING": 95,
