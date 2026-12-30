@@ -2,7 +2,7 @@
   "strand": "S4",
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
-  "previous_status": "2d8c9c0e0939c017c023f40bd31c329909938b56",
+  "previous_status": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
   "state": "IN_PROGRESS",
   "next_package": "A09-P004",
   "packages": [
@@ -1453,11 +1453,16 @@
     },
     {
       "id": "A21-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A21-P007.md",
-      "evidence_commit": "2d8c9c0e0939c017c023f40bd31c329909938b56",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
+      "review": {
+        "reviewer": "review",
+        "commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
+        "result": "CROSS_CHECKED",
+        "scope": "Siehe review_summary[210df383c9c6263baffcf3aeec0c26b8ef5b22d1]"
+      },
+      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -1639,11 +1644,16 @@
     },
     {
       "id": "A21-P111",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A21-P111.md",
-      "evidence_commit": "2d8c9c0e0939c017c023f40bd31c329909938b56",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
+      "review": {
+        "reviewer": "review",
+        "commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
+        "result": "CROSS_CHECKED",
+        "scope": "Siehe review_summary[210df383c9c6263baffcf3aeec0c26b8ef5b22d1]"
+      },
+      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "FINDING",
@@ -1667,11 +1677,16 @@
     },
     {
       "id": "A21-P119",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S4/A21-P119.md",
-      "evidence_commit": "2d8c9c0e0939c017c023f40bd31c329909938b56",
-      "review": null,
-      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
+      "review": {
+        "reviewer": "review",
+        "commit": "210df383c9c6263baffcf3aeec0c26b8ef5b22d1",
+        "result": "CROSS_CHECKED",
+        "scope": "Siehe review_summary[210df383c9c6263baffcf3aeec0c26b8ef5b22d1]"
+      },
+      "remaining": "Befunde und Grenzen gemäss Bericht. Keine technische Freigabe.",
       "criteria": [
         "PASS",
         "PASS",
@@ -2218,16 +2233,16 @@
   "counts": {
     "assigned": 147,
     "files": 789,
-    "cross_checked": 42,
+    "cross_checked": 45,
     "open": 78,
-    "pending_review": 3,
-    "checked_files": 254,
-    "lines": 40005,
-    "bytes": 1429832,
+    "pending_review": 0,
+    "checked_files": 281,
+    "lines": 41904,
+    "bytes": 1539181,
     "criteria": {
-      "PASS": 322,
-      "N/A": 40,
-      "FINDING": 117,
+      "PASS": 335,
+      "N/A": 41,
+      "FINDING": 139,
       "BLOCKED": 25
     },
     "in_progress": 24
@@ -3258,5 +3273,8 @@
     "A21-P111",
     "A21-P119",
     "A21-P122"
-  ]
+  ],
+  "review_summary": {
+    "210df383c9c6263baffcf3aeec0c26b8ef5b22d1": "27/27 D-OIDs, 36/36 K, 8 Befunde, Querreferenzen und CSV kontrolliert. K07/08 und V-Korrektur bestätigt. R/M/D aus vollständigen D-Quellen, 12+3 Einzelentnahmen V, W (4 vs. 3 Schreibziele), R (Slottausch, leeres Paar mit/ohne Pflichtbundle) in V8 mit JSON-Adapter, Redirectzweige mit Fake-Transport nachvollzogen. P111-O foreign in beiden Modi mit eigener Bash-Attrappe auf Node 24.24.0 passed 1/1. Nicht wiederholt O positiv/failed, C/N/T, P119-T und reale Registry-, Cluster- oder Deploymentprüfungen. Kein Produktfreigabeurteil."
+  }
 }
