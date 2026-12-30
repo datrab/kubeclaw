@@ -252,31 +252,59 @@
     },
     {
       "id": "A22-P089",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P089.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "evidence_commit": "b5be26ae466575482531c3f824f6aa14466bff33",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "K06 nach AC89-C. Kein externer Freigabedigest, keine vollständige vertikale Abnahme. Offene historische Pflichtmenge und Soll für leere Baseline klären.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
     {
       "id": "A22-P106",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T07/A22-P106.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "b5be26ae466575482531c3f824f6aa14466bff33",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
+      "remaining": "DELIVERY-E2E-001 bleibt offen. Bestehenden, freigegebenen Lauf mit identischer Image-ID, Run, Zeitfenster und externer Beobachtung prüfen. Keine Freigabe aus Fixture, Mock oder CLI.",
       "review": {
         "reviewer": "kontrolle",
+        "result": "PENDING_REVIEW",
         "commit": null,
-        "result": null,
         "scope": null
       }
     },
@@ -417,14 +445,14 @@
       }
     }
   ],
-  "next": "A22-P089",
+  "next": "A22-P110",
   "register_note": "CSV dokumentieren die Erstprüfung am Belegcommit. Verbindlicher Reviewstand ausschliesslich hier.",
   "criteria_counts": {
-    "PASS": 77,
-    "FINDING": 38,
+    "PASS": 86,
+    "FINDING": 52,
     "N/A": 11,
-    "BLOCKED": 6
+    "BLOCKED": 7
   },
-  "findings": 16,
+  "findings": 25,
   "confirmed": 11
 }
