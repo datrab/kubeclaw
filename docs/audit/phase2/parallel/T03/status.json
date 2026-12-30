@@ -342,7 +342,7 @@
     },
     {
       "id": "A22-P129",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P129.md",
       "evidence_commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
       "criteria": [
@@ -366,13 +366,13 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-OIDs, 2915 Zeilen, 36 K, drei Befunde. AC-139-3 reject green 0, invoke green 1, return red 0. AC-129-2, AC-130-2 sowie AC-139-1 mit 138 Namen und zehn Zuordnungen bestätigt. Lighthouse und cgroup mit Doppeln. Nicht wiederholt AC-129-1/130-1/139-2, native Prozesse, Vollintegration und CI."
       }
     },
     {
       "id": "A22-P130",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P130.md",
       "evidence_commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
       "criteria": [
@@ -396,8 +396,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-OIDs, 2915 Zeilen, 36 K, drei Befunde. AC-139-3 reject green 0, invoke green 1, return red 0. AC-129-2, AC-130-2 sowie AC-139-1 mit 138 Namen und zehn Zuordnungen bestätigt. Lighthouse und cgroup mit Doppeln. Nicht wiederholt AC-129-1/130-1/139-2, native Prozesse, Vollintegration und CI."
       }
     },
     {
@@ -430,7 +430,7 @@
     },
     {
       "id": "A22-P139",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T03/A22-P139.md",
       "evidence_commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
       "criteria": [
@@ -452,8 +452,8 @@
       "review": {
         "reviewer": "kontrolle",
         "commit": "877da76f836611cc8be3a4267ecf65bb750a1906",
-        "result": "PENDING_REVIEW",
-        "scope": null
+        "result": "CROSS_CHECKED",
+        "scope": "35 D-OIDs, 2915 Zeilen, 36 K, drei Befunde. AC-139-3 reject green 0, invoke green 1, return red 0. AC-129-2, AC-130-2 sowie AC-139-1 mit 138 Namen und zehn Zuordnungen bestätigt. Lighthouse und cgroup mit Doppeln. Nicht wiederholt AC-129-1/130-1/139-2, native Prozesse, Vollintegration und CI."
       }
     },
     {
@@ -485,14 +485,13 @@
       }
     }
   ],
-  "next": "A22-P129",
+  "next": "Unabhängige Gesamtprüfung",
   "counts": {
-    "CROSS_CHECKED": 13,
+    "CROSS_CHECKED": 16,
     "PASS": 111,
     "BLOCKED": 10,
     "FINDING": 63,
-    "N/A": 8,
-    "PENDING_REVIEW": 3
+    "N/A": 8
   },
   "context": {
     "S6": "046457ff47c95ebc4386645160bf6f3a6731421d",
@@ -500,7 +499,8 @@
     "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
     "scope": "Separate Vorschläge. Keine Übernahme in T03. D ist die Produktbasis. main separat.",
     "S6_R4": "096858b2778d70645730f40025361d61b0f4cd71",
-    "delta": "Nur S6-Teilproben, status.json unverändert. 205 Vorgänger und D unverändert."
+    "delta": "S6 R4 als gesonderte Nachprüfung betrachtet. S1–S5 und D unverändert.",
+    "S6_R4_latest": "0d017675e011b7b95bd0f022c98868f6bf164e83"
   },
   "agents": {
     "authors": {
@@ -576,5 +576,23 @@
       "tests/verification/reliability/playwright-job.test.mts"
     ],
     "note": "Keine Änderung der eigenen 93 Pfade. Angrenzende Quellen wie Namespace-Controller und Runtime-Entrypoint geändert. Urteile gelten nur für D."
+  },
+  "cleanup": "Eigene lokale T03-Arbeitsbäume sowie isolierte Nova- und Buster-Testkopien bereinigt. Kontroll-Temp nach Hänger nicht sichtbar, kein vom node_repl zurückgelieferter Pfad.",
+  "totals": {
+    "packages": 16,
+    "files": 93,
+    "text_lines": 10220,
+    "bytes": 2059769,
+    "units": 16,
+    "criteria": 192,
+    "findings": 22,
+    "priorities": {
+      "P1": 3,
+      "P2": 17,
+      "P3": 2
+    }
+  },
+  "final_review": {
+    "result": "PENDING_REVIEW"
   }
 }
