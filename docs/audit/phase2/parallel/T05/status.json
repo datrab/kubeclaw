@@ -551,5 +551,23 @@
     "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
     "scope": "S6 R4 separat. A21-P016/K06 und A21-P008/K10 Vorschläge, keine A22-Änderung."
   },
-  "next_step": "Unabhängiges Gesamturteil ausstehend"
+  "next_step": "T05 abgeschlossen. Keine Folgegebiete. Offene Nachweise je Paket unter remaining und im jeweiligen Bericht.",
+  "final_review": {
+    "reviewer": "kontrolle",
+    "commit": "985ecc0aac25fb62f63139fc101929a7aad06c9e",
+    "result": "CROSS_CHECKED",
+    "scope": "Keine Beanstandung der T05-Lieferung. Alle 16 Berichte stimmen mit den vier geprüften Belegständen überein. 85 D-Pfade und OIDs, 10’735 Zeilen, 691’998 Bytes, 16 Einheiten. Alle 192 Bewertungen stimmen mit dem Status überein. 102 PASS, 58 FINDING, 18 BLOCKED, 14 N/A. 22 neue Befunde mit 5 P1, 15 P2 und 2 P3. DELIVERY-E2E-001 bleibt VERIFY.",
+    "repeated": "Ledger-Leermenge, Tailscale-Zähler, Receiver-Mutationen, v4-Builder, Git-Übergänge, Shards, SIGKILL-Diagnose, Reporter, Journalparser, Locale-Vergleich und Prism-Validator. Nach Windows-Ausfall nochmals direkt an D die vier Helm-Zweigkombinationen, Konfigurationszähler 6/6 und 5/6 sowie Prism-Ergebnisvergleich mit PASS, FAIL, gemischt und leer. Gemischte Ergebnisse bestanden erneut.",
+    "not_repeated": "Vollständige AP09-, Discovery-, Linux-/Helm-, Ajv-, Worker-, Plugin-, historische Erzeuger- und Replayläufe, native Ownership-, Envoy- und Containerproben sowie Live- oder Releaseaktionen. Die Einzelgrenzen bleiben gemäss Gruppenreview bestehen. Keine globale Freigabe."
+  },
+  "team": {
+    "lead": "Hauptprüfer und GitHub-Integration",
+    "vertraege": "P012/019/034/092",
+    "deployment": "P098/099/133. Nach Node-REPL-Ausfall fortgesetzt, P022/037/041 vom Hauptprüfer übernommen.",
+    "kontrolle": "Unabhängige Gruppen- und Gesamtprüfung"
+  },
+  "cleanup": {
+    "nova": "Entfernung bestätigt",
+    "windows": "Executor während Bereinigung ausgefallen. Löschstand der aufgabeneigenen Verzeichnisse .t05root, .t05d, .t05v und T05Kontrolle-a65d4702-d95f-4c2d-9724-570d49181291 im FamilyOS-Arbeitsordner unbestätigt. Bei erneutem Zugriff nur eigene temporäre Kopien nach Pfadprüfung entfernen."
+  }
 }
