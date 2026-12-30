@@ -3,7 +3,7 @@
   "base": "7c07daa1c9af1c3225fdb651c5def62c90726156",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "next": "A10-P002",
+  "next": "A12-P001",
   "packages": [
     {
       "id": "A03-P002",
@@ -542,11 +542,16 @@
     },
     {
       "id": "A10-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S3/A10-P002.md",
       "evidence_commit": "30a55826d56c3bcd9dc296faf0b2c307fdd1d0da",
-      "review": null,
-      "remaining": "Unabhängige Prüfung am Belegcommit"
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "30a55826d56c3bcd9dc296faf0b2c307fdd1d0da",
+        "result": "CROSS_CHECKED",
+        "scope": "D 2 OIDs/42 Zeilen/2941 B, 1 Einheit, alle K01–12 (5 PASS/7 FINDING), Register und F01–03 inkl. A10-P001-Verweis geprüft. AC-E unverändert auf Nova Node 24.24.0 mit eigenem TMPDIR und EXIT-Cleanup wiederholt: Exit 1, kill EACCES exakt runner.ts 71→48→51→54→60. P1 bestätigt. A–D am Code abgeglichen, Windows-Varianten und tsc nicht erneut ausgeführt. Kein Live- oder allgemeines Hosturteil."
+      },
+      "remaining": "Grenzen und Wiedereinstieg siehe Bericht und Urteil."
     },
     {
       "id": "A11-P003",
@@ -646,11 +651,11 @@
     },
     {
       "id": "A14-P009",
-      "status": "OPEN",
-      "report": null,
-      "evidence_commit": null,
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/S3/A14-P009.md",
+      "evidence_commit": "73107669651ff66100ed3952a20132f7003b30d5",
       "review": null,
-      "remaining": "Vorgänger laut areas.csv und packages.csv"
+      "remaining": "Unabhängige Prüfung am Belegcommit"
     },
     {
       "id": "A15-P010",
@@ -2855,17 +2860,17 @@
   "counts": {
     "assigned": 152,
     "assigned_files": 768,
-    "packages": 74,
-    "files": 378,
-    "lines": 500981,
-    "bytes": 18901874,
+    "packages": 75,
+    "files": 390,
+    "lines": 502136,
+    "bytes": 18957933,
     "criteria": {
-      "FINDING": 325,
-      "PASS": 435,
-      "BLOCKED": 118,
+      "FINDING": 331,
+      "PASS": 439,
+      "BLOCKED": 120,
       "N/A": 10
     },
-    "findings": 87
+    "findings": 89
   },
   "gate": {
     "heads": {
@@ -3106,17 +3111,17 @@
       "findings": 2
     },
     "A14": {
-      "packages": 1,
-      "files": 12,
-      "lines": 582,
-      "bytes": 23393,
+      "packages": 2,
+      "files": 24,
+      "lines": 1737,
+      "bytes": 79452,
       "criteria": {
-        "PASS": 3,
-        "FINDING": 8,
-        "BLOCKED": 1,
+        "PASS": 7,
+        "FINDING": 14,
+        "BLOCKED": 3,
         "N/A": 0
       },
-      "findings": 3
+      "findings": 5
     }
   },
   "gate_notice": {
@@ -4935,17 +4940,17 @@
     }
   },
   "scope_A10_A14": {
-    "packages": 3,
-    "files": 22,
-    "lines": 1056,
-    "bytes": 47881,
+    "packages": 4,
+    "files": 34,
+    "lines": 2211,
+    "bytes": 103940,
     "criteria": {
-      "PASS": 13,
-      "FINDING": 22,
-      "BLOCKED": 1,
+      "PASS": 17,
+      "FINDING": 28,
+      "BLOCKED": 3,
       "N/A": 0
     },
-    "findings": 8,
+    "findings": 10,
     "count_basis": "Einschliesslich PENDING_REVIEW. S3-A10-P002-F03 deckungsgleich mit S1-A10-P001-F01, bei Konsolidierung einmal zählen."
   }
 }
