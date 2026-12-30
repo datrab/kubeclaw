@@ -358,10 +358,30 @@
     },
     {
       "id": "A12-P002",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "review": null
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/S1/A12-P002.md",
+      "evidence_commit": "0941741a13d66cce8186f0248ec3a46441272492",
+      "review": {
+        "reviewer": "review",
+        "commit": "0941741a13d66cce8186f0248ec3a46441272492",
+        "result": "CROSS_CHECKED",
+        "scope": "CROSS_CHECKED A12-P002 0941741a13d66cce8186f0248ec3a46441272492. Eine Einheit, 5 D-Dateien/OIDs, 69 Zeilen, 2623 Bytes. K01–K12 einzeln, 5 PASS, 4 FINDING, 3 BLOCKED, 0 N/A. F01–03, Register, Shell-Einstiege, production.ts, API und recover vor listen bestätigt. Eigene Tests auf Windows 24.24.0 und Buster 26.15.0 mit CLI unverändert und Runtime-Double: Usage/Startfehler jeweils Exit 1, frühes SIGTERM-Event false auf Buster, ready v1 und einmal stop bei späterem Signal, Exit 0. Kein erneuter vollständiger AC01-Parserlauf, kein Stopfehler, AC03 Compiler und AC04 Integration nicht wiederholt. Keine Beanstandung."
+      },
+      "criteria": [
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "PASS",
+        "PASS"
+      ],
+      "remaining": "Siehe AC und K im Bericht. Keine technische Freigabe."
     },
     {
       "id": "A12-P005",
@@ -1733,17 +1753,17 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 388,
-    "packages": 75,
-    "lines": 500791,
-    "bytes": 18619683,
+    "files": 393,
+    "packages": 76,
+    "lines": 500860,
+    "bytes": 18622306,
     "criteria": {
-      "PASS": 409,
-      "FINDING": 264,
-      "BLOCKED": 198,
+      "PASS": 414,
+      "FINDING": 268,
+      "BLOCKED": 201,
       "N/A": 29
     },
-    "findings": 80
+    "findings": 83
   },
   "state": "IN_PROGRESS",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
