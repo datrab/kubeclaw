@@ -1,17 +1,17 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-A22-P045,A22,scripts/tests/ops,1,149,8038,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P045.md,siehe status.json
-A22-P048,A22,scripts/tests/prometheus,1,59,6111,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P048.md,siehe status.json
-A22-P054,A22,scripts/tests/schema,1,70,9812,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P054.md,siehe status.json
-A22-P061,A22,tests,1,34,918,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P061.md,siehe status.json
-A22-P067,A22,tests/fixtures/adapter-dependency,1,15,16546,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P067.md,siehe status.json
-A22-P068,A22,tests/fixtures/admin-repair,5,26,2274,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P068.md,siehe status.json
-A22-P070,A22,tests/fixtures/helm,1,6,220,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P070.md,siehe status.json
-A22-P081,A22,tests/skills/nova/project_setup,3,764,44770,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P081.md,siehe status.json
-A22-P089,A22,tests/verification/contracts,12,1366,93733,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P089.md,siehe status.json
-A22-P106,A22,tests/verification/e2e,12,1843,85927,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P106.md,siehe status.json
-A22-P110,A22,tests/verification/e2e,9,2890,137246,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P110.md,siehe status.json
-A22-P119,A22,tests/verification/e2e/fixtures/nginx-project/scripts,1,230,12996,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P119.md,siehe status.json
-A22-P124,A22,tests/verification/e2e/fixtures/ops-diamond,4,245,16465,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P124.md,siehe status.json
-A22-P136,A22,tests/verification/reliability,12,1141,96912,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P136.md,siehe status.json
-A22-P141,A22,tests/verification/reliability,12,764,50763,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P141.md,siehe status.json
-A22-P143,A22,tests/verification/reliability,12,937,73170,STANDARD,1,PENDING_REVIEW,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P143.md,siehe status.json
+A22-P045,A22,scripts/tests/ops,1,149,8038,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P045.md,Restfragen in status.json
+A22-P048,A22,scripts/tests/prometheus,1,59,6111,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P048.md,Restfragen in status.json
+A22-P054,A22,scripts/tests/schema,1,70,9812,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P054.md,Restfragen in status.json
+A22-P061,A22,tests,1,34,918,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P061.md,Restfragen in status.json
+A22-P067,A22,tests/fixtures/adapter-dependency,1,15,16546,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P067.md,Restfragen in status.json
+A22-P068,A22,tests/fixtures/admin-repair,5,26,2274,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P068.md,Restfragen in status.json
+A22-P070,A22,tests/fixtures/helm,1,6,220,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P070.md,Restfragen in status.json
+A22-P081,A22,tests/skills/nova/project_setup,3,764,44770,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P081.md,Restfragen in status.json
+A22-P089,A22,tests/verification/contracts,12,1366,93733,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P089.md,Restfragen in status.json
+A22-P106,A22,tests/verification/e2e,12,1843,85927,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P106.md,Restfragen in status.json
+A22-P110,A22,tests/verification/e2e,9,2890,137246,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P110.md,Restfragen in status.json
+A22-P119,A22,tests/verification/e2e/fixtures/nginx-project/scripts,1,230,12996,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P119.md,Restfragen in status.json
+A22-P124,A22,tests/verification/e2e/fixtures/ops-diamond,4,245,16465,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P124.md,Restfragen in status.json
+A22-P136,A22,tests/verification/reliability,12,1141,96912,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P136.md,Restfragen in status.json
+A22-P141,A22,tests/verification/reliability,12,764,50763,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P141.md,Restfragen in status.json
+A22-P143,A22,tests/verification/reliability,12,937,73170,STANDARD,1,CROSS_CHECKED,A09 A10 A11 A12 A13 A14 A21,K01-K12,phase2/parallel/T07/A22-P143.md,Restfragen in status.json
