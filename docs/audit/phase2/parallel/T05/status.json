@@ -296,7 +296,7 @@
     },
     {
       "id": "A22-P098",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P098.md",
       "evidence_commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
       "criteria": [
@@ -322,15 +322,15 @@
         "- K08 BLOCKED AC-098a bestätigt nur Ablehnung synthetischer Dienstzustände. where.exe helm und bash ohne Treffer, lokale Modulsuche ohne js-yaml, Registry ENOTFOUND. Für die gerenderten Grenzen archviewer-policy-provider und ax41-buster-overlay mit D-Lock und CI-Werkzeugen isoliert erneut ausführen, inklusive abgewiesenem Provider und abgewiesener Overlay-Option. Erst dann Renderaussage übernehmen. Keine Live-Isolation behauptet."
       ],
       "review": {
-        "reviewer": null,
-        "result": null,
-        "commit": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
+        "result": "CROSS_CHECKED",
+        "scope": "28 D-Dateien, 3298 Zeilen, 3 Einheiten, 36 K (15 PASS, 17 FINDING, 4 BLOCKED), sechs IDs und Register konsistent. Bei Wiederholung mit TEMP/TMP unter eigener beschreibbarer Arbeitskopie bestand buster-configuration-scope.test.mjs 3/3 inkl. Git. Frühere init-Sperre damit lokal geklärt, K06 weiter wegen Ownership offen. Pool 2/2, Prism-Vertragsprüfung 5/5, zusätzlicher Skip, Namespace- und Commitfehler abgelehnt. Wiederholt beide Helm-Guards, CI-Reporter, Shardauswahl, dynamischer Zähler 6/6 vs 5/6 und Prism-Vergleich PASS/FAIL/gemischt/leer. Nicht wiederholt Python-Inventar, Linux-Ownership, Render-/Container-/Envoy- und Git-Release-Integration, keine Live-Jobs. Keine inhaltliche Beanstandung."
       }
     },
     {
       "id": "A22-P099",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P099.md",
       "evidence_commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
       "criteria": [
@@ -354,15 +354,15 @@
         "- K09 BLOCKED Konkrete Parallelitätsaussage für die nativen Proben offen. Temporäres Root je Fall und feste Localhost-Ports 9901/19000 im nativen Runner aus L14,50,68 belegt. Im Windows-Executor fehlen Helm und Bash, lokale Paketsuche ohne js-yaml/yaml und npm-Endpunkt ENOTFOUND. Die Ersatzprobe AC-099c prüft keine Ports oder Laufzeit. Vor Parallelfreigabe mit isoliertem Netzwerk je Runner, D-Lock und festem Envoy 1.39.0 kontrolliert einzeln wiederholen, Portfreigabe nach Abbruch dokumentieren. Keine gemeinsamen Lastversuche."
       ],
       "review": {
-        "reviewer": null,
-        "result": null,
-        "commit": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
+        "result": "CROSS_CHECKED",
+        "scope": "28 D-Dateien, 3298 Zeilen, 3 Einheiten, 36 K (15 PASS, 17 FINDING, 4 BLOCKED), sechs IDs und Register konsistent. Bei Wiederholung mit TEMP/TMP unter eigener beschreibbarer Arbeitskopie bestand buster-configuration-scope.test.mjs 3/3 inkl. Git. Frühere init-Sperre damit lokal geklärt, K06 weiter wegen Ownership offen. Pool 2/2, Prism-Vertragsprüfung 5/5, zusätzlicher Skip, Namespace- und Commitfehler abgelehnt. Wiederholt beide Helm-Guards, CI-Reporter, Shardauswahl, dynamischer Zähler 6/6 vs 5/6 und Prism-Vergleich PASS/FAIL/gemischt/leer. Nicht wiederholt Python-Inventar, Linux-Ownership, Render-/Container-/Envoy- und Git-Release-Integration, keine Live-Jobs. Keine inhaltliche Beanstandung."
       }
     },
     {
       "id": "A22-P133",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A22-P133.md",
       "evidence_commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
       "criteria": [
@@ -386,10 +386,10 @@
         "- K08 BLOCKED Job-Manifeste trennen ServiceAccounts und deaktivieren Token-Automount. Echte Ablehnung im Zielcluster erfordert aktive Eingriffe, die der Auftrag ausschliesst. AC-133a prüft nur lokale Freigabe. Vor Übernahme der Vertrauensaussage unabhängige, autorisierte isolierte Clusterbelege mit Run-ID und eindeutigem Ablehnungsgrund auswerten."
       ],
       "review": {
-        "reviewer": null,
-        "result": null,
-        "commit": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4",
+        "result": "CROSS_CHECKED",
+        "scope": "28 D-Dateien, 3298 Zeilen, 3 Einheiten, 36 K (15 PASS, 17 FINDING, 4 BLOCKED), sechs IDs und Register konsistent. Bei Wiederholung mit TEMP/TMP unter eigener beschreibbarer Arbeitskopie bestand buster-configuration-scope.test.mjs 3/3 inkl. Git. Frühere init-Sperre damit lokal geklärt, K06 weiter wegen Ownership offen. Pool 2/2, Prism-Vertragsprüfung 5/5, zusätzlicher Skip, Namespace- und Commitfehler abgelehnt. Wiederholt beide Helm-Guards, CI-Reporter, Shardauswahl, dynamischer Zähler 6/6 vs 5/6 und Prism-Vergleich PASS/FAIL/gemischt/leer. Nicht wiederholt Python-Inventar, Linux-Ownership, Render-/Container-/Envoy- und Git-Release-Integration, keine Live-Jobs. Keine inhaltliche Beanstandung."
       }
     },
     {
