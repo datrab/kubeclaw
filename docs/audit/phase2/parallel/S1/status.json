@@ -271,24 +271,24 @@
     },
     {
       "id": "A09-P006",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P006.md",
       "evidence_commit": "af3551296235c091ed1214d45303aa5e3396692b",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "af3551296235c091ed1214d45303aa5e3396692b",
+        "result": "CROSS_CHECKED",
+        "scope": "8 OIDs, 305 Zeilen, K01–12 und F01/02, Register. In V8 D-Funktionen nach Typentfernung mit festem Digest, beide Fehlerpfade, höchster Versuch, doppelt und leer, Zeit +86400 und Referenz-/Dauerablehnungen. Kein zweiter Node-/TLS-/Go-/tsc-Lauf. Nachprüfung am neuen Belegstand. Beide Handoff-Protokolle, Journal 69, 10 s, tsc-768 und sieben src-Dateien sowie direct.mjs, direct.log, Go-Test und 60-s-Grenze geprüft. Transport getrennt, K06 und K08 BLOCKED."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A09-P010",
-      "status": "CROSS_CHECKED",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
-      "evidence_commit": "e77a34b834ac3f49b29a9e0732c1cf81358cbeda",
-      "review": {
-        "reviewer": "release · unabhängig",
-        "commit": "e77a34b834ac3f49b29a9e0732c1cf81358cbeda",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–K12 und Register geprüft. D-Schleifenkörper in V8 mit virtuellen Eingaben inklusive leerer Liste, Kommentar und Klammeraufruf. Nachtrag AC-010-A erneut geprüft. Registry-Import zweimal fehlgeschlagen, Ursache offen. Node, tsc, Registry und Deklarationslauf nicht selbst wiederholt. Nachprüfung am neuen Belegstand. Sieben Importe, Marker, sechs D-Pluginmanifeste, Importprüfer, 30-s-Frist und Adapterdiagnose aus pf-final abgeglichen. Elf Fälle offen, K11 BLOCKED. Kein erneuter Registrylauf."
-      },
-      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
+      "evidence_commit": "3bcf20642de3797faa28e3e8303dcdf3c3f02862",
+      "review": null,
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A09-P012",
@@ -1674,8 +1674,8 @@
     "bytes": 18496147,
     "criteria": {
       "PASS": 392,
-      "FINDING": 249,
-      "BLOCKED": 196,
+      "FINDING": 250,
+      "BLOCKED": 195,
       "N/A": 27
     },
     "findings": 74
@@ -4075,8 +4075,8 @@
     "lines": 472132,
     "criteria": {
       "PASS": 161,
-      "FINDING": 113,
-      "BLOCKED": 61,
+      "FINDING": 114,
+      "BLOCKED": 60,
       "N/A": 1
     },
     "findings": 14
