@@ -43,13 +43,35 @@
     },
     {
       "id": "A22-P009",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P009.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K06",
+        "K08",
+        "K09"
+      ],
+      "remaining": "Linux-Lauf mit installierten Workspaces und Originaleingaben für Wiederanlauf, Isolation und Laufgrenzen offen.",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
+      }
     },
     {
       "id": "A22-P020",
@@ -228,43 +250,123 @@
     },
     {
       "id": "A22-P093",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P093.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "Welche Stages und Adapter gelten verbindlich? Native Linux-Isolation offen.",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
+      }
     },
     {
       "id": "A22-P094",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P094.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "Provider-Lauf im Sandbox-Runner und Konkurrenzfehler auf isoliertem PostgreSQL 17 offen.",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
+      }
     },
     {
       "id": "A22-P102",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P102.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "Wirksame Linux-NRI- und Volumenauswahl offen. AC102-E schliesst lokale Git- und Descriptor-Lücke.",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
+      }
     },
     {
       "id": "A22-P142",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A22-P142.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und Gegenprüfung",
-      "review": null
+      "evidence_commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [
+        "K06"
+      ],
+      "remaining": "Einmalige Belastung und Journal-Replay mit Git, FIFO und Sandbox im vollständigen D-Workspace offen.",
+      "review": {
+        "reviewer": "gegenpruefung",
+        "commit": "6debe08a5ae1a63bc09e64a3d37339601a26736c",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4, 57/57 D-Dateien, 60 Kriterien, 12 Befunde und Q-Bezüge geprüft. 48 D-Manifeste → 21/21 statt 17/18 samt Registry und Aktivierung, Compilerassertions akzeptieren echten Timeout null/ETIMEDOUT/SIGTERM. Leere Crashmatrix ok=true. P009 52/76 vs 59/79, P102 Index −1/6198 bestätigt. AC102-E neuer isolierter Linux-Node 24.24.0-Lauf 3/3 Git und 2/2 Descriptor/Fakten, null Skips, beide Kopien gelöscht. P142 Shards 129→128, 8→7, Pflichtmitglied fehlt wirft, falscher Fehler akzeptiert, 7/7 historische Blobs samt Inhalt. Nicht wiederholt komplette Registry, Compiler, SDK, API, Receipt-, Adapter-, DB-, Kernel-, Replay-, CI- oder Lastläufe."
+      }
     },
     {
       "id": "A22-P150",
@@ -383,16 +485,16 @@
       }
     }
   ],
-  "next": "A22-P009",
+  "next": "README-Formatabgleich und unabhängige Gesamtprüfung",
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
   "delta": "D → main 4 Commits, 39 Pfade, keine T08-Datei betroffen. Änderungen u.a. Buster, GitOps und Tests separat, keine Übernahme.",
   "totals": {
-    "IN_PROGRESS": 5,
+    "IN_PROGRESS": 0,
     "PENDING_REVIEW": 0,
-    "CROSS_CHECKED": 11,
-    "PASS": 76,
-    "FINDING": 42,
-    "BLOCKED": 6,
+    "CROSS_CHECKED": 16,
+    "PASS": 104,
+    "FINDING": 67,
+    "BLOCKED": 13,
     "N/A": 8
   }
 }
