@@ -3,3 +3,8 @@ A22-P021,A22,scripts/tests/daemonset,1,50,4050,STANDARD,1,REVIEWED,A09 A10 A11 A
 A22-P039,A22,scripts/tests/kubernetes,1,40,3315,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P039.md,status.json
 A22-P043,A22,scripts/tests/node,2,178,13725,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P043.md,status.json
 A22-P059,A22,scripts/tests/workload,1,68,5000,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P059.md,status.json
+A22-P074,A22,tests/fixtures/plugin-system-v2,11,74,4636,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P074.md,status.json
+A22-P075,A22,tests/fixtures/postgresql-native,1,1967,188825,SLICE,2,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P075.md,status.json
+A22-P083,A22,tests/verification/contracts,12,920,66978,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P083.md,status.json
+A22-P105,A22,tests/verification/docs,3,386,22015,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P105.md,status.json
+A22-P127,A22,tests/verification/fixtures/evidence-discovery,3,25,1245,STANDARD,1,REVIEWED,A09 A10 A11 A12 A13 A14 A21,K01-K12,docs/audit/phase2/parallel/T02/A22-P127.md,status.json
