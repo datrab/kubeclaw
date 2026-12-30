@@ -963,33 +963,33 @@
       "id": "A21-P026",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P026.md",
-      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+      "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A21-P031",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P031.md",
-      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+      "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A21-P036",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P036.md",
-      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+      "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A21-P041",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P041.md",
-      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+      "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A21-P046",
@@ -1011,17 +1011,17 @@
       "id": "A21-P056",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P056.md",
-      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+      "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A21-P061",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P061.md",
-      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
+      "evidence_commit": "a404e11d767cf70290642327a443aef5113d4731",
       "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
     },
     {
       "id": "A21-P066",
@@ -1568,14 +1568,14 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 280,
-    "packages": 51,
-    "lines": 29216,
-    "bytes": 1542192,
+    "files": 348,
+    "packages": 68,
+    "lines": 409745,
+    "bytes": 15332736,
     "criteria": {
-      "PASS": 267,
-      "FINDING": 165,
-      "BLOCKED": 153,
+      "PASS": 369,
+      "FINDING": 233,
+      "BLOCKED": 187,
       "N/A": 27
     },
     "findings": 71
@@ -3968,14 +3968,14 @@
     "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
   },
   "counts_A09_A21": {
-    "packages": 7,
-    "files": 45,
-    "bytes": 234474,
-    "lines": 3942,
+    "packages": 24,
+    "files": 113,
+    "bytes": 14025018,
+    "lines": 384471,
     "criteria": {
-      "PASS": 36,
-      "FINDING": 29,
-      "BLOCKED": 18,
+      "PASS": 138,
+      "FINDING": 97,
+      "BLOCKED": 52,
       "N/A": 1
     },
     "findings": 11
