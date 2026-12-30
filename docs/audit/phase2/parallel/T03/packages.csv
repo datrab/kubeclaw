@@ -10,5 +10,8 @@ id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidenc
 "A22-P111","A22","tests/verification/e2e","10","3547","158141","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P111.md",""
 "A22-P113","A22","tests/verification/e2e","1","13","184","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P113.md",""
 "A22-P114","A22","tests/verification/e2e/fixtures/nginx-project","2","16","701","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P114.md",""
+"A22-P129","A22","tests/verification/integration","12","1062","88293","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P129.md",""
+"A22-P130","A22","tests/verification/integration","11","585","44157","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P130.md",""
 "A22-P132","A22","tests/verification/lib","4","279","10033","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P132.md",""
+"A22-P139","A22","tests/verification/reliability","12","1268","93517","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P139.md",""
 "A22-P157","A22","tests/verification/reliability/fixtures/legacy-transport-profile","2","132","10814","STANDARD","1","PENDING_REVIEW","A09 A10 A11 A12 A13 A14 A21","K01-K12","phase2/parallel/T03/A22-P157.md",""
