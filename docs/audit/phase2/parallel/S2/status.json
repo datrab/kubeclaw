@@ -525,11 +525,25 @@
     },
     {
       "id": "A09-P005",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S2/A09-P005.md",
       "review": null,
-      "remaining": "Fachprüfung A09/A21, Zwischenstand 4fecbb49",
-      "evidence_commit": null
+      "remaining": "Unabhängige Gegenprüfung am Belegcommit",
+      "evidence_commit": null,
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
     },
     {
       "id": "A10-P004",
@@ -1439,7 +1453,7 @@
       "report": "docs/audit/phase2/parallel/S2/A21-P011.md",
       "review": null,
       "remaining": "Unabhängige Gegenprüfung am Belegcommit",
-      "evidence_commit": null,
+      "evidence_commit": "74911e02944676d83a2356d363f96e7f3947e08c",
       "criteria": [
         "PASS",
         "PASS",
@@ -2204,24 +2218,24 @@
   "counts": {
     "assigned": 153,
     "files_assigned": 821,
-    "reviewed": 51,
-    "files": 278,
-    "lines": 69253,
-    "bytes": 2895552,
-    "blocks": 51,
-    "new_findings": 69,
+    "reviewed": 52,
+    "files": 290,
+    "lines": 69641,
+    "bytes": 2917960,
+    "blocks": 52,
+    "new_findings": 70,
     "existing": [
       "Q003",
       "Q005"
     ],
     "cross_checked": 48,
     "criteria": {
-      "PASS": 391,
-      "FINDING": 165,
+      "PASS": 402,
+      "FINDING": 166,
       "BLOCKED": 40,
       "N/A": 16
     },
-    "pending_review": 3
+    "pending_review": 4
   },
   "review_summary": {
     "R2": {
@@ -6040,20 +6054,20 @@
       "A21-P123"
     ],
     "drift": "D fest, E 09a8fe8d 39 Pfade, ProxyGroup in gitops-bundle, neue Auswahl 52406064124-1, keine Übertragung auf E.",
-    "reviewed": 5,
+    "reviewed": 6,
     "cross_checked": 2,
-    "pending_review": 3,
+    "pending_review": 4,
     "criteria": {
-      "PASS": 37,
-      "FINDING": 19,
+      "PASS": 48,
+      "FINDING": 20,
       "BLOCKED": 0,
       "N/A": 4
     },
-    "new_findings": 5,
-    "files": 12,
-    "bytes": 1595428,
-    "blocks": 5,
-    "lines": 44024,
+    "new_findings": 6,
+    "files": 24,
+    "bytes": 1617836,
+    "blocks": 6,
+    "lines": 44412,
     "interim": "Freigaben ausschliesslich nach packages[].status. Ausführungsstand und Grenzen im verlinkten Bericht. Zwischenstände vor den CLI-Wiederholungen und der Gegenprüfung bleiben in der Historie."
   }
 }
