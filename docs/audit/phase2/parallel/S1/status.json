@@ -284,11 +284,16 @@
     },
     {
       "id": "A09-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A09-P010.md",
       "evidence_commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12 und Register geprüft. D-Schleifenkörper in V8 mit virtuellen Eingaben inklusive leerer Liste, Kommentar und Klammeraufruf. Nachtrag AC-010-A erneut geprüft. Registry-Import zweimal fehlgeschlagen, Ursache offen. Node, tsc, Registry und Deklarationslauf nicht selbst wiederholt."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A09-P012",
@@ -956,139 +961,139 @@
     },
     {
       "id": "A21-P026",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P026.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P031",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P031.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P036",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P036.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P041",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P041.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P046",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P046.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P051",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P051.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P056",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P056.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P061",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P061.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P066",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P066.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P071",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P071.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P076",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P076.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P081",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P081.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P086",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P086.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P091",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P091.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P096",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P096.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P101",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P101.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P106",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/S1/A21-P106.md",
-      "evidence_commit": null,
+      "evidence_commit": "0c48caec69590e9b30883789fb1d912c9b9dab83",
       "review": null,
-      "remaining": "Entwurf c4b967ed9bbc112038eb75d3394d303b0ee1f6b8 · Quellrendering und Gegenprüfung offen"
+      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
     },
     {
       "id": "A21-P113",
@@ -1105,11 +1110,16 @@
     },
     {
       "id": "A21-P118",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P118.md",
       "evidence_commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
-      "review": null,
-      "remaining": "Gegenprüfung des aktualisierten Berichts und Restgrenzen im Bericht"
+      "review": {
+        "reviewer": "projekt · unabhängig",
+        "commit": "ba9f85ec3ff14529bf730c5ac83952aaf3fa1841",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12 und Register sowie beide Nachträge erneut geprüft. V8, js-yaml 4.1.0 und Dienstprofile, Netz-Render 8560 Bytes gegen beide Originale, 14 Ausgaben beider Läufe verglichen, 13 identisch, API-Probe nur 4 UUID-Stellen verschieden. Ingress und Mount, LiteLLM, Registry, Native AX41, Recovery und Lease-Profil geprüft. Keine eigenständige Wiederholung von Original-Helm, UID-Namespace, API-Probe, Cluster und Node-Tests."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A22-P002",
@@ -1546,7 +1556,7 @@
       "review": null
     }
   ],
-  "next": "21 Bundles A21-P008 bis P106 gemäss Auftragsliste nach Helm-Wiederholung vervollständigen. Neue Testergebnisse zu A09 und P118 einarbeiten und erneut prüfen lassen.",
+  "next": "Gegenprüfung A21-P026, A21-P031, A21-P036, A21-P041, A21-P046, A21-P051, A21-P056, A21-P061, A21-P066, A21-P071, A21-P076, A21-P081, A21-P086, A21-P091, A21-P096, A21-P101, A21-P106. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
