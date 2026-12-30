@@ -14,19 +14,34 @@
   "packages": [
     {
       "id": "A22-P008",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P008.md",
+      "evidence_commit": "ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K09"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K09 BLOCKED Cutover startet jeden deduplizierten Test synchron ohne eigene Frist. C erreicht die Kindprozesse nicht, Ersatzstatus prüft nur Auswahl. Für Entscheidung über Hänger kontrollierte Fixture mit gültigem Inventar, lokaler Verzögerung und äusserer Frist vorsehen."
       ],
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea",
+        "result": "CROSS_CHECKED",
+        "scope": "29 Dateien, 3470 Zeilen, 3 Einheiten, 36 K (11 PASS, 19 FINDING, 5 BLOCKED, 1 N/A), sieben neue IDs und unveränderte Vorzeilen. issue-links.csv einziges first_area A22, DELIVERY-E2E-001 korrekt VERIFY. Wiederholt Einzelledger 1/0/Fehlmenge, Traceability und Baseline ENOENT, Tailscale 37/1 trotz 38/0 und Duplikatablehnung, Core-Auswahl 1/4/1/3 inklusive Entfernen Core/Pflichtdatei und SIGKILL/Timer-Simulation. Nicht wiederholt vollständige AP09-/Reader-/Migrations-, Linux-YAML-, Ajv-, Produktions- und Replayläufe, lokaler HTTP-Empfänger, keine Live-Eingriffe. Keine Beanstandung."
       }
     },
     {
@@ -245,19 +260,36 @@
     },
     {
       "id": "A22-P090",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P090.md",
+      "evidence_commit": "ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K06 BLOCKED Neustart und Evidenzabruf erfordern D-Workspace mit Buster/Nova, lokal unvollständig und kein Loopback-Zugriff. AC090-D belegt Vorbedingungen. Vor Wiederanlaufurteil production in Linux mit isoliertem lokalen Store wiederholen.",
+        "- K08 BLOCKED Executorvektoren ersetzen keine belegte Lease-Freigabe mit altem/neuem Owner. Kein isolierter Cluster im Auftrag, keine Live-Aufrufe. E und unten beschriebener Replay als Wiedereinstieg."
       ],
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea",
+        "result": "CROSS_CHECKED",
+        "scope": "29 Dateien, 3470 Zeilen, 3 Einheiten, 36 K (11 PASS, 19 FINDING, 5 BLOCKED, 1 N/A), sieben neue IDs und unveränderte Vorzeilen. issue-links.csv einziges first_area A22, DELIVERY-E2E-001 korrekt VERIFY. Wiederholt Einzelledger 1/0/Fehlmenge, Traceability und Baseline ENOENT, Tailscale 37/1 trotz 38/0 und Duplikatablehnung, Core-Auswahl 1/4/1/3 inklusive Entfernen Core/Pflichtdatei und SIGKILL/Timer-Simulation. Nicht wiederholt vollständige AP09-/Reader-/Migrations-, Linux-YAML-, Ajv-, Produktions- und Replayläufe, lokaler HTTP-Empfänger, keine Live-Eingriffe. Keine Beanstandung."
       }
     },
     {
@@ -319,7 +351,8 @@
       ],
       "remaining": [
         "- K06 BLOCKED Frischer und wiederholter Start sind für Eigentümer 0/1000 und Cache-Proof tatsächlich als Fälle modelliert. Windows bietet keinen isolierten Linux-Supervisor mit Produktionsrechten. Reine Pool-/Guard-Proben prüfen diese Zustände nicht. Zusätzlich scheiterte Git-init in AC-098a. Vor Übernahme der Wiederanlaufaussage die drei Ownership-Dateien im isolierten passenden Buster-Image mit Launcher und leeren Testdaten sowie den Scope-Test mit beschreibbarem Git-Temp wiederholen. Dateien, Eigentümer und Modi nach zweitem Start belegen.",
-        "- K08 BLOCKED AC-098a bestätigt nur Ablehnung synthetischer Dienstzustände. where.exe helm und bash ohne Treffer, lokale Modulsuche ohne js-yaml, Registry ENOTFOUND. Für die gerenderten Grenzen archviewer-policy-provider und ax41-buster-overlay mit D-Lock und CI-Werkzeugen isoliert erneut ausführen, inklusive abgewiesenem Provider und abgewiesener Overlay-Option. Erst dann Renderaussage übernehmen. Keine Live-Isolation behauptet."
+        "- K08 BLOCKED AC-098a bestätigt nur Ablehnung synthetischer Dienstzustände. where.exe helm und bash ohne Treffer, lokale Modulsuche ohne js-yaml, Registry ENOTFOUND. Für die gerenderten Grenzen archviewer-policy-provider und ax41-buster-overlay mit D-Lock und CI-Werkzeugen isoliert erneut ausführen, inklusive abgewiesenem Provider und abgewiesener Overlay-Option. Erst dann Renderaussage übernehmen. Keine Live-Isolation behauptet.",
+        "K06 Nachtrag: Scope-Test 3/3 im Review bestätigt. Nur Ownership-Nachweis noch offen."
       ],
       "review": {
         "reviewer": "kontrolle",
@@ -394,19 +427,36 @@
     },
     {
       "id": "A22-P134",
-      "status": "IN_PROGRESS",
-      "report": null,
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T05/A22-P134.md",
+      "evidence_commit": "ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "N/A"
+      ],
+      "blocked": [
+        "K06",
+        "K08"
+      ],
       "remaining": [
-        "Erstprüfung und Gegenprüfung"
+        "- K06 BLOCKED AC134-B macht Doppelübertragung sichtbar. SIGKILL, echte Quittierung und dauerhafte Approval-Präfixe ohne komplette Core-Kopie und lokales HTTP nicht reproduziert. D-Nachlauf unten.",
+        "- K08 BLOCKED Zwei getrennte Testwurzeln und ein unberührter Empfänger belegt. Die Ausführung der Cleanup-Ablehnungen und tatsächliche Trennung der Operatorläufe fehlen, Nachlauf D."
       ],
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea",
+        "result": "CROSS_CHECKED",
+        "scope": "29 Dateien, 3470 Zeilen, 3 Einheiten, 36 K (11 PASS, 19 FINDING, 5 BLOCKED, 1 N/A), sieben neue IDs und unveränderte Vorzeilen. issue-links.csv einziges first_area A22, DELIVERY-E2E-001 korrekt VERIFY. Wiederholt Einzelledger 1/0/Fehlmenge, Traceability und Baseline ENOENT, Tailscale 37/1 trotz 38/0 und Duplikatablehnung, Core-Auswahl 1/4/1/3 inklusive Entfernen Core/Pflichtdatei und SIGKILL/Timer-Simulation. Nicht wiederholt vollständige AP09-/Reader-/Migrations-, Linux-YAML-, Ajv-, Produktions- und Replayläufe, lokaler HTTP-Empfänger, keine Live-Eingriffe. Keine Beanstandung."
       }
     },
     {
@@ -472,5 +522,34 @@
       }
     }
   ],
-  "next": "A22-P008"
+  "next": null,
+  "totals": {
+    "packages": 16,
+    "files": 85,
+    "lines": 10735,
+    "bytes": 691998,
+    "units": 16,
+    "criteria": {
+      "PASS": 102,
+      "FINDING": 58,
+      "BLOCKED": 18,
+      "N/A": 14
+    },
+    "findings": {
+      "P1": 5,
+      "P2": 15,
+      "P3": 2
+    },
+    "existing_issue": "DELIVERY-E2E-001 VERIFY"
+  },
+  "remote_check": {
+    "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "coordination": "f70d90edccd4b9743a2af7abdf26ab796e054b54",
+    "S1_S5": "unchanged",
+    "S6": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
+    "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
+    "scope": "S6 R4 separat. A21-P016/K06 und A21-P008/K10 Vorschläge, keine A22-Änderung."
+  },
+  "next_step": "Unabhängiges Gesamturteil ausstehend"
 }
