@@ -123,3 +123,13 @@ R2-P4 zusätzlich für A15-P017/P018. `node single.mjs studio-service ingestion-
 ## R2-H4 · Nachprüfung A20-P028 K11
 
 Auf den in R2-H1 erzeugten Dateien mit `grep -nE 'password|postgresql-secrets' ../postgresql-render.yaml` Verweise litellm-password und postgres-password bei 216/218 und Volume postgresql-secrets bei 297. `grep -E 'key: redis-password' ../redis-render.yaml` bestätigt Schlüssel. `grep -E 'trustDomain:|trust_domain' ../spire-render.yaml` zweimal trust_domain und einmal trustDomain mit kubeclaw.internal. Nur Feldnamen und öffentliche Soll-Domain verglichen, keine Betriebsdaten.
+
+## R2-U · A18-P008 K06 · AC08-S
+
+Zusätzliche isolierte Nova-Kopie mit den zwei einzelnen D-Dateien ops/pod/supervisor.py und test/supervisor_test.py aus dem GitHub-Repository. OIDs per git hash-object aad504dc12edbb77a52fd6c9fe612680ef5e089a und 24adf0c2557192e5e496f32470f2d18b00dd6b28 bestätigt. Python 3.13.5 im leeren Testkontext. Unter ops/pod ausführen.
+
+```sh
+python3 test/supervisor_test.py -v SupervisorTests.test_missing_regular_and_stale_paths_are_not_ready SupervisorTests.test_live_socket_is_ready_and_listener_loss_revokes_readiness SupervisorTests.test_startup_wait_is_bounded_and_shutdown_interrupts_it SupervisorTests.test_real_control_command_exit_is_preserved
+```
+
+Soll fehlende, reguläre und verwaiste Socketpfade nicht bereit, echter AF_UNIX-Listener bereit und nach Schliessung nicht mehr bereit. Warteabbruch und Exit 7 korrekt. 4/4 in 0.268 s. Die zwei Kind-Signalfälle wegen R2-H3 nicht zusätzlich auf Nova ausgeführt. Kein Login oder Start des Dienstes. Original K06 zusätzlich an PVC-Wiederherstellung gebunden, daher BLOCKED. Eigener zweiter Nova-Baum nach denselben Pfad- und Prozessprüfungen entfernt, Abwesenheit bestätigt.
