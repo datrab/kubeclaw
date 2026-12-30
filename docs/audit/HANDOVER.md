@@ -23,17 +23,30 @@ Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 End
 
 Lies den zu deiner Nummer gehörenden [Originalauftrag](https://github.com/datrab/kubeclaw/tree/0c5d2ddde4bd783cf0aba57eba541213c237a7cd/docs/audit/phase2/auftraege) vollständig. Beginne auf dem bestehenden eigenen Branch beim letzten Status. Prüfe aktuelle Vorgänger gemäss areas.csv und packages.csv. Bearbeite ausschliesslich deinen Anteil A10–A14 (zusammen 67 Pakete). A10 und A12 priorisieren, unabhängige Bestätigungen sofort sichern, A14 parallel nutzen. Erst nach bestätigtem A10 und A09 mit A11 beginnen, A13 nach A12. Danach anhalten. A22–A24 bleiben zurückgestellt. Nutze dt-labs-engineering, zwei Teilprüfer und einen unabhängigen Schlussprüfer. Tatsächliche Starts und Ausfälle melden. K01–K12 nachweisen, PASS an beobachteter Wirkung messen, KEEP und Ersatz für das Job-Zielbild begründen. Nur Auditänderungen. Keine Deployments.
 
-**Befunde.** 416 Registerzeilen in S1–S5 (P1 31, P2 270, P3 115). Vor Gesamtzählung gemeinsame Ursachen und Q-IDs abgleichen.
+**Befunde.** 416 Registerzeilen in S1–S5 (P1 31, P2 270, P3 115). Q003 und Q005 sind auch im zentralen Register enthalten. Mit den 38 zentralen IDs ergeben sich 452 eindeutige IDs inklusive Hypothesen. Gemeinsame Ursachen vor einer Fehlerzählung abgleichen.
 
 ### Zusatzprüfungen A03–A08 und A15–A20
 
 - [S6 · 90e71b09](https://github.com/datrab/kubeclaw/blob/90e71b095ebdc1662c2df5738ce7a73b447ddb51/docs/audit/phase2/parallel/S6/README.md) · PARTIAL. Teillieferung unabhängig bestätigt. Von 355 ursprünglich blockierten Kriterien wurden sechs PASS und fünf FINDING vorgeschlagen. 344 bleiben offen. Bei Fortsetzung zuerst die 275 ohne eigenen Lauf nach lokal verfügbaren Nachweisen gruppieren. README, status.json und results.csv fortführen. Keine Wiederholung unveränderter bestätigter Nachweise. Eine verbleibende externe Voraussetzung konkret dokumentieren. Geänderte Belege unabhängig prüfen lassen.
-- [S7 · 344bc2d9](https://github.com/datrab/kubeclaw/blob/344bc2d9606345316752fc937dda4f84a72a2890/docs/audit/phase2/parallel/S7/README.md) · Architekturregister vorhanden. Kein eindeutiges unabhängiges Schlussurteil in der Übergabe belegt. Falls der bisherige Chat beendet ist, zuerst nach vorhandenem Abschlussbeleg suchen, sonst nur die unabhängige Schlussprüfung des Lieferstands nachholen, Korrekturen erneut prüfen und das Urteil samt geprüfter SHA und Grenzen im eigenen Verzeichnis sichern.
+- [S7 · 81ba7603](https://github.com/datrab/kubeclaw/blob/81ba76039b68ae95437917f174922141618816f3/docs/audit/phase2/parallel/S7/schlussurteil.md) · Runde 1 mit offenen technischen Nachweisen angenommen. Erweiterung um A09/A21 separat verfolgen.
 - [S8 · ba7f6e29](https://github.com/datrab/kubeclaw/blob/ba7f6e2972aaeea6eed6bd9d5abb22028da866b9/docs/audit/phase2/parallel/S8/Schlusspruefung.md) · Schlussprüfung dokumentiert. 13 vorgeschlagene Änderungen (8 PASS und 5 N/A) bei der Konsolidierung abgleichen. Keine Wiederholung des alten Umfangs.
 
 Für S6–S8 gelten weiterhin die eigenen Branches und Unterverzeichnisse, keine Änderungen an S1–S5. Zusatzprüfungen zählen keine weiteren Pakete. A09/A21 waren nicht Teil des ursprünglichen Zusatzumfangs.
 
 **Aktualisierung je Kontrollrunde.** In datrab/kubeclaw main, audit/phase-0-fc0d0764 und audit/p2-7c07daa1-s1 bis -s8 auf konkrete SHAs auflösen. Produktbasis D und Auftragsbasis 7c07daa1 bleiben fest. Unter docs/audit/phase2/parallel/S{Nr}/ je Branch status.json und Teilregister lesen. Jede Soll-ID einmal zählen, erneute Nachprüfung abziehen, Änderungen gegenüber dem vorherigen Stand benennen. Vor Freigabe eines Folgegebiets review.commit, evidence_commit und unveränderte Berichte gegen die Sollmenge prüfen. Die Zähler beruhen auf Registerangaben. Bei Statusupdates nur die Koordination ersetzen, frühere Stände bleiben in Git.
+
+## Phase 6 · Eine Versionsquelle für die Pipeline-Images
+
+**Entscheidung vom 30.12.2026.** Für alle Pipeline-Images soll eine einzige manuell gepflegte Versionsquelle genügen. Die bestehende `versions.json` und die Befehle `versions:sync` und `versions:check` erweitern. Zuständigkeit bei Build und Release. Keine zweite Versionsliste, keine Umstellung während des Audits.
+
+**Ist-Stand.** Auf main 09a8fe8d leitet scripts/versions.mjs OPENCLAW_BASE aus openclaw.version und digest ab. docker/Dockerfile.nova übernimmt damit die Node-Laufzeit des Basisimages. docker/Dockerfile.buster-runtime nimmt BUSTER_NODE_BASE. NODE_BASE und BUSTER_NODE_BASE enthalten denselben Pin in getrennten Feldern. Die Laufzeitabfrage über Ops-MCP am 30.12.2026 ergab Nova und Prism-Agent 24.24.0, Buster-Runtime 26.15.0. Dies belegt die laufenden Versionen, nicht die Herkunft eines konkreten Image-Digests.
+
+**Abnahme für den Umbau**
+
+1. Pro gemeinsamem Werkzeug eine Sollversion. Basisvarianten und Digests eindeutig zuordnen. Nötige Ausnahmen mit Grund, Verbraucher und Entfernungskriterium in derselben Quelle pflegen. Mitgelieferte Laufzeiten wie Node in OpenClaw gegen die Sollversion prüfen.
+2. Sämtliche Image-Builds einschliesslich geteilter Toolchains, CI-Overrides, generierter Defaults und Lockfiles nachverfolgen. Ein Versionswechsel benötigt genau eine manuelle Änderung in versions.json. Abgeleitete Dateien reproduzierbar erzeugen. Ein zweiter Sync ergibt keinen Diff.
+3. Je finalem Image tatsächliche Versionen und Startfähigkeit prüfen. Abweichungen ohne bewilligte Ausnahme stoppen die Freigabe mit Image, Digest, Komponente, Soll, Ist und Korrekturhinweis. Gegenprobe mit absichtlich abweichendem Image in isolierter Umgebung.
+4. Vor Festlegung der gemeinsamen Node-Version Import, Approval und Dispatch unter den Kandidaten prüfen. S3-A08-P003-F03, S4-A18-P013-F04 und S5-A08-P002-F02 zusammen abgleichen. Gleiche Ursache noch zu bestätigen. Doppelte Pins und überholte Anleitungen nach erfolgreichem Wechsel entfernen.
 
 ## AX41 · Folgeauftrag für Phase 6, Umsetzung nach separater Freigabe
 
