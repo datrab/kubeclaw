@@ -929,35 +929,55 @@
     },
     {
       "id": "A21-P008",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P008.md",
       "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle K-Werte, OIDs, gruppenbezogenen Einzelbelege und Teilregister inkl. drei gemeinsamer Findings geprüft. P008/012/016 eigenständig erneut gerendert, P021 vollständiger Bytevergleich. Für P016 gemischte Rekonstruktion und K02 BLOCKED bestätigt. Alle zwölf Patches über 21 Pakete an D gegen die tatsächlichen Ausgaben und Digests nachgeprüft. Details und Grenzen in review_A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P012.md",
       "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle K-Werte, OIDs, gruppenbezogenen Einzelbelege und Teilregister inkl. drei gemeinsamer Findings geprüft. P008/012/016 eigenständig erneut gerendert, P021 vollständiger Bytevergleich. Für P016 gemischte Rekonstruktion und K02 BLOCKED bestätigt. Alle zwölf Patches über 21 Pakete an D gegen die tatsächlichen Ausgaben und Digests nachgeprüft. Details und Grenzen in review_A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P016.md",
       "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle K-Werte, OIDs, gruppenbezogenen Einzelbelege und Teilregister inkl. drei gemeinsamer Findings geprüft. P008/012/016 eigenständig erneut gerendert, P021 vollständiger Bytevergleich. Für P016 gemischte Rekonstruktion und K02 BLOCKED bestätigt. Alle zwölf Patches über 21 Pakete an D gegen die tatsächlichen Ausgaben und Digests nachgeprüft. Details und Grenzen in review_A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/S1/A21-P021.md",
       "evidence_commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
-      "review": null,
-      "remaining": "Unabhängige Prüfung, technische Grenzen siehe Bericht"
+      "review": {
+        "reviewer": "release · unabhängig",
+        "commit": "7c6c90b8445dc1af2475f49aa89edd36f515fdaf",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle K-Werte, OIDs, gruppenbezogenen Einzelbelege und Teilregister inkl. drei gemeinsamer Findings geprüft. P008/012/016 eigenständig erneut gerendert, P021 vollständiger Bytevergleich. Für P016 gemischte Rekonstruktion und K02 BLOCKED bestätigt. Alle zwölf Patches über 21 Pakete an D gegen die tatsächlichen Ausgaben und Digests nachgeprüft. Details und Grenzen in review_A09_A21."
+      },
+      "remaining": "Technische Grenzen und offene Punkte im Paketbericht"
     },
     {
       "id": "A21-P026",
@@ -1641,7 +1661,7 @@
       "review": null
     }
   ],
-  "next": "Gegenprüfung A21-P008, A21-P012, A21-P016, A21-P021. Offene Arbeit siehe IN_PROGRESS. Nur A09 und A21.",
+  "next": "28 Paketberichte geprüft. Noch laufende technische Nachträge A09 und ergänzende Integrationsläufe abgleichen, geänderte Berichte erneut prüfen. Keine weiteren Pakete.",
   "questions": [
     "Offene technische Nachweise gemäss remaining und BLOCKED je Bericht. Ergänzende Linux-Nachweise separat, historische Zähler erhalten.",
     "IFR-21-001, IFR-26-001 und PRISM-LEASE-PROFILE-001 verbleiben mit Teilbelegen. Weitere Verweise in issue-links.csv.",
@@ -1653,19 +1673,19 @@
     "review": "Joblogs, Metadaten und D-Pin bestätigt. Archivinhalt nicht geprüft. AC11-R BLOCKED."
   },
   "counts": {
-    "files": 348,
-    "packages": 68,
-    "lines": 409745,
-    "bytes": 15332736,
+    "files": 364,
+    "packages": 72,
+    "lines": 497406,
+    "bytes": 18496147,
     "criteria": {
-      "PASS": 369,
-      "FINDING": 233,
-      "BLOCKED": 187,
+      "PASS": 392,
+      "FINDING": 249,
+      "BLOCKED": 196,
       "N/A": 27
     },
-    "findings": 71
+    "findings": 74
   },
-  "state": "IN_PROGRESS",
+  "state": "CROSS_CHECKED",
   "drift": "D → E 4 Commits, 39 Pfade, kein direkter Treffer in den 38 A03-Dateien. Keine Aussage über indirekte Releasewirkung.",
   "review_summary": {
     "DT_Labs": {
@@ -3602,7 +3622,7 @@
       }
     }
   },
-  "counts_scope": "Dokumentierte Pakete einschliesslich PENDING_REVIEW. Freigabestand je Paket separat.",
+  "counts_scope": "Stand der belegten Berichte. Technische Grenzen und fehlende Nachweise bleiben separat sichtbar. CROSS_CHECKED ist keine Freigabe.",
   "final_review_07_16_17_18": {
     "reviewer": "kontrolle",
     "commit": "935aabfb999822e7ad3c19be669336a9ca9acd49",
@@ -4050,20 +4070,21 @@
         "docs/audit/phase2/parallel/S5/A20-P034.md"
       ]
     },
-    "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert."
+    "check": "76/76 A06 A08 A19 A20. Eindeutige Sollmenge, Review gleich Beleg, Compare ab Basis nur jeweiliger Bereich, ab Beleg keine Berichtsänderung. D→E im Umfang drei Values P004 (buster, nova, prism-agent). Vierte geänderte Datei prism.yaml gehört P005. ops.yaml bleibt gleich. Auch Auswahl, Overlays, Generator und Jobs ausserhalb D geändert.",
+    "recheck": "Alle 61 fremden Vorgänger an neuen Spitzen unverändert CROSS_CHECKED, unveränderte Beleg- und Reviewreferenzen, Compare ohne Berichtsänderung. 15 eigene in S1 unverändert."
   },
   "counts_A09_A21": {
-    "packages": 24,
-    "files": 113,
-    "bytes": 14025018,
-    "lines": 384471,
+    "packages": 28,
+    "files": 129,
+    "bytes": 17188429,
+    "lines": 472132,
     "criteria": {
-      "PASS": 138,
-      "FINDING": 97,
-      "BLOCKED": 52,
+      "PASS": 161,
+      "FINDING": 113,
+      "BLOCKED": 61,
       "N/A": 1
     },
-    "findings": 11
+    "findings": 14
   },
   "review_process_A09_A21": "review hat Vorprüfung durchgeführt, danach nicht reaktivierbar. projekt prüft P001/P004/P113/P118, release prüft A09 und Bundles. Keine Selbstabnahme.",
   "additional_A21": [
@@ -4071,5 +4092,14 @@
     "P118 V8-Ausgabe 8560/8560 Bytes identisch zum ersten Helm-Lauf.",
     "P004 Ops zusätzlich mit node scripts/updates/materialize-release.mjs --family=ops --check in isoliertem Git-Teilbaum mit lokalem Alias für die per Compare bestätigten Chartdaten. Kommentar führt zu Drift, Wiederherstellung ergibt D-OID."
   ],
-  "review_A09_A21": "Unabhängig durch release an den 21 historischen Ausgabeständen. 84/84 Dateien mit D und Inventar verglichen. 21 Compare-Paare für my-values und Charts. Zwei V8-Durchläufe der 84 Rollenwerte, js-yaml 4.1.0, selectedCode auf Receiptvalidierung begrenzt, Quellbindung separat. 25 Image-Differenzpaare und 36 Bundle-Prädikatsprüfungen auf beiden Pfadständen. Kein unabhängiger vollständiger git ls-tree/changedBundles-Lauf. 63/63 Roundtrips ab YAML und 21/21 Receipts, 1933 Ressourcen, 675 Slots, 452 Secret-Referenzeinträge. 192 Image-Ersetzungen, AC-C in allen Rollen bestätigt. Buster-CPU durchgehend 1000m in Release-Values, 250m im Overlay und 250m beim Container kubeclaw. Eigene Helm-Wiederholung P008/016/061/106, alle übrigen Renderausgaben vollständig verglichen. Alle Baseline-Rollen und retainedGitOpsGroups nachgeprüft. Keine erneute Live-, Shell-Gesamt- oder Deploymentprüfung."
+  "review_A09_A21": "Unabhängig durch release an den 21 historischen Ausgabeständen. 84/84 Dateien mit D und Inventar verglichen. 21 Compare-Paare für my-values und Charts. Zwei V8-Durchläufe der 84 Rollenwerte, js-yaml 4.1.0, selectedCode auf Receiptvalidierung begrenzt, Quellbindung separat. 25 Image-Differenzpaare und 36 Bundle-Prädikatsprüfungen auf beiden Pfadständen. Kein unabhängiger vollständiger git ls-tree/changedBundles-Lauf. 63/63 Roundtrips ab YAML und 21/21 Receipts, 1933 Ressourcen, 675 Slots, 452 Secret-Referenzeinträge. 192 Image-Ersetzungen, AC-C in allen Rollen bestätigt. Buster-CPU durchgehend 1000m in Release-Values, 250m im Overlay und 250m beim Container kubeclaw. Eigene Helm-Wiederholung P008/012/016/056/061/106, alle übrigen Renderausgaben vollständig verglichen. Alle Baseline-Rollen und retainedGitOpsGroups nachgeprüft. Keine erneute Live-, Shell-Gesamt- oder Deploymentprüfung. P012 Diagnoseblock aus charts/kubeclaw/files/sync-ops-mcp-config.mjs ab Z.18 über configmap-gateway.yaml, checksum/config in deployment.yaml:27. Der zweite unabhängige Abgleich schliesst die zuvor ausstehenden F01/F02 von P008 ein.",
+  "heads_after_28": [
+    "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+    "7c07daa1c9af1c3225fdb651c5def62c90726156",
+    "2eb27d17608fe52d73703273a29f0e0d78db2a2b",
+    "4b01741631c7775d9915e25e6b7aa64b89bb0fea",
+    "7e547a99ea6ea94afc3bf1c1e5b9eae2e71607e9",
+    "2a397fdc6a4aaa10a568d09dee92439dba6a7f6e",
+    "c6b895468aa006a224d9c5c53d52e079b0ed14f8"
+  ]
 }
