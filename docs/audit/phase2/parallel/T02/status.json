@@ -33,62 +33,116 @@
     },
     {
       "id": "A22-P021",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P021.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "evidence_commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "BLOCKED",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [
+        "K08"
+      ],
+      "remaining": "IMPROVE · Lokale Unterscheidung beibehalten. Den verpflichtenden Quellenlauf separat mit erwarteter Fallzahl ausweisen. Offen bleibt die verifizierte Herkunft des Ledgers.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Pfade/OIDs, 336 Zeilen, 48 K (29 PASS, 7 FINDING, 1 BLOCKED, 11 N/A), 5 Befunde und CSV-Verweise. Eigenes D-Archiv Node 24.24.0: 27 Fälle 24 grün, 2 Driftfehler, 1 SKIP. Leeres Ledger ENOENT, PDB omitted kippt, evidence=[] bleibt grün, reverse kippt P059. Nicht wiederholt P021 eigener Einzelwiederlauf nach B, keine authentifizierten K8s-Originale oder Live-Abnahme."
       }
     },
     {
       "id": "A22-P039",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P039.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "FINDING",
+        "FINDING",
+        "N/A"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE · PDB-Gegenprobe als Regression behalten. Vor der URL-Prüfung mindestens einen Beleg verlangen. Offen bleibt die inhaltliche Prüfung der referenzierten Originale.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Pfade/OIDs, 336 Zeilen, 48 K (29 PASS, 7 FINDING, 1 BLOCKED, 11 N/A), 5 Befunde und CSV-Verweise. Eigenes D-Archiv Node 24.24.0: 27 Fälle 24 grün, 2 Driftfehler, 1 SKIP. Leeres Ledger ENOENT, PDB omitted kippt, evidence=[] bleibt grün, reverse kippt P059. Nicht wiederholt P021 eigener Einzelwiederlauf nach B, keine authentifizierten K8s-Originale oder Live-Abnahme."
       }
     },
     {
       "id": "A22-P043",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P043.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE · Exakte Pfadtests behalten. Autorität und Pfadänderung fachlich abgleichen, anschliessend den gesamten externen Mutationsblock erneut laufen lassen. Keine Aussage über reale Cluster.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Pfade/OIDs, 336 Zeilen, 48 K (29 PASS, 7 FINDING, 1 BLOCKED, 11 N/A), 5 Befunde und CSV-Verweise. Eigenes D-Archiv Node 24.24.0: 27 Fälle 24 grün, 2 Driftfehler, 1 SKIP. Leeres Ledger ENOENT, PDB omitted kippt, evidence=[] bleibt grün, reverse kippt P059. Nicht wiederholt P021 eigener Einzelwiederlauf nach B, keine authentifizierten K8s-Originale oder Live-Abnahme."
       }
     },
     {
       "id": "A22-P059",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A22-P059.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "N/A",
+        "PASS",
+        "N/A",
+        "N/A",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Erstprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE · Vollständige Inventarprüfung separat vom fachlichen Feldsatz führen. Chartabweichungen vor Aktualisierung des Registers bewerten. Offen bleibt der tatsächliche Producer-Join.",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "kontrolle",
+        "commit": "313022347a9b2b2a637e2fd193d97c0e2c941888",
+        "result": "CROSS_CHECKED",
+        "scope": "5 Pfade/OIDs, 336 Zeilen, 48 K (29 PASS, 7 FINDING, 1 BLOCKED, 11 N/A), 5 Befunde und CSV-Verweise. Eigenes D-Archiv Node 24.24.0: 27 Fälle 24 grün, 2 Driftfehler, 1 SKIP. Leeres Ledger ENOENT, PDB omitted kippt, evidence=[] bleibt grün, reverse kippt P059. Nicht wiederholt P021 eigener Einzelwiederlauf nach B, keine authentifizierten K8s-Originale oder Live-Abnahme."
       }
     },
     {
@@ -257,5 +311,5 @@
       }
     }
   ],
-  "next": "A22-P021"
+  "next": "A22-P004"
 }
