@@ -83,3 +83,6 @@ A11-P013,A11,skills/nova/plugins/review,12,1905,103670,STANDARD,1,CROSS_CHECKED,
 A11-P019,A11,skills/nova/plugins/review,12,1672,95731,STANDARD,1,CROSS_CHECKED,A09 A10,K01-K12,phase2/parallel/S2/A11-P019.md,Gegenprüfung gemäss status.json
 A12-P007,A12,skills/buster/engine/test-gates,9,2148,111898,STANDARD,1,CROSS_CHECKED,A03 A05 A09,K01-K12,phase2/parallel/S2/A12-P007.md,Gegenprüfung gemäss status.json
 A12-P008,A12,skills/buster/engine/test-gates,5,2729,115023,STANDARD,1,CROSS_CHECKED,A03 A05 A09,K01-K12,phase2/parallel/S2/A12-P008.md,Gegenprüfung gemäss status.json
+A13-P002,A13,skills/buster/plugins/api-flow,9,424,34273,STANDARD,1,PENDING_REVIEW,A12,K01-K12,phase2/parallel/S2/A13-P002.md,Gegenprüfung gemäss status.json
+A13-P003,A13,skills/buster/plugins/axe,7,281,21088,STANDARD,1,PENDING_REVIEW,A12,K01-K12,phase2/parallel/S2/A13-P003.md,Gegenprüfung gemäss status.json
+A13-P010,A13,skills/buster/plugins/kubernetes-fixture,8,708,34596,STANDARD,1,PENDING_REVIEW,A12,K01-K12,phase2/parallel/S2/A13-P010.md,Gegenprüfung gemäss status.json
