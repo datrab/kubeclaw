@@ -1,7 +1,7 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-A23-P004,A23,Artefakte · scripts/vendor/api-authorities,3,0,382440,ARTIFACT,1,OPEN,A01 A09 A21 A22,K01-K12,,
-A23-P005,A23,Artefakte · scripts/vendor/external-helm-charts,4,0,1252931,ARTIFACT,1,OPEN,A01 A09 A21 A22,K01-K12,,
-A23-P008,A23,Artefakte · scripts/vendor/external-helm-charts,1,0,4493,ARTIFACT,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P004,A23,Artefakte · scripts/vendor/api-authorities,3,0,382440,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P004.md,"Unabhängige Prüfung, aktueller Stand in status.json"
+A23-P005,A23,Artefakte · scripts/vendor/external-helm-charts,4,0,1252931,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P005.md,"Unabhängige Prüfung, aktueller Stand in status.json"
+A23-P008,A23,Artefakte · scripts/vendor/external-helm-charts,1,0,4493,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P008.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P022,A23,docs/extend/plugin-catalogue,12,1960,103007,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
 A23-P026,A23,docs/reference,1,1199,650063,SLICE,4,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P026.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P034,A23,docs/reference,3,1947,178577,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
