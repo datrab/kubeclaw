@@ -1,0 +1,396 @@
+[
+  {
+    "id": "Q5-F01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A10-P003-F01",
+    "sources": [
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "package": "A10-P003",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "lines": "90-150"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/repair-evidence.ts",
+        "package": "A10-P003",
+        "oid": "d9ab054f543a345c0ff946b82be0b6ec60745a9c",
+        "lines": "1-28"
+      }
+    ],
+    "links": [
+      "Q012",
+      "S4-A10-P003-F02"
+    ],
+    "operation": "Forge stage-result.v2 → Completion und Cleanup-Artefakt",
+    "forward": "Quelle prüfen, Workspace anlegen, dispatch, integrieren. Cleanup nur nach Integration. Dann Completion speichern.",
+    "backward": "passed kann trotz separatem Cleanupfehler erscheinen. Quellrevision ist kein Nachweis eines bereinigten Arbeitsbereichs.",
+    "positive": "A10-P003 B Cleanupausfall trennt Speicherung und Nacharbeit, kein zweiter Dispatch im Test.",
+    "negative": "Abbruch zwischen Merge und Store offen. Dispatchfehler kann als ungültige Completion erscheinen. Repair ohne AC-Bezug transportierbar.",
+    "judgment": "FINDING",
+    "next": "Q2 nach Merge unterbrechen. Vor Neuversuch Commit, Workspace und Evidence lesen, nur eine Änderung, separate Cleanupdiagnose.",
+    "reuse": "KEEP Trennung von Ergebnis und Cleanup, IMPROVE Fehlerzuordnung.",
+    "K": {
+      "K01": "PASS · Forge",
+      "K02": "PASS · Integration vor Cleanup",
+      "K03": "PASS · Workspace",
+      "K04": "FINDING · Fehler vermischt",
+      "K05": "PASS · getrennte Artefakte",
+      "K06": "BLOCKED · Merge-Crash",
+      "K07": "FINDING · invalid_completion",
+      "K08": "PASS · Quellbindung",
+      "K09": "PASS · Restarbeit",
+      "K10": "PASS · B und R A10-P003",
+      "K11": "FINDING · fehlende AC",
+      "K12": "N/A · interne Completion"
+    }
+  },
+  {
+    "id": "Q5-F02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A11-P012-F02",
+    "sources": [
+      {
+        "path": "skills/nova/plugins/review/src/review-report-flow.ts",
+        "package": "A11-P012",
+        "oid": "351f962a53e840429759f3e3bb51f3ee4028b0ec",
+        "lines": "53-68"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-report-storage.ts",
+        "package": "A11-P012",
+        "oid": "9edd3a7ced07bde6130741177d0afff9c40ce45e",
+        "lines": "65-110"
+      }
+    ],
+    "links": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "operation": "Review D → optionales Bundle und Report",
+    "forward": "Bundle bei gate-coverage vor eigenständigem Report, beide über artifacts.write.",
+    "backward": "Von Referenz zu Encoding, Serialisierung, Produzent und Kontext. Geordnete Wiederöffnung beweist keinen gemeinsamen Commit.",
+    "positive": "A11-P012 AC11-C zwei Produzenten und gebundene Abrufe, fremde Referenz verworfen.",
+    "negative": "Nach erfolgreichem Bundle und vor Report fehlt gemeinsamer Commit. Kein beobachteter Doppelbericht.",
+    "judgment": "BLOCKED",
+    "next": "A11-P012/K06 Q2 nach Bundle Prozess beenden und mit gleichem Effect-Key fortsetzen. Genau ein Report mit korrektem Bundle. Adaptertest endet nach geordnetem Shutdown.",
+    "reuse": "KEEP Referenzprüfung, VERIFY Zwischenzustand.",
+    "K": {
+      "K01": "PASS · Echo",
+      "K02": "PASS · Bundle bedingt",
+      "K03": "PASS · Store",
+      "K04": "PASS · getrennte Objekte",
+      "K05": "PASS · kleine Storegrenze",
+      "K06": "BLOCKED · Abbruch",
+      "K07": "PASS · write_failed",
+      "K08": "PASS · Kontext",
+      "K09": "PASS · optional",
+      "K10": "PASS · AC11-C",
+      "K11": "BLOCKED · zusammen offen",
+      "K12": "N/A · interne Übergabe"
+    }
+  },
+  {
+    "id": "Q5-F03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A11-P002-F03",
+    "sources": [
+      {
+        "path": "scripts/lib/repository-review-run-root.mjs",
+        "package": "A11-P002",
+        "oid": "13313b6e4e867e5d064e5ef39dcf0852b8210e1a",
+        "lines": "20-48"
+      },
+      {
+        "path": "scripts/lib/repository-review-run-root.mjs",
+        "package": "A11-P002",
+        "oid": "13313b6e4e867e5d064e5ef39dcf0852b8210e1a",
+        "lines": "55-64"
+      },
+      {
+        "path": "scripts/supervise-repository-review.mjs",
+        "package": "A11-P001",
+        "oid": "e663316cfb585019754e9f931e112f6bd05ac700",
+        "lines": "210-248"
+      }
+    ],
+    "links": [
+      "S5-A11-P002-F01",
+      "S5-A11-P002-F02"
+    ],
+    "operation": "Review D → Wahl Legacy oder v2",
+    "forward": "Existierendes v2 vor Legacy. Altjournal auf passende Identität prüfen.",
+    "backward": "Vom Initialmodus zur Existenz des gewählten Pfades. Unlesbare Zeile entspricht fehlendem Treffer.",
+    "positive": "A11-P002 AC2-B passende ID wählt Legacy.",
+    "negative": "Defekte oder zu grosse Identität kann wie fremder Lauf v2 wählen. Kein Beleg einer realen Doppelausführung.",
+    "judgment": "FINDING",
+    "next": "Intaktes, fremdes und beschädigtes Altjournal vor Neustart unterscheiden. Bei Unklarheit keine zweite Anlage.",
+    "reuse": "VERIFY L14 erst nach geklärten Altbeständen und Rückweg.",
+    "K": {
+      "K01": "PASS · Resolver",
+      "K02": "PASS · v2 zuerst",
+      "K03": "PASS · Supervisor",
+      "K04": "FINDING · zweiter Scanner",
+      "K05": "FINDING · eine Auswahl",
+      "K06": "FINDING · Altzustand",
+      "K07": "FINDING · unlesbar",
+      "K08": "PASS · Identität",
+      "K09": "FINDING · Gesamtlimit",
+      "K10": "PASS · AC2-B",
+      "K11": "FINDING · falsche Auswahl",
+      "K12": "PASS · A11-P002 K12"
+    }
+  },
+  {
+    "id": "Q5-F04",
+    "lead": "Q5",
+    "ac": "AC-Q5-A11-P001-F04",
+    "sources": [
+      {
+        "path": "scripts/repository-review-status.mjs",
+        "package": "A11-P001",
+        "oid": "1fba616e306fa421fd552708368694d27c99b626",
+        "lines": "95-164"
+      },
+      {
+        "path": "scripts/supervise-repository-review.mjs",
+        "package": "A11-P001",
+        "oid": "e663316cfb585019754e9f931e112f6bd05ac700",
+        "lines": "52-74"
+      },
+      {
+        "path": "scripts/supervise-repository-review.mjs",
+        "package": "A11-P001",
+        "oid": "e663316cfb585019754e9f931e112f6bd05ac700",
+        "lines": "155-166"
+      },
+      {
+        "path": "scripts/supervise-repository-review.mjs",
+        "package": "A11-P001",
+        "oid": "e663316cfb585019754e9f931e112f6bd05ac700",
+        "lines": "235-248"
+      }
+    ],
+    "links": [
+      "S2-A11-P001-F01",
+      "S2-A11-P001-F02",
+      "S5-A11-P002-F03"
+    ],
+    "operation": "Review-Status D → terminalExit",
+    "forward": "Letztes MiB und Heartbeat, Report separat. Terminalprüfung vor Moduswahl.",
+    "backward": "Exit 0 folgt succeeded. Kein Zwang zu finalReport und unverwechselbarer Proben-ID.",
+    "positive": "AC01-B A11-P001 gültiges Ende als terminal.",
+    "negative": "Defekte Fortsetzung lässt alten Erfolg stehen. Gleicher diagnosticDir kann Proben nach Neustart überschreiben. Wartezeit nicht als Aktivität zählen.",
+    "judgment": "FINDING",
+    "next": "Je Run und Versuch Diagnoseverzeichnis trennen. Bei defektem Tail oder fehlendem Pflichtbericht kein bestätigter Abschluss.",
+    "reuse": "IMPROVE explizite Leselücke und Berichtspflicht.",
+    "K": {
+      "K01": "PASS · Supervisor",
+      "K02": "PASS · terminal zuerst",
+      "K03": "PASS · Heartbeat",
+      "K04": "FINDING · zweite Statussicht",
+      "K05": "FINDING · Proben-ID",
+      "K06": "FINDING · Verlust",
+      "K07": "FINDING · stale Erfolg",
+      "K08": "FINDING · fremdes Lebenszeichen",
+      "K09": "PASS · Tail begrenzt",
+      "K10": "PASS · AC01-B",
+      "K11": "FINDING · Exit 0",
+      "K12": "FINDING · Actual concurrency"
+    }
+  },
+  {
+    "id": "Q5-F05",
+    "lead": "Q5",
+    "ac": "AC-Q5-A09-P007-F05",
+    "sources": [
+      {
+        "path": "skills/nova/plugins/human-approval/src/stage.ts",
+        "package": "A09-P007",
+        "oid": "348c6a8addbda7db88fc1a892c6ed9884be7c6cb",
+        "lines": "17-52"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/src/approval.ts",
+        "package": "A09-P007",
+        "oid": "4896f4e904d494a9768dee52627a279b061577a9",
+        "lines": "175-206"
+      },
+      {
+        "path": "skills/common/plugins/wait-store/src/adapter.ts",
+        "package": "A07-P003",
+        "oid": "df38667e64c2bba1578750a90cefb806a0e8a53e",
+        "lines": "208-235"
+      }
+    ],
+    "links": [
+      "S3-A09-P007-F01",
+      "S3-A09-P007-F02",
+      "S3-A08-P003-F03"
+    ],
+    "operation": "approval.requested → wait-request.v2",
+    "forward": "Bei pending calculateApprovalExpiresAt vor Wait und Publish. Andere Guidance beendet diesen Pfad.",
+    "backward": "Vom Wait zurück zu Issuer, Summary und Frist, Existenz bestätigt keinen Versand.",
+    "positive": "A09-P007 C gleiche Zeit reproduzierbar, gebundene Entscheidung separat.",
+    "negative": "Publikationsfehler und neue Zeit kollidieren beim Replay. Node-26-Import vor Dispatch eigene Grenze.",
+    "judgment": "FINDING",
+    "next": "Q1 abgebrochene Benachrichtigung ohne Fristverschiebung wiederaufnehmen, nur eine autorisierte Entscheidung.",
+    "reuse": "IMPROVE gespeicherte Frist wie P08, anderer Nachrichtentyp.",
+    "K": {
+      "K01": "PASS · Stage",
+      "K02": "PASS · Guidance zuerst",
+      "K03": "PASS · Wait und Operator",
+      "K04": "FINDING · Neuberechnung",
+      "K05": "FINDING · Regel wie Prism",
+      "K06": "FINDING · Replay",
+      "K07": "PASS · Konflikt",
+      "K08": "PASS · Issuer",
+      "K09": "PASS · Timeout",
+      "K10": "PASS · C",
+      "K11": "FINDING · Versand offen",
+      "K12": "FINDING · Beispiel F02"
+    }
+  },
+  {
+    "id": "Q5-F06",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P009-F06",
+    "sources": [
+      {
+        "path": "skills/prism/engine/index.ts",
+        "package": "A15-P009",
+        "oid": "3c9c328571f1506911d0f79c4516aa140c213c4e",
+        "lines": "72-102"
+      },
+      {
+        "path": "skills/prism/engine/execution-cache.ts",
+        "package": "A15-P009",
+        "oid": "a86a9c9182bb18fc2f159914dcaa0de137509adf",
+        "lines": "33-73"
+      },
+      {
+        "path": "skills/prism/control/native-operation-store.ts",
+        "package": "A15-P004",
+        "oid": "65b0ad59c2eba031f829db7e0bf4790dfb3ce64f",
+        "lines": "27-45"
+      }
+    ],
+    "links": [],
+    "operation": "Prism Engine D → flüchtiger Ausführungscache",
+    "forward": "Eigene Engine-Instanz hält pending und completed nach Schlüssel und Fingerprint.",
+    "backward": "Aus Cachewert allein keine dauerhafte Execution-ID ableiten. SQL-Reservierung P02 hat andere Lebensdauer.",
+    "positive": "A15-P009 AC09-A gemeinsamer Owner und identische Antwort.",
+    "negative": "Fremde Eingabe kollidiert, Fehler gibt Platz frei, Eviction erlaubt erneute Berechnung. Keine Garantie über Replikate.",
+    "judgment": "PASS",
+    "next": "Zwei Engines nach Eviction, dauerhaften Worker-Effekt nur über P02 und W01 nachweisen.",
+    "reuse": "KEEP begrenztes Coalescing, kein Ersatz für Journal.",
+    "K": {
+      "K01": "PASS · Engine",
+      "K02": "PASS · pending zuerst",
+      "K03": "PASS · Cache",
+      "K04": "PASS · andere Lebensdauer",
+      "K05": "PASS · lokale Optimierung",
+      "K06": "PASS · nur flüchtig",
+      "K07": "PASS · Konflikt",
+      "K08": "PASS · Fingerprint",
+      "K09": "PASS · Eviction",
+      "K10": "PASS · AC09-A",
+      "K11": "PASS · kein dauerhafter ACK",
+      "K12": "N/A · interner Cache"
+    }
+  },
+  {
+    "id": "Q5-F07",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P013-F07",
+    "sources": [
+      {
+        "path": "skills/prism/pipeline-adapter/index.ts",
+        "package": "A15-P013",
+        "oid": "a508a2ee510649fc016808ef1bc6af15c9d09d77",
+        "lines": "20-48"
+      },
+      {
+        "path": "skills/prism/pipeline-adapter/index.ts",
+        "package": "A15-P013",
+        "oid": "a508a2ee510649fc016808ef1bc6af15c9d09d77",
+        "lines": "50-56"
+      }
+    ],
+    "links": [
+      "S5-A15-P013-F01",
+      "Q040"
+    ],
+    "operation": "BaselineHandoff D → Buster und Forge",
+    "forward": "Buster projiziert Ziele, Forge nutzt Map nach ID.",
+    "backward": "Gleiche Digestangabe beweist keine identische Zielmenge. Viewportreferenz zusätzlich getrennt prüfen.",
+    "positive": "AC-Z-L25 eindeutige IDs ergeben a und b auf beiden Seiten.",
+    "negative": "Doppelte ID one gibt bei Buster a und b, Forge nur b. Q040 zusätzliche geteilte Referenz. Kein Speicherschaden unterstellt.",
+    "judgment": "FINDING",
+    "next": "Q1/Q2 Dubletten vor Persistenz abweisen, unveränderlichen Zielsatz bis zum Ergebnis vergleichen.",
+    "reuse": "IMPROVE gleiche Identitätsprüfung bei getrennten Projektionen.",
+    "K": {
+      "K01": "PASS · Adapter",
+      "K02": "PASS · letzter Mapwert",
+      "K03": "PASS · beide Leser",
+      "K04": "FINDING · Dubletten",
+      "K05": "FINDING · eine Regel",
+      "K06": "FINDING · mehrdeutig",
+      "K07": "FINDING · kein Konflikt",
+      "K08": "PASS · Digestformat",
+      "K09": "PASS · Map",
+      "K10": "PASS · AC-Z-L25",
+      "K11": "FINDING · verschiedene Mengen",
+      "K12": "N/A · interne Projektion"
+    }
+  },
+  {
+    "id": "Q5-O10",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P018-O10",
+    "sources": [
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "288-305"
+      },
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "396-414"
+      },
+      {
+        "path": "ops/pod/verify.py",
+        "package": "A18-P008",
+        "oid": "b19aeb2f0fda04c6a6b8ce55e3309096ab90f995",
+        "lines": "23-33"
+      }
+    ],
+    "links": [
+      "S3-A18-P008-F03",
+      "IFR-28-001"
+    ],
+    "operation": "Ops-Pod Verify D → PASS",
+    "forward": "Zwei tools/call nach tools/list, Fehlerstatus geprüft.",
+    "backward": "Vom PASS zu den beiden verworfenen Resultaten. Keine inhaltliche Knoten- oder Übersichtsprüfung.",
+    "positive": "A18-P008 Fehlerstatus gesperrt.",
+    "negative": "Leere Resultate genügen. Kein Nachweis der Betriebsbereitschaft nach Socketverlust.",
+    "judgment": "FINDING",
+    "next": "Fixture mit leeren Antworten und verschwundenem Socket. Pflichtfelder und aussagekräftige Fehler verlangen.",
+    "reuse": "IMPROVE fachliches Orakel, passive Reads erhalten.",
+    "K": {
+      "K01": "PASS · Verify",
+      "K02": "PASS · Toolliste",
+      "K03": "PASS · MCP",
+      "K04": "FINDING · Status statt Daten",
+      "K05": "FINDING · Resultatprüfung",
+      "K06": "N/A · nur Lesen",
+      "K07": "FINDING · PASS",
+      "K08": "PASS · keine Befehle im Ziel",
+      "K09": "PASS · zwei Calls",
+      "K10": "PASS · A18-P008",
+      "K11": "FINDING · leere Wirkung",
+      "K12": "PASS · Livevorbehalt"
+    }
+  }
+]
