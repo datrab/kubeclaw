@@ -258,3 +258,94 @@ U10, dieselben drei P1-IDs. D scripts/gitops-rollback.mjs:44–50 als Funktionsk
 | nein | nein | 8 | keine |
 
 Der Pfadunterschied ist nur bei tatsächlich geändertem Inhalt oder Entfernung wirksam. Die Fälle ohne Code sind synthetische Vertragsproben, alle 102 untersuchten D-Quittungen führen Code. Keine Git-Schreiboperation und kein Nachweis eines ausgeführten Rollbacks. Der konkrete Commitvergleich aus R2S2/A21-P110.md 24–30 bleibt separat.
+
+## U14 · Signal, Transport und fachliche Ablehnung
+
+**IMPROVE** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** S1 und S3 treffen dieselbe Signalgrenze. kill EACCES unterbricht das erwartete GIT_OUTPUT_LIMIT. Eigenständige Vertragsfrage bei Forge, completed plus blocked scheitert, blocked plus blocked kann mit leerem Grund bestehen. Im Compiler-Test genügen Abbruch und fehlende Ausgabe, im Dispatch-Test kann bereits assert.fail die erwartete Ablehnung liefern.
+
+`skills/common/plugins/git-workspace/src/runner.ts:48–49,69–73` · `skills/nova/plugins/implementation-agent/src/protocol.ts:125–142` · `skills/nova/plugins/implementation-agent/src/stage.ts:75–79` · `tests/verification/contracts/check-project-compiler.mts:194` · `tests/verification/reliability/nova-dispatch-retained-authority.test.mjs:49–67,83–104`  
+R3S1/A10-P001.md:13–17 S1-A10-P001-F01 · R3S3/A10-P002.md:45–47 S3-A10-P002-F03 · R3S2/A10-P004.md:14 S2-A10-P004-F01 · R3S4/A10-P003.md:20–22 S4-A10-P003-F02 · R3T08/A22-P094.md:33 T08-A22-P094-F02 · R3T03/A22-P139.md:38–50 T03-A22-P139-F01
+
+**Vorschlag.** J10 und P06 brauchen getrennte Status für Prozess, Protokoll und Fachentscheidung. Verbotenen Callback zählen und Ablehnungsgrund prüfen, bei Transportfehler keine fachliche Reparatur starten. Schutz vor ready ohne Checks erhalten.
+
+**Abnahme und Rückweg.** Vier Statuspaare aus AC-P004-02 plus Parsefehler, AC-94-B mit Timeout und PROJECT_TEXT_REQUIRED:review.agent sowie AC-139-3 mit Callbackzähler wiederholen. Nur benannte Ablehnung und null Aufrufe gelten. Alte untypisierte Resultate gesperrt anzeigen.
+
+## U15 · Frische, Konsistenz und Bedeutung eines Testberichts
+
+**REFACTOR** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** Direct-command weist Exit 1 und leere Pflichtberichte zurück, akzeptierte aber Alt-XML nach No-op. Davon unabhängig überstimmte ein grüner Fall failures=1. A22 prüft den Mischfall, lässt die Widerspruchslücke. Der Finalizer vereinigt failed und errored. Analog erreichte ein DA bei LF=2 und LH=1 das 100-Prozent-Budget.
+
+`skills/buster/plugins/direct-command/src/provider.js:86–125,132–200` · `skills/buster/plugins/junit-report-adapter/src/adapter.js:195–200,218–263` · `skills/buster/engine/test-gates/report-finalizer.ts:16–37` · `skills/nova/core/test-gates/remote-result-authority.ts:120–125` · `skills/buster/plugins/coverage-budget/src/provider.js:14–38,80–96`  
+R3S1/A13-P007.md:20 S1-A13-P007-F01 · R3S3/A13-P009.md:25–27 S3-A13-P009-F01 · R3S2/A12-P007.md:15–30 S2-A12-P007-F02 · R3T03/A22-P086.md:35 T03-A22-P086-F02 · R3S1/A13-P005.md:19–22 S1-A13-P005-F01
+
+**Vorschlag.** Leeres Verzeichnis je Attempt beim Runner, Summenkontrolle vor Detailkappung im Adapter, getrennte Ursachen bei gleicher Ablehnung in Nova. Unabhängige Autoren erhalten Mischfall, dekodierte Meldung und Grenzwertvergleich 50/50 gegen 50/51.
+
+**Abnahme und Rückweg.** AC137-B mit frischem, fehlendem und altem XML, AC86-C mit vier Fallarten, dann Summen manipulieren und AC135-C wiederholen. Null grüne Alt- oder Widerspruchsfälle. Bestehende Bytes lesend gegen beide Parser prüfen, bei Abweichung keine automatische Freigabe.
+
+## U16 · Aktive Regel statt erfolgreicher Sonde
+
+**KEEP** · S6 D6
+
+**D und bestätigte Beobachtung.** Setup, Extraktion und Logout ermöglichen fachliche Negativtests. HTTP 500 bei Soll 500 besteht, bei Soll 200 scheitert es, ohne Erwartung kann es bestehen. Axe kennt befristete Ausnahmen, kann ohne ausgewertete Regel bestehen. Lint übersieht TRACE bzw. ungültiges GET. Der Laufzeitprovider akzeptiert Datum ohne Zeit und zählt ein astrales Zeichen falsch.
+
+`skills/buster/plugins/api-flow/src/provider.js:53–78,103–122,127–150` · `skills/buster/plugins/axe/src/provider.js:79–112` · `skills/nova/plugins/lint/src/engine/openapi-tool.ts:27–51` · `skills/buster/plugins/openapi/src/provider.js:75–96`  
+R3S2/A13-P002.md:21–25 S2-A13-P002-F01 · R3S2/A13-P003.md:17–23 S2-A13-P003-F01 · R3S2/A14-P007.md:20–28 S2-A14-P007-F01 S2-A14-P007-F02 · R3S3/A13-P012.md:25–27 S3-A13-P012-F01
+
+**Vorschlag.** Die unabhängige Erwartung, genaue Ausnahme und fachliche Negativprobe erhalten. Eine pauschale 2xx-Regel verlöre Fehlerverträge. Strukturprüfung des Vertrags und Laufzeitprüfung der Antwort haben verschiedene Eingaben. Gemeinsame Testvektoren genügen, keine weitere Prüfinstanz.
+
+**Abnahme und Rückweg.** AC02-A–C, AC03-A/B und AC07-A mit leerer Regelauswahl, TRACE und fehlender Erwartung wiederholen. Nur explorativ als Sonde zählen. Gegen date-time vollständigen UTC-Wert und reines Datum sowie 😀 mit maxLength 1 testen. Bis Parität am alten Dialekt festhalten und unklare Fälle sperren.
+
+## U17 · Leere oder fremde Erfolge entlang der Abnahme
+
+**REFACTOR** · S6 D4/D5/D6
+
+**D und bestätigte Beobachtung.** U12 setzt sich fort. Ein negativer Capability-Check mit leerer Fehlerliste, null Matrixfälle, der erste fremde Import, leere Graphresultate und ein intern konsistenter Fremdlauf überwinden jeweils lokale Prüfungen. Kind-ID und eigener exit_code können einem grünen Prozess widersprechen. Prism akzeptiert PASS neben FAIL. Einzelne Proben ergeben keinen durchlaufenen grünen Gesamtpfad.
+
+`tests/verification/e2e/check-real-e2e-capabilities.mjs:170–216` · `tests/verification/e2e/run-real-pipeline-e2e.mjs:1388–1419` · `tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:620–683` · `tests/verification/e2e/audit-failure-matrix-contracts.mjs:294–345` · `tests/verification/e2e/nova-e2e-production-preflight.mts:10–11` · `tests/verification/e2e/nova-http-production-preflight.mts:145–148` · `tests/verification/e2e/real-run-evidence.mjs:138–179,304–397` · `tests/verification/live/prism-production-failures.mjs:16–17`  
+R3T01/A22-P107.md:30–45 T01-A22-P107-F01 · R3T02/A22-P112.md:22–40 T02-A22-P112-F01 T02-A22-P112-F02 T02-A22-P112-F03 · R3T07/A22-P106.md:28–32 T07-A22-P106-F02 · R3T09/A22-P108.md:26 T09-A22-P108-F01 · R3T06/A22-P109.md:28–30 T06-A22-P109-F01 · R3T07/A22-P110.md:25–29 T07-A22-P110-F02 T07-A22-P110-F03 · R3T05/A22-P133.md:12–18 T05-A22-P133-F01 · R3T08/A22-P093.md:29–31 T08-A22-P093-F02 T08-A22-P093-F03
+
+**Vorschlag.** Runner meldet beobachtete Fälle und Werkzeugpaare. Bericht ordnet Run, Revision, Job, Suite, Versuch, Tool und Baseline zu. Abnahme vergleicht separat autorisierte Pflichtmenge mit genau einem widerspruchsfreien Ergebnis je Schlüssel. JSON und Markdown aus derselben Auswahl. 401/403 und die gemeinsame Baseline für Defekt und Korrektur bewahren.
+
+**Abnahme und Rückweg.** 92 Materialisierungen aus AC106-B und 46 registrierte Szenarien aus AC-112-A als Strukturproben ausweisen. Leere, doppelte, fremde, verlorene und umsortierte Ergebnisse sowie [PASS,FAIL] injizieren. Streng nur vollständige Übereinstimmung grün, explorativ Teilmenge mit Fehlstellen. Alte Ergebnisse lesbar lassen und aus Freigaben ausschliessen.
+
+## U18 · Erwarteter Fehler und unabhängiger Abbau
+
+**IMPROVE** · S6 D1/D2/D3
+
+**D und bestätigte Beobachtung.** Erwarteter erster Git-Löschfehler plus erfolgreiche Folgelöschung kann ok ergeben, selbst wenn zusätzliche Bereinigung scheitert. Daneben wertet eine Lookup-Probe fehlende Sicht als Abwesenheit. Unterschiedliche Ursachen. Die schrittweisen Fehlerdaten und die zweite Löschkontrolle sind wertvoll.
+
+`tests/verification/e2e/run-real-pipeline-e2e.mjs:202–296,315–411,1548–1559` · `tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:133–162`  
+R3T03/A22-P111.md:38–52 T03-A22-P111-F01 T03-A22-P111-F02 T03-A22-P111-F03 · R3T03/A22-P086.md:45 T03-A22-P086-F04 · R3T07/A22-P110.md:33 
+
+**Vorschlag.** P10 um getrennte Quittungen für Szenario, Ressourcen und Sichtbarkeit ergänzen. Je Versuch eigenen Belegordner erhalten. Fehlender Zugriff bleibt unbekannt und verhindert Wiederbenutzung.
+
+**Abnahme und Rückweg.** AC111-D je einmal mit Fehler an Cluster, Remote, Artefakt und Blocker wiederholen. AC86-E mit leerer gültiger Antwort, Treffer und Fehler. Nur bestätigte Abwesenheit aller Sollobjekte erlaubt Abschluss. Bis dahin bisherige Spuren aufbewahren und Abgleich statt automatischer Wiederholung.
+
+## D11 · Gemeinsame Grenze für SDK, Build und Vertragsvektoren
+
+**VERIFY** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** S5 und S4 erfassen denselben gesperrten Stage-Import trotz Plugin-Build. Separat scheitert Emit mit TS5011 trotz Typprüfung und sieben JS-Dateien. Zwei alte Aufrufe statt vier Argumenten und fehlende Phase-5-Zuordnung verhindern Vertragsproben. Bei kompletter Discovery 21/21 Stage- und Adapter-IDs gegenüber 17/18 als Soll, keine Aussage zum ersten Laufzeitfehler.
+
+`skills/nova/plugins/buster-quality-gate/src/stage.ts:1` · `skills/nova/plugins/buster-quality-gate/tsconfig.json:1–11` · `skills/nova/plugins/remote-test-gate/tsconfig.json:1–5` · `scripts/build-v2-plugins.mjs:7–39` · `tests/verification/contracts/check-plugin-system-v2-boundaries.mjs:179,215,572` · `tests/verification/contracts/check-plugin-agent-output-contracts.mts:149–154,195–197` · `tests/verification/contracts/check-plugin-system-v2-capability-security.mjs:26–29,60–63` · `tests/verification/contracts/check-plugin-system-v2-import-safety.mjs:21–32`  
+R3S5/A12-P012.md:11–20 S5-A12-P012-F01 · R3S4/A12-P013.md:9–13 S4-A12-P013-F01 · R3S2/A12-P015.md:9–17 S2-A12-P015-F01 · R3T05/A22-P092.md:33–37 T05-A22-P092-F01 T05-A22-P092-F02 · R3T08/A22-P093.md:28 T08-A22-P093-F01
+
+**Vorschlag.** U13/D08 um eine schmale öffentliche SDK-Grenze und separat genehmigte Identitätsliste erweitern. Ein Agent sollte für ein Plugin nur Manifest, Implementierung und Vertragsvektor anfassen. Prüfen, ob direkte Stage-Kopplung entfallen kann.
+
+**Abnahme und Rückweg.** check, emit, import und activation am gleichen Artefakt ausführen. Typfehler, fs-Import, fremde ID und falsches Ziel müssen scheitern. SDK-Kontrolle und zwölf Worker-Verträge aus AC092-A erhalten. Erst bei gleichem Dateisatz und vollständiger Aktivierung umstellen, sonst Pin zurück.
+
+## D12 · Ausnahmefrist und Bereinigung der Lint-Baseline
+
+**REFACTOR** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** Q001 und fehlendes Pack betreffen die Projektion. Am 04.11.2026 lädt der Standard 31 Tools, eine Ausnahme und ein Pack. Am Folgetag greift Ablauf vor Packfehler. Ein veralteter Fingerprint verhindert unabhängig davon den Vollbericht für Prune. Zweite Zeitabfrage erschwert Replay.
+
+`charts/kubeclaw/files/config/lint-baseline.json:9` · `charts/kubeclaw/files/config/lint-policy.json:10–16` · `skills/nova/plugins/lint/src/engine/policy.ts:234–254` · `skills/nova/plugins/lint/src/engine/lint-governance.ts:8–19` · `skills/nova/plugins/lint/src/engine/index.ts:120–134` · `scripts/lint-baseline-prune.mjs:13–40` · `scripts/lint-baseline-update.mjs:40–61`  
+R3S1/A14-P001.md:16–18 S1-A14-P001-F01 · R3S4/A14-P002.md:11–15 S4-A14-P002-F01 S4-A14-P002-F02 · R3S2/A14-P007.md:28 S2-A14-P007-F02
+
+**Vorschlag.** Eine freigegebene Eingaberevision je Policy, Pack, Baseline und Auswertungszeit an Lint und Chart übergeben. Vollständigen Diagnosebericht auch bei veraltetem Eintrag liefern, Freigabe getrennt sperren. Ablauf und Digestprüfung erhalten.
+
+**Abnahme und Rückweg.** Beide Daten mit fehlendem, falschem und richtigem Pack sowie stale kombinieren. Keine stille Verlängerung, kein Update aus Teilbericht. Bei Fehler Originalbytes lesen und neue Bewertung bis Genehmigung aussetzen.
