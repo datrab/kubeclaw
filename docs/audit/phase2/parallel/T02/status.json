@@ -147,7 +147,7 @@
     },
     {
       "id": "A24-P017",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A24-P017.md",
       "evidence_commit": "b667c5208cbaa4afb9f4673531b4813ccbb75a28",
       "criteria": [
@@ -166,11 +166,16 @@
       ],
       "blocked": [],
       "remaining": "TSX-Probe in Typprüfung einschliessen und TS2322 erwarten.",
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "b667c5208cbaa4afb9f4673531b4813ccbb75a28",
+        "result": "CROSS_CHECKED",
+        "scope": "Fünf D-Dateien, 36 Urteile, Typprüfmenge, Studio und Domain geprüft. AC018-B mit Node 24.24.0 reproduziert. AC019-B zusätzlich je Einzelmutation gegen sechs Testkörper mit node:assert im Speicher, Basis und beide Varianten je 6/6. Kein Browsernachweis."
+      }
     },
     {
       "id": "A24-P018",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A24-P018.md",
       "evidence_commit": "b667c5208cbaa4afb9f4673531b4813ccbb75a28",
       "criteria": [
@@ -189,11 +194,16 @@
       ],
       "blocked": [],
       "remaining": "Echte Aktionsfolge gegen Studio prüfen, ungültige Topologien vor Revisionserhöhung abweisen.",
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "b667c5208cbaa4afb9f4673531b4813ccbb75a28",
+        "result": "CROSS_CHECKED",
+        "scope": "Fünf D-Dateien, 36 Urteile, Typprüfmenge, Studio und Domain geprüft. AC018-B mit Node 24.24.0 reproduziert. AC019-B zusätzlich je Einzelmutation gegen sechs Testkörper mit node:assert im Speicher, Basis und beide Varianten je 6/6. Kein Browsernachweis."
+      }
     },
     {
       "id": "A24-P019",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A24-P019.md",
       "evidence_commit": "b667c5208cbaa4afb9f4673531b4813ccbb75a28",
       "criteria": [
@@ -212,10 +222,15 @@
       ],
       "blocked": [],
       "remaining": "Identitäts- und Persistenzmutation einzeln zum Scheitern bringen.",
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "b667c5208cbaa4afb9f4673531b4813ccbb75a28",
+        "result": "CROSS_CHECKED",
+        "scope": "Fünf D-Dateien, 36 Urteile, Typprüfmenge, Studio und Domain geprüft. AC018-B mit Node 24.24.0 reproduziert. AC019-B zusätzlich je Einzelmutation gegen sechs Testkörper mit node:assert im Speicher, Basis und beide Varianten je 6/6. Kein Browsernachweis."
+      }
     }
   ],
-  "next_step": "Gegenprüfung P011–013, P017–019 und der Teilregister abschliessen. Anschliessend Gesamtprüfung am Statuscommit.",
+  "next_step": "Mobile-Berichte und Register gegenprüfen, dann gesamte T02-Abnahme.",
   "counts": {
     "packages": 8,
     "files": 15,
