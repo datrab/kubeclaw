@@ -266,11 +266,11 @@ Der Pfadunterschied ist nur bei tatsächlich geändertem Inhalt oder Entfernung 
 **D und bestätigte Beobachtung.** S1 und S3 treffen dieselbe Signalgrenze. kill EACCES unterbricht das erwartete GIT_OUTPUT_LIMIT. Eigenständige Vertragsfrage bei Forge, completed plus blocked scheitert, blocked plus blocked kann mit leerem Grund bestehen. Im Compiler-Test genügen Abbruch und fehlende Ausgabe, im Dispatch-Test kann bereits assert.fail die erwartete Ablehnung liefern.
 
 `skills/common/plugins/git-workspace/src/runner.ts:48–49,69–73` · `skills/nova/plugins/implementation-agent/src/protocol.ts:125–142` · `skills/nova/plugins/implementation-agent/src/stage.ts:75–79` · `tests/verification/contracts/check-project-compiler.mts:194` · `tests/verification/reliability/nova-dispatch-retained-authority.test.mjs:49–67,83–104`  
-R3S1/A10-P001.md:13–17 S1-A10-P001-F01 · R3S3/A10-P002.md:45–47 S3-A10-P002-F03 · R3S2/A10-P004.md:14 S2-A10-P004-F01 · R3S4/A10-P003.md:20–22 S4-A10-P003-F02 · R3T08/A22-P094.md:33 T08-A22-P094-F02 · R3T03/A22-P139.md:38–50 T03-A22-P139-F01
+R3S1/A10-P001.md:13–17 S1-A10-P001-F01 · R3S3/A10-P002.md:45–47 S3-A10-P002-F03 · R3S2/A10-P004.md:10–14 S2-A10-P004-F01 · R3S4/A10-P003.md:20–22 S4-A10-P003-F02 · R3T08/A22-P094.md:33 T08-A22-P094-F02 · R3T03/A22-P139.md:38–50 T03-A22-P139-F01
 
 **Vorschlag.** J10 und P06 brauchen getrennte Status für Prozess, Protokoll und Fachentscheidung. Verbotenen Callback zählen und Ablehnungsgrund prüfen, bei Transportfehler keine fachliche Reparatur starten. Schutz vor ready ohne Checks erhalten.
 
-**Abnahme und Rückweg.** Vier Statuspaare aus AC-P004-02 plus Parsefehler, AC-94-B mit Timeout und PROJECT_TEXT_REQUIRED:review.agent sowie AC-139-3 mit Callbackzähler wiederholen. Nur benannte Ablehnung und null Aufrufe gelten. Alte untypisierte Resultate gesperrt anzeigen.
+**Abnahme und Rückweg.** AC-P004-01/02 um die vollständige Statusmatrix und Parsefehler ergänzen, dann, AC-94-B mit Timeout und PROJECT_TEXT_REQUIRED:review.agent sowie AC-139-3 mit Callbackzähler wiederholen. Nur benannte Ablehnung und null Aufrufe gelten. Alte untypisierte Resultate gesperrt anzeigen.
 
 ## U15 · Frische, Konsistenz und Bedeutung eines Testberichts
 
@@ -292,7 +292,7 @@ R3S1/A13-P007.md:20 S1-A13-P007-F01 · R3S3/A13-P009.md:25–27 S3-A13-P009-F01 
 **D und bestätigte Beobachtung.** Setup, Extraktion und Logout ermöglichen fachliche Negativtests. HTTP 500 bei Soll 500 besteht, bei Soll 200 scheitert es, ohne Erwartung kann es bestehen. Axe kennt befristete Ausnahmen, kann ohne ausgewertete Regel bestehen. Lint übersieht TRACE bzw. ungültiges GET. Der Laufzeitprovider akzeptiert Datum ohne Zeit und zählt ein astrales Zeichen falsch.
 
 `skills/buster/plugins/api-flow/src/provider.js:53–78,103–122,127–150` · `skills/buster/plugins/axe/src/provider.js:79–112` · `skills/nova/plugins/lint/src/engine/openapi-tool.ts:27–51` · `skills/buster/plugins/openapi/src/provider.js:75–96`  
-R3S2/A13-P002.md:21–25 S2-A13-P002-F01 · R3S2/A13-P003.md:17–23 S2-A13-P003-F01 · R3S2/A14-P007.md:20–28 S2-A14-P007-F01 S2-A14-P007-F02 · R3S3/A13-P012.md:25–27 S3-A13-P012-F01
+R3S2/A13-P002.md:21–25 S2-A13-P002-F01 · R3S2/A13-P003.md:17–23 S2-A13-P003-F01 · R3S2/A14-P007.md:20–28 S2-A14-P007-F01 · R3S3/A13-P012.md:25–27 S3-A13-P012-F01
 
 **Vorschlag.** Die unabhängige Erwartung, genaue Ausnahme und fachliche Negativprobe erhalten. Eine pauschale 2xx-Regel verlöre Fehlerverträge. Strukturprüfung des Vertrags und Laufzeitprüfung der Antwort haben verschiedene Eingaben. Gemeinsame Testvektoren genügen, keine weitere Prüfinstanz.
 
@@ -328,7 +328,7 @@ R3T03/A22-P111.md:38–52 T03-A22-P111-F01 T03-A22-P111-F02 T03-A22-P111-F03 · 
 
 **VERIFY** · S6 D4/D6
 
-**D und bestätigte Beobachtung.** S5 und S4 erfassen denselben gesperrten Stage-Import trotz Plugin-Build. Separat scheitert Emit mit TS5011 trotz Typprüfung und sieben JS-Dateien. Zwei alte Aufrufe statt vier Argumenten und fehlende Phase-5-Zuordnung verhindern Vertragsproben. Bei kompletter Discovery 21/21 Stage- und Adapter-IDs gegenüber 17/18 als Soll, keine Aussage zum ersten Laufzeitfehler.
+**D und bestätigte Beobachtung.** S5 und S4 erfassen denselben gesperrten Stage-Import trotz Plugin-Build. Separat scheitert Emit mit TS5011 trotz Typprüfung und sieben JS-Dateien. Zwei Protokolle mit je zwei statt vier Argumenten und fehlende Phase-5-Zuordnung verhindern Vertragsproben. Bei kompletter Discovery 21/21 Stage- und Adapter-IDs gegenüber 17/18 als Soll, keine Aussage zum ersten Laufzeitfehler.
 
 `skills/nova/plugins/buster-quality-gate/src/stage.ts:1` · `skills/nova/plugins/buster-quality-gate/tsconfig.json:1–11` · `skills/nova/plugins/remote-test-gate/tsconfig.json:1–5` · `scripts/build-v2-plugins.mjs:7–39` · `tests/verification/contracts/check-plugin-system-v2-boundaries.mjs:179,215,572` · `tests/verification/contracts/check-plugin-agent-output-contracts.mts:149–154,195–197` · `tests/verification/contracts/check-plugin-system-v2-capability-security.mjs:26–29,60–63` · `tests/verification/contracts/check-plugin-system-v2-import-safety.mjs:21–32`  
 R3S5/A12-P012.md:11–20 S5-A12-P012-F01 · R3S4/A12-P013.md:9–13 S4-A12-P013-F01 · R3S2/A12-P015.md:9–17 S2-A12-P015-F01 · R3T05/A22-P092.md:33–37 T05-A22-P092-F01 T05-A22-P092-F02 · R3T08/A22-P093.md:28 T08-A22-P093-F01
@@ -343,8 +343,8 @@ R3S5/A12-P012.md:11–20 S5-A12-P012-F01 · R3S4/A12-P013.md:9–13 S4-A12-P013-
 
 **D und bestätigte Beobachtung.** Q001 und fehlendes Pack betreffen die Projektion. Am 04.11.2026 lädt der Standard 31 Tools, eine Ausnahme und ein Pack. Am Folgetag greift Ablauf vor Packfehler. Ein veralteter Fingerprint verhindert unabhängig davon den Vollbericht für Prune. Zweite Zeitabfrage erschwert Replay.
 
-`charts/kubeclaw/files/config/lint-baseline.json:9` · `charts/kubeclaw/files/config/lint-policy.json:10–16` · `skills/nova/plugins/lint/src/engine/policy.ts:234–254` · `skills/nova/plugins/lint/src/engine/lint-governance.ts:8–19` · `skills/nova/plugins/lint/src/engine/index.ts:120–134` · `scripts/lint-baseline-prune.mjs:13–40` · `scripts/lint-baseline-update.mjs:40–61`  
-R3S1/A14-P001.md:16–18 S1-A14-P001-F01 · R3S4/A14-P002.md:11–15 S4-A14-P002-F01 S4-A14-P002-F02 · R3S2/A14-P007.md:28 S2-A14-P007-F02
+`charts/kubeclaw/files/config/lint-baseline.json:9` · `charts/kubeclaw/files/config/lint-policy.json:10–16` · `skills/nova/plugins/lint/src/engine/policy.ts:234–254` · `skills/nova/plugins/lint/src/engine/lint-governance.ts:8–19` · `skills/nova/plugins/lint/src/engine/finding-fingerprints.ts:28–50` · `skills/nova/plugins/lint/src/engine/index.ts:120–134` · `scripts/lint-baseline-prune.mjs:13–40` · `scripts/lint-baseline-update.mjs:40–61`  
+R3S1/A14-P001.md:16–18 S1-A14-P001-F01 · R3S4/A14-P002.md:11–17 S4-A14-P002-F01 S4-A14-P002-F02 · R3S2/A14-P007.md:22,28,37,39 S2-A14-P007-F02
 
 **Vorschlag.** Eine freigegebene Eingaberevision je Policy, Pack, Baseline und Auswertungszeit an Lint und Chart übergeben. Vollständigen Diagnosebericht auch bei veraltetem Eintrag liefern, Freigabe getrennt sperren. Ablauf und Digestprüfung erhalten.
 
