@@ -1,0 +1,151 @@
+{
+  "strand": "T01",
+  "assignment": "docs/audit/phase2/auftraege/A24.md",
+  "base": "a09649f0bb7a7b241cfdf9aebb18ee832a473044",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a24-t01",
+  "predecessors": "292/292 an f5fa8ac18b980318d4815e17f649ef0a1da4c468 und 20 HANDOVER-Pins, siehe AC-A24-P001-D. A01 2 REVIEWED, A22 157 und A23 133 CROSS_CHECKED. Keine S-Platzhalter.",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5 separat, elf gleiche Blob-IDs",
+  "division": "Hauptagent P001/P003 und Sicherungen, p002 beide Indexblöcke, p004 beide Binärobjekte, review ausschliesslich unabhängige Gegenprüfung.",
+  "recovery": "GitHub-Transport des Tar abgebrochen, OID-identische Kopie und vollständiger D-Baum bestätigt. Temporäre Laufumgebung ausgefallen. Readervergleich und Fehlerproben aus isolierten Kopien nachgeholt, Restore erneut bestätigt.",
+  "packages": [
+    {
+      "id": "A24-P001",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T01/A24-P001.md",
+      "evidence_commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": [
+        "VERIFY durch Docs-Verantwortliche. Sind externe Fortsetzungen beendet? Erst nach bestätigter Ablösung und erfolgreichem Restore aus dem archivierten Pin den Prompt aus dem aktiven Einstieg entfernen. D bleibt Rückweg. Trennung von Teilbeleg und Endabnahme sowie Leerzeichen-Gegenprobe erhalten."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+        "result": "CROSS_CHECKED",
+        "scope": "Einstiege, Vorrang, Restore, Readergrenze, 292 Vorgänger und elf OIDs am separaten main-Pin. 5 PASS, 7 FINDING. Nachprüfung der korrigierten Verbraucherzuordnungen und vier Register ohne weitere Beanstandung. Keine externe Nutzungs- oder Betriebsbestätigung."
+      }
+    },
+    {
+      "id": "A24-P002",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T01/A24-P002.md",
+      "evidence_commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": [
+        "VERIFY vor Auslagerung durch Docs-Team. Sind externe Nutzer migriert? D als Rückweg und 671 Bindungen als Regression erhalten. Erst bei geprüftem Ersatz aus aktivem Baum nehmen."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+        "result": "CROSS_CHECKED",
+        "scope": "Beide Indexblöcke, 1176 Zuordnungen, neun Gruppen und 671 Artefakte. 6 PASS, 6 FINDING. Nachprüfung der korrigierten Verbraucherzuordnungen und vier Register ohne weitere Beanstandung. Keine externe Nutzungs- oder Betriebsbestätigung."
+      }
+    },
+    {
+      "id": "A24-P003",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T01/A24-P003.md",
+      "evidence_commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": [
+        "IMPROVE nur falls Docs-Team weitere Transfers benötigt. Reichen archivierte D-Objekte und getesteter Rückweg? Ein lokaler Validator genügt. Regressionen für leere Pflichtliste, Wiederholung, abgebrochene Nachweise und Revisionsbindung bewahren. Externe Nutzung offen."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+        "result": "CROSS_CHECKED",
+        "scope": "Historische Verträge und Prüferfehler einschliesslich fehlender Pflichtmenge und Diagnose. 5 PASS, 7 FINDING. Nachprüfung der korrigierten Verbraucherzuordnungen und vier Register ohne weitere Beanstandung. Keine externe Nutzungs- oder Betriebsbestätigung."
+      }
+    },
+    {
+      "id": "A24-P004",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T01/A24-P004.md",
+      "evidence_commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining_questions": [
+        "VERIFY durch Docs-Team. Welche externen Nutzer und Aufbewahrungsfristen bestehen? Erst nach bestätigter Migration und getesteter privater Rücksicherung gemeinsam auslagern. Rückweg per D-OIDs und 0ed7480e. Regressionen scripts/tests/ops-bootstrap-environment-contracts.test.mjs 96–149 (fehlende/leere Eingaben und spätes Scheitern), scripts/tests/python-environment-discovery.test.mjs 1496,1724 (Tiefe und Heredoc-Zuordnung), Patch 4789–6583 erhalten."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": "e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16",
+        "result": "CROSS_CHECKED",
+        "scope": "Beide Binärrollen, Archivbytes, 14+2-Restore und Ablehnung erneuter Anwendung. 10 PASS, 2 FINDING. Nachprüfung der korrigierten Verbraucherzuordnungen und vier Register ohne weitere Beanstandung. Keine externe Nutzungs- oder Betriebsbestätigung."
+      }
+    }
+  ],
+  "counts": {
+    "packages": 4,
+    "files": 11,
+    "blocks": 5,
+    "text_lines": 6781,
+    "bytes": 7199414,
+    "binary_bytes": 6900225,
+    "criteria": 48,
+    "PASS": 26,
+    "FINDING": 22,
+    "BLOCKED": 0,
+    "N/A": 0,
+    "findings": 7,
+    "P2": 5,
+    "P3": 2,
+    "CROSS_CHECKED": 4
+  },
+  "next": "Unabhängige Gesamtabschlussprüfung des Statuscommits."
+}
