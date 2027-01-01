@@ -1,8 +1,8 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
-"A24-P006","A24","Artefakte · spikes/prism/postgres-retrieval","1","180","6516","ARTIFACT","1","PENDING_REVIEW","A01 A22 A23","K01-K12","A24-P006.md","Gegenprüfung"
-"A24-P007","A24","Artefakte · spikes/prism/preview-isolation","1","58","1674","ARTIFACT","1","PENDING_REVIEW","A01 A22 A23","K01-K12","A24-P007.md","Gegenprüfung"
+"A24-P006","A24","Artefakte · spikes/prism/postgres-retrieval","1","180","6516","ARTIFACT","1","CROSS_CHECKED","A01 A22 A23","K01-K12","A24-P006.md","Zentraler Abgleich"
+"A24-P007","A24","Artefakte · spikes/prism/preview-isolation","1","58","1674","ARTIFACT","1","CROSS_CHECKED","A01 A22 A23","K01-K12","A24-P007.md","Zentraler Abgleich"
 "A24-P009","A24","skills/prism","1","1","1","STANDARD","1","CROSS_CHECKED","A01 A22 A23","K01-K12","A24-P009.md","Zentraler Abgleich"
 "A24-P010","A24","spikes/prism","1","12","318","STANDARD","1","CROSS_CHECKED","A01 A22 A23","K01-K12","A24-P010.md","Zentraler Abgleich"
-"A24-P014","A24","spikes/prism/postgres-retrieval","4","290","12390","STANDARD","1","PENDING_REVIEW","A01 A22 A23","K01-K12","A24-P014.md","Gegenprüfung"
+"A24-P014","A24","spikes/prism/postgres-retrieval","4","290","12390","STANDARD","1","CROSS_CHECKED","A01 A22 A23","K01-K12","A24-P014.md","Zentraler Abgleich"
 "A24-P015","A24","spikes/prism/preview-isolation","3","90","3441","STANDARD","1","PENDING_REVIEW","A01 A22 A23","K01-K12","A24-P015.md","Gegenprüfung"
 "A24-P016","A24","spikes/prism/preview-isolation/tests","1","52","2887","STANDARD","1","PENDING_REVIEW","A01 A22 A23","K01-K12","A24-P016.md","Gegenprüfung"
