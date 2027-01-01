@@ -234,7 +234,7 @@
       }
     }
   ],
-  "next": "Unabhängige Gesamtabschlussprüfung T03, danach nur Statusabschluss.",
+  "next": "T03 abgeschlossen. Anhalten. Zentrale Freigabe und Produktentscheidungen bleiben separat.",
   "coverage": {
     "packages": 7,
     "files": 12,
@@ -262,5 +262,39 @@
     "Nur fachlicher Teamabschluss auf D. Keine zentrale Freigabe und keine Produktänderung. main separat verglichen, vier Commits und 39 geänderte Pfade, keine der zwölf Dateien betroffen.",
     "Temporäre Umgebung einmal ausgefallen, native DB und gepinnter Browser nach Wiederaufbau geprüft. Alle drei Subagenten lieferten. Keine Live-CI, kein Deployment, keine vollständige Image- oder Studio-Abnahme.",
     "Lokale Testdaten belegen weder Produktqualität noch Betriebslatenz. Preview-Anteil für Browserrevision 1259 bestätigt, Mobile bei T02. Q013 bleibt zentral offen."
-  ]
+  ],
+  "final_review": {
+    "reviewer": "/root/review",
+    "commit": "cd4443806cef79f9ea47e06da4216118e89f528b",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle sieben Berichte byteidentisch an den drei Belegcommits. Zwölf Dateien ausschliesslich im T03-Bereich geändert. 84 Urteile und vier Teilregister abgeglichen, sechs neue IDs, Q013 und Preview-Anteil des Browser-Vorgangs korrekt zugeordnet. Grenzen der Einzelprüfungen gelten.",
+    "counts": {
+      "packages": 7,
+      "files": 12,
+      "units": 7,
+      "text_lines": 683,
+      "bytes": 27227,
+      "criteria": 84,
+      "PASS": 59,
+      "FINDING": 25,
+      "BLOCKED": 0,
+      "N/A": 0,
+      "new_findings": 6,
+      "priorities": {
+        "P2": 4,
+        "P3": 2
+      },
+      "existing": [
+        "Q013"
+      ],
+      "issue_links": [
+        "PRISM-SPIKE-BROWSER-PATH-001"
+      ]
+    },
+    "limits": [
+      "Nur fachlicher Teamabschluss auf D. Keine zentrale Freigabe und keine Produktänderung. main separat verglichen, vier Commits und 39 geänderte Pfade, keine der zwölf Dateien betroffen.",
+      "Temporäre Umgebung einmal ausgefallen, native DB und gepinnter Browser nach Wiederaufbau geprüft. Alle drei Subagenten lieferten. Keine Live-CI, kein Deployment, keine vollständige Image- oder Studio-Abnahme.",
+      "Lokale Testdaten belegen weder Produktqualität noch Betriebslatenz. Preview-Anteil für Browserrevision 1259 bestätigt, Mobile bei T02. Q013 bleibt zentral offen."
+    ]
+  }
 }
