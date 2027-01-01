@@ -1,0 +1,5 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A23-P092,A23,scripts/docs,1,33003,1319773,SLICE,9,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P092.md,Gegenprüfung siehe status.json
+A23-P125,A23,scripts/docs,1,254,15113,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P125.md,Gegenprüfung siehe status.json
+A23-P131,A23,scripts/docs-reader/data,1,765,16999,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P131.md,Gegenprüfung siehe status.json
+A23-P132,A23,scripts/docs-reader/data,1,2359,164320,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P132.md,Gegenprüfung siehe status.json

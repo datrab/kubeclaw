@@ -1,0 +1,5 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+scripts/docs-api-documentation-role-custody.mjs,100644,blob,d42d7711187f10800c05c7da46521c71a728709c,1319773,33003,A23,CODE,scripts/docs-api,A23-P092,CLASSIFIED,REVIEWED,A23-P092.md · K01/K03,A23-P092.md · K02/K03,A23-P092.md
+scripts/docs-reader/data/finding-identities.json,100644,blob,52687cdfe1d79a9802cfc4b5f4ae00c54e35996e,16999,765,A23,CONFIG,scripts/docs-reader/data,A23-P131,CLASSIFIED,REVIEWED,A23-P131.md · K01/K03,A23-P131.md · K02/K03,A23-P131.md
+scripts/docs-reader/data/open-issues.json,100644,blob,60a65b53d9dfcbebcca1ab818300bc097bba25f2,164320,2359,A23,CONFIG,scripts/docs-reader/data,A23-P132,CLASSIFIED,REVIEWED,A23-P132.md · K01/K03,A23-P132.md · K02/K03,A23-P132.md
+scripts/docs-runtime-bundle-copy-custody.mjs,100644,blob,5a70c473f5f08717d94c12536e937b124d66e758,15113,254,A23,CODE,scripts/docs-runtime,A23-P125,CLASSIFIED,REVIEWED,A23-P125.md · K01/K03,A23-P125.md · K02/K03,A23-P125.md
