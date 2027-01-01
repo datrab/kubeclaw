@@ -1,5 +1,66 @@
 # S7 · Architektur und Konsistenz auf D
 
+## Runde 5 · Verlustschutz beim Neubau · 01.01.2027
+
+**731 von 731 parallelen Paketen zugeordnet.** 3839 Pfade, 1059 Einheiten, 3’255’075 Textzeilen, 8772 ursprüngliche Kriterien. Die neun zentralen Pakete bleiben ausserhalb. [Schlussurteile](schlussurteil.md) nennen den jeweils unabhängig geprüften Stand. Alle Zahlen unterhalb dieser Runde sind historische Zwischenstände. Vorschläge für einen kontrollierten Neubau, keine Architektur-, Betriebs- oder Löschfreigabe.
+
+| Bestand | KEEP | IMPROVE | REFACTOR | REWRITE | REMOVE bedingt | VERIFY | Summe |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Bis R4 | 19 | 39 | 38 | 2 | 5 | 14 | 117 |
+| A24 | 5 | 9 | 4 | 0 | 1 | 1 | 20 |
+| Gesamt | 24 | 48 | 42 | 2 | 6 | 15 | 137 |
+
+### Welche Funktionen leicht verloren gehen
+
+- [Architektur](architektur.md) J31–36. Beim Wiederanlauf aus gespeicherten Modi rekonstruieren und Gleichheit prüfen. Bedienung ohne Drag und Identität über Zonen erhalten. Suchrechte vor Rangbildung anwenden. Auswahl und Aktionen am tatsächlichen Studio-Frame prüfen.
+- [Legacy](legacy.md) L27–31. Umkehrbare Teilübergabe bewahren. Alter Einstieg nur bedingt entbehrlich. Der scheinbar leere Pfad tmp fliesst in die Paketauswahl ein. Getrennte Installationen bleiben für die aktive Prüfkette relevant.
+- [Übergaben](uebergaben.md) P25–26. Persistierte Wirkung pro Versuch und wiederholbare Review-Inhalte getrennt prüfen. [Ursachen](ursachen.md) U23–28 und D16 ergänzen die negativen Gegenproben.
+- Zwei lokale Gegenproben an D ergeben unterschiedliche Datenverluste. J34 betrifft den Baum eines Experiments, S7-AC19 die Zielübergabe des Pipeline-Adapters. In beiden Fällen vor Mutation oder Planerzeugung prüfen, bei Ablehnung ursprünglichen Stand erhalten. Ein gemeinsamer Core-Validator wäre ohne gemeinsamen Fachvertrag unbegründet.
+
+### S7-AC21 · Prüfumfang und Leseschlüssel
+
+[Revisionen](revisionen.csv) R5A Schritt 2 konkretisiert den älteren Ausschluss von A24. R5C HANDOVER ersetzt die damalige Pause und liefert die vier R5T-Pins. R5B ist der unveränderte Ausgang 79b9e537, geprüft war 2763dd4a. Produkt D unverändert. main 09a8fe8d2d75a5148c74cba195b39fff7728d0c5 separat. Katalog, Inventar, Gebiete, Paket- und Befundregister, issue-links, progress, Phase 1 insbesondere 1/2/5/8/9/10 und Phase 2 delta, 2.2.1, 2.23.1 an R4C als Kontext. Die früheren Phasen belegen keine heutige Ausführung.
+
+| Prüfer und Quelle | A24-Pakete | Pfade | Zeilen | Einheiten | IDs | Fachbezüge |
+|---|---|---:|---:|---:|---:|---|
+| A · T01 | 001–004 | 11 | 6781 | 5 | 7 | 001/004 L27–28, 002/003 U23 |
+| B · T02 | 005,008,011–013,017–019 | 15 | 6529 | 8 | 10 | 005/008/011/017 L29, 012 J32, 013 U25, 018/019 J33–34 U26 |
+| Hauptagent · T03 | 006,007,009,010,014–016 | 12 | 683 | 7 | 6 | 006/007 L31, 009 L30, 010 L31, 014 J35 U27, 015 J36 L29, 016 U28 |
+| A · T04 | 020,021 | 16 | 1530 | 2 | 9 | 020 J31 P25, 021 P26 U24, beide D16 |
+| Gesamt | 21 | 54 | 15523 | 22 | 32 | 22 P2, 10 P3 |
+
+Hauptagent verantwortet zusätzlich Gesamtprüfung, eigene Proben S7-AC18–20 und alle Schreibvorgänge. Dritter Subagent qa prüft ausschliesslich unabhängig. Die Original-AC inklusive konkreter Zeilen, Versionen, Befehle, Eingaben, Messungen und Grenzen sind jeweils über Paket und [abdeckung.csv](abdeckung.csv) am R5T-Pin Teil des Nachweises. Bei Kurzformen wie P015 AC-FLOW gilt A24-P015 im angegebenen Team. R5C HANDOVER enthält AC-Z-A24-011, AC-Z-PUCK und AC-Z-L25. Die Testforderungen in den Empfehlungen sind künftige Abnahmen.
+
+**Reproduktion.** GitHub fetch_file und Python 3.12.16 mit csv.DictReader, json und Counter. R4C packages.csv für A03–24 gegen die beiden vollständigen Paketlisten auf Mengengleichheit, Eindeutigkeit und Pfadzahlen prüfen. Für A24 je Team anhand ID und Pfad mit inventory.csv verbinden, Modus, Bytes, Zeilen, OID und Blöcke vergleichen. D-Abruf je Pfad über Blob-SHA (ausserhalb T03 erste Zeile bzw. Base64), alle 54 gleich. Modus aus Inventaren. Für T03 alle zwölf Volltexte zusätzlich per git hash-object (2.56.1) bestätigt. P002 bildet zwei Bereiche einer Datei. Archivinhalt und Restore aus P004, keine erneute Tar-Extraktion durch S7. Keine Behauptung eines erneuten Komplettlaufs.
+
+Je Statusobjekt CROSS_CHECKED, identischen Review- und Belegcommit und identischen Berichtstext an Beleg- und Lieferpin verlangen. Alle OIDs im Bericht, je K01–K12 mit criteria verglichen. [nachweise.csv](nachweise.csv) führt die Statuszeilen samt Klammern. 158 PASS, 93 FINDING, 1 BLOCKED, 0 N/A. Insgesamt 608 ursprüngliche BLOCKED in 303 parallelen Paketen. P011/K11 bleibt dort erhalten. Weder neue Vorschläge noch zentrale Projektionen eingerechnet.
+
+[zuordnung.csv](zuordnung.csv) behält 1058 Zeilen und ergänzt 32 eindeutige Team-IDs auf 1090 inkl. Q039. Die 1089 parallelen IDs bezeichnen keine Anzahl unabhängiger Ursachen. Q013 und PRISM-SPIKE-BROWSER-PATH-001 sind bestehende Verweise. R2_R3_Berichtszeile_FremdID nennt weiterhin Berichtzeile und fremde Team-ID. Alle solchen IDs auflösbar. Die historischen relativen Importanalysen bleiben unverändert.
+
+### Konsistenzprüfung aller 137 Vorschläge
+
+Sämtliche früheren Empfehlungsabschnitte und Registerzeilen sind unverändert als Präfix erhalten. In den vier Fachdateien je eindeutige Überschrift zweiter Ebene mit J, L, P, U oder D und zwei Ziffern zählen. Kategorie aus Überschrift oder erster fett gesetzter Kategorie vor dem nächsten Unterabschnitt lesen. Die zusätzliche Importprobe AC9 bei D10 ist keine eigene nummerierte Empfehlung. Ergebnis lückenlos J01–36, L01–31, P01–26, U01–28, D01–16. Alle nummerierten Querverweise der Zuordnung lösen auf. Fachlich nach Zuständigkeit, beobachteter Wirkung und jeweils engerer Beleggrenze verglichen.
+
+| Abgleich mit den älteren Empfehlungen | Auflösung oder offene Grenze |
+|---|---|
+| J01–04, J08–21, L08, L24–25, P08, P12–17, P21–22, U09, U12, U14–18 | Reproduzierbarkeit gilt für den gespeicherten Versuch. D kompiliert mit gespeicherten Modi neu und prüft den Graphen. J31 schützt genau diese Wirkung. P15 bleibt VERIFY für dynamische Änderungen. Ein Folgegraph braucht eigenen Elternbezug und explizite Invalidierung. Keine Änderung vergangener Versuche. |
+| J05–07, J22–24, L04–07, L10–12, L15, L23, P01, P03–05, P07, P09–11, P18–20, U02–06, U08, U10–11, D03–04, D06, D09–10 | Reservierung, Quittung und Wiederanlauf sind unabhängig von Prozessort und Backend. SQL-Bereitschaft, gemessener Recall und vollständiger Restore sind drei eigene Aussagen. J35 bestätigt keinen Restore. Weder zusätzliche Dienste noch Jobs für jeden Agenten daraus ableiten. |
+| J25–26, L01–03, L09, L14, L18–19, L22, P02, P06, U03, U07, U13, D01–02, D05, D07–08, D11–13 | Schmale Verträge schützen Rollenauswahl und Erweiterungen. D05/L25 prüfen Identität vor einer Map, J33–34 zusätzlich Struktur. L18/D13 und L29–31 sind vereinbar. Gemeinsame Sollversionen über versions.json und versions:sync/check für Pipeline-Images, reproduzierbare lokale Auflösungen je Verbraucher. Zweiter Sync ohne Diff, abweichendes Image sperrt. Keine zweite manuelle Versionsliste. |
+| J27–30, L13, L16–17, L20–21, L26, P23–24, U19–22, D14–15 | Reader, Quellnachweis und Archiv getrennt halten. AC24-L schützt bestehende Routen. A23-P126/K11 scheitert an der Übergabe, die Werte dahinter bleiben ungeprüft. P129/K11 zeigt drei abgelehnte Ziele, keine Vollprüfung externer Inhalte. L26 bleibt VERIFY. L16 und L21 schlagen nur für Paritätsentscheid bzw. Operationsnachweis REWRITE vor. |
+| U01, D05–06, P04, J26 und J32–36 | Präferenzgewicht, Erreichbarkeit, Auswahl und Nutzungsrecht haben verschiedene Besitzer. Der lokale Suchtest ohne Recall widerspricht dem nativen Fehlschlag nicht. Weder ein bestandener Demo-Lauf noch ein Fehler im Spike beurteilt den aktiven Studio-Pfad. |
+
+**Verlustschutz trotz Legacy.** L02, L09, L14, L20, J27 und L27 betreffen nur das genannte Format, alte Hilfen, Resolverkopie oder Pflichtwege. Jeweils verbleibende Verbraucher einschliesslich dynamischer Registrierung, Exporte, Paketierung, CI und externe Nutzung durch den zuständigen Besitzer klären. Vor Verzicht Ersatz und Rückweg mit dem alten Pin nachweisen. P004 AC-02/03 zusätzlich als Regression sichern. scripts/tests/ops-bootstrap-environment-contracts.test.mjs 96–149 muss fehlende und leere Eingaben sowie spätes Scheitern unterscheiden. scripts/tests/python-environment-discovery.test.mjs 1496,1724 muss Tiefe und Heredoc-Zuordnung erhalten (Patch 4789–6583). Keine pauschale Übernahme des Patches.
+
+**Historische Tests.** P020 AC-06/07 trennt 37/40 grüne historische Fälle, davon einen fachlich falsch grünen, von 22/22 aktuellen. Bei P25 fehlt der Import absichtlich. Englisch erreicht nach zwei Reads NOVA_VERIFIED_OUTPUT_IMPORT_REQUIRED, cs-CZ nach einem Read bereits DELIVERY_MANIFEST_INVALID. Den Unterschied prüfen. Aktive Abbruch- und Replay-Tests an drei Journalgrenzen behalten. package.json 188 und Metadatenleser scripts/docs-api-output-discovery.mjs 87–102 sowie scripts/tests/api-output-custody.test.mjs 357–365 vor Migration berücksichtigen. Externe Leser offen.
+
+**Spätere Gegenbelege.** [S6 R6](https://github.com/datrab/kubeclaw/blob/4e717531bbf2f88e8560b75c6e3d901874f074ba/docs/audit/phase2/parallel/S6/README.md) ergänzt J03/J19/J24/U04. JSON-Empfängerwirkung je ID trotz Antwortverlust und Reservierung mit Fehlerquittung bei zwei Prozessabbrüchen bewahren. A15-P018/K06 zeigt Statusabgleich, keine Controllerwirkung. A15-P017/K06 verlangt jede DB-Referenz gegen die Objektkopie zu prüfen. A22-P101/K06 scheiterte bei 17.12 → 18.6 an pg_attver. Exakte Quell-/Zielpaare prüfen. L28 und J35 ändern diese Grenzen nicht.
+
+**Historische Zuordnung und Zentrale.** Acht abweichende Paketbezüge aus R4C findings.csv gegenüber dem Teamstand belassen. S2-A19-P005-F01 → A19-P023, S2-A19-P015-F02 → A21-P113, S5-A19-P021-F01 → A22-P103, S1-A21-P004-F01/F02 → A21-P119, S1-A21-P008-F01 → A21-P110 und F02 → A22-P100, S5-A13-P016-F01 → A01-P001. T03-A23-P106-F04 lokal P4, zentral P3. Das ändert weder die Originalstelle noch den Umfang. [S8 R4](https://github.com/datrab/kubeclaw/blob/8f16505426be521eb5fa94f9da2a1a77c0634be0/docs/audit/phase2/parallel/S8/R4-Import.md) und R5C präzisieren Bezüge. T07-A22-P119-F01 und T10-A22-P117-F01 einmal als fehlenden Selektorvergleich prüfen. Bei gleichen Ports Labels variieren. Ein Vergleich gleicher Ausgaben und ein fehlendes Prozesslimit bleiben separate Fragen.
+
+**Abnahmehypothese für neue Features.** Nova bindet Graphrevision, Ziel und Versuch. Forge liefert den spezifizierten Funktionsumfang und Unit-Tests, Echo prüft je Anforderung, Buster liest eine unabhängig fixierte Erwartung und beobachtet das öffentliche Ergebnis. Beispielsweise zweiten optionalen Prüfer hinzufügen, entfernen und während eines laufenden Versuchs neu zuordnen. Ohne Beitrag muss die Grundfunktion arbeiten. Fehlende Pflichtziele, Zyklen und fremde Quittungen vor Freigabe sperren. Unbetroffene Zweige dürfen weiterlaufen. Nach unklarer Speicherung erst rücklesen. Mengen, Fristen und Versionen deterministisch prüfen, fachliche Relevanz und widersprüchliche Ziele begründet beurteilen. Ein Agent ohne Chatverlauf muss Vertrag, Daten, Einstieg und Gegenprobe im Feature finden. Änderungen an fachfremdem Core, Zahl zusätzlicher Prozesse und doppelt gepflegter Regeln messen. Kein Vorgriff auf die Architekturentscheidung.
+
+---
+
 ## Runde 4 · Übernahmeprüfung am 01.01.2027
 
 **Wichtigster Befund für den Neubau.** Eine bestandene Prüfung kann die falsche Arbeitsmenge bestätigen. Prism übergibt bei doppelter Ziel-ID zwei Pfade an Buster und nur den letzten an Forge (L25). Im Beispiel werden zwei Entscheidungen derselben Stage akzeptiert (P22). Der Reader akzeptiert bei leerer Sollangabe null Seiten (U19). Das sind drei unterschiedliche Ursachen. In allen drei Fällen muss der Abnahmetest seine Erwartung unabhängig vom erzeugten Ergebnis kennen.
