@@ -1,0 +1,424 @@
+[
+  {
+    "id": "Q5-W01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A05-P004-W01",
+    "sources": [
+      {
+        "path": "skills/worker/core/worker/native-attempt-executor.ts",
+        "package": "A05-P004",
+        "oid": "37e6953afea112cfea22a599941242cac4676b35",
+        "lines": "21-60"
+      },
+      {
+        "path": "skills/worker/core/worker/native-attempt-journal.ts",
+        "package": "A05-P004",
+        "oid": "31a10ce78a4494f75cd0847a96ef17bc6c2fb823",
+        "lines": "102-130"
+      },
+      {
+        "path": "skills/worker/core/worker/native-attempt-recovery.ts",
+        "package": "A05-P004",
+        "oid": "f0b303a8f3c85d8ae9f9fc28b9551e3cce829ef4",
+        "lines": "9-41"
+      },
+      {
+        "path": "skills/worker/core/worker/native-journal-state.ts",
+        "package": "A05-P004",
+        "oid": "45d07e09e28ec4540ddf9a87615ea71f5dbba2f1",
+        "lines": "32-39"
+      },
+      {
+        "path": "skills/worker/core/worker/ownership-store.ts",
+        "package": "A05-P006",
+        "oid": "762c64422bff9fc10b3d90bb8e603393f32db6e5",
+        "lines": "75-146"
+      },
+      {
+        "path": "skills/worker/core/worker/native-worker-ownership.ts",
+        "package": "A05-P006",
+        "oid": "ab59f09d8fc6bb6efd1c68a0f623ede1a8af0767",
+        "lines": "62-142"
+      }
+    ],
+    "links": [
+      "S3-A05-P006-F01"
+    ],
+    "operation": "WorkerEnvelope v3 → Prozessstart und versiegeltes Resultat",
+    "forward": "withAttempt liest Cache vor Start, running vor Spawn, Spool vor Prozessbeleg vor seal.",
+    "backward": "Vom Ergebnis zurück über Prozessressourcen zu disposed und workerId/attemptId/generation, Claim und Spec zusätzlich im Record.",
+    "positive": "Gleiche Aufnahme mit versiegeltem Ergebnis liefert Cache. Archiv mit gleicher Endmessung finalisiert ohne Spawn.",
+    "negative": "Fehlende Besitzbindung bei Archiv sperrt. Bei vollem Store kann Reserve noch passen und Bindung scheitern, siehe A05-P006. Intakte Speicher vorausgesetzt.",
+    "judgment": "BLOCKED",
+    "next": "D1 A05-P005/K06 und D2 K08. Hostabbruch zwischen running und Spawn bzw. vor seal. Zweiter Supervisor erst nach belegtem Stillstand, null Doppelstarts, gleiche Messung. Dateiprobe ersetzt keinen Host.",
+    "reuse": "KEEP Startzaun und archivierte Messung, sonst doppelte Arbeit.",
+    "K": {
+      "K01": "PASS · Supervisor führt Eigentum",
+      "K02": "PASS · Cache vor Recovery",
+      "K03": "PASS · Journal und Store",
+      "K04": "PASS · keine Freigabe durch Timeout",
+      "K05": "PASS · Start im Lease kapseln",
+      "K06": "BLOCKED · Hostwechsel offen",
+      "K07": "PASS · OWNERSHIP_UNPROVEN",
+      "K08": "BLOCKED · Prozessbindung D2",
+      "K09": "FINDING · Folgereserve fehlt",
+      "K10": "PASS · Archivvergleich",
+      "K11": "PASS · Ressourcenvergleich",
+      "K12": "PASS · A05-P005 K12"
+    }
+  },
+  {
+    "id": "Q5-W02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A05-P005-W02",
+    "sources": [
+      {
+        "path": "skills/worker/core/worker/native-process-output.ts",
+        "package": "A05-P005",
+        "oid": "4c8c980b7e6972add28b9642655cc3c82c18bab9",
+        "lines": "15-25"
+      },
+      {
+        "path": "skills/worker/core/worker/native-output-spool.ts",
+        "package": "A05-P004",
+        "oid": "a895b0ad1b17ec99b4119ff930bc953e7077ec3e",
+        "lines": "39-68"
+      },
+      {
+        "path": "skills/worker/core/worker/native-worker-process.ts",
+        "package": "A05-P006",
+        "oid": "35666cb3e10948433f6463e80e68a1540d67726a",
+        "lines": "132-137"
+      },
+      {
+        "path": "skills/worker/core/worker/native-attempt-executor.ts",
+        "package": "A05-P004",
+        "oid": "37e6953afea112cfea22a599941242cac4676b35",
+        "lines": "37-60"
+      },
+      {
+        "path": "skills/prism/server/worker-service.ts",
+        "package": "A15-P019",
+        "oid": "2a16084a82f4df86cdcbdc9125d6504d6aa13fe8",
+        "lines": "55-68"
+      }
+    ],
+    "links": [
+      "S5-A05-P005-F01"
+    ],
+    "operation": "v3 Ausgabe → persistierter Spool → HTTP-Fehler",
+    "forward": "append reiht Write und Sync ein. Prozess wartet auf flush, Executor schliesst und sperrt bei Unklarheit.",
+    "backward": "Von HTTP 422 zurück zur rohen Ablehnung. 503 nur für Dependency oder Busy, der ursprüngliche Persistenzcode fehlt.",
+    "positive": "proben.mjs W02 zwei Bytes sichtbar, drittes über Kanalgrenze abgewiesen.",
+    "negative": "AC05 A05-P005 abgelehnte Schreibqueue verdrängt WORKER_NATIVE_OUTPUT_PERSISTENCE_FAILED. 422 statisch, kein HTTP-Lauf.",
+    "judgment": "FINDING",
+    "next": "I/O-Abbruch nach Ausgabe über Worker-API, Ursache und Attempt intern erhalten, extern stabilen Infrastrukturcode liefern, kein weiterer Start.",
+    "reuse": "IMPROVE Fehlerkette, Spool und Bytebudget erhalten.",
+    "K": {
+      "K01": "PASS · Spool besitzt Bytes",
+      "K02": "PASS · geteiltes Limit",
+      "K03": "PASS · flush vor Record",
+      "K04": "FINDING · close überdeckt Fehler",
+      "K05": "FINDING · ein Fehlerübersetzer fehlt",
+      "K06": "PASS · Admission gesperrt",
+      "K07": "FINDING · Codeverlust",
+      "K08": "PASS · private Handles",
+      "K09": "PASS · hartes Budget",
+      "K10": "PASS · W02 und AC05",
+      "K11": "FINDING · 422 statt IO",
+      "K12": "PASS · Workerhinweis A05-P005 K12"
+    }
+  },
+  {
+    "id": "Q5-B01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A12-P010-B01",
+    "sources": [
+      {
+        "path": "skills/nova/core/test-gates/dispatch-operation.ts",
+        "package": "A12-P010",
+        "oid": "049ee22f09bddbed82e000694616e8707807d317",
+        "lines": "10-82"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-dispatch.ts",
+        "package": "A12-P010",
+        "oid": "05ebcaaeb269fe0b0381199d34305829407c237c",
+        "lines": "93-99"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+        "package": "A12-P007",
+        "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+        "lines": "130-144"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "package": "A12-P007",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "139-161"
+      }
+    ],
+    "links": [
+      "S3-A12-P010-F02"
+    ],
+    "operation": "buster-plan-job.v1 → Annahme und Polling",
+    "forward": "persistBeforeDispatch vor Status. 404 setzt submit auch bei vorigem POST.",
+    "backward": "Terminalstatus nur mit Job und Request. Buster liest auch ausgemusterte Jobs vor Neuanlage.",
+    "positive": "Bestehender terminaler Status beendet Polling ohne POST. Fremder Digest scheitert.",
+    "negative": "A12-P010 HTTP 404 auch auf POST führt zu weiteren Schreibversuchen. Kein Beleg für zwei Jobs. Abbruchpfad erkennt spätes Eintreffen.",
+    "judgment": "FINDING",
+    "next": "Q2 Transportdouble nimmt POST an und verliert Antwort, Status vorübergehend 404. Genau eine Jobanlage und gebundene finale Antwort messen.",
+    "reuse": "IMPROVE Abgleich vor erneutem POST, Deadline und Jobbindung behalten.",
+    "K": {
+      "K01": "PASS · Nova pollt",
+      "K02": "PASS · GET zuerst",
+      "K03": "PASS · HTTP Dienst",
+      "K04": "FINDING · gleicher 404 für Lesen und Schreiben",
+      "K05": "FINDING · Methoden unterscheiden",
+      "K06": "FINDING · erneuter Submit",
+      "K07": "PASS · Interruption mit Job",
+      "K08": "PASS · Identitätsabgleich",
+      "K09": "PASS · Deadline",
+      "K10": "PASS · A12-P010",
+      "K11": "FINDING · Annahme unklar",
+      "K12": "N/A · keine Bedienoption im internen Poll"
+    }
+  },
+  {
+    "id": "Q5-B02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A12-P010-B02",
+    "sources": [
+      {
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "package": "A12-P010",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "225-262"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-dispatch.ts",
+        "package": "A12-P010",
+        "oid": "05ebcaaeb269fe0b0381199d34305829407c237c",
+        "lines": "178-184"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+        "package": "A12-P007",
+        "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+        "lines": "140-190"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "package": "A12-P007",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "210-220"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "package": "A12-P007",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "665"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/run-retention.ts",
+        "package": "A12-P007",
+        "oid": "0d9f5809e24bcf81b4d035d23d9064fde76705d8",
+        "lines": "65-104"
+      }
+    ],
+    "links": [
+      "S2-A12-P007-F01"
+    ],
+    "operation": "Import → buster-delivery-ack.v1",
+    "forward": "Nova prüft Evidenzbytes und Digest, speichert Entscheidung, quittiert dann optional. Bestandsimport wiederholt ACK.",
+    "backward": "Vom ACK zurück über confirm zum terminalen Header und beiden Digests. ACK enthält Job und Request, keine Löschgarantie.",
+    "positive": "proben.mjs B02 wiederholtes confirm mit neuem Store liest dieselbe Quittung. Falscher Ergebnisdigest scheitert.",
+    "negative": "404/405 toleriert, fehlendes optionales ACK lässt Import bestehen. Volle Quittungsablage ergibt HTTP 400 wie Eingabefehler.",
+    "judgment": "FINDING",
+    "next": "Q2 nach record Antwort verlieren und mit vollem Store fortsetzen. Ergebnis einmal lesbar, ACK separat pending, Speicherfehler unterscheidbar.",
+    "reuse": "IMPROVE Transportdiagnose, verified import vor Quittung zwingend erhalten.",
+    "K": {
+      "K01": "PASS · Import bei Nova",
+      "K02": "PASS · record zuerst",
+      "K03": "PASS · optionaler Adapter",
+      "K04": "PASS · Legacy ohne ACK",
+      "K05": "FINDING · HTTP-Fehlerliste",
+      "K06": "PASS · Quittungsreplay",
+      "K07": "FINDING · 400 mehrdeutig",
+      "K08": "PASS · Digestpflicht",
+      "K09": "PASS · Kapazität",
+      "K10": "PASS · B02",
+      "K11": "FINDING · Speicher als Eingabe",
+      "K12": "PASS · A23-P051 Z40-42"
+    }
+  },
+  {
+    "id": "Q5-B03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A12-P007-B03",
+    "sources": [
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "package": "A12-P007",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "210-220"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "package": "A12-P007",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "319-322"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/run-retention.ts",
+        "package": "A12-P007",
+        "oid": "0d9f5809e24bcf81b4d035d23d9064fde76705d8",
+        "lines": "105-160"
+      },
+      {
+        "path": "docs/runtime/buster-run-retention.md",
+        "package": "A23-P051",
+        "oid": "cc6db44ac4b8f8e64a1e7eb46fd365df55875ac0",
+        "lines": "30-58"
+      }
+    ],
+    "links": [
+      "T05-A23-P051-F01"
+    ],
+    "operation": "buster-delivery-receipt.v1 → Sammlung von Job und Runtime",
+    "forward": "Sweep nimmt terminales updatedAt, Schutzmenge und quiescent. Receipt vor rm, deletedAt danach.",
+    "backward": "Vom fehlenden Verzeichnis zurück zu deletedAt und deliveredAt. Ohne Header kann unvollständiges Receipt erneut bereinigt werden.",
+    "positive": "proben.mjs B02 geschützte und nicht ruhende Jobs bleiben. Nach bestätigter Lieferung löscht der nächste Sweep.",
+    "negative": "Ohne ACK bei retain_days=2 nach zwei Tagen gelöscht, Standard nach 14. deliveredAt bleibt null. Anleitung Z36 verschweigt Vorziehung.",
+    "judgment": "FINDING",
+    "next": "Q2 Abbruch nach erstem rm, erneuter Sweep ohne Header, beide Verzeichnisse weg und genau ein Receipt bis Ablauf. Vorher unbestätigte Datenfrist entscheiden.",
+    "reuse": "IMPROVE Frist eindeutig machen. Ohne Receipt geht spätere Unterscheidung verloren.",
+    "K": {
+      "K01": "PASS · Buster sammelt",
+      "K02": "PASS · Policy vor Default",
+      "K03": "PASS · Job und Runtime",
+      "K04": "FINDING · Fälligkeit zweimal",
+      "K05": "FINDING · Frist zentralisieren",
+      "K06": "PASS · Receipt zuerst",
+      "K07": "PASS · held sichtbar",
+      "K08": "PASS · Pfadtyp geprüft",
+      "K09": "PASS · 14 Tage Replay",
+      "K10": "PASS · B02",
+      "K11": "FINDING · Daten vor ACK weg",
+      "K12": "FINDING · Z36"
+    }
+  },
+  {
+    "id": "Q5-C01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A09-P005-C01",
+    "sources": [
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/adapter.ts",
+        "package": "A09-P005",
+        "oid": "2aad57f2f6256bdcd9bbded33bc8c870e07f208b",
+        "lines": "27-67"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/binding.ts",
+        "package": "A09-P005",
+        "oid": "7fa0b710d2220526f562b115d3b7f8c65ec1bc9f",
+        "lines": "23-41"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/demo-readiness.go",
+        "package": "A20-P015",
+        "oid": "07eaf36881de13d0ab38484b9c8df7595c3de714",
+        "lines": "180-232"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/demo-readiness.go",
+        "package": "A20-P015",
+        "oid": "07eaf36881de13d0ab38484b9c8df7595c3de714",
+        "lines": "256-280"
+      }
+    ],
+    "links": [
+      "S1-A09-P006-F02"
+    ],
+    "operation": "demo-ready-intent.v1 → demo-readiness.v2 → demo-ready-commit.v1",
+    "forward": "Nach Operator-Lookup exakt gebundene Bytes speichern, nur erster Aufruf sendet Mutation. Controller patcht Status mit resourceVersion und liest zurück.",
+    "backward": "Nova fordert Status mit UID und requestId, bindet Antwort an Body. Status ohne passende Ready-Lease reicht nicht.",
+    "positive": "A20-P015 AC15-B verlorener Ready-ACK im HTTP-Modell ohne zweite Mutation.",
+    "negative": "Abbruch nach Intent vor Sendung führt nur zu Status. Negativer Lookup klärt verspätete Verarbeitung nicht. Zukunftszeit separat A09-P006.",
+    "judgment": "BLOCKED",
+    "next": "D1 A09-P006/K06 und D3 A20-P015/K11. Neustart vor POST sowie nach PATCH vor ACK im Testnamespace, UID und Generation abgleichen, genau eine Wirkung und Quittung oder explizit ungeklärt.",
+    "reuse": "KEEP Statuslesung, VERIFY dauerhafte Auflösung der Sendelücke.",
+    "K": {
+      "K01": "PASS · Nova und Controller",
+      "K02": "PASS · Intent vor POST",
+      "K03": "PASS · Operatorbeleg",
+      "K04": "PASS · Recovery liest",
+      "K05": "PASS · getrennte Adapter",
+      "K06": "BLOCKED · Prozessgrenze D3",
+      "K07": "PASS · Intent-Konflikt",
+      "K08": "PASS · UID und Version",
+      "K09": "PASS · 16 KiB und Timeout",
+      "K10": "PASS · AC15-B",
+      "K11": "FINDING · Zeitobergrenze AC-006-E, Readback offen",
+      "K12": "PASS · Ready getrennt A09-P006 K12"
+    }
+  },
+  {
+    "id": "Q5-C02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A20-P016-C02",
+    "sources": [
+      {
+        "path": "cmd/buster-namespace-controller/exposure-generation.go",
+        "package": "A20-P016",
+        "oid": "82e8ae27b98d070dd15ed7ad1f544c66dc9f0d42",
+        "lines": "21-93"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/demo-readiness-lifecycle.go",
+        "package": "A20-P015",
+        "oid": "8312aea898b5bd6497043c4e12315beb3c2128e6",
+        "lines": "82-115"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/demo-readiness-lifecycle.go",
+        "package": "A20-P015",
+        "oid": "8312aea898b5bd6497043c4e12315beb3c2128e6",
+        "lines": "164-185"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/main.go",
+        "package": "A20-P016",
+        "oid": "4b7f4a5a5b8a487dd3429493eff9bb38ce1504b0",
+        "lines": "239-258"
+      }
+    ],
+    "links": [
+      "S5-A20-P016-F01"
+    ],
+    "operation": "Exposure-Generation an D → Ingress und Cleanup",
+    "forward": "Lease und Vorgänger prüfen, Claim im Status, bei Abwesenheit POST sonst versionierter PATCH.",
+    "backward": "Ingress-UID und resourceVersion vor Löschen, Claim nach Neulesen nicht lokal vorhanden.",
+    "positive": "A20-P016 AC16-B regulär Ready, abgelaufene Lease gibt Reservierung frei.",
+    "negative": "503 vor und nach Anlage ergibt jeweils einen POST, zwei Folgerunden unresolved. reconcileAll kann nil liefern obwohl beide Statuspatches scheitern.",
+    "judgment": "FINDING",
+    "next": "Q4 beim Besitzerwechsel beide 503-Fälle mit Objektreadback unterscheiden. Nur aktuelle Generation darf aufräumen, alte Route darf nicht verbleiben.",
+    "reuse": "REFACTOR Abgleich der Reservierung, Besitzergrenze behalten.",
+    "K": {
+      "K01": "PASS · Controller",
+      "K02": "PASS · Generation vor Mutation",
+      "K03": "PASS · Kube API",
+      "K04": "FINDING · lokal und Status getrennt",
+      "K05": "FINDING · Reconcile am Claim",
+      "K06": "FINDING · Folgeversuch blockiert",
+      "K07": "FINDING · nil trotz Fehler",
+      "K08": "PASS · UID und Version",
+      "K09": "FINDING · Reservierung bindet",
+      "K10": "PASS · AC16-B",
+      "K11": "FINDING · Status ohne Fortschritt",
+      "K12": "N/A · interner Claim ohne Bedienpfad"
+    }
+  }
+]
