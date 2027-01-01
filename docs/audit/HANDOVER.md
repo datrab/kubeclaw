@@ -2,7 +2,7 @@
 
 Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben. Keine Live-Starts, Produktänderungen oder Eingriffe in fremde Arbeitskopien. D ist fest. Aktuelle Register direkt nutzen. Historische Angaben unten beschreiben den Stand am Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95.
 
-## Koordination · 30.12.2026 · Stand der verlinkten Commits
+## Koordination · 01.01.2027 · Stand der verlinkten Commits
 
 **Phase 2 · 586 von 740 Paketen bestätigt (79,2 %)**. Neun zentral REVIEWED, 420 CROSS_CHECKED auf S1–S5 und 157 CROSS_CHECKED auf T01–T10. Seit ff6104e0 sind 20 Paketbestätigungen und vier Schlussurteile hinzugekommen. [progress.json](progress.json) zeigt den zentral übernommenen Stand. main 09a8fe8d bleibt separat von D.
 
@@ -39,6 +39,10 @@ Die [Zuteilung T01–T10](phase2/auftraege/A22.md) ist für A22 verbindlich. Bei
 157 eindeutige Pakete, 848 Pfade und OIDs, 106’389 Zeilen, 160 Prüfeinheiten. Berichte und Register gegen Sollbestand abgeglichen. Alle 1’884 K-Werte und BLOCKED-Listen stimmen mit den Statusdateien überein. 1’115 PASS, 589 FINDING, 99 BLOCKED, 81 N/A. 255 eindeutige Befund-IDs (19 P1, 207 P2, 29 P3). Keine Änderungen der Berichte seit den 44 referenzierten Gruppenständen. Nach den Schlussprüfungen nur Status und bei T09 zusätzlich das Schlussprotokoll. Alle zehn Branches ändern ausschliesslich eigene Auditpfade.
 
 **Offen bleibt DELIVERY-E2E-001.** Die zehn Teilregister betreffen denselben Vorgang. T02 führt konkrete Paketverweise im Feld audit_link. Bei der Konsolidierung als einen offenen Vorgang mit allen Nachweisen erhalten. Für die tatsächliche Auslieferung fehlt die durchgängige Verbindung von Freigabe, Image-Digest und beobachteter externer Wirkung derselben Revision.
+
+**Kontrollstand 01.01.2027.** Main und alle 18 S-/T-Stände seit 4b9d1fab unverändert. In 586 Berichten sind 3’385 Inventarobjekte mit OIDs und 7’032 Originalbewertungen erfasst (3’942 PASS, 2’231 FINDING, 606 BLOCKED, 253 N/A). Die Vorschläge aus S6 und S8 separat halten. Keine vollständige technische Wiederholung. Für A23 und A24 verbleiben 511 Dateien in 154 Paketen mit 469 Prüfeinheiten. A23 allein enthält 447 Einheiten, daher Aufwand nach Einheiten und Dateityp planen.
+
+**S8-Prüfumfang.** 253 N/A in 158 Paketen, davon 172 Urteile in A01–A21 und 81 in A22. Nach Kriterien K09 109, K06 68, K08 45, K12 14, K07 10, K02 6 und K04 1. Bei A22-P022, P037 und P077 bestätigt der Quellabgleich an D synchrone Kindprozesse ohne eigenen Timeout. Bei A09-P010/K09 zusätzlich die rekursive Dateisuche und das vollständige Einlesen pro Datei gegen den tatsächlichen Aufrufer prüfen. Keine automatische Umwertung. AC-010-B an D lokal wiederholt. In einem temporären Verzeichnis mit unverändertem tests/package-boundary.test.mjs aus skills/nova/plugins/preflight-contract liefert node für leeres src und für src/a.ts mit export const OK = 1 jeweils ok und Exit 0, bei command.execute() Exit 1. Bestätigung des bestehenden Befunds, kein zusätzlicher Fehler und keine Aussage über den Gesamtbuild.
 
 **Nächste S8-Runde nach der Pause.** Alle 81 N/A-Urteile aus A22 und sämtliche bisherigen N/A aus A01–A21 einzeln an D gegen CHECKLIST.md prüfen. Ziel sind null unbegründete N/A. Je Paket und Kriterium die Nichtanwendbarkeit belegen oder eine Neubewertung mit Nachweis bzw. offener Nachweisfrage vorschlagen. Bei A22-P022, P037 und P077 insbesondere K09 prüfen. Fehlende Leistungsvorgaben allein rechtfertigen kein N/A. Wirksame Fristen im aufrufenden Runner, Abbruch und Bereinigung der Kindprozesse berücksichtigen. Sollmenge, Bestätigungen und Korrekturvorschläge im bestehenden S8-Verfahren unabhängig abgleichen. Originalurteile erhalten.
 
