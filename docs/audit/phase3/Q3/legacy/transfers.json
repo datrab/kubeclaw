@@ -155,7 +155,7 @@
     "reverse": "Unveränderter Ausgangsbaum und vollständige Kinder nach Move sind am Editor beobachtbar.",
     "contract": "node.move an D, Spike root/revision und Studio DesignDocument v1 mit baseRevision. Kein Verschieben in eigene Nachkommen.",
     "actual": "Aktiver Vertrag prüft containsNode vor splice. Spike entfernt zuerst und hängt an den getrennten Teilbaum.",
-    "probe": "AC-Z-PUCK und Bestandstest skills/prism/tests/domain.test.mts 39–59. root(a(b),c), a nach c erhält b. a nach b → Spike nur c, aktiv Ablehnung vor Mutation. Node 24.24.0, Domain 12 Tests bestanden, AJV 8.21.0 statt Lock 8.20.0.",
+    "probe": "probe.mjs mit schemafähigen aa(bb),cc. aa nach cc erhält bb in beiden, aa nach bb lässt nur cc im Spike zurück und wirft aktiv vor Mutation. AC-Z-PUCK verwendet kürzere IDs, für DesignDocument v1 schon formal ungültig. Domain 12/12 mit AJV 8.20.0.",
     "verdict": "FINDING",
     "reuse": "KEEP aktiven Vorabcheck und atomare Kopie. REFACTOR Spike nur bei tatsächlicher Übernahme.",
     "risk": "Datenverlust trotz höherer Revision",
@@ -175,7 +175,7 @@
       "PASS aktive Fehlermeldung",
       "N/A reine Baumoperation ohne externen Zugriff",
       "FINDING wiederholte Baumsuche beim Kopieren im Spike",
-      "PASS Domain 12/12 mit Versionsgrenze",
+      "PASS Domain 12/12 am Lock",
       "FINDING Move nicht austauschbar",
       "N/A kein Bedien- oder Promptvertrag im Baumschnitt"
     ]
@@ -214,6 +214,254 @@
       "FINDING P019 ohne Speicherrundlauf",
       "FINDING Patch verliert Löschabsicht",
       "N/A kein Prompt am Spike-Übergang"
+    ]
+  },
+  {
+    "id": "Q3-L07",
+    "owner": "Q3",
+    "ac": "AC-Q3-L07",
+    "source": "skills/prism/studio/app.tsx:189-210",
+    "target": "skills/prism/storage/index.ts:262-291",
+    "forward": "onChange L776 → puck-adapter.ts 204–287 → commit → control-server.ts 430–441",
+    "reverse": "Revision +1 und Parent-ID verlangen aktuelle Revision und Domain-Anwendung vor bedingtem UPDATE",
+    "contract": "DesignDocument v1. DEV lokal, sonst POST operations mit CSRF, kein Schreiben bei unveränderter Projektion.",
+    "actual": "Projection → Heading.text → node.props.set, aktive Domain bewahrt level. Repository koppelt Revision, Operation und CAS transaktional.",
+    "probe": "probe.mjs mit minimal-web. Gleiches Heading → null. Services → content Services, level 1. Bestand domain.test.mts verwirft veraltete baseRevision. Kein SQL-Lauf.",
+    "verdict": "PASS",
+    "reuse": "KEEP semantisches Delta statt Vollersatz für partielle Feldedits",
+    "risk": "Beim Wechsel auf vollständigen Ersatz gingen nicht projizierte Attribute verloren.",
+    "next": "P4 zwei Editoren auf gleicher Revision, zweiter Konflikt ohne neue Zeile, nach Antwortverlust reload mit einer Änderung. Q5 prüft SQL.",
+    "findings": [],
+    "issues": [],
+    "k": [
+      "PASS Domäne und Speicher getrennt",
+      "PASS DEV explizit",
+      "PASS REST-Route belegt",
+      "PASS gemeinsames applyOperation",
+      "PASS UI kennt keine SQL-Details",
+      "PASS bedingtes UPDATE im Code",
+      "PASS Konflikt wirft",
+      "PASS CSRF im Request, keine Betriebszusage",
+      "BLOCKED A15-P008/K09 Baumgrösse offen",
+      "PASS Rundlauf lokal",
+      "PASS Level bleibt",
+      "N/A interne Feldabbildung ohne eigenen Bedienbefehl"
+    ]
+  },
+  {
+    "id": "Q3-L08",
+    "owner": "Q3",
+    "ac": "AC-Q3-L08",
+    "source": "skills/prism/openclaw-plugin/index.mjs:22-28",
+    "target": "skills/prism/server/control-server.ts:247-252",
+    "forward": "agent-prompt.mjs 10 → prism_request_design_set",
+    "reverse": "control/agent-chat.ts 35–50 bindet Kindjob an bestehendes Chat-Fence",
+    "contract": "POST v1/agent/chat-design-set. jobId und fence, Antwort 202 plus Kindjob. URL config vor ENV vor localhost.",
+    "actual": "Eigener registrierter Chat-Befehl, kein Alias für Speicherung. Bei fehlendem SPIFFE lehnt Control ab.",
+    "probe": "probe.mjs Transportstub aller drei Tools. JSON 200 liefert Objekt, Nicht-JSON 200 liefert reguläres error-Objekt statt Ablehnung. 503 wirft. 202 ist laut Code ebenfalls response.ok.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE gemeinsame Antwortprüfung vor textResult",
+    "risk": "Verwechslung von eingeplant und gespeichert",
+    "next": "P4 202, defekte Antwort und Antwortverlust nach Queue. Kindjob genau einmal, Status über Job-ID. Q6 README 3–7 um drittes Tool ergänzen.",
+    "findings": [
+      "S1-A15-P012-F01",
+      "S1-A15-P012-F02",
+      "S1-A15-P012-F03"
+    ],
+    "issues": [
+      "DOC-AP08-PRISM-TOOL-LIMITS-004"
+    ],
+    "k": [
+      "PASS Chat plant",
+      "PASS URL-Vorrang",
+      "PASS Toolname im Prompt",
+      "PASS gemeinsames post",
+      "PASS eigener Chat-Handler",
+      "BLOCKED Replay über Prozessgrenze A15-P012/K06",
+      "FINDING HTTP 200 als error",
+      "BLOCKED A15-P012/K08 Trust am Ziel",
+      "FINDING kein lokales Limit",
+      "PASS Stub ohne Gateway",
+      "FINDING Antwort ungeprüft",
+      "FINDING README nennt zwei"
+    ]
+  },
+  {
+    "id": "Q3-L09",
+    "owner": "Q3",
+    "ac": "AC-Q3-L09",
+    "source": "skills/prism/openclaw-plugin/index.mjs:29-63",
+    "target": "skills/prism/server/control-server.ts:253-272",
+    "forward": "prism_create_design_set → requirePreferenceGeneration → createDirectionSet",
+    "reverse": "Materialität in directions/index.ts 13,24–37 wird vor Speicherung verlangt",
+    "contract": "POST v1/agent/design-sets. Drei verschiedene Schlüssel und drei materiell verschiedene Dokumente pro Projekt und Generation.",
+    "actual": "Anzahl und Schlüssel erneut serverseitig geprüft. Der Featurevergleich zählt View-IDs als Pfadbestandteil.",
+    "probe": "S1-A15-P007-F01 am Vergleich nachvollzogen. Identische Eingabe → Distanz 0 und Ablehnung. Nur View-Key anders → zusätzliche ungleiche root-Pfade können die Schwelle 3 erreichen. Transport separat probe.mjs.",
+    "verdict": "FINDING",
+    "reuse": "KEEP unabhängige Serverprüfung, IMPROVE semantischen Abstand",
+    "risk": "Drei formal gültige Varianten ohne erkennbare Wahl",
+    "next": "P4 gleiche Ansichten mit umbenannten Keys ablehnen, drei visuell unterscheidbare Entwürfe derselben Generation speichern.",
+    "findings": [
+      "S1-A15-P007-F01",
+      "S1-A15-P012-F02"
+    ],
+    "issues": [
+      "DOC-AP08-PRISM-TOOL-LIMITS-004"
+    ],
+    "k": [
+      "PASS Control prüft",
+      "PASS Projekt vor Übernahme",
+      "PASS Generation verlangt",
+      "PASS Kardinalität beidseitig sinnvoll",
+      "FINDING Distanz hängt von Bezeichnern ab",
+      "BLOCKED Antwortverlust A15-P012/K06",
+      "PASS Diversity-Gate wirft",
+      "PASS Peerprüfung vor Body",
+      "BLOCKED A15-P007/K09 Dokumentbudget offen",
+      "PASS gleiches Dokument als Negativfall",
+      "FINDING IDs statt Aussehen",
+      "PASS Prompt 19 verlangt Tool"
+    ]
+  },
+  {
+    "id": "Q3-L10",
+    "owner": "Q3",
+    "ac": "AC-Q3-L10",
+    "source": "skills/prism/openclaw-plugin/index.mjs:65-86",
+    "target": "skills/prism/server/control-server.ts:275-290",
+    "forward": "prism_apply_revision → repository.replace",
+    "reverse": "Aktuelle Revision und Projekt werden gegen Dokument und Job geprüft",
+    "contract": "POST v1/agent/revisions. Vollständiges Dokument, erwartete Revision +1. Chat verwendet job.id statt Lernereignis.",
+    "actual": "Chat und normale Revision teilen den Writer. Nur letztere benötigt die passende Präferenzgeneration.",
+    "probe": "Statisch weil kein laufendes Control. Solleingabe n+1 passiert L288, n+2 scheitert vor replace. probe.mjs zeigt reguläre Antwort bei beschädigtem JSON.",
+    "verdict": "FINDING",
+    "reuse": "KEEP getrennte Herkunft und gemeinsamen Writer, IMPROVE Transport",
+    "risk": "Durch erneuten Aufruf nach unlesbarer Antwort kann der Nutzer den Commitstatus verlieren.",
+    "next": "P4 nach Commit Antwort unterbrechen, Revision und Fence abgleichen, kein zweiter Commit und keine Präferenz bei Chat.",
+    "findings": [
+      "S1-A15-P012-F01",
+      "S1-A15-P012-F02"
+    ],
+    "issues": [
+      "DOC-AP08-PRISM-TOOL-LIMITS-004"
+    ],
+    "k": [
+      "PASS Writer im Control",
+      "PASS Jobtyp entscheidet",
+      "PASS Prompt 11–12",
+      "PASS ein replace",
+      "PASS Erweiterung über Tool",
+      "BLOCKED A15-P012/K06 Replay offen",
+      "FINDING HTTP 200 Fehlerwert",
+      "PASS Projektvergleich L281",
+      "FINDING Toolfrist fehlt",
+      "PASS Stub und Revisionstest statisch getrennt",
+      "FINDING Erfolg unbestimmt",
+      "PASS README 7 nennt Revision"
+    ]
+  },
+  {
+    "id": "Q3-L11",
+    "owner": "Q3",
+    "ac": "AC-Q3-L11",
+    "source": "skills/prism/studio/app.tsx:167-174",
+    "target": "skills/prism/studio/design-round-client.ts:35-45",
+    "forward": "Reload → completeRound",
+    "reverse": "Entfernen des pending-Schlüssels verlangt Generation und volle Runde wie im Polling",
+    "contract": "Studio an D. Pending erst bei drei passenden Richtungen aufheben.",
+    "actual": "Polling prüft drei, Reload delegiert an nichtleere Teilmenge mit gleicher generation_id.",
+    "probe": "Ein passender Datensatz: completeRound entfernt, waitForRound wartet. Drei passende → beide schliessen ab. Leere Liste → beide ohne Abschluss. Statische Verzweigungen.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR gemeinsames Prädikat für Polling und Wiederaufnahme",
+    "risk": "Wiederaufnahme geht vor dritter Variante verloren.",
+    "next": "P4 nach erster Variante neu laden, Schlüssel bis drei gültige verschiedene Richtungen bewahren.",
+    "findings": [
+      "S5-A15-P022-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Studio verwaltet Pending",
+      "FINDING Eintrag statt drei",
+      "PASS Reload-Einstieg",
+      "FINDING zweite Abschlussregel",
+      "FINDING beide Zweige ändern",
+      "FINDING zu frühes Entfernen",
+      "PASS Superseded-Fehler im Polling",
+      "N/A kein neuer Berechtigungsentscheid im lokalen Prädikat",
+      "PASS 30 Versuche Standard",
+      "BLOCKED A15-P022/K10 echter Reload ausstehend",
+      "FINDING Teilmenge genügt",
+      "N/A interner Wiederanlauf ohne eigenen Prompt"
+    ]
+  },
+  {
+    "id": "Q3-L12",
+    "owner": "Q3",
+    "ac": "AC-Q3-L12",
+    "source": "skills/prism/server/native-worker-host.ts:12-31",
+    "target": "skills/prism/engine/worker-binding.ts:15-49",
+    "forward": "WorkerAttemptExecutor → worker-operation.ts 68 → executePrismOperation",
+    "reverse": "engine/index.ts 125–175 verlangt konkrete Operation, Eingaben und Approval",
+    "contract": "WorkerEnvelope v3 → kubeclaw.prism-design-engine@1. Nur fünf Operationen mit passendem Schema.",
+    "actual": "Host setzt DeterministicDesignProvider fest ein. OpenAICompatibleDesignProvider (design-providers.ts 38 ff.) existiert, hier keine Umschaltung. Worker prüft Namen vor Engine, direkter Restzweig behandelt unbekanntes als publish.",
+    "probe": "Statischer Vergleich mit gültigem Dokument, approved true. publish erzeugt Manifest. Fremdname scheitert am Binding L29, direkter Pfad kann publish erreichen (S1-A15-P009-F01). Kein Beleg einer externen Publikation.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR expliziten Publish-Zweig, KEEP Eingangs- und Ergebnisvalidator",
+    "risk": "Ein Providerwechsel ohne Wirkung oder versehentliche Manifestbildung",
+    "next": "P4 registrierte und direkte Operation mit identischer Eingabe, unbekannt beidseits abweisen. Q4 prüft tatsächlich gewählten Provider je Host.",
+    "findings": [
+      "S1-A15-P017-F01",
+      "S1-A15-P009-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Host wählt Provider",
+      "PASS keine implizite Modelwahl",
+      "PASS WorkerOperation delegiert",
+      "FINDING Zulassung divergiert",
+      "FINDING Operation an mehreren Stellen",
+      "BLOCKED Versuchsquittung nur provisorisch L26, Q5",
+      "PASS unsupported im Binding",
+      "BLOCKED A15-P017/K08 Hostrolle offen",
+      "PASS Stdin begrenzt",
+      "PASS separate Eingangspfade erkennbar",
+      "FINDING direkter Restzweig",
+      "BLOCKED A15-P017/K12 Providerbeschreibung abgleichen"
+    ]
+  },
+  {
+    "id": "Q3-L13",
+    "owner": "Q3",
+    "ac": "AC-Q3-L13",
+    "source": "skills/prism/server/worker-lifecycle.ts:45-64",
+    "target": "skills/prism/server/worker-service.ts:28-36",
+    "forward": "Admission → Handler → serveReadiness L72–87",
+    "reverse": "Reserve wird nur für körperlose GET-Proben gewährt",
+    "contract": "Worker an D. Proben- und Bearbeitungsregel für /ready sollen übereinstimmen.",
+    "actual": "Admission prüft Methode und Body. Bei freier Kapazität prüft der Handler nur URL, dann native.ready und bei HMAC Datenbank.",
+    "probe": "GET leer erhält Reserve. POST /ready bei freiem Platz kann ebenfalls ready liefern, bei ausgeschöpfter Grundkapazität keine Reserve. Statische Zweige mit betriebsbereitem Host.",
+    "verdict": "FINDING",
+    "reuse": "KEEP D06 reservierte Kapazität, IMPROVE ein gemeinsames Probenprädikat",
+    "risk": "Bei Last könnten reguläre Prozesse Readiness verdrängen.",
+    "next": "P4 volle Grundkapazität, GET erreichbar, falsche Methode eindeutig zurückweisen, nach Abbruch kein belegter Slot.",
+    "findings": [
+      "S3-A15-P019-F01",
+      "S3-A15-P025-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Admission zählt",
+      "FINDING Methode nur vorn",
+      "PASS Handler delegiert",
+      "FINDING zweite URL-Regel",
+      "FINDING Änderung in zwei Dateien",
+      "PASS finally löscht aktive Arbeit",
+      "PASS 503 mit Ursache",
+      "BLOCKED A15-P019/K08 Live-Grenze",
+      "PASS Reserve additiv",
+      "BLOCKED A15-P019/K10 Probe unvollständig",
+      "FINDING POST abhängig von Last",
+      "N/A interne Probenklassifikation, Deployment Q4"
     ]
   }
 ]
