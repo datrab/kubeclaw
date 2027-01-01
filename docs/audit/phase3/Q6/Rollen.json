@@ -11,7 +11,8 @@
    "charts/kubeclaw/templates/deployment.yaml:1317-1320",
    "gitops/production/selection.json:1-3",
    "releases/gitops/runtime-52357462678-1/nova/resources.yaml:249-280",
-   "releases/gitops/runtime-52357462678-1/nova/resources.yaml:4682-4691"
+   "releases/gitops/runtime-52357462678-1/nova/resources.yaml:4682-4691",
+   "docs/use/ops-environment.md:287-289"
   ],
   "findings": [],
   "issues": [
@@ -20,8 +21,8 @@
   "operation": "Start oder Rollout. Welche Nova-Anweisungen erreichen den Workspace?",
   "forward": "workspace.enabled vor Einzelwert, danach overrideOnRestart oder fehlende Datei. Sieben optionale Markdown-Dateien.",
   "reverse": "Vom Gateway-Arbeitsverzeichnis zurück zum Sync und zur ausgewählten Ressourcenliste. Nur die Datei auf dem Volume kann diese Vorlage als Kontext bereitstellen.",
-  "probe": "Statischer Manifestvergleich und isolierter Sync. Bei vorhandenem alten AGENTS.md mit neuer Quelle muss override=false alt und true neu erhalten. Ohne Quelle darf kein Text aus Values erscheinen.",
-  "observed": "Beide Nova-Werte deaktivieren die Projektion. Kein /init-workspace-Mount im selektierten Render. Kopierschleife lässt alte Dateien ohne Quelle selbst bei override=true stehen. Kein Beleg für leeren Workspace.",
+  "probe": "Statischer Manifestvergleich und isolierter Sync. Bei vorhandenem alten AGENTS.md mit neuer Quelle muss override=false alt und true neu erhalten. Ohne Quelle darf kein Text aus Values erscheinen. Bei vorhandener Quelldatei und override=false, overrideOnRestart=true entscheidet ausschliesslich letzteres. Ohne Quelle bleibt der alte Bestand.",
+  "observed": "Beide Nova-Werte deaktivieren die Projektion. Kein /init-workspace-Mount im selektierten Render. Kopierschleife lässt alte Dateien ohne Quelle selbst bei override=true stehen. Kein Beleg für leeren Workspace. Q6-R01. Runbook Z288 nennt workspace.override=false. Chart liest workspace.overrideOnRestart. Übereinstimmende false-Defaults können die Verwechslung verdecken.",
   "next": "Q4/D2 und Phase 4 brauchen bereinigte Dateidigests und einen autorisierten Gateway-Kontextnachweis je Rolle vor und nach Rollout. Manifest und Zweigprüfung ersetzen die Session nicht. Bis dahin keine Annahme einer gelesenen Rollenregel.",
   "reuse": "VERIFY · Persistenzschutz erhalten. Bei Änderung ohne Herkunftsprüfung droht Überschreiben lokaler Regeln.",
   "K": [
@@ -36,7 +37,7 @@
    "N/A kein Modellaufruf im Init",
    "PASS Alt/Neu-Fall isolierbar",
    "BLOCKED effektiver Gateway-Kontext fehlt",
-   "PASS Vorlage nur als bedingte Anweisung lesbar"
+   "FINDING Runbook nennt workspace.override statt workspace.overrideOnRestart"
   ],
   "verdict": "BLOCKED",
   "owner": "Q6",

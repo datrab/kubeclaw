@@ -1482,7 +1482,7 @@
   "version": "D",
   "refs": [
    "docs/use/ops-environment.md:280-290",
-   "charts/kubeclaw/templates/deployment.yaml:1358-1367",
+   "charts/kubeclaw/templates/deployment.yaml:1358-1367,1532-1536,1720-1727",
    "charts/kubeclaw/files/ops-mcp/client.mjs:5-7,34-39",
    "charts/kubeclaw/values.yaml:563-565"
   ],
@@ -1491,9 +1491,9 @@
   "forward": "Anleitung bietet zusätzlich CLI-Diagnose an.",
   "reverse": "CLI verwendet process.env. Deployment setzt OPS_MCP_URL nur bei aktivem opsMcp.",
   "expected": "Leser muss die Voraussetzung vor dem Diagnosebefehl erkennen.",
-  "actual": "Q6-D39. Bei Chartdefault ohne zusätzliche Quelle fehlt die Variable. URL-Konstruktion verlangt expliziten Wert. Kein Shell-Default.",
-  "probe": "Statisch list gegen call und aktiv gegen deaktiviert. Lokale URL-Konstruktion für undefined, leeren String und synthetisches HTTPS-Ziel, keine Requests.",
-  "next": "Q4 vor CLI-Aufruf deaktiviert erkennbar melden. Getrennt nachweisen, dass nur bei beabsichtigtem Ziel die Diagnose beginnt.",
+  "actual": "Q6-D39. Bei Chartdefault wird bereits der Client unter /opt/ops-mcp-client nicht über diesen Mount geliefert. Auch die URL-Projektion entfällt. Unabhängig davon braucht der erreichbare Client eine explizite URL. Kein Shell-Default.",
+  "probe": "Statisch Volumes, Mount und Umgebung bei beiden Schalterwerten gegen list und call. Isoliert new URL für undefined und leeren String jeweils ERR_INVALID_URL, synthetisches HTTPS-Ziel ergibt dieselbe Adresse. Keine Requests.",
+  "next": "Q4 vor dem Befehl Aktivierung und Verfügbarkeit des Clients prüfen. Bei deaktiviertem Chart keine Diagnose über diesen Mount anweisen. Bei aktivierter Variante URL aus derselben Auswahl prüfen.",
   "reuse": "IMPROVE Voraussetzungen unmittelbar am CLI-Beispiel. Sonst Ausfallmeldung trotz bewusst deaktiviertem Connector.",
   "K": [
    "PASS Container liefert",
