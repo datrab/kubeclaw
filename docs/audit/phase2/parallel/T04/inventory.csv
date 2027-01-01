@@ -1,0 +1,59 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+docs/decisions/README.md,100644,blob,0ec0898cf918d746338723fbd04812135c836259,3714,58,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/decisions/acceptance.md,100644,blob,196c864832727ee798469f604eebe5d757eb849f,4246,82,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/decisions/core-and-plugins.md,100644,blob,a1595fcf96a40738fd6e59967751d9d98ed8bb57,48116,350,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/decisions/echo.md,100644,blob,7f665f2b21059b9856ff001c1428c062be953914,27775,288,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/decisions/implementation.md,100644,blob,9f923a82e507e13ec5996ca00b683e6b7d16596a,14298,145,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/decisions/prism.md,100644,blob,e064093e8ce870d960328685ee6ff215d1ae0d57,15470,147,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/decisions/runtime-and-operations.md,100644,blob,8330d77c566aad53a1dbb416a5bd63e3d625c307,40236,418,A23,DOC,docs/decisions,A23-P010,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/platform/README.md,100644,blob,d5fe53fc747b9d48ac27c383498f87453d616052,78688,777,A23,DOC,docs/extend/platform,A23-P019,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/platform/buster.md,100644,blob,ce34581676895a6d9989692172496e2c77cc708c,15149,277,A23,DOC,docs/extend/platform,A23-P019,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/platform/prism.md,100644,blob,e1b9f75215525c7a83c2702a0600cbe7d7a18ad8,38087,567,A23,DOC,docs/extend/platform,A23-P019,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.command-runner.md,100644,blob,462418b774477c60c831a6a48a220b775b95a4e1,7390,143,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.container-build.md,100644,blob,100a3cbfce7490eb730d5cc0b5a09d920559a1d8,7253,150,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.coverage-budget.md,100644,blob,a46011f3a0aaec801bc336b03a7a1d38e9f08f41,7660,154,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.delivery-lint.md,100644,blob,d8b1a6f518d517cda04f3b8bf49c7c6bc84a60fe,7862,144,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.demo-auth-smoke.md,100644,blob,5e6ed03a8bee8b83e63904a47002ab34e2aa7f86,7503,158,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.demo-handoff.md,100644,blob,324d4ed1984d90b4aed570552bebb98206aad576,12982,248,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.direct-command.md,100644,blob,ae2fb3edacdd083f1a6e4cb5f297682dbc43556b,10868,168,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.git-workspace.md,100644,blob,08e21df5ed4f457438487fe1a7892b37fe4a1243,7818,144,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.http.md,100644,blob,c4f99dfb6388cfeaf4069d736c43edc857226338,7285,155,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.human-approval.md,100644,blob,5e1769b392178fbf0286031daaeb9881d849fa78,10353,181,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.implementation-agent.md,100644,blob,84df9b2a98e7285f253b01075636c40ed29632be,8331,144,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/extend/plugin-catalogue/kubeclaw.junit-report.md,100644,blob,02c28ea68de1f83fa105be830c7707a24c8b17e8,6320,136,A23,DOC,docs/extend/plugin-catalogue,A23-P021,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/reference/common-errors-nova.md,100644,blob,a5771b9682420174a214a26c7a407ae06ec18395,137568,1473,A23,DOC,docs/reference,A23-P032,CLASSIFIED,PENDING_REVIEW,siehe A23-P032.md,siehe A23-P032.md,A23-P032.md
+docs/reference/events.md,100644,blob,e44ecb4d65afd7f11ce080ec94ae14a03f00375f,2688818,32591,A23,DOC,docs/reference,A23-P039,CLASSIFIED,PENDING_REVIEW,siehe A23-P039.md,siehe A23-P039.md,A23-P039.md
+docs/reference/sdk.md,100644,blob,241cb9457d4fc2530668fb2ba82dbaaba7162180,54621,440,A23,DOC,docs/reference,A23-P047,CLASSIFIED,PENDING_REVIEW,siehe A23-P047.md,siehe A23-P047.md,A23-P047.md
+docs/reference/service-routing.md,100644,blob,ad0dd5583e3fc161b3b5ab8c8240704811a9d61f,21650,147,A23,DOC,docs/reference,A23-P049,CLASSIFIED,PENDING_REVIEW,siehe A23-P049.md,siehe A23-P049.md,A23-P049.md
+docs/reference/stores-and-retention.md,100644,blob,3cbc674b49122349291c3bb0995505b89b9e6db5,29124,239,A23,DOC,docs/reference,A23-P049,CLASSIFIED,PENDING_REVIEW,siehe A23-P049.md,siehe A23-P049.md,A23-P049.md
+docs/reference/verification-commands.md,100644,blob,b4ff920bb0496bb47937d6ce6f1c8be3d6595cd7,2442,43,A23,DOC,docs/reference,A23-P049,CLASSIFIED,PENDING_REVIEW,siehe A23-P049.md,siehe A23-P049.md,A23-P049.md
+docs/reference/worker-profiles-and-roles.md,100644,blob,23980d49c5bbf34fe8c470001bbfbb013a09372e,16722,262,A23,DOC,docs/reference,A23-P049,CLASSIFIED,PENDING_REVIEW,siehe A23-P049.md,siehe A23-P049.md,A23-P049.md
+docs/status/evidence/buster-trivy-20261109/studio-base-followup.json,100644,blob,cc024079278eb3025fb07bcd08e3bfda6aba8479,1762,43,A23,CONFIG,docs/status/evidence/buster-trivy-20261109,A23-P056,CLASSIFIED,PENDING_REVIEW,siehe A23-P056.md,siehe A23-P056.md,A23-P056.md
+docs/status/evidence/pr13-main-merge-20261109/autoreview.json,100644,blob,55ceb55da5d1849eddb7af6ce4d042d8ac105753,574,6,A23,CONFIG,docs/status/evidence/pr13-main-merge-20261109,A23-P056,CLASSIFIED,PENDING_REVIEW,siehe A23-P056.md,siehe A23-P056.md,A23-P056.md
+docs/understand/deployment-and-trust.md,100644,blob,91c8186cd49ae5ff146ed4de8fc57dd55787f16e,39757,620,A23,DOC,docs/understand,A23-P065,CLASSIFIED,PENDING_REVIEW,siehe A23-P065.md,siehe A23-P065.md,A23-P065.md
+docs/understand/echo.md,100644,blob,3cf183ad9e2fc56c4c30947c31ebfcd52f963fd0,66114,878,A23,DOC,docs/understand,A23-P065,CLASSIFIED,PENDING_REVIEW,siehe A23-P065.md,siehe A23-P065.md,A23-P065.md
+docs/understand/forge.md,100644,blob,abda430736b4a9ee023ca2d73389146d6f60f56f,37787,509,A23,DOC,docs/understand,A23-P065,CLASSIFIED,PENDING_REVIEW,siehe A23-P065.md,siehe A23-P065.md,A23-P065.md
+docs/understand/plugin-runtime.md,100644,blob,5185c21fb51f75d0e267458776f2e7345975f931,79354,1079,A23,DOC,docs/understand,A23-P068,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/understand/prism-data.md,100644,blob,a523785594b16a8154a4c2eb3b8a80c49a617b08,85962,1289,A23,DOC,docs/understand,A23-P068,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/integrations/familyclaw-argo.md,100644,blob,4218e67de3d85d9a71d93abc4e18c5dd578de4dc,6413,106,A23,DOC,docs/use/integrations,A23-P082,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/integrations/familyclaw-initialization.md,100644,blob,9a4b01ca93732f401017676450e485ba5c10de27,5695,87,A23,DOC,docs/use/integrations,A23-P082,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/prism-studio.md,100644,blob,4dc35074ff028bf6182bd30c8acf5eaa555d1d8a,237228,3133,A23,DOC,docs/use,A23-P080,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/quickstart.md,100644,blob,71222453ff7fb978aaa043658ad6ee0903ea2d39,10585,219,A23,DOC,docs/use,A23-P081,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/recovery.md,100644,blob,a489153db94f17cde9f344f9a531fbacb38f23e3,65717,1165,A23,DOC,docs/use,A23-P081,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/redis-migration.md,100644,blob,ef221ae77498597fa779a14dbea697308b29fdaf,11963,202,A23,DOC,docs/use,A23-P081,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/registry-clients.md,100644,blob,dcdb329774d16c482d95582260325baaa3a7abff,14514,222,A23,DOC,docs/use,A23-P081,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/runtime-releases.md,100644,blob,62dcd7b47af08763a41cd261ad976d264d320c7f,34940,369,A23,DOC,docs/use,A23-P081,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+docs/use/worker-trust.md,100644,blob,7b13ccec569a0737719d19351c6c422a67705781,34551,510,A23,DOC,docs/use,A23-P081,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-api-product-scope.mjs,100644,blob,10a108bf0fba369e3455b40f2f52af46fc0517a2,78070,929,A23,CODE,scripts/docs-api,A23-P099,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-api-python-ast-v1.py,100644,blob,8b7ba316fbd63fe10e29ee2c4748214e9da69459,10321,253,A23,CODE,scripts/docs-api,A23-P099,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-api-python-output-adapter.py,100644,blob,138ead196db62b47c9da9b554a29e3fe65f00638,68479,910,A23,CODE,scripts/docs-api,A23-P099,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-api-receiver-coverage.mjs,100644,blob,fa2af5f176536adba3835074ad89722dfdb0b0ba,4454,67,A23,CODE,scripts/docs-api,A23-P099,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-api-reference.mjs,100644,blob,aa56c67a50c260f8fa2c0571be922d984c19b39d,17582,220,A23,CODE,scripts/docs-api,A23-P099,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-kubernetes-namespace-isolation-receiver-contracts.mjs,100644,blob,edd9de13a212e8115f15c2e4cf0d3455503b98c7,23008,65,A23,CODE,scripts/docs-kubernetes,A23-P118,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-kubernetes-network-receiver-contracts.mjs,100644,blob,bf392668c62ed8489e9f116077e8ef2a2bd851db,70251,208,A23,CODE,scripts/docs-kubernetes,A23-P118,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-kubernetes-node-workloads-receiver-contracts.mjs,100644,blob,bf64f321d8b5d92c641afffd4fb34440f3412e68,55554,411,A23,CODE,scripts/docs-kubernetes,A23-P118,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-kubernetes-pv-selected-receiver-contracts.mjs,100644,blob,dd5d16227ff5212a315fa1fc3a4aa1649fdefe43,22644,138,A23,CODE,scripts/docs-kubernetes,A23-P118,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/vendor/external-helm-charts/8e133a142915f4938328e2524f6262607e41f61e06f15cb06dc3d94f018be341.tgz,100644,blob,40f03ae34ea07afffa95785b6be5ad40cc5b4ebb,326483,,A23,ARCHIVE,scripts/vendor/external-helm-charts,A23-P007,CLASSIFIED,PENDING_REVIEW,siehe A23-P007.md,siehe A23-P007.md,A23-P007.md
+scripts/vendor/external-helm-charts/c2440014df04fdf1b67b53daa4290d7b878584cf4702f9b1b50f51ba64499a6a.tgz,100644,blob,65eb8e7c4369cd12e7ae6bb8e8a7b16e8396aebf,52585,,A23,ARCHIVE,scripts/vendor/external-helm-charts,A23-P007,CLASSIFIED,PENDING_REVIEW,siehe A23-P007.md,siehe A23-P007.md,A23-P007.md
+scripts/vendor/external-helm-charts/cdd1ec39f99c3c506d5b521156d72236ea143c089f50da6b64398f831734829c.tgz,100644,blob,57a2ff038a43a7d66617417f74f44882f6c93c3a,32237,,A23,ARCHIVE,scripts/vendor/external-helm-charts,A23-P007,CLASSIFIED,PENDING_REVIEW,siehe A23-P007.md,siehe A23-P007.md,A23-P007.md
+scripts/vendor/external-helm-charts/d85028c045d06707a852d58be85b025ce338d6dc92751a9db31d26c28155be5b.tgz,100644,blob,3f74a71998f38ce95fd0dfef14a6726532868ff4,91047,,A23,ARCHIVE,scripts/vendor/external-helm-charts,A23-P007,CLASSIFIED,PENDING_REVIEW,siehe A23-P007.md,siehe A23-P007.md,A23-P007.md
