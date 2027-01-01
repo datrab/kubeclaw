@@ -222,3 +222,55 @@ R3T01/A22-P015.md:10–16 T01-A22-P015-F01 T01-A22-P015-F02 T01-A22-P015-F03 · 
 **Vorschlag.** D09 um Plattform und Toolchain je Buildquittung ergänzen. Gemeinsames Versionssoll, unabhängig genehmigte Ausgabe. Syntaxauswertung ohne Quellausführung und Negativfälle unbekannter Felder erhalten. Prüfungen brauchen explizite Fehler und Fristen.
 
 **Abnahme und Rückweg.** AC026-B zweimal sauber pro Plattform bauen, Version und Hash einzeln ändern. AC028 und AC-029-M normal und optimiert mit falscher Erwartung ausführen. Kein grüner Mutant. Bei Drift auf belegtes Versionspaar zurück und neue Artefakte sperren.
+
+# Runde 4 · T01–T03 · S7-AC13
+
+D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Pnnn bezeichnet A23-Pnnn am jeweiligen HANDOVER-Pin aus f5fa8ac1. Die angegebenen Paket-AC samt Werkzeugständen, Pfaden und Zeilen sind Teil des Belegs. Prüfer A verglich D mit GitHub fetch_file und isolierte zwei Funktionskörper in V8 (Version nicht ausgewiesen, ohne export bzw. TS-Typen). Alle weiteren Läufe stammen aus den Paketberichten. Abnahme bezeichnet einen Vorschlag für den Neubau.
+
+## L19 · Effektive Konfiguration · IMPROVE
+
+P041/P121 F01–02, AC41-02ff und AC121. Neun vermeintlich inaktive Blätter erreichen das Bundle, das Limit beträgt dort 24 statt 8 Gi. Eine reine Hashkontrolle übersieht 27 falsche Empfänger. Je Datei verschieben sich 13 ENV-Einträge um vier Stellen. charts/kubeclaw/templates/_helpers.tpl:6,17 bindet die Rolle. Die Anzeige muss daher Release, Rolle, Overlay und wirksame Quelle ausweisen.
+
+Gegenprobe an scripts/buster-resource-overlay.mjs:8–22 mit busterResourceArgument({}, {}) ergibt leer. Bei Basis [{}, {name:'buster-v2-runtime'}] und je 1 CPU/2Gi für requests und limits wird extraContainers[1].resources adressiert. Doppelte Treffer oder leere Ersatzliste ergeben BUSTER_RESOURCE_CONTAINER_REQUIRED. Abnahme mit vertauschter Reihenfolge wiederholen, pro Rolle bis ins Manifest verfolgen, fremde Rolle sperren. Kein Nachweis geladener Clusterwerte.
+
+## L20 · Zirkuläre Volltextpflege · REMOVE
+
+Nur die Pflicht zur Rückspeisung der eigenen Ausgabe, P041/P121 F03–05, P035. scripts/generate-local-helm-authorities.mjs:18–30,987 liest und schreibt dasselbe JSON. Historische Map und Inventar fehlen. AC121 misst bei 1797 Zuordnungen kalt 61153 ms und warm 11,66 ms. Der Warmwert deckt keinen frischen Checkout ab. Wiederverwendbar bleiben fachliche Annotationen, Quellen und negative Regressionen.
+
+Vor Wegfall durch Dokumentationsverantwortliche Guide-, manuelle, dynamische und externe Aufrufe abgleichen. Aus getrennten Annotationen und aktuellen Eingängen zweimal dieselbe deduplizierte Sicht erzeugen. Kindprozess befristen, Abbruch muss letzte gute Sicht und Fehler mit Feld, Leser, Soll und Ist erhalten. Reader erneut bauen. Bis zur Parität alten Pin separat reproduzierbar halten, bei Abweichung dorthin zurück, keine automatische Ersatzquelle.
+
+## L21 · Nachweis einer API-Operation · REWRITE
+
+P098 F01–02, P102, P106 F03–04. scripts/docs-api-output-discovery.mjs:267–289,750–807,5840 und scripts/docs-api-top-level-script-purpose.mjs:205–211 koppeln die Auswahl an den alten Publikationsgraphen. 0/95 Befehle stimmen, neun Pfade fehlen, 194/194 Fälle stoppen vor Auswahl, 3/21 Zwecktests bestehen. Positionskorrekturen lösen diese Vorbedingung nicht. scripts/docs-check-refs.mjs:19 begrenzt die Wartezeit nicht.
+
+Nur für benötigte Operationen einen Nachweis vom Produzenten bis zum Empfänger je Feature entwerfen. Eine geänderte Operation muss ihr Ziel sperren, fremde Observerdrift separat melden. Leere Pflichtmenge und falschen Linktyp ablehnen. Nach Git-Timeout sauber neu lesen. Alte Positiv- und Negativfälle parallel in der Wegwerfkopie vergleichen, bei Lücken Entwurf verwerfen. Bedarf aller 494 Rollen und externer Gebrauch bleiben offen.
+
+## L22 · Registrierung ohne zusätzliche Rechte · KEEP
+
+P027 F02, P028, P040. skills/buster/plugins/container-build/plugin.json:32–56 und src/image-manifest.js:26–56 im selben Paket. 20 Provider und 68 Registrierungen gegenüber 19 und 67. Ein Rückschluss allein aus Berechtigungen verliert image-manifest. JUnit ist nur über reportAdapters sichtbar. Der konkrete Nutzen ist ein prüfbares Artefakt ohne Erweiterung der Rechte.
+
+AC-A23-P028-3 als Regression übernehmen. Digest, Seed und Budget prüfen, checked-deployment.yaml und artifact-1 exklusiv erzeugen. Falscher Seed oder überschrittenes Limit darf keinen Erfolg erzeugen. Wiederholung überschreibt nichts, frischer Arbeitsraum ergibt gleichen Digest. Deployment und externer Verbrauch bleiben offen.
+
+## L23 · Lease-Felder und Betriebsregeln · REFACTOR
+
+P027 F01/03, P106 F01–02, P112, P088. scripts/docs-buster-authored-unknown-field-contracts.mjs:77 bindet 1.34.11/1.35.6 gegenüber versions.json:27,73 mit 1.34.13/1.35.12. AC-P106-S zählt 150/183 mit Maps, P027 meldet 22 Lücken ohne Maperweiterung. AC-P112-J prüft Policy 121/121 und Binding 100/100. Statusgenerierung belegt keine Admission. deploy-cilium.sh:33–54 installiert das TCP/8080-Beispiel nicht.
+
+Versionsbezug einmal lesen, Schemaauswahl und Betriebsregeln getrennt testen. Gleichnamige direkte und verschachtelte Felder, Map- und Secretpfade unterscheiden, entfernten Pfad nennen. Nach Neustart identisches Ergebnis. Beispiel mit passender App beidseitig und UDP als Gegenfall testen. Retention separat in P18. Tatsächliche Isolation und Clientreaktion offen.
+
+## L24 · Dauerhafte Effektquittung · KEEP
+
+P063 F01, P066 F02. skills/nova/core/effects/durable-invocation.ts:69–158 und skills/nova/core/test-gates/remote-result-import.ts:105–113,226–261. Nova bindet den Effekt nach Fence, der Adapter liefert das Ergebnis. Diese Trennung schützt vor zweiter Ausführung nach verlorener Antwort. AC-P066-J begrenzt Reparatur auf ein unvollständiges Journalende.
+
+Abnahme bei fehlendem Fence ohne Erfolg, bei unbekanntem Ausgang ohne Recovery-Beleg gesperrt. ACK-Ausfall nach Import mit denselben Digests erneut quittieren, ohne erneut zu importieren. Fremde Bindung und beschädigte Mitte ablehnen. Zustand des Versuchs vor Adapterstart beachten. Keine Garantie genau einmaliger externer Wirkung.
+
+## L25 · Gleiche Projektziele für Forge und Buster · IMPROVE
+
+P063 F02, P066 F01/03. skills/prism/pipeline-adapter/index.ts:15–57. V8-Gegenprobe mit sha256 und 64 Einsen sowie zweimal Ziel one mit Pfaden a,b ergibt bei toBusterPlan beide Pfade, bei toForgeAssignments(M,[one]) nur b. AC-A23-P063-3 zeigt auch den wirkungslosen Projektwechsel. Dadurch kann die Abnahme einen anderen Umfang als die Umsetzung verwenden.
+
+Vor Verzweigung doppelte IDs und fremdes Projekt ablehnen. Dieselbe Projekt-, Ziel- und Digestbindung nach Wiederaufnahme verlangen. Forge erhält nur lesende Vorgaben, Buster prüft unabhängig auch wide=1440. AC-P066-P/H/O mit verschachteltem artifact-Digest und wait, alter flacher Form als Negativfall sowie registrierten Chat- und Terminalvarianten erhalten. Hostzustellung offen.
+
+## L26 · Externe Quellziele · VERIFY
+
+P130 und zentral Q039. scripts/docs-reader/source-links.mjs:7–20 verlangt für GitHub blob/tree 40 Hexstellen. AC-P130-B/C prüft drei Fixtures, 404 und über 64 MiB, einmaliges Lesen pro Objekt. Die zusätzliche Prüfung gehört nicht zum Ablauf in .github/workflows/docs-checks.yaml:23–28. AC-Q039 in phase2/2.23.1.md findet unter 21060 Zielen drei abgewiesene Tags, davon zwei containerd-Ziele und ein mehrfach verlinktes Argo-CD-Ziel. 20996 syntaktisch akzeptiert und 61 ausserhalb des Filters.
+
+Jede Revision fachlich zuordnen und mit Historie, Zielbytes und Fragmenten erneut prüfen. Abbruch muss unbesuchte Ziele ausweisen. Nach erneutem Abruf gleiche Zuordnung verlangen. Fehlende Historie und Chromium 158 statt 160 begrenzen den Nachweis. P129/K11 bleibt ursprünglich BLOCKED. Ein Abbruch allein belegt keine Zielvollständigkeit.
