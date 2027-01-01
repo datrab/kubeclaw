@@ -214,23 +214,63 @@
     },
     {
       "id": "A23-P072",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P072.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Worker-Handbuch nachführen"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "5232fe93e6db04c880f6035a1b509b034a114757",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Kriterien, 3 OIDs, 8 Einheiten und Register bestätigt. P072 SPIFFE, Reservierung 3/3, Journal/Eigentum 15/15 inkl. SIGKILL, Port 29999 akzeptiert, Buster-Zuordnung und drei fehlende Gründe. P078 51/51, 70/71, image-manifest Test, alter Matrix-Test Usage, Inventar stale, in Prüferkopie generiert und 49/68 bestätigt. Reader akzeptiert auch mutierte Registrierung. Nicht alle 44 Tests, sämtliche Links, Command-Runner- und alle Plugin-Pakettests erneut ausgeführt."
+      },
+      "evidence_commit": "5232fe93e6db04c880f6035a1b509b034a114757"
     },
     {
       "id": "A23-P078",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P078.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Eigentümer der Matrix und Aktualisierung"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "5232fe93e6db04c880f6035a1b509b034a114757",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Kriterien, 3 OIDs, 8 Einheiten und Register bestätigt. P072 SPIFFE, Reservierung 3/3, Journal/Eigentum 15/15 inkl. SIGKILL, Port 29999 akzeptiert, Buster-Zuordnung und drei fehlende Gründe. P078 51/51, 70/71, image-manifest Test, alter Matrix-Test Usage, Inventar stale, in Prüferkopie generiert und 49/68 bestätigt. Reader akzeptiert auch mutierte Registrierung. Nicht alle 44 Tests, sämtliche Links, Command-Runner- und alle Plugin-Pakettests erneut ausgeführt."
+      },
+      "evidence_commit": "5232fe93e6db04c880f6035a1b509b034a114757"
     },
     {
       "id": "A23-P092",
@@ -503,9 +543,22 @@
       "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
     }
   ],
-  "next_step": "Offene Pakete bearbeiten und gegenprüfen",
+  "next_step": "Unabhängige Gesamtprüfung am vollständigen Stand",
   "counts": {
-    "PASS": 107,
-    "FINDING": 73
-  }
+    "PASS": 118,
+    "FINDING": 86,
+    "BLOCKED": 0,
+    "N/A": 0
+  },
+  "coverage": {
+    "packages": 17,
+    "files": 52,
+    "units": 34,
+    "lines": 53681,
+    "criteria": 204,
+    "new_findings": 28,
+    "P2": 15,
+    "P3": 13
+  },
+  "scope": "Nur A23 T06. Drei Subagenten alpha, beta, qa. Keine Produktänderungen, Nova-Ausführungen oder Live-Freigabe. Alte Befunde referenziert, keine A23-Erstzuständigkeit im zentralen Vorgangsregister. Keine Übernahme von Vorschlägen in Originalurteile."
 }
