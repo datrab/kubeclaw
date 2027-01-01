@@ -448,9 +448,9 @@
       "J03",
       "J04"
     ],
-    "modus": "R04",
+    "modus": "R04 + leser.mjs",
     "soll": "Ein bestätigtes Ergebnis bleibt eindeutig. Kein erneuter Aufruf nach verlorenem Append-ACK.",
-    "ist": "Kontrolle ein Aufruf. Fehlerfall succeeded nach zwei Aufrufen, passed/retry für dieselbe ID und passed für neue ID. Präfix bis zum zweiten Ende ergibt beim Replay succeeded. Evidenzleser würde nach erstem Abschluss die ID entfernen.",
+    "ist": "Kontrolle ein Aufruf. Fehlerfall succeeded nach zwei Aufrufen, passed/retry für dieselbe ID und passed für neue ID. Präfix bis zum zweiten Ende ergibt beim Replay succeeded. Der echte Evidenzleser bricht mit RUN_EVIDENCE_ATTEMPT_INVALID ab. Kontroll- und Fehlerlauf mit produktivem StageResult-Schema und synthetischer Registrierung.",
     "vorschlag": "REFACTOR Buchungsfehler vom Pluginfehler trennen",
     "risiko": "Wiederholung fachlicher Arbeit trotz bestätigtem Abschluss.",
     "test": "Nach fsync vor ACK abbrechen. Gleicher Kopf, genau ein Ende und ein Aufruf sowohl live als auch nach Replay.",
@@ -940,9 +940,9 @@
       "J03",
       "J04"
     ],
-    "modus": "R08 + statisch",
+    "modus": "R08 + statisch + leser.mjs",
     "soll": "Jede publizierte Referenz muss zu einer nachweisbaren Produktion gehören. Zertifizierte Altversuche separat behandeln.",
-    "ist": "Runner meldet succeeded. artifact.created nennt a2 ohne attempt.created für a2. Die Eingabe ist nur eine typgerechte Referenz ohne Produktion durch a2. Der Evidenzleser würde bei erreichter Identitätsprüfung RUN_EVIDENCE_ARTIFACT_OWNER_INVALID liefern.",
+    "ist": "Runner meldet succeeded. artifact.created nennt a2 ohne attempt.created für a2. Die Eingabe ist nur eine typgerechte Referenz ohne Produktion durch a2. Beim abweichenden Producer scheitert der echte Evidenzleser mit RUN_EVIDENCE_ARTIFACT_OWNER_INVALID. Die Kontrollreferenz liest er ohne Abruf des Blobs. Kontroll- und Fehlerlauf mit produktivem StageResult-Schema und synthetischer Registrierung.",
     "vorschlag": "VERIFY Q5-R08, keine pauschale Sperre alter Checkpoints",
     "risiko": "Unbelegte Referenzen oder Verlust legitimer Wiederverwendung.",
     "test": "Mit echter Registrierung aktuelle, belegte frühere und erfundene Referenz einspeisen. Nur die ersten beiden dürfen nach unabhängiger Prüfung lesbar sein.",
@@ -1517,9 +1517,7 @@
       "A05-P006",
       "A22-P146"
     ],
-    "findings": [
-      "S3-A05-P006-F01"
-    ],
+    "findings": [],
     "issues": [],
     "S7": [
       "J05"
@@ -1584,7 +1582,10 @@
     "verweis": [
       "Q5-W01"
     ],
-    "art": "Zusatzbeleg, keine eigene Zählung"
+    "art": "Zusatzbeleg, keine eigene Zählung",
+    "kontext": [
+      "S4-A05-P004-F01"
+    ]
   },
   {
     "id": "Q5-R14",
@@ -1814,7 +1815,7 @@
       },
       "K12": {
         "status": "PASS",
-        "grund": "Capabilities beschreibt Widerruf, keine harte Prozessbeendigung"
+        "grund": "Capabilities 54–65 spricht über Widerruf, keine harte Prozessbeendigung"
       }
     },
     "art": "Übergabe"
