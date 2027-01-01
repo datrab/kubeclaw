@@ -4,7 +4,9 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Koordination · 01.01.2027 · Stand der verlinkten Commits
 
-**Phase 2 · 740/740 Pakete fachlich geprüft.** Die drei Nachträge sind als Eingabe für die [zentrale Konsolidierung, Schritt 3](phase2/auftraege/Abschluss.md) geeignet. Nur nach separatem Auftrag konsolidieren. Zentrale Paketregister und Originalurteile bleiben unverändert. Keine technische Gesamtfreigabe. Phase 3 ist vorbereitet und noch nicht gestartet.
+**Phase 2 · 740 Originalberichte zentral verfügbar.** [Paketübersicht mit Belegcommits und Nachträgen](phase2/Berichte.md). Im ersten Teil der [Konsolidierung](phase2/auftraege/Abschluss.md) wurden die 29 Stränge auf Paketebene zusammengeführt. 731 neue Berichte und 15 ergänzende Belege aus den festgehaltenen Lieferständen, neun zentrale Berichte aus A01–A02 unverändert. Kein Merge von Produktcode oder konkurrierenden Teilregistern.
+
+**Nächster Schritt ist die gemeinsame Entscheidung über 118 Abweichungen.** Die Projektion weiter unten bleibt ein Vorschlag. Die 8’880 Originalurteile sind unverändert. Die Paket- und Dateizähler in progress.json und den zentralen CSV-Dateien bilden weiterhin den früheren Registerstand ab. Die Register werden erst nach den Entscheidungen synchronisiert. Die technische Gesamtfreigabe und Phase 3 bleiben offen.
 
 ### Zentrale QA der Nachträge · 01.01.2027
 
