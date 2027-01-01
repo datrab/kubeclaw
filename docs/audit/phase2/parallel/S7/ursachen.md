@@ -425,3 +425,15 @@ R5T02 A24-P019 AC019-B. 6/6 grün trotz gemeinsam entfernter Identitätsprüfung
 ### S7-AC19 · Gegenprobe zu L25 und J33
 
 AC-Z-L25 auf D lokal wiederholt mit Node 24.24.0 und node --input-type=module. skills/prism/pipeline-adapter/index.ts 20–57, baselineDigest sha256: plus 64 Einsen, projectId demo, view v, state default, compact, exact. toBusterPlan und toForgeAssignments für M mit allen eindeutigen IDs. one/two liefern beide Pfade in Eingabereihenfolge. one/one liefert bei a,b für Buster a,b und Forge b, bei b,a entsprechend b,a und a. Die Map behält den letzten Wert. Vor beiden Plänen doppelte IDs sperren, bei gültigen Aufträgen Zielbindung je Modul und Gesamtmenge gegen freigegebene Baseline prüfen. Das ist ein anderer Fehler als J34. Keine gemeinsame generische Identitätsschicht und keine Aussage über einen realen Dispatch.
+
+## U27 · Relevanz und Laufzeit getrennt messen · IMPROVE
+
+R5T03 A24-P014 A–C, verify-local.mjs 38–86 und verify.mjs 55–115. Root erreicht nur PGlite. 50 lokale Abfragen mit Precision 1 ohne Recall. Nativ PostgreSQL 17.12 mit pgvector 0.8.0 zweimal je 125 Messungen, Recall@20 0,60 statt ≥0,80, Exit 1 trotz p95 31,92 bzw. 31,69 ms. Kategorie ist bereits Pflichtfilter und die Vektorsortierung liefert die Referenz für Hybrid. Das misst weder unabhängige fachliche Relevanz noch Verbesserung gegenüber Text. Bei 20 Zeilen sogar grün ohne gesperrte Fixtures.
+
+Gemeinsame gelabelte Fälle, Mindestbesetzung inklusive Ablehnungen und Bewertungsregel, getrennte DB-Adapter. Text, Vektor und Hybrid gegen unabhängige Soll-IDs messen. 0 und 20 als unzureichend zurückweisen. Beim 10000er Vergleich Precision@10 ≥0,70, nativer Recall@20 ≥0,80, J35 und beide p95-Urteile gesondert ausgeben (250/251/300/301 ms testen, derzeit nur >300 wirksam). Engine, Korpus, Hardware, Soll/Ist und erste fehlende Messung nennen. Fehlender Serverlauf bleibt offen. Nur Wegwerf-DB, schema.sql 1–3 entfernt das Testschema vor BEGIN. Kein Restore- oder Infrastrukturentscheid.
+
+## U28 · Beobachtbare Isolation · IMPROVE
+
+R5T03 A24-P016 AC-SPEC und P015 AC-FLOW. tests/isolation.spec.mjs 1–52 belegt Textdarstellung, Auswahl, gesperrten Elternzugriff und unveränderte Elternadresse. Diese positiven und negativen Eigenschaften beim Wechsel zu Studio schützen. Der letzte Test variiert gleichzeitig Quelle und Inhalt. 3/3 grün belegen daher nicht jede benannte Ablehnung. location.origin benennt die Adresse, self.origin des isolierten Frames war null.
+
+Im echten Frame wörtliche Darstellung und gültige Auswahl prüfen, Eltern-DOM, Speicher und Navigation getrennt beobachten. Für jede tatsächlich vereinbarte Regel nur einen Wert ändern, alte Frame-Quelle nach Wechsel berücksichtigen. Bei Ablehnung bleiben Auswahl, Ansicht und Dokument unverändert. Über eine anschliessende gültige Aktion Fortschritt statt blossen Zeitablauf prüfen. Je absichtlich entfernter Kontrolle muss der zugehörige Fall scheitern. Keine Übertragung der Demo-Beobachtung auf alle Browser.
