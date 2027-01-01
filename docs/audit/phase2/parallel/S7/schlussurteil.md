@@ -26,3 +26,21 @@ Geprüfter Liefercommit [3637b418445800839ff539c6774847160abbeaaa](https://githu
 - **Empfehlungen.** 62 erhalten und 23 ergänzt. Bestätigt sind 13 KEEP, 26 IMPROVE, 30 REFACTOR, 12 VERIFY, 3 bedingte REMOVE und 1 REWRITE. Die 605 ursprünglichen BLOCKED in 300 Paketen bleiben getrennt von den Vorschlägen aus S6 und S8.
 - **Unabhängige Wiederholung.** Lokal an D unter Node 24.24.0 bei S7-AC12 U14 Timeout mit null/ETIMEDOUT/SIGTERM und Exit 1 akzeptiert, Exit 0 abgewiesen. P17 zwei Bytes bei ä gegenüber sechs bei geteilter Eingabe. U17 leere Matrix mit ok. Isoliert in V8 zusätzlich U16 HTTP 500 ohne Erwartung und mit Soll 200, U17 negativer Check mit leerer Fehlerliste, J15 gespeichertes one trotz Rückgabe two und J17 skipped allein zu passed bestätigt. Aussage jeweils auf die geprüfte Funktionsgrenze beschränkt.
 - **Grenzen.** Die sechs Tests aus P14 wurden vom Gegenprüfer gelesen, nicht nochmals ausgeführt. Keine vollständige Wiederholung alter Tests und keine Live-, Nova-, Cluster-, Crash-, Last- oder CI-Prüfung durch den Gegenprüfer. Bei GitHub-Leselimits teilweise Commit-Differenzen, D-Inventar und fixierte Prüfberichte herangezogen, insbesondere für L/P, die T-Übergaberegister und S8-Details. Keine Produktfreigabe, Architekturentscheidung oder Bewertung von A23. Spätere Phasen bleiben offen.
+
+## Runde 4 · Unabhängige Gesamtprüfung
+
+**CROSS_CHECKED** für den [geprüften Belegcommit 2763dd4aede82cd21df4bf211af382387e928262](https://github.com/datrab/kubeclaw/commit/2763dd4aede82cd21df4bf211af382387e928262). Urteil des ausschliesslich prüfenden Subagenten review, vom Hauptagenten protokolliert. Keine offene Lieferbeanstandung. Auftrag a09649f0bb7a7b241cfdf9aebb18ee832a473044, Zentrale f5fa8ac18b980318d4815e17f649ef0a1da4c468, Produkt D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Ausgang c7e1a578a24b25b354b1e780207fe8ce49a8fe7e.
+
+| Gegenprüfung | geprüfter Stand | Ergebnis |
+|---|---|---|
+| A · T01–03 · L19–26 | 18c75580192017d74dc9c8c0c4a9887e0aa9ed18 | CROSS_CHECKED |
+| B · T04–06 · J21–30 | 80936541fe5e6de784ec752e8ef16fba733db999 | CROSS_CHECKED nach Ergänzung von Sammlung, Quittungen und Wiederanlauf in J23 |
+| Hauptagent · T07–10 · P18–24 | 377f4e677052cecb53908fd0f6b6480a53439e54 | CROSS_CHECKED |
+| Hauptagent · T07–10 · U19–22 und D13–15 sowie Register | 0b7509067b1e41700e6f328037ec25a4e45a1fe7 | CROSS_CHECKED nach Klärung der Lock-Mutation U19 und der unterschiedlichen Kontrollstellen U22 |
+| Gesamtstand mit README | 2763dd4aede82cd21df4bf211af382387e928262 | CROSS_CHECKED |
+
+**Umfang.** 710 eindeutige parallele Pakete mit 3785 Pfaden. Die 133 A23-Berichte sind an Beleg- und Statuscommit textgleich. 457 OID-Bezüge, 447 Prüfeinheiten, 602851 Textzeilen, 1596 Kriterien und 219 Team-IDs abgeglichen. Q039 separat zentral berücksichtigt. 1058 zugeordnete IDs. Alle 85 bisherigen Empfehlungen erhalten, 32 ergänzt. Gesamt 19 KEEP, 39 IMPROVE, 38 REFACTOR, 2 REWRITE, 5 bedingte REMOVE und 14 VERIFY.
+
+**Unabhängige Nachweise.** Soll aus den Primärquellen rekonstruiert, alle vier Gruppen und Register gegen den Gesamtstand geprüft. Alle drei P1 sowie L19, L25, L26, P18, P20, P22 und U19 an D statisch oder isoliert in V8 gegengeprüft. Insbesondere vorzeitige Fälligkeit ohne ACK, unterschiedliche Zielmengen, leere oder doppelt zugeordnete Entscheidungen und leerer Reader-Bestand bestätigt. Keine vollständige Wiederholung sämtlicher Tests oder Blob-Abrufe durch review. Keine Browser-, Restore- oder Live-Abnahme. Die 607 ursprünglichen BLOCKED bleiben getrennt von späteren Vorschlägen. Keine Produkt-, Architektur- oder Löschfreigabe.
+
+**Wiedereinstieg.** Runde 4 abgeschlossen. Bei separatem Folgeauftrag vom aktuellen S7-Stand ausgehen und die Pins in revisionen.csv gegen die dann freigegebenen Quellen vergleichen. Offene Nachweise P126/K11 und P129/K11 über U21 und L26 verfolgen. A24-Pakete und laufende Fremdstränge sind nicht eingerechnet. Keine weitere Aktion in diesem Auftrag.
