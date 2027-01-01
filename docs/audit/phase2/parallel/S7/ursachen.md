@@ -349,3 +349,55 @@ R3S1/A14-P001.md:16–18 S1-A14-P001-F01 · R3S4/A14-P002.md:11–17 S4-A14-P002
 **Vorschlag.** Eine freigegebene Eingaberevision je Policy, Pack, Baseline und Auswertungszeit an Lint und Chart übergeben. Vollständigen Diagnosebericht auch bei veraltetem Eintrag liefern, Freigabe getrennt sperren. Ablauf und Digestprüfung erhalten.
 
 **Abnahme und Rückweg.** Beide Daten mit fehlendem, falschem und richtigem Pack sowie stale kombinieren. Keine stille Verlängerung, kein Update aus Teilbericht. Bei Fehler Originalbytes lesen und neue Bewertung bis Genehmigung aussetzen.
+
+# Runde 4 · T07–T10 · Quellen und Prüfmechanismen
+
+S7-AC16 an D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Pnnn bezeichnet A23-Pnnn mit den in abdeckung.csv ausgewiesenen Berichtszeilen. Die Original-AC dokumentieren Befehle, Werkzeugversionen, Inputs und D-Fundstellen. Eigene Wiederholung in U19 separat ausgewiesen. Abnahmekriterien sind Vorschläge.
+
+## U19 · Aktiven Reader erhalten und Ausgabe unabhängig prüfen · IMPROVE
+
+P003,129 und L26. .github/workflows/docs-checks.yaml:22–28 installiert Root und Reader getrennt, ruft check, test, build und check-artifact auf. package.json:195–203 enthält ausserdem status und serve. scripts/docs-reader/build.mjs:11–83 übernimmt Seiten und Assets. Der Lock-Widerspruch markdown-it 15.0.2 gegen 15.0.3 führt in P003 zu EUSAGE. Eigene isolierte Installation mit npm ci --offline --ignore-scripts im Reader ergab 137 Pakete. Das beweist keinen vollständigen Root-Build.
+
+Eigenprobe Node 24.24.0 nach Verlust der ersten temporären Umgebung. Der Root-Pin parse5 8.1.1 fehlte im neuen Offline-Cache (ENOTCACHED). Für die leere Schleife ausschliesslich Import Zeile 5 von scripts/docs-reader/check-artifact.mjs durch eine bei Aufruf werfende parse-Funktion ersetzt. node isolated.mjs empty mit reader-manifest.json, schemaVersion kubeclaw-reader-artifact.v1, outputs [] und pageCount 0 liefert vier Nullen und Erfolg. Bei 1 schlägt Zeile 45 fehl. P129-C belegt den Nullfall zusätzlich im Original. Keine HTML-Verarbeitung in der eigenen Probe.
+
+Erhalten, weil der Reader Routen, lokale Links, Assets und reproduzierbare Ausgabe unabhängig von historischen Generatoren bereitstellt. R4C phase2/2.2.1.md AC24-L mit 166 Baseline-Routen und phase2/2.23.1.md AC-Q039 mit 213 Seiten, 81 Assets, 235 HTML-Dateien, 58669 lokalen Links, 350 Prüfsummen, 28 Diagrammen und 12 Suchfragen als Regression nutzen. 12/12 npm-Tests decken die separaten 27/103 Zusatztests nicht ab. Auch check-search, check-diagrams und check-source-links getrennt ausweisen.
+
+Abnahme gegen unabhängige Sollpfade inklusive Startseite, nicht bloss eigene Anzahl. Fehlende Seite, leerer Bestand, ungültiges Fragment und unterbrochener Build dürfen letzte gute Ausgabe nicht ersetzen. Nach Neustart gleiche Digests, gerenderte Warnungen aus P21 und Routen prüfen. Einmalige Suchnormalisierung nur bei gleichem Rang und gemessenem Speicher- und Zeitvorteil übernehmen. Kein weiterer Dienst. Grenzen zu Browser und Historie in L26.
+
+## U20 · Fehlercodes und Provider gemeinsam auffindbar machen · REFACTOR
+
+P026,133. scripts/generate-buster-error-reference.mjs:16–34,1384,1424 scannt 76 Quellen, stoppt bei sechs unklassifizierten INVALID-Fällen vor dem Schreiben. 70 neue Codes fehlen der Referenz. scripts/generate-buster-provider-reference.mjs:191,300,307 erwartet fest 19 statt 20. Das sind verschiedene Fehler. Die erste Prüfung schützt die Erklärbarkeit, die zweite erkennt eine geänderte Auswahl, kann aber keine richtige Zusammensetzung garantieren.
+
+Fachliche Erklärung am jeweiligen Feature halten. Aus registrierten IDs und ausführbaren Fehlerpfaden ableiten, gegen unabhängige erwartete Fähigkeiten testen. Gleiche Anzahl mit vertauschtem Provider, fehlende Diagnose und syntaktisch richtiger Pin mit falschem Inhalt müssen scheitern. Git-Aufruf befristen. Bei Abbruch alten vollständigen Stand behalten und aus frischem Checkout reproduzieren. Manuelle und externe Generatornutzer offen.
+
+## U21 · Konfigurationsprüfung nach Auswahl · REFACTOR
+
+P109,111,120,126,128. scripts/infrastructure-chart.mjs:15–32 verwendet den Infrastruktur-Lock, GitOps eigene Ziele. Die historische Vorprüfung blockiert schon vor Moduswahl. In P128 sind 22 Quellen geändert, vier Chartprojektionen abweichend. Ein Kommentar zählt fälschlich als Referenz, ein zitierter Schlüssel fehlt. P126 an scripts/docs-runtime-consumer-contracts.mjs:1424–1552 hat neun veraltete Rezeptbindungen. Derselbe Beleg wird wiederholt gehasht.
+
+R4C phase2/2.23.1.md A23-P126-B trennt regulären Abbruch an busterNamespaceBroker.allowedPrefixes vom Wartungsmodus mit ENVIRONMENT_PRODUCER_HELPER_CUSTODY_UNQUALIFIED für Deployment und Backup. Geänderte Direktiven in _registry-clients.tpl und fehlendes Rezept für _backup-job.tpl. Die zwei Deklarationen sind damit nicht positiv geprüft. K11 bleibt im Ursprungsbestand BLOCKED.
+
+Abnahme für direkte und GitOps-Auswahl inklusive Prism-Agent-Overlay. Je gewählter Quelle einmal Originalbytes vergleichen, Feldpfad mit YAML-Parser prüfen. Fremde Auswahl darf die Diagnose nicht verdecken. Nach Aktualisierung beider Bindungen vollständige Probe ohne Wartung, fehlenden Helper gezielt ablehnen. Zeitlimit und Neubeginn ohne Teilausgabe prüfen. Keine Vermutung über geladene Clusterwerte.
+
+## U22 · Objektidentität vor Anreicherung · REFACTOR
+
+P025,107,113,114,119,123. scripts/docs-api-product-scope.mjs:887,896–917 wählt Deployment. 245 Wiederholungen in 28 Feldbelegen. P119 ersetzt eine abweichende Identität, während P107 sie abweist. P123 meldet 700 nicht direkt selektierbare Kontextpfade. Vier Operationsbelege in P025 zeigen auf falsche Zweige von scripts/deploy.sh:1153–1260. Eine gemeinsame Zählung würde diese unterschiedlichen Ursachen verdecken.
+
+Identität vor Default und Anreicherung prüfen. Bei gleicher Version, Kind und Feld muss Wiederholung stabil sein. Konflikt ablehnen und Kontextpfade von Selektoren trennen. Null, leer und fehlend aus P107 erhalten. Aus P114 explizite Audience vor Default sowie Löschauftrag getrennt von beobachteter Abwesenheit behalten (main.go:1482–1492,1523ff). Fachliche Normalisierer für Kartenschlüssel und Löschoptionen getrennt lassen. Lint-Projektion separat gegen Policy prüfen. Keine Aussage über Serverrechte.
+
+## D13 · Eine Versionsquelle je Auswahl · REFACTOR
+
+P015,034,073,079,104,105,110. scripts/versions.mjs:167–211 liest versions.json und leitet unter anderem Runtime- und Ops-Ausgaben ab. P104 vergleicht 82/82 aktuelle Ausgaben bytegleich. Vom historischen 45er-Profil teilen 44 den Pfad, nur sechs den Inhalt. Aktualisieren des alten Hashes wäre keine Lösung. API-Minimum, Build-ARG, direktes Chart und GitOps-Ziel dürfen legitim verschieden sein. P079 nennt im Migrationsziel 18.6 gegenüber 18.7.0 im Chart.
+
+Abnahme mit genau einer Versionsänderung pro zuständigem Manifest. Zweimal aus sauberem Stand ableiten und Differenz gegen erwartete Verbraucher prüfen. Explizites Override sichtbar und auf seine Auswahl begrenzt. SMB, Argo, fünf abweichende Helm-Bindungen und Runtime-/Ops-Werkzeuge gegen tatsächlich gewählte Quellen testen. Dokumentationsindex verweist auf Eigentümer statt zweiter Werteliste. Bei Teilfehler zusammengehörige alte Ausgaben bewahren. Laufende Version und Migrationsverträglichkeit offen.
+
+## D14 · Offline-Eingänge und Erwerb · REFACTOR
+
+P004–006,008,094–096,101,122. Der Offline-Lock hat einen eigenständigen Nutzen. P006 pullChart:128–140 und deriveArtifact:153–198 akzeptieren vier Originale und weisen abweichende CSI-Bytes ab. P004 lässt dagegen nach Abbruch eine partielle CRD-Map zurück. Der SPIRE-Direktdefault deckt nicht jede Auswahl. Go- und GOROOT-Pins, neun Observer-Quellen und die historische Zweckbindung weichen ab. P096 prüft den Modulcache je Rolle erneut.
+
+Erwerb und reine Auswertung trennen. Hash von Archiv und gewähltem Member sowie Modus und Herkunft erhalten. Zuerst Version und benötigte Operation auswählen. Fehlender Empfang, unbekannte Rolle, Drift und Timeout getrennt diagnostizieren. Helm, tar und Go befristen, nach Signal aus leerem und warmem Zustand dieselben Ergebnisse verlangen. Keine unfertige Map veröffentlichen. Cache einmal je unveränderter Eingabemenge nur übernehmen, wenn Gegenprobe mit geänderten Bytes sicher stoppt und weniger Arbeit messbar ist. Kein Beleg für ungenutzte externe Archive.
+
+## D15 · Vollständige Ausgabe statt paarweiser Teildateien · IMPROVE
+
+P108,124,127. scripts/docs-common-error-catalogue.mjs:80–83 schreibt pro Seite. Zwei JSON-Eingänge fehlen. P108 zeigt einen Quellverweis ausserhalb der Projektwurzel trotz Katalogprüfung. P124 koppelt die Abnahme an eine feste Anweisungszahl und frühere Pfade. P127-B hinterlässt nach render-Fehler STOP zwei leere Dateien und beim zweiten Versuch SDK_REFERENCE_STAGE_OUTPUT_EXISTS. Bei einer Zeile mit abschliessendem LF akzeptiert P127-D Zeile 2 fälschlich.
+
+Zusammengehörige Ausgaben vor Austausch vollständig prüfen. Eine gültige einzelne Zeile akzeptieren, Zeile 2 und fremde Quelle ablehnen. Beim Beispiel Operation statt Anzahl prüfen. Fehler zwischen beiden Dateien injizieren, vorherige Ausgabe muss lesbar bleiben, Wiederanlauf darf keine leeren Platzhalter übernehmen. Nur bei tatsächlich gemeinsamen Veröffentlichungsgrenzen zusammenfassen. Aktiver Statuscheck ersetzt keine SDK-Freigabe. Bedarf der alten Kompatibilitätsaufrufe offen.
