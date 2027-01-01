@@ -1,0 +1,741 @@
+package,role,from,to,other,diagnostic,registrations,manifests,s7,adjacent,K,changed,context,issues,basis,related,limit,findings,blocks
+A01-P001,ENDPOINT,Q3-L16,Q3-P08,,,0,1,,,PPPFPPPBFPFF,,,,,,,Q002 Q016 Q018 Q019 Q038,K08
+A01-P002,ENDPOINT,Q3-P09,,,,0,0,,,PPPPPPFPPPPN,,,,,,,Q035,
+A02-P001,ENDPOINT,Q3-P14,,,Q3-P14,0,0,,,PPPPFPPNPPFP,,,,,,,Q020,
+A02-P002,ENDPOINT,Q3-R18,Q3-R18,,Q3-R15 Q3-R18,0,0,J27,,PPPFPFPPPFFP,,,,,Q3-R15,,Q021 Q022 Q023,
+A02-P003,FINDING_LINK,,,,Q3-R15,0,0,J27,,PFPFPPPPPFFF,,,,,Q3-R15,,Q021 Q023 Q024 Q025 Q036,
+A02-P004,ENDPOINT,,Q3-P14,,,0,0,,,PPPFPPPPPPFP,,Q020,,,,,Q025 Q026,
+A02-P005,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPPFPPPPPPPF,,,,,Q3-R15,,Q021,
+A02-P006,ENDPOINT,Q3-R20,Q3-R20,,Q3-R15 Q3-R20,0,0,J27,,PFPFPFPPPFFF,,,,,Q3-R15,,Q021 Q027 Q028 Q029 Q030 Q031 Q037,
+A02-P007,CONTEXT,,,,,0,0,,,PPPPFFFPPFFP,,,,scripts/lib/cli/typed-cli-ast.mjs,Q3-R20,"Typisierter AST liefert Fakten. Ob ein Ziel wirklich gestartet wird, entscheidet erst die Routenkomposition.",Q032 Q033 Q034,
+A03-P001,CONTEXT,,,,,0,0,,,PPPPPPPPNPPP,,,,contracts/pipeline-observability/v1/go/go.sum,Q3-P15,Go-Lock und Validierung des Observability-Vertrags von Persistenz der Quittung trennen.,,
+A03-P002,CONTEXT,,,,,0,0,,,FPPFFPPPBPPP,,,,contracts/prism/v1/src/validators.generated.d.mts,Q3-L12,"Erzeugte Validator-Deklarationen zum Prism-Einstieg, keine eigenständige Laufzeitwahl.",S3-A03-P002-F01,K09
+A03-P003,MANIFEST,,,,,0,1,,,PPPPFFFBBFFF,,,,,Q3-R22,,S1-A03-P003-F01 S1-A03-P003-F02,K08 K09
+A03-P004,ENDPOINT,,Q3-P22,,Q3-P22,0,1,P07,J10 P01,PPPPFPFPBFFP,,,,,Q3-P12 Q3-P22,,S2-A03-P004-F01 S2-A03-P004-F02,K09
+A03-P005,MANIFEST,,,,,0,1,,,PFPFFFFPBFFP,,,,,,,S1-A03-P005-F01 S1-A03-P006-F01,K09
+A03-P006,CONTEXT,,,,,0,0,,,PPPFFFFPBFFP,,,,contracts/pipeline-observability/v1/src/validation.ts,Q3-P15,Go-Lock und Validierung des Observability-Vertrags von Persistenz der Quittung trennen.,S1-A03-P006-F01,K09
+A03-P007,MANIFEST,,,,,0,1,,J08,PPPPFPPPBFFF,,,,,,,S2-A03-P007-F01 S2-A03-P009-F01 S2-A03-P011-F01,K09
+A03-P008,CONTEXT,,,,,0,0,,,PPPPFPPPBFFF,,,,contracts/pipeline-test-gate/v1/examples/lighthouse-performance-config.json,Q3-P10,"Gate-Beispiele, Schemata und Suite-Bestand zur Providerwahl. Q2 entscheidet die tatsächliche Abdeckung.",S2-A03-P008-F01 S2-A03-P011-F01,K09
+A03-P009,CONTEXT,,,,,0,0,,J01 J08 J11 U12,PPPPFPFPFFFF,,,,contracts/pipeline-test-gate/v1/schemas/e2e-result.v1.schema.json,Q3-P10,"Gate-Beispiele, Schemata und Suite-Bestand zur Providerwahl. Q2 entscheidet die tatsächliche Abdeckung.",Q003 Q005 S2-A03-P009-F01 S2-A03-P009-F02,
+A03-P010,ENDPOINT,Q3-R21,Q3-R21,,Q3-R21,0,0,D02,,PPPFPPFPFPPP,,,,,Q3-R21,,S2-A03-P010-F01,
+A03-P011,CONTEXT,,,,,0,0,,,PPPPFNPPBFPF,,,,contracts/pipeline-test-gate/v1/suites/visual.v1.json,Q3-P10,"Gate-Beispiele, Schemata und Suite-Bestand zur Providerwahl. Q2 entscheidet die tatsächliche Abdeckung.",S2-A03-P011-F01,K09
+A03-P012,FINDING_LINK,,,,Q3-R04,0,1,,,PPPPFPPPBPFF,,,,,,,S2-A03-P012-F01 S2-A03-P012-F02,K09
+A03-P013,CONTEXT,,,,,0,0,,,PPPPFPPPFFFP,,,,contracts/pipeline-worker-core/v1/src/resource-validation-v2.ts,Q3-R03,V2-Ressourcenvalidierung bleibt wegen der expliziten Auswahl im Executor relevant.,S2-A03-P013-F01,
+A03-P014,SUPPORT,,,Q3-L12,,0,1,,,PPPFFPFPBFFP,,,,,,,S3-A03-P014-F01,K09
+A03-P015,SUPPORT,,,Q3-L12,,0,0,D05,,PPPFFFFFBFFP,,S3-A03-P015-F01,,,Q3-L04,,S3-A03-P015-F01 S3-A03-P015-F02,K09
+A03-P016,FINDING_LINK,,,,Q3-R19,0,0,U07,,PFPPFNFPNFFF,K11,,,,Q3-R19,,S1-A03-P016-F01 S3-A03-P019-F01 S5-A03-P028-F03,
+A03-P017,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPNNPNFFF,K05 K11,,,,Q3-R19,,S5-A03-P028-F03,
+A03-P018,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPFFNPPNPFF,,,,,Q3-R19,,S3-A03-P018-F01 S3-A03-P019-F01,
+A03-P019,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPFPNFPNFFF,K07,,,,Q3-R19,,S3-A03-P018-F01 S3-A03-P019-F01 S3-A03-P019-F02 S6-L01,
+A03-P020,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPNPNNFFP,,,,,Q3-R19,,S4-A03-P020-F01 S5-A03-P028-F03,
+A03-P021,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPNPNNFFP,,,,,Q3-R19,,S4-A03-P021-F01 S5-A03-P028-F03,
+A03-P022,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPNPNNFFP,,,,,Q3-R19,,S4-A03-P022-F01 S5-A03-P028-F03,
+A03-P023,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPNPNNFFP,,,,,Q3-R19,,S4-A03-P023-F01 S5-A03-P028-F03,
+A03-P024,ENDPOINT,Q3-R19,,,Q3-R19,0,0,U07,,PPPPPFFPBFFF,,,,,Q3-R19,,S5-A03-P024-F01 S5-A03-P024-F02 S5-A03-P028-F03,K09
+A03-P025,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPFFPFPFF,,,,,Q3-R19,,S5-A03-P025-F01 S5-A03-P025-F02 S5-A03-P028-F03,
+A03-P026,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPFFPBPFF,,Q003 Q005,,,Q3-R19,,S4-A03-P021-F01 S5-A03-P026-F01 S5-A03-P026-F02 S5-A03-P028-F03,K09
+A03-P027,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPPPFFFBPFF,,,,,Q3-R19,,S5-A03-P027-F01 S5-A03-P027-F02 S5-A03-P028-F03,K09
+A03-P028,ENDPOINT,,Q3-R19,,Q3-R19,0,0,U07,,PPPPFFFPFFFF,,Q003 Q005,,,Q3-R19,,S5-A03-P028-F01 S5-A03-P028-F02 S5-A03-P028-F03,
+A04-P001,ENDPOINT,Q3-P24,,,,0,0,,,PPPPPNNBNPPP,,,,,,,,K08
+A04-P002,ENDPOINT,Q3-P21,,,Q3-P09,0,0,P02 U13,,PFPPFNFPNFFF,,,,,Q3-P01 Q3-P02 Q3-P07 Q3-P09 Q3-P21,,S4-A04-P002-F01 S4-A04-P002-F02,
+A04-P003,ENDPOINT,,Q3-P24,,,0,0,,,PPBPBNBBNBBP,,,,,,,,K03 K05 K07 K08 K10 K11
+A04-P004,CONTEXT,,,,,0,0,,,PPPPPNPBPPBP,,,,plugins/kubeclaw-ops/skills/troubleshoot/SKILL.md,Q3-P24,Skill-Anweisung zum lokalen Marketplace. Q6 prüft Bedienung nach Installation.,,K08 K11
+A04-P005,ENDPOINT,,Q3-P07,,Q3-P07 Q3-R15,0,0,J27 P02,,PFPFBPFPBFFF,,S3-A04-P006-F02,,,Q3-P01 Q3-P02 Q3-P07 Q3-R15,,Q021 S3-A04-P005-F01 S3-A04-P005-F02 S3-A04-P005-F03,K05 K09
+A04-P006,ENDPOINT,Q3-P08,,,Q3-P08,0,0,P02,,PPPFFFFPBFFF,,Q021,,,Q3-P01 Q3-P02 Q3-P07 Q3-P08,,S3-A04-P006-F01 S3-A04-P006-F02 S3-A04-P006-F03,K09
+A04-P007,MANIFEST,,,,,0,1,,,PPPPPNFNBPFP,,Q035,,,,,S5-A04-P007-F01,K09
+A04-P008,CONTEXT,,,,,0,0,,,PPPPFNPPNFFP,,,,skills/common/plugin-runtime/contracts/plugin-system/v2/README.md,Q3-P02,"Beschreibung, Importprüfung und gemeinsamer Katalog betreffen Auswahl. Keine Startwirkung aus Verzeichnispräsenz.",S4-A04-P008-F01,
+A04-P009,MANIFEST,,,,,0,1,,,FPPPFNPPNPPF,,,,,,,S3-A04-P009-F01,
+A04-P010,CONTEXT,,,,,0,0,,,PNPPFPNPNPPF,,,,skills/common/plugin-runtime/foundation/artifacts/README.md,Q3-R31,Artefaktgrenzen und Prozessgruppen als Nachbarverträge. Keine Gleichsetzung mit delegierter cgroup.,S2-A04-P010-F01,
+A04-P011,ENDPOINT,Q3-R28,,,,0,0,,,PPPPPPFPBPPP,K02 K05 K06 K10,,,,,,S1-A04-P011-F01,K09
+A04-P012,ENDPOINT,Q3-R31,Q3-R31,,,0,0,,,PPBBPBBBBBPB,K05,,,,Q3-R31,,,K03 K04 K06 K07 K08 K09 K10 K12
+A04-P013,ENDPOINT,Q3-P15,Q3-P15,,Q3-P15,0,0,D01 L08,,PPPPPFFPFFPF,,,,,Q3-P15 Q3-R27,,S4-A04-P013-F01 S4-A04-P013-F02 S4-A04-P013-F03 S4-A04-P013-F04,
+A04-P014,ENDPOINT,Q3-P16,,,Q3-P16,0,0,,,PPPPPFPPBFPP,K05 K06,,,,,,S1-A04-P014-F01 S6-N01,K09
+A04-P015,CONTEXT,,,,,0,0,,,PPPPPPPPFPPP,K10 K11,,,skills/common/plugin-runtime/foundation/processes/linux-process-group.ts,Q3-R31,Artefaktgrenzen und Prozessgruppen als Nachbarverträge. Keine Gleichsetzung mit delegierter cgroup.,S3-A04-P015-F01,
+A04-P016,ENDPOINT,Q3-P02 Q3-P05 Q3-P11,Q3-P02 Q3-P16,,,0,0,,,PPPPPFPPBFFP,,,,,,,S5-A04-P016-F01 S5-A04-P016-F02,K09
+A04-P017,CONTEXT,,,,,0,0,,,PPPPPPFPBPFP,,,,skills/common/plugin-runtime/foundation/registry/import-audit.ts,Q3-P02,"Beschreibung, Importprüfung und gemeinsamer Katalog betreffen Auswahl. Keine Startwirkung aus Verzeichnispräsenz.",S5-A04-P017-F01,K09
+A04-P018,MANIFEST,,,,,0,1,,,PFPPFPPNBFFF,,,,,,,S2-A04-P018-F01,K09
+A04-P019,ENDPOINT,Q3-P06,Q3-P21 Q3-R12,,Q3-P06,0,0,,P01,PPPFFFFPBPFP,,,,,Q3-P06,,S2-A04-P019-F01 S2-A04-P019-F02,K09
+A04-P020,CONTEXT,,,,,0,0,,,PNFPPNPNNPPP,K03,,,skills/common/plugin-runtime/sdk/src/testing/index.ts,Q3-P09,Testexport und Wertetests gegen generierte SDK-Grenze. Typecheck allein reicht nicht.,S2-A04-P018-F01,
+A04-P021,CONTEXT,,,,,0,0,,,PPPPFNPPPFPP,,,,skills/common/plugin-runtime/sdk/tests/values.test.ts,Q3-P09,Testexport und Wertetests gegen generierte SDK-Grenze. Typecheck allein reicht nicht.,S2-A04-P021-F01,
+A04-P022,CONTEXT,,,,,0,0,,,PPPFFNNNNPFF,,,,skills/common/plugins/README.md,Q3-P02,"Beschreibung, Importprüfung und gemeinsamer Katalog betreffen Auswahl. Keine Startwirkung aus Verzeichnispräsenz.",S4-A04-P022-F01,
+A04-P023,REGISTRATION,,,,,1,1,,,PBBPPBFBBFFF,K05,,,,,,S1-A04-P023-F01 S1-A04-P023-F02 S1-A04-P023-F03,K02 K03 K06 K08 K09
+A04-P024,CONTEXT,,,,,0,0,,,PPPPFPFPFFPP,,,,skills/common/plugins/command-runner/tests/package-boundary.test.mjs,Q3-P05,Pakettest zum Command-Adapter prüft keine tatsächlich erteilte Capability.,S2-A04-P024-F01 S2-A04-P024-F02,
+A04-P025,REGISTRATION,,,,Q3-R28,1,1,D01 U03,,PFPPFPFPFFFF,,,,,Q3-R27 Q3-R28,,S5-A04-P025-F01 S5-A04-P025-F02 S5-A04-P025-F03,
+A04-P026,ENDPOINT,Q3-P13,Q3-P13,,Q3-P13,2,1,D04,,PFPFFPFFFPPP,,,,,Q3-P13 Q3-R24,,S2-A04-P026-F01 S2-A04-P026-F02 S2-A04-P026-F03,
+A04-P027,REGISTRATION,,,,,1,1,D01,,PPPPPPPPBFPP,,,,,Q3-R27,,S3-A04-P027-F01,K09
+A04-P028,S7,,,,,0,0,L01,,PPPFFNPPNPPF,,,,,Q3-P01 Q3-P02,,S3-A04-P028-F01,
+A05-P001,ENDPOINT,Q3-R10,,,,0,0,,,PPPPPPPPBPPP,,,,,,,,K09
+A05-P002,MANIFEST,,,,,0,1,,,PPPPPPPPBPPP,,,,,,,,K09
+A05-P003,ENDPOINT,Q3-R01,,,,0,0,,,PNPPPNPPNPPP,,,,,,,,
+A05-P004,ENDPOINT,,Q3-R02 Q3-R03 Q3-R04 Q3-R05,,Q3-R03 Q3-R04 Q3-R06,0,0,J05,,PPPPPPFBBFFF,,,,,Q3-R04 Q3-R07 Q3-R09,,S2-A03-P012-F02 S4-A05-P004-F01 S5-A05-P005-F01,K08 K09
+A05-P005,ENDPOINT,Q3-R06,,,Q3-R06,0,0,J05,,PPPPPBFBBPFP,,,,,Q3-R04 Q3-R07 Q3-R09,,S5-A05-P005-F01,K06 K08 K09
+A05-P006,ENDPOINT,Q3-R07,Q3-R06 Q3-R07,,Q3-R06 Q3-R07,0,0,J05 P03,,PPPPPFFBFBPP,,,,,Q3-R04 Q3-R07 Q3-R09,,S3-A05-P006-F01 S5-A05-P005-F01,K08 K10
+A05-P007,ENDPOINT,,Q3-R08 Q3-R09,,,0,0,,,PPPPBBBBBBPB,,,,,,,,K05 K06 K07 K08 K09 K10 K12
+A06-P001,S7,,,,,0,1,L01,,PPPFFNFNBFFP,,,,,Q3-P01 Q3-P02,,S5-A06-P001-F01 S5-A06-P001-F02,K09
+A06-P002,FINDING_LINK,,,,Q3-R28,0,1,U03,,PFPPFFFPFFFF,,S1-A04-P011-F01,NOVA-PLATFORM-TIMEOUT-RANGE-001,,Q3-R28,,S4-A06-P002-F01 S4-A06-P002-F02 S4-A06-P002-F03,
+A06-P003,FINDING_LINK,,,,Q3-R28,0,0,U03,,PFPPPPFPFPFF,,,NOVA-PLATFORM-TIMEOUT-RANGE-001,,Q3-R28,,S3-A06-P003-F01,
+A07-P001,REGISTRATION,,,,,1,1,P03,,PFPPFFFPFFPF,,,,,Q3-R07,,S3-A07-P001-F01 S3-A07-P001-F02 S3-A07-P001-F03,
+A07-P002,REGISTRATION,,,,,1,1,,D03,PPPFFFFPFPFF,K10,,,,,,S2-A07-P002-F01 S2-A07-P002-F02 S2-A07-P002-F03,
+A07-P003,REGISTRATION,,,,,1,1,,J12,PPPPFFFPBPPF,,,,,,,S1-A07-P003-F01 S1-A07-P003-F02,K09
+A07-P004,ENDPOINT,Q3-R24,Q3-R24,,Q3-R24,0,0,D04,J03,PPPPFPFPPPPP,,,DOC-AP08-EFFECT-RECONCILIATION-002,,Q3-P13 Q3-R24,,S4-A07-P004-F01 S4-A07-P004-F02,
+A07-P005,ENDPOINT,Q3-P18,Q3-P18,,,0,0,,J04 J11,PPPFFFFBBFFF,,,,,Q3-P06,,S5-A07-P005-F01 S5-A07-P005-F02,K08 K09
+A07-P006,S7,,,,,0,0,L08,D03,PPPFFPFPBBFP,,,,,Q3-P15,,S2-A07-P006-F01 S2-A07-P006-F02,K09 K10
+A08-P001,ENDPOINT,,Q3-R28,,,0,0,,J02,PPPFFPFPFFPF,,,,,Q3-R03,,S4-A08-P001-F01 S4-A08-P001-F02 S4-A18-P013-F04,
+A08-P002,ENDPOINT,,Q3-P05 Q3-R22,,,0,0,,J01 J02 J21,PPFPFFFPBPFP,,,,,Q3-R24,,S5-A08-P002-F01 S5-A08-P002-F02,K09
+A08-P003,ENDPOINT,,Q3-P03 Q3-P23,,Q3-P23,0,0,P02,J01 J03 J10 J12 J13 U09,PFPFFFFBFFFP,,,,,Q3-P01 Q3-P02 Q3-P05 Q3-P06 Q3-P07 Q3-P23,,S3-A08-P003-F01 S3-A08-P003-F02 S3-A08-P003-F03,K08
+A09-P001,REGISTRATION,,,,,1,1,D07,U09,PPPFFPFPPFFF,,,,,Q3-R25 Q3-R26,,S2-A09-P001-F01 S2-A09-P001-F02,
+A09-P002,CONTEXT,,,,,0,0,,,PPPPPPPNNPPN,,,,skills/nova/plugins/architecture-validator/tsconfig.json,Q3-P03,"Build-Eingang einer Nova-Stufe, keine alternative Stage-Auswahl.",,
+A09-P003,REGISTRATION,,,,,1,1,P02,J11,PPPPFFFPBFFF,,,,,Q3-P01 Q3-P02 Q3-P07,,Q014 S3-A08-P003-F03 S3-A09-P003-F01,K09
+A09-P004,ENDPOINT,Q3-R25,,,Q3-R25,1,1,D07,U09,PPPFFPFPPFFF,,,,,Q3-R25 Q3-R26,,S4-A09-P004-F01 S4-A09-P004-F02 S4-A09-P004-F03,
+A09-P005,ENDPOINT,,Q3-P12,,,4,1,P07,,PPPPPPFPPPPP,,,,,Q3-P12 Q3-P22,,S2-A09-P005-F01,
+A09-P006,REGISTRATION,,,,,2,0,P07,U09,PPPFFBFBPPFP,,,,,Q3-P12 Q3-P15 Q3-P22,,S1-A09-P006-F01 S1-A09-P006-F02,K06 K08
+A09-P007,REGISTRATION,,,,,2,1,P02,J12,PPPPFFFPBFFF,,,,,Q3-P01 Q3-P02 Q3-P07,,S3-A08-P003-F03 S3-A09-P007-F01 S3-A09-P007-F02,K09
+A09-P008,S7,,,,,0,0,D08,,PPPPFPFPBFFN,K09,,,,Q3-P07 Q3-P08,,S4-A09-P008-F01 S4-A09-P008-F02,K09
+A09-P009,ENDPOINT,Q3-R26,Q3-R26,,Q3-R26,2,1,D07 D08,U09,PPPFFFFPPFFP,,,,,Q3-P07 Q3-P08 Q3-R25 Q3-R26,,S5-A09-P009-F01 S5-A09-P009-F02 S5-A09-P009-F03,
+A09-P010,S7,,,,,0,0,D08,,PPPFFPFFBFFP,K09,,,,Q3-P07 Q3-P08,,S1-A09-P010-F01,K09
+A09-P011,ENDPOINT,Q3-P03 Q3-P22 Q3-P23,Q3-L21,,Q3-P23,1,1,P07,,PPPPFFFPFFFF,,,,,Q3-P12 Q3-P22,,S4-A09-P011-F01 S4-A09-P011-F02 S4-A09-P011-F03,
+A09-P012,ENDPOINT,Q3-P04 Q3-P12 Q3-R29 Q3-R30,Q3-P04 Q3-R29 Q3-R30,,,0,1,,J10 J11 J13,PPPFFFFBBPFF,,Q010 Q011,DELIVERY-E2E-001,,Q3-P04 Q3-P18 Q3-R29 Q3-R30,,Q004 Q014,K08 K09
+A09-P013,FINDING_LINK,,,,Q3-R13,0,0,L09,J13,PFPFFFFPNFFF,,,,,Q3-R13,,S3-A09-P013-F01 S3-A09-P013-F02,
+A09-P014,ENDPOINT,Q3-R13,Q3-R13,,Q3-R13,0,0,L09,J13,PPPFFFFPFPFF,,,,,Q3-R13,,S5-A09-P014-F01 S5-A09-P014-F02 S5-A09-P014-F03 S5-A09-P014-F04,
+A09-P015,FINDING_LINK,,,,Q3-R13,0,0,L09,,PPPFFNNNNPPP,,,,,Q3-R13,,S5-A09-P015-F01,
+A10-P001,REGISTRATION,,,,,1,1,,J14 U14,PPPPFFFPFFPF,,,,,Q3-P06,,S1-A10-P001-F01 S1-A10-P001-F02 S1-A10-P001-F03,
+A10-P002,CONTEXT,,,,,0,0,,U14,PFPPFFFPFFFP,,,,skills/common/plugins/git-workspace/tests/sync-disposition.test.ts,Q3-P06,"Sync- und Protokolltests zum Implementierungsauftrag, Q2 prüft fachliche Ablehnung.",S3-A10-P002-F01 S3-A10-P002-F02 S3-A10-P002-F03,
+A10-P003,ENDPOINT,Q3-R12,Q3-P06,,,1,1,,J14 U14,PPPFFPFPPFFF,,,,,,,Q012 S4-A10-P003-F01 S4-A10-P003-F02,
+A10-P004,CONTEXT,,,,,0,0,,U14,PPPPFNFPNFFF,,,,skills/nova/plugins/implementation-agent/tests/protocol.test.ts,Q3-P06,"Sync- und Protokolltests zum Implementierungsauftrag, Q2 prüft fachliche Ablehnung.",S2-A10-P004-F01,
+A10-P005,REGISTRATION,,,,,1,1,,,PPPFFPFPFFFF,,,,,,,S5-A10-P005-F01 S5-A10-P005-F02 S5-A10-P005-F03 S5-A10-P005-F04,
+A11-P001,ENDPOINT,,Q3-R11,,,0,0,,,PFPFFFFFBFFF,,,,,,,S2-A11-P001-F01 S2-A11-P001-F02,K09
+A11-P002,ENDPOINT,Q3-R11,,,Q3-R11,0,0,L14,P17,PPPFFFFPFPFP,,,,,Q3-R11,,S5-A11-P002-F01 S5-A11-P002-F02 S5-A11-P002-F03,
+A11-P003,ENDPOINT,,Q3-R25,,,2,1,,,PPPPFPFPBFFP,,,,,,,S3-A11-P003-F01 S3-A11-P003-F02,K09
+A11-P004,CONTEXT,,,,,0,0,,,PPPFFPFPPFPP,,,,skills/nova/plugins/pipeline-review/tests/package-boundary.test.mjs,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S4-A11-P004-F01 S4-A11-P004-F02,
+A11-P005,REGISTRATION,,,,,3,1,,,PFPFFPFPFFFF,,,,,,,S3-A11-P005-F01 S3-A11-P005-F02,
+A11-P006,CONTEXT,,,,,0,0,,,PPPPFFFPFFFF,,S4-A11-P015-F01,,skills/nova/plugins/review/schemas/review-policy.v1.schema.json,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S4-A11-P006-F01 S4-A11-P006-F02 S4-A11-P015-F01,
+A11-P007,REGISTRATION,,,,,2,0,,J15,PPPFFFFFPFFP,,,,,,,S1-A11-P007-F01 S1-A11-P007-F02 S1-A11-P007-F03,
+A11-P008,CONTEXT,,,,,0,0,,J15,PPPFFFFPPFFP,,,,skills/nova/plugins/review/src/review-bundle-contract.ts,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S4-A11-P008-F01 S4-A11-P008-F02 S4-A11-P008-F03,
+A11-P009,CONTEXT,,,,,0,0,,,FPFFFPFPFFFF,,,,skills/nova/plugins/review/src/review-context-production.ts,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S3-A11-P009-F01 S3-A11-P009-F02 S3-A11-P009-F03,
+A11-P010,CONTEXT,,,,,0,0,,,PFPFFPFPPFFF,,,,skills/nova/plugins/review/src/review-graph.ts,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S2-A11-P010-F01,
+A11-P011,CONTEXT,,,,,0,0,,,PPPFFPFPFPFP,,,,skills/nova/plugins/review/src/review-policy-parser.ts,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S5-A11-P011-F01 S5-A11-P011-F02 S5-A11-P011-F03,
+A11-P012,CONTEXT,,,,,0,0,,,PPPPFPFPPPPF,K06,,,skills/nova/plugins/review/src/review-report-flow.ts,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S5-A11-P012-F01 S5-A11-P012-F02 S5-A11-P012-F03 S5-A11-P012-F04,
+A11-P013,CONTEXT,,,,,0,0,,J16,PPPFFFFPPFFF,,,,skills/nova/plugins/review/src/review-test-relations.ts,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S2-A11-P013-F01 S2-A11-P013-F02,
+A11-P014,REGISTRATION,,,,,1,0,,,PPPPFPFPPFPP,,,,,,,S1-A11-P014-F01 S1-A11-P014-F02,
+A11-P015,CONTEXT,,,,,0,0,,,PPPFFPPPPFFF,,,,skills/nova/plugins/review/tests/fixtures/review-governor.mjs,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S4-A11-P015-F01 S4-A11-P015-F02 S4-A11-P015-F03,
+A11-P016,CONTEXT,,,,,0,0,,J15 P15,PPFPFFPPPFPP,,,,skills/nova/plugins/review/tests/review-bundle-contract.unit.test.mjs,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S5-A11-P016-F01 S5-A11-P016-F02 S5-A11-P016-F03,
+A11-P017,CONTEXT,,,,,0,0,,,PPPPFPFPPFFP,,,,skills/nova/plugins/review/tests/review-evidence-encoding-independent.test.mjs,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S3-A11-P017-F01,
+A11-P018,CONTEXT,,,,,0,0,,J16,PPPFFPFPPFFP,,,,skills/nova/plugins/review/tests/review-proposal-preflight.unit.test.mjs,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S1-A11-P018-F01,
+A11-P019,CONTEXT,,,,,0,0,,P15,PPPPFPPPPFFF,,,,skills/nova/plugins/review/tests/review-verification-reconciliation.unit.test.mjs,Q3-R25,"Review-Policy, Bundle und Prüfablauf sind eigene Konsumenten. Gemeinsame Bindung von fachlichem Review trennen.",S2-A11-P019-F01,
+A12-P001,MANIFEST,,,,,0,1,,,PPPFFNPPBFBP,,,,,,,S3-A12-P001-F01,K09 K11
+A12-P002,MANIFEST,,,,,0,1,,,PPPPFFFFBPPP,K03 K10,,,,,,S1-A12-P002-F01 S1-A12-P002-F02 S1-A12-P002-F03,K09
+A12-P003,CONTEXT,,,,,0,0,,,PPPPFNPNNPPP,,,,skills/buster/engine/src/index.ts,Q3-P10,"Buster-Laufzeit und Übergabe. Q2 entscheidet Planwirkung und Abbau, keine zusätzliche Registrierung durch den Test.",S5-A12-P003-F01,
+A12-P004,ENDPOINT,,Q3-R23,,Q3-R23,0,0,L15,P17,PPPFFFFBFPFF,,,PCR-BUSTER-ENGINE-001 PCR-BUSTER-ENGINE-004,,Q3-R23 Q3-R31,,S5-A12-P004-F01 S5-A12-P004-F02 S5-A12-P004-F03 S5-A12-P004-F04,K08
+A12-P005,CONTEXT,,,,,0,0,,J19,PPFFFFFBBFFF,K04,,,skills/buster/engine/test-gates/exposure-generation.ts,Q3-P10 Q3-R05,"Buster-Laufzeit und Übergabe. Q2 entscheidet Planwirkung und Abbau, keine zusätzliche Registrierung durch den Test.",S1-A12-P005-F01 S1-A12-P005-F02 S1-A12-P005-F03 S1-A12-P005-F04 S6-R4-F01,K08 K09
+A12-P006,ENDPOINT,Q3-R05 Q3-R23,,,,0,0,,J19,PPPFFFFPFFFF,,,PCR-BUSTER-ENGINE-001,,Q3-R05,,S4-A12-P006-F01 S4-A12-P006-F02 S4-A12-P006-F03 S4-A12-P006-F04 S4-A12-P006-F05 S4-A12-P006-F06,
+A12-P007,CONTEXT,,,,,0,0,,U15,PPPFFPFPFPFB,K09,,,skills/buster/engine/test-gates/remote-plan-compaction.ts,Q3-P10,"Buster-Laufzeit und Übergabe. Q2 entscheidet Planwirkung und Abbau, keine zusätzliche Registrierung durch den Test.",S2-A12-P007-F01 S2-A12-P007-F02 S6-R4-F02,K12
+A12-P008,ENDPOINT,Q3-R02,Q3-P10 Q3-R01,,Q3-R02,0,0,D11,J08 J11 J17 J18,PPPFFFFPBFFF,,,DOC-AP08-BOUNDARY-CHECK-001,,Q3-P07 Q3-P09 Q3-P16 Q3-R02 Q3-R05,,Q003 S2-A12-P008-F01 S2-A12-P008-F02 S5-A12-P012-F01,K09
+A12-P009,CONTEXT,,,,,0,0,,,PPPPFPFPFPPP,K10,,,skills/buster/engine/test-gates/tests/process-input-lifecycle.test.ts,Q3-P10,"Buster-Laufzeit und Übergabe. Q2 entscheidet Planwirkung und Abbau, keine zusätzliche Registrierung durch den Test.",S1-A12-P009-F01 S1-A12-P009-F02,
+A12-P010,ENDPOINT,Q3-P10,Q3-P11,,,0,0,,J08 J11 J17 J18 U12,PPPPFFFPFFFF,,,,,Q3-P10,,Q003 Q005 S3-A12-P010-F01 S3-A12-P010-F02 S3-A12-P010-F03 S3-A12-P010-F04,
+A12-P011,CONTEXT,,,,,0,0,,,PFPFFPFPFPFF,,,,skills/nova/core/test-gates/runtime-config.ts,Q3-P10,"Buster-Laufzeit und Übergabe. Q2 entscheidet Planwirkung und Abbau, keine zusätzliche Registrierung durch den Test.",S3-A12-P011-F01 S3-A12-P011-F02,
+A12-P012,REGISTRATION,,,,,1,1,D11,J08 J11 J17 U12,PPFFFPFPPPFF,K06,,DOC-AP08-BOUNDARY-CHECK-001,,Q3-P07 Q3-P09 Q3-P16,,Q003 Q005 S5-A12-P012-F01 S5-A12-P012-F02,
+A12-P013,S7,,,,,0,0,D11,,PPPPPNPPNFFP,,,DOC-AP08-BOUNDARY-CHECK-001,,Q3-P07 Q3-P09 Q3-P16,,S4-A12-P013-F01,
+A12-P014,REGISTRATION,,,,,2,1,,,PFPFFPFPPFPF,,S4-A10-P003-F01,,,,,S4-A12-P014-F01 S4-A12-P014-F02 S4-A12-P014-F03,
+A12-P015,S7,,,,,0,0,D11,,PFPPFNPNFPFN,,,,,Q3-P07 Q3-P09 Q3-P16,,S2-A12-P015-F01,
+A13-P001,CONTEXT,,,,,0,0,,,PFPPFNNNNPFF,,Q019,,skills/buster/plugins/README.buster.md,Q3-P11,Anbieterbeschreibung muss zur aktiven Providerliste passen. Q6 prüft die Anleitung.,S4-A13-P001-F01,
+A13-P002,REGISTRATION,,,,,1,1,,U16,PPPFFPFPPFFF,,,,,Q3-P10,,S2-A13-P002-F01 S2-A13-P002-F02,
+A13-P003,REGISTRATION,,,,,1,1,,U16,PPPFFPFPPFFB,,,,,Q3-P10,,S2-A13-P003-F01,K12
+A13-P004,REGISTRATION,,,,,2,1,,,PPPFFBFPPPFF,,,,,Q3-P10,,S5-A13-P004-F01 S5-A13-P004-F02 S5-A13-P004-F03,K06
+A13-P005,REGISTRATION,,,,,1,1,,U15,PPPPFPFPFFFF,,,,,Q3-P10,,S1-A13-P005-F01 S1-A13-P005-F02,
+A13-P006,ENDPOINT,Q3-P07,,,,1,1,,,PFPPFPFPPFPP,,,,,,,S4-A13-P006-F01 S4-A13-P006-F02,
+A13-P007,REGISTRATION,,,,,1,1,,U15,PFPFFFFPFFFF,,,,,Q3-P10,,S1-A13-P007-F01 S1-A13-P007-F02 S1-A13-P007-F03 S1-A13-P007-F04 S1-A13-P007-F05 S1-A13-P007-F06,
+A13-P008,REGISTRATION,,,,,1,1,,,PPPPFPFPPFFF,,Q003,,,,,S3-A13-P008-F01 S3-A13-P008-F02,
+A13-P009,REGISTRATION,,,,,1,1,,U15,PPPPFPFPBFFF,K08,,,,Q3-P10,,S3-A13-P009-F01 S3-A13-P009-F02 S3-A13-P009-F03,K09
+A13-P010,REGISTRATION,,,,,1,1,,J19,PPPPFPFPPFFF,,,,,Q3-P10,,S2-A13-P010-F01 S2-A13-P010-F02,
+A13-P011,REGISTRATION,,,,,1,1,,,PFPFFBFPFFFF,,,,,,,S5-A13-P011-F01 S5-A13-P011-F02 S5-A13-P011-F03 S5-A13-P011-F04 S5-A13-P011-F05,K06
+A13-P012,REGISTRATION,,,,,1,1,,U16,PPPFFFFPFFFF,,,,,Q3-P10,,S3-A13-P012-F01 S3-A13-P012-F02 S3-A13-P012-F03,
+A13-P013,REGISTRATION,,,,,1,1,,,PPPFFPFPPFFF,,,,,,,S4-A13-P013-F01 S4-A13-P013-F02 S4-A13-P013-F03,
+A13-P014,REGISTRATION,,,,,5,1,,,PPPFFPPBBFFF,,,,,Q3-P05,,S1-A13-P014-F01 S1-A13-P014-F02,K08 K09
+A13-P015,REGISTRATION,,,,,3,0,,,PPPPFBFPBFFP,,,,,Q3-P10,,S3-A13-P015-F01 S3-A13-P015-F02,K06 K09
+A13-P016,REGISTRATION,,,,,1,1,,,PPPFFPFPFFFP,,,,,,,S5-A13-P016-F01 S5-A13-P016-F02 S5-A13-P016-F03 S5-A13-P016-F04 S5-A13-P016-F05,
+A13-P017,REGISTRATION,,,,,1,1,,,PPPPFPPPBFFF,,,,,,,S1-A13-P017-F01 S1-A13-P017-F02,K09
+A13-P018,REGISTRATION,,,,,1,1,,,PFPFFFPPFFFP,,,,,,,S4-A13-P018-F01 S4-A13-P018-F02 S4-A13-P018-F03 S4-A13-P018-F04,
+A14-P001,CONTEXT,,,,,0,0,,D12,PFFFFBPPBFFP,,,,charts/kubeclaw/files/config/.semgrep.yml,Q3-P11,Regelprüfung liegt hinter der Auswahl. Q2 entscheidet fachliches Veto und Q4 liefert die Baseline.,Q001 S1-A14-P001-F01 S1-A14-P001-F02,K06 K09
+A14-P002,S7,,,,,0,0,J25,D12,PPPFFFFFPFFF,,,,,Q3-P02 Q3-P03 Q3-P11,,Q009 S4-A14-P002-F01 S4-A14-P002-F02 S4-A14-P002-F03,
+A14-P003,REGISTRATION,,,,,1,1,,,FFPPFFFPBFFF,,,,,,,S3-A14-P003-F01 S3-A14-P003-F02 S3-A14-P003-F03,K09
+A14-P004,CONTEXT,,,,,0,0,,,PPPPPNPNBFPF,,,,skills/nova/plugins/delivery-lint/tsconfig.json,Q3-P11,Regelprüfung liegt hinter der Auswahl. Q2 entscheidet fachliches Veto und Q4 liefert die Baseline.,S1-A14-P004-F01,K09
+A14-P005,REGISTRATION,,,,,3,1,,J20,PPPFFPFPPFFP,K09 K12,,,,Q3-P11,,S2-A14-P005-F01,
+A14-P006,CONTEXT,,,,,0,0,,D12,PPPFFFFPFFFF,,,,skills/nova/plugins/lint/src/engine/discovery.ts,Q3-P11,Regelprüfung liegt hinter der Auswahl. Q2 entscheidet fachliches Veto und Q4 liefert die Baseline.,S4-A14-P002-F01 S4-A14-P006-F01 S4-A14-P006-F02 S4-A14-P006-F03 S4-A14-P006-F04,
+A14-P007,CONTEXT,,,,,0,0,,D12 U16,PFPFFPFPBFFP,K06 K12,,,skills/nova/plugins/lint/src/engine/kubernetes-security-tools.ts,Q3-P11,Regelprüfung liegt hinter der Auswahl. Q2 entscheidet fachliches Veto und Q4 liefert die Baseline.,S2-A14-P007-F01 S2-A14-P007-F02,K09
+A14-P008,CONTEXT,,,,,0,0,,,PPPFFFFPFPFF,,,,skills/nova/plugins/lint/src/engine/process-termination.ts,Q3-P11,Regelprüfung liegt hinter der Auswahl. Q2 entscheidet fachliches Veto und Q4 liefert die Baseline.,S5-A14-P008-F01 S5-A14-P008-F02 S5-A14-P008-F03 S5-A14-P008-F04,
+A14-P009,REGISTRATION,,,,,2,0,,J20,PFPPFPFPFFFB,K06,Q014,,,Q3-P11,,S3-A14-P009-F01 S3-A14-P009-F02,K12
+A14-P010,CONTEXT,,,,,0,0,,,PPPPFNPNNFFP,,,,skills/nova/plugins/lint/tests/stage.unit.test.mjs,Q3-P11,Regelprüfung liegt hinter der Auswahl. Q2 entscheidet fachliches Veto und Q4 liefert die Baseline.,S5-A14-P010-F01,
+A15-P001,ENDPOINT,Q3-L01,Q3-L02,Q3-L01,Q3-L01,1,1,,,PPPPPFBPPPPB,K04 K06,,,,,,S6-R01,K07 K12
+A15-P002,SUPPORT,,,Q3-L14,,0,1,,,PPPPPNPPBPPP,,,,,,,,K09
+A15-P003,ENDPOINT,Q3-L23,,,,0,0,,,PPPBPNPPPPBB,,,,,,,,K04 K11 K12
+A15-P004,ENDPOINT,Q3-L22 Q3-L35,Q3-L03 Q3-L29 Q3-L30 Q3-L33 Q3-P20,,Q3-L03,0,0,U01,,PFPPPPPPBPFP,K05,,DOC-AP04-PREFERENCE-001,,Q3-L03,,S4-A15-P004-F01,K09
+A15-P005,ENDPOINT,Q3-L24,Q3-L22,,,0,0,,,PPPPPPPPPPPP,,,,,,,,
+A15-P006,ENDPOINT,,Q3-L18 Q3-L31,,Q3-L18,0,0,,,PFPBPPFPFPFB,K07,,,,,,S4-A15-P006-F01,K04 K12
+A15-P007,SUPPORT,,,Q3-L09,Q3-L09,0,0,,,PFPFPNFNBFFF,K05,,,,,,S1-A15-P007-F01,K09
+A15-P008,ENDPOINT,,Q3-L05,,,0,0,,,PPPPPPPPBPPP,,,,,,,,K09
+A15-P009,ENDPOINT,,Q3-L12 Q3-L23,Q3-L12 Q3-L22,Q3-L12,0,0,,,PFPFPPFPBPFP,K03 K08 K10 K12,,,,,,S1-A15-P009-F01,K09
+A15-P010,ENDPOINT,Q3-L26,,,Q3-L26,0,0,,,PPPFFPFPBPFF,,,,,,,S3-A15-P010-F01,K09
+A15-P011,ENDPOINT,Q3-L31,,,Q3-L31,0,0,,,PPPPPFBBBBBP,,,,,,,S5-A15-P011-F01,K07 K08 K09 K10 K11
+A15-P012,ENDPOINT,Q3-L08 Q3-L09 Q3-L10,,Q3-L08,Q3-L08 Q3-L09 Q3-L10,0,1,,,PPBPPBFBFFFF,,,DOC-AP08-PRISM-TOOL-LIMITS-004,,,,S1-A15-P012-F01 S1-A15-P012-F02 S1-A15-P012-F03,K03 K06 K08
+A15-P013,ENDPOINT,Q3-L04,Q3-L04,,Q3-L04,0,0,D05,,FFPFFFPFPPFP,K01 K02 K05 K08,,,,Q3-L04,,Q040 S5-A15-P013-F01,
+A15-P014,ENDPOINT,Q3-L03,,,Q3-L03,0,0,U01,,PFPPFFPPBPFF,,,DOC-AP04-PREFERENCE-001,,Q3-L03,,S2-A15-P014-F01 S2-A15-P014-F02,K09
+A15-P015,ENDPOINT,,Q3-L25,,Q3-L25,0,0,,,PPPPPPPPBFFP,,,,,,,S5-A15-P015-F01,K09
+A15-P016,ENDPOINT,Q3-L29 Q3-L30,,Q3-L08,Q3-L08 Q3-L29 Q3-L30,0,0,,,PPPPPFFFFPFP,,,DOC-AP08-PRISM-TOOL-LIMITS-004,,,,S2-A15-P016-F01 S2-A15-P016-F02 S2-A15-P016-F03,
+A15-P017,ENDPOINT,Q3-L02 Q3-L12 Q3-R03 Q3-R04,Q3-L08 Q3-L09 Q3-L10 Q3-L26,Q3-L07 Q3-L12 Q3-L28,Q3-L12 Q3-L27,0,0,,P10,PFBBBFPBBBFB,K06,,IFR-26-001,,,,S1-A15-P017-F01 S6-R6-F01,K03 K04 K05 K08 K09 K10 K12
+A15-P018,ENDPOINT,Q3-L13 Q3-L37,,Q3-L03,Q3-L03 Q3-L37,0,0,U01,,PFBPBPFPBBFF,K06,,DOC-AP04-PREFERENCE-001,,Q3-L03,,S1-A15-P018-F01 S1-A15-P018-F02,K03 K05 K09 K10
+A15-P019,ENDPOINT,,Q3-L13 Q3-L37,,Q3-L13,0,0,D06,,PPPFPPPBPBFF,,,,,Q3-L13,,S3-A15-P019-F01,K08 K10
+A15-P020,ENDPOINT,Q3-L27 Q3-P20,Q3-L07 Q3-L28,,Q3-L27 Q3-L28,0,0,,,PPPPPFFFBBPP,,,IFR-26-001,,,,S3-A15-P020-F01 S5-A15-P021-F01 S5-A15-P027-F01,K09 K10
+A15-P021,ENDPOINT,Q3-L28,,Q3-L27,Q3-L27 Q3-L28,0,0,,,PPPBPBBFBFFF,,,,,,,S5-A15-P021-F01 S5-A15-P021-F02,K04 K06 K07 K09
+A15-P022,ENDPOINT,Q3-L07 Q3-L11 Q3-L33 Q3-L34 Q3-L36 Q3-L38,Q3-L11 Q3-L24 Q3-L34,,Q3-L11 Q3-L33 Q3-L34 Q3-L36,0,0,D05,,PPPFFFFPFBFF,K08,,,,Q3-L04,,S5-A15-P022-F01 S5-A15-P022-F02 S5-A15-P022-F03 S5-A15-P022-F04 S5-A15-P022-F05,K10
+A15-P023,ENDPOINT,Q3-L25,,Q3-L07,Q3-L25,0,0,,,PPPFFPFPBPFP,K08 K10,,,,,,S2-A15-P023-F01,K09
+A15-P024,ENDPOINT,,Q3-L36 Q3-L38,,Q3-L24 Q3-L36 Q3-L38,0,0,,,PPPPFPPPBFPP,,,,,,,S3-A15-P024-F01,K09
+A15-P025,SUPPORT,,,Q3-L13 Q3-L30,Q3-L13,0,0,D06,,PPPPFPPPPFFF,,,,,Q3-L13,,S3-A15-P025-F01,
+A15-P026,ENDPOINT,,Q3-L35,Q3-L04 Q3-L05 Q3-L35,Q3-L04 Q3-L35,0,0,,,PPPFFPPPFFFF,,,,,,,S3-A15-P026-F01 S3-A15-P026-F02,
+A15-P027,SUPPORT,,,Q3-L03 Q3-L04 Q3-L28,Q3-L03 Q3-L28,0,0,U01,,PPPPPPPFBFBP,,,,,Q3-L03,,S5-A15-P027-F01 S5-A15-P027-F02,K09 K11
+A15-P028,SUPPORT,,,Q3-L25,Q3-L25,0,0,,,PPPPFPPPPFPF,,,,,,,S2-A15-P028-F01,
+A15-P029,ENDPOINT,,Q3-L27,Q3-L22,,0,0,,,PPPPPPBBBBBP,,,,,,,,K07 K08 K09 K10 K11
+A15-P030,ENDPOINT,Q3-L32,Q3-L32,,Q3-L32,0,0,,,PPBPPBFBBBPF,,,,,,,S1-A15-P030-F01,K03 K06 K08 K09 K10
+A16-P001,ENDPOINT,,Q3-L01 Q3-R27,,Q3-R27,1,1,D01 D08,,PFPFFPFBBFFF,,,,,Q3-P07 Q3-P08 Q3-R27,,S1-A16-P001-F01 S1-A16-P001-F02 S1-A16-P001-F03 S1-A16-P001-F04,K08 K09
+A16-P002,ENDPOINT,Q3-R27,,,Q3-R27,0,0,D01,,PFPPFBFPBFPF,K11,,,,Q3-R22 Q3-R27,,S3-A16-P002-F01 S3-A16-P002-F02,K06 K09
+A16-P003,FINDING_LINK,,,,Q3-R12,0,1,L02,,PPPFFPFPBFPF,K09,,,,Q3-R12,,S2-A16-P003-F01 S2-A16-P003-F02 S2-A16-P003-F03,K09
+A16-P004,REGISTRATION,,,,,2,1,,,PFPFFFFBPFFF,,,,,Q3-R12,,S5-A16-P004-F01 S5-A16-P004-F02 S5-A16-P004-F03,K08
+A16-P005,CONTEXT,,,,,0,0,,J09 L03,PFPFFFFFFFFF,,,DELIVERY-ROLES-001,skills/common/plugins/runtime-dispatch/src/openclaw-session.ts,Q3-R12,Sessionauswahl hinter Auftragsformat. Q1 prüft den tatsächlichen Dispatch.,S4-A16-P005-F01 S4-A16-P005-F02 S4-A16-P005-F03,
+A17-P001,CONTEXT,,,,,0,0,,,PPPPFNNPNPPP,,,,skills/common/plugins/openclaw-agent-observer/package-lock.json,Q3-P17,Observer-Paketierung und Weiterleitung zum ausgewählten Leser. Quittierung bei Q5.,S4-A17-P001-F01,
+A17-P002,CONTEXT,,,,,0,0,,,PPBPFBFBBBPP,,,,scripts/observability-retirement-plan.mjs,Q3-P17,Observer-Paketierung und Weiterleitung zum ausgewählten Leser. Quittierung bei Q5.,S2-A17-P002-F01,K03 K06 K08 K09 K10
+A17-P003,FINDING_LINK,,,,Q3-R19,0,0,U07,,PPPFFPFNFFFF,,,,,Q3-R19,,S1-A17-P003-F01 S1-A17-P003-F02 S5-A03-P028-F03,
+A17-P004,CONTEXT,,,,,0,0,,L04,PFPFFBFPPBFF,,,PCR-OBS-002,scripts/observability-retirement/dispatch.mjs,Q3-P17,Observer-Paketierung und Weiterleitung zum ausgewählten Leser. Quittierung bei Q5.,S5-A17-P004-F01 S5-A17-P004-F02 S5-A17-P004-F03,K06 K10
+A17-P005,REGISTRATION,,,,Q3-R22,2,1,U04,,PPPPPFFBPFPF,,,,,Q3-R22,,S2-A17-P005-F01 S2-A17-P005-F02,K08
+A17-P006,REGISTRATION,,,,,2,1,,,PFPFFFFPFFFF,,,,,,,S3-A17-P006-F01 S3-A17-P006-F02 S3-A17-P006-F03,
+A17-P007,REGISTRATION,,,,,1,1,,,PPBBFFFPPFFP,,,,,,,S2-A17-P007-F01 S2-A17-P007-F02 S2-A17-P007-F03,K03 K04
+A17-P008,ENDPOINT,,Q3-P17,,,0,1,,,PFPBFBFBPPFP,K10 K12,,,,Q3-P17,,S1-A17-P008-F01 S1-A17-P008-F02,K04 K06 K08
+A17-P009,CONTEXT,,,,,0,0,,,PFPFPFFFPFFP,,,DELIVERY-OBS-001,skills/common/plugins/openclaw-agent-observer/src/observer-support.ts,Q3-P17,Observer-Paketierung und Weiterleitung zum ausgewählten Leser. Quittierung bei Q5.,S5-A17-P009-F01 S5-A17-P009-F02 S5-A17-P009-F03,
+A17-P010,REGISTRATION,,,,Q3-R22,1,1,U04,,PPPPFFFPFFFF,,,,,Q3-R22,,S3-A17-P010-F01 S3-A17-P010-F02,
+A17-P011,REGISTRATION,,,,,1,1,D01,,PPPPFPFPPFFP,,,DELIVERY-OBS-001,,Q3-R27,,S4-A17-P011-F01 S4-A17-P011-F02 S4-A17-P011-F03,
+A17-P012,REGISTRATION,,,,,1,1,,,PPPPFFFPPFFP,,,,,,,S4-A17-P012-F01 S4-A17-P012-F02 S4-A17-P012-F03 S4-A17-P012-F04,
+A17-P013,CONTEXT,,,,,0,0,,,PPPFFFFPFPFF,,,,skills/nova/core/observability/reconciler.ts,Q3-P17,Observer-Paketierung und Weiterleitung zum ausgewählten Leser. Quittierung bei Q5.,S3-A17-P013-F01 S3-A17-P013-F02 S3-A17-P013-F03,
+A17-P014,ENDPOINT,Q3-R22,,,Q3-R22,0,0,U04,,PPPFFFFPPFFF,K10,,,,Q3-R22,,S1-A17-P014-F01 S1-A17-P014-F02,
+A18-P001,CONTEXT,,,,,0,0,,,PPPPPNNPNPPP,,,,ops/pod/package-lock.json,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,,
+A18-P002,CONTEXT,,,,,0,0,,L05,PPPFFNBBBPBF,,,,ops/pod/gh-build/go.sum,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S5-A18-P002-F01 S5-A18-P002-F02,K07 K08 K09 K11
+A18-P003,CONTEXT,,,,,0,0,,L05,PPPFFNBBBBBF,,,,ops/pod/helm-build/go.sum,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S5-A18-P003-F01 S5-A18-P003-F02,K07 K08 K09 K10 K11
+A18-P004,CONTEXT,,,,,0,0,,,PPPPPNPBNPBP,,,,ops/pod/kubectl-build/go.sum,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,,K08 K11
+A18-P005,CONTEXT,,,,,0,0,,,PPPPPPPPNPBP,,,,tools/ops-mcp/package-lock.json,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,,K11
+A18-P006,CONTEXT,,,,,0,0,,,PPPPFNNPNFPF,,,,tools/ops-mcp/hubble/go.sum,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S4-A18-P006-F01 S4-A18-P006-F02,
+A18-P007,CONTEXT,,,,,0,0,,,PPPPFFFPPPFF,,,,ops/host-diagnostics/README.md,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S4-A18-P007-F01 S4-A18-P007-F02 S4-A18-P007-F03,
+A18-P008,MANIFEST,,,,,0,1,,,PPFFFBFPFFFF,,,,,,,S3-A18-P008-F01 S3-A18-P008-F02 S3-A18-P008-F03,K06
+A18-P009,CONTEXT,,,,,0,0,,L05,PPPFFNFBBFFF,,,,ops/pod/gh-build/README.md,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S1-A18-P009-F01 S1-A18-P009-F02 S1-A18-P009-F03,K08 K09
+A18-P010,CONTEXT,,,,,0,0,,,PPPPFBFPBFBP,,,,ops/pod/helm-build/go.mod,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S3-A18-P010-F01,K06 K09 K11
+A18-P011,CONTEXT,,,,,0,0,,,PPBPFNPBBPBF,K07,,,ops/pod/kubectl-build/LICENSE,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S1-A18-P011-F01 S1-A18-P011-F02,K03 K08 K09 K11
+A18-P012,CONTEXT,,,,,0,0,,,PPPPFPFPPFBP,,,,ops/pod/test/agent-authority.test.mjs,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S2-A18-P012-F01,K11
+A18-P013,CONTEXT,,,,,0,0,,,PPPFFPFPFFFP,,,,scripts/activate-native-worker-ax41.sh,Q3-R09,"Hostaktivierung an der NRI-Grenze, keine Bestätigung der laufenden Auswahl.",S4-A18-P013-F01 S4-A18-P013-F02 S4-A18-P013-F03 S4-A18-P013-F04,
+A18-P014,CONTEXT,,,,,0,0,,,PPPFFFFBBBFF,,,,tools/familyclaw-paperless-binding.py,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S5-A18-P014-F01 S5-A18-P014-F02 S5-A18-P014-F03 S5-A18-P014-F04,K08 K09 K10
+A18-P015,MANIFEST,,,,,0,1,,,PPPFFBFBFFFP,,,,,,,S3-A18-P015-F01 S3-A18-P015-F02,K06 K08
+A18-P016,CONTEXT,,,,,0,0,,,PPBPFNBBPFBF,K09,,,tools/ops-mcp/hubble/LICENSE,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S1-A18-P016-F01 S1-A18-P016-F02,K03 K07 K08 K11
+A18-P017,CONTEXT,,,,,0,0,,,PPBFFPFBFPPP,,,,tools/ops-mcp/src/access-policy.mjs,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S1-A18-P017-F01 S1-A18-P017-F02 S1-A18-P017-F03,K03 K08
+A18-P018,CONTEXT,,,,,0,0,,P06 U05 U12,PPPFFFFPFFFF,K06,,,tools/ops-mcp/src/nova-command.txt,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S2-A18-P018-F01 S2-A18-P018-F02 S2-A18-P018-F03 S2-A18-P018-F04 S6-C01,
+A18-P019,CONTEXT,,,,,0,0,,,FPPFFPPPPFFF,,,,tools/ops-mcp/test/access-policy.test.mjs,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S3-A18-P019-F01 S3-A18-P019-F02,
+A18-P020,CONTEXT,,,,,0,0,,U05,PPBPFPPPBFFP,,,,tools/ops-mcp/test/kubernetes.test.mjs,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S5-A18-P020-F01 S5-A18-P020-F02,K03 K09
+A18-P021,CONTEXT,,,,,0,0,,,PPPPPPFPPFPN,,,,tools/ops-mcp/test/tls-reload.test.mjs,Q3-P24,Ops-Werkzeuge haben eigene Auswahl und Rechte. Keine Gleichsetzung von Wartungszugang und Pipeline-Plugin.,S4-A18-P021-F01,
+A19-P001,CONTEXT,,,,,0,0,,,PPPPPPBPBPPB,,,,docker/go-tools/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K07 K09 K12
+A19-P002,CONTEXT,,,,,0,0,,,PPPPPPPPNPPP,,,,docker/nova-tools/package-lock.json,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,
+A19-P003,CONTEXT,,,,,0,0,,,PPPPPPPPNPPP,,,,docker/npm-tools/package-lock.json,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,
+A19-P004,CONTEXT,,,,,0,0,,,PPPPPPPPNPPP,,,,docker/openclaw-tools/package-lock.json,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,
+A19-P005,CONTEXT,,,,,0,0,,,PPPPPPFPBPPP,,,,docker/runtime-binaries/buildkit/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S2-A19-P005-F01,K09
+A19-P006,CONTEXT,,,,,0,0,,,PPPPPBFBBPBP,,,,docker/runtime-binaries/helm/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S5-A19-P006-F01,K06 K08 K09 K11
+A19-P007,CONTEXT,,,,,0,0,,,PPPPPBFBBPBP,,,,docker/runtime-binaries/kubeconform/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S5-A19-P006-F01,K06 K08 K09 K11
+A19-P008,CONTEXT,,,,,0,0,,,PPPPBPBPBPBB,K12,,,docker/runtime-binaries/kubectl/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K05 K07 K09 K11 K12
+A19-P009,CONTEXT,,,,,0,0,,,PPPPPPFPBPPP,,,,docker/runtime-binaries/rootlesskit/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S2-A19-P005-F01,K09
+A19-P010,CONTEXT,,,,,0,0,,,PPPPPPPPNPPP,,,,docker/runtime-binaries/runc/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,
+A19-P011,CONTEXT,,,,,0,0,,,PPPPPPFPBPPP,,,,docker/runtime-binaries/shfmt/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S2-A19-P005-F01,K09
+A19-P012,CONTEXT,,,,,0,0,,,PPPPPPFPBPPP,,,,docker/runtime-binaries/tflint/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S2-A19-P005-F01,K09
+A19-P013,CONTEXT,,,,,0,0,,U06,PPPPPBFBBBBB,,,,docker/runtime-binaries/trivy/go.sum,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S3-A19-P018-F02,K06 K08 K09 K10 K11 K12
+A19-P014,CONTEXT,,,,,0,0,,,PFPPBBFBBBBF,,,,docker/Dockerfile.archviewer,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,Q019 S1-A19-P014-F01,K05 K06 K08 K09 K10 K11
+A19-P015,CONTEXT,,,,,0,0,,,PFPPPPFBBPFF,,,,docker/runtime-tool-locks.json,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S2-A19-P015-F01 S2-A19-P015-F02,K08 K09
+A19-P016,CONTEXT,,,,,0,0,,,PPPPPPPPNPPP,,,,docker/go-tools/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,
+A19-P017,MANIFEST,,,,,0,1,,,PPPPPPPPBPPP,,,,,,,,K09
+A19-P018,CONTEXT,,,,,0,0,,U06,PPPPPBFBBBBF,,,IFR-21-001,docker/nova-tools/terraform/build.sh,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S3-A19-P018-F01 S3-A19-P018-F02 S4-A19-P023-F01,K06 K08 K09 K10 K11
+A19-P019,MANIFEST,,,,,0,1,,,PPPPPPPPBPPP,,,,,,,,K09
+A19-P020,MANIFEST,,,,,0,1,,,PPPPPPBBBPBP,,,,,,,,K07 K08 K09 K11
+A19-P021,CONTEXT,,,,,0,0,,,PPPPPBPBBFBP,,,,docker/python-tools/buster.in,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S5-A19-P021-F01,K06 K08 K09 K11
+A19-P022,CONTEXT,,,,,0,0,,,PPPBBPPPBPBP,,,,docker/python-tools/semgrep-nova.txt,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K04 K05 K09 K11
+A19-P023,CONTEXT,,,,,0,0,,U06,PPPPPPFBBPBF,,,,docker/runtime-binaries/README.md,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S4-A19-P023-F01 S4-A19-P023-F02,K08 K09 K11
+A19-P024,CONTEXT,,,,,0,0,,,PPPPPBFBBPBP,,,,docker/runtime-binaries/buildkit/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S5-A19-P006-F01,K06 K08 K09 K11
+A19-P025,CONTEXT,,,,,0,0,,U06,PPPPPBFBBBBB,,,,docker/runtime-binaries/helm/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S3-A19-P018-F02,K06 K08 K09 K10 K11 K12
+A19-P026,CONTEXT,,,,,0,0,,,PPPPPPPPNPBP,,,,docker/runtime-binaries/kubeconform/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K11
+A19-P027,CONTEXT,,,,,0,0,,,PPPPPPFPBPPP,,,,docker/runtime-binaries/kubectl/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S2-A19-P005-F01,K09
+A19-P028,CONTEXT,,,,,0,0,,,PPPPBPBPBPBB,K12,,,docker/runtime-binaries/rootlesskit/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K05 K07 K09 K11 K12
+A19-P029,CONTEXT,,,,,0,0,,,PPPPPBFBBPBP,,,,docker/runtime-binaries/runc/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S5-A19-P006-F01,K06 K08 K09 K11
+A19-P030,CONTEXT,,,,,0,0,,,PPPPBPPPBPPB,K12,,,docker/runtime-binaries/shfmt/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K05 K09 K12
+A19-P031,CONTEXT,,,,,0,0,,,PPPPBBBBBPBB,K12,,,docker/runtime-binaries/tflint/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,,K05 K06 K07 K08 K09 K11 K12
+A19-P032,CONTEXT,,,,,0,0,,,PPPPPBFBBPBP,,,,docker/runtime-binaries/trivy/go.mod,Q3-P01,Imagewerkzeuge und Rollenabbilder bei Q4. Lock oder Buildanweisung allein belegt keine Aktivierung.,S5-A19-P006-F01,K06 K08 K09 K11
+A19-P033,SUPPORT,,,Q3-L14,,0,0,L01,,PPPPBPPPNFPP,,,,,Q3-P01 Q3-P02,,S1-A19-P033-F01,K05
+A19-P034,ENDPOINT,Q3-P01,,Q3-L01 Q3-L14,,0,0,L01,,PPPPFPFPNFFF,,,,,Q3-P01 Q3-P02,,S3-A04-P028-F01 S3-A19-P034-F01,
+A20-P001,CONTEXT,,,,,0,0,,,PPPPPPFPPPPP,,,,charts/gitops/Chart.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P001-F01,
+A20-P002,CONTEXT,,,,,0,0,,,PPPPPPFNPPPP,,,,charts/gitops/files/application-health.lua,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P002-F01,
+A20-P003,CONTEXT,,,,,0,0,,,PPPPPBFPBPPP,,,,charts/gitops/templates/applications.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P003-F01,K06 K09
+A20-P004,CONTEXT,,,,,0,0,,J06 P10,PFPFFFFBFPPF,,,IFR-29-001,charts/kubeclaw/Chart.yaml,Q3-P01 Q3-P20,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S5-A20-P004-F01 S5-A20-P004-F02,K08
+A20-P005,CONTEXT,,,,,0,0,,P06,PPPFFPFPPFFF,,,,charts/kubeclaw/files/buster-runtime-launcher.sh,Q3-P01 Q3-P05,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P005-F01 S4-A20-P005-F02 S4-A20-P005-F03 S4-A20-P005-F04,
+A20-P006,CONTEXT,,,,,0,0,,,PPPFFPFPPPFF,K10,,PRISM-LEASE-PROFILE-001,charts/kubeclaw/templates/NOTES.txt,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P006-F01 S4-A20-P006-F02 S4-A20-P006-F03 S4-A20-P006-F04,
+A20-P007,CONTEXT,,,,,0,0,,,PFPFFBFBFFFP,,,,charts/kubeclaw/templates/configmap-gateway.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S1-A20-P007-F01 S1-A20-P007-F02 S1-A20-P007-F03 S1-A20-P007-F04,K06 K08
+A20-P008,CONTEXT,,,,,0,0,,,PFPPFBFPPPFF,,,,charts/kubeclaw/templates/service-extra-nodeports.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S1-A20-P008-F01 S1-A20-P008-F02,K06
+A20-P009,CONTEXT,,,,,0,0,,,PPPFFPFPPPFP,,,,charts/ops-pod/Chart.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P009-F01,
+A20-P010,CONTEXT,,,,,0,0,,,PPPPFFFPPPFF,,,,charts/ops-pod/templates/_provision.tpl,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P010-F01 S4-A20-P010-F02 S4-A20-P010-F03,
+A20-P011,CONTEXT,,,,,0,0,,U08,PPPPFPFPFFFP,,,,charts/prism/Chart.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P011-F01 S2-A20-P011-F02,
+A20-P012,FINDING_LINK,,,,Q3-L27,0,0,,P10,PPPPPFFPPPFP,,,IFR-26-001,,Q3-L27,,S1-A20-P012-F01 S6-R6-F01,
+A20-P013,CONTEXT,,,,,0,0,,P04 U08,PPFPPPFFFFFP,,,,charts/prism/templates/_backup-job.tpl,Q3-P01 Q3-R12,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P011-F02 S2-A20-P013-F01 S2-A20-P013-F02 S2-A20-P013-F03,
+A20-P014,ENDPOINT,Q3-R09,,,,0,0,,U08,PPFPFFPBPFPP,,,,,,,S1-A20-P014-F01 S1-A20-P014-F02 S1-A20-P014-F03,K08
+A20-P015,CONTEXT,,,,,0,0,,,PPPPFPFPFPBF,,,,cmd/buster-namespace-controller/demo-auth-credentials_test.go,Q3-P01 Q3-P19,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P015-F01,K11
+A20-P016,CONTEXT,,,,,0,0,,J07,PPPFFFFFFFPP,,,,cmd/buster-namespace-controller/demo-retention.go,Q3-P01 Q3-P12,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S5-A20-P016-F01 S5-A20-P016-F02 S5-A20-P016-F03 S5-A20-P016-F04 S5-A20-P016-F05,
+A20-P017,CONTEXT,,,,,0,0,,J07,PPPPPPFPFFPF,,,,cmd/buster-namespace-controller/main_test.go,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P017-F01 S2-A20-P017-F02 S2-A20-P017-F03 S2-A20-P017-F04,
+A20-P018,CONTEXT,,,,,0,0,,P05,FPPPFPFBBFFF,,Q038,,gitops/platform/README.md,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P018-F01 S3-A20-P018-F02,K08 K09
+A20-P019,CONTEXT,,,,,0,0,,P05,PPPPFPPBBFPF,,,,gitops/platform/bootstrap/alloy.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S1-A20-P019-F01 S1-A20-P019-F02,K08 K09
+A20-P020,CONTEXT,,,,,0,0,,P05,PPPPFBPBBPPF,,,,gitops/platform/bootstrap/monitoring-project.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S5-A20-P020-F01,K06 K08 K09
+A20-P021,CONTEXT,,,,,0,0,,,PPPPFPFBNFPP,,,,gitops/platform/bootstrap/ps-delivery-project.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P021-F01,K08
+A20-P022,CONTEXT,,,,,0,0,,,PFPFFBPBBPPF,,,,gitops/platform/bootstrap/spire.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S5-A20-P022-F01 S5-A20-P022-F02,K06 K08 K09
+A20-P023,CONTEXT,,,,,0,0,,J08,PPPPFFFPPPFF,,,,gitops/platform/familyclaw-initialization/argo-sync.mjs,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P023-F01 S4-A20-P023-F02 S4-A20-P023-F03 S4-A20-P023-F04,
+A20-P024,CONTEXT,,,,,0,0,,,PPPPFPFPPPPF,,,,gitops/platform/familyclaw-repository/kustomization.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P023-F01 S4-A20-P024-F01 S4-A20-P024-F02,
+A20-P025,CONTEXT,,,,,0,0,,L06 P11,PPPFFFFBBPFP,,,,gitops/platform/litellm/resources.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S5-A20-P025-F01 S5-A20-P025-F02,K08 K09
+A20-P026,CONTEXT,,,,,0,0,,,PPPPPBBBBPBP,,,,gitops/platform/nova-argocd-access/cilium-optional.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,,K06 K07 K08 K09 K11
+A20-P027,CONTEXT,,,,,0,0,,L07,PPPFFFFBFPFP,,,,gitops/platform/registry-local/resources.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S1-A20-P027-F01 S1-A20-P027-F02,K08
+A20-P028,CONTEXT,,,,,0,0,,,PPPFFBBBBPPF,K11,,,gitops/platform/values/alloy.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S1-A20-P028-F01 S1-A20-P028-F02,K06 K07 K08 K09
+A20-P029,CONTEXT,,,,,0,0,,P09 U02 U11,PPPFFFFPPFPP,,,,gitops/production/bootstrap.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S2-A20-P029-F01 S2-A20-P029-F02,
+A20-P030,CONTEXT,,,,,0,0,,P09 U02,PPPFFPFBBPFP,,,,gitops/production/apps/applications.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P030-F01,K08 K09
+A20-P031,CONTEXT,,,,,0,0,,,PPPPPFFPNPPF,,,,gitops/production/nova-gateway-access/README.md,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S4-A20-P031-F01 S4-A20-P031-F02,
+A20-P032,CONTEXT,,,,,0,0,,,PPPFFBFBBBPF,,,,gitops/production/overlays/README.md,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P032-F01 S3-A20-P032-F02,K06 K08 K09 K10
+A20-P033,CONTEXT,,,,,0,0,,P09 U02,PPPPFFFBPPPP,,,,gitops/production/prism-control-access/resources.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S1-A20-P033-F01,K08
+A20-P034,CONTEXT,,,,,0,0,,L03,PFPFFBFBBFFF,,Q006 Q017,DELIVERY-ROLES-001,my-values/buster-values.yaml,Q3-P01 Q3-P18,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,Q006 Q017 Q042 S5-A20-P034-F01 S5-A20-P034-F02,K06 K08 K09
+A20-P035,CONTEXT,,,,,0,0,,,PPPFFPFBBFFF,,,,my-values/infra/argocd-tailscale-ingress.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P035-F01 S3-A20-P035-F02,K08 K09
+A20-P036,CONTEXT,,,,,0,0,,L06 L07,PPPFFFBBBPFF,,,,my-values/infra/postgresql-recovery.yaml,Q3-P01,Deployment und Controller wählen installierte Komponenten. Gerenderte Konfiguration und tatsächlicher Betrieb bei Q4.,S3-A20-P036-F01 S3-A20-P036-F02,K07 K08 K09
+A21-P001,CONTEXT,,,,,0,0,,D10,PPPBFPFBBPFP,,,,.github/action-pins.json,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A21-P001-F01,K04 K08 K09
+A21-P002,ENDPOINT,Q3-R15,,,,0,0,,P08 U12,PPPPFFPBBFPP,,,,,Q3-P16,,S5-A21-P002-F01 S5-A21-P002-F02,K08 K09
+A21-P003,CONTEXT,,,,,0,0,,P08 U10,PPPFFFFBFPFF,,,GITHUB-7,.github/workflows/release-security.yaml,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P003-F02,K08
+A21-P004,CONTEXT,,,,,0,0,,D09,PPPPFFFBBPPF,,,,releases/values/buster.yaml,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A21-P004-F01 S1-A21-P004-F02,K08 K09
+A21-P005,CONTEXT,,,,,0,0,,,PPPPPPPBBPPP,,,,releases/values/prism.yaml,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",,K08 K09
+A21-P006,CONTEXT,,,,,0,0,,D09,PPPPPFFPNPPP,,,,scripts/generated/ops-tool-versions.json,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P006-F01,
+A21-P007,CONTEXT,,,,,0,0,,L11 U11,PPPFFPFPNPFF,,Q038,,releases/ops-images.json,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P007-F01,
+A21-P008,CONTEXT,,,,,0,0,,D10 U11,PPPPFBFFBFFP,K10,,,releases/gitops/ax41-adoption-35208467907-v2/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01 S1-A21-P008-F02,K06 K09
+A21-P009,CONTEXT,,,,,0,0,,D10,PPPPPPFBBPPP,,,,releases/gitops/ax41-initial-35208467907/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P121-F01,K08 K09
+A21-P010,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/buster-diagnosis-40578646470/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P011,CONTEXT,,,,,0,0,,L10 L11 U10,PPPPPFFPPFFP,,,,releases/gitops/buster-diagnosis-mcp-40598494650/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P011-F01 S2-A21-P110-F01,
+A21-P012,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/buster-diagnosis-ownership-40583424839/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P013,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/buster-diagnosis-terminal-40591869710/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P014,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/buster-memory-24gi-20261020/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P015,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/prism-agent-memory-20261031/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P016,CONTEXT,,,,,0,0,,D10 L10 L11 U10,PBPPFFFFBPFP,K06,,,releases/gitops/prism-cpu-headroom-20261027/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01 S1-A21-P016-F01 S3-A21-P003-F01,K02 K09
+A21-P017,CONTEXT,,,,,0,0,,D10,PPPPPPFBBPPP,,,,releases/gitops/runtime-35231644743-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P121-F01,K08 K09
+A21-P018,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-35471064102-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P019,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFF,,,DOC-AP03-GITOPS-001,releases/gitops/runtime-35490083727-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P019-F01,
+A21-P020,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-35490677835-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P021,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-35498048075-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P022,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-35573997952-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P023,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-35585048821-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P024,CONTEXT,,,,,0,0,,D10 L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-35607354281-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P025,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-37900431391-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P026,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-37908675872-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P027,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-37922000533-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P028,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-37925686422-2/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P029,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-37928264333-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P030,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-37929589807-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P031,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-37931371658-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P032,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-37933425783-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P033,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-37939029761-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P034,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-38532312084-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P035,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-38542596018-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P036,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-39492026683-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P037,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-39581128822-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P038,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-39623175348-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P039,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-39632793620-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P040,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-39635601716-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P041,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-39731855192-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P042,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-39747800068-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P043,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-39957884958-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P044,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-39967257479-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P045,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-40000895109-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P046,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-40014910703-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P047,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-40019008606-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P048,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-40075425970-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P049,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-40087275752-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P050,CONTEXT,,,,,0,0,,D10 U11,PPPPPPFPNFPP,,,,releases/gitops/runtime-40090120356-2/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01 S5-A21-P050-F01,
+A21-P051,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-40105335746-2/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P052,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-40131525623-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P053,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-40197640696-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P054,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-40209959246-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P055,CONTEXT,,,,,0,0,,D10 U11,PPPPPPFPNFPP,,,,releases/gitops/runtime-40246516019-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01 S5-A21-P050-F01,
+A21-P056,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-40262283722-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P057,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-40295044835-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P058,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-40325431094-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P059,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-40422265477-3/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P060,CONTEXT,,,,,0,0,,D10 U11,PPPPPPFPNFPP,,,,releases/gitops/runtime-40477954636-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01 S5-A21-P050-F01,
+A21-P061,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-40510945631-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P062,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-41107130975-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P063,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-41111231907-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P064,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-41222330849-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P065,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-41227505980-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P066,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-41229560345-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P067,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-41239241350-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P068,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-41241013304-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P069,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-41244431754-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P070,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-41247076588-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P071,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-41249462666-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P072,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-41335994611-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P073,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-41369711938-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P074,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-41414241326-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P075,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-42718613144-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P076,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-42909475802-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P077,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-44820049210-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P078,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-44826247830-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P079,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-44829933998-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P080,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-48307771365-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P081,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-48743029076-3/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P082,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-48977378257-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P083,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-51370702137-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P084,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-51848456417-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P085,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-51848701801-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P086,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-51849293150-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P087,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-51854446546-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P088,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-51856891168-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P089,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-51858863356-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P090,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-51971008030-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P091,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-51972244950-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P092,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-51980204141-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P093,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-51999360011-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P094,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-52012369645-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P095,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-52173646860-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P096,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-52182162504-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P097,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-52186276590-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P098,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-52245807817-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P099,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-52252485783-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P100,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-52257878486-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P101,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-52265382692-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P102,CONTEXT,,,,,0,0,,D10 U10,PPPPPFFBBPFF,,,,releases/gitops/runtime-52272965894-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01,K08 K09
+A21-P103,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-52281302549-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P104,CONTEXT,,,,,0,0,,L10 U10,PPPPPFFPPPFP,,,,releases/gitops/runtime-52291249327-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P110-F01,
+A21-P105,CONTEXT,,,,,0,0,,D10,PPPPPPFPNPPP,,,,releases/gitops/runtime-52317419065-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P020-F01,
+A21-P106,CONTEXT,,,,,0,0,,D10,PPPPFBFFBPFP,,,,releases/gitops/runtime-52328391527-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A20-P007-F04 S1-A21-P008-F01,K06 K09
+A21-P107,ENDPOINT,Q3-P17,Q3-L14 Q3-P01 Q3-R10,Q3-L16,,0,0,L13,P12,PPPFPPFBFFFP,,,,,Q3-R15 Q3-R17,,S5-A21-P107-F01 S5-A21-P107-F02 S5-A21-P107-F03,K08
+A21-P108,CONTEXT,,,,,0,0,,J22 P10,PFPFFFPFBPFF,,,,scripts/configure-prism-job-cleanup.sh,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P108-F01 S5-A21-P108-F02 S5-A21-P108-F03,K09
+A21-P109,CONTEXT,,,,,0,0,,L12,PFPFFFFPNFFF,,,,scripts/external-helm-authority-snapshots.json,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P109-F01 S5-A21-P109-F02 S5-A21-P109-F03,
+A21-P110,ENDPOINT,Q3-P19,Q3-P19,,,0,0,,D10 L10 L12 P08 P12 U10 U11,PPPFFFFPFFFF,,,,,Q3-P19,,S2-A20-P029-F02 S2-A21-P110-F01 S2-A21-P110-F02 S2-A21-P110-F03 S2-A21-P110-F04,
+A21-P111,CONTEXT,,,,,0,0,,P13 U12,PFPFFFFPFFFF,,,,scripts/infrastructure-release.mjs,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P111-F01 S4-A21-P111-F02 S4-A21-P111-F03,
+A21-P112,FINDING_LINK,,,,Q3-R15,0,0,J27 L13,P13 U12,PPPFFFFPFPFF,,S5-A21-P112-F01,,,Q3-R15 Q3-R17,,Q021 S5-A21-P112-F01 S5-A21-P112-F02 S5-A21-P112-F03,
+A21-P113,CONTEXT,,,,,0,0,,P13,PPPBFBFBBPFB,,,,scripts/prepare-reliability-services.sh,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S1-A21-P113-F01 S1-A21-P113-F02,K04 K06 K08 K09 K12
+A21-P114,CONTEXT,,,,,0,0,,P10 P13,PPPFFFPBFPFP,,,,scripts/stateful-release-preflight.mjs,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S5-A21-P114-F01 S5-A21-P114-F02,K08
+A21-P115,CONTEXT,,,,,0,0,,P12,PPPFFFFBFPFF,,,,scripts/ci/bootstrap-reliability-weights.mjs,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P115-F01 S3-A21-P115-F02,K08
+A21-P116,ENDPOINT,,Q3-P09 Q3-R14,,Q3-R15,0,0,J27 U13,L12,PFFFFFFPFFFF,,,,,Q3-P09 Q3-P21 Q3-R15,,Q021 S3-A21-P116-F01 S3-A21-P116-F02 S3-A21-P116-F03 S3-A21-P116-F04,
+A21-P117,CONTEXT,,,,,0,0,,P09,FPPFFFFFFPFF,,,,scripts/install/README.md,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P117-F01 S2-A21-P117-F02,
+A21-P118,ENDPOINT,Q3-R08,,,,0,0,,P11,PPPFFBFBBPFP,,,,,Q3-L27,,S1-A21-P118-F01 S1-A21-P118-F02 S1-A21-P118-F03,K06 K08 K09
+A21-P119,CONTEXT,,,,,0,0,,D09 D10 L11 P12 U11,PPPFFFFPFFFF,,,,scripts/updates/check-renovate.mjs,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P007-F01 S4-A21-P119-F01 S4-A21-P119-F02 S4-A21-P119-F03 S4-A21-P119-F04,
+A21-P120,CONTEXT,,,,,0,0,,D09 P12 U12,PPPFFPFPFFFP,,,,scripts/updates/retained-baseline.mjs,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A21-P120-F01 S2-A21-P120-F02 S2-A21-P120-F03,
+A21-P121,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFBBFFF,,,,releases/gitops/runtime-52343900962-4/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S3-A21-P003-F01 S3-A21-P121-F01 S3-A21-P121-F02,K08 K09
+A21-P122,CONTEXT,,,,,0,0,,D10 U10 U11,PPPPPFFPNFPP,,,,releases/gitops/runtime-52355495375-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S4-A21-P010-F01 S4-A21-P010-F02 S4-A21-P010-F03,
+A21-P123,CONTEXT,,,,,0,0,,D10 U11,PPPPPPPPPFPP,,,,releases/gitops/runtime-52357462678-1/bundle.receipt,Q3-P19,"Release-Eingang oder gespeicherte Projektion. Auswahl und Rückweg bei Q4, kein weiterer fachlicher Anbieter aus dem Artefakt ableitbar.",S2-A20-P029-F02,
+A22-P001,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,tests/fixtures/postgresql-native/Packages.gz,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,,
+A22-P002,CONTEXT,,,,,0,0,,,PPPPFFPPPPFF,,,,tests/verification/e2e/fixtures/nginx-project/.swarm/visual/home-desktop.png,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,T08-A22-P002-F01 T08-A22-P002-F02,
+A22-P003,CONTEXT,,,,,0,0,,,PPPPPPPNPPPP,,,,scripts/suite-parity-report.mjs,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,,
+A22-P004,CONTEXT,,,,,0,0,,,PPFFFPFBFFFF,,,,scripts/check-action-pins.mjs,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T02-A22-P004-F01 T02-A22-P004-F02 T02-A22-P004-F03 T02-A22-P004-F04 T02-A22-P004-F05 T02-A22-P004-F06,K08
+A22-P005,FINDING_LINK,,,,Q3-R15,0,0,J27,,PFFPFFFBFFFF,,,,,Q3-R15,,Q021 T09-A22-P005-F01 T09-A22-P005-F02 T09-A22-P005-F03 T09-A22-P005-F04,K08
+A22-P006,FINDING_LINK,,,,Q3-R15,0,0,J27,,PFFPFPPBFPFF,,,,,Q3-R15,,Q021 T09-A22-P006-F01 T09-A22-P006-F02 T09-A22-P006-F03,K08
+A22-P007,CONTEXT,,,,,0,0,,,PPFFFPFPBFFF,,,,scripts/check-plugin-manifest-drift.mjs,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T10-A22-P007-F01 T10-A22-P007-F02 T10-A22-P007-F03,K09
+A22-P008,ENDPOINT,Q3-R16,Q3-R16,,Q3-R15 Q3-R16,0,0,J27 L16,,PFFFFPFPFFFF,K09,,,,Q3-R15 Q3-R16,,Q002 Q021 S6-R5-B01 T05-A22-P008-F01 T05-A22-P008-F02 T05-A22-P008-F03,
+A22-P009,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFBFPBFFP,K08,,,,Q3-R15,,Q021 T08-A22-P009-F01,K06 K09
+A22-P010,CONTEXT,,,,,0,0,,,PPBPPBPPFPFP,K08 K11,,,scripts/tests/api-output-publication-native-custody.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",S6-R5-A02 T03-A22-P010-F01,K03 K06
+A22-P011,CONTEXT,,,,,0,0,,,PPPPPPPPBPFP,K11,,,scripts/tests/api-reference.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",S6-R5-A03,K09
+A22-P012,CONTEXT,,,,,0,0,,,PPPPPPPPPBPP,,,,scripts/tests/api-schema-boundaries.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",,K10
+A22-P013,CONTEXT,,,,,0,0,,,PPPPFPFPBFFP,,,,scripts/tests/argocd-checked-artifacts.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P013-F01,K09
+A22-P014,CONTEXT,,,,,0,0,,,PPPPPPFPPFFP,,,,scripts/tests/auth-delete-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P014-F01,
+A22-P015,CONTEXT,,,,,0,0,,L18,PFPFFFFPPFFF,K06,,,scripts/tests/buster-authored-unknown-field.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",S6-R5-A01 T01-A22-P015-F01 T01-A22-P015-F02 T01-A22-P015-F03,
+A22-P016,CONTEXT,,,,,0,0,,,PPPPPPPPFBPP,,,,scripts/tests/cluster-configuration-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T06-A22-P016-F01,K10
+A22-P017,CONTEXT,,,,,0,0,,,PPPPPNPPPPPP,K10,,,scripts/tests/clusterspiffeid-selected-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",,
+A22-P018,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFPPFPPFFP,,,,,Q3-R15,,Q021,
+A22-P019,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFNPPBFFP,K09,,,,Q3-R15,,Q021,K09
+A22-P020,CONTEXT,,,,,0,0,,,PPPPPPPNPFFP,,,,scripts/tests/cronjob-deferred-child-defaults.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T08-A22-P020-F01 T08-A22-P020-F02,
+A22-P021,CONTEXT,,,,,0,0,,,PPPPPPPBNPFP,,,,scripts/tests/daemonset-template-semantics.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T02-A22-P021-F01,K08
+A22-P022,CONTEXT,,,,,0,0,,,PPPPFPPPFFPP,K09 K11,,,scripts/tests/deploy-bundle-override-values.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",Q041 T05-A22-P022-F01,
+A22-P023,CONTEXT,,,,,0,0,,,PPPPFPPPBFFP,,,,scripts/tests/deployment-config-output-custody.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P023-F01,K09
+A22-P024,CONTEXT,,,,,0,0,,,PPPFFPFPFFFF,,Q021 Q027 Q028 Q030 Q034 Q037,,scripts/tests/docs-ap08-advanced-guide-custody.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",Q032 T06-A22-P024-F01 T06-A22-P024-F02 T06-A22-P024-F03,
+A22-P025,FINDING_LINK,,,,Q3-R15 Q3-R18,0,0,J27,,PPFFFPFPPFFP,,,,,Q3-R15,,Q021 Q022 Q023 T04-A22-P025-F01,
+A22-P026,CONTEXT,,,,,0,0,,L18,PFFFFPFPPPFF,,,,scripts/tests/docs-prepared-go-parsers.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T04-A22-P026-F01 T04-A22-P026-F02,
+A22-P027,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPPFFPPPFFFF,,,,,Q3-R15,,Q021 T06-A22-P027-F01 T06-A22-P027-F02 T06-A22-P027-F03,
+A22-P028,CONTEXT,,,,,0,0,,L18,PFPPFPFPFFFN,,,,scripts/tests/docs_cli_go_test.py,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T04-A22-P028-F01 T04-A22-P028-F02,
+A22-P029,CONTEXT,,,,,0,0,,L18,PPPPFPFPPFFP,,,,scripts/tests/docs_cli_python_test.py,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P029-F01,
+A22-P030,CONTEXT,,,,,0,0,,,PFPPFFFFPFFP,,,,scripts/tests/documentation-variable-child-custody.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T04-A22-P030-F01 T04-A22-P030-F02,
+A22-P031,CONTEXT,,,,,0,0,,,PPFFFPFPBFFP,,,,scripts/tests/environment-custody-boundaries.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P031-F01,K09
+A22-P032,CONTEXT,,,,,0,0,,,PPFPPPPNPPFP,,,,scripts/tests/expanded-workload-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T09-A22-P032-F01,
+A22-P033,CONTEXT,,,,,0,0,,,PPPPFPFPPPPP,K06 K11,,,scripts/tests/exposure-predecessor-role.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T01-A22-P033-F01,
+A22-P034,CONTEXT,,,,,0,0,,,PPPPFNPPPFPP,,,,scripts/tests/external-helm-inline-transport.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T05-A22-P034-F01,
+A22-P035,CONTEXT,,,,,0,0,,,PPFFFBFPPFFF,,,,scripts/tests/go-cache-authority.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T03-A22-P035-F01,K06
+A22-P036,CONTEXT,,,,,0,0,,,PPPPPPPPFPPP,,,,scripts/tests/helm-memory-chart.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T06-A22-P036-F01,
+A22-P037,CONTEXT,,,,,0,0,,,PFPPFNPPBFBP,K09,,,scripts/tests/identity-secret-selected-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T05-A22-P037-F01,K09 K11
+A22-P038,CONTEXT,,,,,0,0,,,PPPPFPFPPFFP,,,,scripts/tests/image-assembly-byte-custody.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T06-A22-P038-F01 T06-A22-P038-F02,
+A22-P039,CONTEXT,,,,,0,0,,,PPPPPNPNNFFN,,,,scripts/tests/kubernetes-workload-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T02-A22-P021-F01 T02-A22-P039-F01,
+A22-P040,CONTEXT,,,,,0,0,,,PPPPFPFPFFFP,,,,scripts/tests/local-helm-inventory-transport.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T08-A22-P040-F01 T08-A22-P040-F02 T08-A22-P040-F03,
+A22-P041,CONTEXT,,,,,0,0,,,PPPPPNPPNFPP,,,,scripts/tests/namespace-isolation-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T05-A22-P041-F01,
+A22-P042,CONTEXT,,,,,0,0,,,PPBFFPPPFPFP,,,,scripts/tests/native-output-adapter-custody.test.py,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T09-A22-P042-F01 T09-A22-P042-F02,K03
+A22-P043,CONTEXT,,,,,0,0,,,PPPPPNPNBPFF,K09,,,scripts/tests/node-root-metadata-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T02-A22-P021-F01 T02-A22-P043-F01,K09
+A22-P044,CONTEXT,,,,,0,0,,,PFPFFPFFPFFP,,,,scripts/tests/observer-materialized-source.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T04-A22-P044-F01,
+A22-P045,CONTEXT,,,,,0,0,,,PPPFFPFPFFFF,,,,scripts/tests/ops-bootstrap-environment-contracts.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T07-A22-P045-F01 T07-A22-P045-F02,
+A22-P046,CONTEXT,,,,,0,0,,,PPFFFPPPFPFF,,,,scripts/tests/plugin-dependency-aggregate.test.mjs,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",S3-A04-P005-F02 T06-A22-P046-F01,
+A22-P047,CONTEXT,,,,,0,0,,,PFPPFNPNPFFF,,,,scripts/tests/prism-playwright-discovery.test.mjs,Q3-L16,"Prism-Prüfpfad, Testumgebung von aktivem Designauftrag trennen.",T01-A22-P047-F01,
+A22-P048,CONTEXT,,,,,0,0,,,PPPPPNFPFPFP,,,,scripts/tests/prometheus-selected-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T07-A22-P048-F01 T07-A22-P048-F02,
+A22-P049,CONTEXT,,,,,0,0,,,PPFPFPPPPBFF,,,,scripts/tests/python-environment-discovery.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P049-F01,K10
+A22-P050,CONTEXT,,,,,0,0,,,PPPPPBFPFPPP,,,,scripts/tests/recover-openclaw-audit-input.integration.mjs,Q3-R11,Supervisor- oder Review-Test. Für Wiederaufnahme am aufgelösten Verzeichnis gegenprüfen.,T09-A22-P050-F01,K06
+A22-P051,CONTEXT,,,,,0,0,,,PPPPPPPPFPPP,K06 K07 K08 K11,,,scripts/tests/integration/repository-review-supervisor-adoption.mjs,Q3-R11,Supervisor- oder Review-Test. Für Wiederaufnahme am aufgelösten Verzeichnis gegenprüfen.,T09-A22-P051-F01,
+A22-P052,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,scripts/tests/fixtures/review-supervisor.mjs,Q3-R11,Supervisor- oder Review-Test. Für Wiederaufnahme am aufgelösten Verzeichnis gegenprüfen.,,
+A22-P053,S7,,,,,0,0,L13,,PPPFFPFBPFFP,,,,,Q3-R15 Q3-R17,,S5-A21-P107-F03,K08
+A22-P054,FINDING_LINK,,,,Q3-R15,0,0,J27,,PNFFFPFBBFFP,K08 K09,,,,Q3-R15,,Q021,K08 K09
+A22-P055,CONTEXT,,,,,0,0,,,PPPPFNFNFFPP,K11,,,scripts/tests/service-product-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T08-A22-P055-F01 T08-A22-P055-F02 T08-A22-P055-F03,
+A22-P056,CONTEXT,,,,,0,0,,,PPPPPPPNFFFF,,,,scripts/tests/suite-parity-report.test.mjs,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,T08-A22-P056-F01 T08-A22-P056-F02 T08-A22-P056-F03,
+A22-P057,CONTEXT,,,,,0,0,,,PPPPPPPPFPPP,,,,scripts/tests/vendor-archive-readonly-members.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T06-A22-P057-F01,
+A22-P058,CONTEXT,,,,,0,0,,,PPPPPPFPPFFP,,,,scripts/tests/webhook-selected-receiver.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P058-F01,
+A22-P059,CONTEXT,,,,,0,0,,,PPPPFNPNBPFP,K09,T02-A22-P021-F01,,scripts/tests/workload-termination-defaults.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T02-A22-P059-F01 T02-A22-P059-F02,K09
+A22-P060,CONTEXT,,,,,0,0,,,PPPFPPFBFFFP,,,,scripts/verify-all-skill-tests.mjs,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T09-A22-P060-F01 T09-A22-P060-F02,K08
+A22-P061,CONTEXT,,,,,0,0,,,PNPFFNNNNPFF,,,,tests/README.md,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T07-A22-P061-F01,
+A22-P062,CONTEXT,,,,,0,0,,,PPFFPBPPFPFF,,,,tests/documentation/endpoint-publication.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T08-A22-P062-F01 T08-A22-P062-F02 T08-A22-P062-F03,K06
+A22-P063,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,tests/documentation/workflow-inventory.test.mjs,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",,
+A22-P064,CONTEXT,,,,,0,0,,,PPFPPPPPPPFP,,,,tests/documentation/fixtures/retained-observer-editorial.expected.json,Q3-R17,"Abgeleitete Doku- und Empfängerprüfung, tatsächliche Betriebswirkung nicht Gegenstand der Publikation.",T10-A22-P064-F01,
+A22-P065,CONTEXT,,,,,0,0,,,PFPPFPFBFPFP,K06,,,tests/fixtures/buster-fixture-control-child.mts,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,T08-A22-P065-F01 T08-A22-P065-F02,K08
+A22-P066,CONTEXT,,,,,0,0,,,PPPPPPFPFPFP,K06,,,tests/fixtures/worker-observation-writer.mjs,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,T06-A22-P066-F01 T06-A22-P066-F02,
+A22-P067,CONTEXT,,,,,0,0,,,PPPPFPFPPPFP,K06,,,tests/fixtures/adapter-dependency/legacy-core.json,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T07-A22-P067-F01,
+A22-P068,CONTEXT,,,,,0,0,,,PPPPPPFPFPPP,,,,tests/fixtures/admin-repair/source-plugin/config.schema.json,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T07-A22-P068-F01,
+A22-P069,CONTEXT,,,,,0,0,,,PPFNFNFBNFFF,K08,,,tests/fixtures/clawdeck/README.md,Q3-R23 Q3-R29,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T03-A22-P069-F01,K08
+A22-P070,CONTEXT,,,,,0,0,,,PPPPPNPPNPFP,,,,tests/fixtures/helm/runtime-registry.yaml,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T07-A22-P070-F01,
+A22-P071,CONTEXT,,,,,0,0,,,PPPPPBFBFPFF,,,,tests/fixtures/litellm-database/LICENSE,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T04-A22-P071-F01 T04-A22-P071-F02 T04-A22-P071-F03,K06 K08
+A22-P072,CONTEXT,,,,,0,0,,,PPPPFPPNPPFP,,,,tests/fixtures/pipeline-test-gate/manifest-parity/legacy-comparison.v1.json,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T01-A22-P072-F01,
+A22-P073,MANIFEST,,,,,0,2,,P14,PPPPPPFPPFFP,K08,,,,,,T01-A22-P073-F01,
+A22-P074,MANIFEST,,,,,0,1,,P14,PPFPPPFPFPPP,,S4-A18-P013-F04,,,,,S5-A08-P002-F02 T02-A22-P074-F01 T02-A22-P074-F02,
+A22-P075,CONTEXT,,,,,0,0,,,PPPPPPFPPPPP,,,,tests/fixtures/postgresql-native/InRelease,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T02-A22-P075-F01,
+A22-P076,CONTEXT,,,,,0,0,,,PPPPFPFPPPFP,,,,tests/fixtures/postgresql-native/packages.json,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T06-A22-P076-F01,
+A22-P077,CONTEXT,,,,,0,0,,L24,PPPPPFPPFPPP,K06 K09 K11,,,tests/fixtures/repair-budget/legacy-core.json,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,S6-R5-B02,
+A22-P078,CONTEXT,,,,,0,0,,,PPPPPPFPPPFP,K06 K08,,,tests/fixtures/review-cache-stage/plugin/config.schema.json,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T03-A22-P078-F01,
+A22-P079,S7,,,,,0,0,L15,,PPPPFFPPPFFP,,,,,Q3-R23,,T03-A22-P079-F01,
+A22-P080,CONTEXT,,,,,0,0,,,PPPFPPPPPPPP,,,,tests/fixtures/test-gate/remote-plan.mts,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T09-A22-P080-F01,
+A22-P081,FINDING_LINK,,,,Q3-R13,0,0,L09,,PPPPPPPPFPFF,K06,,,,Q3-R13,,S3-A09-P013-F02 T07-A22-P081-F01 T07-A22-P081-F02,
+A22-P082,CONTEXT,,,,,0,0,,,PPFFFNFPNFFF,,,,tests/verification/familyclaw-project.test.mjs,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T01-A22-P082-F01 T01-A22-P082-F02 T01-A22-P095-F02,
+A22-P083,S7,,,,,0,0,L14,,PPFFFPFPPFFF,,,,,Q3-R11,,Q002 T02-A22-P083-F01 T02-A22-P083-F02 T02-A22-P083-F03,
+A22-P084,CONTEXT,,,,,0,0,,,PPFFFBFPFFFF,,,,tests/verification/contracts/check-pipeline-a11y-parity.mts,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,Q002 T04-A22-P084-F01 T04-A22-P084-F02 T04-A22-P084-F03,K06
+A22-P085,S7,,,,,0,0,L16,,PPFFFFFBPFFF,,,,,Q3-R16 Q3-R31,,Q002 T01-A22-P085-F01 T01-A22-P085-F02 T01-A22-P085-F03 T01-A22-P085-F04,K08
+A22-P086,S7,,,,,0,0,L16,U15 U18,PPFFFFFBFFFF,,,,,Q3-P10 Q3-R16,,Q002 T03-A22-P086-F01 T03-A22-P086-F02 T03-A22-P086-F03 T03-A22-P086-F04,K08
+A22-P087,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFPFPPFFF,,,,,Q3-R15,,Q002 Q021 T04-A22-P084-F01 T04-A22-P087-F01 T04-A22-P087-F02 T04-A22-P087-F03,
+A22-P088,CONTEXT,,,,,0,0,,,PPFPPPPPPFFF,,,,tests/verification/contracts/check-pipeline-observability-durable-delivery.mts,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T10-A22-P088-F01 T10-A22-P088-F02,
+A22-P089,CONTEXT,,,,,0,0,,,PPFFFFFPFFFF,K06,,,tests/verification/contracts/check-pipeline-remote-process-restart.mts,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,Q002 S6-R4-F02 T07-A22-P089-F01 T07-A22-P089-F02 T07-A22-P089-F03 T07-A22-P089-F04 T07-A22-P089-F05,
+A22-P090,S7,,,,,0,0,L16,,PFFFFBFBFFFF,,Q005,,,Q3-P06 Q3-R16,,T05-A22-P090-F01 T05-A22-P090-F02 T05-A22-P090-F03,K06 K08
+A22-P091,S7,,,,,0,0,L16,,PPFFFBFBFFFF,,,,,Q3-R16,,Q002 T06-A22-P091-F01 T06-A22-P091-F02 T06-A22-P091-F03,K06 K08
+A22-P092,S7,,,,,0,0,D11,J08 U12,PPFFFPPBFFFF,K06,,,,Q3-P07 Q3-P09 Q3-P16 Q3-R16 Q3-R25,,Q005 Q018 T05-A22-P092-F01 T05-A22-P092-F02 T05-A22-P092-F03,K08
+A22-P093,S7,,,,,0,0,D11,U17,PPPFFFFBFFFP,,,,,Q3-P07 Q3-P09 Q3-P16 Q3-R16 Q3-R31,,Q018 T08-A22-P093-F01 T08-A22-P093-F02 T08-A22-P093-F03 T08-A22-P093-F04,K08
+A22-P094,CONTEXT,,,,,0,0,,U14,PPPPFFFBFFFP,,,,tests/verification/contracts/check-plugin-system-v2-phase6.mjs,Q3-P02 Q3-P05 Q3-R20,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T08-A22-P094-F01 T08-A22-P094-F02 T08-A22-P094-F03 T08-A22-P094-F04,K08
+A22-P095,CONTEXT,,,,,0,0,,,PPPPFPFPFFFF,,,,tests/verification/contracts/check-review-bundle-tokenizer.mjs,Q3-R11,Supervisor- oder Review-Test. Für Wiederaufnahme am aufgelösten Verzeichnis gegenprüfen.,T01-A22-P095-F01 T01-A22-P095-F02 T01-A22-P095-F03,
+A22-P096,CONTEXT,,,,,0,0,,,PPPPPPFBPFBP,,,,tests/verification/contracts/plugin-system-v2-observer-expectations.mjs,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T06-A22-P096-F01 T06-A22-P096-F02,K08 K11
+A22-P097,CONTEXT,,,,,0,0,,,PPPPPFFPFPPP,,,,tests/verification/contracts/support/manifest-lint-parity-fixture.mts,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,T04-A22-P097-F01,
+A22-P098,CONTEXT,,,,,0,0,,P16,PPPPFBFBFFFF,,,,tests/verification/deployment/README.md,Q3-P10 Q3-R16,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T05-A22-P098-F01 T05-A22-P098-F02,K06 K08
+A22-P099,CONTEXT,,,,,0,0,,,PPPPFPFPBFFP,,,,tests/verification/deployment/check-envoy-image.sh,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T05-A22-P099-F01,K09
+A22-P100,CONTEXT,,,,,0,0,,D10 U11,PPPPPPPPBFPP,,,,tests/verification/deployment/familyclaw-initialization.test.mjs,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T09-A22-P100-F01,K09
+A22-P101,CONTEXT,,,,,0,0,,P10,PPPPPFFBFPPP,K06,,,tests/verification/deployment/native-worker-node.test.mjs,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,S6-R6-F02 T06-A22-P101-F01,K08
+A22-P102,CONTEXT,,,,,0,0,,,PPPPFPFBPFFP,,,,tests/verification/deployment/prism-cpu-headroom.test.mjs,Q3-L16,"Prism-Prüfpfad, Testumgebung von aktivem Designauftrag trennen.",T08-A22-P102-F01 T08-A22-P102-F02,K08
+A22-P103,CONTEXT,,,,,0,0,,,PPPPPPFPFFFP,,,,tests/verification/deployment/release-images.test.mjs,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T01-A22-P103-F01 T01-A22-P103-F02 T01-A22-P103-F03 T01-A22-P103-F04,
+A22-P104,CONTEXT,,,,,0,0,,,PPPPPPPPPPFP,,,,tests/verification/deployment/test-secrets-crd-structural.test.mjs,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T04-A22-P104-F01,
+A22-P105,CONTEXT,,,,,0,0,,,PPPPFPFPPFFP,,,,tests/verification/docs/check-install-schema-step.mjs,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T02-A22-P075-F01 T02-A22-P105-F01,
+A22-P106,CONTEXT,,,,,0,0,,P14 P17 U17,PPPFFPFPFFFP,,,DELIVERY-E2E-001,tests/verification/e2e/CHANGELOG.md,Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,T07-A22-P106-F01 T07-A22-P106-F02 T07-A22-P106-F03 T07-A22-P106-F04,
+A22-P107,CONTEXT,,,,,0,0,,P15 U17,PFPFFFFPPBFF,,,DELIVERY-E2E-001,tests/verification/e2e/capabilities.test.mjs,Q3-P05 Q3-P06 Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,T01-A22-P107-F01 T01-A22-P107-F02 T01-A22-P107-F03 T01-A22-P107-F04,K10
+A22-P108,CONTEXT,,,,,0,0,,U17,PPPFFFFBFPFP,,,DELIVERY-E2E-001,tests/verification/e2e/fixture-coverage.mjs,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",Q015 T09-A22-P108-F01 T09-A22-P108-F02,K08
+A22-P109,CONTEXT,,,,,0,0,,P15 U17,PPPPFPFBPFFP,,,DELIVERY-E2E-001,tests/verification/e2e/nova-http-production-preflight.mts,Q3-P01 Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T06-A22-P109-F01,K08
+A22-P110,CONTEXT,,,,,0,0,,U17 U18,PPPPPFFPBFFP,,,,tests/verification/e2e/production-pipeline-args.test.mts,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T07-A22-P110-F01 T07-A22-P110-F02 T07-A22-P110-F03,K09
+A22-P111,CONTEXT,,,,,0,0,,U18,PFPFFFFFFFFF,,,,tests/verification/e2e/real-run-workspace.test.mjs,Q3-P10 Q3-R05,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T03-A22-P111-F01 T03-A22-P111-F02 T03-A22-P111-F03 T03-A22-P111-F04 T03-A22-P111-F05 T03-A22-P111-F06,
+A22-P112,CONTEXT,,,,,0,0,,P15 U17,PPPFFFFPPFFF,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs,Q3-P18 Q3-R16,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,Q007 S4-A18-P013-F04 T02-A22-P112-F01 T02-A22-P112-F02 T02-A22-P112-F03 T02-A22-P112-F04,
+A22-P113,CONTEXT,,,,,0,0,,,PPPPPNPNPPPN,,,,tests/verification/e2e/tsconfig.json,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",,
+A22-P114,MANIFEST,,,,,0,1,,,PPPPPPFPPFFN,,,,,,,T03-A22-P114-F01,
+A22-P115,CONTEXT,,,,,0,0,,,PPPFPNPPNPFP,,,DELIVERY-E2E-001,tests/verification/e2e/fixtures/nginx-project/.swarm/browser-profiles.json,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T10-A22-P115-F01,
+A22-P116,CONTEXT,,,,,0,0,,,PPPPPPPNBPPP,,,,tests/verification/e2e/fixtures/nginx-project/.swarm/visual/baselines.json,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",,K09
+A22-P117,CONTEXT,,,,,0,0,,,PPPPFNFPPFFP,,,DELIVERY-E2E-001,tests/verification/e2e/fixtures/nginx-project/k8s/deployment.yaml,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T10-A22-P117-F01,
+A22-P118,CONTEXT,,,,,0,0,,,PPPPFNFBNFFP,K08,,,tests/verification/e2e/fixtures/nginx-project/nginx/default.conf,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T02-A22-P118-F01,K08
+A22-P119,CONTEXT,,,,,0,0,,,PPPFFNPNPFFP,,,,tests/verification/e2e/fixtures/nginx-project/scripts/verify-fixture.mjs,Q3-P01,"Liefer- oder Umgebungstest. Q4 prüft den ausgewählten Build, Q2 die Wirkung.",T07-A22-P119-F01 T07-A22-P119-F02 T07-A22-P119-F03,
+A22-P120,CONTEXT,,,,,0,0,,,PPPPPNFPNFPP,,,DELIVERY-E2E-001,tests/verification/e2e/fixtures/nginx-project/src/index.html,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T10-A22-P120-F01,
+A22-P121,CONTEXT,,,,,0,0,,,PPPPPNFNPFFP,,,DELIVERY-E2E-001,tests/verification/e2e/fixtures/nginx-project/src/assets/branch-b.css,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T01-A22-P121-F01,
+A22-P122,CONTEXT,,,,,0,0,,,PNPFPNFNNFFP,,,,tests/verification/e2e/fixtures/nginx-project/src/content/branch-a.html,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T02-A22-P122-F01,
+A22-P123,CONTEXT,,,,,0,0,,,PPPPFPPNPFFP,,,,tests/verification/e2e/fixtures/nginx-project/src/integration/module-map.json,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T09-A22-P123-F01,
+A22-P124,CONTEXT,,,,,0,0,,,PPPPPFFPFPPP,,,,tests/verification/e2e/fixtures/ops-diamond/README.md,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T07-A22-P124-F01 T07-A22-P124-F02,
+A22-P125,CONTEXT,,,,,0,0,,,PPPPPPFPPPPP,,,,tests/verification/e2e/support/optional-absence.ts,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T02-A22-P125-F01,
+A22-P126,CONTEXT,,,,,0,0,,,PPPPPPPPPPFF,,,,tests/verification/e2e/support/config-profiles/standard.json,Q3-P02,"Registrierung, Beispiel oder Auswahltest. Kein eigener Eintrag im produktiven v2-Katalog allein durch eine Fixture.",T10-A22-P126-F01,
+A22-P127,CONTEXT,,,,,0,0,,L17,PPFPFPPPPFFP,,,,tests/verification/fixtures/evidence-discovery/json.bin,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T02-A22-P127-F01,
+A22-P128,CONTEXT,,,,,0,0,,L17,PPFPFPPPPFFP,,,,tests/verification/helpers/observed-evidence-discovery.mjs,Q3-R16 Q3-R17,Testeingang oder Paritätsnachweis. Leere Fallmenge und fremden Erfolg vor Übernahme ausschliessen.,T04-A22-P128-F01,
+A22-P129,CONTEXT,,,,,0,0,,,PPPPFPPPBFFP,,,,tests/verification/integration/architecture-approval.test.mts,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T03-A22-P129-F01,K09
+A22-P130,CONTEXT,,,,,0,0,,,PPPPFPFPBFFP,,,,tests/verification/integration/prism-wait.test.mts,Q3-L16,"Prism-Prüfpfad, Testumgebung von aktivem Designauftrag trennen.",T03-A22-P130-F01,K09
+A22-P131,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,K10,,,tests/verification/integration/fixtures/prism-baseline-input.mts,Q3-L16,"Prism-Prüfpfad, Testumgebung von aktivem Designauftrag trennen.",,
+A22-P132,CONTEXT,,,,,0,0,,,PPPFFFFFFPFP,,,,tests/verification/lib/contract-check-helpers.mjs,Q3-L16,"Prism-Prüfpfad, Testumgebung von aktivem Designauftrag trennen.",T03-A22-P132-F01 T03-A22-P132-F02,
+A22-P133,CONTEXT,,,,,0,0,,U17,PPPPFFFBFFFF,,,DELIVERY-E2E-001,tests/verification/live/check-prism-release-evidence.mjs,Q3-L16 Q3-L20 Q3-R05,"Prism-Prüfpfad, Testumgebung von aktivem Designauftrag trennen.",T05-A22-P133-F01 T05-A22-P133-F02 T05-A22-P133-F03,K08
+A22-P134,CONTEXT,,,,,0,0,,,PPPPPPFPFPPN,K06 K08,,,tests/verification/reliability/adapter-cleanup-scope.test.mts,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T05-A22-P134-F01,
+A22-P135,CONTEXT,,,,,0,0,,,PPPFFPPPFPFP,,,,tests/verification/reliability/admission-retirement.test.mjs,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,S6-R5-C02 T02-A22-P135-F01 T02-A22-P135-F02,
+A22-P136,CONTEXT,,,,,0,0,,,PPPPPPPPFFFP,K06,,,tests/verification/reliability/blob-read-boundary.test.mjs,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,T07-A22-P136-F01 T07-A22-P136-F02,
+A22-P137,CONTEXT,,,,,0,0,,P16,PPPPPPPPPPFP,,,,tests/verification/reliability/delivery-manifest-gate-reference.test.mjs,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T10-A22-P137-F01,
+A22-P138,CONTEXT,,,,,0,0,,,PPPPPPFPBFPP,K06,,,tests/verification/reliability/effect-lock-lifetime.test.mts,Q3-R04,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,T01-A22-P138-F01,K09
+A22-P139,CONTEXT,,,,,0,0,,P16 P17 U14,PPPPFPFFPFFP,,,,tests/verification/reliability/lifecycle.test.mts,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T03-A22-P139-F01,
+A22-P140,CONTEXT,,,,,0,0,,P14 P16,PPPFFPPBFPFP,K06,,,tests/verification/reliability/observability-retirement-plan.test.mjs,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T04-A22-P140-F01 T04-A22-P140-F02,K08
+A22-P141,CONTEXT,,,,,0,0,,,PPPPPBPPFFFP,,,,tests/verification/reliability/project-recovery-version.test.mjs,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T07-A22-P141-F01 T07-A22-P141-F02,K06
+A22-P142,CONTEXT,,,,,0,0,,,PPPPPPFPPFPP,K06,,,tests/verification/reliability/repair-budget-fixture.mjs,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T08-A22-P142-F01,
+A22-P143,S7,,,,,0,0,L15,,PPBPPPPPPFFF,K06,,,,Q3-R23,,T07-A22-P143-F01 T07-A22-P143-F02,K03
+A22-P144,CONTEXT,,,,,0,0,,P16,PPPPPPFPFFFP,,,,tests/verification/reliability/review-report-compiler-recovery.test.mjs,Q3-R29,"Projektgraph, Review und Wiederaufnahme. Geänderte Quelle braucht separaten Vergleich bei Q1.",T10-A22-P144-F01 T10-A22-P144-F02,
+A22-P145,CONTEXT,,,,,0,0,,,PPPFPPPPFPPP,K09,,,tests/verification/reliability/runtime-dispatch-native-profile.test.mjs,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,S6-R5-C01 T09-A22-P145-F01,
+A22-P146,CONTEXT,,,,,0,0,,,PPPPPPPPBFPP,,,,tests/verification/reliability/tailscale-api-fixture.mjs,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T09-A22-P146-F01,K09
+A22-P147,CONTEXT,,,,,0,0,,P16 P17,PPPPPPPBPPFP,,,,tests/verification/reliability/playwright-workspace-permissions.test.mts,Q3-R04 Q3-R31,Worker- und Besitzprüfung. Zielbetrieb und Neustart brauchen getrennten Nachweis.,T02-A22-P147-F01,K08
+A22-P148,CONTEXT,,,,,0,0,,,PPPPPPFPFPFP,K06,,,tests/verification/reliability/fixtures/forge-runtime.mts,Q3-P10,"Test- oder Fixture-Verbraucher. Q2 prüft den realen Gate-Eingang, ein Hilfsprogramm ist keine zusätzliche Providerregistrierung.",T04-A22-P148-F01 T04-A22-P148-F02,
+A22-P149,CONTEXT,,,,,0,0,,,PPPPPPPPNPPF,K06 K11,,,tests/verification/reliability/fixtures/legacy-effects/README.md,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T05-A22-P149-F01,
+A22-P150,CONTEXT,,,,,0,0,,,PPPPFPFPPPFP,K06,,,tests/verification/reliability/fixtures/legacy-review-cache/engine-snapshots.ts.txt,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T08-A22-P150-F01,
+A22-P151,CONTEXT,,,,,0,0,,,PPPPFNFPNFFF,,,,tests/verification/reliability/fixtures/legacy-source-producer/README.md,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T08-A22-P151-F01,
+A22-P152,CONTEXT,,,,,0,0,,,PPPPPBFNPFFF,,,,tests/verification/reliability/fixtures/legacy-source-producer/core/execution/engine-run.ts.txt,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T06-A22-P152-F01,K06
+A22-P153,CONTEXT,,,,,0,0,,,PPPPPBPPNFFF,,,,tests/verification/reliability/fixtures/legacy-source-producer/project/cli.ts.txt,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T08-A22-P151-F01,K06
+A22-P154,S7,,,,,0,0,L15,,PPPPPNPNNPPF,,,,,Q3-R23,,T05-A22-P154-F01,
+A22-P155,CONTEXT,,,,,0,0,,,PPPPPPPNFPPF,,,,tests/verification/reliability/fixtures/legacy-source-snapshots/ascii/definition.json,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T08-A22-P155-F01 T08-A22-P155-F02,
+A22-P156,CONTEXT,,,,,0,0,,,PPPPPPPPPPPF,,,,tests/verification/reliability/fixtures/legacy-source-snapshots/unicode/definition.json,Q3-R23,Historische Eingabe oder Profilbeleg. Kein aktiver Schreiber allein aufgrund einer Fixture. Rollback vor Entfall klären.,T09-A22-P156-F01,
+A22-P157,S7,,,,,0,0,L15,,PPPPFPPPPPFP,,,,,Q3-R23,,T03-A22-P157-F01,
+A23-P001,CONTEXT,,,,,0,0,,P24,PFPFFPFFFPFF,,,,CODE_OF_CONDUCT.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T09-A23-P001-F01 T09-A23-P001-F02 T09-A23-P001-F03 T09-A23-P001-F04,
+A23-P002,FINDING_LINK,,,,Q3-R15,0,0,J27,,PFFFFFFFFFFF,,,,,Q3-R15,,T05-A23-P002-F01 T05-A23-P002-F02 T05-A23-P002-F03,
+A23-P003,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,scripts/docs-reader/package-lock.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",,
+A23-P004,CONTEXT,,,,,0,0,,D14,PPPFFFPPFPFP,,,,scripts/vendor/api-authorities/483500149ee52ce5753d75f5639101d985bb4f5e902cc05b1ba7627465d62446.json.gz,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P004-F01 T07-A23-P004-F02 T07-A23-P004-F03,
+A23-P005,FINDING_LINK,,,,Q3-R15,0,0,J27,D14 L12,PFPFFFPPFPFF,,,,,Q3-R15,,Q021 S5-A21-P109-F01 S5-A21-P109-F02 T07-A23-P005-F01,
+A23-P006,FINDING_LINK,,,,Q3-R15,0,0,J27,D14,PPPFPPPPFPFP,,,,,Q3-R15,,Q021 T10-A23-P006-F01 T10-A23-P006-F02,
+A23-P007,FINDING_LINK,,,,Q3-R15,0,0,J27,J28,PPFFPFPPFPFP,,,,,Q3-R15,,Q021 T04-A23-P007-F01 T04-A23-P007-F02,
+A23-P008,CONTEXT,,,,,0,0,,D14,PFPFFPPPFPFF,,,,scripts/vendor/external-helm-charts/e561d54dd2247552937f90c11e62a828ffcd85456a1b43162691500223bcac07.tgz,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P008-F01 T07-A23-P008-F02,
+A23-P009,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFPFPPPFF,,,,,Q3-R15,,T05-A23-P009-F01,
+A23-P010,SUPPORT,,,Q3-L03,,0,0,,J24,PPPPPFFPPPFF,,,,,,,T04-A23-P010-F01,
+A23-P011,CONTEXT,,,,,0,0,,P24,PPFFFNFPPFFF,,Q003 Q005,,docs/decisions/test-gate.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,T09-A23-P011-F01 T09-A23-P011-F02,
+A23-P012,S7,,,,,0,0,P20,,FPFPFPFPPPPF,,,,,Q3-R12,,Q016 T08-A23-P012-F01 T08-A23-P012-F02,
+A23-P013,CONTEXT,,,,,0,0,,P24,PFFFFPPFPPFF,,Q016,,docs/extend/developer-handbook.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,T08-A23-P013-F01 T08-A23-P013-F02,
+A23-P014,S7,,,,,0,0,J25,,PPPFFPPPPPFF,,,,,Q3-P02 Q3-P03,,Q009 T06-A23-P014-F01 T06-A23-P014-F02,
+A23-P015,CONTEXT,,,,,0,0,,D13,PFPFPPPPPPFF,,,,docs/extend/nova.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,Q016 T10-A23-P015-F01 T10-A23-P015-F02,
+A23-P016,S7,,,,,0,0,J25,,PPFFFPFPPPPF,,,,,Q3-P02 Q3-P03,,T05-A23-P016-F01,
+A23-P017,S7,,,,,0,2,J25,,PPPPPPPPFPPP,,,,,Q3-P02 Q3-P03,,T06-A23-P017-F01,
+A23-P018,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,docs/extend/examples/observer-lifecycle/plugin/schemas/config.schema.json,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,,
+A23-P019,FINDING_LINK,,,,Q3-R19,0,0,J27 U07,,PPFPFPPPFFFF,,,,,Q3-R15 Q3-R19,,S5-A03-P028-F02 S5-A03-P028-F03 T04-A23-P019-F01,
+A23-P020,CONTEXT,,,,,0,0,,P18,PFPFFPFPPPPF,,,,docs/extend/plugin-catalogue/README.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,T09-A23-P020-F01 T09-A23-P020-F02,
+A23-P021,S7,,,,,0,0,J25,,FFFFFFPPPPFF,,,,,Q3-P02 Q3-P03,,T04-A23-P021-F01 T04-A23-P021-F02,
+A23-P022,CONTEXT,,,,,0,0,,P19,PFPFFPPPPFFF,,,,docs/extend/plugin-catalogue/kubeclaw.kubernetes-fixture.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,S4-A13-P013-F01 T07-A23-P022-F01 T07-A23-P022-F02,
+A23-P023,CONTEXT,,,,,0,0,,J24,PPFFFPPPPPFF,,,,docs/extend/plugin-catalogue/kubeclaw.project-summary.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,T05-A23-P023-F01 T05-A23-P023-F02,
+A23-P024,CONTEXT,,,,,0,0,,P19,PFPPFPPPPPPF,,,,docs/extend/plugin-catalogue/kubeclaw.telemetry-store.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,T09-A23-P024-F01,
+A23-P025,CONTEXT,,,,,0,0,,U22,PPPPFPPPPPFF,,,,docs/reference/README.md,Q3-P03,Erweiterungsanleitung oder Beispiel. Q6 gegen die deklarierte und freigegebene Oberfläche prüfen.,T08-A23-P025-F01,
+A23-P026,CONTEXT,,,,,0,0,,U20,PPPPFPPPFPFF,,,,docs/reference/buster-error-codes.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P026-F01 T07-A23-P026-F02,
+A23-P027,S7,,,,,0,0,L22,L23,PFFFFFFFFPFF,,,,,Q3-P05 Q3-P24,,T03-A23-P027-F01 T03-A23-P027-F02 T03-A23-P027-F03,
+A23-P028,S7,,,,,0,0,L22,,PPFPFFFPPPFF,,,,,Q3-P05 Q3-P24,,T03-A23-P028-F01,
+A23-P029,CONTEXT,,,,,0,0,,J22 P10,PFFFFFFFPPFF,,,,docs/reference/cli.md,Q3-R20,"Befehls- oder Fehlerreferenz, Zuordnung zur ausführbaren Route bei Q6.",Q002 S5-A21-P108-F01 T05-A23-P029-F01 T05-A23-P029-F02 T05-A23-P029-F03,
+A23-P030,FINDING_LINK,,,,Q3-R15,0,0,J27,P18,PFPFFFFPPPFF,,,,,Q3-R15,,Q021 T09-A23-P030-F01,
+A23-P031,FINDING_LINK,,,,Q3-R15,0,0,J27,P24,PPPFFPPPPPFF,,,,,Q3-R15,,Q021 T08-A23-P031-F01,
+A23-P032,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFPPPPFPF,,,,,Q3-R15,,Q021 T04-A23-P032-F01,
+A23-P033,S7,,,,,0,0,J27,,PPFFFPFPPPPF,,,,,Q3-R15,,T05-A23-P033-F01,
+A23-P034,FINDING_LINK,,,,Q3-R15,0,0,J27,D13,PPFFFPPPPPFF,,,,,Q3-R15,,Q021 T07-A23-P034-F01,
+A23-P035,FINDING_LINK,,,,Q3-R15,0,0,J27 L20,,PPFFFPPPPPFF,,,,,Q3-R14 Q3-R15,,Q021 T03-A23-P035-F01,
+A23-P036,CONTEXT,,,,,0,0,,P24,PPPFFPPPPPPF,,,,docs/reference/endpoints.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P036-F01,
+A23-P037,CONTEXT,,,,,0,0,,P18,PFPFFPFPPFFF,,,,docs/reference/environment-variables.md,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T09-A23-P037-F01 T09-A23-P037-F02,
+A23-P038,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,docs/reference/errors.md,Q3-R20,"Befehls- oder Fehlerreferenz, Zuordnung zur ausführbaren Route bei Q6.",,
+A23-P039,FINDING_LINK,,,,Q3-R15,0,0,J27,J24,PFFFFPPPFFFF,,,,,Q3-R15,,Q021 T04-A23-P039-F01 T04-A23-P039-F02 T04-A23-P039-F03,
+A23-P040,S7,,,,,0,0,L22,,FPPPFPPPNPPF,,,,,Q3-P05 Q3-P24,,T03-A23-P040-F01,
+A23-P041,S7,,,,,0,0,L20,L19,PFFFFFFFFPFF,,,,,Q3-R14,,T01-A23-P041-F01 T01-A23-P041-F02 T01-A23-P041-F03 T01-A23-P041-F04 T01-A23-P041-F05,
+A23-P042,CONTEXT,,,,,0,0,,P18 U22,PFPFFPFPPPFF,,,,docs/reference/host-and-prism-configuration.md,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T09-A23-P042-F01 T09-A23-P042-F02 T09-A23-P119-F02,
+A23-P043,CONTEXT,,,,,0,0,,J21,PPPPPPPPPPPF,,,,docs/reference/nova-project.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",Q008,
+A23-P044,S7,,,,,0,0,P20,,PPPFFPFPPPFF,,,,,Q3-R12,,T08-A23-P044-F01,
+A23-P045,CONTEXT,,,,,0,0,,J22,PPFFFPFPPPFF,,,,docs/reference/project-pipeline-publication.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T05-A23-P045-F01 T05-A23-P045-F02,
+A23-P046,S7,,,,,0,0,P20,,PFPPFPPPPPFF,,,,,Q3-R12,,T10-A23-P046-F01,
+A23-P047,S7,,,,,0,0,J25,,PFFPFPPPPFFF,,Q016,,,Q3-P02 Q3-P03,,T04-A23-P047-F01 T04-A23-P047-F02,
+A23-P048,CONTEXT,,,,,0,0,,J22,PFFFFFFPPPFF,,,,docs/reference/secrets.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T05-A23-P048-F01,
+A23-P049,CONTEXT,,,,,0,0,,J26,PPFFFPPPPPFF,,,,docs/reference/service-routing.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T04-A23-P049-F01,
+A23-P050,S7,,,,,0,0,J27,,PPPFFPPPPPPF,,,,,Q3-R15,,T06-A23-P050-F01,
+A23-P051,CONTEXT,,,,,0,0,,J23,PFPPFFPPPFPF,,,,docs/runtime/buster-run-retention.md,Q3-R23,"Retention und historische Zustände in Anleitungen, Q5 klärt verbliebene Daten.",T05-A23-P051-F01,
+A23-P052,CONTEXT,,,,,0,0,,P23,PPPFFPPPPFFF,,,,docs/status/acceptance.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P052-F01 T07-A23-P052-F02,
+A23-P053,CONTEXT,,,,,0,0,,P23,PPPPPPPPPPFF,,,,docs/status/roadmap.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T09-A23-P053-F01,
+A23-P054,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,docs/status/evidence/buster-trivy-20261109/README.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",,
+A23-P055,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,docs/status/evidence/buster-trivy-20261109/remaining-unfixed-findings.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",,
+A23-P056,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,docs/status/evidence/buster-trivy-20261109/studio-base-followup.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",,
+A23-P057,CONTEXT,,,,,0,0,,P22,PPPPPPPPPFFF,,,,docs/testing/buster-capability-isolation-20261208.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P057-F01,
+A23-P058,CONTEXT,,,,,0,0,,P23,PPPPFPFPPFFF,,,,docs/testing/version-update-20261209/README.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P058-F01,
+A23-P059,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,docs/testing/version-update-20261209/kube-retention.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",,
+A23-P060,CONTEXT,,,,,0,0,,J23,PPPPPFPPPPPF,,,,docs/testing/version-update-20261211/README.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T06-A23-P060-F01,
+A23-P061,CONTEXT,,,,,0,0,,P19,PPPPPPFPPPFF,,,,docs/understand/README.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T08-A23-P061-F01,
+A23-P062,CONTEXT,,,,,0,0,,P21,PPFPFPFPPPFF,,,,docs/understand/communication.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T10-A23-P062-F01 T10-A23-P062-F02,
+A23-P063,S7,,,,,0,0,L25,L24,FPPPFFPPPPFF,,,,,Q3-L04,,T03-A23-P063-F01 T03-A23-P063-F02,
+A23-P064,CONTEXT,,,,,0,0,,J23,FFFFFFPPFPFF,,,,docs/understand/data-and-state.md,Q3-R23,"Retention und historische Zustände in Anleitungen, Q5 klärt verbliebene Daten.",T05-A23-P064-F01 T05-A23-P064-F02,
+A23-P065,CONTEXT,,,,,0,0,,J26,PPFPFPPPPPFF,,,,docs/understand/deployment-and-trust.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T04-A23-P065-F01,
+A23-P066,S7,,,,,0,0,L25,L24,PPFFFFFPPFFF,,,,,Q3-L04,,T03-A23-P066-F01 T03-A23-P066-F02 T03-A23-P066-F03,
+A23-P067,CONTEXT,,,,,0,0,,J26,PPPFFPPFPPPF,,,,docs/understand/ops-mcp.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T06-A23-P067-F01 T06-A23-P067-F02,
+A23-P068,FINDING_LINK,,,,Q3-L27,0,0,,,FPFPFFPPPPFF,,,,,,,S5-A15-P021-F02,
+A23-P069,CONTEXT,,,,,0,0,,P21,PPPPPPFPPPFF,,,,docs/understand/prism-runtime.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T08-A23-P069-F01,
+A23-P070,CONTEXT,,,,,0,0,,P24,PFPFPPPPPPFF,,,,docs/understand/security-and-trust.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T10-A23-P070-F01,
+A23-P071,CONTEXT,,,,,0,0,,J24,PPFFFPFFPPFF,,,,docs/understand/telemetry.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T05-A23-P023-F01 T05-A23-P071-F01,
+A23-P072,CONTEXT,,,,,0,0,,J26,PPFFFPFPPFFF,,,,docs/understand/worker-core.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T06-A23-P072-F01 T06-A23-P072-F02 T06-A23-P072-F03,
+A23-P073,CONTEXT,,,,,0,0,,D13,PFPFFPPPPPPF,,,,docs/use/README.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P073-F01 T07-A23-P073-F02,
+A23-P074,CONTEXT,,,,,0,0,,J23,PPPFFFFPPPFF,,,,docs/use/diagnose.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T05-A23-P074-F01 T05-A23-P074-F02,
+A23-P075,CONTEXT,,,,,0,0,,P24,PFFFFPFPPPFF,,,,docs/use/familyclaw-argo.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T09-A23-P075-F01 T09-A23-P075-F02 T09-A23-P075-F03,
+A23-P076,CONTEXT,,,,,0,0,,P21,PPPPPFFPPPPF,,,,docs/use/maintenance.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T08-A23-P076-F01,
+A23-P077,CONTEXT,,,,,0,0,,P18,FPPPFPPPPPPF,,,,docs/use/operate.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T08-A23-P077-F01,
+A23-P078,S7,,,,,0,0,J25,,PPPFFPFPPFFF,,,,,Q3-P02 Q3-P03,,T06-A23-P078-F01 T06-A23-P078-F02,
+A23-P079,CONTEXT,,,,,0,0,,D13,PFPFFPPPPPFF,,,,docs/use/postgresql-migration.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T07-A23-P079-F01,
+A23-P080,SUPPORT,,,Q3-L16,Q3-L16,0,0,L29,J26,FFFFFFFPFPFF,,,,,Q3-L16,,T04-A23-P080-F01 T04-A23-P080-F02,
+A23-P081,CONTEXT,,,,,0,0,,J22,PFPPFPPPPPFF,,,,docs/use/quickstart.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T04-A23-P081-F01,
+A23-P082,CONTEXT,,,,,0,0,,J22,PFFFFPFPFPFF,,,,docs/use/integrations/familyclaw-argo.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T04-A23-P082-F01 T04-A23-P082-F02 T04-A23-P082-F03,
+A23-P083,CONTEXT,,,,,0,0,,P22,PPFFFPFPPPFF,,Q016,,docs/use/workflows/README.md,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T08-A23-P083-F01 T08-A23-P083-F02,
+A23-P084,CONTEXT,,,,,0,0,,P22,PPPFFPFPFFFP,,,,docs/use/workflows/examples/buster-fixture-matrix-report.pipeline.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T09-A23-P084-F01 T09-A23-P084-F02 T09-A23-P084-F03,
+A23-P085,CONTEXT,,,,,0,0,,P22,PPPFFPFPFPFF,,,,docs/use/workflows/examples/local-core.mjs,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T10-A23-P085-F01 T10-A23-P085-F02,
+A23-P086,MANIFEST,,,,,0,1,,P21,PPPPPPPPFPPP,,,,,,,T08-A23-P086-F01,
+A23-P087,CONTEXT,,,,,0,0,,P22,PFPFFFFPFPFF,,,,examples/buster-values.yaml,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T08-A23-P087-F01,
+A23-P088,CONTEXT,,,,,0,0,,,PPPPPNPPNPPP,,,,examples/cilium/project-network-policy.yaml,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",,
+A23-P089,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFFFPFPFF,,,,,Q3-R15,,Q021 Q043 T05-A23-P089-F01,
+A23-P090,FINDING_LINK,,,,Q3-R15,0,0,J27,,PFFFFPFPFPFF,,,,,Q3-R15,,Q021 T05-A23-P090-F01,
+A23-P091,FINDING_LINK,,,,Q3-R15,0,0,J27,,PPFFFPFPFPFP,,,,,Q3-R15,,Q021 Q044 T05-A23-P091-F01,
+A23-P092,CONTEXT,,,,,0,0,,J28,PFPFFPFPFFFP,,,,scripts/docs-api-documentation-role-custody.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T06-A23-P092-F01 T06-A23-P092-F02,
+A23-P093,CONTEXT,,,,,0,0,,J28 L18,PFPFFPFPFPFF,,,,scripts/docs-api-gitops-output-profile-authority.json,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T04-A22-P026-F01 T06-A23-P092-F02 T06-A23-P093-F01 T06-A23-P093-F02,
+A23-P094,CONTEXT,,,,,0,0,,D14,PFFFFPPPFPFF,,,,scripts/docs-api-go-output-shapes.go,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T09-A23-P094-F01 T09-A23-P094-F02 T09-A23-P094-F03 T09-A23-P094-F04,
+A23-P095,ENDPOINT,Q3-R17,,,,0,0,,D14,PPFFFPFPFPFF,,,,,,,T09-A23-P095-F01 T09-A23-P095-F02 T09-A23-P095-F03,
+A23-P096,CONTEXT,,,,,0,0,,D14,PPFFFPPPFFFP,,,,scripts/docs-api-output-role-classification.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T06-A22-P024-F01 T09-A23-P094-F03 T09-A23-P096-F01,
+A23-P097,CONTEXT,,,,,0,0,,J28,PFPFFPFPPFFP,,,,scripts/docs-api-probe39-original-output.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T06-A22-P024-F01 T06-A23-P097-F01,
+A23-P098,FINDING_LINK,,,,Q3-R17,0,0,L21,,PFFFFPFPFPFF,,,,,Q3-R17,,T03-A23-P098-F01 T03-A23-P098-F02,
+A23-P099,CONTEXT,,,,,0,0,,J28,PPFFFPPPFFFF,,,,scripts/docs-api-product-scope.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T04-A23-P099-F01 T04-A23-P099-F02 T09-A22-P042-F01,
+A23-P100,CONTEXT,,,,,0,0,,J28,PFFFFFFPFFFF,,,,scripts/docs-api-rejected-output-profiles.json,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T06-A23-P100-F01 T06-A23-P100-F02 T06-A23-P100-F03 T06-A23-P100-F04,
+A23-P101,CONTEXT,,,,,0,0,,D14,PFFFFPFPPPFF,,,,scripts/docs-api-top-level-script-purpose-authority.json,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T10-A23-P101-F01,
+A23-P102,ENDPOINT,,Q3-R17,,Q3-R17,0,0,L21,,PFPFFPFPPFFF,,,,,Q3-R17,,T03-A23-P102-F01,
+A23-P103,CONTEXT,,,,,0,0,,J28,PPFFFFFPPFFP,,,,scripts/docs-api-versions-map-output-authority.json,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T06-A22-P024-F01 T06-A23-P103-F01,
+A23-P104,CONTEXT,,,,,0,0,,D13,PPPFFPFPPFFF,,,,scripts/docs-api-versions-map-output.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T08-A23-P104-F01,
+A23-P105,CONTEXT,,,,,0,0,,D13 D14,PPPFFFPPFPFP,,T07-A23-P004-F02,,scripts/docs-argo-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T07-A23-P004-F01 T07-A23-P004-F03 T07-A23-P105-F01,
+A23-P106,FINDING_LINK,,,,Q3-R15,0,0,J27 L21,L23,PFPFFPFPFFFF,,,,,Q3-R15 Q3-R17,,Q021 T03-A23-P106-F01 T03-A23-P106-F02 T03-A23-P106-F03 T03-A23-P106-F04,
+A23-P107,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,scripts/docs-cilium-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,,
+A23-P108,FINDING_LINK,,,,Q3-R15,0,0,J27,D15,PPFFFFFPPPFF,,,,,Q3-R15,,Q021 T09-A23-P108-F01,
+A23-P109,CONTEXT,,,,,0,0,,U21,PFPFFFFPFFFF,,,,scripts/docs-configuration-inventory.mjs,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T07-A23-P109-F01 T07-A23-P109-F02 T07-A23-P109-F03,
+A23-P110,CONTEXT,,,,,0,0,,D13,PFFFFFPPFPFF,,,,scripts/docs-deployment-config-output-custody.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T10-A23-P110-F01 T10-A23-P110-F02 T10-A23-P110-F03,
+A23-P111,CONTEXT,,,,,0,0,,U21,PFFFFFPPFPFF,,,,scripts/docs-generate.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T10-A23-P111-F01 T10-A23-P111-F02 T10-A23-P111-F03,
+A23-P112,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,scripts/docs-kubernetes-admission-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,,
+A23-P113,CONTEXT,,,,,0,0,,U22,PPPFFPPPFPPP,,,,scripts/docs-kubernetes-apps-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T07-A23-P113-F01,
+A23-P114,CONTEXT,,,,,0,0,,,PPPPPPPPPPPP,,,,scripts/docs-kubernetes-auth-delete-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,,
+A23-P115,CONTEXT,,,,,0,0,,J29,PPPFFPPPFFPP,,,,scripts/docs-kubernetes-core-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T06-A23-P115-F01 T06-A23-P115-F02,
+A23-P116,CONTEXT,,,,,0,0,,J29,PPPPPPFPPPPP,,,,scripts/docs-kubernetes-envelope-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T05-A23-P116-F01,
+A23-P117,CONTEXT,,,,,0,0,,J29,PPPPFPPPPPPP,,,,scripts/docs-kubernetes-metadata-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T05-A23-P117-F01,
+A23-P118,CONTEXT,,,,,0,0,,J29,PPPFFPPPPFFF,,,,scripts/docs-kubernetes-namespace-isolation-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T04-A23-P118-F01 T04-A23-P118-F02,
+A23-P119,CONTEXT,,,,,0,0,,U22,PPPFFFFPPPFF,,,,scripts/docs-kubernetes-webhook-selected-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T09-A23-P119-F01 T09-A23-P119-F02,
+A23-P120,CONTEXT,,,,,0,0,,U21,PFPFFPFPFPFF,,,,scripts/docs-local-helm-authorities.mjs,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T10-A23-P120-F01 T10-A23-P120-F02,
+A23-P121,ENDPOINT,Q3-R14,,,Q3-R14,0,0,L20,L19,PFPFFFFPFFFF,,,,,Q3-R14,,T02-A23-P121-F01 T02-A23-P121-F02 T02-A23-P121-F03 T02-A23-P121-F04 T02-A23-P121-F05,
+A23-P122,CONTEXT,,,,,0,0,,D14,PFFFFPFPFPFF,,,,scripts/docs-memory-inputs.mjs,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T10-A23-P122-F01 T10-A23-P122-F02 T10-A23-P122-F03,
+A23-P123,CONTEXT,,,,,0,0,,U22,PPPFFPPPFPFF,,,,scripts/docs-prometheus-selected-receiver-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T07-A22-P048-F02 T09-A23-P123-F01 T09-A23-P123-F02,
+A23-P124,CONTEXT,,,,,0,0,,D15,PPPFFPFPFPFF,,,,scripts/docs-publication-embedded-yaml.mjs,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T10-A23-P124-F01 T10-A23-P124-F02 T10-A23-P124-F03 T10-A23-P124-F04,
+A23-P125,S7,,,,,0,0,L13,,PPPFFPFPPFFP,,,,,Q3-R15 Q3-R17,,S5-A21-P107-F03,
+A23-P126,CONTEXT,,,,,0,0,,U21,PFFFFPPPFPFF,K11,,,scripts/docs-runtime-consumer-contracts.mjs,Q3-R17,API- oder Empfängerautorität für Q6. Quellenbezug getrennt vom tatsächlichen Produktaufruf prüfen.,T10-A23-P111-F02 T10-A23-P120-F01 T10-A23-P126-F01 T10-A23-P126-F02,
+A23-P127,CONTEXT,,,,,0,0,,D15,PFPFFFPPFPFF,,Q021 T10-A23-P046-F01,,scripts/docs-schema-fields.mjs,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T10-A23-P127-F01 T10-A23-P127-F02 T10-A23-P127-F03,
+A23-P128,CONTEXT,,,,,0,0,,U21,PFPFFPFPFPFF,,,,scripts/docs-yaml-field-authorities.mjs,Q3-R14,"Feld- und Konfigurationsnachweis. Q4 bestimmt wirksame Quelle, Q6 die korrekte Darstellung.",T07-A23-P128-F01 T07-A23-P128-F02 T07-A23-P128-F03,
+A23-P129,ENDPOINT,,Q3-R15,,,0,1,J27,L26 P21 U19,PPPFPFFPFPFF,K11,,,,Q3-R15,,Q039 T10-A23-P062-F01 T10-A23-P129-F01 T10-A23-P129-F02,
+A23-P130,FINDING_LINK,,,,Q3-R17,0,0,J27 L21,L26 U19,PPPFPPPPPPFP,,,,,Q3-R15 Q3-R17,,Q039 T03-A23-P098-F02,
+A23-P131,CONTEXT,,,,,0,0,,J30,PPPFFFFPPFPF,,,,scripts/docs-reader/data/finding-identities.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T06-A22-P027-F01 T06-A23-P131-F01 T06-A23-P131-F02,
+A23-P132,CONTEXT,,,,,0,0,,J30,PFPFFPFPPFFP,,,,scripts/docs-reader/data/open-issues.json,Q3-R15,"Reader-Eingang oder Publikationshilfe. Q6 prüft aktive Verwendung, Archivpräsenz trägt keine Löschentscheidung.",T06-A22-P027-F01 T06-A23-P132-F01 T06-A23-P132-F02,
+A23-P133,CONTEXT,,,,,0,0,,U20,PFPFFFPPFPFF,,,,scripts/generate-buster-error-reference.mjs,Q3-R20,"Befehls- oder Fehlerreferenz, Zuordnung zur ausführbaren Route bei Q6.",T09-A23-P133-F01 T09-A23-P133-F02 T09-A23-P133-F03 T09-A23-P133-F04,
+A24-P001,ENDPOINT,Q3-L15,,,Q3-L15,0,0,L27 L28,,PPPFFFFFPPFF,,,,,Q3-L15,,T01-A24-P001-F01 T01-A24-P001-F02,
+A24-P002,SUPPORT,,,Q3-L15,Q3-L15,0,0,U23,,PFPFFFFPPPPF,,,,,Q3-L15,,T01-A24-P002-F01 T01-A24-P003-F02 T01-A24-P003-F03,
+A24-P003,ENDPOINT,,Q3-L15,Q3-L15,Q3-L15,0,0,L27 U23,,PPPFFFFFPPFF,,,,,Q3-L15,,T01-A24-P001-F01 T01-A24-P003-F01 T01-A24-P003-F02 T01-A24-P003-F03,
+A24-P004,SUPPORT,,,Q3-L15,Q3-L15,0,0,L27,,PPPFPPPPFPPP,,,,,Q3-L15,,T01-A24-P004-F01,
+A24-P005,SUPPORT,,,Q3-L16,Q3-L16,0,0,L29,J26,PPPPPPPPPPPF,,,,,Q3-L16,,T04-A23-P080-F02,
+A24-P006,SUPPORT,,,Q3-L16,,0,0,L31,,PPPPPPPPPPPP,,,,,Q3-L16,,,
+A24-P007,SUPPORT,,,Q3-L16,,0,0,J36,,PPPPPPPPPPPP,,,,,Q3-L19,,,
+A24-P008,SUPPORT,,,Q3-L16,,0,0,,,PPPPPPPPPPPP,,,,,,,,
+A24-P009,ENDPOINT,Q3-L14,,,Q3-L14,0,0,L30,,PPPPPPPPPPPF,,,,,Q3-L14,,Q013,
+A24-P010,ENDPOINT,,Q3-L16,,Q3-L16,0,0,L31,,PPPPPPFPFPPF,,,,,Q3-L16,,T03-A24-P010-F01,
+A24-P011,SUPPORT,,,Q3-L16,Q3-L16,0,1,L29,J26,PPPPPPPPPPPF,K11,,PRISM-SPIKE-BROWSER-PATH-001,,Q3-L16,,T04-A23-P080-F02,
+A24-P012,ENDPOINT,Q3-L17,,,Q3-L17,0,0,J32,,PFPPFFFFPFFP,,,,,Q3-L17,,T02-A24-P012-F01 T02-A24-P012-F02 T02-A24-P012-F03,
+A24-P013,ENDPOINT,,Q3-L17,,Q3-L16 Q3-L17,0,0,L29 U25,J26,PFPFFFFPPFFF,,,,,Q3-L16 Q3-L17,,T02-A24-P013-F01 T02-A24-P013-F02 T04-A23-P080-F02,
+A24-P014,ENDPOINT,Q3-L18,,,Q3-L18,0,1,J35 U27,,PPPFFPFPFFFP,,,,,Q3-L18,,T03-A24-P014-F01 T03-A24-P014-F02 T03-A24-P014-F03,
+A24-P015,ENDPOINT,Q3-L19,,Q3-L16,Q3-L19,0,1,J36,,PPPFFFFFFPFF,,,,,Q3-L19,,T03-A24-P015-F01,
+A24-P016,ENDPOINT,,Q3-L19,,Q3-L19,0,0,U28,,PPPPFFFFPFFF,,T03-A24-P015-F01,,,Q3-L19,,T03-A24-P016-F01,
+A24-P017,SUPPORT,,,Q3-L16,Q3-L16,0,1,L29,,PPPPFPPPPPFP,,,,,Q3-L16,,T02-A24-P017-F01,
+A24-P018,ENDPOINT,Q3-L05 Q3-L06,Q3-L06,,Q3-L05 Q3-L06,0,0,J33 J34 U26,,PFPFPFFFFPFP,,,,,Q3-L05 Q3-L06 Q3-L07,,Q045 T02-A24-P018-F01 T02-A24-P018-F02 T02-A24-P018-F03,
+A24-P019,SUPPORT,,,Q3-L06,Q3-L06,0,0,U26,,PPPFPFPPPFPF,,Q045,,,Q3-L06 Q3-L07,,T02-A24-P019-F01,
+A24-P020,ENDPOINT,Q3-L20,Q3-L20,,Q3-L20,0,0,D16 J31 P25,,PFPFFPFPFFFF,,,,,Q3-L20 Q3-L21 Q3-R29,,T04-A24-P020-F01 T04-A24-P020-F02 T04-A24-P020-F03 T04-A24-P020-F04 T04-A24-P020-F05,
+A24-P021,ENDPOINT,Q3-L21,,,Q3-L21,0,0,D16 P26 U24,,PFFFPPFPFFFF,,,,,Q3-L20 Q3-L21,,T04-A24-P021-F01 T04-A24-P021-F02 T04-A24-P021-F03 T04-A24-P021-F04,
