@@ -22,3 +22,8 @@ try{
  try{console.log(execFileSync(process.execPath,['scripts/check-runtime-role-manifests.mjs',...args],{stdio:'pipe'}).toString())}catch(e){console.log(e.stderr.toString().split('\n').filter(l=>l.includes('AssertionError')))}
  }
 }finally{fs.rmSync(dir,{recursive:true})}
+
+const {withRuntimeDispatchProfile:bind,CURRENT_RUNTIME_DISPATCH_PROFILE:profile}=await import('@kubeclaw/plugin-sdk');
+const request={operation:'dispatch',resource:{type:'runtime.agent',canonicalId:'demo'},payload:{}};
+console.log(bind(request)===request,bind(request,profile).runtimeDispatchProfile);
+try{bind(bind(request,profile),profile)}catch(e){console.log(e.message)}
