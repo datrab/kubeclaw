@@ -356,7 +356,7 @@ S7-AC16 an D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Pnnn bezeichnet A23-Pnnn 
 
 ## U19 · Aktiven Reader erhalten und Ausgabe unabhängig prüfen · IMPROVE
 
-P003,129 und L26. .github/workflows/docs-checks.yaml:22–28 installiert Root und Reader getrennt, ruft check, test, build und check-artifact auf. package.json:195–203 enthält ausserdem status und serve. scripts/docs-reader/build.mjs:11–83 übernimmt Seiten und Assets. Der Lock-Widerspruch markdown-it 15.0.2 gegen 15.0.3 führt in P003 zu EUSAGE. Eigene isolierte Installation mit npm ci --offline --ignore-scripts im Reader ergab 137 Pakete. Das beweist keinen vollständigen Root-Build.
+P003,129 und L26. .github/workflows/docs-checks.yaml:22–28 installiert Root und Reader getrennt, ruft check, test, build und check-artifact auf. package.json:195–203 enthält ausserdem status und serve. scripts/docs-reader/build.mjs:11–83 übernimmt Seiten und Assets. Erst die Negativprobe P003-N mit absichtlich verändertem Lock (markdown-it 15.0.2 statt 15.0.3) liefert EUSAGE. Eigene isolierte Installation mit npm ci --offline --ignore-scripts im Reader ergab 137 Pakete. Das beweist keinen vollständigen Root-Build.
 
 Eigenprobe Node 24.24.0 nach Verlust der ersten temporären Umgebung. Der Root-Pin parse5 8.1.1 fehlte im neuen Offline-Cache (ENOTCACHED). Für die leere Schleife ausschliesslich Import Zeile 5 von scripts/docs-reader/check-artifact.mjs durch eine bei Aufruf werfende parse-Funktion ersetzt. node isolated.mjs empty mit reader-manifest.json, schemaVersion kubeclaw-reader-artifact.v1, outputs [] und pageCount 0 liefert vier Nullen und Erfolg. Bei 1 schlägt Zeile 45 fehl. P129-C belegt den Nullfall zusätzlich im Original. Keine HTML-Verarbeitung in der eigenen Probe.
 
@@ -382,7 +382,7 @@ Abnahme für direkte und GitOps-Auswahl inklusive Prism-Agent-Overlay. Je gewäh
 
 P025,107,113,114,119,123. scripts/docs-api-product-scope.mjs:887,896–917 wählt Deployment. 245 Wiederholungen in 28 Feldbelegen. P119 ersetzt eine abweichende Identität, während P107 sie abweist. P123 meldet 700 nicht direkt selektierbare Kontextpfade. Vier Operationsbelege in P025 zeigen auf falsche Zweige von scripts/deploy.sh:1153–1260. Eine gemeinsame Zählung würde diese unterschiedlichen Ursachen verdecken.
 
-Identität vor Default und Anreicherung prüfen. Bei gleicher Version, Kind und Feld muss Wiederholung stabil sein. Konflikt ablehnen und Kontextpfade von Selektoren trennen. Null, leer und fehlend aus P107 erhalten. Aus P114 explizite Audience vor Default sowie Löschauftrag getrennt von beobachteter Abwesenheit behalten (main.go:1482–1492,1523ff). Fachliche Normalisierer für Kartenschlüssel und Löschoptionen getrennt lassen. Lint-Projektion separat gegen Policy prüfen. Keine Aussage über Serverrechte.
+Identität vor Default und Anreicherung prüfen. Bei gleicher Version, Kind und Feld muss Wiederholung stabil sein. Konflikt ablehnen und Kontextpfade von Selektoren trennen. Null, leer und fehlend aus P107 erhalten. Aus P114 explizite Audience vor Default (demo-readiness.go:101–123) sowie Löschauftrag getrennt von beobachteter Abwesenheit behalten (main.go:1482–1492,1523ff). Fachliche Normalisierer für Kartenschlüssel und Löschoptionen getrennt lassen. Lint-Projektion separat gegen Policy prüfen. Keine Aussage über Serverrechte.
 
 ## D13 · Eine Versionsquelle je Auswahl · REFACTOR
 
