@@ -18,7 +18,7 @@
     },
     {
       "id": "A23-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P009.md",
       "evidence_commit": "30d091f59981f34c1186a6e1dfc768dea00c1d30",
       "criteria": [
@@ -37,11 +37,16 @@
       ],
       "blocked": [],
       "remaining": "**T05-A23-P009-F01 · Governance-Prüfweg auf D nicht verfügbar** Agenten können die historischen Zuordnungen nicht wie angeleitet aktuell bestätigen. IMPROVE im Reader eine kleine ID-Prüfung vorsehen und die alte Matrix samt Grenzen als Archiv führen. KEEP die aufgabenbezogene Navigation. Das kostet eine lokale Prüfung, keinen zweiten Generator. Offen bleibt die sachliche Aktualität historischer Relationen. (K03 K04 K05 K07 K11 K12)",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "30d091f59981f34c1186a6e1dfc768dea00c1d30",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, fünf OIDs, Register, 84 Familien-IDs, 51 Manifestzuordnungen, beide fehlenden Prüfwege, Retention-Grenzen und drei Zitatfälle reproduziert. Keine erneute Prüfung aller historischen Linkziele oder externer Dienste."
+      }
     },
     {
       "id": "A23-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P016.md",
       "evidence_commit": "30d091f59981f34c1186a6e1dfc768dea00c1d30",
       "criteria": [
@@ -60,16 +65,34 @@
       ],
       "blocked": [],
       "remaining": "**T05-A23-P016-F01 · Komplexitätscheck bricht vor der Klassifikation ab** Beide empfohlenen Modi bleiben ohne nutzbares Ergebnis. IMPROVE den vorhandenen discover-Abgleich für den Reader verwenden und die historische Policy-Prüfung ausdrücklich aus der Arbeitsanleitung nehmen, bis deren Quellen entschieden sind. KEEP die getrennten Wirkungs- und Beleggrenzen. Offen bleibt die manuelle Tiefenbewertung. (K03 K04 K05 K07 K12)",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "30d091f59981f34c1186a6e1dfc768dea00c1d30",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, fünf OIDs, Register, 84 Familien-IDs, 51 Manifestzuordnungen, beide fehlenden Prüfwege, Retention-Grenzen und drei Zitatfälle reproduziert. Keine erneute Prüfung aller historischen Linkziele oder externer Dienste."
+      }
     },
     {
       "id": "A23-P023",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T05/A23-P023.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "a4059dd42ce48970b7d0b822d554f2e9e14757de",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "remaining": "**T05-A23-P023-F02 · Provider-Kind und npm-Lebenszyklus unvollständig** Die sieben Provider aus security-providers, size-budget und tailscale-exposure unterscheiden Test und Fixture. Bei review laufen zusätzliche Vor- und Nachprüfungen. IMPROVE die bestehende Projektion um kind und vorhandene Lifecycle-Skripte ergänzen, geringe lokale Kosten. Die Paketaufrufe und explizite Trennung von Live-Nachweisen behalten. (K03 K05 K11 K12)",
       "review": null
     },
     {
@@ -114,12 +137,25 @@
     },
     {
       "id": "A23-P051",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T05/A23-P051.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "a4059dd42ce48970b7d0b822d554f2e9e14757de",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE die zwei Modusbeispiele um eine Fristtabelle und einen unbestätigten Zweitagesfall im vorhandenen Test. KEEP die getrennte Replayfrist und den Aktivschutz. Offen bleibt die fachlich gewünschte Mindestfrist bei verspätetem Import. Keine Änderung der Löschpolitik, kein Live-Restore.",
       "review": null
     },
     {
@@ -154,12 +190,25 @@
     },
     {
       "id": "A23-P089",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T05/A23-P089.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "a4059dd42ce48970b7d0b822d554f2e9e14757de",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE den Altpfad durch einen klaren historischen Einstieg vor jedem Schreib- oder Pull-Versuch, kein Wiederaufbau entfernter Ledgers. Archivverbraucher vor Stilllegung einzeln abklären. KEEP Buster-Text, Parser und Regression. Kein Live-Provider, keine Wiederholung historischer Artefakterzeugung.",
       "review": null
     },
     {
@@ -184,7 +233,7 @@
     },
     {
       "id": "A23-P116",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P116.md",
       "evidence_commit": "4da62a09db760a6898cd324178cbbd3a2bc2a169",
       "criteria": [
@@ -203,11 +252,16 @@
       ],
       "blocked": [],
       "remaining": "IMPROVE T05-A23-P116-F01 im vorhandenen Fehlerpfad. Die Falltabellen und Abgrenzung von Transport, Speicherung und Nutzung behalten. Offene Frage bleibt, ob Referenzgeneration wieder zum Lieferumfang gehören soll. Kein API-Aufruf, keine Berechtigungsprüfung am Cluster und kein Helm-Rendering.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "4da62a09db760a6898cd324178cbbd3a2bc2a169",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, drei OIDs, Register, 12/12 Tests, Selektoren, Fallzahlen, URL-Mengen, Secret-Fehler, Delegation und Mehrfachanreicherung 3/31 auf 6/38 reproduziert. Schemaentpackung und externe Upstream-Belege nicht wiederholt."
+      }
     },
     {
       "id": "A23-P117",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P117.md",
       "evidence_commit": "4da62a09db760a6898cd324178cbbd3a2bc2a169",
       "criteria": [
@@ -226,8 +280,13 @@
       ],
       "blocked": [],
       "remaining": "IMPROVE T05-A23-P117-F01 durch eine eindeutige einmalige Transformation bzw. Duplikatprüfung am vorhandenen Export. KEEP die getrennten Registrierungen und Regressionstests. Kein neues Register oder Job. Ungeklärt bleiben die in L16–20 ausgewiesene externe Discovery und tatsächliches API-Verhalten. Die Prüfung deckt den lokalen Vertrag ab, nicht alle Aussagen der referenzierten Upstream-Repositories.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "4da62a09db760a6898cd324178cbbd3a2bc2a169",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, drei OIDs, Register, 12/12 Tests, Selektoren, Fallzahlen, URL-Mengen, Secret-Fehler, Delegation und Mehrfachanreicherung 3/31 auf 6/38 reproduziert. Schemaentpackung und externe Upstream-Belege nicht wiederholt."
+      }
     }
   ],
-  "next_step": "P009/P016 und P116/P117 gegenprüfen. CLI-Auswertung und Buster-Zeitgrenze."
+  "next_step": "P023/P051/P089 Gegenprüfung. P029 und P048 Quellenmengen abschliessen."
 }
