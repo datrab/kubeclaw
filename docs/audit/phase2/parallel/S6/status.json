@@ -18,9 +18,9 @@
     "r2_source_checks_only": 219
   },
   "proposed": {
-    "BLOCKED": 523,
-    "FINDING": 18,
-    "PASS": 64,
+    "BLOCKED": 518,
+    "FINDING": 20,
+    "PASS": 67,
     "N/A": 0
   },
   "new_observations": [
@@ -35,19 +35,15 @@
     "S6-R5-B01",
     "S6-R5-B02",
     "S6-R5-C01",
-    "S6-R5-C02"
+    "S6-R5-C02",
+    "S6-R6-F01",
+    "S6-R6-F02"
   ],
   "review": {
-    "result": "CROSS_CHECKED",
-    "reviewer": "qa5 · unabhängiger Subagent",
-    "commit": "fab19ba1bfc4a2a33c6af29bb1ad797862161e81",
-    "base": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
-    "scope": "11 Commits, sechs S6-Dateien, GitHub-Vergleich und sechs lokale Blob-IDs stimmen überein. 577 Pakete, 6924 Urteile, 605 eindeutige Originalblockaden. 157 A22-Berichte an 44 Belegcommits unabhängig geprüft. Alle 47 bisherigen Felder der 506 alten Schlüssel erhalten. Keine bewertungsrelevante Beanstandung.",
-    "assessment": "99 zusätzliche Entscheidungen, 77 Nachweis- oder Kontextverweise, 26 PASS und sieben FINDING. Sechs neue Ursachen sowie P135 separat. P089 entspricht R4-B7. Gesamt 64 PASS, 18 FINDING, 523 BLOCKED. P1–P4 37/94/114/278, offene P1 nach D1–D6 10/17/5/2/2/1. Register, Prüfzeitpunkte, Gruppen und Änderungsliste stimmen.",
-    "repeated": "Unabhängige Gruppenwiederholungen gemäss replay-r5.md. C9 zusätzlich mit fehlendem AP09-Eingang und Python 3.12.16/3.13.5 jeweils zwei bestandenen und einem übersprungenen Annotationstest bestätigt. P093 verwendet C7 als gemeinsamen Kernelkontext und C9 als direkten Beleg.",
-    "limits": "Einzelne abschliessende GitHub-Dateiabrufe lieferten keine SHA. Keine vollständige Wiederholung aller historischen Cache- und Locale-Matrizen, Launcher-, Helm-, Last-, DB-, Cluster- oder Betriebsprüfungen. Kein Nachweis einer allgemeinen Produktionsfreigabe."
+    "result": "PENDING_REVIEW",
+    "reviewer": "review · unabhängiger Subagent"
   },
-  "next": "D1–D6 klären. Keine weitere Phase gestartet.",
+  "next": "Unabhängige Schlussprüfung R6",
   "round1": {
     "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
     "activity": {
@@ -692,6 +688,100 @@
     "existing_cause": "A22-P089/K06 = S6-R4-F02",
     "review_groups": "C1/C2 a37b76ec, C3–C8 1b3c0123, A/B 9984b728",
     "scope": "A03 bis A22. Keine zentrale A01-Blockade, keine A23-Pakete.",
-    "cleanup": "Temporäre Arbeitskopien einschliesslich QA nach Prüfung entfernt und Abwesenheit bestätigt."
+    "cleanup": "Temporäre Arbeitskopien einschliesslich QA nach Prüfung entfernt und Abwesenheit bestätigt.",
+    "final_review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "qa5 · unabhängiger Subagent",
+      "commit": "fab19ba1bfc4a2a33c6af29bb1ad797862161e81",
+      "base": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
+      "scope": "11 Commits, sechs S6-Dateien, GitHub-Vergleich und sechs lokale Blob-IDs stimmen überein. 577 Pakete, 6924 Urteile, 605 eindeutige Originalblockaden. 157 A22-Berichte an 44 Belegcommits unabhängig geprüft. Alle 47 bisherigen Felder der 506 alten Schlüssel erhalten. Keine bewertungsrelevante Beanstandung.",
+      "assessment": "99 zusätzliche Entscheidungen, 77 Nachweis- oder Kontextverweise, 26 PASS und sieben FINDING. Sechs neue Ursachen sowie P135 separat. P089 entspricht R4-B7. Gesamt 64 PASS, 18 FINDING, 523 BLOCKED. P1–P4 37/94/114/278, offene P1 nach D1–D6 10/17/5/2/2/1. Register, Prüfzeitpunkte, Gruppen und Änderungsliste stimmen.",
+      "repeated": "Unabhängige Gruppenwiederholungen gemäss replay-r5.md. C9 zusätzlich mit fehlendem AP09-Eingang und Python 3.12.16/3.13.5 jeweils zwei bestandenen und einem übersprungenen Annotationstest bestätigt. P093 verwendet C7 als gemeinsamen Kernelkontext und C9 als direkten Beleg.",
+      "limits": "Einzelne abschliessende GitHub-Dateiabrufe lieferten keine SHA. Keine vollständige Wiederholung aller historischen Cache- und Locale-Matrizen, Launcher-, Helm-, Last-, DB-, Cluster- oder Betriebsprüfungen. Kein Nachweis einer allgemeinen Produktionsfreigabe."
+    }
+  },
+  "round6": {
+    "base": "f376754355866677ece29a72aae66fbeac23b7b2",
+    "assignment": "a09649f0bb7a7b241cfdf9aebb18ee832a473044",
+    "central": "f5fa8ac18b980318d4815e17f649ef0a1da4c468",
+    "scope": "35/37 P1, 32 Pakete, 317 Dateien",
+    "separate": [
+      "A22-P134/K06",
+      "A22-P138/K06"
+    ],
+    "evidence": "replay-r6.md",
+    "evidence_commit": "d795a0e82ecf464a337a368a25e7a1b51a5568a6",
+    "register_commit": "ce4276bf32c1c216a9f83c61fb0839292874d713",
+    "groups": [
+      {
+        "group": "BUILD",
+        "owner": "Hauptagent",
+        "count": 1,
+        "commit": "d8f9cd4ef19cb60150ecd69f41f27adc1548a16d",
+        "reviewer": "review",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "group": "POOLTEST",
+        "owner": "B",
+        "count": 8,
+        "commit": "b710961be8ad6aa7f312ea8cafeffa9797fd0ee8",
+        "reviewer": "review",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "group": "HOST",
+        "owner": "A",
+        "count": 12,
+        "commit": "a22761d7bcaf49ddb2e63cd920cb63820755299c",
+        "reviewer": "review",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "group": "STREAM",
+        "owner": "B",
+        "count": 2,
+        "commit": "ccc0622018b842f0b7e803916ffe797f741f247b",
+        "reviewer": "review",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "group": "LAB",
+        "owner": "Hauptagent",
+        "count": 8,
+        "commit": "bdc7c027e01253cd1468d52510d2b067b04a98b3",
+        "reviewer": "review",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "group": "PG",
+        "owner": "Hauptagent",
+        "count": 4,
+        "commit": "c059489db9309f7bef0f7bfa304ecceaacb47ec9",
+        "reviewer": "review",
+        "result": "PENDING_REVIEW"
+      }
+    ],
+    "corrections": "PG fachlich bestätigt. Rollenbeschreibung und Querverweis präzisiert, LAB-Formulierung präzisiert. Nachprüfung am Schlussstand.",
+    "proposed": {
+      "PASS": 3,
+      "FINDING": 2,
+      "BLOCKED": 30
+    },
+    "remaining_p1_by_decision": {
+      "D1": 6,
+      "D2": 17,
+      "D3": 2,
+      "D4": 2,
+      "D5": 2,
+      "D6": 1
+    },
+    "open_by_priority": {
+      "P1": 32,
+      "P2": 94,
+      "P3": 114,
+      "P4": 278
+    },
+    "limits": "Erste Shell ausgefallen, Teilkopien wiederaufgebaut. Keine Live- oder Betriebsfreigabe. Keine zentrale Buchung."
   }
 }
