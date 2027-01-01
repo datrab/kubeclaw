@@ -61,5 +61,12 @@
       }
     }
   ],
-  "next": "Unabhängige Gesamtabschlussprüfung am Statuscommit"
+  "next": "T02 abgeschlossen. Anhalten. Keine Konsolidierung oder Produktänderung.",
+  "final_review": {
+    "reviewer": "review",
+    "result": "CROSS_CHECKED",
+    "commit": "c5d2e8b23ee9ee538a998a13d99fed2d3a8301af",
+    "scope": "Nur status.json gegenüber dem Belegcommit ergänzt. Auftrag, D, 68 Einheiten, 1797 Felder, vier Register, fünf Befunde und zwölf Urteile bestätigt. Erneut geprüft sind Feld- und Hashabgleich, Gegenrichtung, beide Generatorfehler, Inventar- und Boolean-Abbruch, positiver Lookup, fehlender Pfad und Ablehnung eines chartfremden Belegs.",
+    "limits": "Kostenmessung nicht wiederholt. Keine vollständige Mutationsserie, kein Live-Render und keine Betriebsfreigabe."
+  }
 }
