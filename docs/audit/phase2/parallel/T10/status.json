@@ -7,7 +7,7 @@
     {
       "id": "A23-P006",
       "report": "A23-P006.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -28,12 +28,17 @@
         "T10-A23-P006-F01 Inventarquelle vor Wiederverwendung klären",
         "T10-A23-P006-F02 Bei Wiederverwendung Frist und Abbruchtest ergänzen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Bericht, K01–12, OIDs und Register. Vier Archivbäume und Prüfsummen, Handler und Schema ±, historische Quittungen und Versionen geprüft. Kein erneuter Helm-Pull oder historischer Build."
+      }
     },
     {
       "id": "A23-P015",
       "report": "A23-P015.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -54,12 +59,17 @@
         "T10-A23-P015-F01 Auf Versionsquelle verweisen",
         "T10-A23-P015-F02 Prüfblock auf Phase12 mit Voraussetzung umstellen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. Nova-Register statisch, Observer, Reader, Studio-Service, Ajv, Identitäten und Driftvergleich an allen 48 Manifesten (1/0/1/0, 68 Registrierungen). Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P018",
       "report": "A23-P018.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -76,13 +86,20 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": [],
-      "review": null
+      "remaining": [
+        "Keine weitere Paketfrage. Nachweisgrenzen siehe Bericht."
+      ],
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Bericht, K01–12, OIDs und Register. Vier Archivbäume und Prüfsummen, Handler und Schema ±, historische Quittungen und Versionen geprüft. Kein erneuter Helm-Pull oder historischer Build."
+      }
     },
     {
       "id": "A23-P046",
       "report": "A23-P046.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -102,12 +119,17 @@
       "remaining": [
         "T10-A23-P046-F01 IMPROVE beide Zweige samt Pfadgrenze zeigen und nach P127 neu generieren. Bestehenden Kurzaufruf erhalten."
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 119 Exporttupel, 38 Werte, 551+235 Regelwerte, terminalOnly ±, 16/21 Bestandstests, Stage-STOP, Status, Heredoc und EOF. Keine eigene Neugenerierung mit geänderten Pins oder Vollausführung aller Fragmente."
+      }
     },
     {
       "id": "A23-P059",
       "report": "A23-P059.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -124,13 +146,20 @@
         "PASS"
       ],
       "blocked": [],
-      "remaining": [],
-      "review": null
+      "remaining": [
+        "Keine weitere Paketfrage. Nachweisgrenzen siehe Bericht."
+      ],
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Bericht, K01–12, OIDs und Register. Vier Archivbäume und Prüfsummen, Handler und Schema ±, historische Quittungen und Versionen geprüft. Kein erneuter Helm-Pull oder historischer Build."
+      }
     },
     {
       "id": "A23-P062",
       "report": "A23-P062.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -151,12 +180,17 @@
         "T10-A23-P062-F01 Routen trennen und Zellen prüfen",
         "T10-A23-P062-F02 Link auf Rollenerwartung und aktive Projektionen ergänzen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. Nova-Register statisch, Observer, Reader, Studio-Service, Ajv, Identitäten und Driftvergleich an allen 48 Manifesten (1/0/1/0, 68 Registrierungen). Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P070",
       "report": "A23-P070.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -176,12 +210,17 @@
       "remaining": [
         "T10-A23-P070-F01 80 auf 8080 korrekt ausweisen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. Nova-Register statisch, Observer, Reader, Studio-Service, Ajv, Identitäten und Driftvergleich an allen 48 Manifesten (1/0/1/0, 68 Registrierungen). Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P085",
       "report": "A23-P085.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -202,12 +241,17 @@
         "T10-A23-P085-F01 Deklaration ergänzen und Fehlercode samt Provider prüfen",
         "T10-A23-P085-F02 Ergebnis desselben Aufrufs übergeben und Abbruch mit Belegsicherung begrenzen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. Nova-Register statisch, Observer, Reader, Studio-Service, Ajv, Identitäten und Driftvergleich an allen 48 Manifesten (1/0/1/0, 68 Registrierungen). Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P101",
       "report": "A23-P101.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -227,12 +271,17 @@
       "remaining": [
         "T10-A23-P101-F01 REFACTOR nur erforderliche Rollen aus einem Ursprung ableiten, vor Ablösung alle direkten Discovery-Importe und Testverbraucher binden"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 207 Eingaben, Auswahl und Kanten, direkte Schreibnamen, Chartarchive, Versionsdeltas, Event- und Importfehler, P120 Bytezählung. Keine vollständige Wartungsabfrage."
+      }
     },
     {
       "id": "A23-P110",
       "report": "A23-P110.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -254,12 +303,17 @@
         "T10-A23-P110-F02 IMPROVE Zuständigkeit für semantischen Eventvergleich klären und bei Wiederverwendung beide Ausgaben gemeinsam validieren",
         "T10-A23-P110-F03 IMPROVE expliziten Archivstand kennzeichnen und geänderte Produktcharts erneut abgleichen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 207 Eingaben, Auswahl und Kanten, direkte Schreibnamen, Chartarchive, Versionsdeltas, Event- und Importfehler, P120 Bytezählung. Keine vollständige Wartungsabfrage."
+      }
     },
     {
       "id": "A23-P111",
       "report": "A23-P111.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -281,12 +335,17 @@
         "T10-A23-P111-F02 IMPROVE Rollen aus GitOps-Konfiguration beziehen und beide abweichenden Helper durch gerichtete Tests binden",
         "T10-A23-P111-F03 IMPROVE Frist und begrenzte Erfassung im Kindprozess vorsehen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 8 Helmtests, Overlay, Governance, drei Go-Digests, Abbruch, Speicher und Pipeline-Referenzen. Keine ARM- oder Betriebsqualifikation."
+      }
     },
     {
       "id": "A23-P120",
       "report": "A23-P120.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -307,12 +366,17 @@
         "T10-A23-P120-F01 REFACTOR Struktur und Byteabgleich trennen, aktuelle Empfänger neu qualifizieren und Fundort melden",
         "T10-A23-P120-F02 IMPROVE einmal pro Register indizieren, Belegbereiche identisch halten"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 207 Eingaben, Auswahl und Kanten, direkte Schreibnamen, Chartarchive, Versionsdeltas, Event- und Importfehler, P120 Bytezählung. Keine vollständige Wartungsabfrage."
+      }
     },
     {
       "id": "A23-P122",
       "report": "A23-P122.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -334,12 +398,17 @@
         "T10-A23-P122-F02 IMPROVE expliziten Übergang zu gepflegten Bedienwegen benennen, benötigte Aussagen als eigene Regressionen sichern",
         "T10-A23-P122-F03 IMPROVE Laufzeitbedarf dokumentieren und Frist sowie Ausgabebegrenzung beim Kind setzen"
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 8 Helmtests, Overlay, Governance, drei Go-Digests, Abbruch, Speicher und Pipeline-Referenzen. Keine ARM- oder Betriebsqualifikation."
+      }
     },
     {
       "id": "A23-P124",
       "report": "A23-P124.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -362,12 +431,17 @@
         "T10-A23-P124-F03 IMPROVE begrenztes Warten mit Abbruch und Ergebnisprüfung beim gemeinsamen Build-Einstieg.",
         "T10-A23-P124-F04 IMPROVE Originalpfad und Transformation getrennt dokumentieren. Digest der Baseline nur nach erneutem Vollvergleich anpassen."
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. SDK-Literale, Parser und Codec ±, YAML ±, Instruktionen, historische Map und 166 Tripel, Reader-Tests, Suchfragen, Digests, Nullmanifest und Registry. Kein SVG-Lauf oder vollständiger Git-Linktest."
+      }
     },
     {
       "id": "A23-P126",
       "report": "A23-P126.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -391,12 +465,17 @@
         "T10-A23-P126-F01 IMPROVE Leser und Beleggrenzen zusammen aktualisieren. Nur vorhandene Verbraucher benennen.",
         "T10-A23-P126-F02 REFACTOR je Quellstand einmal prüfen, vollständige Bytekontrolle erhalten und neue Digests erst nach fachlichem Vergleich übernehmen."
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Bericht, K01–12, OID und Register. Alle 18 Producer-Quellen, 129 Zeilen, 28 qualifiziert, neun null, 92 Fehler. Neun Rezeptabweichungen. Zwei Pfade blockiert. Keine Aussage über laufende Images."
+      }
     },
     {
       "id": "A23-P127",
       "report": "A23-P127.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -418,12 +497,17 @@
         "T10-A23-P127-F02 IMPROVE nur selbst neu erzeugte unvollständige Daten im Fehlerfall räumen, exklusive Anlage beibehalten.",
         "T10-A23-P127-F03 IMPROVE Endtrenner korrekt zählen und Git-Lesezeit begrenzen."
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. 119 Exporttupel, 38 Werte, 551+235 Regelwerte, terminalOnly ±, 16/21 Bestandstests, Stage-STOP, Status, Heredoc und EOF. Keine eigene Neugenerierung mit geänderten Pins oder Vollausführung aller Fragmente."
+      }
     },
     {
       "id": "A23-P129",
       "report": "A23-P129.md",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
@@ -447,8 +531,40 @@
         "T10-A23-P129-F01 IMPROVE Startseite und vollständige kanonische Auswahl aus unabhängiger Quelle verlangen, vor Austausch fertigen Baum prüfen.",
         "T10-A23-P129-F02 IMPROVE normalisierte Suchtexte einmal bilden und gegen Speicherbudget, Trefferrang und erneute Suche messen. Kein eigener Dienst."
       ],
-      "review": null
+      "review": {
+        "reviewer": "qa",
+        "commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+        "result": "CROSS_CHECKED",
+        "scope": "Berichte, K01–12, OIDs und Register. SDK-Literale, Parser und Codec ±, YAML ±, Instruktionen, historische Map und 166 Tripel, Reader-Tests, Suchfragen, Digests, Nullmanifest und Registry. Kein SVG-Lauf oder vollständiger Git-Linktest."
+      }
     }
   ],
-  "next_step": "Offene Pakete bearbeiten, Gegenprüfungen abschliessen"
+  "next_step": "Unabhängige Gesamtprüfung am Statuscommit. Keine Produktfreigabe.",
+  "scope": {
+    "packages": 17,
+    "files": 83,
+    "units": 25,
+    "lines": 36377
+  },
+  "main_observed": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "authors": {
+    "alpha": "006 015 018 059 062 070 085",
+    "beta": "101 110 111 120 122",
+    "root": "046 124 126 127 129"
+  },
+  "prerequisites": {
+    "source": "docs/audit/phase2/auftraege/A23.md Pins und HANDOVER 01.01.2027",
+    "A01_REVIEWED": 2,
+    "A09_A21_A22_CROSS_CHECKED": 295,
+    "review_commit_matches": 295
+  },
+  "criteria_counts": {
+    "PASS": 114,
+    "FINDING": 88,
+    "BLOCKED": 2
+  },
+  "finding_counts": {
+    "P2": 26,
+    "P3": 7
+  }
 }
