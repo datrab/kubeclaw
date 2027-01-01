@@ -478,7 +478,7 @@
 "A22-P048","Abgrenzung","Q4","scripts/tests/prometheus","Betriebs-, Paket- oder Deploymentprüfung ohne eigenes fachliches Stageurteil (prometheus-selected-receiver.test.mjs)","1","1","","","K06","T07-A22-P048-F01 T07-A22-P048-F02","",""
 "A22-P049","Abgrenzung","Q4","scripts/tests/python","Betriebs-, Paket- oder Deploymentprüfung ohne eigenes fachliches Stageurteil (python-environment-discovery.test.mjs)","1","1","","K10","","T10-A22-P049-F01","",""
 "A22-P050","Abgrenzung","Q4","scripts/tests/recover","Betriebs-, Paket- oder Deploymentprüfung ohne eigenes fachliches Stageurteil (recover-openclaw-audit-input.integration.mjs)","2","1","","K06","","T09-A22-P050-F01","",""
-"A22-P051","Abgrenzung","Q4","scripts/tests/repository","Betriebs-, Paket- oder Deploymentprüfung ohne eigenes fachliches Stageurteil (repository-review-supervisor-adoption.mjs)","7","1","K06 K07 K08 K11","","","T09-A22-P051-F01","",""
+"A22-P051","Kontext","F14","scripts/tests/repository","Supervisor-Status und Recovery, scripts/tests/repository-review-supervisor-status.test.mjs:7-43","7","1","K06 K07 K08 K11","","","T09-A22-P051-F01","",""
 "A22-P052","Kontext","F14","scripts/tests/review","Teilbeleg zu F14 über review-supervisor.mjs","1","1","","","","","",""
 "A22-P053","Abgrenzung","Q4","scripts/tests/runtime","Betriebs-, Paket- oder Deploymentprüfung ohne eigenes fachliches Stageurteil (runtime-bundle-copy-custody.test.mjs)","2","1","","K08","","S5-A21-P107-F03","","L13"
 "A22-P054","Abgrenzung","Q6","scripts/tests/schema","Dokumentation, CLI oder generierte Referenz ohne eigenes Gate (schema-field-drift.test.mjs)","1","1","K08 K09","K08 K09","K02","Q021","","J27"
