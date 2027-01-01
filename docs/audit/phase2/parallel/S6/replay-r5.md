@@ -428,3 +428,223 @@ Ergänzende lokale Verfügbarkeitsprüfung mit `command -v docker psql helm etcd
 - P130/K09 AC-130-1/2. Ohne envtest-Komponenten und Distribution 3.0.0 ist kein belastbarer Abgleich des Stopverhaltens mit den dokumentierten Fristen möglich.
 
 Alle Entscheidungsbezüge sind D1–D6 zuordenbar. Der eigentliche Abnahmefehler tritt hier schon zwischen Eingabe, Testfixture und Auswertung auf. Für diesen Anteil ergibt sich keine weitere Grundsatzentscheidung.
+
+## Teil B · T05 bis T07
+
+Alle 37 offenen Originalfragen dieser drei Teams betreffen A22 an D `ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9`. Die Fundstellen mit Bericht, Commit und Kriterium stehen in den S6-Registern. Nur technische Vorschläge. Eine erfolgreich ausgeführte Regression qualifiziert jeweils die genannte Eigenschaft.
+
+### Aufbau und Grenzen
+
+Linux x86_64 6.18.64, Node 24.24.0, npm 11.21.3, Bash 5.2.37, Git 2.56.1, flock 2.41.5, GCC 14.2.0. Wegwerfkopie aus den benötigten D-Dateien mit Git-Blobabgleich, npm-Cache offline, eigene Verzeichnisse HOME und TMPDIR, lokale Kindprozesse, Git-Testrepos und Loopback. Keine externe Modellanfrage. Erste Teilkopien mit fehlenden Schema- und Importdateien ergaben ENOENT. Die Proben unten verwenden nachgeladene Originale. Neues lokales Linux anstelle von Nova oder früherem Windows. Installierte Direktversionen js-yaml 4.3.3, yaml 2.9.1, TypeScript 6.0.3, Ajv 8.20.0 und ajv-formats 3.0.1. In der ersten kleinen npm-Kopie unterschieden sich zwei transitive Zuordnungen zu fast-deep-equal und json-schema-traverse vom Lockvergleich am Root. B02 bis B04 und B07 begannen mit dieser Kopie. js-yaml und argparse stimmten schon dort. Für die grösseren Proben 88 per Lock aufgelöste Pakete mit npm ci --offline --legacy-peer-deps --ignore-scripts und Workspace-Links auf D, zusätzlich Node-Typen 24.19.5 für B08. Kein vollständiger CI-Workspace. Die vollständige Reproduktion nutzt in einem frischen D-Export mit vollständigem Cache npm ci --ignore-scripts --include=dev und node scripts/build-plugin-sandbox.mjs. Für die folgenden Befehle gelten Bash, ein eigener Arbeitsordner, R=tests/verification/reliability, C=tests/verification/contracts und NODE_ENV=test bei den grossen Registry- und Providerproben. Fristen des äusseren Testschutzes sind keine fachlichen Leistungsziele.
+
+### R5-B01 · P008/K09 · S6-R5-B01 · AC008-C · Vorschlag FINDING
+
+Im Cutover-Modus startet scripts/check-suite-migration-workflow.mjs L217–253 den deduplizierten Nachweis synchron über spawnSync ohne timeout oder Abbruchpfad. Soll ist ein begrenzter, als Fehler erkennbarer Abschluss auch bei dauerhaft fehlender Antwort. Für das synthetische Testinventar genügt ein Eintrag mit drei Verweisen auf dieselbe Datei. Keine produktive Migration und keine Aussage zur fehlenden Gesamtstatusdatei. Nur in einer isolierten Testkopie ohne bestehende Statusdatei ausführen.
+
+```bash
+mkdir -p docs/architecture
+echo '{"suites":[{"id":"fixture","cutover":"complete","cutoverInventory":"inventory.json"}]}' > docs/architecture/pipeline-test-gate-suite-migration-status.json
+echo '{"suite":"fixture","legacyFilesToDelete":["removed.mjs"],"replacementFilesRequired":["proof.mjs"],"verification":{"solePathTests":["proof.mjs"],"absenceTests":["proof.mjs"],"dualAuthorityTests":["proof.mjs"]}}' >inventory.json
+cat >proof.mjs <<'EOF'
+import fs from 'node:fs'
+fs.appendFileSync('marker',process.pid+' start\n')
+if(process.env.MS==='4000')setInterval(()=>{},200)
+else setTimeout(()=>{fs.appendFileSync('marker','end\n');process.exit(Number(process.env.EXIT))},Number(process.env.MS))
+EOF
+for pair in '0 10' '7 10' '0 4000';do
+  set -- $pair; :>marker
+  rc=0; EXIT=$1 MS=$2 timeout -k 1 1.5 node scripts/check-suite-migration-workflow.mjs cutover fixture || rc=$?
+  printf '%s: ' "$rc"; cat marker; pid=$(awk 'NR==1{print $1}' marker); if [ -n "$pid" ]; then ps -p "$pid" -o pid=,state= || true;fi
+done
+```
+
+Der Marker enthält bei Erfolg und Fehler genau einen Start und ein Ende. Kindstatus 0 ergibt passed und Status 0. Kindstatus 7 ergibt cutover proof failed und Status 1. Das dauerhaft wartende eigene Kind erzeugt nur den Start. Erst GNU timeout beendet die Gruppe, Status 124 ohne abschliessende Meldung des Prüfers. ps findet danach keines der drei Testkinder. Vorprobe mit 4 s Verzögerung statt Intervall ergab ebenfalls 124. Die 1,5 s sind ausschliesslich die äussere Schutzfrist. Die fehlende interne Begrenzung ist am Quellpfad belegt. Bei Übernahme Nachweise mit expliziter Frist, betroffener Suite, Abbruchgrund und bestätigtem Prozessende führen.
+
+### R5-B02 · P022/K11 · AC022-B/C · Vorschlag PASS für die Werkzeugkette
+
+`node --test scripts/tests/deploy-bundle-{override-values,values-field}.test.mjs` mit beiden unveränderten Dateien und deploy.sh aus D. Sieben von sieben Originalfällen ohne Skip. Die extrahierte Shellfunktion erzeugt je genau ein Dokument, Sonderzeichen bleiben erhalten, fehlende Pflichtwerte erzeugen keinen Teilausdruck und der Leser prüft Priorität sowie ungültiges YAML. Die folgende Mutation erfolgt in einer zweiten Wegwerfkopie.
+
+```bash
+mkdir -p mut/scripts/tests
+cp scripts/tests/deploy-bundle-*.test.mjs mut/scripts/tests/
+cp scripts/bundle-{override-values,values-field}.mjs mut/scripts/
+sed '/^append_code_bundle_override_file()/,/^}/ {s/archive_url="\$2"/archive_url="$3"/;s/expected_commit="\$3"/expected_commit="$2"/;}' scripts/deploy.sh >mut/scripts/deploy.sh
+node --test mut/scripts/tests/deploy-bundle-*.test.mjs
+for root in . mut; do
+  REPO_DIR=$PWD/$root
+  source <(sed -n '/^append_code_bundle_override_file()/,/^}/p' "$REPO_DIR/scripts/deploy.sh")
+  output="$REPO_DIR/values-r5.yaml"; :> "$output"
+  append_code_bundle_override_file "$output" url revision v2 test key
+  node -e "let c=require('js-yaml').load(require('node:fs').readFileSync(process.argv[1],'utf8')).codeBundle;console.log(c.archiveUrl,c.expectedCommit)" "$output"
+done
+```
+
+Erneut sieben von sieben trotz vertauschter Werte. Die unabhängige Kontrolle mit verschiedenen Eingaben zeigt im Original url revision, in der Mutation revision url. Damit bleibt T05-A22-P022-F01 bestehen. Keine Helm- oder Deploymentzusage.
+
+### R5-B03 · P066/K06 · AC066-3 · Vorschlag PASS
+
+```bash
+node --test --test-concurrency=1 --test-name-pattern='real writer SIGKILL|supervisor holds' "$R"/worker-{observation-durability,output-spool,ownership-store}.test.mts
+```
+
+Drei von drei mit realem SIGKILL. Nach Wiederöffnung bleiben die quittierten Messwerte unverändert, widersprechende Versiegelung scheitert. Ausgabe bleibt bytegleich in beiden Kanälen. Der zweite Supervisor erhält nach dem Kill die Sperre und liest die bestehende Reservierung. Vorlauf ohne Filter 16/18, im übrigen Teil der Dateien fehlen cgroup.events und eine vertrauenswürdige Hostidentität (WORKER_NATIVE_NODE_IDENTITY_NOT_TRUSTED). Kein Beleg für volle Kernelmessung oder Stromausfall. Die 100-ms-Wartephase garantiert keinen bereits begonnenen Sperrversuch.
+
+### R5-B04 · P149/K06 und K11 · AC149-C · Vorschlag PASS
+
+`node --test "$R/effect-identity-version.test.mts"` bestand beide Tests. 30 Worker für drei Locales × zwei Adapter × fünf Modi, dazu zwei Sonderfälle und acht Writer/Reader-Prozesse. completed bleibt unverändert, accepted stoppt mit EFFECT_RECOVERY_RECEIPT_UNAVAILABLE, falsche Identität scheitert vor Ausgabe. Die zusätzliche Zählprobe legt einen transparenten Zähler um die echte invoke-Methode, getrennt von der HTTP-Zählung. Nur die temporäre Schwesterdatei ist instrumentiert.
+
+```bash
+R=tests/verification/reliability
+sed -e "s/const adapter=kind==='dispatch'?runtime:artifact;/let invoked=0; const adapter=new Proxy(kind==='dispatch'?runtime:artifact,{get(obj,key){if(key==='invoke')return (...a)=>{invoked++;return obj.invoke(...a)};return obj[key]}});/" -e "s/return {locale:Intl/console.log(kind,mode,invoked,calls);return {locale:Intl/" "$R/effect-identity-version.test.mts" >"$R/b149.mts"
+for k in artifact dispatch;do for m in requested accepted completed;do
+  d=$(mktemp -d)
+  LANG=sv_SE.UTF-8 LC_ALL=sv_SE.UTF-8 node "$R/b149.mts" --worker "$m" "$k" "$d" || exit 1
+done;done
+```
+
+Soll und Ist je Artefakt und Dispatch genau ein invoke bei requested, keines bei accepted oder completed. HTTP-Kontakte beim Artefakt stets null, bei Dispatch 1/0/0. Das lokalisierte Altpräfix wird nicht neu erzeugt. Die historische Herkunft aus einem nicht verfügbaren Commit bleibt unbestätigt.
+
+### R5-B05 · P092/K06 und K08 · AC092-E/F
+
+`node "$C/check-plugin-system-v2-checkpoint-recovery.mjs"` mit D-CLI in einer Teilkopie der Plugins. K06 PASS. Der Test beendet den eigenen Schreiber mit SIGKILL nach dem Checkpoint, beobachtet noch keinen terminalen Lauf, führt den CLI-Recover aus und verlangt genau ein artifact.created bei Versuchen [1,2], run.resumed und run.succeeded. Auch der abhängige Verbraucher erhielt das Artefakt. Das Kind liess ein eigenes kubeclaw-v2-checkpoint-recovery-Verzeichnis im temporären Ordner zurück, wie T05-A22-P092-F03 beschreibt. K08 bleibt offen. Der Lauf bestätigt weder alle fünf Plugin-Programme noch die fehlende Phase-5-Zuordnung und delegierte Kontrollgruppe.
+
+### R5-B06 · P067/K06 · AC67-C · Vorschlag PASS
+
+`node --test "$R/adapter-dependency-locale.test.mjs"` ungekürzt. Drei von drei. Echter SIGKILL mit lokalem Empfang vor dem Neustart, en_US nach sv_SE. Je ein Aufruf und ein Schlüssel bei current und legacy-resume, jeweils zwei bei historical-countercheck. Der originale HTTP-Body und das Journalpräfix bleiben erhalten. Die zweifache historische Zustellung ist eine absichtliche Gegenkontrolle. Geprüft wurde das historische Overlay auf D, kein vollständiger Altcheckout.
+
+### R5-B07 · P081/K06 · AC-081-B · Vorschlag PASS
+
+`node --test --test-name-pattern=SIGKILL tests/skills/nova/project_setup/scaffold-publication.test.mjs` ergab 1/1. Das Original nutzt einen 24-MiB-Pfad zur kontrollierten Unterbrechung der Materialisierung. Nach Dateisignal und SIGKILL blieb der Pointer identisch, die Ausführung scheiterte mit TEST_PLAN_PIPELINE_INVALID, der Leser sah Published first. Erst explizites Apply publizierte Second generation und die wieder lesbare Projektkennung demo. Nur lokales Dateisystem und dieses eine Unterbrechungsfenster.
+
+### R5-B08 · P089/K06, P090/K06, P091/K06,K08, P096/K08,K11 · AC89-C, AC090-D, AC091-4, AC096-B/C/D
+
+```bash
+node scripts/build-plugin-sandbox.mjs
+cat >watch.mjs <<'EOF'
+import cp from 'node:child_process'
+import {syncBuiltinESMExports} from 'node:module'
+const orig=cp.spawn
+cp.spawn=function(...args){
+ const c=orig.apply(this,args)
+ if(String(args[0]).endsWith('plugin-sandbox')){
+   c.stderr?.once('data',d=>console.log("DIAG",String(d).split('\n')[0].slice(0,200)))
+   c.once('close',(code,sig)=>console.log('EXIT',code,sig))
+ }
+ return c
+}
+syncBuiltinESMExports()
+EOF
+for probe in report-adapter-runtime size-budget-production remote-real-provider;do
+  node --import ./watch.mjs "$C/check-pipeline-$probe.mts"
+done
+for probe in test-provider-registry test-suite-resolver;do
+  node "$C/check-pipeline-$probe.mts"
+done
+for p in attempt-executor local-runtime;do
+  node_modules/.bin/tsc --noEmit -p "$C/tsconfig.worker-$p.json"
+done
+node "$C/check-project-compiler.mts"
+```
+
+- Der Original-Launcher scheitert für die drei beobachteten Übergänge beim Öffnen von /proc/&lt;pid&gt;/task/&lt;pid&gt;/children (skills/common/plugin-runtime/foundation/isolation/sandbox.c L361–367), open task children: No such file or directory und Exit 70. Bei Reportadapter und Size-Budget auch ohne Beobachter EPIPE. Der Remote-Provider speichert completed, fachlich execution_error und blocked, null gezählte Testfälle. Der reine Abschluss ist keine Abnahme. P090 bleibt wegen fehlendem positiven Start, Store-Neustart und erneuter Abholung offen. P094/K08 nur Kontext zum Launcher, keine Wiederholung seiner Negativfälle.
+- P089/K06 FINDING aufgrund desselben Originalfalls wie [R4-B7](replay-r4.md), A12-P007/K09. AC89-C verlangt ausdrücklich L185 in check-pipeline-report-adapter-runtime.mts. Buster meldete bei bestätigtem Prozessende CANCELLED mit Ursache TIMEOUT statt des geforderten TIMEOUT, auch bei 150 ms. Hier trat EPIPE bereits früher auf. Keine neue Ursache gezählt. Der separate Neustartmarker und vollständige Bereinigung bleiben nachzuweisen.
+- P091 ergab in der Registry ein Paket mit zwei Providern und im Resolver zehn Knoten und zwei Links. Diese Vorstufen belegen weder gespeicherten Report noch isolierte Rechte. Der Browserstarter fand /usr/lib/chromium/chromium nicht. Kein Lauf der Endlosschleifen- und Ressourcenfälle auf ungeeignetem Host. P116/K09 bleibt zudem ohne historischen Browserpin offen.
+- P096 beide tsc-Aufrufe mit allen angegebenen Includes Status 0 ohne Diagnose. Der tatsächliche Remote-Übergang blieb blockiert. check-project-compiler.mts erreichte in der Teilkopie vor dem Grant-Entzug PIPELINE_STAGE_OWNER_MISSING für kubeclaw.validate.source-preflight. Kein Fehlerurteil über die vollständige Installation. Den bestehenden Negativfall nur bei fachlich expliziter Ablehnung akzeptieren.
+
+### R5-B09 · P136/K06 und P141/K06 · AC-136-D und AC-141-D
+
+```bash
+node --test --test-concurrency=1 "$R"/blob-read-boundary.test.mjs "$R"/{buster-fixture-control,buster-fixture-journal,buster-job-compaction,decisions-and-snapshots}.test.mts
+node --test "$R"/record-fenced-read-independent.test.mjs
+```
+
+P136 PASS. 31/31 laut Node einschliesslich Eltern- und Untertests ohne Skip. Der Originaleintrag scripts/compact-buster-job.mjs war vor dem CLI-Untertest nachgeladen. Getrennte Ergebnisse für FIFO, konkurrierende Ersetzung, Ready vor Kill, accepted/teardown ohne Identitätswechsel, Commit vor/nach Prozessende, unveränderte HTTP-Quittung, null weitere freigegebene Bytes und vollständigen Snapshot nach SIGKILL. P141 im früheren Sammellauf beide Sperrtests grün, darunter SIGKILL des Halters mit anschliessender Sperrfreigabe ohne partielles Schreiben. Die Fehler der damaligen anderen Dateien wegen fehlender Schemas wurden bei P136 behoben. Weder redis-server noch Docker im lokalen Pfad, keine RDB/AOF-Migration. K06 von P141 bleibt offen.
+
+### R5-B10 · P077/K06 und K11 · S6-R5-B02 · AC077-C und Bezug zu P142/K06
+
+`node --test --test-concurrency=1 "$R"/repair-budget*.test.mjs "$R"/repair-identity-historical-producer.test.mjs` bestand 13/13 ohne Skip. Bei administrativer Entscheidung ein Ledger-Eintrag, 12 geprüfte Präfixe der Completion- und Reparaturfolge, beim Signal vor und nach Projektion insgesamt drei Einträge mit nur einer Autorisierung. Der Kategorienlauf prüft zwei Aufträge pro Kategorie mit je einer Referenz und unveränderte Wiedergabe. Die historische Gegenkontrolle reproduziert die Locale-Ablehnung. Diese Teilmenge trägt keine pauschale Aussage über weitere P142-Dateien.
+
+Unabhängige Kontrolle direkt an der zusätzlichen Grenze zwischen Git und Artefakt. Die Reparatur-Fixture in tests/fixtures/repair-budget/plugin/stage.mjs L14–21 ändert die Datei und erzeugt einen Commit vor put_json. Für die Garantie einer einmaligen Quelländerung müsste der Neustart den bereits erfolgten Commit erkennen oder den Auftrag als ungewiss stoppen. Der Beobachter reicht Git unverändert durch und beendet nur den eigenen Writer nach erfolgreichem Commit. Keine Unterbrechung einer echten Pipeline.
+
+```bash
+cat >b077.mjs <<'EOF'
+import fs from 'node:fs'
+import cp from 'node:child_process'
+import {syncBuiltinESMExports} from 'node:module'
+import {budgetFixture} from './tests/verification/reliability/repair-budget-fixture.mjs'
+import {runPipelineV2,recoverPipelineV2} from './skills/nova/core/execution/engine.ts'
+import {runRoot} from './skills/nova/core/execution/run-root.ts'
+const base=process.argv[2],id='run:r5-abort'
+if(process.argv[3]==='child'){
+ const {platform,definition}=JSON.parse(fs.readFileSync(base+'/input'))
+ const orig=cp.execFileSync
+ cp.execFileSync=function(file,args,...tail){
+   const out=orig(file,args,...tail)
+   if(file==='git'&&args.includes('commit')&&args.at(-1)==='Source 2') process.kill(process.pid,'SIGKILL')
+   return out
+ }
+ syncBuiltinESMExports()
+ await runPipelineV2(platform,definition,id)
+}else{
+ const f=budgetFixture(base,{lint:[1]})
+ fs.writeFileSync(base+'/input',JSON.stringify(f))
+ const result=cp.spawnSync(process.execPath,['b077.mjs',base,'child'],{timeout:12000})
+ console.log(result.status,result.signal,result.error?.code,result.stderr.toString().slice(0,200))
+ if(result.signal!=='SIGKILL'||result.error) throw Error('crash not observed')
+ const version=()=>fs.readFileSync(f.repository+'/version.txt','utf8').trim()
+ const before=version()
+ for(let n=0;n<2;n++){
+  try{const r=await recoverPipelineV2(f.platform,f.definition,id)
+  console.log(before,version(),r.status,r.stages.get('source').repairLedger?.length,r.stages.get('source').attemptsUsed,r.stages.get('source').status)}catch(e){console.log(e.message,before,version())}
+ }
+ console.log(cp.execFileSync('git',['-C',f.repository,'log','--format=%s'],{encoding:'utf8'}))
+}
+EOF
+cat >proof077.mjs <<'EOF'
+import fs from 'node:fs'
+import {createHash} from 'node:crypto'
+import {execFileSync} from 'node:child_process'
+import {budgetFixture} from './tests/verification/reliability/repair-budget-fixture.mjs'
+import {runPipelineV2} from './skills/nova/core/execution/engine.ts'
+const base=process.argv[2]
+if(process.argv[3]==='control'){
+ const f=budgetFixture(base,{lint:[1]})
+ const r=await runPipelineV2(f.platform,f.definition,'run:r5-abort')
+ console.log(r.status,r.stages.get('source').repairLedger.length,r.stages.get('source').attemptsUsed)
+}
+const commits=execFileSync('git',['-C',base+'/repository','log','--format=%H'],{encoding:'utf8'}).trim().split('\n').reverse()
+const a=base+'/artifacts/'
+const rec=JSON.parse(fs.readFileSync(a+'records/store.json')).records
+for(const {payload:p} of rec){
+ const h=p.digest.slice(7),b=fs.readFileSync(a+'blobs/sha256/'+h.slice(0,2)+'/'+h.slice(2))
+ const v=JSON.parse(b)
+ if(b.length!==p.sizeBytes||createHash('sha256').update(b).digest('hex')!==h||v.revision!==commits[v.version])throw Error('wrong blob')
+ console.log(p.artifactId,v.version)
+}
+EOF
+d=$(mktemp -d)
+timeout -k 2 24 node proof077.mjs "$d" control
+for repeat in 1 2;do
+  d=$(mktemp -d)
+  timeout -k 2 24 node b077.mjs "$d" && node proof077.mjs "$d"
+done
+```
+
+| Messung | Ohne Abbruch | Beide unterbrochenen Versuche |
+|---|---|---|
+| Source-Versionen nach Initial | 1, 2 | 1, 2, 3 |
+| Versionsdatei vor und nach Recovery | kein Crash | 2 → 3 |
+| Ledger / Source-Versuche | 1 / 2 | 1 / 3 |
+| Gespeicherte Source-Belege | 1, 2 | 1, 3 |
+| Ergebnis | succeeded | succeeded, weiterer Recover abgelehnt mit RECOVERY_RUN_TERMINAL |
+
+**K06 FINDING.** Eine Abbuchung führt bei Absturz zu einer zweiten Git-Änderung für dieselbe fachliche Reparatur. Es gibt keinen Beleg der Version 2 im unterbrochenen Lauf. Der Effekt ist für diese Fixture belegt. Keine Verallgemeinerung auf alle Produktadapter oder Behauptung einer doppelten Ledgerbuchung. Bei Übernahme zuerst Repositoryzustand und Versuchs-ID abgleichen. **K11 PASS für die Persistenz und Neubuchungsprüfung.** Alle sechs jeweils tatsächlich gespeicherten Referenzen pro Lauf waren nach Prozessende im Originalstore mit richtiger Länge, SHA-256 und Revision des jeweiligen Commits lesbar. Keine zusätzliche Abbuchung. Das bestätigt keine atomare Kopplung von Git und Store.
+
+### R5-B11 · P143/K06 · AC-143-E · Vorschlag PASS
+
+`node --test --test-concurrency=1 "$R"/review-cache-{legacy-prefix,native-profile}.test.mjs`. Vorprobe mit zwei exakt passenden Namen 2/2. Ungefiltert 25/25, null Skips. Vier Versionen × Lesen und Schreiben × requested, accepted und completed mit abruptem Ende. Die ursprünglichen Präfixe bleiben unverändert, accepted ohne Quittung ergibt EFFECT_RECOVERY_RECEIPT_UNAVAILABLE. Der v4-Executor meldet nativeModel=false, drei Versuche, eine Erzeugung und zwei erhaltene Referenzen bei en/tr/sv. Das ist eine deterministische Regression ohne Modellaufruf. P143/K03 bleibt getrennt offen, weil die aktuelle Lesbarkeit der archivierten Bytes die historische Baumzuordnung nicht nachweist.
+
+### R5-B12 · P134/K06,K08 · AC134-D · Teilbeleg
+
+`timeout -k 2 180 node --test --test-concurrency=1 "$R"/adapter-*.test.m* "$R"/admin-repair.test.mjs` mit neun Dateien. 26 bestandene Einträge, neun Fehler und ein abgebrochener Eintrag laut Node. Der externe Schutz beendete die Gruppe mit 124. Echte Loopback-Proben zeigen unter anderem ein unverändertes Journal nach ungewisser Zustellung, keine Wiederzustellung nach HTTP-Fehler und genau eine Wirkung konkurrierender Autoren. Sieben Cleanup-Fälle scheitern in der Teilkopie am fehlenden Provider kubeclaw.pipeline-review:evidence. Zwei Admin-Fälle scheitern am fehlenden tests/fixtures/admin-repair/source-plugin nach lokalem Serverstart. Nachlieferung via GitHub wegen API-Ratenlimit 403 nicht vollständig möglich. Keine automatische Wiederholung mit Parallelität zwei, solange die Quellen fehlen. Beide Bewertungen bleiben offen. Verbesserung für den Testaufbau wäre eine Bereinigung bereits beim Fehlschlag des Fixture-Aufbaus. Kein Befund über das vollständige D-System.
+
