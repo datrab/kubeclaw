@@ -380,7 +380,7 @@ Abnahme für direkte und GitOps-Auswahl inklusive Prism-Agent-Overlay. Je gewäh
 
 ## U22 · Objektidentität vor Anreicherung · REFACTOR
 
-P025,107,113,114,119,123. scripts/docs-api-product-scope.mjs:887,896–917 wählt Deployment. 245 Wiederholungen in 28 Feldbelegen. P119 ersetzt eine abweichende Identität, während P107 sie abweist. P123 meldet 700 nicht direkt selektierbare Kontextpfade. Vier Operationsbelege in P025 zeigen auf falsche Zweige von scripts/deploy.sh:1153–1260. Eine gemeinsame Zählung würde diese unterschiedlichen Ursachen verdecken.
+P025,107,113,114,119,123. scripts/docs-api-product-scope.mjs:887,896–917 wählt Deployment. 245 Wiederholungen in 28 Feldbelegen. AC-119-B zeigt beim direkten Job-Selektor eine überschriebene Identität, beim Webhook dagegen Ablehnung. P107 prüft nachgelagert Vertragsgleichheit in scripts/docs-api-reference.mjs:175–182. P123 meldet 700 nicht direkt selektierbare Kontextpfade. Vier Operationsbelege in P025 zeigen auf falsche Zweige von scripts/deploy.sh:1153–1260. Eine gemeinsame Zählung würde diese unterschiedlichen Ursachen verdecken.
 
 Identität vor Default und Anreicherung prüfen. Bei gleicher Version, Kind und Feld muss Wiederholung stabil sein. Konflikt ablehnen und Kontextpfade von Selektoren trennen. Null, leer und fehlend aus P107 erhalten. Aus P114 explizite Audience vor Default (demo-readiness.go:101–123) sowie Löschauftrag getrennt von beobachteter Abwesenheit behalten (main.go:1482–1492,1523ff). Fachliche Normalisierer für Kartenschlüssel und Löschoptionen getrennt lassen. Lint-Projektion separat gegen Policy prüfen. Keine Aussage über Serverrechte.
 
