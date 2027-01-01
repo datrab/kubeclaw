@@ -36,7 +36,7 @@
   "packages": [
     {
       "id": "A24-P020",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A24-P020.md",
       "criteria": [
         "PASS",
@@ -52,8 +52,13 @@
         "FINDING",
         "FINDING"
       ],
-      "evidence_commit": null,
-      "review": null,
+      "evidence_commit": "69ee93aaa43325810a7f840a03a6294ce39c6272",
+      "review": {
+        "reviewer": "review",
+        "commit": "69ee93aaa43325810a7f840a03a6294ce39c6272",
+        "result": "CROSS_CHECKED",
+        "scope": "12 Pfade, Kriterien, Korpus, 41 historische OIDs und Compiler, fünf Originaltests sowie cs-portable wiederholt, v2-Fehlklassifikation bestätigt."
+      },
       "blocked": [],
       "restfragen": [
         "Welche externen Aufrufer benötigen den alten Reproducer?"
@@ -61,7 +66,7 @@
     },
     {
       "id": "A24-P021",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A24-P021.md",
       "criteria": [
         "PASS",
@@ -77,15 +82,20 @@
         "FINDING",
         "FINDING"
       ],
-      "evidence_commit": null,
-      "review": null,
+      "evidence_commit": "69ee93aaa43325810a7f840a03a6294ce39c6272",
+      "review": {
+        "reviewer": "review",
+        "commit": "69ee93aaa43325810a7f840a03a6294ce39c6272",
+        "result": "CROSS_CHECKED",
+        "scope": "Vier Pfade und Kriterien, Legacy/Portable und Summary-Gegenprobe reproduziert. Bericht gegenüber 746a827017599c64512b34bbf6bf0237efc87c57 unverändert."
+      },
       "blocked": [],
       "restfragen": [
         "Welche Altstände werden extern wiederaufgenommen?"
       ]
     }
   ],
-  "next_step": "Unabhängige Prüfung des Belegcommits und separater Statuscommit.",
+  "next_step": "T04 abgeschlossen und angehalten. Zentrale Gegenprüfung und Übernahme separat.",
   "summary": {
     "packages": 2,
     "files": 16,
@@ -99,5 +109,40 @@
     "N/A": 0
   },
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
-  "main_delta": "16/16 Inhalte identisch, nur D bewertet"
+  "main_delta": "16/16 Inhalte identisch, nur D bewertet",
+  "final_review": {
+    "reviewer": "review",
+    "commit": "69ee93aaa43325810a7f840a03a6294ce39c6272",
+    "result": "CROSS_CHECKED",
+    "scope": "Beide Berichte und vier Teilregister geprüft, 16 D-Pfade, 1530 Zeilen, zwei Einheiten, neun Befunde, keine Beanstandungen. K03 nach zusätzlichem Originalnachweis erneut bestätigt.",
+    "counts": {
+      "packages": 2,
+      "files": 16,
+      "blocks": 2,
+      "text_lines": 1530,
+      "criteria": 24,
+      "findings": 9,
+      "PASS": 8,
+      "FINDING": 16,
+      "BLOCKED": 0,
+      "N/A": 0
+    },
+    "repeated": "Historische Eltern einzeln unabhängig wiederholt. Zusammen 37/40 grün, drei Fehler. Der grüne v2-Fehlalarm bleibt bestehen.",
+    "limits": "Keine Live-Abnahme, kein vollständiger historischer Systemstart. Keine Freigabe des Produkts oder des zentralen Audits."
+  },
+  "runs": {
+    "historical_portable": {
+      "tests": 40,
+      "pass": 37,
+      "fail": 3,
+      "skipped": 0,
+      "known_false_positive": 1
+    },
+    "selected_current": {
+      "tests": 22,
+      "pass": 22,
+      "fail": 0,
+      "skipped": 0
+    }
+  }
 }
