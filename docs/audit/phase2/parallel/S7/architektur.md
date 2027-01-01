@@ -137,3 +137,94 @@ D · `skills/nova/project_setup/tools/progress-scaffold-validation.ts:70-83,111-
 Zu J10, Q004 und S3-A08-P003-F01. D skills/nova/project/compiler.ts:137–150 in V8 ohne Typangaben und Non-null-Assertion. Zwei Maps mit ui,api und api,ui ohne Kanten. Erwartete und tatsächliche Reihenfolge beide Male api,ui. api mit Abhängigkeit api liefert PROJECT_DEPENDENCY_CYCLE, mit unknown PROJECT_DEPENDENCY_UNKNOWN:unknown. Das beweist die Sortierung. Die serielle Verkettung entsteht anschliessend in Zeilen 180–190.
 
 Zusätzliche Grenzprobe zu J10 ohne neue Fremd-ID. D skills/nova/project/compiler.ts:116–118 begrenzt Module auf 128. skills/nova/project/source.ts:37–42 vereinigt Pflichtdateien und FORGE.md, skills/common/plugin-runtime/sdk/src/review-subject.ts:26–35 erlaubt 128 eindeutige Pfade. Isolierte V8-Probe des Compilerprüfers mit m0 bis m126 bzw. m127 ohne Substeps, jeweils ohne und mit arch.md. Ist 127, 128, 128, REVIEW_SOURCE_INVALID, wie nach Pfadgrenze erwartet. Kein vollständiger Projektlauf. **IMPROVE** · Vor Planung effektive Pfadzahl ausweisen. Erst nach Prüfung von Duplikaten, Substeps und 127/128/129 Pfaden bisherige generische Diagnose ablösen. Grenze beibehalten und keine Pfade abschneiden.
+
+## J14 · Arbeitsstand vor einem Merge
+
+**KEEP** · S6 D1/D3/D5
+
+**D und bestätigte Beobachtung.** Forge braucht geschützte Quellbytes und einen eindeutig zugeordneten Rückweg. Fremder Attempt und falsche Bytes scheiterten ohne Änderung, beim gebundenen Merge stimmte der zweite Elternteil. Das zweite remove scheiterte. Beim lokalen Worker führte Antwortverlust nach Write trotz drei erlaubter Versuche zu einem Dispatch, Journalreferenz und null Removes.
+
+`skills/common/plugins/git-workspace/src/operations.ts:12–48,75–113` · `skills/common/plugins/git-workspace/src/review-source.ts:6–40` · `skills/common/plugins/git-workspace/src/workspace-ownership.ts:22–34` · `skills/nova/plugins/implementation-agent/src/stage.ts:13–79,95–150`  
+R3S1/A10-P001.md:16–17 S1-A10-P001-F02 · R3S4/A10-P003.md:20–22 S4-A10-P003-F02
+
+**Vorschlag.** Lease, Parent, Digest und separate Cleanup-Quittung über jeden Wechsel des Ausführungsorts erhalten. Sonst kann eine Wiederholung einen fremden Stand übernehmen. J07/J10 um die Unterscheidung zwischen Merge und Freigabe des Arbeitsplatzes ergänzen.
+
+**Abnahme und Rückweg.** AC04/05 und AC1003-B/R mit vertauschtem Owner, HEAD und verlorenem ACK wiederholen. Höchstens eine Wirkung, keine Freigabe ohne Quittung. Alte Zuordnung bis null offene Besitzer lesbar halten, bei Drift Arbeitsplatz sperren und am Journal abgleichen.
+
+## J15 · Echo erneut prüfen ohne erneuten Modellaufruf
+
+**KEEP** · S6 D5/D6
+
+**D und bestätigte Beobachtung.** Beim Repository-Audit mit Adaptern folgte auf einen Dispatch ein Cachetreffer ohne weiteren Dispatch. Geänderter Inhalt und falsche Baselinegrösse wurden zurückgewiesen. Explizit leere Pfadauswahl kann bestehen. AC1108-R liefert mit bewusst abweichendem Executor zuerst last, beim Resume first aus dem Checkpoint. Beide Stränge beobachten die Differenz, Produktionshäufigkeit unbekannt.
+
+`skills/nova/plugins/review/src/repository-audit-stage.ts:584–614,654–680` · `skills/nova/plugins/review/src/review-content-cache.ts:40–49,82–118,141–189`  
+R3S1/A11-P007.md:16–17 S1-A11-P007-F01 S1-A11-P007-F03 · R3S4/A11-P008.md:22 S4-A11-P008-F01 · R3S5/A11-P016.md:1–30 S5-A11-P016-F03
+
+**Vorschlag.** Gebundene Prüfung als Teil von J04 erhalten. Eine erneute Modellantwort wäre kein reproduzierbarer Abgleich. Quelle, ausgewählte Pfade, Policy, Protokoll und Laufzeit gemeinsam binden. Den endgültigen Befund mit der gespeicherten Antwort vergleichen.
+
+**Abnahme und Rückweg.** repository-audit-stage und revalidation aus AC02/03 mit Zähladapter, leerem Scope, Inhaltswechsel und divergierender Rückgabe prüfen. Identisch genau ein Treffer, sonst keine Freigabe. Alte Belege isoliert erhalten, abweichende Revision neu prüfen.
+
+## J16 · Urteil je Anforderung
+
+**REFACTOR** · S6 D6
+
+**D und bestätigte Beobachtung.** Echo unterscheidet fremde Quellen als incomplete. Ohne Vorschlag führen satisfied, unverified und violated zu leeren Folgen. Bei gleichem Fingerprint kann die erste sortierte Job-ID den Widerspruch entscheiden. Die Eskalation zählt unresolved und unavailable unterschiedlich.
+
+`skills/nova/plugins/review/src/scalable-review-verification.ts:142–167,179–195,364–389` · `skills/nova/plugins/review/src/review-verdict-policy.ts:29–52`  
+R3S2/A11-P013.md:26–32 S2-A11-P013-F01 S2-A11-P013-F02 · R3S1/A11-P018.md:9–11 
+
+**Vorschlag.** Nova braucht vor dem Reduzieren ein Urteil pro Pflichtanforderung. Belegprüfung, Scope und begrenzte Eskalation erhalten. Vorschlagserzeugung und Entscheidung trennen, damit eine neue Prüfrolle keine fremde Prioritätsliste ändern muss.
+
+**Abnahme und Rückweg.** AC13-1 bis 3 und AC01–03 mit beiden ID-Reihenfolgen als feste Eingaben wiederholen. Widerspruch und fehlende Quelle sperren immer, unresolved einmal, unavailable bis zwei Versuche. Altprojektion bis Parität lesbar, bei Konflikt keine Übernahme.
+
+## J17 · Pflichttest vor Testagent
+
+**KEEP** · S6 D4/D5/D6
+
+**D und bestätigte Beobachtung.** Buster liefert an Nova. Im Stage-Double schreibt passed zweimal, bei deaktiviertem Agenten ohne Dispatch, sonst mit einem. failed und cancelled schreiben einmal ohne Dispatch, fremder Run gar nicht. completed mit leerem Pflicht-JUnit scheitert. Ein vorgeschaltetes skipped kann ohne geplante Begründung zum Gesamterfolg beitragen.
+
+`skills/nova/plugins/buster-quality-gate/src/stage.ts:14–70` · `skills/nova/core/test-gates/remote-result-authority.ts:70–81,140–189` · `skills/buster/engine/test-gates/runner.ts:494–538,1469–1513`  
+R3S5/A12-P012.md:11–18 S5-A12-P012-F02 · R3S3/A12-P010.md:32–33 S3-A12-P010-F01 · R3S2/A12-P008.md:19 
+
+**Vorschlag.** Bericht vor Reasoning und eindeutige Pflicht-ID bewahren. Ein Modell kann fehlende Ausführung nicht beglaubigen. Unabhängige Testautoren fixieren Plan, Belegtypen und zulässige Ausnahmen vor Implementierung. Nova prüft Ausnahmen gegen die Planrevision. Opt-out allein beweist kein Replay.
+
+**Abnahme und Rückweg.** AC12-B und AC08-B mit null, einem und doppeltem x, Skip ohne Grund, nur Skips und errored jeweils blocking/advisory. Keine unbelegte Pflichtlücke grün. Nach erstem Write und nach Dispatch abbrechen, bestätigte Bytes ohne Modell erneut auswerten. Bei unklarer Quittung Altbericht nur anzeigen und sperren.
+
+## J18 · Versand, Arbeit und dauerhafte Ablage
+
+**REFACTOR** · S6 D1/D3
+
+**D und bestätigte Beobachtung.** Früher Reject kann die Fixture eines späten Tasks verfehlen. Fehler beim Speichern nach Arbeit und Fehler nach dauerhafter Ablage haben verschiedene Wiederanlaufpunkte. Beim 404-Double erschien GET, POST, POST, POST. Das belegt keine mehrfach ausgeführte Arbeit.
+
+`skills/buster/engine/test-gates/runner.ts:865–899,1045–1052,1613–1620,1640–1668,1703–1712,1847–1863` · `skills/nova/core/test-gates/dispatch-operation.ts:38–54` · `skills/nova/core/test-gates/remote-dispatch-store.ts:1–152`  
+R3S2/A12-P008.md:13–21 S2-A12-P008-F01 S2-A12-P008-F02 · R3S3/A12-P010.md:48–71 S3-A12-P010-F02
+
+**Vorschlag.** J03/J09 konkretisieren. Buster wartet laufende Tasks vor Cleanup ab und quittiert das gespeicherte Ergebnis. Nova gleicht stabile ID, Digest und Journal vor Neuversand ab. Ein zusätzlicher Scheduler würde die fehlende Quittung nicht ersetzen.
+
+**Abnahme und Rückweg.** Zwei Tasks, einer spät, einer reject, Speicherfehler vor und nach Commit, verlorenes ACK. Null vergessene Fixtures, je Schlüssel eine Wirkung oder explizit unklar. Nur neue Läufe umstellen, bei Abweichung alten Stand für neue Läufe nutzen. Retention bleibt offen.
+
+## J19 · Fixture nach Absturz wiederfinden
+
+**KEEP** · S6 D2/D3
+
+**D und bestätigte Beobachtung.** Fünf Journaltests decken unter anderem SIGKILL, konkurrierende Reservierung und Recovery ab. Ohne Besitznachweis drohen verwaiste Ressourcen. Readiness akzeptierte passed plus Fehlzähler. Der frühe Pod-Pfad meldete bei a und b das angeforderte a. Spätere Kontrollen begrenzen die Aussage. Query-Timeout kann als failed erscheinen.
+
+`skills/buster/engine/test-gates/native-fixture-journal.ts:83–95,159–164` · `skills/buster/engine/test-gates/native-fixture-state.ts:67–71` · `skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts:851–884` · `skills/buster/engine/test-gates/kubernetes-runtime-security.ts:145–168` · `skills/buster/plugins/kubernetes-fixture/src/provider.js:157–177`  
+R3S4/A12-P006.md:20–30 S4-A12-P006-F01 · R3S1/A12-P005.md:24–25 S1-A12-P005-F01 · R3S2/A13-P010.md:20–24 S2-A13-P010-F01
+
+**Vorschlag.** Reservierung, Quoten und Wiederöffnung unabhängig vom Backend sichern. Bei Buster beobachtete Identität getrennt von Soll und Lease ausgeben, technische Störung vom fachlichen Fehlschlag unterscheiden. Setup ohne Testfälle gesondert spezifizieren.
+
+**Abnahme und Rückweg.** AC1206-J, AC125-A/B und AC13-10A–C mit Lease-Wechsel und widersprüchlichen Summen nach Reopen kombinieren. Keine fremde Identität und kein grüner Fehlzähler. Altes Journal bis erfolgreichem Restore behalten, unklare Lease sperren. Kein realer Clusterbeleg.
+
+## J20 · Revisionsfeste Modulprüfung
+
+**KEEP** · S6 D5/D6
+
+**D und bestätigte Beobachtung.** Lint prüfte Commit a trotz Arbeitsdatei b, räumte nach Throw auf und erkannte Rück- und Selbstkante unabhängig von der Reihenfolge. Das schützt parallele Änderungen vor Verwechslung. Beim Hadolint-Double blieb ein Objekt statt Array ohne Befund. Einen leeren Toolbericht akzeptierte die direkte Stage trotz strengerem Validator.
+
+`skills/nova/plugins/lint/src/candidate.ts:7–27` · `skills/nova/plugins/lint/src/engine/architecture-tools.ts:73–119` · `skills/nova/plugins/lint/src/engine/container-yaml-tools.ts:12–62` · `skills/nova/plugins/lint/src/stage.ts:29–54,83–102`  
+R3S2/A14-P005.md:20–28 S2-A14-P005-F01 · R3S3/A14-P009.md:28–52 S3-A14-P009-F01
+
+**Vorschlag.** Kandidat und Zyklenerkennung für Modulgrenzen bewahren. Adapter prüft Form, Nova vor dem Schreiben Digest, anwendbare Werkzeuge und Vollständigkeit. Keine Aussage über tatsächlich vorhandene Produktzyklen.
+
+**Abnahme und Rückweg.** AC05-C mit a→b, Rückkante und Selbstkante permutieren. Gültiges leeres Array zulassen, Objekt, fremden Digest und fehlendes Pflichtwerkzeug sperren. Gleiche Fixtures vor Wechsel gegen beide Versionen laufen lassen, bei Drift alten Prüfstand pinnen und Freigabe halten.
