@@ -175,12 +175,12 @@ R3T10/A22-P137.md:28–38 T10-A22-P137-F01 · R3T02/A22-P147.md:34–50 T02-A22-
 
 **IMPROVE** · S6 D1/D4
 
-**D und bestätigte Beobachtung.** Die Erfassung begrenzt Diagnoseauszüge und kann vollständige Ausgabe separat schreiben. Ein geteiltes UTF-8-Zeichen verfälscht Zähler und Text. Vier echte Kinder wurden in der Windows-Probe vor Bereitschaft abgeräumt. Die Linux-cgroup-Grenze bleibt offen. Der Abhängigkeitsprozess transportiert Grösse, Digest und Code, Heartbeat allein ist kein Wirkungsnachweis.
+**D und bestätigte Beobachtung.** Die Erfassung begrenzt Diagnoseauszüge und kann vollständige Ausgabe separat schreiben. Ein geteiltes UTF-8-Zeichen verfälscht Zähler und Text. Vier echte Kinder wurden in der Windows-Probe vor Bereitschaft abgeräumt. Die Linux-cgroup-Grenze bleibt offen. Axe und Visual verteilen geordnet mit unterschiedlichen Abbruchgrenzen. Lighthouse kann Chrome-Logs anhängen. Der Abhängigkeitsprozess transportiert Grösse, Digest und Code, Heartbeat allein ist kein Wirkungsnachweis.
 
-`tests/verification/e2e/bounded-output-capture.mjs:9–30,75–100,160–171` · `tests/verification/reliability/native-process-launches.test.mts:6–50` · `skills/buster/engine/test-gates/dependency-process.ts:55–71`  
-R3T07/A22-P106.md:28–32 T07-A22-P106-F03 · R3T03/A22-P139.md:36–38  · R3T02/A22-P147.md:34 T02-A22-P147-F01 · R3S5/A12-P004.md:23 S5-A12-P004-F03 · R3S5/A11-P002.md:17 S5-A11-P002-F03
+`tests/verification/e2e/bounded-output-capture.mjs:9–30,75–100,160–171` · `tests/verification/reliability/native-process-launches.test.mts:6–50` · `skills/buster/engine/test-gates/dependency-process.ts:55–71` · `skills/buster/engine/test-gates/browser-lighthouse-runtime.ts:206–215` · `skills/buster/engine/test-gates/browser-axe-runtime.ts:103–109` · `skills/buster/engine/test-gates/browser-visual-runtime.ts:99–105,164`  
+R3T07/A22-P106.md:28–32 T07-A22-P106-F03 · R3T03/A22-P139.md:36–38  · R3T02/A22-P147.md:34 T02-A22-P147-F01 · R3S5/A12-P004.md:20–23 S5-A12-P004-F02 S5-A12-P004-F03 · R3S5/A11-P002.md:17 S5-A11-P002-F03
 
-**Vorschlag.** Bytezahl vor Dekodierung erfassen, Decoder je Stream fortführen. Für Nova und Betreiber Run, Graphrevision, Modul, Attempt, Sequenz, Trace, Frist, Exit/Signal, Wirkung, Abbau und Belegverweis korrelieren. Rollenbezogene Auszüge, keine Rohprompts. Vorhandenes Journal nutzen. Kein zusätzlicher Dienst allein für diese Zuordnung.
+**Vorschlag.** Nur die geordnete Verteilung teilen und Abbruch vor Browserstart explizit prüfen. Bytezahl vor Dekodierung erfassen, Decoder je Stream fortführen. Für Nova und Betreiber Run, Graphrevision, Modul, Attempt, Sequenz, Trace, Frist, Exit/Signal, Wirkung, Abbau und Belegverweis korrelieren. Rollenbezogene Auszüge, keine Rohprompts. Vorhandenes Journal nutzen. Kein zusätzlicher Dienst allein für diese Zuordnung.
 
 **Abnahme und Rückweg.** AC106-C an jeder Bytegrenze sowie AC-139-2 mit Startabbruch, fehlendem Programm und ungültigem Timer wiederholen. Zwei Bytes, gleiches ä, kein verlorener Kindprozess und keine Diagnose als Erfolg. Bei Drift Originalbeleg geschützt halten und Starts im betroffenen Adapter sperren.
 
