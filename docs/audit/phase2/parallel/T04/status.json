@@ -507,7 +507,7 @@
       "author": "root"
     }
   ],
-  "next_step": "Unabhängige Gesamtprüfung T04 am vollständigen Stand",
+  "next_step": "T04 abgeschlossen. Angehalten.",
   "strand": "T04",
   "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
@@ -545,5 +545,12 @@
     "new_findings": 24,
     "first_area_issues": 0
   },
-  "final_review": null
+  "final_review": {
+    "reviewer": "review",
+    "result": "CROSS_CHECKED",
+    "commit": "793b2badc3e27180f266a92995db4aaa063e174d",
+    "scope": "297 Vorgänger, 16 Pakete, 58 D-OIDs, 31 Einheiten, 53867 Zeilen, 192 Einzelurteile. 101 PASS, 91 FINDING, 0 BLOCKED, 0 N/A. 24 neue Befunde. Berichte und Befundzeilen unverändert an allen Belegcommits. Ausschliesslich T04. Keine Beanstandung offen.",
+    "repeated": "18/18 Eventtests, fehlende Generatorbindung, 1572 Verweise mit 409 Hashabweichungen an 20 Pfaden, vier fehlende Abonnements, 27 Hosttypen und 24 Hooks, Produzenten, Grants und Wiederholung statisch, Chartdrift beim API-Abgleich.",
+    "limits": "In der Schlussrunde keine vollständige Wiederholung historischer Links, Renderer-, Archiv-, SDK-, Storage-, Deployment-, Go-, Python- und Kubernetes-Suiten. Gruppenprüfungen bleiben massgeblich. Keine Nova-, Live- oder Betriebsfreigabe."
+  }
 }
