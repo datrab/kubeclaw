@@ -1,0 +1,2 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A23-P121,A23,scripts/docs,1,196551,12100668,SLICE,68,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P121.md,T02 status.json
