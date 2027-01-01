@@ -8,36 +8,62 @@
   "packages": [
     {
       "id": "A23-P027",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P027.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**IMPROVE** Auf D aus Manifesten neu abgleichen, Lease-CEL samt Kontrollregeln und Speicheroptionen ergänzen. KEEP für Quellenpin, explizite Driftabwehr und Nichtgleichsetzung von Readiness und erfolgreicher Arbeit. Abnahme durch leere Pfaddifferenz nach Hüllennormalisierung, frische Referenz und Grenztests. Kein Nachweis realer Bereinigung, Authentisierung oder Clusterzustellung."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "27d5593949ee80dd1d597d9386412b5c3c3f3e1d",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "27d5593949ee80dd1d597d9386412b5c3c3f3e1d",
+        "result": "CROSS_CHECKED",
+        "scope": "24 K, fünf OIDs, vier Befunde. Lease 169/150, Generator 20/19, Retention, 12 Suites, 14 uses, 27 npm-Namen, 48 Manifeste, 68/67, sechs Image-Proben. Keine Live-Suiten, historische Revision, komplette Grant-Validierung oder Admission wiederholt."
       }
     },
     {
       "id": "A23-P028",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P028.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**IMPROVE** Die bestehenden Tabellen vom Manifestbestand aus abgleichen, die tatsächliche Portabbildung samt Fehlern ergänzen. KEEP für die getrennten Berechtigungsräume und für den expliziten Status leerer Vorlagen. Abnahme bei 68/68 Registrierungen und dokumentiertem Anschluss des Artefakts. Kein Nachweis einer ausgeführten Gesamtsuite oder einer installierten Policy."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "27d5593949ee80dd1d597d9386412b5c3c3f3e1d",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "27d5593949ee80dd1d597d9386412b5c3c3f3e1d",
+        "result": "CROSS_CHECKED",
+        "scope": "24 K, fünf OIDs, vier Befunde. Lease 169/150, Generator 20/19, Retention, 12 Suites, 14 uses, 27 npm-Namen, 48 Manifeste, 68/67, sechs Image-Proben. Keine Live-Suiten, historische Revision, komplette Grant-Validierung oder Admission wiederholt."
       }
     },
     {
