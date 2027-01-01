@@ -632,7 +632,7 @@
       ]
     }
   ],
-  "next_step": "Unabhängige Gesamtprüfung",
+  "next_step": "Abgeschlossen. Anhalten. Keine Folgephase freigegeben.",
   "totals": {
     "PASS": 134,
     "FINDING": 82,
@@ -650,5 +650,21 @@
     "beta": "036 052 055 057 058 073",
     "qa": "Unabhängiger Sollabgleich, Gruppen und Schlussprüfung"
   },
-  "open_scope": "Nur A23 T07. Findings sind Verbesserungsvorschläge zu D, keine Freigabe und keine Produktänderungen. Keine Nova-, CI- oder Clusterläufe. Bei Abweichung ist die fachliche Feststellung der Abweichung geprüft. Nicht die Betriebswirkung."
+  "open_scope": "Nur A23 T07. Findings sind Verbesserungsvorschläge zu D, keine Freigabe und keine Produktänderungen. Keine Nova-, CI- oder Clusterläufe. Bei Abweichung ist die fachliche Feststellung der Abweichung geprüft. Nicht die Betriebswirkung.",
+  "final_review": {
+    "reviewer": "qa",
+    "commit": "b93ae4eabec79d2e382634d04aa8c8ae0e5f857a",
+    "result": "CROSS_CHECKED",
+    "scope": "18 Berichte mit unveränderten Belegständen, 61 OIDs an D, 33 Einheiten, 30503 Zeilen, 216 Urteile, 27 Befunde. Alle Register und Review-Zuordnungen bestätigt. 23 Dateien ausschliesslich unter T07. Keine offenen Beanstandungen an der Lieferung.",
+    "repeated": [
+      "P109 Importabbruch, 144 abweichende Zeilenbelege und Moduswahl",
+      "P128 alle 49 YAML-Dateien",
+      "P052 Schemaablehnung",
+      "P055 alle 542 Archivdatensätze",
+      "P105 kalter Rezeptfehler und Teilcache",
+      "P113 245 doppelte Belege",
+      "P114 selektive Zuordnungen"
+    ],
+    "limits": "Keine Wiederholung aller historischen Quellhashes, externen Upstream-Builds oder Providerabläufe. Keine Live-, CI-, Nova- oder Clusterläufe. Keine Betriebsfreigabe."
+  }
 }
