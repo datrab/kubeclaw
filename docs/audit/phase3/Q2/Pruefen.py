@@ -84,6 +84,17 @@ for i,r in p.items():
     assert ids(sub,'issues')==set(r['Vorgang_P2'].split())
     for col,test in [('Aenderungen',lambda x:x['original']!=x['accepted']),('BLOCKED',lambda x:x['accepted']=='BLOCKED'),('NA',lambda x:x['accepted']=='N/A')]:
         assert set(r[col].split())=={x['criterion'] for x in sub if test(x)},(i,col)
+index=keyed(table(q/'Index.csv'),'ID')
+assert index.keys()==cases.keys()
+for i,r in index.items():
+    c=cases[i]
+    assert r['Federfuehrung']=='Q2' and r['Urteil']==c.get('judgement',c.get('verdict')) and r['AC']==c['ac']
+    assert r['Hauptbeleg'] in index and index[r['Hauptbeleg']]['Hauptbeleg']==r['Hauptbeleg']
+    assert set(r['Querverweis'].split())<=set(cases)|set(s7)
+    assert i in keyed(data(r['Dateistamm']),'id')
+assert len(ids(index.values(),'Hauptbeleg'))==100
+phase4=keyed(table(q/'Phase4.csv'),'ID')
+assert len(phase4)==10 and ids(phase4.values(),'Belege')<=set(cases)
 for area in sorted({i[:3] for i in p}):
     subset=[r for i,r in p.items() if i.startswith(area)]
     print(area,len(subset),*[sum(r['Rolle']==s for r in subset) for s in ('Anker','Kontext','Abgrenzung')])
