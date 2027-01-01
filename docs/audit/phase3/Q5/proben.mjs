@@ -27,6 +27,7 @@ const read=evidence=>callNova({action:'evidence',run:'ops-test-q5'},list,async()
 const good={source:1,observed:1,missing:0,unexpected:0,duplicates:0,changed:0}
 assert.deepEqual((await read(good)).evidence,good)
 await assert.rejects(read({}),/EVIDENCE_INVALID/)
+assert.deepEqual(await read(undefined),{run:'ops-test-q5',state:'succeeded'})
 console.log('O01 missing',await read(undefined))
 const {logObservation}=await import(url('tools/ops-mcp/src/diagnostics.mjs'))
 const log=logObservation('a'.repeat(65535)+'ä\nend',{tailLines:2})
