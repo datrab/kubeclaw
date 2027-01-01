@@ -483,7 +483,7 @@
       }
     }
   ],
-  "next_step": "Unabhängige Gesamtabschlussprüfung der Lieferung T05 am Statuscommit",
+  "next_step": "T05 A23 abgeschlossen. Anhalten.",
   "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
   "strand": "T05",
   "scope": {
@@ -530,5 +530,13 @@
     "P2": 17,
     "P3": 5
   },
-  "additional_evidence": "P071 AC-A nach API-Erholung auch mit unverändertem index.ts und mapping.ts des Vertrags wiederholt, gleiche 27 Typen, 18 Payload-Typen und 24 Hooks. Keine Redis-Ausführung."
+  "additional_evidence": "P071 AC-A nach API-Erholung auch mit unverändertem index.ts und mapping.ts des Vertrags wiederholt, gleiche 27 Typen, 18 Payload-Typen und 24 Hooks. Keine Redis-Ausführung.",
+  "final_review": {
+    "reviewer": "review (unabhängiger Subagent T05)",
+    "commit": "7e7431a8685ff0509b1aca82b0d71f3c2957adab",
+    "result": "CROSS_CHECKED",
+    "scope": "17 Pakete, 54 Originaldateien mit Git-OIDs, 34 Einheiten, 34266 Zeilen, vier Teilregister, 17 Berichtsstände und Belegbindungen. 204 Urteile, 98 PASS, 106 FINDING, kein BLOCKED oder N/A. 25 Befunde, 3 P1, 17 P2 und 5 P3. Keine offenen Beanstandungen an der Lieferung.",
+    "repeated": "Alle drei P1 bestätigt. Teardown-Quellkette für sämtliche verbliebenen Namespace-PVCs und Exit 0 bei Abbruch. Ohne ACK greift die konfigurierte Frist exakt an Tag 1, 2, 7 oder 14. Wiederherstellung nennt alte Ablage und berücksichtigt die minütliche Sammlung unzureichend. 39 Deployment-Befehle, 480 historische und 351 aktuelle npm-Schlüssel und Hook-Fallback erneut geprüft.",
+    "limits": "Keine vollständige Wiederholung der einzelnen Generator-, Schema-, Katalog- und Readerproben. Keine Nova-, Live-, CI- oder destruktiven Ausführungen. Urteil gilt für D und ist keine Betriebsfreigabe."
+  }
 }
