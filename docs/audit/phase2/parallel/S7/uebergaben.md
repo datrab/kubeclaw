@@ -131,3 +131,64 @@ Belege · S1-A21-P113-F01 · S1-A21-P113-F02 · S5-A21-P114-F01 · S5-A21-P112-F
 D · `scripts/production-receipt-attestation.d.mts:1-22` · `scripts/production-receipt-attestation.mjs:68-77,221-228` · `scripts/sync-codex-lock.mjs:12-19` · `scripts/platform-surface-source-discovery.mjs:1039-1042,1154` · `scripts/migrate-kubeclaw-network-policies-to-cilium.sh:74-91`
 
 **IMPROVE** · Je Besitzer Wirkung am Ausgang prüfen. Typ- und Laufzeitoption abgleichen, Ablehnungen mit stabilem Grund ausgeben, Lock erneut lesen, kurze und qualifizierte Images getrennt testen und dokumentierte Voraussetzungen prüfen. Altprüfungen erst bei erfolgreichen Gegenfällen ersetzen. Bei Drift bisherigen geprüften Stand beibehalten und Übergabe anhalten.
+
+## P14 · Freigabe und unveränderte Wiederaufnahme
+
+**KEEP** · S6 D1/D3/D5/D6
+
+**D und bestätigte Beobachtung.** Die dateibasierte Wait-Schnittstelle erlaubt konkurrierende Entscheider, genau eine Veröffentlichung und keinen Übertrag auf neue Wait-ID. Die Plugin-Fixture unter Node 24 liefert nach Signal bzw. Markerabbruch eine Wiederaufnahme, beim Checkpoint ein artifact.created. Unter 26 scheitert Aktivierung vor der Stage. FileJournal und Loopback belegen begrenzte Versuche und Abgleich nach ACK-Verlust. Ein bloss gleicher Ereignistyp im gemeinsamen Journal genügt lokal einer anderen Probe.
+
+`tests/verification/e2e/approval-operator.test.mts:1–138` · `tests/fixtures/plugin-system-v2/resume-plugin/checkpoint.js:1–46` · `tests/fixtures/plugin-system-v2/resume-plugin/dist/stage.js:1–19` · `tests/verification/reliability/observer-recovery.test.mts:1–85` · `tests/verification/reliability/operator-delivery.test.mts:1–123` · `tests/verification/contracts/check-plugin-system-v2-phase6.mjs:212–220,313–324`  
+R3T07/A22-P106.md:28 T07-A22-P106-F01 · R3T02/A22-P074.md:37–41 T02-A22-P074-F01 T02-A22-P074-F02 · R3T04/A22-P140.md:26–34 T04-A22-P140-F02 · R3T01/A22-P073.md:39 T01-A22-P073-F01
+
+**Vorschlag.** P08/J12 um unveränderliche Entscheidung pro Wait und Empfängerbeleg je Effekt ergänzen. Das erhält Freigaben über Neustarts und verhindert Neubewertung durch einen Agenten. Alte Entscheidungen als Historie, Diagnose aus dem Kindprozess separat bewahren.
+
+**Abnahme und Rückweg.** AC106-A und AC074-1 mit parallelem approve/deny, zweitem Signal, altem Event und SIGKILL am Marker. Genau eine Entscheidung, Versuche 1 und 2, ein Effekt am richtigen Run. Bei fehlendem ACK am Empfänger nachlesen. Bei unbekannter Wirkung keine neue Zustellung, letzte bestätigte Revision öffnen.
+
+## P15 · Änderung während einer laufenden Prüfung
+
+**VERIFY** · S6 D1/D5/D6
+
+**D und bestätigte Beobachtung.** Die Checkpoint-Proben bestehen im beschreibbaren Temp. Fremder oder terminal gescheiterter Lauf kann dennoch pre-forge erfüllen. Geordnete vollständige Ereignispaare funktionieren, auch ein einzelnes Ereignis kann genügen. Zwei echte Requirements bleiben unter Umkehr digestgleich, Entfernen ändert den Digest. Falscher Producer, Grösse oder Digest blockiert. Das belegt keine dynamische Umplanung.
+
+`tests/verification/e2e/checkpoints.mjs:126–129,313–342,368–417,509,539,651` · `tests/verification/e2e/scenario-proof.mts:184–200` · `skills/nova/plugins/review/src/review-bundle-parser.ts:139–160` · `skills/nova/plugins/review/tests/review-bundle-snapshot.unit.test.mjs:1–77`  
+R3T01/A22-P107.md:32,47–65,99 T01-A22-P107-F02 · R3T02/A22-P112.md:40,52 T02-A22-P112-F03 · R3T06/A22-P109.md:28–30 T06-A22-P109-F01 · R3S5/A11-P016.md:32,45,78 S5-A11-P016-F01 · R3S2/A11-P019.md:20–26 S2-A11-P019-F01
+
+**Vorschlag.** J01/J10–J13 als Hypothese prüfen. Nova könnte eine neue Revision mit Elternbezug anlegen oder Änderungen bis zum Folgelauf zurückstellen. Parallelität nur für disjunkte Schreibmengen. Testautor versioniert Erwartungen unabhängig. Bei Änderung an Quelle, Tool oder Soll verlieren nur nachweislich abhängige Belege ihre Gültigkeit. Bei unklarer Abhängigkeit vollständig neu prüfen.
+
+**Abnahme und Rückweg.** Graph A und B unabhängig, C liest beide. Während Wait B ändern. Alte Entscheidung darf C neu nicht öffnen. A nur bei identischem Gesamtschlüssel wiederverwenden, B und C neu, Publikation bei Dateikollision sperren. Beide Ereignisse je Versuch fordern. Unveränderten Lauf mit eingefrorenem Bericht, Testdaten, Uhr und Tools zweimal ohne Modell reduzieren. Gleicher Entscheidungsdigest und null Dispatches. Bei Drift neue Revision isolieren, alte Historie nur lesend öffnen.
+
+## P16 · Tatsächlich ausgeführte CI-Fälle
+
+**IMPROVE** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** Die Dateiauswahl erkennt Zuordnung, eine echte falsche Erwartung wird rot. Skip-only kann zugleich Exit 0 und Timing-Erfolg liefern. Beim Summary-Double bestehen falsche Phasen und Digests ohne gespeicherte Datei, Prozessfehler fällt auf. Bei den simulierten Deployment-Zweigen bleibt derselbe Endtext trotz fehlender Werkzeuge erreichbar. Importierte Tests verändern die Fallzahl.
+
+`scripts/reliability-tests.mjs:31–50` · `.github/workflows/pipeline-reliability.yaml:23–69` · `tests/verification/reliability/demo-credential-source.test.mjs:1–19` · `tests/verification/reliability/review-semantic-summary.test.mjs:1–35` · `tests/verification/deployment/check-deployment-truth.mjs:944–945,1142–1159,1225–1233`  
+R3T10/A22-P137.md:28–38 T10-A22-P137-F01 · R3T02/A22-P147.md:34–50 T02-A22-P147-F01 · R3T03/A22-P139.md:24–38 T03-A22-P139-F01 · R3T10/A22-P144.md:36–40 T10-A22-P144-F01 T10-A22-P144-F02 · R3T04/A22-P140.md:24–32 T04-A22-P140-F01 T04-A22-P140-F02 · R3T05/A22-P098.md:20–28 T05-A22-P098-F01 T05-A22-P098-F02
+
+**Vorschlag.** CI misst Dauer und Prozessstatus. Der unabhängige Prüfer gleicht aktive Fall-IDs, Version, erwartete Phase und tatsächlich gelesene Artefakte ab. Render, Schema und übersprungene Schritte einzeln melden. Explorativ fehlende Werkzeuge kennzeichnen, streng Pflichtlücken sperren.
+
+**Abnahme und Rückweg.** AC-A22-P137-01/02 mit unverändertem, mutiertem, leerem und übersprungenem Test. AC-A22-P144-02 mit falschem JSON und AC-098b mit beiden, einem und keinem Tool. Nur vollständige gültige Belege akzeptieren. Bisherige Timingdaten lesbar halten, bei Drift automatische Freigabe aussetzen.
+
+## P17 · Diagnose trotz Abbruch und begrenzter Ausgabe
+
+**IMPROVE** · S6 D1/D4
+
+**D und bestätigte Beobachtung.** Die Erfassung begrenzt Diagnoseauszüge und kann vollständige Ausgabe separat schreiben. Ein geteiltes UTF-8-Zeichen verfälscht Zähler und Text. Vier echte Kinder wurden in der Windows-Probe vor Bereitschaft abgeräumt. Die Linux-cgroup-Grenze bleibt offen. Der Abhängigkeitsprozess transportiert Grösse, Digest und Code, Heartbeat allein ist kein Wirkungsnachweis.
+
+`tests/verification/e2e/bounded-output-capture.mjs:9–30,75–100,160–171` · `tests/verification/reliability/native-process-launches.test.mts:6–50` · `skills/buster/engine/test-gates/dependency-process.ts:55–71`  
+R3T07/A22-P106.md:28–32 T07-A22-P106-F03 · R3T03/A22-P139.md:36–38  · R3T02/A22-P147.md:34 T02-A22-P147-F01 · R3S5/A12-P004.md:23 S5-A12-P004-F03 · R3S5/A11-P002.md:17 S5-A11-P002-F03
+
+**Vorschlag.** Bytezahl vor Dekodierung erfassen, Decoder je Stream fortführen. Für Nova und Betreiber Run, Graphrevision, Modul, Attempt, Sequenz, Trace, Frist, Exit/Signal, Wirkung, Abbau und Belegverweis korrelieren. Rollenbezogene Auszüge, keine Rohprompts. Vorhandenes Journal nutzen. Kein zusätzlicher Dienst allein für diese Zuordnung.
+
+**Abnahme und Rückweg.** AC106-C an jeder Bytegrenze sowie AC-139-2 mit Startabbruch, fehlendem Programm und ungültigem Timer wiederholen. Zwei Bytes, gleiches ä, kein verlorener Kindprozess und keine Diagnose als Erfolg. Bei Drift Originalbeleg geschützt halten und Starts im betroffenen Adapter sperren.
+
+### S7-AC12 · Eigene lokale Grenzproben zu P14, P17, U14 und U17
+
+D, Linux x64, Node 24.24.0, jeweils leeres temporäres Verzeichnis. Keine Nova-, Modell- oder Clusteraufrufe. Alle nachstehenden relativen E2E-Pfade liegen unter tests/verification/e2e/. Befund-IDs und Berichtzeilen stehen bei den genannten Empfehlungen.
+
+- P14 · approval-operator.mts, approval-decision-store.mts und approval-operator.test.mts unverändert zusammen kopieren. Mit lokalem TMPDIR und `node --test approval-operator.test.mts` sechs von sechs bestanden. Genau eine unveränderliche Entscheidung beim Rennen, neuer Wait übernimmt sie nicht. Die veränderliche Suchdatei allein entscheidet nicht.
+- P17 · bounded-output-capture.mjs und zugehörige .test.mjs mit `node --test bounded-output-capture.test.mjs` fünf von fünf bestanden. Je neues createStreamCapture(), per appendStreamCapture einmal Buffer.from('ä') beziehungsweise nacheinander Buffer.from([195]) und Buffer.from([164]) übergeben. bytes/tail sollten identisch sein. Ist 2 und ä gegenüber 6 und zwei Ersatzzeichen.
+- U17 · audit-failure-matrix-contracts.mjs Zeilen 294–345 unverändert in Node ESM, `auditFailureMatrixContracts({suites:[],rootDir:'fixture'})` liefert ok true, cases und failures leer. Durch explizite Argumente und leere Schleife keine weiteren Funktionen nötig. Nur Funktionsgrenze, kein CLI- oder Live-Lauf.
+- U14 · tests/verification/contracts/check-project-compiler.mts Zeile 194 ab assert.notEqual mit node:assert/strict und nicht vorhandenem Ausgabepfad. Statt Compiler ein lokales Node-Kind mit `setTimeout(()=>{},2000)` via spawnSync und timeout 100 ms. Beide Assertions bestanden trotz status null, ETIMEDOUT und SIGTERM. Isolierter Test des Orakels, kein Abbruch im realen Compiler nachgewiesen.
