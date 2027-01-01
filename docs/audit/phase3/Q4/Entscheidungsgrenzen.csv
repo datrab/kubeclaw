@@ -1,0 +1,165 @@
+type,key,package,direct,interface,limit
+P0,Q001,A14-P001,G23,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Prüfprofil kann beim Laden abbrechen
+P1,Q002,A22-P008,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fehlende Eingabe in alten Deployment- und Testpfaden möglich
+P1,Q003,A03-P009,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Unnötige Produktänderung möglich
+P1,Q004,A09-P012,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Referenzlauf deckt nicht jeden Projektpfad ab
+P1,Q005,A03-P009,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Verwechslung mit bestandenem Test möglich
+P1,Q006,A20-P034,G35,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Bei manueller Übernahme falsches Restbudget denkbar
+P1,Q007,A22-P112,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Falscher Eigentümer bei Fehler im ersten Modul möglich
+P1,Q014,A09-P012,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Ausnahme vor Entscheidung und beim Replay möglich
+P1,Q015,A22-P108,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Preflight kann anderes Manifest prüfen
+P1,S1-A17-P014-F01,A17-P014,-,Q5,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Checkpoint unterbindet Wiederholung
+P1,S1-A20-P027-F01,A20-P027,G12 R05,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Imageverfügbarkeit nach Ersatz offen
+P1,S1-A10-P001-F01,A10-P001,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Ungefangene Ausnahme statt begrenztem Git-Fehler im Testprozess
+P1,S1-A14-P001-F01,A14-P001,G23,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Policy auch ohne Ablauf nicht ladbar
+P1,S1-A12-P005-F01,A12-P005,G24,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fixture meldet das angeforderte Image auch bei abweichendem einzigem Ready-Pod
+P1,S1-A13-P005-F01,A13-P005,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Eine von zwei gemeldeten Zeilen genügt bei nur einem DA-Eintrag
+P1,S1-A13-P007-F01,A13-P007,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · JUnit zählt einen alten Test im neuen Versuch
+P1,S2-A03-P004-F01,A03-P004,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Gestaffelte Commits blockieren v3-Summary
+P1,S2-A03-P009-F01,A03-P009,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Positives Ledger ohne ausgeführten Pflichtfall möglich
+P1,S2-A04-P019-F01,A04-P019,-,Q3,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Kein erneuter Dispatch bei erhaltener Historie
+P1,S2-A15-P014-F01,A15-P014,-,Q3,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Effektive Gewichtung ändert sich ohne neue Evidenz
+P1,S2-A20-P013-F01,A20-P013,G36,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Prism-E2E kann bei ausschliesslicher Geltung der geprüften Regeln vor dem ersten Dispatch stoppen
+P1,S2-A21-P110-F01,A21-P110,G08,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Rollback auf previous stoppt beim Lesen der committed Auswahl
+P1,S2-A10-P004-F01,A10-P004,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Ursache geht bei invalid_completion verloren
+P1,S2-A12-P015-F01,A12-P015,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Artefaktbau scheitert trotz vorhandener JS-Dateien
+P1,S2-A14-P005-F01,A14-P005,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Unbekanntes Ergebnis wirkt sauber
+P1,S2-A14-P007-F01,A14-P007,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Pflichtfehler fehlt im Toolbericht
+P1,S2-A11-P013-F01,A11-P013,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Abschluss ohne fachliche Klärung möglich
+P1,S2-A11-P013-F02,A11-P013,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Bestätigung kann verloren gehen
+P1,S2-A12-P007-F02,A12-P007,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Zusammenfassung ohne getrennte Ursache
+P1,S2-A12-P008-F01,A12-P008,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Späte Ergebnisse und Aufräumen ungesichert
+P1,S2-A12-P008-F02,A12-P008,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Neuer Versuch bei ungeklärter Vorwirkung möglich
+P1,S2-A13-P002-F01,A13-P002,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Kein AC-Nachweis
+P1,S2-A13-P003-F01,A13-P003,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fehlende Abdeckung bleibt grün
+P1,S2-A13-P010-F01,A13-P010,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Ursachenzuordnung unklar
+P1,S3-A04-P005-F01,A04-P005,-,Q3,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · JS-Ausgabe für dieses Plugin scheitert
+P1,S3-A04-P006-F01,A04-P006,G41,Q3,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · verify:contracts scheitert beim Erreichen des Checks ohne Vorlauf
+P1,S3-A07-P001-F01,A07-P001,-,Q5,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Kleine Folgeaufträge blockiert
+P1,S3-A08-P003-F02,A08-P003,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Zwei Endergebnisse und erneuter Aufruf
+P1,S3-A08-P003-F03,A08-P003,B04,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Zielruntime ohne positive Abnahme
+P1,S3-A20-P018-F01,A20-P018,G37,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Direkte Clusterregeln und automatische Prune-Entscheidungen bei Planung übersehen
+P1,S3-A20-P036-F02,A20-P036,G12 R05,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Artefakte bei Podersatz nicht gesichert
+P1,S3-A21-P003-F01,A21-P003,G08,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Lokaler Plan und vorgeschlagene Git-Auswahl divergieren
+P1,S3-A21-P116-F01,A21-P116,G33,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Der deklarierte Typabgleich erreicht keinen fachlichen Vergleich
+P1,S3-A10-P002-F03,A10-P002,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Keine kontrollierte Ablehnung bei Bytegrenze
+P1,S3-A14-P009-F01,A14-P009,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fehlende Pflichtprüfungen bleiben unbemerkt
+P1,S3-A12-P010-F01,A12-P010,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Grüne Entscheidung ohne Ausführung
+P1,S3-A13-P009-F01,A13-P009,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fehler wird nicht gemeldet
+P1,S3-A13-P012-F01,A13-P012,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Falscherfolge und Fehlalarme
+P1,S4-A04-P013-F01,A04-P013,-,Q3,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Verlust bei Kompaktierung nach lokaler Zustandsbeschädigung
+P1,S4-A04-P002-F02,A04-P002,-,Q3,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · SDK-Byteprüfung bricht beim Laden ab
+P1,S4-A16-P005-F01,A16-P005,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Gleichzeitige Starts
+P1,S4-A16-P005-F02,A16-P005,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Bestätigung trotz abweichendem Collector
+P1,S4-A08-P001-F01,A08-P001,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Startfehler bleibt aus
+P1,S4-A20-P005-F02,A20-P005,G38,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Falsche Zuordnung möglich
+P1,S4-A21-P111-F01,A21-P111,G22,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Kapazitätsbericht kann ohne eigenes Ergebnis grün werden
+P1,S4-A21-P010-F01,A21-P010,G08,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Historische Values und aktueller Code können gemischt werden
+P1,S4-A12-P006-F01,A12-P006,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Widersprüchliche Bereitschaft quittiert
+P1,S4-A12-P013-F01,A12-P013,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Boundary-Abnahme scheitert trotz grüner lokaler Tests
+P1,S4-A14-P002-F01,A14-P002,G23,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Dokumentierter Prune-Weg unterbrochen
+P1,S5-A08-P002-F01,A08-P002,-,Q1,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Wiederaufnahme überlappt ausstehende Wirkung
+P1,S5-A20-P004-F01,A20-P004,R02,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Mehrere Repliken referenzieren denselben Zustand
+P1,S5-A20-P016-F01,A20-P016,G39,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Wiederaufnahme vor und nach simulierter Anlage je zweimal gesperrt
+P1,S5-A21-P108-F01,A21-P108,G21,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fremde Daten im selben Namespace könnten verloren gehen.
+P1,S5-A12-P004-F01,A12-P004,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Beschädigte Historie kann als leer gelten
+P1,T01-A22-P085-F01,A22-P085,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Beide npm-Implementierungsketten stoppen vor der Providerprüfung
+P1,T01-A22-P107-F01,A22-P107,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Voraussetzungen können ohne positive Einzelbelege gelten
+P1,T01-A22-P107-F02,A22-P107,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Unpassender Zustand für Wiederanlauf möglich
+P1,T02-A22-P112-F01,A22-P112,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fehlende Bindung an den angeforderten Fall
+P1,T03-A22-P086-F04,A22-P086,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Löschung kann zu Unrecht bestätigt werden
+P1,T03-A22-P111-F01,A22-P111,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Grünes Endurteil trotz gescheitertem Abbau
+P1,T03-A22-P139-F01,A22-P139,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Unerwünschte Callbackausführung in fünf Negativfällen bleibt grün
+P1,T04-A22-P128-F01,A22-P128,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Die kalte Erfassung scheitert bereits vor der Driftprobe.
+P1,T05-A22-P092-F01,A22-P092,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Der erste erreichbare v4-Builder bricht vor der Prüfung der Berichte und dem Schlussmarker ab
+P1,T05-A22-P092-F02,A22-P092,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · verify:contracts kann das Inventar nicht bestätigen und der direkte Capability-Check hat keine vollständigen Eingaben
+P1,T05-A22-P133-F01,A22-P133,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Ausfallprobe meldet trotz verbleibender FAIL-Werte Erfolg
+P1,T05-A22-P098-F01,A22-P098,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Fehlendes Rendering oder fehlende Schemaauswertung bleiben unsichtbar
+P1,T05-A22-P090-F01,A22-P090,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Traceability und Baselines brechen vor den Assertions ab
+P1,T06-A22-P091-F01,A22-P091,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · npm-Ketten brechen im frischen D-Baum ab
+P1,T06-A22-P091-F02,A22-P091,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Bei synthetisch ergänzten Dateien unbegründetes ok
+P1,T07-A22-P106-F02,A22-P106,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Aufrufer kann null Prüfungen als Erfolg übernehmen
+P1,T07-A22-P110-F02,A22-P110,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · In sich stimmiger fremder Fehlerbericht genügt dem Leser
+P1,T08-A22-P093-F01,A22-P093,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Vollständiger Bestand kann das Freigabegate nicht bestehen
+P1,T08-A22-P094-F02,A22-P094,-,Q2,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Timeout kann die negative Compilerprobe bestehen
+P1,T05-A23-P029-F03,A23-P029,G21,Q6,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Automation kann Erfolg annehmen oder fremde Daten im Namespace übersehen
+P1,T05-A23-P051-F01,A23-P051,G45,Q6,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Verspäteter Erstimport kann Nutzdaten verlieren
+P1,T05-A23-P064-F01,A23-P064,-,Q6,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Sicherung kann unvollständig sein oder während der Aufnahme verändert werden
+P1,S6-R6-F01,A20-P012,G20,Q4,Keine Freigabe aus der Auslieferung ableiten. Grenze laut Ursprungsbeleg · Schon vor Backup fehlendes Objekt bleibt trotz grüner SQL-Probe unerkannt
+S6-D4,A03-P003/K08,A03-P003,-,G29,Rohdaten nicht in einen gemeinsam lesbaren Ereignisvertrag aufnehmen
+S6-D2,A04-P012/K08,A04-P012,-,B10,Kein fremder Code im Prozess des Controllers
+S6-D1,A05-P005/K06,A05-P005,-,G40,Ungeklärte Versuche sperren und vor Retry abgleichen
+S6-D2,A05-P005/K08,A05-P005,-,G40,Den nativen Launcher nicht als Isolation voraussetzen
+S6-D1,A07-P005/K08,A07-P005,-,G39,Automatische Wiederfreigabe bis zur eindeutigen Bindung aussetzen
+S6-D2,A08-P003/K08,A08-P003,-,B04,Betroffenen Registrierungspfad nicht als wirksame Rollengrenze übernehmen
+S6-D1,A09-P006/K06,A09-P006,-,R16,Wiederaufnahme und Zuständigkeit vor Protokollwahl festlegen
+S6-D2,A09-P012/K08,A09-P012,-,R13,Autoritätsgrenze vor Wahl des Importmodells bestimmen
+S6-D5,A09-P012/K09,A09-P012,-,G35,Parallelitätsgrenze nach Konflikt- und Kostennachweis festlegen
+S6-D2,A12-P004/K08,A12-P004,-,R12,Delegation und Workerrechte verbindlich zuordnen.
+S6-D2,A12-P005/K08,A12-P005,-,G24,Durchsetzung beim Broker oder Job verbindlich zuordnen.
+S6-D1,A13-P004/K06,A13-P004,-,G01,Abgleich vor neuem Versuch verlangen.
+S6-D2,A13-P014/K08,A13-P014,-,G24,Brokervertrag vor Architekturfreigabe festlegen.
+S6-D5,A13-P015/K06,A13-P015,-,G27,Neubewertung von Wiederholung trennen.
+S6-D2,A16-P001/K08,A16-P001,-,R16,Zielauswahl zentral prüfen und keine freie Weiterleitung zulassen
+S6-D1,A16-P002/K06,A16-P002,-,G29,Unklare Wirkung als eigenen Zustand persistieren
+S6-D2,A16-P003/K09,A16-P003,-,R16,"Keine unbeschränkten Agenteneingaben, Bytelimit allein reicht nicht"
+S6-D2,A16-P004/K08,A16-P004,-,R13,Dispatcher nur für explizite Rollen und Ziele vorsehen
+S6-D4,A17-P008/K08,A17-P008,-,G29,Rohdaten standardmässig aus dem Betriebsstrom heraushalten
+S6-D1,A20-P004/K08,A20-P004,-,R02,Gemeinsame Volumes nicht als Schreibsperre behandeln
+S6-D3,A20-P015/K11,A20-P015,-,G39,Keine automatische erneute Mutation ohne Rücklesung
+S6-D6,A21-P002/K08,A21-P002,-,G02,Freigabeinstanz und Zielrechte vor Workflowwahl klären
+S6-D3,A21-P118/K06,A21-P118,-,G20,Speicher- und Wiederherstellungsvertrag vor Rendererwahl festlegen
+S6-D5,A22-P069/K08,A22-P069,-,G27,Kein Import ohne verifizierte Herkunft und Inhalt
+S6-D2,A22-P085/K08,A22-P085,-,B06,Fremdausführung bis zur Klärung isoliert halten.
+S6-D2,A22-P086/K08,A22-P086,-,G24,Keine gemeinsame Schreibrolle voraussetzen.
+S6-D2,A22-P090/K08,A22-P090,-,G39,Externe Freigabe bis zur Klärung sperren.
+S6-D2,A22-P093/K08,A22-P093,-,B10,Keine gemeinsame Ausführung ungeklärter Rollen.
+S6-D2,A22-P094/K08,A22-P094,-,G31,Manifestprüfung nicht als Laufzeitfreigabe werten.
+S6-D2,A22-P109/K08,A22-P109,-,G02,Keine Freigabe aus lokaler Vorbereitung.
+S6-D2,A22-P133/K08,A22-P133,-,G36,Manifest nicht als unabhängige Freigabe verwenden.
+S6-D2,A22-P147/K08,A22-P147,-,R12,Keine Zusage zur gemeinsamen Hostnutzung.
+bedingt,J27,A02-P002 A02-P003 A02-P005 A02-P006 A04-P005 A21-P112 A21-P116 A22-P005 A22-P006 A22-P008 A22-P009 A22-P018 A22-P019 A22-P025 A22-P027 A22-P054 A22-P087 A23-P002 A23-P005 A23-P006 A23-P007 A23-P009 A23-P019 A23-P030 A23-P031 A23-P032 A23-P033 A23-P034 A23-P035 A23-P039 A23-P050 A23-P089 A23-P090 A23-P091 A23-P106 A23-P108 A23-P129 A23-P130,-,G41,Kein Entfall der fachlichen Negativfälle bei Ablösung alter Rezepte
+bedingt,L02,A16-P003,-,R16,Externe Auftragsformate und laufende Wiederaufnahme zuerst prüfen
+bedingt,L09,A09-P013 A09-P014 A09-P015 A22-P081,-,G31,Gespeicherte Suite und lokale Aufrufer vor Typwechsel migrieren
+bedingt,L14,A11-P002 A22-P083,-,R14,"Beide Resolver mit gleichem Workspace, Altpfad und Rückweg vergleichen"
+bedingt,L20,A23-P035 A23-P041 A23-P121,-,G03,Feldzuordnung und publizierte Referenzen nach Ableitung erneut vergleichen
+bedingt,L27,A24-P001 A24-P003 A24-P004,-,Q6,PR13-Archiv auf externe Nutzung und Rückweg prüfen. Keine Produktionsauswahl belegt.
+Vorgang,PCR-BUSTER-ENGINE-001,A12,R12,R12,Kein Statuswechsel · Providerprozess und ausgelagerte Capability getrennt messen und gegen Gesamtlimit halten.
+Vorgang,PCR-BUSTER-ENGINE-004,A12,R09,R09,"Kein Statuswechsel · Restart nach Terminaleintrag ohne Stillstandsnachweis, verbliebene Arbeitskopie prüfen."
+Vorgang,PCR-OBS-002,A17,-,G29,Kein Statuswechsel · Retirement nach Bestätigung über alle Stores samt Cursor nachweisen.
+Vorgang,IFR-21-001,A19,-,B04,Kein Statuswechsel · Zwei saubere Builds mit gleichen Pins und SBOM vergleichen.
+Vorgang,IFR-29-001,A20,-,G03,Kein Statuswechsel · Öffentliches Beispiel ohne lokale Overrides rendern und Herkunft aller Pflichtwerte vergleichen.
+Vorgang,IFR-04-001,A20,-,G11,Kein Statuswechsel · Zugriff und Wiederherstellung bei Ausfall des externen Kontrollwegs belegen.
+Vorgang,IFR-10-001,A12,-,R06,Kein Statuswechsel · Pro Job Ressourcenzuordnung und Ende nach Cancel nachweisen.
+Vorgang,IFR-01-001,A20,-,G40,Kein Statuswechsel · Leeren Host bis Restore mit vollständigen Voraussetzungen prüfen.
+Vorgang,IFR-02-001,A20,-,G36,Kein Statuswechsel · Einzelknoten-Migration und Rückkehr bei fehlender API-Verbindung im Labor prüfen.
+Vorgang,IFR-06-001,A20,-,G36,"Kein Statuswechsel · Persistenz, Zertifikatslaufzeit und Wiederaufnahme nach Serververlust belegen."
+Vorgang,IFR-16-001,A20,-,R04,"Kein Statuswechsel · Anforderungen inkl. Sidecars, PVC, Buildcache und temporären Disks unter Last addieren."
+Vorgang,IFR-26-001,A15,G18 G20,G20,Kein Statuswechsel · Saubere Wiederherstellung inklusive DB und Objektbezügen prüfen.
+Vorgang,IFR-28-001,A18,-,G16,Kein Statuswechsel · Unabhängigen Wiederaufbau ohne laufenden Ops-Pod belegen.
+Vorgang,GITHUB-7,A21,G32,G32,Kein Statuswechsel · Neueste Ergebnisse den ausgewählten Digests zuordnen. Offenstatus allein beweist keinen Fehler.
+Vorgang,DOC-AP03-GITOPS-001,A21,G26,G26,"Kein Statuswechsel · Branch, ausgewählten Commit und gesundes Ende derselben Synchronisation verbinden."
+Vorgang,DOC-AP04-PREFERENCE-001,A15,-,Q3,Kein Statuswechsel · Entscheidungsstatus klären und Score nach 0 und 180 Tagen vergleichen.
+Vorgang,DOC-AP08-BOUNDARY-CHECK-001,A12,-,B10,Kein Statuswechsel · Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
+Vorgang,DOC-AP08-EFFECT-RECONCILIATION-002,A07,-,Q5,Kein Statuswechsel · Für jeden Adapter unterstützten Receipt-Import und sichere Fortsetzung nachweisen.
+Vorgang,DOC-AP08-RUNTIME-CHECKS-003,A12,-,G31,"Kein Statuswechsel · Runner, Reportadapter, Bundle-Isolation und Publisher getrennt auf unterstütztem Host prüfen."
+Vorgang,DOC-AP08-PRISM-TOOL-LIMITS-004,A15,-,G30,"Kein Statuswechsel · Gesamtdeadline, Abbruch und maximale Antwortgrösse je Tool inklusive Gateway testen."
+Vorgang,PRISM-SPIKE-BROWSER-PATH-001,A24,-,Q3,"Kein Statuswechsel · D lokal bestätigt, 1228-Vorgabe überholt (T04-A23-P080-F02). A24-P012/K03 externe Inter-Schrift, Layout, Touch und visuelle Qualität separat abnehmen. S8 R5-T02 und R5-T03."
+Vorgang,NOVA-PLATFORM-TIMEOUT-RANGE-001,A06,-,G35,"Kein Statuswechsel · Parser, wirksame Obergrenze und Timeout am Grenzwert prüfen."
+Vorgang,CILIUM-POLICY-EMPTY-001,A20,-,G36,Kein Statuswechsel · Realisierte Policy und erlaubte sowie verweigerte Flüsse im isolierten Setup nachweisen.
+Vorgang,PRISM-LEASE-PROFILE-001,A15,-,G39,"Kein Statuswechsel · Gerendertes Schema, Admission, tatsächliches Volume und Cleanup prüfen."
+Vorgang,PRISM-NOVA-NOTIFICATION-001,A15,-,Q5,Kein Statuswechsel · Vollständige Nachricht gegen Adapter und Wait-ID im Test prüfen.
+Vorgang,DELIVERY-PREP-001,A09,B10,B10,Kein Statuswechsel · Zwei verschieden benannte Repos mit gestattetem und verweigertem Zugriff vergleichen.
+Vorgang,DELIVERY-E2E-001,A22,B01 B02 B07 B11 B14 G06 G07 G24 R08 R10 R11 R12,G06,Kein Statuswechsel · Freigabe-Digest bis zur extern beobachteten Funktion derselben Revision verfolgen. Offen. Lokale Spike-Proben und historische Releases ersetzen den durchgängigen Beleg nicht.
+Vorgang,DELIVERY-ESO-001,A20,-,R07,Kein Statuswechsel · Isolierte Rotation und Ablehnung fremder Secret-Referenzen belegen.
+Vorgang,DELIVERY-APP-001,A18,-,G42,"Kein Statuswechsel · Jede Rolle bis zum tatsächlich gewählten Broker prüfen, vor Umstellung Login entfernen."
+Vorgang,DELIVERY-OBS-001,A17,G29,G29,"Kein Statuswechsel · Retry, Pause und Resume gegen ursprünglichen Auftrag in ClawDeck abgleichen."
+Vorgang,DELIVERY-BLUEPRINT-001,A09,-,Q1,Kein Statuswechsel · Eignung zweier Blueprint-Varianten aus denselben Kriterien reproduzierbar entscheiden.
+Vorgang,DELIVERY-COST-001,A20,-,R04,Kein Statuswechsel · Last und Leerlauf pro Dienst vor Konsolidierung vergleichen.
+Vorgang,DELIVERY-ROLES-001,A16,R13 R14 R16,R13,Kein Statuswechsel · Effektive Rechte je Rolle und getrennte Identitäten mit Negativtests vergleichen.
+Vorgang,DELIVERY-REFS-001,A09,-,Q1,Kein Statuswechsel · Abruf exakt dieser Revision aus frischem Worker ohne lokales Repo nachweisen.
+Vorgang,DELIVERY-CACHE-001,A12,-,G45,"Kein Statuswechsel · Cachetreffer, unabhängige Worktrees, Abbruch und Bereinigung getrennt testen."
+Vorgang,DELIVERY-OUTPUTS-001,A11,-,R14,"Kein Statuswechsel · Produzent, Attempt, Digest und unabhängigen Abruf beider Ergebnisse belegen."
+Vorgang,DELIVERY-PARALLEL-001,A08,-,R12,"Kein Statuswechsel · 10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast messen."
+Vorgang,DELIVERY-CUTOVER-001,A21,-,G08,"Kein Statuswechsel · Erst nach nachgewiesener Remote-Revision, Brokerbetrieb und Rückweg Altpfade ausmustern."
+Vorgang,REGISTRY-TLS-001,A12,G12 R05,G12,Kein Statuswechsel · Nach vertrauenswürdiger HTTPS-Verbindung und erfolgreichem Digest-Scan Ausnahme entfernen und Ablehnung unsicherer Konfiguration testen.
