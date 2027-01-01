@@ -49,25 +49,51 @@
     },
     {
       "id": "A24-P009",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P009.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Q013 · Gibt es einen externen Platzhaltervertrag oder eine begründete Aufnahme in das Release?"
       ],
       "review": null
     },
     {
       "id": "A24-P010",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P010.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Sind alle vier Einzelprüfungen samt separater nativer Abnahme im dokumentierten Einstieg reproduzierbar?"
       ],
       "review": null
     },
@@ -108,5 +134,5 @@
       "review": null
     }
   ],
-  "next": "P009 und P010 sichern, anschliessend Locks und Fachproben."
+  "next": "Unabhängige Prüfung der gesicherten Berichte, offene Pakete fortführen."
 }
