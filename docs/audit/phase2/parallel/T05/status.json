@@ -1,0 +1,181 @@
+{
+  "team": "T05",
+  "assignment": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t05",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "predecessors": "A01 2 REVIEWED. 295 IDs aus packages.csv A09/21/22 exakt einmal CROSS_CHECKED an den Auftragspins, review.result und Commitbindung geprüft. 420 S + 157 T, keine Vorschläge addiert. Hauptzweig separat.",
+  "packages": [
+    {
+      "id": "A23-P002",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P002.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P009",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P009.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P016",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P016.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P023",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P023.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P029",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T05/A23-P029.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P033",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P033.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P045",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P045.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P048",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P048.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P051",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P051.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P064",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P064.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P071",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P071.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P074",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P074.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P089",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P089.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P090",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P090.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P091",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P091.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P116",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P116.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    },
+    {
+      "id": "A23-P117",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T05/A23-P117.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "review": null
+    }
+  ],
+  "next_step": "P029 Routen und Quellverweise abschliessen"
+}
