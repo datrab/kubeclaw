@@ -1,3 +1,72 @@
+# S6 · Runde 7 · Entscheidungsgrundlage für den Neubau
+
+**731 parallele Pakete, 8772 ursprüngliche Kriterien. 529 technische Fragen bleiben offen, davon 32 P1.** Vorschläge am Produkt D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Die zentrale A01-P001/K08 kommt separat hinzu. Keine zentrale Buchung oder Betriebsfreigabe.
+
+[Einzelentscheidungen](results.csv) · [Neue Nachweise](replay-r7.md) · [Originalblockaden](blocked.csv) · [Quellstände](pins.json) · [Prüfstatus](status.json)
+
+**Wichtigster neuer Befund S6-R7-F01.** Bei A22-P077/K09 erzeugt ein einziger verzögerter Git-Commit im lokalen Repair-Test zwei dauerhafte Fortschreibungen. Der zweite Versuch endet grün. Für D1 muss die Wiederaufnahme zunächst prüfen, ob der erste Versuch schon wirksam war. Eine abgelaufene Frist ist kein Nachweis einer ausgebliebenen Wirkung. Als Regression die in AC-R7-077 beschriebene Einmalverzögerung erhalten. Keine Verallgemeinerung auf alle Runner.
+
+## Bilanz der technischen Schlüssel
+
+| Herkunft | Schlüssel | PASS | FINDING | BLOCKED |
+|---|---:|---:|---:|---:|
+| A03–A22 nach Runde 6 | 605 | 67 | 20 | 518 |
+| Dieselben nach AC-R7-A22 | 605 | 71 | 20 | 514 |
+| A23 Übergaben | 2 | 0 | 2 | 0 |
+| A24 Browser | 1 | 1 | 0 | 0 |
+| Zwischensumme der Originalblockaden | 608 | 72 | 22 | 514 |
+| S8 zusätzliche Fragen | 21 | 5 | 1 | 15 |
+| Eindeutige technische Schlüssel | 629 | 77 | 23 | 529 |
+
+**AC-R7-A22.** [Zentrale Gegenprobe](https://github.com/datrab/kubeclaw/blob/a24a6902f498ff9bfe798a00855d035c4ad8a8ed/docs/audit/phase2/2.23.1.md) und [S8-Nachlauf](https://github.com/datrab/kubeclaw/blob/8f16505426be521eb5fa94f9da2a1a77c0634be0/docs/audit/phase2/parallel/S8/R4-A22.md) gemeinsam gewertet. Node 24.24.0, Sandbox gebaut, getrennte HOME und TMPDIR, node --test --test-concurrency=1 und 2 für die Inventarpfade. P134/K06 je 35/35 mit gleichen Empfängerzahlen und Reparaturzyklen. K08 gesondert sieben Cleanup-Fälle und beide Operatorentscheidungen. P138/K06 nur die fünf vereinbarten Dateien seriell 16/16, verlorene Antwort, Git-Konflikt und Wiederaufnahme bestätigt. P142/K06 acht Dateien je 64/64 mit einmaliger Buchung und Replay. Keine Addition der Wiederholungen. P138/K09 braucht weiter vier Shards mit Ressourcen- und Aufräumkontrolle. T08-A22-P142-F01 bleibt wirksam. P050/K06 lokale 4/4 reichen ohne zweimaligen Import mit dem Originalmodul aus OpenClaw 2026.12.17 nicht aus.
+
+**Vollständiger Abgleich mit S8.** 30 Altvorschläge in Abweichungen.csv. A21-P016/K06 FINDING und A22-P022/K11 PASS deckungsgleich, kein zweiter Eintrag. Die sechs technischen Vorschläge aus 2.23.1 stehen bereits in den 608. Von den 21 zusätzlichen Fragen betrafen vier frühere PASS und 17 frühere N/A. Die vier Installationsprüfungen bestätigen ihre PASS. Aus den 17 werden ein lokales PASS, ein FINDING und 15 BLOCKED. Die weiteren sieben S8-Vorschläge sind keine technischen Blockaden und werden nur in der folgenden Projektion berücksichtigt. A15-P006/K07, A15-P013/K01, K02, K05 und K08, A21-P008/K10 und A22-P022/K09 jeweils FINDING (sechs PASS, eine N/A). Damit 636 verschiedene betroffene Schlüssel einschliesslich dieser sieben. Q039 und PRISM-SPIKE-BROWSER-PATH-001 jeweils einmal als Vorgang behandeln.
+
+| Nur parallel | PASS | FINDING | BLOCKED | N/A | Summe |
+|---|---:|---:|---:|---:|---:|
+| Original A03–A22 | 3868 | 2200 | 605 | 251 | 6924 |
+| Zusätzlich A23 | 896 | 694 | 2 | 4 | 1596 |
+| Zusätzlich A24 | 158 | 93 | 1 | 0 | 252 |
+| Original gesamt | 4922 | 2987 | 608 | 255 | 8772 |
+| Projektion mit allen genannten Vorschlägen | 4990 | 3017 | 529 | 236 | 8772 |
+
+Die Übergabe projizierte 536 offene Fragen inklusive A01. Sechs der 21 S8-Fragen wurden beantwortet, also 529 parallel und eine zentral. **A01-P001/K08** bleibt ausserhalb von S6. Siehe 2.2.1 AC11-R, Q038/Q019. Erst wirksame CI-Berechtigungen durch autorisierte Belege bestätigen. Keine CI ausgelöst.
+
+## Prioritäten und gemeinsame Voraussetzungen
+
+| Umgebung | P1 | P2 | P3 | P4 | Voraussetzung oder Grenze |
+|---|---:|---:|---:|---:|---|
+| HOST | 11 | 18 | 12 | 7 | Gebundene Testrollen, reales Ziel und Quittung, lokale Adapter belegen nur ihren Pfad |
+| POOLTEST | 8 | 11 | 16 | 9 | Eigener delegierter Linux-Bereich, Launcher und Kindprozesssicht, im Prüfhost keine cgroup.controllers |
+| LAB | 8 | 8 | 12 | 75 | Controller, Lease, Registry oder Volume mit korreliertem Endzustand, kein Betriebseingriff |
+| STREAM | 2 | 2 | 10 | 0 | Zwei Leserprofile im Gateway mit Entzug und synthetischem Marker |
+| BUILD | 1 | 43 | 23 | 148 | Vollständige Quellen, gepinnte Tools, Fristen und Runnerprofil |
+| LOCAL | 2 | 2 | 15 | 9 | Eingangsbudget und Originalexport mit Importer, weitere Fixtures je Zeile |
+| PG | 0 | 7 | 10 | 5 | Passende Minorversionen und Datenreferenzen, externe Wirkung gesondert |
+| CONTAINER | 0 | 10 | 10 | 14 | Gewähltes Image und tatsächlicher Startpfad |
+| CHOICE | 0 | 2 | 8 | 6 | Ziel, Vergleichsgrundlage oder Aufbewahrung festlegen |
+| RUN | 0 | 0 | 0 | 5 | Autorisierte Betriebsbelege des gewählten Modells |
+| Gesamt | 32 | 103 | 116 | 278 | 529 Schlüssel, keine Schätzung von Testläufen |
+
+P1 vor Architektur- oder Vertragsübernahme. Von 38 bleiben 30 aus R6 und zwei aus S8. P2 vor Wiederverwendung beziehungsweise Runnerfreigabe. P3 umfasst 114 während der Umsetzung und zwei historische Fälle bei Weiterbedarf. P4 trennt 83 vor Betrieb und 195 ausschliesslich bei Übernahme. Keine Priorität ist ein Befundschweregrad. Bei Wegfall des nativen Pools die acht P1 dafür nicht vorsorglich qualifizieren. Zuordnung, verweigerter Start und restloser Abbau sind am tatsächlich gewählten Ausführungsmodell zu belegen. Über den Wegfall wurde hier nicht entschieden.
+
+## Auswirkungen auf D1–D6
+
+| Bezug offener P1 | Nutzbarer Stand | Voraussetzung für Übernahme |
+|---|---|---|
+| D1 · 6 | Lokale Quittungen, Journalpräfixe und einmalige Reparaturbuchung als Regressionen erhalten | Nach Abbruch Empfänger, Git, Registry und Besitzer gegen persistierte Identität abgleichen. Unklaren Zustand sperren. AC-R7-077 zeigt die Folge eines blinden Retry. |
+| D2 · 18 | Lokale Grant- und Issuer-Prüfung sowie Lockablehnung reproduziert | Zielrollen und Ablehnung an der echten Ausführungsgrenze nachweisen. A16-P003 als Eingangsgrenze dem Ausführungskontext zugeordnet. Vor Verarbeitung Budget festlegen, die JSON-Grenze wirkt erst nach Serialisierung. |
+| D3 · 2 | PostgreSQL- und HTTPS-Rücklesung aus R6 erhalten | A20-P015 Patchquittung und A21-P118 exklusiven Writer mit Restore prüfen. S6-R6-F01 verlangt jede referenzierte Datei, F02 konkrete Versionspaare wegen 17.12 → 18.6. |
+| D4 · 2 | R6 fand private Zusatzfelder auch im Kontrollstrom | Für A03-P003 und A17-P008 explizite Feldauswahl und Rollenentzug prüfen. Diagnose nicht als Wirkungsquittung verwenden. |
+| D5 · 3 | Versionierte Beobachtungen und Vergleichsläufe als Prüfprinzip erhalten | A09-P012 vergleichbare Parallelitätskosten, A13-P015 unveränderter Lease-Digest, A22-P069 Originalmanifest sowie getrennte Commit- und Hashablehnung erforderlich. |
+| D6 · 1 | Pflichtfälle separat versionieren, negative Tests auf konkrete Ursache prüfen | A21-P002 autorisierte Installation für richtiges und fremdes Ziel vergleichen. Lokales Grün ersetzt keine Freigabeberechtigung. |
+
+**Leseschlüssel.** results.csv nach package und criterion verbinden. proposal und reference sind Vorschläge. r7_original ist der Originalwert. r7_previous und r7_previous_reference sichern bei vier A22-Änderungen das R6-Votum, bei S8 den zwischenzeitlichen Antrag. r7_s8_line verweist auf Abweichungen.csv. Leer gebliebene historische Felder sind keine neuen Prüfläufe. Je offener Zeile r3_requirement, r3_acceptance und r3_without mit original_gap und dem jüngsten Beleg lesen. Bei den S8-Zugängen nennt r3_requirement den Ausgangsbeleg, der konkrete Aufbau steht bei der Einzelabnahme und in replay-r7.md. Die 30 unverändert offenen P1 bleiben mit [R6](replay-r6.md) verknüpft. S6 ist fachlich partiell, der Rundenabschluss steht in status.json. Keine Phase 3.
+
+---
+
+## Archiv bis Runde 6
+
 # S6 · Runde 6 · Entscheidungen vor dem Neubau
 
 **35 von 35 P1 bearbeitet. Drei PASS und zwei FINDING vorgeschlagen, 30 bleiben BLOCKED.** D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. [Versuche und Einzelurteile](replay-r6.md) · [605 Schlüssel](results.csv) · [Prüfstatus](status.json) · [Runde 5](https://github.com/datrab/kubeclaw/tree/f376754355866677ece29a72aae66fbeac23b7b2/docs/audit/phase2/parallel/S6)
