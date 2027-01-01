@@ -37,8 +37,7 @@
     "S6-R5-C01",
     "S6-R5-C02",
     "S6-R6-F01",
-    "S6-R6-F02",
-    "S6-R7-F01"
+    "S6-R6-F02"
   ],
   "review": {
     "result": "PENDING_REVIEW",
@@ -870,10 +869,20 @@
         "commit": "2a44630baffbfb3715af6ecdd1c77055afa5fb43",
         "reviewer": "qa",
         "result": "CROSS_CHECKED"
+      },
+      {
+        "scope": "K09 gemeinsam mit K06 unter S6-R5-B02. Unverändertes K11.",
+        "result": "PENDING_REVIEW"
       }
     ],
     "status": "PENDING_REVIEW",
     "evidence": "replay-r7.md",
-    "limits": "Vorschläge am D-Baum, keine Originalhistorie, Betriebsabnahme oder zentrale Übernahme. 529 technische Fragen offen. Übernahmebedingungen pro Schlüssel in results.csv."
+    "limits": "Vorschläge am D-Baum, keine Originalhistorie, Betriebsabnahme oder zentrale Übernahme. 529 technische Fragen offen. Übernahmebedingungen pro Schlüssel in results.csv.",
+    "extended_observations": {
+      "S6-R5-B02": [
+        "A22-P077/K06",
+        "A22-P077/K09"
+      ]
+    }
   }
 }
