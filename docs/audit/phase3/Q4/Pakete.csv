@@ -487,7 +487,7 @@ A22-P056,Ausnahme,,Ausschluss,scripts/tests/suite-parity-report.test.mjs · Q2 T
 A22-P057,Bezug,G03,Test/Doku-Kontext,scripts/tests/vendor-external-helm-authorities.test.mjs:40 → my-values/,,,,,,
 A22-P058,Ausnahme,,Ausschluss,scripts/tests/webhook-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
 A22-P059,Ausnahme,,Ausschluss,scripts/tests/workload-termination-defaults.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09,K06 K08,
-A22-P060,Ausnahme,,Ausschluss,scripts/verify-all-skill-tests.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K08,,
+A22-P060,Bezug,G36 G41,Test/Doku-Kontext,package.json:56–58 verknüpft Skills und Pluginprüfungen. verify-cilium-policies.py separater Livevergleich ohne automatischen Laufnachweis,,,,K08,,
 A22-P061,Ausnahme,,Ausschluss,tests/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K02 K06 K07 K08 K09,
 A22-P062,Bezug,G03 G37,Test/Doku-Kontext,tests/documentation/store-policy-rendered.test.mjs:8 → my-values/,,,,K06,,
 A22-P063,Bezug,B13,Kontext,tests/documentation/workflow-inventory.test.mjs · tests/documentation,,,,,,
