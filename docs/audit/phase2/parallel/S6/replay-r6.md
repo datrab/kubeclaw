@@ -251,3 +251,89 @@ Voraussetzung — Isoliertes Redis mit zwei synthetischen Leserprofilen und getr
 Abnahme — Im Testgateway kommt der synthetische Marker nur beim berechtigten Rohdatenleser an, nicht beim Diagnoseprofil oder nach Entzug
 
 AC A17-P008 C/E → AC-R6-STREAM-17. O/src/index.ts Z269–289 registriert status mit operator.read und selfTest mit operator.admin. Das lokale getStatus enthielt weder A noch B. O/tests/live-function.test.ts Z50–85 bestätigt einen aufgezeichneten Schreibvorgang.  In der Redis-Probe ebenfalls Status ohne Marker, Entzug siehe 03. Zusätzlich npm install --ignore-scripts --omit=optional openclaw@2026.12.17 (db01929, Hinweis fehlender nativer fs-safe-Unterstützung), eigenes HOME und State, Token, nur O per plugins.load.paths, plugins.allow und entries, Redis-Writer-Konfiguration wie oben. openclaw gateway run --bind loopback --port 18517 und gateway call kubeclaw.agentObserver.status bzw. selfTest --params mit synthetischer runId und sessionKey. Beide Exit 1. Start zunächst UNAVAILABLE, Laden von dist/index.js scheitert mit SpawnBrokerError listen EPERM an resource.sock, danach selfTest unknown method, 0 Kontrollzeilen. node:net createServer().listen(pfad) in zwei temporären Verzeichnissen bestätigt EPERM. Kein Rollenbeweis durch fehlende Methode. D4 Rohdaten sperren. Auf isoliertem Linux mit Unix-Sockets und vollständiger Gateway-Installation vor Übernahme dieselbe Probe wiederholen, read/admin trennen, mit und ohne Abo sowie nach Entzug und Neustart nur beim berechtigten Rohleser Marker erwarten.
+
+## LAB
+
+Linux x86_64, Node 24.24.0, Helm 3.22.2+g408a021, js-yaml 4.3.3, yaml 2.9.1. command -v für docker, podman, kind, k3s, kubectl, kubelet, buildctl, registry ohne Treffer. Kein Docker- oder containerd-Socket, CapEff 0, kein /dev/fuse. Auf frischer Instanz bindet node:net einen privaten Unix-Socket mit EPERM ab. Loopback-TCP funktioniert. Helm lokal nach SHA256-Prüfung bereitgestellt. Kein freigegebener Controller-, CSI-, SPIFFE- oder Registry-Lauf mit Rollenprotokollen in den verknüpften Belegen. Ein lokaler Renderer oder API-Ersatz kann weder konkurrierende Schreibrechte noch die Durchsetzung einer fremden Identität messen. Live-Einstiege nur gelesen. Keine externe Lease, keine Ops, kein Clusteraufbau.
+
+B = skills/buster/engine/test-gates, T = tests/verification/contracts. Zusatzproben per node lab.mts mit Direktimport aus B, Eingaben unten. Gemeinsamer Wiedereinstieg bei Wahl dieser Adapter in einem isolierten Testcluster mit zwei getrennten Identitäten, Testnamespace, festgelegten Controllerständen und korrelierten API-Entscheidungen. Nur für Volumeproben denselben CSI-Treiber wie das Ziel verwenden. Für Release und Bereinigung jeweils den Endzustand erneut lesen.
+
+### A20-P004/K08 · D1 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/eb9e7226770a6588851e7a73b0fe3ea79a9fd48b/docs/audit/phase2/parallel/S5/A20-P004.md) · AC-R6-A20-P004-K08
+
+Voraussetzung — Testnamespace mit ausgewählten Controllern, Rollen und Testvolumes · Isoliertes Plattformlabor mit wirksamen Controllern und Testidentitäten
+
+Abnahme — Zwei gleichzeitig zugelassene Testinstanzen schreiben getrennt oder nur der aktuelle Besitzer kann schreiben, alter Besitzer nach Wechsel wirkungslos
+
+charts/kubeclaw/values.yaml:129–130,285–290 verlangt eine Replik und ReadWriteOnce. Die Dateien spezifizieren keine Abweisung des alten Schreibers. Gegenprobe P118 prüft einen anderen Claim. D1 vor gemeinsamem State genau einen Besitzer oder getrennte Wurzeln vorsehen. Zwei synthetische Instanzen mit überlappender Ablösung auch auf demselben Knoten zulassen, getrennte Markerschreibungen vor und nach Besitzerwechsel auswerten. Kein aktiver Zweitschreiber aus den Defaults ableitbar.
+
+### A20-P015/K11 · D3 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/32f0d5d3519443bb8e1ead5e93f7756e9d0ff6f8/docs/audit/phase2/parallel/S3/A20-P015.md) · AC-R6-A20-P015-K11
+
+Voraussetzung — Testnamespace mit ausgewählten Controllern, Rollen und Testvolumes · Isoliertes Plattformlabor mit wirksamen Controllern und Testidentitäten
+
+Abnahme — Antwort nach dauerhaftem Patch verlieren, danach identische Lease-UID, Generation und Entscheidung bei Nova lesen, genau ein Patch und eine Quittung
+
+AC15-D/E. cmd/buster-namespace-controller/demo-product.go:213–223,284–297,313–332,420 bindet den Bescheid an ID und Digest und patcht mit resourceVersion. Der PG-Versuch A15-P018 verliert die Antwort eines Testempfängers. Er belegt weder die persistierte Lease noch Novas Rücklesung. D3 bei unbekanntem Ergebnis auf Statusabgleich warten. Im isolierten Nachbau nach erfolgreichem PATCH die Antwort verwerfen, Controller wieder öffnen und den Nova-Leser an der Kopie mit derselben UID und Generation prüfen, dann geänderte Nutzlast ablehnen. Keine Ausführung auf Nova.
+
+### A12-P005/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/932564017f192b1447e75cb29e2a4b758424bb74/docs/audit/phase2/parallel/S1/A12-P005.md#L42) · AC-R6-A12-P005-K08
+
+Voraussetzung — Isolierte Identitäten, Policy und Zugriffsbeleg
+
+Abnahme — Zwei Testidentitäten, korrekte und abgelaufene Lease, genau ein zulässiger Lesezugriff und null fremde Zugriffe.
+
+B/generated-demo-credentials.ts:22–29,33–55 und kubernetes-fixture-runtime.ts:711–719,950,987. assertGeneratedCredentialLease mit übereinstimmenden Namen l/n/s, UID u, Bild i, Digest d, generate, credentialsAvailable, vollständiger Quellbindung und status.expiresAt im Jahr 2000 kehrt normal zurück. Nur metadata.uid ändern ergibt DEMO_CREDENTIAL_PROVENANCE_MISMATCH. Der Helfer prüft Herkunft. Zeitprüfungen in anderen Zweigen und eine lokale Ablehnung belegen keine API-Leseentscheidung. D2 Zugriff beim zuständigen Broker eng binden. Mit gültiger und abgelaufener Lease jeweils beide Subjekte testen und erfolgreiche Secret-Lesungen anhand der API-Belege zählen, ohne Inhalte zu sichern.
+
+### A13-P004/K06 · D1 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/d58ded5045ffd3ec96de1102e8ceea256c2c9ca9/docs/audit/phase2/parallel/S5/A13-P004.md#L20) · AC-R6-A13-P004-K06
+
+Voraussetzung — Autorisierte Wegwerfregistry und Buildfixture
+
+Abnahme — In isolierter Registry Bestätigung nach Push unterbrechen, vor Wiederholung Digest und Tags abgleichen, genau einen freigegebenen Stand und keine unerklärten Reste verlangen.
+
+skills/buster/plugins/container-build/src/provider.js:96–115 setzt den Attempt in die Ressourcen-ID. B/container-build-runtime.ts:112–153,226–257 erzeugt daraus einen Tag und prüft nach dem Push nach Digest. verifyContainerManifest mit lokalem Response-Adapter, 1024 Byte, SHA256 von {} und Antwort {} liefert Erfolg, [] meldet CONTAINER_BUILD_REGISTRY_DIGEST_MISMATCH, HTTP 404 meldet CONTAINER_BUILD_REGISTRY_READ_FAILED:404. Kein BuildKit-Push. Ein anderer Attempt kann einen anderen Tag erzeugen. D1 vor automatischer Wiederholung die alte Referenz abgleichen. Im Wegwerflabor echten BuildKit-Worker und leere Registry verwenden, Bestätigung hinter dem Registry-Commit verlieren, vor und nach Retry alle Tags, Manifestdigests und unfertigen Uploads vergleichen.
+
+### A21-P118/K06 · D3 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/ba9f85ec3ff14529bf730c5ac83952aaf3fa1841/docs/audit/phase2/parallel/S1/A21-P118.md#L48) · AC-R6-A21-P118-K06
+
+Voraussetzung — Isoliertes Testvolume mit Referenzbestand
+
+Abnahme — RWOP und Abbruch mit synthetischem Bestand prüfen, kein zweiter Schreiber und Wiederherstellung exakt des letzten vollständigen Stands
+
+AC-P118-G/N. scripts/render-registry-local.mjs:34,56–67 verlangt ReadWriteOncePod, setzt für GC die Replikzahl auf null. scripts/render-postgresql-recovery.mjs:113 verwendet separat ReadWriteOnce. node --test tests/verification/deployment/registry-local-storage.test.mjs nach Nachlieferung von yaml 2/2. Renderprüfung PostgreSQL 3/3 in P101. Kein wirksames Volume. D3 vor Rendererwahl den letzten vollständigen Stand definieren. Mit Referenzrevision und Prüfsummen im Test-CSI den zweiten Mount und eine Unterbrechung während der nächsten Sicherung provozieren. Wiederanbindung und Wiederherstellung müssen die vorige Gruppe exakt treffen.
+
+### A22-P086/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/ebb615e144ce6303dde37ffb24842adc28775f51/docs/audit/phase2/parallel/T03/A22-P086.md#L60) · AC-R6-A22-P086-K08
+
+Voraussetzung — Freigegebene isolierte Controller- und Lease-Belege
+
+Abnahme — Autorisierte Belege derselben Revision für eigenen Auftrag, abgelehnten Fremdzugriff und bestätigten Abbau vergleichen.
+
+T/check-pipeline-kubernetes-fixture-live.mts:16–17,53–56,161–166,175–200 erzeugt reale Ressourcen. Ein abgelehnter Secret-Typ ist keine Ablehnung einer fremden Rolle. Löschaufrufe und Fehleraggregation zeigen das beabsichtigte Aufräumen. D2 keine gemeinsame Schreibrolle übernehmen. Beim Controller-Test denselben Auftrag mit eigenem und fremdem Subjekt vergleichen, bei Abbruch den Abbau fortsetzen und Lease sowie Namespace bis zur bestätigten Abwesenheit verfolgen.
+
+### A22-P090/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/ba861b3dfa78fbedfe74bc862d0bedefcd0cf9ea/docs/audit/phase2/parallel/T05/A22-P090.md#L45) · AC-R6-A22-P090-K08
+
+Voraussetzung — Autorisierte Lease-Ereignisse mit Owner und Endzustand
+
+Abnahme — Alte und neue Owner-ID vergleichen, alte Freigabe ohne Fremdwirkung abweisen und neue Lease nachweislich entfernen.
+
+T/check-pipeline-tailscale-exposure-live.mts:4–22,25–37 bereitet eine Freigabe vor und ruft im finally release. Kein Vergleich zweier Besitzer. B/exposure-generation.ts:16–19,55–61 mit Generation 2, Status 2/Ready/new liefert generationObserved für old falsch, für new wahr. ownedReleaseAction(l,n,old) erzeugt zuerst einen JSON-Patch-Test auf den Eigentümer. Kein API-Vollzug. D2 externe Freigabe gesperrt lassen. Nach Übergabe erst die alte Freigabe zurücknehmen lassen, unveränderte neue Ressource nachlesen, dann als neuer Owner abbauen und nach Neustart Abwesenheit bestätigen.
+
+### A22-P133/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/9e41b1f8fbae5094ceabe95121fd39edfb5a1bf4/docs/audit/phase2/parallel/T05/A22-P133.md#L40) · AC-R6-A22-P133-K08
+
+Voraussetzung — Autorisierter isolierter Clusterbeleg mit Rollenentscheid
+
+Abnahme — An gleicher Revision legitimen Zugriff und konkrete Ablehnung mit Run-ID belegen.
+
+tests/verification/live/worker-trust-cluster-e2e.sh:92–103,146,182,190–199 verlangt im positiven Pfad HTTP 202. Der negative Verifier kann auch bei Transportausfall ohne erfolgreiche Antwort enden. Abgeschlossene Jobs allein identifizieren keine Policy-Entscheidung. D2 vor Wiederverwendung desselben Vertrauensmodells gültige und falsche Testidentität gegen ein nachweislich erreichbares Ziel vergleichen. Je Run-ID Identitätsausgabe, explizite Verweigerung und Empfängerwirkung korrelieren. Ausfall als unentschieden führen.
