@@ -104,19 +104,32 @@
     },
     {
       "id": "A23-P022",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P022.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
+        "result": "CROSS_CHECKED",
+        "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P022.md"
       ]
     },
     {
@@ -151,19 +164,32 @@
     },
     {
       "id": "A23-P034",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P034.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
+        "result": "CROSS_CHECKED",
+        "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P034.md"
       ]
     },
     {
@@ -212,15 +238,15 @@
         "PASS",
         "FINDING",
         "FINDING",
-        "PASS"
+        "FINDING"
       ],
       "blocked": [],
-      "evidence_commit": "907a5ff470cd85c9194378c9aab33ea83819e98c",
+      "evidence_commit": "c6a943abf68e56c4f244d24ebaa9d635a51fd205",
       "review": {
         "reviewer": "qa",
-        "commit": "907a5ff470cd85c9194378c9aab33ea83819e98c",
+        "commit": "c6a943abf68e56c4f244d24ebaa9d635a51fd205",
         "result": "CROSS_CHECKED",
-        "scope": "5 OIDs, 2 Einheiten, 24 K. Renderer Defaults und Ablehnung, 159 Zeilen und 141 Anker, 39 Status-IDs, Regeneration, ENOENT 15/15 und korrigiert grün 15/15. Kein historischer Fullbuild oder Live/CI, keine Wiederholung aller historischen Einzelverweise."
+        "scope": "16 Dateien und 24 K. P052 Nachtrag zu API-Schema, Pfad und gemeinsamem Validator. P058 beide Receipts, vier Retentionszuordnungen, Versionen, Override und Ablehnungen bestätigt. Nicht alle 120 historischen Hashvergleiche und Schlüsselnachweise erneut."
       },
       "open_questions": [
         "Grenzen und Folgefragen siehe A23-P052.md"
@@ -288,53 +314,92 @@
     },
     {
       "id": "A23-P058",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P058.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "c6a943abf68e56c4f244d24ebaa9d635a51fd205",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "c6a943abf68e56c4f244d24ebaa9d635a51fd205",
+        "result": "CROSS_CHECKED",
+        "scope": "16 Dateien und 24 K. P052 Nachtrag zu API-Schema, Pfad und gemeinsamem Validator. P058 beide Receipts, vier Retentionszuordnungen, Versionen, Override und Ablehnungen bestätigt. Nicht alle 120 historischen Hashvergleiche und Schlüsselnachweise erneut."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P058.md"
       ]
     },
     {
       "id": "A23-P073",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P073.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
+        "result": "CROSS_CHECKED",
+        "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P073.md"
       ]
     },
     {
       "id": "A23-P079",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P079.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
+        "result": "CROSS_CHECKED",
+        "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Restfrage ist die tatsächlich freigegebene Engine samt Dump- und Restore-Clients. Nur im passenden isolierten Wiederherstellungstest qualifizieren."
       ]
     },
     {
@@ -356,19 +421,32 @@
     },
     {
       "id": "A23-P109",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P109.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
+        "result": "CROSS_CHECKED",
+        "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Restfrage ist die künftige Pflege des manuellen Generators. Erst nach fachlicher Neuzuordnung der Hashes und Chartstände beide Läufe wiederholen. Keine Live-, Rollout- oder API-Abnahme."
       ]
     },
     {
@@ -407,21 +485,34 @@
     },
     {
       "id": "A23-P128",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P128.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "3e7d50c005bc137d9eb293d0066f3b7b66023a32",
+        "result": "CROSS_CHECKED",
+        "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Restfrage ist die fachliche Gültigkeit der 187 Zuordnungen nach Änderung ihrer Quelldateien. Kein automatischer Austausch der Prüfsummen."
       ]
     }
   ],
-  "next_step": "A23-P022 A23-P034 A23-P058 A23-P073 A23-P079 A23-P105 A23-P109 A23-P113 A23-P114 A23-P128"
+  "next_step": "A23-P105 A23-P113 A23-P114"
 }
