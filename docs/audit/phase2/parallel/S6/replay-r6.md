@@ -337,3 +337,65 @@ Voraussetzung — Autorisierter isolierter Clusterbeleg mit Rollenentscheid
 Abnahme — An gleicher Revision legitimen Zugriff und konkrete Ablehnung mit Run-ID belegen.
 
 tests/verification/live/worker-trust-cluster-e2e.sh:92–103,146,182,190–199 verlangt im positiven Pfad HTTP 202. Der negative Verifier kann auch bei Transportausfall ohne erfolgreiche Antwort enden. Abgeschlossene Jobs allein identifizieren keine Policy-Entscheidung. D2 vor Wiederverwendung desselben Vertrauensmodells gültige und falsche Testidentität gegen ein nachweislich erreichbares Ziel vergleichen. Je Run-ID Identitätsausgabe, explizite Verweigerung und Empfängerwirkung korrelieren. Ausfall als unentschieden führen.
+
+## PG
+
+Linux x86_64, Node 24.24.0, pg 8.23.1. P = skills/prism, T = tests/verification/deployment. Leere getrennte Datenverzeichnisse mit initdb -U audit --locale=C, pg_ctl nur auf 127.0.0.1, kein Unix-Socket (EPERM). Nur synthetische Fixtures. Server @embedded-postgres/linux-x64 18.6.0-beta.19, 17.12.0-beta.19, 17.11.0-beta.19 und 17.10.0-beta.17. ICU-Links .60 auf mitgelieferte .60.2, libpq.so.5 auf .5.18 aus dem 18.6-Paket nach Symbolfehler des Systemclients. PGDG trixie postgresql-client-18 18.6-1.pgdg13+2 mit Index-SHA256. Für Prism nach anfänglich fehlendem vector die archivierte Erweiterung postgresql-18-pgvector 0.8.6-1.pgdg13+2 lokal in lib/postgresql und share/postgresql/extension ergänzt, extversion 0.8.6 abgefragt. Für native Rollen SCRAM ausser lokalem Testadmin. Frische Datenbanken je Serie. Kein Bitnami-Imagegleichheitsnachweis. Testserver nach Läufen beendet.
+
+Helm 3.22.2, node --test für T/prism-backup.test.mts 13/13 (Datenbankprogramme dort Testdoppel) und T/postgresql-recovery-render.test.mjs 3/3 mit gelocktem PostgreSQL-Chart 18.12.34. Die folgenden SQL-Proben liefen separat mit echten Datenbanken. Neuinitialisierungen nach Import-, Rollen-, Client- oder Werkzeugkorrekturen sind keine zusätzlichen bestandenen Testfälle.
+
+### A15-P017/K06 · D3 · FINDING
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/bac5a8daadc9877812b48a3e705147d109628e7b/docs/audit/phase2/parallel/S1/A15-P017.md) · AC-R6-A15-P017-K06
+
+Voraussetzung — Leere PostgreSQL-Instanz mit Originalerweiterungen und separatem Objektspeicher · Worker, native Testdatenbank und Kernelpool
+
+Abnahme — In leerer Testdatenbank werden alle referenzierten Objekte mit richtigem Digest gelesen, eine fehlende Referenz verhindert Freigabe
+
+FINDING · S6-R6-F01 · AC17-E / IFR-26-001. Die Kontrolle des Sicherungssatzes erkennt keine bereits an der Quelle fehlende, aber weiterhin referenzierte Datei. charts/prism/files/prism-backup.sh:47–81,100–137 inventarisiert vorhandene Dateien. database-proof:148–175 prüft drei Tabellen per count, ausdrücklich nur als Smoke. Das reicht nicht als D3-Freigabe.
+
+Zusatzprobe nach der nativen Prism-Migration aus P065. In prism.project ein Projekt mit external_id demo anlegen. P/storage/artifacts.ts:39–66 ContentAddressedArtifactStore.put mit vier UTF-8-Bytes test. Zurückgegebene artifactId als preview_artifact_id einer vorgeschlagenen prism.direction dieses Projekts eintragen (P/storage/migrations/001_prism.sql:1–5,23–28). Getrennte BACKUP_ROOT je Fall, PGDATABASE=prism, ARTIFACT_ROOT absolut, Testimage mit Digest, Maximum 20 MB, Retention 80 MB, 60 s. Erst mit Objekt, dann bei unveränderter SQL-Referenz und vor dem Backup durch leeres Verzeichnis ersetzter Objektwurzel jeweils bash charts/prism/files/prism-backup.sh mit backup, verify und database-proof aufrufen. Je Gruppe zusätzlich createdb, pg_restore --exit-on-error --single-transaction auf leeres Ziel, artifacts separat kopieren und über Projektjoin jede Testreferenz erneut mit get lesen.
+
+Beide Gruppen veröffentlicht und zweimal PRISM_DATABASE_RESTORE_SMOKE_PASSED. Positivfall liest test mit passendem SHA256 9f86d081…, Gegenfall identische Referenz und ENOENT. Kein durch Restore verursachter Verlust. Vor Übernahme Freigabe um anwendungsgebundene Referenzauflösung über alle relevanten Objektarten ergänzen, bei Lücke sperren, vorige vollständige Gruppe behalten. Danach dieselben Fälle plus weitere Referenzarten wiederholen.
+
+### A15-P018/K06 · D3 · PASS
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/bac5a8daadc9877812b48a3e705147d109628e7b/docs/audit/phase2/parallel/S1/A15-P018.md) · AC-R6-A15-P018-K06
+
+Voraussetzung — Leere PostgreSQL-Instanz mit Originalerweiterungen und separatem Objektspeicher · Vollständige lokale Dienstkette, Dateisystem und Persistenz
+
+Abnahme — Nach persistierter Wirkung und verlorener Antwort im realen Store genau ein applied, derselbe Beleg bei Replay und Ablehnung eines widersprechenden Bescheids
+
+PASS · Zusatzprobe für den realen Store mit lokaler HTTPS-Gegenstelle. P/server/product-decisions.ts:9–41,56–76, P/storage/product-decisions.ts:6–29. Frisches Schema prism, Rollen prism_readonly und prism_runtime mit LOGIN und Schemazugriff, Migration 015_product_decisions.sql. Erster Aufbau ohne LOGIN gab 403 vor dem Empfänger, korrigiert und frisch gestartet. node probe.mts verwendet Aufbau und extend-Eingabe aus P/tests/product-decisions.test.mts:15–23, Quittung Z.90–94 und productAuthorityHandler. Pro Abruf neue HTTP-Instanz und neuer Pool als prism_runtime. Lokaler TLS-Empfänger mit eigenem Testzertifikat gibt zunächst 404 auf status, schreibt nach decisions die gebundene Quittung mit flush in eine Datei und schliesst den Socket vor Antwort. Für recover aus Datei lesen.
+
+POST /v1/product-decisions → 202 pending, POST /v1/product-decisions/{id}/recover → 200 applied, identische Eingabe → 200 mit identischem Beleg ohne weiteren Empfängeraufruf. Geänderter Grund mit derselben ID → 403 Konflikt, widersprechende Quittung mit geändertem state über recordProductReceipt abgelehnt. Ein Entscheidungs-POST, zwei Statusabfragen, eine Quittungszeile. Unabhängige Wiederholung zusätzlich mit Vergleich des empfangenen Envelope. D3 Statusabgleich und Bindung als Regression übernehmen. Keine reale Controllerwirkung, kein Prozessausfall während SQL-Commit, P015/K11 bleibt getrennt.
+
+### A22-P101/K06 · D3 · FINDING
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/4fef00199b56ab32badad0f0a42955b65611849e/docs/audit/phase2/parallel/T06/A22-P101.md#L41) · AC-R6-A22-P101-K06
+
+Voraussetzung — Wegwerfdatenbanken PostgreSQL 18.6 sowie 17→18 mit Helm
+
+Abnahme — Original und Restore mit Projektbindung vergleichen, stale verwerfen und unvollständige Gruppe kennzeichnen.
+
+FINDING · S6-R6-F02 · AC101-D. D3 kann eine Freigabe für beliebige 17er Quellen aus dem Versionsvergleich nicht ableiten. docs/use/postgresql-migration.md:20–25,75–93 wählt 18.6 als Ziel samt Clients. scripts/postgresql-recovery.sh:141–164 prüft Vorwärtsrichtung und Clientversionen, das getestete Paar 17.12 → 18.6 scheitert beim Einspielen.
+
+node --test tests/verification/deployment/postgresql-recovery-native.mts:12–27,91–155 mit POSTGRES_NATIVE_SOURCE_URL und POSTGRES_NATIVE_DESTINATION_URL auf getrennte leere Loopback-Server, POSTGRES_NATIVE_CLIENT_BIN auf 18.6, LITELLM_NATIVE_PYTHON auf frisches Python 3.12.16 mit litellm[proxy] 1.101.0, PyNaCl, cryptography. Unvollständige Erstinstallation nach Platzfehler ersetzt. Originalmodul gemäss tests/fixtures/litellm-database/provenance.json SHA256 5a4eb0a8…ad2939d. POSTGRES_NATIVE_SOURCE_VERSION jeweils weglassen für 18.6 oder auf 170010, 170011, 170012 setzen. Ziel immer 18.6.
+
+18.6, 17.10 und 17.11 je 1/1 mit 1012 Spalten und 217 Indizes, Eigentümer-Rollback, Anwendungsdaten, Schlüsseln, BACKUP_RPO_EXCEEDED nach 3601 s bei 3600 s Grenze und .incomplete- nach 1024-Byte-Limit. 17.12 dagegen 0/1. Vor dem erwarteten Rollenfehler in Z.123 scheitert die erste Tabelle an unrecognized parameter pg_attver. Minimalprobe ohne Anwendung mit CREATE TABLE test(id text), pg_dump -Fc -t test, pg_restore -f - und pg_restore --exit-on-error --single-transaction auf frisches 18.6-Ziel. Bei 17.12 enthält der Dump ALTER COLUMN id SET (pg_attver=…), Restore scheitert, null Tabellen test. Mit 17.11 kein solcher Eintrag, eine Tabelle. Keine Behauptung über andere Distributionen oder alle 17er Quellen.
+
+Vor Migration exaktes Quell-, Client- und Zielpaar im Vorlauf prüfen, abgewiesene Kombination sperren, Quelle unverändert behalten und unterstützte Kombination erneut mit vollständigem Originaltest abnehmen. Keine Archivmanipulation. LiteLLM-Schema und Rollen ersetzen keine Prism-Projektbindung. Dafür gilt F01. Kein Cluster- oder Betriebsnachweis.
+
+### A22-P065/K06 · D1 · PASS
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/f923f8f5bb9f098f8ae95c079f60ced4de0be19d/docs/audit/phase2/parallel/T08/A22-P065.md#L62) · AC-R6-A22-P065-K06
+
+Voraussetzung — Leeres PostgreSQL und isolierter Dispatch
+
+Abnahme — Beide Crashgrenzen und Prism-Dispatch mit gleichem Schlüssel, genau eine Reservierung und eine passende Quittung.
+
+PASS · AC-Prozess / R5-C7. PRISM_NATIVE_OPERATION_TEST_ADMIN_URL auf leeren Server, PRISM_NATIVE_OPERATION_TEST_DATABASE_URL auf prism als prism_runtime mit der Testkonfiguration aus P/tests/native/operation-journal.mts:19–27. npm run verify:prism:native-dispatch 2/2. Journal Z.31–102 mit acht Reservierungen, unabhängiger SQL-Verbindung vor SIGKILL und bindender Fehlerquittung. operation-http.mts:21–46 prüft Verbindungsverweigerung. node --test tests/verification/reliability/worker-native-journal.test.mts 6/6 inkl. Z.39–79. Diese Einzeltests nutzen verschiedene Schlüssel.
+
+Zusatzprobe node combined.mts mit unveränderten Importen. P/control/native-operation.ts:12–29 viermal render, Eingabe {}, Schlüssel combined, Konfiguration wie operation-http mit eigenem Loopback-Port. Empfänger vergleicht jeden Body mit dem per Schlüssel gelesenen einzigen SQL-Attempt. POST 1 startet tests/fixtures/worker-journal-writer.mjs:5–19 im Modus accepted und beendet ihn nach durable per SIGKILL. POST 2 öffnet dieselbe Journalwurzel im neuen Prozess mit identischen Limits, verlangt newlyAccepted=false, versiegelt interruptedNativeWorkerResult mit ursprünglichem acceptedAt, TEST_NOT_LAUNCHED, null, true und wird nach seal ebenfalls per SIGKILL beendet. Jeweils HTTP-Verbindung vor Antwort getrennt. POST 3 liest dasselbe Ergebnis und den 37-Byte-Ausgabepräfix nach, liefert die Fehlerquittung. Vierter Aufruf aus SQL-Cache.
+
+Ist zweimal fetch failed ohne Ergebnis, danach zweimal TEST_NOT_LAUNCHED mit demselben gebundenen Ergebnis, drei POST insgesamt, eine Reservierung, completed_at immer null. Unabhängig zusätzlich alle vier Hüllen und Präfix bytegenau verglichen. D1 für diese Fehlergrenzen übernehmen. Kein Nachweis erfolgreicher Nutzarbeit, echter Worker-Isolation oder einmaliger externer Wirkung.
