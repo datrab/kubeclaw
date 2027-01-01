@@ -94,13 +94,33 @@
     },
     {
       "id": "A23-P043",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P043.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Abgleich der Vertragsdokumentation"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "7da2ec53cf7d8962af6814f1d5bfa0acc76d1ba2",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Kriterien, 18 OIDs, 3 Einheiten. Q008, deterministische Reihenfolge, UNKNOWN:proof und CYCLE, TTL 60000/59999, Extrafeld, 129 historische Quellbindungen und 21 D-Deltas, drei Ergebnisbindungen und fehlende Ack-Zeitfolge bestätigt. GitOps-Clients 5 inkl. RBAC tiefengleich, 11/11 offline und paginierte Fixture. Nicht alle 197 Anker, CI-Run-Abfrage, Graphsnapshot, Resolver, Produktionsbeleg- und Mirror-Mutationen wiederholt."
+      },
+      "evidence_commit": "7da2ec53cf7d8962af6814f1d5bfa0acc76d1ba2"
     },
     {
       "id": "A23-P050",
@@ -134,23 +154,63 @@
     },
     {
       "id": "A23-P060",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P060.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Historische Quellen getrennt bewahren"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "7da2ec53cf7d8962af6814f1d5bfa0acc76d1ba2",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Kriterien, 18 OIDs, 3 Einheiten. Q008, deterministische Reihenfolge, UNKNOWN:proof und CYCLE, TTL 60000/59999, Extrafeld, 129 historische Quellbindungen und 21 D-Deltas, drei Ergebnisbindungen und fehlende Ack-Zeitfolge bestätigt. GitOps-Clients 5 inkl. RBAC tiefengleich, 11/11 offline und paginierte Fixture. Nicht alle 197 Anker, CI-Run-Abfrage, Graphsnapshot, Resolver, Produktionsbeleg- und Mirror-Mutationen wiederholt."
+      },
+      "evidence_commit": "7da2ec53cf7d8962af6814f1d5bfa0acc76d1ba2"
     },
     {
       "id": "A23-P067",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P067.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Anleitungen am aktuellen Betriebsweg prüfen"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "7da2ec53cf7d8962af6814f1d5bfa0acc76d1ba2",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Kriterien, 18 OIDs, 3 Einheiten. Q008, deterministische Reihenfolge, UNKNOWN:proof und CYCLE, TTL 60000/59999, Extrafeld, 129 historische Quellbindungen und 21 D-Deltas, drei Ergebnisbindungen und fehlende Ack-Zeitfolge bestätigt. GitOps-Clients 5 inkl. RBAC tiefengleich, 11/11 offline und paginierte Fixture. Nicht alle 197 Anker, CI-Run-Abfrage, Graphsnapshot, Resolver, Produktionsbeleg- und Mirror-Mutationen wiederholt."
+      },
+      "evidence_commit": "7da2ec53cf7d8962af6814f1d5bfa0acc76d1ba2"
     },
     {
       "id": "A23-P072",
@@ -385,7 +445,7 @@
   ],
   "next_step": "Offene Pakete bearbeiten und gegenprüfen",
   "counts": {
-    "PASS": 63,
-    "FINDING": 45
+    "PASS": 92,
+    "FINDING": 52
   }
 }
