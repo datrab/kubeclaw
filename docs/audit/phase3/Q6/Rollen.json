@@ -1,0 +1,270 @@
+[
+  {
+    "id": "Q6-R01",
+    "contract": "Nova · workspace an D",
+    "refs": [
+      "my-values/nova-values.yaml:196-251",
+      "releases/values/nova.yaml:183-185",
+      "charts/kubeclaw/templates/configmap-workspace.yaml:1-35",
+      "charts/kubeclaw/templates/deployment.yaml:465-477",
+      "charts/kubeclaw/templates/deployment.yaml:1254-1255",
+      "charts/kubeclaw/templates/deployment.yaml:1317-1320",
+      "gitops/production/selection.json:1-3",
+      "releases/gitops/runtime-52357462678-1/nova/resources.yaml:249-280",
+      "releases/gitops/runtime-52357462678-1/nova/resources.yaml:4682-4691"
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-ROLES-001"
+    ],
+    "operation": "Start oder Rollout. Welche Nova-Anweisungen erreichen den Workspace?",
+    "forward": "workspace.enabled vor Einzelwert, danach overrideOnRestart oder fehlende Datei. Sieben optionale Markdown-Dateien.",
+    "reverse": "Vom Gateway-Arbeitsverzeichnis zurück zum Sync und zur ausgewählten Ressourcenliste. Nur die Datei auf dem Volume kann diese Vorlage als Kontext bereitstellen.",
+    "probe": "Statischer Manifestvergleich und statische Zweigprüfung. Bei vorhandenem alten AGENTS.md mit neuer Quelle muss override=false alt und true neu erhalten. Ohne Quelle darf kein Text aus Values erscheinen.",
+    "observed": "Beide Nova-Werte deaktivieren die Projektion. Kein /init-workspace-Mount im selektierten Render. Kopierschleife lässt alte Dateien ohne Quelle selbst bei override=true stehen. Kein Beleg für leeren Workspace.",
+    "next": "Q4/D2 und Phase 4 brauchen bereinigte Dateidigests und einen autorisierten Gateway-Kontextnachweis je Rolle vor und nach Rollout. Manifest und Zweigprüfung ersetzen die Session nicht. Bis dahin keine Annahme einer gelesenen Rollenregel.",
+    "reuse": "VERIFY · Persistenzschutz erhalten. Bei Änderung ohne Herkunftsprüfung droht Überschreiben lokaler Regeln.",
+    "K": [
+      "PASS Chart projiziert, Init kopiert",
+      "PASS enabled vor override",
+      "PASS ConfigMap nur bedingt montiert",
+      "PASS deaktivierte Werte separat erkannt",
+      "FINDING ausformulierte Rolle ohne sichtbare Aktivierung im Text",
+      "PASS vorhandene Dateien bleiben",
+      "PASS keep bei Konflikt, ohne Quelle stumm",
+      "BLOCKED Identität und Leserechte am Ziel offen",
+      "N/A kein Modellaufruf im Init",
+      "PASS Alt/Neu-Fall isolierbar",
+      "BLOCKED effektiver Gateway-Kontext fehlt",
+      "FINDING Anweisung allein ist kein Betriebsleitfaden"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-R02",
+    "contract": "Forge · Sessionbindung an D",
+    "refs": [
+      "my-values/nova-values.yaml:222-227",
+      "releases/values/nova.yaml:227-232",
+      "skills/common/plugins/runtime-dispatch/src/openclaw.ts:211-242",
+      "skills/common/plugins/runtime-dispatch/src/openclaw.ts:282-293",
+      "skills/nova/plugins/implementation-agent/src/stage.ts:33-42"
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-ROLES-001"
+    ],
+    "operation": "Nova delegiert eine Implementation. Wird ein alter Thread fortgesetzt?",
+    "forward": "Text nennt thread-bound ACP. stage wählt runtime.dispatch, OpenClaw setzt runtime vom Ziel, mode run, thread false.",
+    "reverse": "Vom sessions_spawn-Aufruf zurück zu Label, Dispatch-ID und Nutzlast. Wiederaufnahme erfordert gefundene registrierte Session.",
+    "probe": "Statisch bestehendes Label gegen fehlendes vergleichen. Erstes soll vorhandene Identität liefern, zweites einmal starten. Altlabel darf keine Übernahme begründen.",
+    "observed": "Frühe Rückgabe vor Spawn. Bei ausschliesslichem Legacy-Treffer OPENCLAW_LEGACY_SESSION_BINDING_UNRESOLVED. thread false widerspricht der inaktiven Vorlage, kein Beleg über Zustellung oder Authentisierung.",
+    "next": "Q3 Altlabel erst mit Migrationsnachweis ablösen. Q4 reale Zielkonfiguration und Sessionbesitz nach Antwortverlust prüfen, genau eine passende Identität ohne zweiten Spawn fordern.",
+    "reuse": "IMPROVE · Labelabgleich beibehalten, Rollenbeschreibung auf zustandsgebundenen Dispatch korrigieren. Ohne Abgleich doppelte Arbeit möglich.",
+    "K": [
+      "PASS Runtime besitzt Start",
+      "PASS target bestimmt runtime",
+      "PASS stage delegiert über Capability",
+      "PASS Altlabel verhindert Übernahme",
+      "FINDING Text suggeriert Threadgedächtnis",
+      "PASS Bestandszweig vor Spawn",
+      "PASS eigener Legacy-Code",
+      "BLOCKED effektive Rollentrennung D2 offen trotz Zielvergleich",
+      "PASS pacedSpawn nur nach Suche",
+      "PASS beide Verzweigungen nachvollzogen",
+      "PASS Dispatch-ID mit Payload",
+      "FINDING thread-bound vs false"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-R03",
+    "contract": "Nova · Anlage und Recovery nova-project.v2",
+    "refs": [
+      "examples/nova-values.yaml:48-104",
+      "skills/nova/project_setup/SKILL.md:8-14",
+      "skills/nova/project_setup/SKILL.md:228-252",
+      "my-values/nova-values.yaml:243-251",
+      "skills/nova/pipeline.ts:1-14",
+      "skills/nova/project/cli.ts:16-48"
+    ],
+    "findings": [
+      "T08-A23-P087-F01"
+    ],
+    "issues": [],
+    "operation": "Neues Projekt aus Scaffold und Wiederaufnahme nach Fehler unterscheiden.",
+    "forward": "SKILL verlangt expliziten Import oder v2-Autorenschaft und Plattform vor Compile. Beispiel fordert --resume und manuelle Redis-Nachricht.",
+    "reverse": "CLI liest Flag-Wert-Paare und akzeptiert genau einen Steuermodus. Recovery vergleicht runId.",
+    "probe": "Statische Argumentprobe --platform p --project j --compile c gegen --project j --resume sowie --recover r --signal s bei beiden Grundflags.",
+    "observed": "Erstes passiert Argumentprüfung, ohne Aussage zu Quelldaten. --resume führt zu PROJECT_ARGUMENT_INVALID, kombinierte Steuerung zu PROJECT_COMMAND_CONFLICT. Exit 1 rechtfertigt keinen Fix-Versand.",
+    "next": "Q1 gespeicherten Run mit abweichender ID und gleicher ID wiederaufnehmen. Nur letztere darf denselben Zustand fortsetzen, vor Retry externe Wirkung abgleichen.",
+    "reuse": "IMPROVE · Verlinkten Importpfad erhalten, Altbeispiel kennzeichnen. Andernfalls Doppelauftrag möglich.",
+    "K": [
+      "PASS CLI wählt Route",
+      "FINDING Beispiel konkurriert mit Guide",
+      "PASS Import explizit",
+      "FINDING Altflag als Standard",
+      "FINDING manueller Retry nahegelegt",
+      "PASS Run-ID geprüft",
+      "PASS benannte Fehler",
+      "N/A nur Argumentauswahl vor Berechtigungen",
+      "FINDING unnötiger Redis-Versuch vorgeschlagen",
+      "PASS 3 Eingaben verglichen",
+      "FINDING Beispiel nicht ausführbar",
+      "FINDING Korrektur auf --recover mit Plattform"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-R04",
+    "contract": "Forge · kubeclaw.implementation.v2",
+    "refs": [
+      "docs/understand/forge.md:57-71",
+      "skills/nova/project/compiler.ts:58-80",
+      "skills/nova/plugins/implementation-agent/src/protocol.ts:40-76",
+      "skills/nova/plugins/implementation-agent/src/protocol.ts:119-143",
+      "skills/nova/plugins/implementation-agent/src/stage.ts:33-57",
+      "skills/nova/plugins/implementation-agent/src/stage.ts:76-115",
+      "skills/common/plugins/runtime-dispatch/src/openclaw-result.ts:26-31",
+      "skills/common/plugins/runtime-dispatch/src/openclaw-result.ts:121-127"
+    ],
+    "findings": [
+      "S2-A10-P004-F01"
+    ],
+    "issues": [],
+    "operation": "Implementation abschliessen oder fachlich blockieren, AC-P004-02.",
+    "forward": "Compiler bindet Aufgabe, Blueprint, Pfade und Anforderungen. Agent liefert status, summary, changedPaths, checks. Runtime ergänzt Session.",
+    "reverse": "parseCompletion verlangt für ready mindestens einen Pfad und nur erfolgreiche, nicht leere Checks. blocked darf keine abgeschlossene Session haben.",
+    "probe": "Node Originalparser. run R, Modul M, Versuch 1, Session S completed, gültige Zeitstempel und Digest. ready mit Pfad a und bestandenem T, dann ohne Checks, dann blocked ohne Pfade und Checks. Fachblockade sollte bei erfolgreichem Transport lesbar bleiben.",
+    "observed": "ready_for_testing, ready completion requires changed paths and successful checks, blocked completion contradicts session evidence. Schema erlaubt alle drei Formen. Fachgrund kann hinter invalid_completion verschwinden.",
+    "next": "U14 an Q2/Q5. Nach erfolgreicher Übertragung einer Blockade denselben Grund stabil zeigen und weder Merge noch neuen Modellauftrag auslösen.",
+    "reuse": "IMPROVE · Fremde Identität ausschliessen und Transportstatus separat erhalten. Sonst falscher Retry.",
+    "K": [
+      "PASS Agent und Runtime getrennt",
+      "PASS Session von Runtime",
+      "PASS Compiler zu Stage",
+      "FINDING Schemaregeln schwächer als Parser",
+      "FINDING Mindestmengen fehlen",
+      "PASS Integration nur bei ready",
+      "FINDING Fachgrund maskiert",
+      "PASS Identität aus Input übernommen",
+      "FINDING erneuter Auftrag bei Fehlklassifizierung möglich",
+      "PASS drei Parserproben",
+      "FINDING blocked kollidiert mit completed",
+      "FINDING zusätzliche Bedingungen im Auftrag fehlen"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-R05",
+    "contract": "Forge · Repair-Belege an D",
+    "refs": [
+      "skills/nova/plugins/implementation-agent/src/repair-evidence.ts:10-46",
+      "skills/nova/plugins/implementation-agent/src/stage.ts:33-40",
+      "skills/nova/plugins/implementation-agent/src/stage.ts:86-114",
+      "skills/nova/plugins/implementation-agent/src/protocol.ts:40-53"
+    ],
+    "findings": [],
+    "issues": [],
+    "operation": "Reparatur mit optionalen Befunden an Forge weitergeben.",
+    "forward": "Repair-Reader prüft Form, Eindeutigkeit und Grössen. Stage fügt Evidenz hinter helperPrompt an.",
+    "reverse": "buildRequest kombiniert Aufgabe und Begleittext. Ohne beides erscheint ein definierter Ersatzsatz.",
+    "probe": "Statisch undefined gegen doppelte Referenz sowie valide Einzelreferenz. Nur letztere soll Material ergänzen.",
+    "observed": "undefined liefert keinen Zusatz. Doppelter Schlüssel wirft REPAIR_EVIDENCE_REFERENCE_DUPLICATE vor Dispatch. Valide Evidenz wird serialisiert. Keine Aussage über die Güte der gelieferten Befunde.",
+    "next": "Q2 dieselbe Referenz nach Neustart liefern und identische Bindung an Auftrag und betroffenen Check nachweisen, bei ungültiger Referenz null Agentenstarts.",
+    "reuse": "KEEP · Begrenzte Nachlieferung bewahren, sonst müssen frühere Ergebnisse rekonstruiert werden.",
+    "K": [
+      "PASS Reader grenzt Evidenz ab",
+      "PASS feste Reihenfolge",
+      "PASS Artefaktbezug geprüft",
+      "PASS ein Reader",
+      "PASS optionaler Zusatz lokal",
+      "N/A kein Zustandswechsel beim Promptbau",
+      "PASS Referenzfehler benannt",
+      "PASS Form und Digestformat geprüft",
+      "PASS Anzahl und Bytes begrenzt",
+      "PASS Fehlzweig verglichen",
+      "PASS serialisierter Zusatz übergeben",
+      "PASS fehlender Zusatz explizit"
+    ],
+    "verdict": "PASS"
+  },
+  {
+    "id": "Q6-R06",
+    "contract": "OpenClaw · SDK Datei und terminalOnly an D",
+    "refs": [
+      "skills/common/plugin-runtime/sdk/src/runtime-agent-task.ts:1-28",
+      "skills/common/plugins/runtime-dispatch/src/openclaw.ts:74-78",
+      "skills/common/plugins/runtime-dispatch/src/openclaw.ts:155-160",
+      "skills/common/plugins/runtime-dispatch/src/openclaw.ts:217-241",
+      "skills/common/plugins/runtime-dispatch/src/openclaw-result.ts:65-127"
+    ],
+    "findings": [
+      "S5-A16-P004-F03"
+    ],
+    "issues": [
+      "DELIVERY-ROLES-001"
+    ],
+    "operation": "Ergebnismodus vor Aufruf auswählen und Ergebnis demselben Lauf zuordnen.",
+    "forward": "Kontrollfelder Budget, Dispatchversuch und Workspace-Referenz werden entfernt. SDK formuliert bei Datei atomisches Schreiben, bei terminalOnly nur Schlussantwort.",
+    "reverse": "Vom Ergebnisleser zum Sessionpfad. Historienrückfall und direkte Zustellung getrennt betrachten.",
+    "probe": "Node buildRuntimeAgentTask mit identischem Forge-Auftrag und result.json. Textanker Treat the runtime current working directory muss im Dateimodus stehen, Terminal darf keine Datei fordern. Statisch fremde runId im lokalen Historienrückfall prüfen.",
+    "observed": "Datei enthält beide Workspace-Regeln, Terminal übernimmt nur sechs Präfixzeilen. Kein Dateiauftrag dort. Historienrückfall laut Reader ohne durchgängigen Run-Abgleich. Ein Verhaltensunterschied im Text beweist keine tatsächliche Schreibbefugnis.",
+    "next": "Q5 und D2. Antwortverlust und fremde ältere Nachricht in derselben Session simulieren. Kein Import ohne Run-Bindung und keine doppelte Wirkung.",
+    "reuse": "IMPROVE · Atomisches Schreiben und reduzierte Terminalrechte erhalten, sonst falsche oder teilweise Antwort.",
+    "K": [
+      "PASS SDK besitzt Transporttext",
+      "PASS terminalOnly bestimmt Ausgabe",
+      "PASS Adapter nutzt SDK",
+      "FINDING Rückfall schwächer gebunden",
+      "PASS klare Ausgabemodi",
+      "FINDING fremder Altstand möglich",
+      "PASS ungültiges JSON benannt",
+      "BLOCKED Zielrechte trotz Promptvergleich offen",
+      "PASS Pfadlimit 2048 Bytes",
+      "PASS Modi isoliert verglichen",
+      "FINDING Run-Bindung lückenhaft",
+      "PASS Dateiform und Terminalauftrag klar"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-R07",
+    "contract": "Echo · kubeclaw.echo-review.v1",
+    "refs": [
+      "docs/understand/echo.md:13-23",
+      "skills/nova/project/compiler.ts:75-81",
+      "skills/nova/plugins/review/src/protocol.ts:20-74",
+      "skills/nova/plugins/review/src/stage.ts:81-90",
+      "skills/nova/plugins/review/src/stage.ts:179-196",
+      "skills/common/plugins/runtime-dispatch/src/openclaw.ts:74-78",
+      "skills/common/plugin-runtime/sdk/src/runtime-agent-task.ts:14-28"
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "operation": "Optionales Review pro Modul, Auftrag und Bundle zum Modell übertragen.",
+    "forward": "Compiler nur bei module.review. Stufe übergibt eingefrorenes Bundle, Digest, Richtlinie und optionale Anleitung. Echo soll nur Beobachtungen liefern.",
+    "reverse": "SDK serialisiert den Dispatch. review.bundle und der im task ausgeschriebene JSON-Block erreichen dieselbe Grenze.",
+    "probe": "Node isolierte Builder Zeilen 20–74 mit leeren Prüf-Doubles für portableJson und assertReviewPolicyBundle, leerem Ausgabeschema, stabiler Platzhalterkennung reviewed-source, Digest d, Profil p. content MARKER plus 0 bzw. 4096 ASCII x. Weitergabe über unveränderten SDK-Dateimodus result.json.",
+    "observed": "Q6-R07 · MARKER jeweils zweimal. 3487 und 11679 UTF-8-Bytes, also 8192 zusätzliche Bytes für 4096 Inhaltsbytes. Nur Serialisierung, kein akzeptiertes Fachbundle und keine Tokenmessung.",
+    "next": "Q2 gleiche valide Bundles mit einmaligem strukturiertem Inhalt und eindeutiger Referenz im Task gegen Prüfkorpus testen. Gleiche Evidenz und Entscheidungen bei geringerer Eingabe verlangen.",
+    "reuse": "REFACTOR · Vollständige Quellen und Digest erhalten, nur zweite Darstellung erproben. Kein Weglassen der Prüfgrundlage.",
+    "K": [
+      "PASS Echo schlägt vor",
+      "PASS Policy vor Guidance geprüft",
+      "PASS optionale Review-Stufe",
+      "FINDING gleiche Quelle zweimal übertragen",
+      "PASS Agentenrolle explizit",
+      "N/A reiner Requestvergleich",
+      "PASS fehlende Guidance explizit",
+      "PASS nur gelieferte Evidenz erlaubt",
+      "FINDING doppelte Nutzlast",
+      "PASS Bytevergleich gemessen",
+      "PASS Bundle und Digest vorhanden",
+      "PASS keine Gatefreigabe durch Echo"
+    ],
+    "verdict": "FINDING"
+  }
+]
