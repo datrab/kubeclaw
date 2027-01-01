@@ -69,17 +69,32 @@
     },
     {
       "id": "A23-P013",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P013.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "IMPROVE. Übungen, Stopregeln und kleine Gegenproben erhalten. Doppelte Versionsangaben und alte operative Abläufe aus aktuellen Schritten herauslösen. Der bestehende Wartungsweg reicht ohne weiteren Generator. Restfrage ist die spätere native Qualifikation einschliesslich realem C-Build, Browser, Cluster und Recovery. Keine CI, Promotion oder Produktänderung."
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     },
     {
@@ -192,7 +207,7 @@
       ],
       "blocked": [],
       "restfragen": [
-        "KEEP schmale Vertrags-ID, Digest und separate Defaultauflösung. IMPROVE eine aus Manifesten abgeleitete Differenzprüfung bei Änderungen, kein zweiter Generator oder Dienst. Historische Quelle verlinkt lassen und Bedienanweisung entfernen, sobald der Sollvergleich 58/58 plus Plattform und Inline-Schemas deckt. Restfrage: Welche Rollen aktivieren die registrierten Beiträge im konkreten Betrieb? Aus den Deklarationen folgt weder Nutzung noch Entbehrlichkeit."
+        "Welche Rollen aktivieren die registrierten Beiträge im konkreten Betrieb? Aus den Deklarationen folgt weder Nutzung noch Entbehrlichkeit."
       ],
       "evidence_commit": "d13231194153b2b11f8733d468c8548ee143d160",
       "review": {
@@ -222,7 +237,7 @@
       ],
       "blocked": [],
       "restfragen": [
-        "## Empfehlung und Restfrage"
+        "KEEP den getrennten Image- und Bundlebeleg mit Digest und negativen Ergebnissen. Ein neuer Dienst hätte hier keinen Verbraucher. Bei einer erneuten Freigabe den neuen Bericht gegen seinen Hash prüfen. Ob das alte CI-Artefakt noch verfügbar ist, bleibt offen und ist für die Archivkonsistenz unerheblich."
       ],
       "evidence_commit": "6b1d600074f85de52f83b786fdef4bdbf29588c2",
       "review": {
@@ -252,7 +267,6 @@
       ],
       "blocked": [],
       "restfragen": [
-        "## Empfehlung und Restfrage",
         "IMPROVE den Controllerabschnitt an einer Stelle und dorthin verlinken. KEEP getrennte Entscheidung und optionales Urteil mit denselben Gegenvektoren. Für einen Neubau den Timeout mit fehlgeschlagenem Release bis zur sichtbaren Meldung testen. Offen bleibt die Live-Löschung, die sich aus keinem dieser Dokumente ableiten lässt."
       ],
       "evidence_commit": "d13231194153b2b11f8733d468c8548ee143d160",
@@ -283,7 +297,7 @@
       ],
       "blocked": [],
       "restfragen": [
-        "## Empfehlung und Restfrage"
+        "KEEP den reinen Baseline-Konverter und die vier Recovery-Vektoren. IMPROVE den Übergang von Recovery zu Adapterstart mit Verweis auf die existierende Übung. Für den Neubau offen bleibt die fachliche Freigabe einer externen Fortsetzung, ein vorhandener Receipt allein reicht nicht."
       ],
       "evidence_commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
       "review": {
@@ -313,7 +327,7 @@
       ],
       "blocked": [],
       "restfragen": [
-        "## Empfehlung und Restfrage"
+        "IMPROVE die Offline-Anleitung um Stop, Beweissicherung und getrennte Prüfung von Backup, temporärer Datei, Original und Begleiter durch den Betreiber. KEEP exklusive Anlage und unabhängige Doctor-Prüfung. Bei neuem Release bleibt der tatsächliche Import samt Checkpoint im passenden Image nachzuweisen."
       ],
       "evidence_commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
       "review": {
@@ -325,94 +339,214 @@
     },
     {
       "id": "A23-P077",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P077.md",
-      "criteria": [],
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "IMPROVE die Komponentenmatrix durch einen einzigen Besitzerblock und einen Verweis auf die ausgewählte Releasequelle. KEEP die getrennte Rohsicherung und die Unterdrückung unvollständiger Summen. Offen bleibt die reale Laufzeitversion."
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     },
     {
       "id": "A23-P083",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P083.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "IMPROVE den bestehenden Capability-Abgleich und die Beispielassertion. Als Abnahme 68 Identitäten, allein command als mutierter Treffer, bytegleiche Wiederherstellung und abschliessender Erfolg verlangen. KEEP getrennte Berichtszuständigkeiten und begrenzte, stabile Redis-Schlüssel. Offen bleibt der vollständige Lauf mit den freigegebenen Laufzeitvoraussetzungen."
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     },
     {
       "id": "A23-P086",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P086.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "Welche Abschlussfrist ist für die Übung angemessen? Keine Laufprobe mit Nova."
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     },
     {
       "id": "A23-P087",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P087.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "Welche persistenten Workspaces haben solche Texte übernommen? Keine Aussage zu laufenden Installationen."
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     },
     {
       "id": "A23-P104",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P104.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "Wird dieser alte Inventarzweig ausserhalb des Readers noch als Nachweis benötigt?"
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     },
     {
       "id": "A23-P107",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P107.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "Soll dieser historische Katalog wieder Teil des Builds werden? package.json 195–202 startet den Reader. Aus dem Modulimport folgt weder Veröffentlichung noch Admission, Traffic- oder Betriebsnachweis."
+      ],
+      "evidence_commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "bdf16d2090c3224aaa56a4f955ab3b756c6a81e5",
+        "result": "CROSS_CHECKED",
+        "scope": "84 Urteile, Berichtsdiffs und Register. Reader-CI und Versionen statisch, Owner-Doppelung, Capability-Baseline und alte Assertion, Ajv und Dispatch, CLI und Flow, 82er Map und Authority-Hash, 1716 Schlüssel und 9404 Fälle und acht negative Join-Proben. Keine CI, Nova, vollständigen Workflows oder erneuter Abruf aller 352 externen Bereiche."
       }
     }
   ],
-  "next_step": "Offene Pakete bearbeiten und gegenprüfen"
+  "next_step": "Unabhängige Schlussprüfung",
+  "totals": {
+    "packages": 17,
+    "files": 59,
+    "units": 31,
+    "lines": 40072,
+    "criteria": {
+      "PASS": 147,
+      "FINDING": 57
+    },
+    "findings": 16,
+    "priorities": {
+      "P2": 14,
+      "P3": 2
+    }
+  },
+  "predecessor_reports": [
+    "A04-P016",
+    "A09-P012",
+    "A13-P004",
+    "A20-P007",
+    "A21-P114",
+    "A22-P046",
+    "A22-P081"
+  ],
+  "roles": {
+    "a": "003 012 013 025 031 038",
+    "b": "054 061 069 076 077 083",
+    "root": "044 086 087 104 107 und Integration",
+    "qa": "unabhängiger Sollabgleich, Gruppen und Schlussprüfung"
+  }
 }
