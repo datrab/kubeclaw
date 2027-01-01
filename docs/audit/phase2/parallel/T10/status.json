@@ -8,7 +8,7 @@
       "id": "A23-P006",
       "report": "A23-P006.md",
       "status": "PENDING_REVIEW",
-      "evidence_commit": "5123b675fbd6ce0504d637946e2ac0392fa643fe",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
         "PASS",
@@ -33,20 +33,34 @@
     {
       "id": "A23-P015",
       "report": "A23-P015.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P015-F01 Auf Versionsquelle verweisen",
+        "T10-A23-P015-F02 Prüfblock auf Phase12 mit Voraussetzung umstellen"
       ],
       "review": null
     },
     {
       "id": "A23-P018",
       "report": "A23-P018.md",
-      "status": "CROSS_CHECKED",
-      "evidence_commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
         "PASS",
@@ -63,18 +77,13 @@
       ],
       "blocked": [],
       "remaining": [],
-      "review": {
-        "reviewer": "qa",
-        "commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–12, OIDs, Ajv TTTFFF, 4 Handlerfälle, Retention und Quittungen, Versionsdaten. Keine Gesamtjourney oder historischen Builds."
-      }
+      "review": null
     },
     {
       "id": "A23-P046",
       "report": "A23-P046.md",
-      "status": "CROSS_CHECKED",
-      "evidence_commit": "7394f30dcdc5ec53e4d0807a6a41301a57bb4a4e",
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
         "FINDING",
@@ -93,18 +102,13 @@
       "remaining": [
         "T10-A23-P046-F01 IMPROVE beide Zweige samt Pfadgrenze zeigen und nach P127 neu generieren. Bestehenden Kurzaufruf erhalten."
       ],
-      "review": {
-        "reviewer": "qa",
-        "commit": "7394f30dcdc5ec53e4d0807a6a41301a57bb4a4e",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–12, fünf Bereiche, 119 Tupel, 38 Werte, 551+235 Regelwerte, terminalOnly ± und Überlänge, SDK-Suite 16/21, kontrollierter Diff. Keine eigene Neugenerierung mit geänderten Pins oder Ausführung aller Fragmente."
-      }
+      "review": null
     },
     {
       "id": "A23-P059",
       "report": "A23-P059.md",
-      "status": "CROSS_CHECKED",
-      "evidence_commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
       "criteria": [
         "PASS",
         "PASS",
@@ -121,154 +125,327 @@
       ],
       "blocked": [],
       "remaining": [],
-      "review": {
-        "reviewer": "qa",
-        "commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
-        "result": "CROSS_CHECKED",
-        "scope": "K01–12, OIDs, Ajv TTTFFF, 4 Handlerfälle, Retention und Quittungen, Versionsdaten. Keine Gesamtjourney oder historischen Builds."
-      }
+      "review": null
     },
     {
       "id": "A23-P062",
       "report": "A23-P062.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P062-F01 Routen trennen und Zellen prüfen",
+        "T10-A23-P062-F02 Link auf Rollenerwartung und aktive Projektionen ergänzen"
       ],
       "review": null
     },
     {
       "id": "A23-P070",
       "report": "A23-P070.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P070-F01 80 auf 8080 korrekt ausweisen"
       ],
       "review": null
     },
     {
       "id": "A23-P085",
       "report": "A23-P085.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P085-F01 Deklaration ergänzen und Fehlercode samt Provider prüfen",
+        "T10-A23-P085-F02 Ergebnis desselben Aufrufs übergeben und Abbruch mit Belegsicherung begrenzen"
       ],
       "review": null
     },
     {
       "id": "A23-P101",
       "report": "A23-P101.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P101-F01 REFACTOR nur erforderliche Rollen aus einem Ursprung ableiten, vor Ablösung alle direkten Discovery-Importe und Testverbraucher binden"
       ],
       "review": null
     },
     {
       "id": "A23-P110",
       "report": "A23-P110.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P110-F01 REFACTOR nur relevante Empfängerrollen testen und verifizierte Archivbindung erhalten",
+        "T10-A23-P110-F02 IMPROVE Zuständigkeit für semantischen Eventvergleich klären und bei Wiederverwendung beide Ausgaben gemeinsam validieren",
+        "T10-A23-P110-F03 IMPROVE expliziten Archivstand kennzeichnen und geänderte Produktcharts erneut abgleichen"
       ],
       "review": null
     },
     {
       "id": "A23-P111",
       "report": "A23-P111.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P111-F01 REFACTOR aktive Reader-Befehle aus package.json beziehen und Generatorrollen separat testen",
+        "T10-A23-P111-F02 IMPROVE Rollen aus GitOps-Konfiguration beziehen und beide abweichenden Helper durch gerichtete Tests binden",
+        "T10-A23-P111-F03 IMPROVE Frist und begrenzte Erfassung im Kindprozess vorsehen"
       ],
       "review": null
     },
     {
       "id": "A23-P120",
       "report": "A23-P120.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P120-F01 REFACTOR Struktur und Byteabgleich trennen, aktuelle Empfänger neu qualifizieren und Fundort melden",
+        "T10-A23-P120-F02 IMPROVE einmal pro Register indizieren, Belegbereiche identisch halten"
       ],
       "review": null
     },
     {
       "id": "A23-P122",
       "report": "A23-P122.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P122-F01 REFACTOR Toolchain und erzeugte Parser als zusammengehörige Version qualifizieren, Ablehnung fremder Artefakte erhalten",
+        "T10-A23-P122-F02 IMPROVE expliziten Übergang zu gepflegten Bedienwegen benennen, benötigte Aussagen als eigene Regressionen sichern",
+        "T10-A23-P122-F03 IMPROVE Laufzeitbedarf dokumentieren und Frist sowie Ausgabebegrenzung beim Kind setzen"
       ],
       "review": null
     },
     {
       "id": "A23-P124",
       "report": "A23-P124.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P124-F01 REFACTOR funktionsfähige SDK- und YAML-Prüfer an die aktuelle Seitenauswahl binden. Wrapper erst nach Verbraucherabgleich entfernen.",
+        "T10-A23-P124-F02 IMPROVE explizite Referenzen mit benannten Differenzen prüfen. Keine blosse Zähleranhebung.",
+        "T10-A23-P124-F03 IMPROVE begrenztes Warten mit Abbruch und Ergebnisprüfung beim gemeinsamen Build-Einstieg.",
+        "T10-A23-P124-F04 IMPROVE Originalpfad und Transformation getrennt dokumentieren. Digest der Baseline nur nach erneutem Vollvergleich anpassen."
       ],
       "review": null
     },
     {
       "id": "A23-P126",
       "report": "A23-P126.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING"
+      ],
+      "blocked": [
+        "K11"
+      ],
       "remaining": [
-        "Prüfung offen"
+        "K11 P2 · B. Trotz Wartungsmodus keine vollständige Übergabe der zwei Helferquellen. Erst P120 und P111 klären, Probe je Pfad wiederholen. Keine Aussage über die fehlenden Deklarationen. |",
+        "T10-A23-P126-F01 IMPROVE Leser und Beleggrenzen zusammen aktualisieren. Nur vorhandene Verbraucher benennen.",
+        "T10-A23-P126-F02 REFACTOR je Quellstand einmal prüfen, vollständige Bytekontrolle erhalten und neue Digests erst nach fachlichem Vergleich übernehmen."
       ],
       "review": null
     },
     {
       "id": "A23-P127",
       "report": "A23-P127.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "remaining": [
-        "Prüfung offen"
+        "T10-A23-P127-F01 IMPROVE Typumgebung explizit binden, drei Quellen semantisch prüfen, beide Modi dokumentieren und alle 21 Tests erneut ausführen.",
+        "T10-A23-P127-F02 IMPROVE nur selbst neu erzeugte unvollständige Daten im Fehlerfall räumen, exklusive Anlage beibehalten.",
+        "T10-A23-P127-F03 IMPROVE Endtrenner korrekt zählen und Git-Lesezeit begrenzen."
       ],
       "review": null
     },
     {
       "id": "A23-P129",
       "report": "A23-P129.md",
-      "status": "OPEN",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "6d2cdb9a4518b262d71e4c3b70e7473fc8be6a69",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "BLOCKED",
+        "FINDING"
+      ],
+      "blocked": [
+        "K11"
+      ],
       "remaining": [
-        "Prüfung offen"
+        "K11 P2 · B. Fehlende Browserdatei und unvollständiger Git-Bestand. Vollständiges D mit Playwright-Chromium, npm run docs:build, danach check-diagrams.mjs und check-source-links.mjs am Output. 28 deterministische Renderings und vollständige Zielprüfung offen. |",
+        "T10-A23-P129-F01 IMPROVE Startseite und vollständige kanonische Auswahl aus unabhängiger Quelle verlangen, vor Austausch fertigen Baum prüfen.",
+        "T10-A23-P129-F02 IMPROVE normalisierte Suchtexte einmal bilden und gegen Speicherbudget, Trefferrang und erneute Suche messen. Kein eigener Dienst."
       ],
       "review": null
     }
