@@ -4,7 +4,7 @@
 
 [Einzelentscheidungen](results.csv) · [Neue Nachweise](replay-r7.md) · [Originalblockaden](blocked.csv) · [Quellstände](pins.json) · [Prüfstatus](status.json)
 
-**Wichtigster neuer Befund S6-R7-F01.** Bei A22-P077/K09 erzeugt ein einziger verzögerter Git-Commit im lokalen Repair-Test zwei dauerhafte Fortschreibungen. Der zweite Versuch endet grün. Für D1 muss die Wiederaufnahme zunächst prüfen, ob der erste Versuch schon wirksam war. Eine abgelaufene Frist ist kein Nachweis einer ausgebliebenen Wirkung. Als Regression die in AC-R7-077 beschriebene Einmalverzögerung erhalten. Keine Verallgemeinerung auf alle Runner.
+**Neuer Nachweis zu S6-R5-B02.** Bei A22-P077/K09 erzeugt ein einziger verzögerter Git-Commit im lokalen Repair-Test zwei dauerhafte Fortschreibungen. Der zweite Versuch endet grün. Für D1 muss die Wiederaufnahme zunächst prüfen, ob der erste Versuch schon wirksam war. Eine abgelaufene Frist ist kein Nachweis einer ausgebliebenen Wirkung. K06 aus R5 und K09 aus R7 zählen als eine Ursache. K11 bestätigt nur die Lesbarkeit der gespeicherten Referenz. Als Regression die in AC-R7-077 beschriebene Einmalverzögerung erhalten. Keine Verallgemeinerung auf alle Runner.
 
 ## Bilanz der technischen Schlüssel
 
