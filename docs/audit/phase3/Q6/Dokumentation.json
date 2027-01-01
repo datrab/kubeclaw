@@ -598,7 +598,8 @@
    "scripts/deploy.sh:2764-2775,2790-2823,2987-2989,3051-3054"
   ],
   "findings": [
-   "T05-A23-P029-F03"
+   "T05-A23-P029-F03",
+   "S5-A21-P108-F01"
   ],
   "issues": [],
   "forward": "Operator erwartet Agenten und Infrastruktur bei Erhalt des Namespace.",
@@ -972,5 +973,203 @@
    "PASS Anleitung passt"
   ],
   "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D26",
+  "owner": "Q6",
+  "ac": "AC-Q6-D26-A23-P080",
+  "contract": "Mobile-Editor-Spike → Browserwahl",
+  "version": "D",
+  "refs": [
+   "docs/use/prism-studio.md:2895-2916",
+   "spikes/prism/mobile-editor/playwright.config.mjs:1-14",
+   "spikes/prism/mobile-editor/package.json:7-19"
+  ],
+  "findings": [
+   "T04-A23-P080-F02"
+  ],
+  "issues": [
+   "PRISM-SPIKE-BROWSER-PATH-001"
+  ],
+  "forward": "Anleitung stoppt bei fehlendem Shell-Pfad 1228.",
+  "reverse": "Mobile-Konfiguration verlangt lokale Vite-Instanz 4180 und drei Touch-Projekte, keinen executablePath.",
+  "expected": "Paketpin und aktuelle Auswahl entscheiden.",
+  "actual": "Import der mjs-Datei ergibt headless und baseURL. 1.66.0 gewählt. Früherer kontrollierter Lauf siehe Abschluss A24-P011.",
+  "probe": "Node import der Defaultkonfiguration gegen absoluten 1228-Guard. Der Reader-Browser dieses Audits ist kein Spike-Beleg.",
+  "next": "L29 mit Q3 nach frischer Installation ohne 1228 alle mobilen Projekte und Schriften separat prüfen.",
+  "reuse": "IMPROVE Stoppschwelle an tatsächliche Toolchain binden. Touchfälle bewahren.",
+  "K": [
+   "PASS Paketbesitzer",
+   "FINDING Guard vor Toolwahl",
+   "PASS Vite gebunden",
+   "FINDING historischer Pfad",
+   "FINDING unnötiger Abbruch",
+   "N/A kein Datenzustand",
+   "FINDING falsche Voraussetzung",
+   "PASS kein Server-Reuse",
+   "PASS 30s konfiguriert",
+   "PASS Import verglichen",
+   "FINDING Guard blockiert zulässige Wahl",
+   "FINDING 1228 überholt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D27",
+  "owner": "Q6",
+  "ac": "AC-Q6-D27-A23-P080",
+  "contract": "Preview-Isolation → Browserwahl",
+  "version": "D",
+  "refs": [
+   "docs/use/prism-studio.md:2895-2916",
+   "spikes/prism/preview-isolation/playwright.config.mjs:1-13",
+   "spikes/prism/preview-isolation/package.json:6-10",
+   "scripts/docs-reader/serve.mjs:31"
+  ],
+  "findings": [
+   "T04-A23-P080-F02"
+  ],
+  "issues": [
+   "PRISM-SPIKE-BROWSER-PATH-001"
+  ],
+  "forward": "Spikerezept erwartet dieselbe feste Shell.",
+  "reverse": "Preview fordert chromium, server.mjs und freien Port 4173 ohne Wiederverwendung. Auch docs:serve nutzt 4173.",
+  "expected": "Agent soll effektiven Browser und belegten Port getrennt erkennen.",
+  "actual": "Konfigurationsimport ohne Pfad. Q6-D27 zweite mögliche Blockade bei gleichzeitig laufendem lokalem Reader. Keine beobachtete Portkollision behauptet.",
+  "probe": "Import Default und Vergleich mit explizitem Loopback-Port der Vorschau.",
+  "next": "Vor Spike Reader beenden oder Vorschauport ändern. Mit belegt und frei prüfen, niemals fremden Server abnehmen.",
+  "reuse": "IMPROVE Schritt zur Portfreigabe. Isolationstest separat erhalten.",
+  "K": [
+   "PASS Preview-Owner",
+   "FINDING Guard veraltet",
+   "PASS Portbindung sichtbar",
+   "FINDING Pfad doppelt",
+   "FINDING Portkonflikt ungenannt",
+   "N/A kein gespeicherter Job",
+   "FINDING Diagnose verweist auf Shell",
+   "PASS kein Server-Reuse",
+   "PASS 20s konfiguriert",
+   "PASS getrennte Importprobe",
+   "FINDING Guard irreführend",
+   "FINDING Portvorbedingung ergänzen"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D28",
+  "owner": "Q6",
+  "ac": "AC-Q6-D28-A22-P151",
+  "contract": "Archivierte Produzenten → historische CLI-Gegenprobe",
+  "version": "D",
+  "refs": [
+   "tests/verification/reliability/fixtures/legacy-source-producer/README.md:1-13",
+   "tests/verification/reliability/fixtures/legacy-source-producer/provenance.json:1-55",
+   "docs/extend/documentation-maintenance.md:56-58"
+  ],
+  "findings": [
+   "T08-A22-P151-F01"
+  ],
+  "issues": [],
+  "forward": "Anleitung verspricht Einstieg aus installiertem Checkout.",
+  "reverse": "Probe braucht Wave47-Modul zusätzlich zu sieben archivierten Dateien.",
+  "expected": "Nur bei belegtem Rollbackbedarf ausführbaren Test erwarten.",
+  "actual": "Alle sieben SHA256 stimmen, Node findet Einstieg nicht. Keine Aussage über frühere Ausführung.",
+  "probe": "provenance.files über archivePath mit SHA256 prüfen, README Zeile 10 in Kopie aufrufen.",
+  "next": "Q3 vor Archivierung historischen Verbraucher oder aktiven Importbedarf prüfen. Kein Overlay über heutige Arbeitskopie.",
+  "reuse": "VERIFY Negativbelege für alten Import bewahren, keine historische Testsuite vorsorglich einführen.",
+  "K": [
+   "PASS Archiv markiert",
+   "PASS Provenienz gebunden",
+   "FINDING Runner fehlt",
+   "FINDING Rezept blieb",
+   "FINDING Einstieg falsch",
+   "N/A keine Migration gestartet",
+   "PASS Modulname sichtbar",
+   "N/A kein historischer Code gestartet",
+   "PASS Abbruch vor Overlay",
+   "PASS Hashes plus Aufruf",
+   "FINDING keine Gegenprobe erreichbar",
+   "FINDING Jeder Checkout falsch"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D29",
+  "owner": "Q6",
+  "ac": "AC-A24-P002-A/B",
+  "contract": "Archivindex → frühere Abnahme",
+  "version": "D",
+  "refs": [
+   ".codex/handoffs/documentation-cloud/evidence-index.json:1-90,5973",
+   ".codex/handoffs/documentation-cloud/verify-transfer.py:11-23",
+   ".codex/handoffs/documentation-cloud/README.md:1-9"
+  ],
+  "findings": [
+   "T01-A24-P002-F01"
+  ],
+  "issues": [],
+  "forward": "Index nennt completePartitions, Schlussregel suggeriert Vollständigkeit.",
+  "reverse": "Transferprüfer vergleicht Dateimenge und Bytes. Ein fachlicher Leser muss Status und Autor getrennt auswerten.",
+  "expected": "Partielle Nachweise dürfen keine Freigabe erteilen.",
+  "actual": "1’176 Dateiobjekte. Neun rollengebundene vollständige und acht ausdrücklich unterbrochene Partitionen. Kein aktiver automatischer Freigeber belegt.",
+  "probe": "Counter der status-Werte gegen Listenlänge 17, dazu A24-P002 AC-D.",
+  "next": "L27 vor Archivierung Verweise prüfen. Test mit partieller Partition darf trotz korrekter Dateihashes keine Freigabe liefern.",
+  "reuse": "VERIFY Provenienz bewahren. Keine Übernahme eines offenen Gesamturteils.",
+  "K": [
+   "PASS Transfer abgegrenzt",
+   "FINDING Listenname gegen Status",
+   "PASS Index und Archiv",
+   "FINDING Schlussregel widersprüchlich",
+   "FINDING Agent könnte 17 zählen",
+   "PASS Teilstand markiert",
+   "PASS Status nennt Unterbrechung",
+   "PASS keine Publikationsfreigabe",
+   "N/A kein Entpacken erforderlich",
+   "PASS 9 plus 8 abgeglichen",
+   "FINDING Byteprüfung nicht ausreichend",
+   "FINDING Abschlussformel irreführend"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D30",
+  "owner": "Q6",
+  "ac": "AC-R7-126 / Leser",
+  "contract": "ENV-Inventar → effektiver Helm-Leser",
+  "version": "D",
+  "refs": [
+   "docs/reference/environment-variables.md:3-8",
+   "scripts/docs-configuration-inventory.mjs:4-23,9252-9263",
+   "scripts/docs-local-helm-authorities.mjs:224-231,257",
+   "scripts/docs-runtime-consumer-contracts.mjs:812-825",
+   "charts/kubeclaw/values.yaml:411"
+  ],
+  "findings": [
+   "T10-A23-P111-F02",
+   "T10-A23-P120-F01"
+  ],
+  "issues": [],
+  "forward": "Referenz nennt Konfigurationsinventar als Herkunft.",
+  "reverse": "Der vorgelagerte Import vergleicht Laufzeitzeilen schon vor Wahl des angefragten Erzeugers.",
+  "expected": "Gewählter Leser soll reproduzierbar qualifiziert werden, geänderter Nachweis muss nachvollziehbar stoppen.",
+  "actual": "node scripts/docs-configuration-inventory.mjs --environment-producer-custody-probe scripts/deploy.sh stoppt bei busterNamespaceBroker.allowedPrefixes, runtime consumer line changed. Kein Beweis einer geänderten Fachregel.",
+  "probe": "Regulärer Import gegen statischen Fallback hinter runtimeConsumerContract. A23-P126/K11 gemäss AC-R7-126 FINDING.",
+  "next": "U21 an Q4. Beide regulären Eingänge und alle 273 Schlüssel nach Korrektur testen. Kein blosses Erneuern der Hashes.",
+  "reuse": "REFACTOR Quelle und Auswahl vor Prüfung binden. Sonst komplette Referenz durch fremde Zeile blockiert.",
+  "K": [
+   "PASS Verbraucher zuerst",
+   "FINDING Import vor Wahl",
+   "PASS Helm-Import belegt",
+   "FINDING Pfadbindung zusätzlich",
+   "FINDING Agent erreicht Leser nicht",
+   "N/A kein Zustand geschrieben",
+   "PASS Feld genannt",
+   "N/A kein Deployment",
+   "FINDING Arbeit vor Auswahl",
+   "PASS Abbruch reproduziert",
+   "FINDING 273 Schlüssel nicht bestätigt",
+   "FINDING Inventar nicht erneuerbar"
+  ],
+  "verdict": "FINDING"
  }
 ]
