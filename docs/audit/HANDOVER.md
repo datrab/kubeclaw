@@ -73,7 +73,7 @@ Die [Zuteilung T01–T10](phase2/auftraege/A22.md) ist für A22 verbindlich. Bei
 
 ### Zusatzprüfungen mit unterschiedlichen Bezugsständen
 
-- [S6 · fab19ba1](https://github.com/datrab/kubeclaw/blob/fab19ba1bfc4a2a33c6af29bb1ad797862161e81/docs/audit/phase2/parallel/S6/README.md) · Runde 5. 605 eindeutige Kriterien, 64 PASS und 18 FINDING vorgeschlagen, 523 offen (37 P1, 94 P2, 114 P3 und 278 P4). 33 zusätzliche Klärungen. D1–D6 im README. PENDING_REVIEW bis zum unabhängigen Schlussurteil. A01 separat.
+- [S6 · f3767543](https://github.com/datrab/kubeclaw/blob/f376754355866677ece29a72aae66fbeac23b7b2/docs/audit/phase2/parallel/S6/README.md) · Runde 5. 605 eindeutige Kriterien, 64 PASS und 18 FINDING vorgeschlagen, 523 offen (37 P1, 94 P2, 114 P3 und 278 P4). 33 zusätzliche Klärungen. D1–D6 im README. [Schlussurteil CROSS_CHECKED](https://github.com/datrab/kubeclaw/blob/f376754355866677ece29a72aae66fbeac23b7b2/docs/audit/phase2/parallel/S6/status.json). A01 separat.
 - [S7 · c7e1a578](https://github.com/datrab/kubeclaw/blob/c7e1a578a24b25b354b1e780207fe8ce49a8fe7e/docs/audit/phase2/parallel/S7/schlussurteil.md) · Runde 3 CROSS_CHECKED. 577 Pakete, 838 Register-IDs, 85 Empfehlungen einschliesslich 23 neuer. Keine vorweggenommene Architekturentscheidung.
 - [S8 · 2214391a](https://github.com/datrab/kubeclaw/blob/2214391a3875ddc1a72dd409f0f9e500cbe06a27/docs/audit/phase2/parallel/S8/R3-Schlusspruefung.md) · Runde 3 CROSS_CHECKED. Von 253 N/A sind 234 bestätigt, 17 als BLOCKED und zwei als FINDING vorgeschlagen. Insgesamt 30 eindeutige Änderungsvorschläge inklusive früherer Vorschläge. Mit S6 nach Paket und Kriterium abgleichen, nicht addieren. DELIVERY-E2E-001 bleibt ein offener Vorgang.
 
