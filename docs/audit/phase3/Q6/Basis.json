@@ -1,0 +1,33 @@
+{
+ "basis": "226fa30102ef3cfbda5de83f013ca83aad1663d9",
+ "D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+ "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+ "main_delta": 39,
+ "packages": 740,
+ "paths_oid": 3896,
+ "units": 1068,
+ "status": {
+  "REVIEWED": 9,
+  "CROSS_CHECKED": 731
+ },
+ "criteria": 8880,
+ "accepted": {
+  "PASS": 5064,
+  "FINDING": 3048,
+  "BLOCKED": 530,
+  "N/A": 238
+ },
+ "changed": 118,
+ "ids": 1147,
+ "issues": 39,
+ "recommendations": {
+  "REFACTOR": 42,
+  "IMPROVE": 48,
+  "KEEP": 24,
+  "VERIFY": 15,
+  "REMOVE": 6,
+  "REWRITE": 2
+ },
+ "phase2": "COMPLETE",
+ "next": "Q6 Dokumentation und Generatoren, Rollen, CLI getrennt prüfen. Danach Vereinigungsmenge und unabhängige QA. Keine Betriebsfreigabe."
+}
