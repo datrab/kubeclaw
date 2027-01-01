@@ -249,6 +249,8 @@ Vor Ausführung Ziel, Besitzer und Sicherung zeigen. Mit fremdem PVC im selben N
 
 P051 und P064 je F01 (P1), P074,060. skills/buster/engine/test-gates/run-retention.ts:20–30,64–80,117,150 und run-records.ts:19–45, skills/nova/core/test-gates/remote-result-import.ts:229–260. AC-T05-051 zeigt ohne ACK bei retain_days=2 bereits an Tag 2 Löschung gegenüber Tag 14 im Standard. Geschützte Jobs bleiben. Das alte store.json verfehlt die Ablage jobs/<SHA256(jobId)>/run.ndjson samt results. Ein verspäteter Import kann den Beleg verlieren.
 
+AC-T05-064 und D remote-plan-runtime.ts:52–53 im Buster-Testgate starten die Sammlung sofort und alle 60 Sekunden. run-retention.ts:124–154 legt vor dem Entfernen eine dauerhafte Quittung an und prüft beim Wiederanlauf auch fehlende Header. Daher vor konsistentem Snapshot Schreiber und Sammlung anhalten, jobs samt results und receipts zusammen sichern. Beim Restore eine nach Headerverlust unterbrochene Löschung nur bei Fälligkeit, Ruhe und fehlendem Schutz idempotent fortsetzen. Quittung und Replayfenster prüfen, kein doppelter Import.
+
 Journal je Job und ACK erst nach vollständigem Import bewahren. Vertrag für Ablauf ohne ACK ausdrücklich festlegen. Abnahme per isoliertem Restore vor ACK, vollständige Ergebnisbytes und Digests vergleichen, Konflikt 409, fehlenden Plan oder Stage ohne Quittung beantworten. ACK und späteres 410 zeitlich getrennt belegen. Beim Neustart startup-status vom schreibenden startup trennen (charts/kubeclaw/templates/deployment.yaml:833–846,977–1010). Keine reale Wiederherstellung nachgewiesen.
 
 ## J24 · Zustellgrenzen für Beobachter · KEEP
