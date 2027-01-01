@@ -158,24 +158,50 @@
     },
     {
       "id": "A23-P116",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T05/A23-P116.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "4da62a09db760a6898cd324178cbbd3a2bc2a169",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE T05-A23-P116-F01 im vorhandenen Fehlerpfad. Die Falltabellen und Abgrenzung von Transport, Speicherung und Nutzung behalten. Offene Frage bleibt, ob Referenzgeneration wieder zum Lieferumfang gehören soll. Kein API-Aufruf, keine Berechtigungsprüfung am Cluster und kein Helm-Rendering.",
       "review": null
     },
     {
       "id": "A23-P117",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T05/A23-P117.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "4da62a09db760a6898cd324178cbbd3a2bc2a169",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "remaining": "Fachprüfung und unabhängige Kontrolle",
+      "remaining": "IMPROVE T05-A23-P117-F01 durch eine eindeutige einmalige Transformation bzw. Duplikatprüfung am vorhandenen Export. KEEP die getrennten Registrierungen und Regressionstests. Kein neues Register oder Job. Ungeklärt bleiben die in L16–20 ausgewiesene externe Discovery und tatsächliches API-Verhalten. Die Prüfung deckt den lokalen Vertrag ab, nicht alle Aussagen der referenzierten Upstream-Repositories.",
       "review": null
     }
   ],
-  "next_step": "P029 Routen und Quellverweise abschliessen"
+  "next_step": "P116/P117 unabhängige Prüfung, CLI- und Quellenabgleich fortsetzen"
 }
