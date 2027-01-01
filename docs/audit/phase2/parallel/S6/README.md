@@ -1,3 +1,100 @@
+# S6 · Runde 5 · Was die A22-Tests für den Neubau belegen
+
+**Eine einmalige Buchung beweist keine einmalige Wirkung.** Nach SIGKILL unmittelbar nach dem zweiten Git-Commit schloss die Reparatur-Fixture erfolgreich ab. Sie hatte dabei einen dritten Quellstand erzeugt. Das Budget zeigte weiter genau eine Reparatur. Im Kontrolllauf endete die Arbeit beim zweiten Stand. Dies betrifft die getestete Fixture und ihre Wiederaufnahme. Eine entsprechende Wirkung bei allen realen Implementierungsaufträgen ist nicht belegt.
+
+[Nachweise und Reproduktion](replay-r5.md) · [605 Einzelentscheidungen](results.csv) · [Originalwortlaut](blocked.csv) · [Quellen](pins.json) · [Prüfurteil](status.json) · [Runde 4](https://github.com/datrab/kubeclaw/tree/63ea1c6b708b201e22ec99f50c1ac39747cbfd3a/docs/audit/phase2/parallel/S6/)
+
+## Bestandsabgleich
+
+[Auftrag](https://github.com/datrab/kubeclaw/blob/335499849f334ece2cc4fdedddeca1f32778e30e/docs/audit/phase2/auftraege/A23.md) für S6. D `ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9`. Der in der Übergabe genannte main 09a8fe8d ist kein Prüfersatz. A01/A02 mit neun zentralen Paketen und einer Blockade bleiben separat. Die A23-Pakete und neuere Ergebnisse aus S7/S8 sind ausgeschlossen.
+
+| Originalbestand | Pakete | Kriterien | PASS | FINDING | BLOCKED | N/A |
+|---|---:|---:|---:|---:|---:|---:|
+| Unverändert A03–A21 | 420 | 5040 | 2753 | 1611 | 506 | 170 |
+| Zusätzlich A22 | 157 | 1884 | 1115 | 589 | 99 | 81 |
+| Gesamt | 577 | 6924 | 3868 | 2200 | 605 | 251 |
+
+Alle 18 Branchstände zum Einstieg wie im Auftrag. 353 Vektoren aus S8 und 205 aus Runde 4 überlappen bei 138 identischen Paketen. Abgleich mit den S1–S5-Bestätigungen. Für A22 je zwölf Urteile direkt aus jedem der 157 Berichte, unabhängig an 44 Belegcommits nachgelesen und gegen Paketstatus, Bestätigung und Blob geprüft. 99 Blockaden aus 74 Paketen. T01–T10 liefern der Reihe nach 11, 3, 10, 7, 18, 11, 8, 13, 13 und 5. Der gemeinsame Vorgang DELIVERY-E2E-001 bleibt bei der zentralen Koordination. Er wird hier nicht pro Teilregister gezählt.
+
+| S6-Vorschläge | Eingang | PASS | FINDING | offen |
+|---|---:|---:|---:|---:|
+| Frühere Schlüssel | 506 | 38 | 11 | 457 |
+| T01–T04 | 31 | 9 | 3 | 19 |
+| T05–T07 | 37 | 10 | 3 | 24 |
+| T08–T10 | 31 | 7 | 1 | 23 |
+| Gesamt | 605 | 64 | 18 | 523 |
+
+**33 von 556 offenen Kriterien geklärt.** 26 positive Nachweise und sieben reproduzierbare Abweichungen. Sechs eigenständige Ursachen unter den sieben, dazu eine gesonderte Beobachtung ausserhalb der ursprünglichen Blockaden. Keine Umwertung zu N/A. Ein FINDING beendet die Nachweisfrage, sein fachlicher Fehler bleibt zu bearbeiten.
+
+| Prüfung | Offen R4 | Eingang A22 | Geklärt | Offen gesamt |
+|---|---:|---:|---:|---:|
+| P1 vor Architekturentscheidung | 25 | 22 | 10 | 37 |
+| P2 vor Wiederverwendung | 60 | 56 | 22 | 94 |
+| P3 während der Implementierung | 109 | 6 | 1 | 114 |
+| P4 spätere Qualifikation | 263 | 15 | 0 | 278 |
+
+P4 umfasst 83 Prüfungen vor Betriebsfreigabe und 195 nur bei tatsächlicher Übernahme. Prioritäten sind keine Schweregrade. 77 der 99 Zeilen haben einen R5-Nachweis oder einen expliziten Kontextverweis. Sie zählen keine unabhängigen Testläufe. In results.csv blieben alle 47 bisherigen Felder der 506 alten Zeilen gleich. Die Spalten r3_function bis r3_decision führen die Entscheidungslogik fort. Für A22 steht der ursprüngliche Text in der jeweils angegebenen Zeile von blocked.csv. source führt zur Zeile am Belegcommit. r5_evidence verweist auf die Abschnitte im Nachweisbericht. Bei leerem Feld gelten die Originalversuche und ihre dokumentierten Grenzen. Die Pins S7 und S8 haben noch keine A22-Abdeckung.
+
+## Befunde mit Handlungsbedarf
+
+| Ursache | Kriterium | Beobachtung und Konsequenz |
+|---|---|---|
+| S6-R5-A01 | P015 K06 | Die nachgebaute VM-Klasse scheitert bereits an der privaten Deklaration. Die echten Aufräumfehler bleiben ungeprüft. Test am öffentlichen Lease-Vertrag ansetzen. |
+| S6-R5-A02 | P010 K11 | Ein Negativfall schreibt am gelesenen Pfad vorbei und bleibt grün. Vor der Mutation die wirksame Eingabe und danach die Ablehnung belegen. |
+| S6-R5-A03 | P011 K11 | Drei positive Ausgangsfälle erreichen ihre Sollprüfung wegen fehlender Fixture-Eingaben nicht. Einen vollständigen Basissatz je Verbraucher versionieren. |
+| S6-R5-B01 | P008 K09 | Deduplizierter Cutover-Nachweis wartet ohne eigene Frist. Die äussere Testfrist beendet das hängende Kind. Abbruch und Ende separat bestätigen. |
+| S6-R5-B02 | P077 K06 | Git-Änderung vor Quittung kann zur zusätzlichen Mutation führen. Vor erneutem Schreiben den vorhandenen Quellstand abgleichen. P077 K11 bestätigt die tatsächlich gespeicherten Referenzen. |
+| S6-R4-F02 | P089 K06 | Derselbe Adapterpfad wie R4-B7 meldet bei Deadline CANCELLED mit TIMEOUT als Ursache. Keine zweite unabhängige Ursache. |
+| S6-R5-C01 | P145 K09 | Beim Fehlen der Eingabedatei verbleibt pro Lauf ein Testverzeichnis. Bereinigung ab der ersten Allokation absichern. |
+| S6-R5-C02 separat | P135 K09 | Konflikt nach dem Binden des HTTP-Servers hält die Fixture aktiv. Der alte Befund zur Doppelregistrierung bleibt unverändert. Kein zusätzlicher BLOCKED-Schlüssel. |
+
+## Welche Tests bleiben wertvoll?
+
+- **Deterministische Wiederholung.** Die positive und negative Kontrolle von Effekt-ID, Eingaben, Quittung und nachfolgender Aufrufzahl aus B04 und C3 übernehmen. Beim beobachteten Adapter ergaben requested, accepted und completed je 1, 0 und 0 neue Aufrufe. Ohne Quittung blieb die Fortsetzung gesperrt. Die 24 Cachepräfixe und die sechs gespeicherten Referenzen je B10-Lauf prüfen unterschiedliche Eigenschaften. Für denselben Versuch den Adapter durch genau den archivierten Bescheid ersetzen, bevor ein weiterer Modellaufruf zugelassen wird. Das ist eine Empfehlung für die Wiederholung. Die Versuche verwendeten keine echten Modelle.
+- **Unabhängige Black-Box-Abnahme.** Die fachliche Prüfstelle definiert vor dem Lauf Pflichtfälle, erlaubte Endzustände und Beobachtungen ausserhalb des getesteten Moduls. C1 liest den tatsächlichen Bericht zurück und prüft Digest, Länge, Produzent und Nutzdaten. A02, C9 und die bisherigen Befunde P094/P107 zeigen die notwendigen Gegenfälle. Leere Auswahl, fehlende Pflichtfälle, widersprechende Summen, Timeout ohne fachlichen Fehler und fehlende Ausgabe dürfen keine Freigabe erteilen. Eine interne Assertion oder eine synthetische Antwort allein qualifiziert keine externe Integration.
+- **Zustand und Diagnose.** Den Nachweis realer Sperren mit zwölf Schreibern und 600 eindeutigen Einträgen aus A08 beibehalten. Die Prozess- und Speichergrenzen in C7 gehören dem Runner. Der Reportadapter liefert seine fachliche Ursache, der Supervisor bestätigt das Ende und die Abnahme entscheidet über die Wirkung. Aufräumstatus, primärer Fehler und sekundärer Diagnosefehler getrennt erhalten.
+- **Vereinfachung.** Dieselbe Fixture über einen stabilen Einstieg nutzen, wenn sie lediglich Daten vorbereitet. Keine registrierende Testsuite als Hilfsmodul importieren. Aus einer einzigen Auswahlrevision eine Liste erwarteter Fälle erzeugen und mit tatsächlich ausgeführten Fällen vergleichen. Ein gemeinsames Freigabeformat genügt für diese Prüfung. Zusätzliche Dienste oder Broker sind dadurch nicht begründet.
+
+## Entscheidungsbedarf für Davide
+
+**D1–D6 reichen aus.** Die neuen Gegenbeispiele präzisieren die bestehenden Entscheidungen. P1 zählt offene Nachweise. Bereits festgestellte Fehler und fachliche Entscheidungen bleiben auch bei geschlossenem Schlüssel relevant.
+
+| Frage | P1 gesamt | Neue offene P1 aus A22 | Festlegung vor dem Entwurf |
+|---|---:|---|---|
+| D1 Besitz und Wiederholung | 10 | P065, P134, P138 jeweils K06 | Wer darf nach ungeklärter Git-, DB- oder Empfängerwirkung fortsetzen, wer entscheidet bei Widerspruch? |
+| D2 Ausführung und Identität | 17 | P085, P086, P090, P093, P094, P109, P133, P147 jeweils K08 | Welche Rollen dürfen auf welche Ziele schreiben, was braucht eine eigene Identität und Prozessgrenze? |
+| D3 Wiederherstellung | 5 | P101 K06 | Welche Revision und welche Daten müssen gemeinsam restaurierbar sein? |
+| D4 Ereignisse | 2 | keine | Welche Meldung dient nur der Diagnose, welche bestätigt eine Wirkung und wer darf Details lesen? |
+| D5 Revisionen | 2 | keine | Welche Änderungen an Graph, Auftrag oder Tests machen bestehende Ergebnisse ungültig? |
+| D6 Abnahmehoheit | 1 | keine | Wer versioniert Pflichtfälle unabhängig vom Implementierer und wer darf ein Ergebnis freigeben? |
+
+Die bisherigen 25 Schlüssel stehen im archivierten R4-Abschnitt. Für alle 37 gelten die konkreten Fragen, Folgen und Sollwerte im Einzelregister. Bei D1 zunächst das Verhalten bei unbekannter Wirkung entscheiden und bei D2 zulässige Rollen und Zielbindungen festlegen. Erst dann lassen sich Laufzeitgrenzen und Umfang der Isolation fundiert auswählen. Die bestehende authentifizierte Agentenlaufzeit bleibt Ausgangspunkt. Kubernetes Jobs bleiben eine mögliche Ausführungsform.
+
+## Minimale Voraussetzungen für die ausstehenden Prüfungen
+
+| Primäre Gruppe | P1 | P2 | P3 | P4 |
+|---|---:|---:|---:|---:|
+| BUILD | 1 | 33 | 23 | 148 |
+| STREAM | 2 | 2 | 10 | 0 |
+| LOCAL | 0 | 3 | 13 | 9 |
+| POOLTEST | 8 | 11 | 16 | 9 |
+| HOST | 14 | 19 | 12 | 7 |
+| CONTAINER | 0 | 9 | 10 | 14 |
+| PG | 4 | 7 | 10 | 5 |
+| CHOICE | 0 | 2 | 8 | 6 |
+| LAB | 8 | 8 | 12 | 75 |
+| RUN | 0 | 0 | 0 | 5 |
+
+1. Für HOST und LAB zuerst vorhandene, bereinigte Rollen-, Empfänger- und Controllerbelege auswerten. Nur verbleibende Übergaben mit synthetischen Zielen in einer autorisierten Umgebung prüfen. Ein zusätzlicher Namespace löst keine ungeklärte Rollenentscheidung.
+2. Für POOLTEST und BUILD einen vorhandenen isolierten Linux-Runner mit sichtbaren Kindprozessen, delegierter cgroup, Signalen und fixierten Werkzeugständen einsetzen. Die aktuelle Teilkopie reicht für lokale Wiederholung, Loopback und Dateisperren. Für PG und STREAM sind isolierte Datenbestände und definierte Wiederherstellungsstände erforderlich.
+3. LOCAL, CONTAINER, CHOICE und RUN gemäss jeweiliger Übernahmeabsicht behandeln. Historische Bilder und Profilkosten erst bei konkretem Einsatz vermessen. Aufbaukosten und Alternativen der zehn Gruppen stehen weiter im R4-Archiv. Jede Zeile hat genau eine primäre Gruppe, die Einzelaufwände dürfen wegen gemeinsamer Aufbauten nicht summiert werden.
+
+Teilprüfer A bearbeitete 63 Pakete, B 47, die Hauptprüfung 47 und die gemeinsamen Ursachen. Die unabhängige Prüfung wiederholte kritische Fälle getrennt. Das Urteil und seine Grenzen stehen in status.json. GitHub meldete bei einzelnen Zusatzdateien zeitweise HTTP 403 wegen des API-Limits. Die unveränderten 157 Originalberichte und die S6-Register wurden vollständig erfasst. Kein Einsatz von Nova, keine Live-Pipeline, kein Deployment und keine Produktänderung.
+
+---
+
+## Archiv · Bestände und Bilanz vor der Erweiterung um A22
+
 # S6 · Runde 4 · Entscheidungsgrundlage für 420 Pakete
 
 **Vor der Architekturwahl fehlen 25 Nachweise zu sechs Entscheidungen.** Am wichtigsten ist die Grenze zwischen einer wiederholbaren Berechnung und einer bereits ausgelösten Wirkung. Erst wenn der zuständige Empfänger, der verbindliche Stand und die Abnahme feststehen, lässt sich entscheiden, welche Arbeit parallel oder in separaten Prozessen laufen darf.
