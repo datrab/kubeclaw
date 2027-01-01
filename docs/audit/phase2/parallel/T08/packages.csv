@@ -1,0 +1,3 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A23-P003,A23,Artefakte · scripts/docs-reader,1,1455,55378,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P003.md,
+A23-P054,A23,docs/status/evidence,5,593,22770,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P054.md,
