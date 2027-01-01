@@ -1,8 +1,18 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A23-P002,A23,Artefakte · docs/reference,2,3119,656115,ARTIFACT,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P002.md,Siehe status.json und Bericht
 A23-P009,A23,docs,2,303,37540,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P009.md,Siehe status.json und Bericht
 A23-P016,A23,docs/extend/deep-guides,3,627,47407,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P016.md,Siehe status.json und Bericht
 A23-P023,A23,docs/extend/plugin-catalogue,12,2144,122454,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P023.md,Siehe status.json und Bericht
+A23-P029,A23,docs/reference,1,11927,2400857,SLICE,14,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P029.md,Siehe status.json und Bericht
+A23-P033,A23,docs/reference,2,1887,149088,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P033.md,Siehe status.json und Bericht
+A23-P045,A23,docs/reference,3,1384,165969,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P045.md,Siehe status.json und Bericht
+A23-P048,A23,docs/reference,1,277,553611,SLICE,4,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P048.md,Siehe status.json und Bericht
 A23-P051,A23,docs/runtime,1,84,4557,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P051.md,Siehe status.json und Bericht
+A23-P064,A23,docs/understand,1,1608,162848,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P064.md,Siehe status.json und Bericht
+A23-P071,A23,docs/understand,1,2168,154452,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P071.md,Siehe status.json und Bericht
+A23-P074,A23,docs/use,2,2966,179264,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P074.md,Siehe status.json und Bericht
 A23-P089,A23,scripts,4,743,36965,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P089.md,Siehe status.json und Bericht
+A23-P090,A23,scripts/check,8,1995,107925,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P090.md,Siehe status.json und Bericht
+A23-P091,A23,scripts/docs,8,2158,94707,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P091.md,Siehe status.json und Bericht
 A23-P116,A23,scripts/docs,2,134,23301,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P116.md,Siehe status.json und Bericht
 A23-P117,A23,scripts/docs,1,742,186836,SLICE,2,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P117.md,Siehe status.json und Bericht
