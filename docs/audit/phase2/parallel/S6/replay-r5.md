@@ -205,3 +205,226 @@ for x in repository installed installed;do timeout -k 1s 2s node lifecycle.mjs "
 ```
 
 Vor listen EEXIST und 0 aktive TCPServerWrap sofort und nach 100 ms, Exit 0 des Beobachters mit abgefangenem Fehler. Bei Konflikt an installed zweimal EEXIST mit je 1 aktivem Server sofort und nach 100 ms, beide durch äussere Frist beendet (124). Die zwei Sekunden begrenzen nur den Versuch. Kein SLA. Fehlerausgang der Fixture selbst aufräumen und Testzustand wiederherstellen, auch wenn noch kein Handle zurückgegeben werden konnte. Keine Umwertung des Originalurteils.
+
+## Teilprüfung A · T01 bis T04
+
+63 bestätigte A22-Pakete, 31 ursprüngliche BLOCKED (11, 3, 10, 7). Vorschläge für neun PASS und drei FINDING, 19 offen. Originalzeilen und Belegcommits in den S6-Registern. Die Kennungen Pnnn beziehen sich hier auf A22-Pnnn. Alle R5-A-Proben betreffen D `ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9`.
+
+### Aufbau und Reproduktion
+
+Isolierte Linux-Teilkopie aus den GitHub-Blobs von D, OIDs mit git hash-object abgeglichen. Zusätzliche Abhängigkeiten aus anderen isolierten D-Kopien nur bei Identität mit dem Sollinventar. Kein Live-Durchlauf, keine Änderungen am Produkt, kein Modellaufruf. Die einmaligen Testinstanzen der Core-Engine verwenden synthetische Definitionen und lokale Empfänger. Unveränderte Tests, sofern nicht ausdrücklich als gesonderte Probe bezeichnet.
+
+Linux 6.18.64 x86_64, Node 24.24.0, npm 11.21.3, Python 3.12.16, Bash 5.2.37, tar 1.35, flock 2.41.5, git im PATH 2.56.1, /usr/bin/git 2.47.3. Offline aus vorhandenem npm-Cache mit --ignore-scripts und --no-audit. Nur benötigte Pakete, kein kompletter CI-Build. D-Versionen yaml 2.9.1, js-yaml 4.3.3, TypeScript 6.0.3, Ajv 8.20.0, ajv-formats 3.0.1, pngjs 7.0.0, js-tiktoken 1.0.21, tiktoken 1.0.22 und pg 8.23.1. Fehlende npm-Metadaten durch Installation der lokal gespeicherten Tarballs nach D-Lock aufgelöst. Workspace-Links gemäss package-lock.json auf die D-Pakete. Reader separat mit `npm ci --prefix scripts/docs-reader --offline --ignore-scripts --no-audit --no-fund`. Bei der Beschaffung weiterer Dateien meldete GitHub HTTP 403 (API-Limit). Fehlende Komponenten blieben als Grenzen erfasst.
+
+Befehle ab Wurzel einer temporären Kopie mit leeren HOME und TMPDIR, ohne Produktionskonfiguration. Testgruppen mit Kindprozessen über folgenden Helfer run.py. Pro Gruppe 55 s lokale Schutzfrist, kein fachlicher Grenzwert. Die erfolgreiche Rückkehr der untersuchten Gruppen wurde auf verbleibende Prozesse geprüft. Die Dateiliste ist eine Momentaufnahme. Bei P140 lief eine separate API-Fixture im selben temporären Elternverzeichnis. Nach ihrem Ende blieb keine der beiden Fixtures zurück.
+
+```python
+import os,signal,subprocess,sys,time,pathlib
+root=os.getcwd()
+env={'PATH':os.getenv('PATH'),'HOME':root+'/home','TMPDIR':root+'/tmp','LC_ALL':'C.UTF-8','NODE_DISABLE_COMPILE_CACHE':'1'}
+for k in ('HOME','TMPDIR'):os.makedirs(env[k],exist_ok=True)
+with open(sys.argv[1],'w') as f:
+ p=subprocess.Popen(['node','--test','--test-concurrency=1',*sys.argv[2:]],stdout=f,stderr=subprocess.STDOUT,start_new_session=True,env=env)
+ try:
+  print('exit',p.wait(timeout=55))
+ finally:
+  try:
+   os.killpg(p.pid,0)
+   print('remaining children')
+   os.killpg(p.pid,signal.SIGKILL)
+   p.wait(timeout=5)
+  except ProcessLookupError:
+   print('group empty')
+print('files',[p.name for p in pathlib.Path('tmp').iterdir() if p.name!='node-compile-cache'])
+```
+
+### R5-A01 · P015/K06 · S6-R5-A01 · FINDING
+
+Soll gemäss dem letzten Lease-Test L143–173 sind zwei kontrollierte Delete-Versuche. Bei abgebrochener Vorbereitung bleibt der ursprüngliche Prepare-Fehler, beim expliziten Release der Delete-Fehler erhalten.
+
+```sh
+node --test --test-concurrency=1 scripts/tests/buster-{authored-unknown-field,lease-receiver}.test.mjs
+python3 run.py solo.log --test-name-pattern='actual failed-prepare' scripts/tests/buster-lease-receiver.test.mjs
+```
+
+Mit beiden Receivern, deploy.sh, Chart, versions.json, Ops-Pins, allen 15 nicht testbezogenen Controller-Go-Dateien und echtem kubernetes-fixture-runtime.ts erreichten 14 von 19 Fällen das Soll. Die simulierten Bash-Fälle für Apply-Fehler und Polling bestanden. Die zwei bekannten Fehler T01-A22-P015-F01/F02 und zwei Vertragsabweichungen (unter anderem endpointSelector) betreffen andere Kriterien. Der einzelne VM-Fall scheitert im Gesamtlauf und isoliert vor dem ersten Stub-Aufruf an `SyntaxError: Private field '#preparing' must be declared in an enclosing class`. Die aus dem Original herausgelöste Methode #release benutzt L1006 das in der echten Klasse L484 deklarierte Feld. Die synthetische Klasse enthält es nicht. Der Befund betrifft das Abnahmeverfahren. Keine Aussage über die Freigabe einer echten Lease. Empfehlung für den Besitzer des Fixture-Runtimes ist, die beobachtbare Fehleridentität und Aufrufzahl an der echten Klasse mit begrenztem Testadapter zu prüfen. So entfällt die Kopie privater Klassendetails.
+
+### R5-A02 · P010/K03, K06, K08, K11 · AC10-A/C
+
+```sh
+python3 run.py sec.log --test-name-pattern='reader links permit|JSON Secret field transfer|serialized Secret transfer' scripts/tests/{api-reference-reader-language,api-product-json-patch}.test.mjs
+python3 run.py read.log scripts/tests/api-reference-reader-language.test.mjs
+python3 run.py product.log scripts/tests/api-{product*,receiver*}.mjs
+```
+
+Im letzten Befehl für D nur api-product-json-patch, api-product-runtime-defaults, api-product-strategic-patch und api-receiver-coverage wählen. **K08 PASS.** Fünf von fünf gezielten Fällen. Gültige Leserpfade blieben erhalten, unzulässige Pfade wurden abgewiesen, das Label wurde maskiert. Die symbolische Umschreibung der JSON-Fixture enthielt kein value. Ein erfundener Wert und veränderte Transformationen wurden abgewiesen. Keine Prüfung realer Inhalte oder Laufzeitberechtigungen.
+
+**K11 FINDING · S6-R5-A02.** Der Reader-Test erreicht 4/5. Sieben gerenderte PV-Links lösen richtig auf. In L21–27 schreibt die Fixture nach docs/map.json. Der echte Leser in scripts/check-site-reader-boundary.mjs L394ff liest docs/site und separat die Statusdatei. Die erste Negativprobe liefert 0 statt 1. Die folgende kontrollierte Wiederholung verwendet den unveränderten Leser und die Command-Registrierung der Fixture.
+
+```js
+import fs from 'node:fs'
+import {spawnSync} from 'node:child_process'
+import assert from 'node:assert/strict'
+import os from 'node:os'
+import path from 'node:path'
+const root=fs.mkdtempSync(path.join(os.tmpdir(),'reader-probe-'))
+try {
+ for(const d of ['scripts','docs/site','docs/status']) fs.mkdirSync(path.join(root,d),{recursive:true})
+ fs.copyFileSync('scripts/check-site-reader-boundary.mjs',root+'/scripts/check-site-reader-boundary.mjs')
+ fs.writeFileSync(root+'/package.json',JSON.stringify({scripts:{'docs:ap09:platform-inventory:check':'node scripts/inventory.mjs'}}))
+ fs.writeFileSync(root+'/docs/status/open-issues.json','{}')
+ for(const d of ['docs','docs/site']) {
+  const map=root+'/'+d+'/map.json'
+  for(const [i,t] of ['npm run docs:ap09:platform-inventory:check','npm run docs:ap09:missing','AP09.7 implementation notes','npm run docs:ap09:platform-inventory:check draft'].entries()){
+   fs.writeFileSync(map,JSON.stringify({checks:[t]}))
+   const r=spawnSync(process.execPath,[root+'/scripts/check-site-reader-boundary.mjs'],{encoding:'utf8',timeout:5000})
+   console.log(d,i,r.status,/work-package label/.test(r.stderr))
+   assert.equal(r.status,d==='docs'||!i||i===3?0:1)
+  }
+  fs.unlinkSync(map)
+ }
+}finally{fs.rmSync(root,{recursive:true})}
+```
+
+Als reader-probe.mjs mit `node reader-probe.mjs` ausführen. Die letzten Assertions halten das gemessene Ist fest. Fachlich erwartet die Originalfixture 0/1/1/1. Beobachtet 0/0/0/0 am Originalpfad und 0/1/1/0 unter docs/site. Der erste Lauf mit Soll für die letzte Site-Variante brach an 0 statt 1 ab. Bei JSON reicht die Maskierung des gültigen Namens in technicalProse L166–200 auch für den Zusatz draft. Dieser Fall muss beim Korrigieren der Übergabe erhalten bleiben. Das Kind meldet fälschlich Erfolg, der umgebende Test bemerkt den Widerspruch. T05-A22-P008 AC008-E betraf die fehlende Registrierung im D-Hauptmanifest vor dem Reader. Hier ist der Befehl in der Testwurzel ausdrücklich registriert. Keine Aussage zu einem echten CI-Lauf.
+
+**K06 BLOCKED.** Für eine eigene Gegenprobe nur das erste Reader-Kind beim Einstieg beenden. Als childstop.mjs in der temporären Kopie verwenden.
+
+```js
+import cp from 'node:child_process'
+import {syncBuiltinESMExports} from 'node:module'
+const orig=cp.spawnSync
+cp.spawnSync=function(command,args,opt){
+  if(command===process.execPath&&args[0].endsWith('/scripts/check-site-reader-boundary.mjs')){
+    const r=orig(command,['--import','data:text/javascript,process.kill(process.pid%2C%22SIGTERM%22)',...args],opt)
+    console.error('reader',r.signal,r.status)
+    return r
+  }
+  return orig(command,args,opt)
+}
+syncBuiltinESMExports()
+```
+
+```sh
+node --import ./childstop.mjs --test --test-name-pattern='reader boundary accepts' scripts/tests/api-reference-reader-language.test.mjs
+python3 run.py retry.log --test-name-pattern='reader boundary accepts' scripts/tests/api-reference-reader-language.test.mjs
+```
+
+Signal SIGTERM, Status null, umgebender Test rot. Keine reader-command-boundary-Fixture zurückgeblieben. Frischer Start ohne Eingriff erreicht wieder den oben belegten Fehler L27. Keine abgeschlossene Wiederholung nach Abbruch mitten im Publizieren.
+
+**K03 BLOCKED.** Mit beiden Paketauflösungen wurden 28/32 Fälle der vier Produkt- und Empfängerdateien bestätigt. Die übrigen benötigen die vollständige Chart-Autorität samt Helm. Keine lokale Helm-Installation. Die folgenden Einzelproben ergänzen die neun Einstiegspunkte. Die normale PV-Selektion besteht. Native und YAML brechen vor Registrierung wegen der geforderten npm-Identität /usr/local/lib/node_modules/npm/bin/npm-cli.js ab. Die Parserprobe fordert einen registrierten kanonischen Reader-Root. Keine künstliche Pfadfreigabe. Empfehlung ist die Trennung von maschinengebundener Herkunftsprüfung und lokal wiederholbaren Renderer-Verträgen.
+
+```sh
+for t in native parser yaml-input plain ;do
+ case "$t" in
+ native) n='four actual callers';;
+ parser) n='exact renderer anchored';;
+ yaml-input) n='one explicit-preparation';;
+ plain) n='the exact PV receiver';;
+ esac
+ f=scripts/tests/api-output-publication-$t-custody.test.mjs
+ test "$t" != plain || f=scripts/tests/api-output-publication.test.mjs
+ python3 run.py p10-$t --test-name-pattern="$n" "$f"
+
+done
+```
+
+### R5-A03 · P011/K09, K11 und P035/K06 · A22-P011-AC und AC35-A/C
+
+```sh
+python3 run.py ref.log --test-name-pattern='fresh shell receipts|selected native tee|discovery cache rechecks|native Python systemd repair|native Go actual' scripts/tests/api-reference.test.mjs
+python3 run.py go.log scripts/tests/go-cache-authority.test.mjs
+```
+
+**P011/K11 FINDING · S6-R5-A03.** Erwartet fünf intakte Baselines mit anschliessender Mutationsprüfung. L753 und 840 bestanden. In L1029 und 1338 fehlt der künstlichen Testwurzel das vom echten discoverScriptApiOutputs in docs-api-output-discovery.mjs L5840 gelesene oberste package.json. L1032 und 1341 erreichen ENOENT statt doesNotThrow. Der Fixture-Helfer L204–216 schreibt lediglich die übergebenen Dateien. Das im ersten Fall explizit angelegte Manifest unter node_modules ist kein Projektmanifest. In L1471 fehlt in der Fixture zudem der Go-Helfer. Der Befund betrifft die fehlende Übergabe an den Leser vor der Selektion. Ein gemeinsamer Fixture-Erzeuger sollte die unveränderte positive Baseline vor jeder Mutation prüfen.
+
+**P011/K09 und P035/K06 bleiben offen.** Die fünf ausgewählten Fälle dauerten zusammen 5,25 s im Testlauf. Kein Vollkostenwert, keine hinterbliebene api-discovery-mutation-Fixture. Die beiden Go-Cache-Tests starten jetzt und scheitern in beiden künstlichen Wurzeln vor der Cacheprüfung an scripts/docs-api-go-output-role-adapter.go, obwohl die Datei in der äusseren D-Kopie vorhanden ist. Bereits durch T03 AC35-C unter K03/K11 beschrieben. Kein weiterer eigenständiger Defekt. /usr/bin/go akzeptiert hier kein go version, vorbereitete Go-Parser fehlen ebenfalls.
+
+### R5-A04 · P017/K10 · PASS
+
+`node --test scripts/tests/clusterspiffeid-selected-receiver.test.mjs` mit Originalarchiv e561d54dd2247552937f90c11e62a828ffcd85456a1b43162691500223bcac07.tgz. Soll und Ist 7/7 einschliesslich beider zuvor fehlenden Archivfälle. Archivdigest, v1alpha1, Status, leere Liste, Pflichtfelder key und operator im leeren Element, gültige Expression und Ablehnung zusätzlicher Selektoren geprüft. Als versionierte Schema-Gegenprobe behalten. Kein Nachweis einer Clusterregistrierung.
+
+### R5-A05 · P033/K06 und K11 · PASS
+
+`node --test scripts/tests/exposure-predecessor-role.test.mjs` nach Auflösung des D-SDK über den Workspace-Link. 8/8. K11 Original non-api, alle sechs Änderungen liefern unknown. K06 warme Instanz vor, während und nach Austausch der ursprünglichen Konstruktion liefert non-api, unknown und erneut die Originalbasis Source-owned-bounded-guarded-exposure-predecessor-string-array-codec. Den Test mit erneuter Rückkehr zur Ausgangsquelle behalten. Keine pauschale Cachegarantie über diesen Zweig hinaus.
+### R5-A06 · P078/K06 und K08 · AC78-A · PASS
+
+`python3 run.py cache.log tests/verification/reliability/review-cache-native-profile.test.mjs` mit registriertem test.review-cache und dem D-Artifact-Store. K06 1/1 mit drei Versuchen, SIGKILL nach Checkpoint 1 und 2, Erfolg im dritten Versuch unter en_US, tr_TR, sv_SE. Genau eine Seed-Auswertung, zwei Cachetreffer, zwei Referenzen mit identischem Digest `sha256:e64985630cf3fa44a2d2012de6710d53a9838395f3d37adf194b60a04877e1b7`, ursprüngliche Produzenten, identischer Snapshot und erhaltene Journalpräfixe. Das Modellresultat ist eine gültige vorab festgelegte Fixture. Keine Modellanfrage.
+
+K08 ergänzt die positive Speicherung in kubeclaw.review um einen fremden Schreibbereich. Originaldefinition im isolierten Zusatztest ohne die zwei absichtlichen Selbstabbrüche, genau ein Versuch. Der Test greift nur auf Status und Struktur des synthetischen Testauftrags zu.
+
+```sh
+f=tests/verification/reliability
+sed "/^if(process.argv/,$ d" "$f/review-cache-native-profile.test.mjs" > "$f/r5-reject.mjs"
+cat >> "$f/r5-reject.mjs" <<'EOF'
+const root=fs.mkdtempSync(path.join(os.tmpdir(),'r5bad-'))
+try {
+ const p=configuration(root)
+ p.grants['test.review-cache:cache']['artifacts.write'].allowedNamespaces=['kubeclaw.synthetic']
+ definition.stages[0].config.crashAttempts=[]
+ definition.stages[0].config.rewriteAttempts=[]
+ definition.stages[0].execution.maxAttempts=1
+ const r=await runPipelineV2(p,definition,runId)
+ console.log(r.status,JSON.stringify([...r.stages]).slice(0,630))
+ const events=fs.readFileSync(path.join(runRoot(p.storageRoot,runId),'events.jsonl'),'utf8').trim().split('\n').map(l=>JSON.parse(l).entry)
+ console.log(events.map(e=>e.type), JSON.stringify(events).match(/[A-Z_]{5,}/g)?.slice(-12))
+ console.log(fs.readdirSync(path.join(root,'artifacts'),{recursive:true}).slice(-8))
+ assert.notEqual(r.status,'succeeded')
+ assert.equal(events.filter(e=>e.type==='artifact.created').length,0)
+} finally {fs.rmSync(root,{recursive:true,force:true})}
+EOF
+python3 run.py p78bad "$f/r5-reject.mjs"
+head -c 1550 p78bad
+```
+
+Erwartet und beobachtet blocked beim ersten Versuch mit CAPABILITY_RESOURCE_DENIED, stage.blocked und run.blocked, ohne artifact.created. Speicher enthält nur records und dessen .write-lock. Die Meldung im Protokoll und der Speicherzustand wurden zusätzlich zur Assertion gelesen. Dies belegt die Schreibgrenze innerhalb des installierten Testadapters, keine allgemeine Mandantenisolation. Die registrierte Stage ist ein geeigneter Regressionstest für Wiederholung ohne neuen Modellaufruf. Die Herkunft und fachliche Qualität des Seeds bleiben getrennte Fragen.
+
+### R5-A07 · P131/K10 · AC131-3 · PASS
+
+`python3 run.py prism.log tests/verification/integration/prism-baseline-archive.test.mts`. Fünf von fünf bestanden, 26 Locale-Kinder. Die 4 × 4 v2-Importe über en-US, da-DK, tr-TR und sv-SE liefern dieselben 5455 Archivbytes laut CAS-Identität `sha256:4b4fb74d9d5b2f9a3b0dcc13662e3be7a6b484d9c1668c79c6942e17a3c5633a` und demselben Bundle-Digest. Der historische, per Pin geprüfte Serializer erzeugt für beide v1-Produzenten die erwarteten Bytes. Lokaler Import erfolgreich, beide Querimporte PRISM_ARCHIVE_BUNDLE_DIGEST_MISMATCH ohne Änderung des CAS. Struktur-, Mitglieds- und semantische Negativfälle ebenfalls erfolgreich. v2 als reproduzierbaren Vertrag prüfen, v1 nur bei konkretem Importbedarf erhalten. Keine Aussage über Browserdarstellung oder DB-Freigabe.
+
+### R5-A08 · P140/K06, P148/K06 und Teilbelege P138/K06,K09
+
+```sh
+r=tests/verification/reliability
+python3 run.py state.log --test-name-pattern='SIGKILL owner' "$r/state-ownership.test.mjs"
+python3 run.py op.log --test-name-pattern='actual separate-process' "$r/operator-request-projection.test.mjs"
+python3 run.py locks.log "$r/effect-lock-lifetime.test.mts"
+python3 run.py git.log "$r/forge-lock-wait.test.mts"
+python3 run.py recovery.log "$r/external-effect-recovery.test.mts"
+python3 run.py branch.log --test-name-pattern='generation is deterministic' "$r/forge-workspace.test.mts"
+```
+
+**P148 AC04 und P140 AC03 PASS.** Der Besitzertest bestand in 7,52 s. Die lebende Sperre wies den konkurrierenden Zugriff ab. Nach SIGKILL des Besitzers beendeten sich zwölf Schreiber mit je 50 Einträgen und Exit 0. Das reimportierte Journal ergab 600 eindeutige PID/Index-Paare und keinen kritischen Marker. Der zweite Test bestand in 22,50 s. Der gehaltene Run verhinderte die Projektion, die Zustellsperre verzögerte sie, der Tod des Wait-Besitzers gab sie frei. Nach erneuter Zustellsperre lieferten die späten complete- und fail-Produzenten dieselbe bestätigte Quittung. Unveränderte Speicherbytes und ein einziger POST am lokalen Testempfänger. Beide Prozessgruppen waren danach leer. Die Tests gelten für lokales flock, den installierten Operator-Adapter und eine kontrollierte Loopback-Gegenstelle. Sie belegen keine verteilte Sperre. Die fehlenden Eigenfristen der IPC-Helfer laut T04-A22-P148-F02 bleiben relevant.
+
+**P138 A22-P138-AC BLOCKED.** Vier Originalfälle für Ressourcenausgabe und Quittungswiederholung bestanden. Vier Git-Fälle mit Freigabe, Abbruch, Timeout sowie Konflikt mit genau zwei angenommenen Merge-Versuchen, einem Erfolg, einem Fehler und erhaltenem Konfliktindex bestanden. Drei echte lokale Mutationstests erreichten je genau eine Zeile und eine Wirkung. SIGKILL vor der Quittung ergab RECOVERY_EFFECT_OUTCOME_UNRESOLVED, nach Quittung RECOVERY_EXTERNAL_CONTINUATION_REQUIRED. Verlorene Antwort ergab blocked nach einem Versuch trotz Budget drei und beim Wiederöffnen RECOVERY_RUN_TERMINAL. Der zusätzliche Test zur deterministischen Workspace-Generation bestand. Somit zwölf bestandene Einzeltests. Der erste gemeinsame Lauf der Sperrtests scheiterte nach vier Erfolgen an fehlendem platform.schema.json, die externe Recovery zunächst am fehlenden tiktoken. Beides mit D-Dateien bzw. dem gepinnten Paket aufgelöst. Nicht enthalten sind der vollständige Forge-Workspace mit Reparatur, die historische CLI-Archivwiederholung und das Ressourcenprofil aller vier Core-Shards. Dafür fehlen vollständige Rollen-/Archivkopie und delegierte cgroup v2. Keine Hochrechnung aus den Teilzeiten.
+
+### R5-A09 · P107/K10 · AC107 · BLOCKED
+
+`python3 run.py e2e.log tests/verification/e2e/{check-real-e2e-capabilities,durable-evidence}.test.mjs`. Fünf von fünf. Korrekte Tailscale-Selektoren, unveränderte Fehlerliste, deklarierter Modellpfad und abgelehntes abweichendes Modell. Originaladapter mit zwei synthetischen Runs. Genau ein aktueller Bericht vor Mutation, DURABLE_BLOB_INTEGRITY_FAILED beim Lesen beschädigter Bytes. Keine Modellanfrage. Das widerlegt die frühere reine Installationshürde für diese Teilprüfungen. Kein vollständiger D-Git-Checkout mit gebauter Rollenaktivierung für check-v2-production-contracts.mts. Bis die Aktivierungszahlen von Definition, Laufzeit und Dry-Run übereinstimmen, bleibt die Integrationsfreigabe offen. Auch der isolierte Test der übernommenen Fehlerliste löst T01-A22-P107-F01 nicht.
+
+### R5-A10 · P085/K08, P129/K09, P140/K08 und P147/K08 · BLOCKED
+
+- P085 AC-085-3 und P129 AC-129-1/2. Der originale Sandbox-Build mit GCC 14.2.0 gelang. Der komplette Buster-Barrel war in der Teilkopie nicht auflösbar. Deshalb nur die normale Start- und Ressourcenprobe direkt am unveränderten Invoker. Die gezeigte Variante ergänzt vor der ersten Assertion die Diagnose. Schon der erste Literalaufruf liefert Exit 70 anstelle von 0, stderr `open task children: No such file or directory`. sandbox.c L362–367 kann die procfs-Kindliste hier nicht öffnen. Keine Bestätigung der späteren Ablehnungs- oder Zeitfälle. Für P129 zusätzliche Hürde des fehlenden Go-Toolchains und des unvollständigen Provideraufbaus.
+- P140 AC04 mit `python3 run.py cli.log tests/verification/reliability/prism-native-startup.test.mts`. Der Nutzer der temporären Dateien ist kein root. Trotz verfügbarer Maschinenidentität erreicht der Test die erwartete abweichende Boot-ID nicht. 0/2, WORKER_NATIVE_RUNTIME_IDENTITY_NOT_TRUSTED und im echten CLI-Kind WORKER_NATIVE_POOL_POLICY_NOT_TRUSTED. Die frühere Verweigerung ist kein Beleg für die nachgelagerte Grenze.
+- P147 AC A/B. Kein /sys/fs/cgroup im isolierten Linux-Runner. Auch ein gebauter Launcher und ein lokaler Kindprozess beweisen keine wirksame delegierte Scope-Grenze. Keine Änderung der Hostrechte.
+
+```sh
+node scripts/build-plugin-sandbox.mjs
+sed -n '1,4p;5s|@kubeclaw/buster-engine|./skills/buster/engine/test-gates/direct-command-runtime.ts|p;6,39p;87,99p' tests/verification/contracts/check-pipeline-direct-command-provider.mts > p85.mts
+sed -i '26i\  console.log(result.exitCode, result.errorCode, result.stderr)' p85.mts
+python3 run.py p85.log p85.mts
+```
+
+### R5-A11 · Voraussetzungen ohne neue Laufbestätigung
+
+Ergänzende lokale Verfügbarkeitsprüfung mit `command -v docker psql helm etcd kube-apiserver kubectl buildctl gpgv`. Kein Treffer. Die folgenden Grenzen beziehen sich auf die in den Originalberichten dokumentierten Versuche. Kein neuer Lauf dieser Integrationen.
+
+- P004/K08 AC-004-D. Rollensyntax und abgewiesene Fehlrolle erhalten. Erst der tatsächliche Image-Start und Abbau in einer entbehrlichen Umgebung qualifizieren den Image-Check.
+- P021/K08 AC-021-A/B. Ohne vertrauenswürdiges Ledger und die fünf primären Quellen bleiben 2 PASS, 1 SKIP trotz Exit 0 eine Teilprüfung. Ein synthetisches Herkunftsledger würde die offene Frage nicht beantworten.
+- P053/K08 C. Unveränderte Pin-Abweichung blockiert vor der Alias- und Ressourcenprüfung. Abgleich mit freigegebenem Builder-Plan nur bei Wiederverwendung des historischen Kopierpfads.
+- P071/K06,K08 B/D. Die Bytes der LiteLLM-Fixture sind kein Abnahmebeleg für Restore und Testrollen auf zwei separaten PG-18.6-Instanzen. Ohne psql und gpgv keine neue Ausführung.
+- P084/K06 C/D und P086/K08 AC86-C. Git-Reproduktion und lokale Adaptertests getrennt erhalten. BuildKit samt Registry und Freigabeprotokolle der realen Namespace-Zuordnung bleiben erforderlich.
+- P130/K09 AC-130-1/2. Ohne envtest-Komponenten und Distribution 3.0.0 ist kein belastbarer Abgleich des Stopverhaltens mit den dokumentierten Fristen möglich.
+
+Alle Entscheidungsbezüge sind D1–D6 zuordenbar. Der eigentliche Abnahmefehler tritt hier schon zwischen Eingabe, Testfixture und Auswertung auf. Für diesen Anteil ergibt sich keine weitere Grundsatzentscheidung.
