@@ -1,0 +1,182 @@
+{
+  "team": "T09",
+  "assignment": "335499849f334ece2cc4fdedddeca1f32778e30e docs/audit/phase2/auftraege/A23.md",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t09",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5 separat, keine Übertragung auf D",
+  "prerequisites": "297 IDs gegen packages.csv und Pins A23. 2 A01 REVIEWED, 15 A09 + 123 A21 + 157 A22 CROSS_CHECKED mit identischem review.commit und evidence_commit, OPEN ausgeschlossen. Zentrale QA HANDOVER. 59/59 OIDs an D verglichen.",
+  "packages": [
+    {
+      "id": "A23-P001",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P001.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P011",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P011.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P020",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P020.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P024",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P024.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P030",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P030.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P037",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T09/A23-P037.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P042",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P042.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P053",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P053.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P075",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P075.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P084",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P084.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P094",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P094.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P095",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P095.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P096",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P096.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P108",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P108.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P119",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P119.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P123",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P123.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    },
+    {
+      "id": "A23-P133",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T09/A23-P133.md",
+      "criteria": [],
+      "blocked": [],
+      "questions": [],
+      "evidence_commit": null,
+      "review": null
+    }
+  ],
+  "next_step": "P037 Quellabgleich abschliessen"
+}
