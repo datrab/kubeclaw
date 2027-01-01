@@ -192,3 +192,51 @@ D, Linux x64, Node 24.24.0, jeweils leeres temporäres Verzeichnis. Keine Nova-,
 - P17 · bounded-output-capture.mjs und zugehörige .test.mjs mit `node --test bounded-output-capture.test.mjs` fünf von fünf bestanden. Je neues createStreamCapture(), per appendStreamCapture einmal Buffer.from('ä') beziehungsweise nacheinander Buffer.from([195]) und Buffer.from([164]) übergeben. bytes/tail sollten identisch sein. Ist 2 und ä gegenüber 6 und zwei Ersatzzeichen.
 - U17 · audit-failure-matrix-contracts.mjs Zeilen 294–345 unverändert in Node ESM, `auditFailureMatrixContracts({suites:[],rootDir:'fixture'})` liefert ok true, cases und failures leer. Durch explizite Argumente und leere Schleife keine weiteren Funktionen nötig. Nur Funktionsgrenze, kein CLI- oder Live-Lauf.
 - U14 · tests/verification/contracts/check-project-compiler.mts Zeile 194 ab assert.notEqual mit node:assert/strict und nicht vorhandenem Ausgabepfad. Statt Compiler ein lokales Node-Kind mit `setTimeout(()=>{},2000)` via spawnSync und timeout 100 ms. Beide Assertions bestanden trotz status null, ETIMEDOUT und SIGTERM. Isolierter Test des Orakels, kein Abbruch im realen Compiler nachgewiesen.
+
+# Runde 4 · T07–T10 · Funktionsübergaben
+
+S7-AC15 an D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Pnnn bezeichnet den jeweiligen A23-Bericht mit AC, Originalzeilen und Werkzeugen gemäss abdeckung.csv. Eigene lokale Proben unter Node 24.24.0 in isolierter Kopie. Weitere Laufwerte sind Belege der T-Teams. Die Abnahmekriterien beschreiben noch zu prüfende Anforderungen.
+
+## P18 · Wirksame Eingaben · IMPROVE
+
+P020,030,037,042,077. AC-042-A in tests/verification/e2e/support/platform-config.ts:183–196 ergibt für run_id=base und overrides.run_id=over den Wert over. Unbekannter Pfad scheitert. scripts/deploy.sh:118,1415 reicht dagegen auch bad an Helm weiter. 457 eindeutige feste ENV-Namen in der Tabelle belegen weder fünf dynamische Stellen noch die Vollständigkeit des Readers. Das ist bei J23 entscheidend.
+
+Eigene Probe per node probe.mjs. docker/buster-runtime-entrypoint.sh:200–204 als Objektliteral mit isoliertem process.env auswerten. skills/buster/engine/test-gates/run-retention.ts:20–31 ohne export mit node:module stripTypeScriptTypes und Function laden. retentionPolicy auf retention anwenden. BUSTER_V2_RETENTION_MODE fehlt → delete_after_delivery, retain_days mit BUSTER_V2_RETENTION_DAYS 2 und 14 akzeptiert, 15 und Modus bad → BUSTER_RETENTION_INVALID. BUSTER_V2_DISCARD_LEGACY_JOURNAL=1 ergibt jeweils true im Eingabeobjekt. Kein Journalzugriff.
+
+Abnahme je Feature mit Herkunft, Scope und Vorrang für Default, Chart, Release und Override. Ungültige Dauer vor Aufruf melden. Fehlende Pflichtwerte für aktivierten Observer abweisen, ohne Observer Grundfunktion erhalten. Nach Neustart identische Auswahl. Keine Rohwerte vertraulicher Eingaben. Knip- und Codex-Hinweise nur am tatsächlich gewählten Stand prüfen. Live-ENV bleibt offen.
+
+## P19 · Fixture und Transportbudget · KEEP
+
+P022,024,038,061. Die Steuerung pro Ziel verhindert, dass ein gültiges Speicherbudget automatisch jeden Versand zulässt. AC-024-B in skills/common/plugins/transport-publisher/src/adapter.ts:13–39,64–93 und schemas/config.schema.json:30–34. Default 262144 Bytes, maximal 1048576, ohne Zielmap kein Start. 1048577 und unbekanntes Feld abgewiesen. Die Fixture begrenzt zusätzlich mit dem Aufrufbudget. Ein einheitlicher Fehler würde den Aufräumstatus verlieren (kubernetes-fixture-runtime.ts:858–884, provider.js:158–177).
+
+Abnahme mit zwei unabhängigen Zielen knapp unter und über ihrer Grenze, auch nach Neustart. Alle vier fehlenden Optionen aus P022 über das geladene Schema prüfen, insbesondere fullStack ohne Bildinventar. Bei Readiness-Timeout Rückgabe und Cleanup-Indikator gegenüber geworfenem Fehler unterscheiden. retain, erfolgreiche Freigabe und negative Quittung getrennt prüfen. Keine echte Ressourcenfreigabe belegt.
+
+## P20 · Terminal- und Dateiantwort · KEEP
+
+P012,044,046,018. Der aktive Dispatcher benötigt beide Modi. skills/common/plugin-runtime/sdk/src/runtime-agent-task.ts:14–27 und AC P046-C. buildRuntimeAgentTask({},'r.json',{terminalOnly:false}) fordert atomare Datei, true untersagt sie. 2049 ASCII-Bytes scheitern auch im Terminalzweig. Das zweistellige Beispiel bleibt gültig. Ohne diese Trennung könnte ein Agent auf eine verbotene Datei warten. Ein neu generierter Katalog allein hilft nicht, 16/21 SDK-Tests bestehen.
+
+Abnahme beider Varianten gegen denselben schmalen Vertrag. Keine alte Datei nach Neustart als neue Antwort anerkennen. Vor selektiver Aktivierung paketweite Importprüfung beibehalten, image-manifest und buildkit getrennt registrieren, optionalen Observer weglassen können. Externe SDK- und dynamische Verbraucher vor einer Reduktion ermitteln. Kein Nachweis realer Hostzustellung.
+
+## P21 · Unterbrechung vor dem nächsten Versuch · IMPROVE
+
+P062,069,076,086. skills/nova/core/execution/engine-run.ts:21–29,57–70 stoppt vor dem Adapter. Eine Effektquittung allein heilt einen unterbrochenen Versuch nicht. scripts/recover-openclaw-audit-input.mjs liefert in P076 bei verbliebener .raw.recovering zweimal EEXIST trotz unauffälligem Trockentest. Im Reader fehlen zwei Wiederanlaufhinweise. Die zusätzliche Projektion ab openclaw-agent-events/src/adapter.ts:78 muss von der fachlichen Wirkung unterscheidbar bleiben.
+
+Abnahme durch Unterbrechung nach Empfang und vor Abschluss. Run, Attempt, Effekt und Digest abgleichen, unbekannten Ausgang ohne neue Ausführung melden. Warten im Beispiel befristen. Beim lokalen Recovery konkurrierenden Schreiber ausschliessen, Original und Restbytes erhalten und vor neuem Versuch prüfen. Diagnose und Folgeschritt im gerenderten HTML wiederfinden. Reale Absturzsicherheit offen.
+
+## P22 · Aussagekraft der Beispielabnahme · IMPROVE
+
+P083–085,087,057. Eigene Probe per node probe.mjs. docs/use/workflows/examples/compiled-project-verification.mjs:15–18 mit Function('assert','definition','run','id','artifacts',text), node:assert/strict und id demo. Drei erfolgreiche Stages test-app, final-test und final-lint mit je einem zugeordneten Artefakt. Zwei test-gate-decision.v2 mit state passed, runId demo und je einem passed-Knoten bestehen. Fehlende Entscheidung und fehlgeschlagener Knoten scheitern. Leere Knotenlisten oder zwei Entscheidungen von test-app bei neutralem Artefakt von final-test bestehen unerwartet. Nur Inhaltsprüfung, ohne Store und Journal.
+
+Abnahme mit unabhängiger Sollmenge aus dem Auftrag. Pro Pflichtstage genau eine passende nichtleere Entscheidung aus demselben Versuch. Originalbytes, Graph und Journalende aus Zeilen 9–14 erhalten. Buster prüft fachliches Ergebnis unabhängig von Forge und Echo. Direkte Serviceprobe in check-pipeline-remote-plan-runtime.mts:220–262 separat vom HTTP-Fall ausweisen. Nach Abbruch nur fehlende Wirkung nachholen. Gemeinsame Projektvorbereitung einmal pflegen, Unterschiede bei Reparatur und Basisrevision erhalten. Erst unveränderte Basis, dann gezielte Mutation und Rückkehr mit 0/1/0 prüfen. Veraltetes docs/site-Muster und CLI-Prompt dürfen keine Endlosschleife steuern. Gesamtdurchlauf offen.
+
+## P23 · Historische Freigaben · VERIFY
+
+P052,054,055,058,059,053. acceptance.md:90–108 verlangt elf unabhängig signierte Nachfolger. Der beschriebene API-Weg wird abgelehnt. Historische Auszüge ohne Attestierung und Nachweis für null Mocks/Emulatoren lassen sich nicht als Originale bestätigen. Ein lesbarer Status oder eine mehrdeutige Promotion Rule kann sonst eine Freigabe vortäuschen.
+
+Vor Übernahme Herkunft, Zeit, Geltungsbereich und Signatur gegen Originale prüfen. Fehlender Eingang muss unbekannt bleiben, veränderte Bytes scheitern. Nach Wiederaufnahme denselben Nachfolger gegen denselben Stand prüfen. Vorhandene historische Belege behalten, ohne Originale keine Produktionszusage. Statusprojektion J30 getrennt testen.
+
+## P24 · Einstieg und Diagnose · IMPROVE
+
+P001,011,013,031,036,070,075. package.json:195–203 bietet kein docs:check:generated. P011 erwartet 22 fehlende Architekturdateien. Ein als Testmodul funktionierendes Beispiel beweist keinen Real-E2E-Einstieg. Historische Ports, Tracker, Compilerangaben und Digestrezepte können Agenten zum falschen Ziel führen.
+
+Abnahme aus leerer Arbeitskopie mit effektiver Toolchain. Den aktuellen FamilyClaw-Initialisierungsweg bis zur Ausgabekonfiguration verfolgen, Studio-Service und Zielport am ausgewählten Manifest prüfen. Fehlende Voraussetzung vor Schreibzugriff mit Pfad, Version und nächster Prüfung melden. Nach Korrektur aus gleichem Stand fortsetzen. Alte Bridge erst nach Zuordnung ihrer Regressionen und Prüfung externer Verweise aus dem aktiven Handbuch nehmen. Erreichbarkeit externer Tracker und realer Dienste offen.
