@@ -1,0 +1,4 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A23-P040,A23,docs/reference,1,369,36803,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P040.md,Gegenprüfung und Restfragen siehe status.json
+A23-P063,A23,docs/understand,1,747,50239,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P063.md,Gegenprüfung und Restfragen siehe status.json
+A23-P088,A23,examples/cilium,1,53,1770,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,A23-P088.md,Gegenprüfung und Restfragen siehe status.json

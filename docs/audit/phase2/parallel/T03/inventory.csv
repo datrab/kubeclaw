@@ -1,0 +1,4 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+docs/reference/glossary.md,100644,blob,ba435bfc94b2cb2fc009f10bca67f6d61c59c5e4,36803,369,A23,DOC,docs/reference,A23-P040,CLASSIFIED,REVIEWED,Glossarleser im Reader,"Effekt- und Reportadapter, Worker Trust, Prism",A23-P040.md
+docs/understand/components-and-authority.md,100644,blob,7dfd42f13f352c3d02416c6b05aa8378b08dd3e0,50239,747,A23,DOC,docs/understand,A23-P063,CLASSIFIED,REVIEWED,Architekturleser im Reader,"Nova durable-invocation, Prism, Observer",A23-P063.md
+examples/cilium/project-network-policy.yaml,100644,blob,dd655e686b139dc6613e9b4456e474b51bb2358f,1770,53,A23,CONFIG,examples/cilium,A23-P088,CLASSIFIED,REVIEWED,manuelle Projektübernahme,"Cilium CRD, Baseline, Labels",A23-P088.md
