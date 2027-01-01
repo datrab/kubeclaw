@@ -324,33 +324,93 @@
     },
     {
       "id": "A23-P100",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P100.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Wiederverwendungsgrenzen siehe Bericht"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "5362dd027c5a74b84a67b62762816fd03120d389",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 7 OIDs, 7 Einheiten, Register. P131 Z644 bestätigt, bisherige Identitäts- und Kollisionsproben an 0f0842c3 unverändert. P100 kalt deploy-cilium.sh DRIFT, warm 858 Grenzen, simuliertes SIGTERM führt ohne zweiten Helm-Aufruf zu MISSING. Schema 7/8, Helm-Ablehnung :1633 ohne Ausgabe. P103 79/49/1, 43/45 eingebettete Hashes, 14 Identitäten und 82/0 aktuelle Map. P115 272 Verträge, 1493 Fälle, 8564 Verweise, Lücken/Dubletten, Service 2/2, gleiche Ausgabe ohne Doppelexpansion, FakeType verworfen, Namespace f8b7de55 akzeptiert. Nicht 570 Remote-Bereiche, Observer-Abtrennung, 129 historische Abrufe und historische Siegel vollständig wiederholt."
+      },
+      "evidence_commit": "5362dd027c5a74b84a67b62762816fd03120d389"
     },
     {
       "id": "A23-P103",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P103.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Quelländerungen vor Aktualisierung prüfen"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "5362dd027c5a74b84a67b62762816fd03120d389",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 7 OIDs, 7 Einheiten, Register. P131 Z644 bestätigt, bisherige Identitäts- und Kollisionsproben an 0f0842c3 unverändert. P100 kalt deploy-cilium.sh DRIFT, warm 858 Grenzen, simuliertes SIGTERM führt ohne zweiten Helm-Aufruf zu MISSING. Schema 7/8, Helm-Ablehnung :1633 ohne Ausgabe. P103 79/49/1, 43/45 eingebettete Hashes, 14 Identitäten und 82/0 aktuelle Map. P115 272 Verträge, 1493 Fälle, 8564 Verweise, Lücken/Dubletten, Service 2/2, gleiche Ausgabe ohne Doppelexpansion, FakeType verworfen, Namespace f8b7de55 akzeptiert. Nicht 570 Remote-Bereiche, Observer-Abtrennung, 129 historische Abrufe und historische Siegel vollständig wiederholt."
+      },
+      "evidence_commit": "5362dd027c5a74b84a67b62762816fd03120d389"
     },
     {
       "id": "A23-P115",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P115.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Adaptergrenzen siehe Bericht"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "5362dd027c5a74b84a67b62762816fd03120d389",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 7 OIDs, 7 Einheiten, Register. P131 Z644 bestätigt, bisherige Identitäts- und Kollisionsproben an 0f0842c3 unverändert. P100 kalt deploy-cilium.sh DRIFT, warm 858 Grenzen, simuliertes SIGTERM führt ohne zweiten Helm-Aufruf zu MISSING. Schema 7/8, Helm-Ablehnung :1633 ohne Ausgabe. P103 79/49/1, 43/45 eingebettete Hashes, 14 Identitäten und 82/0 aktuelle Map. P115 272 Verträge, 1493 Fälle, 8564 Verweise, Lücken/Dubletten, Service 2/2, gleiche Ausgabe ohne Doppelexpansion, FakeType verworfen, Namespace f8b7de55 akzeptiert. Nicht 570 Remote-Bereiche, Observer-Abtrennung, 129 historische Abrufe und historische Siegel vollständig wiederholt."
+      },
+      "evidence_commit": "5362dd027c5a74b84a67b62762816fd03120d389"
     },
     {
       "id": "A23-P125",
@@ -406,11 +466,11 @@
       ],
       "review": {
         "reviewer": "qa · unabhängiger T06-Prüfer",
-        "commit": "0f0842c387f591e37d84ba76244ce0d17be53575",
+        "commit": "5362dd027c5a74b84a67b62762816fd03120d389",
         "result": "CROSS_CHECKED",
-        "scope": "48 Kriterien, 4 OIDs, 12 Einheiten, Register, Referenzen. P092 Rezepte/Closure/Globs, Quotierung, Harness 0/11. P125 6/9 Pins, D 0/7, Mischfixture 6/6. P131/132 Statusprüfung, Kollisionsannahme, fehlende Abhängigkeit abgewiesen, prioritätsblinde Ausgabe, Pfadkorrektur 15/15. Keine vollständige Wiederholung von 59 Tests, 345 purposeInputs, 129 historischen Abrufen oder Abbruchsimulation."
+        "scope": "48 Kriterien, 7 OIDs, 7 Einheiten, Register. P131 Z644 bestätigt, bisherige Identitäts- und Kollisionsproben an 0f0842c3 unverändert. P100 kalt deploy-cilium.sh DRIFT, warm 858 Grenzen, simuliertes SIGTERM führt ohne zweiten Helm-Aufruf zu MISSING. Schema 7/8, Helm-Ablehnung :1633 ohne Ausgabe. P103 79/49/1, 43/45 eingebettete Hashes, 14 Identitäten und 82/0 aktuelle Map. P115 272 Verträge, 1493 Fälle, 8564 Verweise, Lücken/Dubletten, Service 2/2, gleiche Ausgabe ohne Doppelexpansion, FakeType verworfen, Namespace f8b7de55 akzeptiert. Nicht 570 Remote-Bereiche, Observer-Abtrennung, 129 historische Abrufe und historische Siegel vollständig wiederholt."
       },
-      "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
+      "evidence_commit": "5362dd027c5a74b84a67b62762816fd03120d389"
     },
     {
       "id": "A23-P132",
@@ -445,7 +505,7 @@
   ],
   "next_step": "Offene Pakete bearbeiten und gegenprüfen",
   "counts": {
-    "PASS": 92,
-    "FINDING": 52
+    "PASS": 107,
+    "FINDING": 73
   }
 }
