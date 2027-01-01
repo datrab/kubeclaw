@@ -49,9 +49,9 @@
     },
     {
       "id": "A24-P009",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "A24-P009.md",
-      "evidence_commit": null,
+      "evidence_commit": "23aebb69ea84c06fefb2bc1d627c3c86f5a63a29",
       "criteria": [
         "PASS",
         "PASS",
@@ -70,13 +70,18 @@
       "open_questions": [
         "Q013 · Gibt es einen externen Platzhaltervertrag oder eine begründete Aufnahme in das Release?"
       ],
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "23aebb69ea84c06fefb2bc1d627c3c86f5a63a29",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, zwei OIDs und Modi, Q013 und ein neuer Befund. Selektor und Digestwirkung im Teilbaum, vier Manifeste mit Locks sowie Abbruch vor dem vierten Runner bei Exit 7 unabhängig bestätigt. Kein vollständiger Imagebau oder erneuter 204-Dateien-Digest."
+      }
     },
     {
       "id": "A24-P010",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "A24-P010.md",
-      "evidence_commit": null,
+      "evidence_commit": "23aebb69ea84c06fefb2bc1d627c3c86f5a63a29",
       "criteria": [
         "PASS",
         "PASS",
@@ -95,7 +100,12 @@
       "open_questions": [
         "Sind alle vier Einzelprüfungen samt separater nativer Abnahme im dokumentierten Einstieg reproduzierbar?"
       ],
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "23aebb69ea84c06fefb2bc1d627c3c86f5a63a29",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, zwei OIDs und Modi, Q013 und ein neuer Befund. Selektor und Digestwirkung im Teilbaum, vier Manifeste mit Locks sowie Abbruch vor dem vierten Runner bei Exit 7 unabhängig bestätigt. Kein vollständiger Imagebau oder erneuter 204-Dateien-Digest."
+      }
     },
     {
       "id": "A24-P014",
@@ -134,5 +144,5 @@
       "review": null
     }
   ],
-  "next": "Unabhängige Prüfung der gesicherten Berichte, offene Pakete fortführen."
+  "next": "P006 und P007 sichern, anschliessend P014–016."
 }
