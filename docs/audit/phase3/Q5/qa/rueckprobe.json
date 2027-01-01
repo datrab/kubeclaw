@@ -1,0 +1,72 @@
+{
+  "id": "AC-Q5-QA-A15-P005",
+  "basis": "226fa30102ef3cfbda5de83f013ca83aad1663d9",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "abgleich": "AC15-5-T",
+  "start": "A15-P005 ohne Ausgangsbefund. Zusätzliche Rückwärtskontrolle der Transportgrenze, keine neue Fachübergabe.",
+  "bezug": "Q5",
+  "pfad": [
+    {
+      "pfad": "skills/prism/server/control-server.ts",
+      "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+      "paket": "A15-P017",
+      "zeilen": "128–133,508–514"
+    },
+    {
+      "pfad": "skills/prism/control/native-operation.ts",
+      "oid": "fde485b9a29fd95d0f45705044fb912fedb0077f",
+      "paket": "A15-P004",
+      "zeilen": "18–29"
+    },
+    {
+      "pfad": "skills/prism/control/native-operation-store.ts",
+      "oid": "65b0ad59c2eba031f829db7e0bf4790dfb3ce64f",
+      "paket": "A15-P004",
+      "zeilen": "26–45,48–67"
+    },
+    {
+      "pfad": "skills/prism/control/worker-operation-transport.ts",
+      "oid": "7c9aefaafa9cb0075fb086b9cb422156ec880fb2",
+      "paket": "A15-P005",
+      "zeilen": "8–35"
+    },
+    {
+      "pfad": "skills/prism/server/control-config.ts",
+      "oid": "fd052f360bac60bf6a33cdb3d5bd873cf4011805",
+      "paket": "A15-P017",
+      "zeilen": "22–36,41–52"
+    },
+    {
+      "pfad": "skills/prism/config/native-worker.ts",
+      "oid": "84d7d41fe62516e4d51716406b2722b4381e3696",
+      "paket": "A15-P003",
+      "zeilen": "4–14,77"
+    },
+    {
+      "pfad": "skills/prism/server/internal-auth.ts",
+      "oid": "57d1670ec13fc88b0acd2f8eb8c703d61cca8054",
+      "paket": "A15-P017",
+      "zeilen": "1–15"
+    }
+  ],
+  "anforderung": "Nur vollständig lesbare JSON-Antworten innerhalb des Bytelimits dürfen die Eingabe für die Ergebnisbindung bilden.",
+  "rueckwaerts": "Von der Erfassung des Belegs in recordNativePrismResult zu received und boundedResult, von maximumWorkerResponseBytes über loadControlServerConfig zu PRISM_NATIVE_MAXIMUM_RESULT_BYTES. Control ruft für Worker-Operationen runNativePrismOperation. Im Zweig ohne Cache muss die Antwort vor der Bindung vollständig vorliegen.",
+  "vorwaerts": "Prism-Control liest die Konfiguration. Ohne Override gelten 67108864 Byte und 900000 ms. Im Worker-v3-Pfad ohne Cache folgt nach Reservierung POST /v1/attempts und erst nach gültigem Transport die Bindung und Speicherung. Bei Transportfehler wird recordNativePrismResult hier nicht aufgerufen. Ein erneuter Aufruf kann denselben reservierten Versuch erneut senden. Die Ausführungszahl folgt daraus nicht.",
+  "werkzeug": "Node 24.24.0, node probe.mjs neben control/ und server/ in temporärer Kopie von skills/prism. Nur worker-operation-transport.ts und internal-auth.ts nötig. git hash-object beider Kopien gleich D.",
+  "eingabe": "Lokaler HTTP-Server, drei getrennte POSTs mit {} im SPIFFE-Konfigurationszweig, Antwort in zwei Schreibvorgängen. Netzwerksegmentierung nicht garantiert.",
+  "soll": [
+    "ä bei vier Bytes",
+    "PRISM_NATIVE_RESULT_BODY_LIMIT bei drei erlaubten Bytes",
+    "ERR_ENCODING_INVALID_ENCODED_DATA für 22 ff 22",
+    "3 POSTs"
+  ],
+  "ist": [
+    "ä",
+    "PRISM_NATIVE_RESULT_BODY_LIMIT",
+    "ERR_ENCODING_INVALID_ENCODED_DATA",
+    "3 POSTs"
+  ],
+  "urteil": "PASS",
+  "grenze": "Nur Transport und Dekodierung. Das Testobjekt ist kein fachlich gültiger Auftrag. Keine DB-, Identitäts-, Retry- oder Exactly-once-Bestätigung.",
+  "naechste_probe": "Beim echten v3-Versuch im isolierten Lab nach Ausführung die Antwort unterbrechen, gleiche ID erneut anfordern und Worker-Journal, gespeichertes Ergebnis und Empfängerwirkung abgleichen. Genau eine Wirkung und ein passendes terminales Ergebnis verlangen."
+}
