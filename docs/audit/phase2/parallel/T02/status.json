@@ -76,7 +76,7 @@
     },
     {
       "id": "A24-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A24-P011.md",
       "evidence_commit": "9c75a60132e7bf49cb374d102e1aff3a2cacf487",
       "criteria": [
@@ -97,11 +97,16 @@
         "K11"
       ],
       "remaining": "Originalshell 1259 installieren und verify mit zwölf bestandenen Fällen und abgebautem Server nachweisen.",
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "9c75a60132e7bf49cb374d102e1aff3a2cacf487",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht D-Dateien, 36 Urteile, Studio, Dokumentation, Browserwahl und alternative Tablet-Laufdaten geprüft. TS/Node-Gegenprobe reproduziert doppelte ID, BH statt HB und gleiches Endergebnis trotz entfallener Funktionen. Kein eigener Browserlauf. P011 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A24-P012",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A24-P012.md",
       "evidence_commit": "9c75a60132e7bf49cb374d102e1aff3a2cacf487",
       "criteria": [
@@ -120,11 +125,16 @@
       ],
       "blocked": [],
       "remaining": "ID-Kollision im echten Frame prüfen, ungültigen Speicher sichtbar ablehnen.",
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "9c75a60132e7bf49cb374d102e1aff3a2cacf487",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht D-Dateien, 36 Urteile, Studio, Dokumentation, Browserwahl und alternative Tablet-Laufdaten geprüft. TS/Node-Gegenprobe reproduziert doppelte ID, BH statt HB und gleiches Endergebnis trotz entfallener Funktionen. Kein eigener Browserlauf. P011 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A24-P013",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T02/A24-P013.md",
       "evidence_commit": "9c75a60132e7bf49cb374d102e1aff3a2cacf487",
       "criteria": [
@@ -143,7 +153,12 @@
       ],
       "blocked": [],
       "remaining": "Echten Touch-Scroll und Dokumentgleichheit nachweisen, Stylesheet-Hinweis klären.",
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "9c75a60132e7bf49cb374d102e1aff3a2cacf487",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht D-Dateien, 36 Urteile, Studio, Dokumentation, Browserwahl und alternative Tablet-Laufdaten geprüft. TS/Node-Gegenprobe reproduziert doppelte ID, BH statt HB und gleiches Endergebnis trotz entfallener Funktionen. Kein eigener Browserlauf. P011 K11 bleibt BLOCKED."
+      }
     },
     {
       "id": "A24-P017",
@@ -230,7 +245,7 @@
       }
     }
   ],
-  "next_step": "Mobile-Berichte und Register gegenprüfen, dann gesamte T02-Abnahme.",
+  "next_step": "Unabhängige Gesamtabschlussprüfung des T02-Standes.",
   "counts": {
     "packages": 8,
     "files": 15,
@@ -245,5 +260,14 @@
     "findings": 10,
     "P2": 7,
     "P3": 3
+  },
+  "limits": "P011 K11 offen. Shell 1259 nicht lokal, CDN 403. Zwölf Fälle auf Ersatz-Chromium 158 über zwei Läufe, Stylesheet-Hinweis offen. Puck 6/6 in Vitest, kein Nachweis realer Ereignisfolgen. Keine Live-, CI-, Deployment- oder zentrale Übernahmefreigabe.",
+  "continuity": "Temporäre Umgebung nach acht alternativen Browserfällen ausgefallen. Arbeitskopien aus D wiederhergestellt, Tablet separat 4/4. AC017-C neu ausgeführt. Kein Prüfer ausgefallen.",
+  "next": "Unabhängige Gesamtabschlussprüfung des T02-Standes.",
+  "register_review": {
+    "reviewer": "/root/review",
+    "commit": "52565d484a028fa922c81635fdd1e66e14e8ed55",
+    "result": "CROSS_CHECKED",
+    "scope": "15 Inventarzeilen, 8 Pakete, 10 neue Befunde und ein Vorgang. Korrektur von T02-A24-P013-F02 auf AC-T02-013-B und Querformatprofil bestätigt. Übrige Belege unverändert."
   }
 }
