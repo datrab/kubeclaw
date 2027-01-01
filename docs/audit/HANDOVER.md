@@ -4,7 +4,34 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Koordination · 01.01.2027 · Stand der verlinkten Commits
 
-**Phase 2 · 740/740 Pakete fachlich geprüft, 3’896/3’896 Pfade.** Die dezentrale Erstprüfung ist vollständig. Der zentrale Paketimport, die Nachträge und die unabhängige Gesamtabnahme stehen aus. [progress.json](progress.json) zählt weiterhin die zentral übernommenen Pakete. Keine Betriebsfreigabe. main unverändert bei 09a8fe8d2d75a5148c74cba195b39fff7728d0c5, D bleibt fest.
+**Phase 2 · 740/740 Pakete fachlich geprüft.** Die drei Nachträge sind als Eingabe für die [zentrale Konsolidierung, Schritt 3](phase2/auftraege/Abschluss.md) geeignet. Nur nach separatem Auftrag konsolidieren. Zentrale Paketregister und Originalurteile bleiben unverändert. Keine technische Gesamtfreigabe. Phase 3 ist vorbereitet und noch nicht gestartet.
+
+### Zentrale QA der Nachträge · 01.01.2027
+
+| Verbindlicher Lieferstand | geprüfter Commit | Umfang |
+|---|---|---|
+| [S6 R7 · d7303d80](https://github.com/datrab/kubeclaw/tree/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6) | [a7556b0d](https://github.com/datrab/kubeclaw/commit/a7556b0d510c92f9f56f2be3cc7751a3c55538b2) | 629 technische Schlüssel |
+| [S7 R5 · 2e985bcc](https://github.com/datrab/kubeclaw/tree/2e985bcc31e97eba3d21ee7c4d3df2bbcdf9ffc9/docs/audit/phase2/parallel/S7) | [0c478472](https://github.com/datrab/kubeclaw/commit/0c478472b85fe54bbacf5a8110e3b20051a9c27d) | 731 Pakete, 137 Empfehlungen |
+| [S8 R5 · e0f8cce7](https://github.com/datrab/kubeclaw/tree/e0f8cce74982a46c768cb21c37cccf79cd0bfcb5/docs/audit/phase2/parallel/S8) | [8118b4b5](https://github.com/datrab/kubeclaw/commit/8118b4b5c45059d76b5c35f1aa650b139a6eeeab) | A24, S6 R6 und S7 R4 |
+
+Grundlage [a24a6902](https://github.com/datrab/kubeclaw/blob/a24a6902f498ff9bfe798a00855d035c4ad8a8ed/docs/audit/HANDOVER.md), D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9, main 09a8fe8d2d75a5148c74cba195b39fff7728d0c5 separat. Alle drei Abschlussvergleiche zeigen ausschliesslich Status oder Schlussurteil. S8 bezog sich auf die Vorgängerrunden von S6 und S7. Die aktuellen Runden sind hier gesondert abgeglichen.
+
+- Über 29 status.json 731 eindeutige CROSS_CHECKED mit Gegenurteil plus neun zentrale Pakete. Fehlende Kriterienvektoren aus 86 Parallelberichten, zentrale Urteile aus neun Berichten gelesen. 3’896 verschiedene Inventarpfade, 1’068 Einheiten, 8’880 Originalbewertungen. Keine vollständige Wiederholung historischer Einzeltests.
+- S7 deckt alle 731 Parallelpakete mit passenden Pfadzahlen, review.commit und ursprünglichen BLOCKED-Kriterien ab. 1’090 eindeutige zugeordnete IDs inklusive Q039 im Bestand nachgewiesen. Alle 117 früheren Empfehlungen textgleich erhalten, 20 ergänzt. 24 KEEP, 48 IMPROVE, 42 REFACTOR, 2 REWRITE, 6 bedingte REMOVE und 15 VERIFY. Keine Löschfreigabe.
+- S8 erhält die 30 bisherigen Vorschläge unverändert. [R5-Register](https://github.com/datrab/kubeclaw/blob/e0f8cce74982a46c768cb21c37cccf79cd0bfcb5/docs/audit/phase2/parallel/S8/R5-Register.md) beim Import berücksichtigen. 32 neue A24-IDs und sieben paketübergreifende Verweise, Q013 bei P009, externe Schrift bei P012/K03. PRISM-SPIKE-BROWSER-PATH-001 einmal entscheiden. Lokale Browserkette nachgewiesen, visuelle Qualität separat. DELIVERY-E2E-001 weiterhin offen.
+- Eigene Gegenprobe AC-S8-R5-P018-REPLACE bestätigt. Node 24.24.0, D-Blobs spikes/prism/puck-adapter/src/{domain,adapter}.ts unverändert. Wie in [R5-T02](https://github.com/datrab/kubeclaw/blob/e0f8cce74982a46c768cb21c37cccf79cd0bfcb5/docs/audit/phase2/parallel/S8/R5-T02.md) bei replace mit content new ohne tone nach projectDocument → actionToOperation → applyOperation → projectDocument weiterhin tone red bei Revision 1. Explizites green ergibt green. Getrennte Ursache neben move bei P018/K06 und K11 aufnehmen und Rundlauf in P019 absichern. Kein neues K-Urteil und keine Aussage zur aktiven Studio-UI.
+
+**Rechenweg für die spätere Übernahme.** Alle 629 S6-Ausgangswerte passen zum Original. Aus S8 zuerst die 30 Vorschläge berücksichtigen. Gemeinsame Schlüssel nur einmal zählen. S6 R7 beantwortet sechs der 21 früheren S8-Fragen mit neuer Evidenz. Bei A18-P005, A17-P001, A18-P001 und A18-P006 jeweils K08 wieder PASS im geprüften Umfang. A22-P073/K08 von N/A auf PASS und A22-P077/K09 von N/A auf FINDING. K09 und K06 bei P077 sind dieselbe Ursache S6-R5-B02. Im lokalen Repair-Test mit einmaliger Verzögerung kann ein grüner Lauf zwei Commits erzeugen. Keine Hochrechnung auf den Produktivbetrieb.
+
+| Stand | PASS | FINDING | BLOCKED | N/A |
+|---|---:|---:|---:|---:|
+| Original unverändert | 4996 | 3018 | 609 | 257 |
+| S8 R5 ohne S6 R7 | 5059 | 3047 | 536 | 238 |
+| Projektion mit S6 R7 | 5064 | 3048 | 530 | 238 |
+
+Die letzte Zeile hat 118 vom Original abweichende Schlüssel. 529 offene S6-Fragen (32 P1, 103 P2, 116 P3, 278 P4) plus A01-P001/K08 separat. S6-Prioritäten sind Arbeitsprioritäten. Vor Vertragsübernahme insbesondere die 18 P1 aus D2 zur Ausführung und Identität klären. Nach der Konsolidierung unabhängige Schlussprüfung am festen Commit vor Freigabe der Querschnittsprüfung.
+
+### Vorherige Kontrollrunde · vor den drei Nachträgen
 
 ### Zentrale QA der sieben Lieferungen · 01.01.2027
 
@@ -28,7 +55,7 @@ Alle sieben Schlussvergleiche enthalten nur Status oder Schlussurteil. A24 umfas
 
 **Rechnerischer Stand.** Original A01–A24 mit 4’996 PASS, 3’018 FINDING, 609 BLOCKED, 257 N/A. Bei Annahme der bisherigen Vorschläge 541 − 5 aus S6 R6 + 1 aus A24 = 537 BLOCKED. Mit AC-Z-A24-011 wären es 536 (5’059 PASS, 3’047 FINDING, 238 N/A). Unter den offenen Nachweisen sind 30 + 8 = 38 P1-Arbeitsprioritäten. Keine automatische Buchung. Die Browser- und Restore-Grenzen sowie die ausstehenden vollständigen Quellen- und Deklarationsprüfungen bleiben sichtbar.
 
-**Nächster Auftrag.** [Abschluss Schritt 2](phase2/auftraege/Abschluss.md) mit obigen Pins. S6 R7 übernimmt A23 und A24 sowie die S8-Nachweisfragen, S7 R5 und S8 R5 ergänzen A24. Danach separate zentrale Konsolidierung und unabhängige Schlussprüfung. Phase 3 bleibt gesperrt.
+Schritt 2 ist inzwischen abgeschlossen. Aktueller Stand und Folgeauftrag siehe oben.
 
 ### Vorherige Kontrollstände und Quellen bis A23
 
