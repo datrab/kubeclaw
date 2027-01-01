@@ -41,7 +41,7 @@
       "criteria": [
         "PASS",
         "FINDING",
-        "BLOCKED",
+        "PASS",
         "FINDING",
         "FINDING",
         "PASS",
@@ -54,11 +54,9 @@
       ],
       "evidence_commit": null,
       "review": null,
-      "blocked": [
-        "K03"
-      ],
+      "blocked": [],
       "restfragen": [
-        "Originalkorpus und autorisierte Vor-v3-Baseline für AC-A24-P020-03?"
+        "Welche externen Aufrufer benötigen den alten Reproducer?"
       ]
     },
     {
@@ -95,9 +93,9 @@
     "text_lines": 1530,
     "criteria": 24,
     "findings": 9,
-    "PASS": 7,
+    "PASS": 8,
     "FINDING": 16,
-    "BLOCKED": 1,
+    "BLOCKED": 0,
     "N/A": 0
   },
   "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
