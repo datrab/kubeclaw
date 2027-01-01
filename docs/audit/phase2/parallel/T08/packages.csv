@@ -1,7 +1,11 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
 A23-P003,A23,Artefakte · scripts/docs-reader,1,1455,55378,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P003.md,
+A23-P012,A23,docs/extend,4,1958,121326,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P012.md,
 A23-P025,A23,docs/reference,2,160,31140,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P025.md,
 A23-P031,A23,docs/reference,1,1466,172176,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P031.md,
+A23-P038,A23,docs/reference,1,588,63003,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P038.md,
 A23-P044,A23,docs/reference,1,1692,1752172,SLICE,10,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P044.md,
 A23-P054,A23,docs/status/evidence,5,593,22770,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P054.md,
 A23-P061,A23,docs/understand,5,1649,116446,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P061.md,
+A23-P069,A23,docs/understand,4,2113,127716,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P069.md,
+A23-P076,A23,docs/use,6,2370,144798,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T08/A23-P076.md,
