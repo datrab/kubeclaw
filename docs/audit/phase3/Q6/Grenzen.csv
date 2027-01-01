@@ -1,0 +1,165 @@
+source,key,priority,Q6_Leserbezug,Folgebereich,nicht_ableiten_oder_zu_pruefen
+findings,Q001,P0,Q6-D19,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Stichtag und Folgetag für Standard und HTTP getrennt prüfen
+findings,Q002,P1,Q6-C10,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Alle Leser und Erzeuger in frischem Checkout nachweisen
+findings,Q003,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC09-C fehlende Deklaration und roter Test ergeben request_fix
+findings,Q004,P1,Q6-C01,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Beide Graphen und ihre Commit-Bindung nachweisen
+findings,Q005,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC09-C advisory_failure als passed=true und skipped im selben Zweig
+findings,Q006,P1,Q6-R03,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Erstlauf und Retry auf wirksames Budget prüfen
+findings,Q007,P1,Q6-R23,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Gegenprobe über mehrere Module inklusive Budgetgrenze
+findings,Q014,P1,Q6-R04,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Finalstufen und Blueprint mit Replay prüfen
+findings,Q015,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Umgeordnete YAML-Felder in beiden Pfaden vergleichen
+findings,S1-A17-P014-F01,P1,Q6-C14,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC17-14-C
+findings,S1-A20-P027-F01,P1,Q6-C20,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-027-A/B
+findings,S1-A10-P001-F01,P1,Q6-R04,Q2,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · A10-P001-AC02/03 auf Nova, EACCES bei kill im Outputlimit"
+findings,S1-A14-P001-F01,P1,Q6-D19,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC03 gegen beide Kopierlisten
+findings,S1-A12-P005-F01,P1,Q6-C13,Q4,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC125-B, Z633–698 und 827–857"
+findings,S1-A13-P005-F01,P1,Q6-R14,Q2,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC135-C, P14–38 und 80–96"
+findings,S1-A13-P007-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC137-B und P177–181
+findings,S2-A03-P004-F01,P1,Q6-R23,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Zwei Modulstände bei gleicher Policy
+findings,S2-A03-P009-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC09-C Versuch completed mit skipped und 0 ausgeführten Fällen durch Import und Gate
+findings,S2-A04-P019-F01,P1,Q6-R23,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC19-A execute mit Originalcheckpoint und zweitem Versuch
+findings,S2-A15-P014-F01,P1,Q6-R21,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC1 0/180/360 Tage und AC2 Rücknahme
+findings,S2-A20-P013-F01,P1,Q6-R02,Q4,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC013-D, networkpolicy.yaml:97–107,172 ff."
+findings,S2-A21-P110-F01,P1,Q6-C17,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC110-B2
+findings,S2-A10-P004-F01,P1,Q6-R04,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-P004-02
+findings,S2-A12-P015-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC15-C
+findings,S2-A14-P005-F01,P1,Q6-C11,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC05-B
+findings,S2-A14-P007-F01,P1,Q6-C11,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC07-A
+findings,S2-A11-P013-F01,P1,Q6-R09,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC13-1
+findings,S2-A11-P013-F02,P1,Q6-R12,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC13-2
+findings,S2-A12-P007-F02,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC07-J
+findings,S2-A12-P008-F01,P1,Q6-C22,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC08-D
+findings,S2-A12-P008-F02,P1,Q6-D18,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC08-C
+findings,S2-A13-P002-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC02-B
+findings,S2-A13-P003-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC03-B
+findings,S2-A13-P010-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC13-10C
+findings,S3-A04-P005-F01,P1,Q6-D21,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Buildargumente mit und ohne explizites rootDir vergleichen
+findings,S3-A04-P006-F01,P1,Q6-D21,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · --check vor und nach lokaler Erzeugung
+findings,S3-A07-P001-F01,P1,Q6-C04,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC07-B 2/2 nach zwei Schlüsseln
+findings,S3-A08-P003-F02,P1,Q6-C03,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Nach erfolgreichem Sync einmal werfen
+findings,S3-A08-P003-F03,P1,Q6-C01,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Approval-Test auf 24 und 26
+findings,S3-A20-P018-F01,P1,Q6-D23,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC18-D
+findings,S3-A20-P036-F02,P1,Q6-C20,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Gewählte Volumes mit Renderer vergleichen
+findings,S3-A21-P003-F01,P1,Q6-C17,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · D previous mit git add-Liste vergleichen
+findings,S3-A21-P116-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · npm ci und Generator --check
+findings,S3-A10-P002-F03,P1,Q6-R04,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · E Original unter Nova
+findings,S3-A14-P009-F01,P1,Q6-D19,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · C Direktaufruf mit leerem Inventar
+findings,S3-A12-P010-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · D/E blocking ohne Coverage
+findings,S3-A13-P009-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · B failures=1 und ein positiver Fall
+findings,S3-A13-P012-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · B date-time und astrales Zeichen
+findings,S4-A04-P013-F01,P1,Q6-C14,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC13-O
+findings,S4-A04-P002-F02,P1,Q6-D21,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC42-G-Linux
+findings,S4-A16-P005-F01,P1,Q6-C19,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC165-P
+findings,S4-A16-P005-F02,P1,Q6-C03,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC165-M
+findings,S4-A08-P001-F01,P1,Q6-C03,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC0801-L
+findings,S4-A20-P005-F02,P1,Q6-D15,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC2005-R
+findings,S4-A21-P111-F01,P1,Q6-C18,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC21111-O
+findings,S4-A21-P010-F01,P1,Q6-C17,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-W
+findings,S4-A12-P006-F01,P1,Q6-C13,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC1206-J
+findings,S4-A12-P013-F01,P1,Q6-D21,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC1213-B · skills/nova/plugins/buster-quality-gate/src/stage.ts:1
+findings,S4-A14-P002-F01,P1,Q6-D19,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC1402-S
+findings,S5-A08-P002-F01,P1,Q6-C03,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC1
+findings,S5-A20-P004-F01,P1,Q6-R01,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC04-A/C
+findings,S5-A20-P016-F01,P1,Q6-C22,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC16-B
+findings,S5-A21-P108-F01,P1,Q6-D16,Q4,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC108-B, nur lokale Aufzeichnung."
+findings,S5-A12-P004-F01,P1,Q6-C22,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC04-B
+findings,T01-A22-P085-F01,P1,Q6-C10,Q3,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-085-1 muss mit versionierten Eingaben bis zur Auswertung gelangen
+findings,T01-A22-P107-F01,P1,Q6-D13,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC107-3
+findings,T01-A22-P107-F02,P1,Q6-R04,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC107-4
+findings,T02-A22-P112-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-112-B
+findings,T03-A22-P086-F04,P1,Q6-C22,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC86-E
+findings,T03-A22-P111-F01,P1,Q6-C17,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC111-D sechs Kombinationen
+findings,T03-A22-P139-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-139-3 prüft drei Übergaben
+findings,T04-A22-P128-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC01 und isolierte Einzeländerung AC02 vergleichen.
+findings,T05-A22-P092-F01,P1,Q6-R17,Q2,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC092-C, buildRequest mit zwei und vier Argumenten sowie gültigen und falschen Beleg-IDs"
+findings,T05-A22-P092-F02,P1,Q6-R18,Q2,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC092-D, Manifestbaum und --check vor und nach kontrollierter Erzeugung"
+findings,T05-A22-P133-F01,P1,Q6-R14,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-133b gemischte Resultate
+findings,T05-A22-P098-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-098b Zweige und README vergleichen
+findings,T05-A22-P090-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC090-B
+findings,T06-A22-P091-F01,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC091-1
+findings,T06-A22-P091-F02,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC091-2 und AC091-3
+findings,T07-A22-P106-F02,P1,Q6-D24,Q2,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC106 im Paketbericht
+findings,T07-A22-P110-F02,P1,Q6-C04,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC110 im Paketbericht
+findings,T08-A22-P093-F01,P1,Q6-C18,Q4,"Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · 48 Manifeste nach Typ und globaler Adapter-ID zählen, beide Assertions gegenprüfen"
+findings,T08-A22-P094-F02,P1,Q6-C01,Q1,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · Exit 0 und 1 gegen Timeout ohne Ausgabe vergleichen
+findings,T05-A23-P029-F03,P1,Q6-D16,Q4,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · deploy.sh:2763–77 und 2811–35 statisch gegen Z69 und 11910
+findings,T05-A23-P051-F01,P1,Q6-D18,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · retain_days=2 ohne ACK an Tag 1 und 2 prüfen
+findings,T05-A23-P064-F01,P1,Q6-D17,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · S09 und Z1419 gegen Laufablage und AC-T05-051
+findings,S6-R6-F01,P1,Q6-D22,Q5,Keine Abnahme aus dem Leserbeleg. Gegenprobe am Ursprung erforderlich · AC-R6-A15-P017-K06 · Digest gegen ENOENT
+Restfragen,A03-P003/K08,Arbeit P1 D4,Q6-C14,Q5,"Rohdaten nicht in einen gemeinsam lesbaren Ereignisvertrag aufnehmen · Zwei synthetische Leser erhalten je Stream nur die freigegebenen Felder, null private Treffer im eingeschränkten Profil"
+Restfragen,A04-P012/K08,Arbeit P1 D2,Q6-R06,Q4,"Kein fremder Code im Prozess des Controllers · Im eigenen delegierten Pool liegt das Kind vor Arbeitsbeginn in der zugewiesenen Gruppe, ohne Zuweisung starten null Operationen"
+Restfragen,A05-P005/K06,Arbeit P1 D1,Q6-R23,Q1,"Ungeklärte Versuche sperren und vor Retry abgleichen · Nach Unterbrechung zwischen Reservierung, Spawn und Archiv genau ein Besitzer, keine parallele Wirkung, Abschluss erst nach leerer Gruppe"
+Restfragen,A05-P005/K08,Arbeit P1 D2,Q6-R02,Q4,"Den nativen Launcher nicht als Isolation voraussetzen · Passende Testidentität startet genau einen Prozess, abweichende Zuordnung keinen, Endzähler und Beleg betreffen denselben Versuch"
+Restfragen,A07-P005/K08,Arbeit P1 D1,Q6-R23,Q1,"Automatische Wiederfreigabe bis zur eindeutigen Bindung aussetzen · Im Originaljournal genau eine zusätzliche Reparatur bei identischer Freigabe, null bei falschem Aussteller oder veraltetem Ledger, auch nach Neustart"
+Restfragen,A08-P003/K08,Arbeit P1 D2,Q6-R02,Q4,"Betroffenen Registrierungspfad nicht als wirksame Rollengrenze übernehmen · Auf dem Pin führt eine gültige Anfrage zu einem POST mit vorangehendem Wait, ein fremdes Ziel oder ein falscher Issuer zu null weiteren POSTs"
+Restfragen,A09-P006/K06,Arbeit P1 D1,Q6-C03,Q1,"Wiederaufnahme und Zuständigkeit vor Protokollwahl festlegen · Vor POST und nach verlorener Antwort abbrechen, je Fall ein eindeutiger Endentscheid, höchstens eine Wirkung und identisches Replay"
+Restfragen,A09-P012/K08,Arbeit P1 D2,Q6-C01,Q1,"Autoritätsgrenze vor Wahl des Importmodells bestimmen · Identisches Projekt gegen zwei Testrepos prüfen, ein erlaubtes Ziel und null Änderungen am gesperrten"
+Restfragen,A09-P012/K09,Arbeit P1 D5,Q6-C01,Q1,"Parallelitätsgrenze nach Konflikt- und Kostennachweis festlegen · Gleich geformte Runs mit zwei unabhängigen und einem abhängigen Modul vergleichen, identische Revision, null Konflikte und Queuezeit, Retries und Spitzen-RSS im vereinbarten Budget."
+Restfragen,A12-P004/K08,Arbeit P1 D2,Q6-R15,Q4,"Delegation und Workerrechte verbindlich zuordnen. · Zwei isolierte Testjobs und eine verweigerte Identität auswerten, getrennte Zuordnung und null Prozess- oder Verzeichnisreste verlangen."
+Restfragen,A12-P005/K08,Arbeit P1 D2,Q6-C13,Q4,"Durchsetzung beim Broker oder Job verbindlich zuordnen. · Zwei Testidentitäten, korrekte und abgelaufene Lease, genau ein zulässiger Lesezugriff und null fremde Zugriffe."
+Restfragen,A13-P004/K06,Arbeit P1 D1,Q6-C18,Q4,"Abgleich vor neuem Versuch verlangen. · In isolierter Registry Bestätigung nach Push unterbrechen, vor Wiederholung Digest und Tags abgleichen, genau einen freigegebenen Stand und keine unerklärten Reste verlangen."
+Restfragen,A13-P014/K08,Arbeit P1 D2,Q6-C22,Q4,"Brokervertrag vor Architekturfreigabe festlegen. · Für denselben Testlauf zwei freigegebene Brokerprotokolle vergleichen, erlaubte Übergabe einmal und abgewiesene ohne Ausführung belegen."
+Restfragen,A13-P015/K06,Arbeit P1 D5,Q6-C17,Q4,"Neubewertung von Wiederholung trennen. · Zwei versionierte Beobachtungen derselben Lease zuordnen, ursprünglichen Digest behalten und Abweichung explizit melden."
+Restfragen,A16-P001/K08,Arbeit P1 D2,Q6-R02,Q4,"Zielauswahl zentral prüfen und keine freie Weiterleitung zulassen · Mit zwei echten Testrollen dieselbe Zielmatrix am Adapter prüfen, genau eine erlaubte Zustellung und null Zustellungen an gesperrte Ziele"
+Restfragen,A16-P002/K06,Arbeit P1 D1,Q6-C14,Q5,"Unklare Wirkung als eigenen Zustand persistieren · Observer nach Senden vor Empfang der Antwort neu öffnen, kein zweiter POST ohne Statusabgleich und kein erledigter Checkpoint bei unklarer Wirkung"
+Restfragen,A16-P003/K09,Arbeit P1 D2,Q6-R19,Q3,"Keine unbeschränkten Agenteneingaben, Bytelimit allein reicht nicht · In B-Prompt nimmt Heap bei 4 Mio. Zeichen trotz maxBytes 4 um mehr als 5 MB zu. Vor Übernahme Eingangsgrenze und Spitzenbedarf messen."
+Restfragen,A16-P004/K08,Arbeit P1 D2,Q6-R01,Q4,"Dispatcher nur für explizite Rollen und Ziele vorsehen · Je zwei Rollen und Ziele über das Gateway, je erlaubtem Fall eine Quittung mit Run und Versuch, sonst keine Wirkung"
+Restfragen,A17-P008/K08,Arbeit P1 D4,Q6-C14,Q5,"Rohdaten standardmässig aus dem Betriebsstrom heraushalten · Im Testgateway kommt der synthetische Marker nur beim berechtigten Rohdatenleser an, nicht beim Diagnoseprofil oder nach Entzug"
+Restfragen,A20-P004/K08,Arbeit P1 D1,Q6-R01,Q4,"Gemeinsame Volumes nicht als Schreibsperre behandeln · Zwei gleichzeitig zugelassene Testinstanzen schreiben getrennt oder nur der aktuelle Besitzer kann schreiben, alter Besitzer nach Wechsel wirkungslos"
+Restfragen,A20-P015/K11,Arbeit P1 D3,Q6-R23,Q1,"Keine automatische erneute Mutation ohne Rücklesung · Antwort nach dauerhaftem Patch verlieren, danach identische Lease-UID, Generation und Entscheidung bei Nova lesen, genau ein Patch und eine Quittung"
+Restfragen,A21-P002/K08,Arbeit P1 D6,Q6-C18,Q4,"Freigabeinstanz und Zielrechte vor Workflowwahl klären · Bereinigte Belege einer erfolgreichen Tokenstufe im erlaubten Repo und abgelehnter Fremdfreigabe prüfen, null Freigaben ausserhalb des Ziels"
+Restfragen,A21-P118/K06,Arbeit P1 D3,Q6-D22,Q5,"Speicher- und Wiederherstellungsvertrag vor Rendererwahl festlegen · RWOP und Abbruch mit synthetischem Bestand prüfen, kein zweiter Schreiber und Wiederherstellung exakt des letzten vollständigen Stands"
+Restfragen,A22-P069/K08,Arbeit P1 D5,Q6-C17,Q4,Kein Import ohne verifizierte Herkunft und Inhalt · Fehlendes Manifest verhindert eine echte Ablehnung am Leser. Mit falschem Commit und Hash getrennt wiederholen.
+Restfragen,A22-P085/K08,Arbeit P1 D2,Q6-D24,Q2,"Fremdausführung bis zur Klärung isoliert halten. · Originalprobe mit zugelassenem Start, verweigerten Operationen, korrekten Fehlercodes und ohne späte Marker abschliessen."
+Restfragen,A22-P086/K08,Arbeit P1 D2,Q6-D24,Q2,"Keine gemeinsame Schreibrolle voraussetzen. · Autorisierte Belege derselben Revision für eigenen Auftrag, abgelehnten Fremdzugriff und bestätigten Abbau vergleichen."
+Restfragen,A22-P090/K08,Arbeit P1 D2,Q6-C18,Q4,"Externe Freigabe bis zur Klärung sperren. · Alte und neue Owner-ID vergleichen, alte Freigabe ohne Fremdwirkung abweisen und neue Lease nachweislich entfernen."
+Restfragen,A22-P093/K08,Arbeit P1 D2,Q6-C18,Q4,"Keine gemeinsame Ausführung ungeklärter Rollen. · Gate und isolation-kernel mit getrennten IDs, erlaubter Arbeit, dokumentierten Verweigerungen und null Restprozessen."
+Restfragen,A22-P094/K08,Arbeit P1 D2,Q6-C01,Q1,"Manifestprüfung nicht als Laufzeitfreigabe werten. · provider-semantics-remediation mit null Kontakten bei Ablehnung und einem erlaubten Loopback-Aufruf, Ursachen getrennt."
+Restfragen,A22-P109/K08,Arbeit P1 D2,Q6-C18,Q4,"Keine Freigabe aus lokaler Vorbereitung. · Erlaubtes und verweigertes Ziel mit identischer Eingabe, nur ein autorisierter Start und korrelierter Beleg."
+Restfragen,A22-P133/K08,Arbeit P1 D2,Q6-R14,Q2,Manifest nicht als unabhängige Freigabe verwenden. · An gleicher Revision legitimen Zugriff und konkrete Ablehnung mit Run-ID belegen.
+Restfragen,A22-P147/K08,Arbeit P1 D2,Q6-C22,Q4,"Keine Zusage zur gemeinsamen Hostnutzung. · Delegierten Scope mit gültiger Identität aufnehmen, unerlaubte Zuordnung ablehnen und leeren Endzustand belegen."
+issue-links,PCR-BUSTER-ENGINE-001,in-progress,Q6-R14,Q2,Providerprozess und ausgelagerte Capability getrennt messen und gegen Gesamtlimit halten.
+issue-links,PCR-BUSTER-ENGINE-004,partially-implemented,Q6-D18,Q5,"Restart nach Terminaleintrag ohne Stillstandsnachweis, verbliebene Arbeitskopie prüfen."
+issue-links,PCR-OBS-002,partially-implemented,Q6-C14,Q5,Retirement nach Bestätigung über alle Stores samt Cursor nachweisen.
+issue-links,IFR-21-001,in-progress,Q6-C17,Q4,Zwei saubere Builds mit gleichen Pins und SBOM vergleichen.
+issue-links,IFR-29-001,open,Q6-C08,Q4,Öffentliches Beispiel ohne lokale Overrides rendern und Herkunft aller Pflichtwerte vergleichen.
+issue-links,IFR-04-001,open,Q6-C20,Q4,Zugriff und Wiederherstellung bei Ausfall des externen Kontrollwegs belegen.
+issue-links,IFR-10-001,open,Q6-C24,Q4,Pro Job Ressourcenzuordnung und Ende nach Cancel nachweisen.
+issue-links,IFR-01-001,open,Q6-C23,Q4,Leeren Host bis Restore mit vollständigen Voraussetzungen prüfen.
+issue-links,IFR-02-001,open,Q6-C22,Q4,Einzelknoten-Migration und Rückkehr bei fehlender API-Verbindung im Labor prüfen.
+issue-links,IFR-06-001,open,Q6-C17,Q4,"Persistenz, Zertifikatslaufzeit und Wiederaufnahme nach Serververlust belegen."
+issue-links,IFR-16-001,open,Q6-C20,Q4,"Anforderungen inkl. Sidecars, PVC, Buildcache und temporären Disks unter Last addieren."
+issue-links,IFR-26-001,in-progress,Q6-D22,Q5,Saubere Wiederherstellung inklusive DB und Objektbezügen prüfen.
+issue-links,IFR-28-001,open,Q6-C20,Q4,Unabhängigen Wiederaufbau ohne laufenden Ops-Pod belegen.
+issue-links,GITHUB-7,open,Q6-C17,Q4,Neueste Ergebnisse den ausgewählten Digests zuordnen. Offenstatus allein beweist keinen Fehler.
+issue-links,DOC-AP03-GITOPS-001,open,Q6-D23,Q4,"Branch, ausgewählten Commit und gesundes Ende derselben Synchronisation verbinden."
+issue-links,DOC-AP04-PREFERENCE-001,open,Q6-R21,Q3,Entscheidungsstatus klären und Score nach 0 und 180 Tagen vergleichen.
+issue-links,DOC-AP08-BOUNDARY-CHECK-001,open,Q6-D21,Q3,Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
+issue-links,DOC-AP08-EFFECT-RECONCILIATION-002,open,Q6-C03,Q1,Für jeden Adapter unterstützten Receipt-Import und sichere Fortsetzung nachweisen.
+issue-links,DOC-AP08-RUNTIME-CHECKS-003,open,Q6-R14,Q2,"Runner, Reportadapter, Bundle-Isolation und Publisher getrennt auf unterstütztem Host prüfen."
+issue-links,DOC-AP08-PRISM-TOOL-LIMITS-004,open,Q6-R20,Q3,"Gesamtdeadline, Abbruch und maximale Antwortgrösse je Tool inklusive Gateway testen."
+issue-links,PRISM-SPIKE-BROWSER-PATH-001,open,Q6-D27,Q3,"D lokal bestätigt, 1228-Vorgabe überholt (T04-A23-P080-F02). A24-P012/K03 externe Inter-Schrift, Layout, Touch und visuelle Qualität separat abnehmen. S8 R5-T02 und R5-T03."
+issue-links,NOVA-PLATFORM-TIMEOUT-RANGE-001,open,Q6-C12,Q4,"Parser, wirksame Obergrenze und Timeout am Grenzwert prüfen."
+issue-links,CILIUM-POLICY-EMPTY-001,open,Q6-C22,Q4,Realisierte Policy und erlaubte sowie verweigerte Flüsse im isolierten Setup nachweisen.
+issue-links,PRISM-LEASE-PROFILE-001,open,Q6-R20,Q3,"Gerendertes Schema, Admission, tatsächliches Volume und Cleanup prüfen."
+issue-links,PRISM-NOVA-NOTIFICATION-001,open,Q6-C03,Q1,Vollständige Nachricht gegen Adapter und Wait-ID im Test prüfen.
+issue-links,DELIVERY-PREP-001,open,Q6-C01,Q1,Zwei verschieden benannte Repos mit gestattetem und verweigertem Zugriff vergleichen.
+issue-links,DELIVERY-E2E-001,open,Q6-C18,Q4,Freigabe-Digest bis zur extern beobachteten Funktion derselben Revision verfolgen. Offen. Lokale Spike-Proben und historische Releases ersetzen den durchgängigen Beleg nicht.
+issue-links,DELIVERY-ESO-001,in-progress,Q6-C17,Q4,Isolierte Rotation und Ablehnung fremder Secret-Referenzen belegen.
+issue-links,DELIVERY-APP-001,in-progress,Q6-R01,Q4,"Jede Rolle bis zum tatsächlich gewählten Broker prüfen, vor Umstellung Login entfernen."
+issue-links,DELIVERY-OBS-001,open,Q6-C04,Q5,"Retry, Pause und Resume gegen ursprünglichen Auftrag in ClawDeck abgleichen."
+issue-links,DELIVERY-BLUEPRINT-001,open,Q6-C05,Q3,Eignung zweier Blueprint-Varianten aus denselben Kriterien reproduzierbar entscheiden.
+issue-links,DELIVERY-COST-001,open,Q6-R13,Q2,Last und Leerlauf pro Dienst vor Konsolidierung vergleichen.
+issue-links,DELIVERY-ROLES-001,open,Q6-R01,Q4,Effektive Rechte je Rolle und getrennte Identitäten mit Negativtests vergleichen.
+issue-links,DELIVERY-REFS-001,open,Q6-R23,Q1,Abruf exakt dieser Revision aus frischem Worker ohne lokales Repo nachweisen.
+issue-links,DELIVERY-CACHE-001,open,Q6-C03,Q1,"Cachetreffer, unabhängige Worktrees, Abbruch und Bereinigung getrennt testen."
+issue-links,DELIVERY-OUTPUTS-001,open,Q6-R07,Q2,"Produzent, Attempt, Digest und unabhängigen Abruf beider Ergebnisse belegen."
+issue-links,DELIVERY-PARALLEL-001,open,Q6-C17,Q4,"10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast messen."
+issue-links,DELIVERY-CUTOVER-001,open,Q6-C17,Q4,"Erst nach nachgewiesener Remote-Revision, Brokerbetrieb und Rückweg Altpfade ausmustern."
+issue-links,REGISTRY-TLS-001,open,Q6-C20,Q4,Nach vertrauenswürdiger HTTPS-Verbindung und erfolgreichem Digest-Scan Ausnahme entfernen und Ablehnung unsicherer Konfiguration testen.
+Empfehlungen,J27,REMOVE bedingt,Q6-D11,Q3,Pflichtrezepte erst nach wirksamer Ersatzprüfung und Aktualisierung aller Aufrufer lösen.
+Empfehlungen,L02,REMOVE bedingt,Q6-R19,Q3,Prompt-Format erst nach Abgleich aller externen Empfänger und Grössenlimits ablösen.
+Empfehlungen,L09,REMOVE bedingt,Q6-C10,Q3,Alte Suite erst nach unabhängiger Zuordnung aller Pflichtfälle und lokaler Typen ablösen.
+Empfehlungen,L14,REMOVE bedingt,Q6-R07,Q3,Vor Zusammenlegung beider Resolver dieselben gültigen und fehlenden Review-Verzeichnisse prüfen.
+Empfehlungen,L20,REMOVE bedingt,Q6-D12,Q3,Feldverträge und unabhängige Prüfung gegen beide tatsächlichen Helfer vor Entfall des Volltextabgleichs sichern.
+Empfehlungen,L27,REMOVE bedingt,Q6-R24,Q3,PR13-Historie nur nach Klärung externer Verweise archivieren. Keinen Patch über D legen.

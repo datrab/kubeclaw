@@ -1,0 +1,119 @@
+key,von,nach,S6,S8,direct,Bezug
+A03-P016/K11,BLOCKED,FINDING,13,,,"Korrelation, Hülle und Bundle-Modelle · R2-B02 S5-A03-P028-F03 · node.md"
+A03-P017/K05,BLOCKED,PASS,14,,,Drei Bundle-Schemas und Ereignismodelle · R2-B02 · node.md
+A03-P017/K11,BLOCKED,FINDING,15,,,Drei Bundle-Schemas und Ereignismodelle · R2-B02 S5-A03-P028-F03 · node.md
+A03-P019/K07,BLOCKED,FINDING,16,,,"Telemetrie v1 · Projektion, Betriebsdaten und Agentenereignisse · S6-L01 · diagnostics.md"
+A04-P011/K02,BLOCKED,PASS,33,,,Plattform und gemeinsame JSON-Veröffentlichung · runtime-r2.md R2-H3 · node.md
+A04-P011/K05,BLOCKED,PASS,34,,,Plattform und gemeinsame JSON-Veröffentlichung · runtime-r2.md R2-H3 · node.md
+A04-P011/K06,BLOCKED,PASS,35,,,Plattform und gemeinsame JSON-Veröffentlichung · R4-B4 · node.md
+A04-P011/K10,BLOCKED,PASS,37,,,Plattform und gemeinsame JSON-Veröffentlichung · R4-B4 · node.md
+A04-P012/K05,BLOCKED,PASS,40,,,Isolierte Ausführung ·  · followup.md
+A04-P014/K05,BLOCKED,PASS,47,,,Lokale Installation externer Pakete ·  · node.md
+A04-P014/K06,BLOCKED,FINDING,48,,,Lokale Installation externer Pakete · S6-N01 · node.md
+A04-P015/K10,BLOCKED,PASS,50,,,Linux-Prozessgruppen · R4-B3 · Originalbericht und README.md
+A04-P015/K11,BLOCKED,PASS,51,,,Linux-Prozessgruppen · R4-B3 · Originalbericht und README.md
+A04-P020/K03,BLOCKED,FINDING,56,,,SDK-Testhelfer · AC420-C · node.md
+A04-P023/K05,BLOCKED,PASS,59,,,Command Runner ·  · decoder.md
+A07-P002/K10,BLOCKED,PASS,81,,,skills/common/plugins/state-store · R3-N2 · node.md
+A09-P008/K09,N/A,BLOCKED,617,16,,Anwendbar. map und join halten alle Quellen gleichzeitig vor. Der 25-Minuten-Job begrenzt keine Speicherspitze. Runner Baumgrenze · AC-R7-REST · replay-r7.md
+A09-P010/K09,N/A,BLOCKED,618,17,,"Anwendbar. Aufwand wächst mit dem gesamten Baum und grösster Quelle, ohne eigene Frist im seriellen npm-Aufrufer. Runner Baumgrenze · AC-R7-REST · replay-r7.md"
+A11-P012/K06,BLOCKED,PASS,364,,Q6-R08,Review-Bundle und Bericht · R4-E1 · replay-r4.md
+A12-P002/K03,BLOCKED,PASS,367,,Q6-C13,Buster-Paketauflösung · R4-B1 · replay-r4.md
+A12-P002/K10,BLOCKED,PASS,369,,Q6-C13,Nachweis des Buster-Starts · R4-B1 · replay-r4.md
+A12-P005/K04,BLOCKED,FINDING,371,,Q6-C22 Q6-R15,Prozesssteuerung Kubernetes-Fixture · R4-B5 · replay-r4.md
+A12-P007/K09,BLOCKED,FINDING,374,,Q6-C15 Q6-C16 Q6-D17 Q6-D18,Snapshot nach Abbruch · R4-B7 · replay-r4.md
+A12-P009/K10,BLOCKED,PASS,377,,,Prozessgruppenprüfung · R4-B3 · replay-r4.md
+A12-P012/K06,BLOCKED,PASS,378,,Q6-R14,Gate-Schreiben und Bewertungsauftrag · R4-E2 · linux-r4.md replay-r4.md
+A13-P009/K08,BLOCKED,PASS,381,,,JUnit-Leser im Worker · R4-B6 · replay-r4.md
+A14-P005/K09,BLOCKED,PASS,393,,Q6-D06,Abbruchgrenze des Lint-Adapters · R4-B8 · replay-r4.md
+A14-P005/K12,BLOCKED,PASS,394,,Q6-D06,Lint-Abbruchdokumentation · R4-B8 · replay-r4.md
+A14-P007/K06,BLOCKED,PASS,395,,Q6-D19,Prozessgruppe im Lint · R4-B2 · replay-r4.md
+A14-P007/K12,BLOCKED,PASS,397,,Q6-D19,Beschreibung der Abbruchgrenze · R4-B2 · replay-r4.md
+A14-P009/K06,BLOCKED,PASS,398,,,Lint-Beleg und Quittung · R4-E3 · linux-r4.md replay-r4.md
+A15-P001/K04,BLOCKED,PASS,89,,,Nova und Prism ·  · probes.md
+A15-P001/K06,BLOCKED,FINDING,90,,,Nova und Prism · S6-R01 · probes.md
+A15-P004/K05,BLOCKED,PASS,97,,Q6-D04 Q6-R20,Prism-Aufträge und Präferenzen ·  · prism.md
+A15-P006/K07,PASS,FINDING,,6,,Rankingerklärung beschreibt Treffer. Bei gebrochener Seitengrösse fehlen Abweisung oder Normalisierung und die Fehlerdiagnose.
+A15-P007/K05,BLOCKED,PASS,101,,,skills/prism/directions ·  · prism.md
+A15-P009/K03,BLOCKED,PASS,104,,,skills/prism/engine · R2-P1 · Originalbericht und README.md
+A15-P009/K08,BLOCKED,PASS,105,,,skills/prism/engine · R2-P1 · Originalbericht und README.md
+A15-P009/K10,BLOCKED,PASS,107,,,skills/prism/engine · R2-P1 · Originalbericht und README.md
+A15-P009/K12,BLOCKED,PASS,108,,,skills/prism/engine · R2-P1 · Originalbericht und README.md
+A15-P013/K01,PASS,FINDING,,10,,Die Zuständigkeit als Mapper stimmt. Die Aussage über zwei reine Funktionen geht zu weit. Ein Aufrufer kann spätere Ergebnisse beeinflussen.
+A15-P013/K02,PASS,FINDING,,11,,compact ist beim Folgeaufruf nicht auf 390 festgelegt. Derselbe gespeicherte Wert wird nach aussen gereicht.
+A15-P013/K05,PASS,FINDING,,12,,"Wiederverwendung setzt hier voraus, dass jeder Aufrufer den geteilten Wert unverändert lässt. Diese Kopplung fehlt in der Beurteilung."
+A15-P013/K08,N/A,FINDING,,13,,Keine lokale Autorisierung erforderlich. Die Isolation der Rückgabedaten ist wegen der gemeinsamen Tabelle trotzdem zu prüfen. Keine Aussage über produktive Mandantentrennung.
+A15-P017/K06,BLOCKED,FINDING,123,,Q6-D05 Q6-D20 Q6-R20 Q6-R21 Q6-R22,skills/prism/server · AC-R6-A15-P017-K06 S6-R6-F01 · replay-r6.md
+A15-P018/K06,BLOCKED,PASS,130,,Q6-R21,skills/prism/server · AC-R6-A15-P018-K06 · replay-r6.md
+A15-P022/K08,BLOCKED,PASS,141,,,"Studio · Navigation, Runden und Editor · R2-P2 R2-P3 R2-P5 · Originalbericht und README.md"
+A15-P023/K08,BLOCKED,PASS,143,,,"Prism Studio, Puck und isolierte Vorschau · R2-P2 · Originalbericht und README.md"
+A15-P023/K10,BLOCKED,PASS,145,,,"Prism Studio, Puck und isolierte Vorschau · R2-P2 R2-P4 · Originalbericht und README.md"
+A16-P002/K11,BLOCKED,PASS,163,,,Empfängerquittung und Operator-Tests · AC-R6-A16-P002-K11 · replay-r6.md
+A16-P003/K09,N/A,BLOCKED,619,18,Q6-R19,Bytegrenze nach JSON.stringify. Prompt-Budget · AC-R7-REST · replay-r7.md
+A17-P008/K10,BLOCKED,PASS,178,,Q6-C14 Q6-D10,OpenClaw Agent Observer · R2-O · linux.md modules.md
+A17-P008/K12,BLOCKED,PASS,179,,Q6-C14 Q6-D10,OpenClaw Agent Observer · R2-O · modules.md
+A17-P014/K10,BLOCKED,FINDING,180,,Q6-C04 Q6-D14,Nova · Zustellung und Wiederanlauf · R2-O2 S1-A17-P014-F01 · node.md
+A18-P011/K07,BLOCKED,PASS,200,,,kubectl im Ops-Image · R2-B07 · Originalbericht und README.md
+A18-P016/K09,BLOCKED,PASS,213,,,Hubble-CLI im MCP-Image · runtime-r2.md · Originalbericht und README.md
+A18-P018/K06,BLOCKED,FINDING,217,,Q6-C23,tools/ops-mcp/src · S6-C01 · linux.md
+A19-P008/K12,N/A,BLOCKED,609,1,,Die Neubauanweisung gilt auch für kubectl. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build kubectl · AC-R7-REST · replay-r7.md
+A19-P028/K12,N/A,BLOCKED,610,2,,Die Neubauanweisung gilt auch für rootlesskit. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build rootlesskit · AC-R7-REST · replay-r7.md
+A19-P030/K12,N/A,BLOCKED,611,3,,Die Neubauanweisung gilt auch für shfmt. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build shfmt · AC-R7-REST · replay-r7.md
+A19-P031/K12,N/A,BLOCKED,612,4,,Die Neubauanweisung gilt auch für tflint. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build tflint · AC-R7-REST · replay-r7.md
+A20-P006/K10,BLOCKED,PASS,311,,Q6-C21,Buster-Broker und Betriebshelfer · R3-N12 · build.md
+A20-P028/K11,BLOCKED,PASS,340,,,Plattformwerte und Verbraucher · R2-H1/H4 · Originalbericht und README.md
+A21-P008/K10,PASS,FINDING,,14,,"B/C tragen den Inventarvergleich. AC-E enthält jedoch einen Fehler im selben Kriterium. Das Löschen der bei Nova fehlenden Quelle verändert die aktive Auswahl nicht. Ein echter Commitwechsel scheitert in beiden Rollen. S1-A21-P008-F02, siehe M an P123. M 42166567be 23/4/6 49/6/7 17/3/7."
+A21-P016/K06,BLOCKED,FINDING,419,15,,Die acht Workflow-Pfade lassen die D-Codeauswahl im Index. Für aaee6ee9dd933af6833615fcd4f755d8909a7cf3 bleibt fd3bc48d statt 19e9d001. Mit neunter Datei kein Rest. Wiederanlauf offen. Rollback prism-cpu-headroom-20261027 · R4-G1 · replay-r4.md replay-r4.md
+A22-P008/K09,BLOCKED,FINDING,538,,Q6-C10,Cutover-Belege koordinieren · R5-B01 · replay-r5.md
+A22-P009/K08,BLOCKED,PASS,576,,,CLI-Datei übergeben · R5-C2 · replay-r5.md
+A22-P010/K08,BLOCKED,PASS,523,,,Leserpfade und symbolische Feldwerte · R5-A02 · replay-r5.md
+A22-P010/K11,BLOCKED,FINDING,524,,,Übergabe an Reader · R5-A02 · replay-r5.md
+A22-P011/K11,BLOCKED,FINDING,508,,,Parser an Referenzprüfung · R5-A03 · replay-r5.md
+A22-P015/K06,BLOCKED,FINDING,509,,,Lease-Freigabe nach Fehler · R5-A01 · replay-r5.md
+A22-P017/K10,BLOCKED,PASS,510,,,CRD-Archiv prüfen · R5-A04 · replay-r5.md
+A22-P019/K09,N/A,BLOCKED,620,19,,Fehlende Map verhindert die vier CLI-Aufrufe. CLI-Frist · AC-R7-REST · replay-r7.md
+A22-P022/K09,N/A,FINDING,,20,,Bei SIGTERM der isolierten Prozessgruppe bleibt values.yaml erhalten.
+A22-P022/K11,BLOCKED,PASS,540,30,,Beide Originaltests zusammen 7/7 ohne Skip mit Lockversion. Nur Übergang Bash zu Node zu js-yaml. Der nicht erkannte Argumenttausch bleibt K10. Bundle-Override und Feldleser · R5-B02 · replay-r5.md
+A22-P033/K06,BLOCKED,PASS,511,,,Warme Rollenklassifikation · R5-A05 · replay-r5.md
+A22-P033/K11,BLOCKED,PASS,512,,,Erkennung der Vorgängerrolle · R5-A05 · replay-r5.md
+A22-P037/K09,N/A,BLOCKED,621,21,,"20 MiB Ausgabepuffer, kein Helm-Timeout. Kindprozess Helm · AC-R7-REST · replay-r7.md"
+A22-P043/K09,N/A,BLOCKED,622,22,,Synchroner tar-Prozess ohne Timeout. Kindprozess tar · AC-R7-REST · replay-r7.md
+A22-P051/K06,BLOCKED,PASS,592,,,Supervisor wiederaufnehmen · R5-C1 · replay-r5.md
+A22-P051/K07,BLOCKED,PASS,593,,,Diagnose nach Doppelfehler · R5-C1 · replay-r5.md
+A22-P051/K08,BLOCKED,PASS,594,,,Laufenden Besitzer schützen · R5-C1 · replay-r5.md
+A22-P051/K11,BLOCKED,PASS,595,,,Endlichen Preflight bestätigen · R5-C1 · replay-r5.md
+A22-P054/K08,N/A,BLOCKED,623,23,,Physische Dateibindung ist eine Isolationsgrenze auch ohne Dienstrolle Altbaum Link · AC-R7-REST · replay-r7.md
+A22-P054/K09,N/A,BLOCKED,624,24,,"Direktaufruf besitzt Temp-Baum mit Kopie der Eingabemenge und wiederholten Vollprüfungen. Frühes ENOENT belegt nur den aktuellen Abbruch, keine Beherrschung bei vollständigen Eingaben. Altbaum Abbruch · AC-R7-REST · replay-r7.md"
+A22-P055/K11,BLOCKED,PASS,578,,,Service-Referenzen an Leser übergeben · R5-C5 · replay-r5.md
+A22-P059/K09,N/A,BLOCKED,625,25,,Produktermittlung bricht an Chart-Drift ab. Chart-Baum · AC-R7-REST · replay-r7.md
+A22-P065/K06,BLOCKED,PASS,580,,,Native Aufträge wiederaufnehmen · AC-R6-A22-P065-K06 · replay-r6.md
+A22-P066/K06,BLOCKED,PASS,557,,,Worker-Zustand nach Prozessende · R5-B03 · replay-r5.md
+A22-P067/K06,BLOCKED,PASS,567,,,Adapterwechsel über Locale-Grenzen · R5-B06 · replay-r5.md
+A22-P069/K08,N/A,BLOCKED,626,26,,Commit und Hash definieren eine Vertrauensgrenze. Manifestbindung · AC-R7-REST · replay-r7.md
+A22-P073/K08,N/A,PASS,627,27,,S8 durch R7 ersetzt. Host-Berechtigung · AC-R7-073 · replay-r7.md
+A22-P077/K06,BLOCKED,FINDING,542,,,Reparaturbudget nach Unterbrechung · R5-B10 · replay-r5.md
+A22-P077/K09,N/A,FINDING,628,28,,S8 durch R7 ersetzt. Git-Wiederanlauf · AC-R7-077 · replay-r7.md
+A22-P077/K11,BLOCKED,PASS,543,,,Nur gespeicherte Referenzen. K06 und K09 bleiben FINDING. Reparaturartefakte · R5-B10 · replay-r5.md
+A22-P078/K06,BLOCKED,PASS,526,,,Review-Checkpoint · R5-A06 · replay-r5.md
+A22-P078/K08,BLOCKED,PASS,527,,,Review-Schreibrecht · R5-A06 · replay-r5.md
+A22-P081/K06,BLOCKED,PASS,568,,,Atomare Projektpublikation · R5-B07 · replay-r5.md
+A22-P089/K06,BLOCKED,FINDING,569,,Q6-C12,Abbruch eines Reportadapters · R5-B08 R4-B7 · replay-r5.md
+A22-P092/K06,BLOCKED,PASS,546,,Q6-R17 Q6-R18,Checkpoint und CLI-Fortsetzung · R5-B05 · replay-r5.md
+A22-P101/K06,BLOCKED,FINDING,562,,,Prism-Rücksicherung · AC-R6-A22-P101-K06 S6-R6-F02 · replay-r6.md
+A22-P118/K08,N/A,BLOCKED,629,29,,Header für CSP und Framing bilden eine Ausgaberegel trotz fehlendem Login. Image-Routen · AC-R7-REST · replay-r7.md
+A22-P131/K10,BLOCKED,PASS,515,,,Prism-Archiv übertragen · R5-A07 · replay-r5.md
+A22-P134/K06,BLOCKED,PASS,552,,,Adapter und erneute Genehmigung · AC-R7-A22 · replay-r5.md
+A22-P134/K08,BLOCKED,PASS,553,,,Cleanup- und Operatorrechte · AC-R7-A22 · replay-r5.md
+A22-P136/K06,BLOCKED,PASS,571,,Q6-D17 Q6-D18,Jobkompaktierung und Crash-Replay · R5-B09 · replay-r5.md
+A22-P138/K06,BLOCKED,PASS,516,,,Effekte und Git wiederaufnehmen · AC-R7-A22 · replay-r5.md
+A22-P140/K06,BLOCKED,PASS,535,,,Zustellquittung bei Abbruch · R5-A08 · replay-r5.md
+A22-P142/K06,BLOCKED,PASS,585,,,Reparatur und Historienbeleg · AC-R7-A22 · replay-r5.md
+A22-P143/K06,BLOCKED,PASS,574,,,Review-Cache über Unterbrechungen · R5-B11 · replay-r5.md
+A22-P145/K09,BLOCKED,FINDING,599,,,Dispatch-Profile aufräumen · R5-C6 · replay-r5.md
+A22-P148/K06,BLOCKED,PASS,537,,,Journal und verspätete Autoren · R5-A08 · replay-r5.md
+A22-P149/K06,BLOCKED,PASS,554,,,Replay historischer Wirkungen · R5-B04 · replay-r5.md
+A22-P149/K11,BLOCKED,PASS,555,,,Journal-Adapter-Übergang · R5-B04 · replay-r5.md
+A22-P150/K06,BLOCKED,PASS,586,,,Review-Cache wieder öffnen · R5-C3 · replay-r5.md
+A23-P126/K11,BLOCKED,FINDING,606,,Q6-D30,Beide regulären Eingänge und alle 273 Schlüssel nach Korrektur testen. Helm-Helfer · AC-R7-126 · replay-r7.md
+A23-P129/K11,BLOCKED,FINDING,607,,Q6-C06 Q6-D01 Q6-D02 Q6-D03 Q6-D04 Q6-D05 Q6-D06 Q6-D07 Q6-D08 Q6-D10 Q6-D12 Q6-D20 Q6-D21,Drei Tag-Ziele. Vollständige Inhalts- und Zielprüfung nach Pinning offen. Quellen im Reader · AC-R7-129 · replay-r7.md
+A24-P011/K11,BLOCKED,PASS,608,,Q6-D26,"PRISM-SPIKE-BROWSER-PATH-001 lokal belegt, keine visuelle Abnahme. Mobile Editor · AC-R7-B · replay-r7.md"
