@@ -8,7 +8,7 @@
   "packages": [
     {
       "id": "A23-P002",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P002.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -27,7 +27,12 @@
       ],
       "blocked": [],
       "remaining": "Aktualität externer Werkzeuge und Plattformnachweise, siehe F01–03.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Lint-Generator und fehlender Lock. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P009",
@@ -115,7 +120,7 @@
     },
     {
       "id": "A23-P029",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P029.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -134,11 +139,16 @@
       ],
       "blocked": [],
       "remaining": "Externe Aliase, indirekte Aufrufe und reale Rolloutwirkung.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: 39 Kommandos, 266/254, 480/351/348 und teardown statisch. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P033",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P033.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -157,11 +167,16 @@
       ],
       "blocked": [],
       "remaining": "Betriebliche Vollständigkeit des Diagnosekatalogs.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: ENOENT am Generator. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P045",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P045.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -180,11 +195,16 @@
       ],
       "blocked": [],
       "remaining": "Aktivierte Rollen und externe Nutzung der Publikationswege.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: drei Rollen. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P048",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P048.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -203,11 +223,16 @@
       ],
       "blocked": [],
       "remaining": "Standortbezogene Helm-Overrides und Rotation.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Fixture trotz Overwrite wiederverwendet. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P051",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P051.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -226,11 +251,16 @@
       ],
       "blocked": [],
       "remaining": "Verbindliche Mindestfrist für verspätete Importe.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Unbestätigte Datei Frist minus 1ms und exakt Tag 1/2/7/14, Standard und Aktivschutz, Listenpräfixänderung geprüft. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P064",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P064.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -249,11 +279,16 @@
       ],
       "blocked": [],
       "remaining": "Installiertes Schema, Provenienz des GitOps-Images und Wiederanlaufzeiten.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Jobdatei und 60s-Sammlung. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P071",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P071.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -272,11 +307,16 @@
       ],
       "blocked": [],
       "remaining": "Tatsächliche Aktivierung, externe Leser und Zustellung.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: 24 Hooks, 27 Typen, 18 Payload-Typen und Fallback. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P074",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P074.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -295,11 +335,16 @@
       ],
       "blocked": [],
       "remaining": "Verfügbarkeit eines gebundenen Originalbelegs für grosse Ergebnisse.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: unvollständige Quittung. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P089",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P089.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -318,11 +363,16 @@
       ],
       "blocked": [],
       "remaining": "Externe Archivverbraucher der alten Prüfroute.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: AP08-Aufrufe, Provider-Test und Listenpräfixänderung. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P090",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P090.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -341,11 +391,16 @@
       ],
       "blocked": [],
       "remaining": "Aktualisierung der Providerliste im publizierten Seitenpaar.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: 20 Provider, image-manifest fehlt im Seitenpaar. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P091",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P091.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -364,11 +419,16 @@
       ],
       "blocked": [],
       "remaining": "Historische Wiederherstellbarkeit und aktive Argo-Ausgaben.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Lock und AP09 ENOENT. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P116",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P116.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -387,11 +447,16 @@
       ],
       "blocked": [],
       "remaining": "Externe Discovery und Upstream-Verhalten.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Selektoren, Fehler, Delegation, 12/12 Tests der Gruppe, Listenpräfixänderung. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P117",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T05/A23-P117.md",
       "evidence_commit": "386b0a00d02657492565fdf91819b49dde689a06",
       "criteria": [
@@ -410,10 +475,15 @@
       ],
       "blocked": [],
       "remaining": "Vollständigkeit externer Discovery, reale API-Wirkung.",
-      "review": null
+      "review": {
+        "reviewer": "review (unabhängiger Subagent T05)",
+        "commit": "386b0a00d02657492565fdf91819b49dde689a06",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–K12, Quellen, Register, lokaler Bericht und GitHub-OID bestätigt. Gegenprobe: Mehrfachanreicherung und 12/12 Tests der Gruppe, Listenpräfixänderung. Kein vollständiger Neulauf aller Tests, keine Live-Ausführung."
+      }
     }
   ],
-  "next_step": "Unabhängiger Abgleich am Belegcommit und abschliessende Gesamtprüfung",
+  "next_step": "Unabhängige Gesamtabschlussprüfung der Lieferung T05 am Statuscommit",
   "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
   "strand": "T05",
   "scope": {
@@ -429,5 +499,36 @@
     "root": "029 048 051 064 071",
     "review": "unabhängige Kontrolle aller Pakete"
   },
-  "limits": "Stichtag D. Keine Produktänderung, Nova-, CI- oder Live-Ausführung. GitHub-API-Limit zwischenzeitlich bei Zusatzbelegen und Sicherung. Grenzen und offene Fragen je Bericht."
+  "limits": "Stichtag D. Keine Produktänderung, Nova-, CI- oder Live-Ausführung. GitHub-API-Limit zwischenzeitlich bei Zusatzbelegen und Sicherung. Grenzen und offene Fragen je Bericht.",
+  "source_pins": {
+    "S1": "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+    "S2": "6b644b6e15077df8999b29751d6e81c62560f827",
+    "S3": "9c66b7efaf47949de257775dee3224b9e8411854",
+    "S4": "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+    "S5": "80cc714b450ad4f40fc7961d9dec059f6cc9b333",
+    "S6": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
+    "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
+    "T01": "5060d88cfb6173c56e55f4929322778ed83cd47f",
+    "T02": "a199a547b7ac12b9827a281c43b3e72a5d987108",
+    "T03": "82f924426cbdc99425db01cf7295c5a0c80981e8",
+    "T04": "3434e0b42a6b8949f011101ebb8ad80e5d1be715",
+    "T05": "724bc2d464c5da4543f983a2624f27f32b7ef3f5",
+    "T06": "e021e2f4a5ea76602c8697ad3b40b1cecd4f8e28",
+    "T07": "61f61f63e0d92313b5f3675cf8daa67c354ad0a2",
+    "T08": "0f28e69ff0505fb99766a6c24d2298c401bd1ca4",
+    "T09": "6bdd3aa388777b0e01221fbad93e1c76ec9e49c1",
+    "T10": "80946ff4434aaa157401b37d50a53047f7eb1a34"
+  },
+  "counts": {
+    "PASS": 98,
+    "FINDING": 106,
+    "BLOCKED": 0,
+    "N/A": 0,
+    "findings": 25,
+    "P1": 3,
+    "P2": 17,
+    "P3": 5
+  },
+  "additional_evidence": "P071 AC-A nach API-Erholung auch mit unverändertem index.ts und mapping.ts des Vertrags wiederholt, gleiche 27 Typen, 18 Payload-Typen und 24 Hooks. Keine Redis-Ausführung."
 }
