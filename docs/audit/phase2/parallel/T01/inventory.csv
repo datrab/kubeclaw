@@ -1,0 +1,2 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+docs/reference/helm-values.md,100644,blob,7003f0c459e602d7ea3fbb905f961d096db6bdb6,19759132,8923,A23,DOC,docs/reference,A23-P041,REVIEWED,K01-K12,"docs-reader, Guide-Checks und Betrieb","YAML, Inventar, Templates und GitOps, siehe A23-P041.md",phase2/parallel/T01/A23-P041.md
