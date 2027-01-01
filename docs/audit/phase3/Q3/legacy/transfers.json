@@ -33,6 +33,10 @@
       "PASS AC15-1-N",
       "FINDING Replay kollidiert",
       "PASS früherer Top-Level-Verdacht durch verschachteltes Feld entkräftet"
+    ],
+    "support": [
+      "skills/nova/plugins/prism-design/plugin.json:2-3",
+      "packaging/runtime/roles/nova.json:53-53"
     ]
   },
   {
@@ -107,6 +111,11 @@
       "PASS 0/180 deterministisch",
       "FINDING wirksamer Wert halbiert",
       "FINDING docs/decisions/prism.md 103–106 nennt Konflikt"
+    ],
+    "support": [
+      "skills/prism/tests/preferences-generation.test.mts:26-33",
+      "skills/prism/server/preference-prompt.mjs:1-8",
+      "docs/decisions/prism.md:103-106"
     ]
   },
   {
@@ -143,6 +152,10 @@
       "FINDING E2E prüft uses statt Digest",
       "FINDING Kardinalität divergiert",
       "N/A interne Mapper, kein CLI-Default"
+    ],
+    "support": [
+      "skills/prism/tests/pipeline-adapter.test.mts:4-45",
+      "skills/prism/tests/e2e.test.mts:2-4"
     ]
   },
   {
@@ -178,6 +191,9 @@
       "PASS Domain 12/12 am Lock",
       "FINDING Move nicht austauschbar",
       "N/A kein Bedien- oder Promptvertrag im Baumschnitt"
+    ],
+    "support": [
+      "skills/prism/tests/domain.test.mts:39-59"
     ]
   },
   {
@@ -214,6 +230,9 @@
       "FINDING P019 ohne Speicherrundlauf",
       "FINDING Patch verliert Löschabsicht",
       "N/A kein Prompt am Spike-Übergang"
+    ],
+    "support": [
+      "spikes/prism/puck-adapter/tests/adapter.test.ts:50-95"
     ]
   },
   {
@@ -246,6 +265,10 @@
       "PASS Rundlauf lokal",
       "PASS Level bleibt",
       "N/A interne Feldabbildung ohne eigenen Bedienbefehl"
+    ],
+    "support": [
+      "skills/prism/studio/puck-adapter.ts:204-287",
+      "skills/prism/server/control-server.ts:430-442"
     ]
   },
   {
@@ -266,7 +289,8 @@
     "findings": [
       "S1-A15-P012-F01",
       "S1-A15-P012-F02",
-      "S1-A15-P012-F03"
+      "S1-A15-P012-F03",
+      "S2-A15-P016-F02"
     ],
     "issues": [
       "DOC-AP08-PRISM-TOOL-LIMITS-004"
@@ -284,6 +308,10 @@
       "PASS Stub ohne Gateway",
       "FINDING Antwort ungeprüft",
       "FINDING README nennt zwei"
+    ],
+    "support": [
+      "skills/prism/server/agent-prompt.mjs:5-12",
+      "skills/prism/openclaw-plugin/README.md:3-7"
     ]
   },
   {
@@ -321,6 +349,9 @@
       "PASS gleiches Dokument als Negativfall",
       "FINDING IDs statt Aussehen",
       "PASS Prompt 19 verlangt Tool"
+    ],
+    "support": [
+      "skills/prism/directions/index.ts:24-37"
     ]
   },
   {
@@ -370,7 +401,7 @@
     "reverse": "Entfernen des pending-Schlüssels verlangt Generation und volle Runde wie im Polling",
     "contract": "Studio an D. Pending erst bei drei passenden Richtungen aufheben.",
     "actual": "Polling prüft drei, Reload delegiert an nichtleere Teilmenge mit gleicher generation_id.",
-    "probe": "Ein passender Datensatz: completeRound entfernt, waitForRound wartet. Drei passende → beide schliessen ab. Leere Liste → beide ohne Abschluss. Statische Verzweigungen.",
+    "probe": "Ein passender Datensatz: completeRound entfernt, waitForRound wartet. Drei passende → beide schliessen ab. Leere Liste → beide ohne Abschluss. Statische Verzweigungen. probe.mjs bestätigt für 0/1/3 die Ergebnisse false/true/true.",
     "verdict": "FINDING",
     "reuse": "REFACTOR gemeinsames Prädikat für Polling und Wiederaufnahme",
     "risk": "Wiederaufnahme geht vor dritter Variante verloren.",
@@ -427,6 +458,12 @@
       "PASS separate Eingangspfade erkennbar",
       "FINDING direkter Restzweig",
       "BLOCKED A15-P017/K12 Providerbeschreibung abgleichen"
+    ],
+    "support": [
+      "skills/prism/server/native-worker-host.ts:22-27",
+      "skills/prism/engine/index.ts:120-175",
+      "contracts/prism/v1/scripts/generate-validators.mjs:42-55",
+      "contracts/prism/v1/src/index.ts:74-86"
     ]
   },
   {
@@ -462,6 +499,9 @@
       "BLOCKED A15-P019/K10 Probe unvollständig",
       "FINDING POST abhängig von Last",
       "N/A interne Probenklassifikation, Deployment Q4"
+    ],
+    "support": [
+      "skills/prism/tests/agent-startup-readiness.test.mts:6-12"
     ]
   },
   {
@@ -496,6 +536,11 @@
       "PASS Probe A",
       "PASS Digest einbezogen",
       "FINDING kein Zweck dokumentiert"
+    ],
+    "support": [
+      "skills/prism/runtime.ts:1-3",
+      "packaging/runtime/package-ownership.json:18-19",
+      "packaging/runtime/roles/prism.json:10-15"
     ]
   },
   {
@@ -536,6 +581,14 @@
       "PASS P003 C negative Kontrolle",
       "FINDING Vollständigkeit offen",
       "FINDING Q6 Cloud-Einstieg überholt"
+    ],
+    "support": [
+      ".codex/handoffs/documentation-cloud/evidence-index.json:1-10",
+      ".codex/handoffs/documentation-cloud/transfer-manifest.json:1-9"
+    ],
+    "artifacts": [
+      ".codex/handoffs/documentation-cloud/evidence.tar.gz",
+      ".codex/handoffs/documentation-cloud/worktree.patch.gz"
     ]
   },
   {
@@ -547,15 +600,16 @@
     "forward": "Root-Skript verkettet vier verify-Aufrufe",
     "reverse": "Vier Testpakete benötigen je eigene Installation, README nennt einen Einstieg",
     "contract": "Spikes an D. verify:prism setzt Puck, Mobile, Preview und Retrieval voraus.",
-    "actual": "Nicht importierte Prototypen bleiben aktive Prüfabhängigkeiten. Die README-Anleitung installiert nur Puck.",
+    "actual": "Nicht importierte Prototypen bleiben aktive Prüfabhängigkeiten. Die README-Anleitung installiert nur Puck. Gegenbeleg: bootstrap:prism:tests installiert alle vier via npm ci. Beide Playwright-Konfigurationen setzen keinen festen 1228-Pfad. Problem der Anleitung.",
     "probe": "Start mit nur Puck-Installation gegen vier --prefix-Schritte. Solange Module der Folgepakete fehlen, ist keine vollständige Prüfung belegt. A24-P011/K11 nach S8 lokal PASS bleibt gültig.",
     "verdict": "FINDING",
-    "reuse": "IMPROVE L29/L31 pro Lock reproduzierbare Installation und Fehlermeldung",
+    "reuse": "IMPROVE L29/L31 bestehendes Bootstrap als Einstieg dokumentieren.",
     "risk": "Löschen eines Spikes kann verify:prism unterbrechen.",
     "next": "Q4 Pins und Browser prüfen, Q6 vollständige Anleitung. P5 erst nach unabhängigem Ersatz je Assertion den Pflichtaufruf umstellen.",
     "findings": [
       "T03-A24-P010-F01",
-      "T02-A24-P017-F01"
+      "T02-A24-P017-F01",
+      "T04-A23-P080-F02"
     ],
     "issues": [
       "PRISM-SPIKE-BROWSER-PATH-001"
@@ -573,6 +627,18 @@
       "FINDING TSX-Typprüfung lückenhaft",
       "FINDING Anleitung deckt nur ersten Install ab",
       "FINDING README L9 ergänzen"
+    ],
+    "support": [
+      "spikes/prism/mobile-editor/package-lock.json:1-12",
+      "spikes/prism/postgres-retrieval/package-lock.json:1-12",
+      "spikes/prism/preview-isolation/package-lock.json:1-12",
+      "spikes/prism/puck-adapter/package-lock.json:1-12",
+      "spikes/prism/mobile-editor/package.json:7-9",
+      "spikes/prism/puck-adapter/package.json:6-8",
+      "scripts/bootstrap-prism-tests.sh:5-8",
+      "docs/use/prism-studio.md:2856-2857",
+      "spikes/prism/mobile-editor/playwright.config.mjs:1-13",
+      "spikes/prism/preview-isolation/playwright.config.mjs:1-12"
     ]
   },
   {
@@ -764,6 +830,611 @@
       "FINDING Locale allein reicht nicht",
       "FINDING vor Consumer gestoppt",
       "FINDING README ohne Moduswerte"
+    ]
+  },
+  {
+    "id": "Q3-L22",
+    "owner": "Q3",
+    "ac": "AC-Q3-L22",
+    "source": "skills/prism/control/native-operation-store.ts:32-39",
+    "target": "skills/prism/control/worker-results.ts:45-57",
+    "forward": "native-operation.ts 18–28 → Reservierung vor Transport",
+    "reverse": "Cache verlangt attempt und workerResult mit passender Ausführung und Requestdigest",
+    "contract": "V1-Lesekompatibilität und V3-Writer. SQL-JSON-Reihenfolge gemäss engine/worker-envelope.ts 25–30 rekonstruieren.",
+    "actual": "Gebundenes Resultat wird validiert und hydratisiert. Ohne historischen Versuch und Ergebnis stoppt der Store, ohne Bindung lehnt der Leser ab.",
+    "probe": "Statisch gleiche ID mit und ohne gespeichertes Paar. Gebundene Version nimmt Cachezweig, nacktes Ergebnis wirft CACHE_UNBOUND, ausstehender Altfall verlangt Reconciliation. operation-journal.mts 106–111, operation-http.mts 13,44 verwenden historische Daten.",
+    "verdict": "PASS",
+    "reuse": "KEEP verifizierbaren Altleser und Sperre bei unbekannter Wirkung",
+    "risk": "Automatisches Wiederholen kann einen zweiten Versuch auslösen.",
+    "next": "P4 V1 archivieren, über JSONB neu öffnen, kein zweiter Dispatch bei gültigem Treffer. P5 erst nach Bestand null und erprobtem Rückweg Altpfad ausbauen. Q5 bestätigt Ergebnisquittung.",
+    "findings": [],
+    "issues": [],
+    "k": [
+      "PASS Store reserviert",
+      "PASS Ergebnis vor Versand",
+      "PASS historische Fixture aktiv",
+      "PASS Leser durch Altstände begründet",
+      "PASS Validierung zentral",
+      "PASS kein Rerun bei ungebundenem Ergebnis",
+      "PASS getrennte Identitätsfehler",
+      "PASS Ausführungsbindung lokal",
+      "PASS Cache spart Versand",
+      "BLOCKED A15-P029/K10 natives Replay offen",
+      "PASS V1 und V3 getrennt",
+      "N/A interne Cacheform ohne CLI"
+    ],
+    "support": [
+      "skills/prism/tests/native/operation-http.mts:13-44",
+      "skills/prism/engine/worker-envelope.ts:25-30"
+    ]
+  },
+  {
+    "id": "Q3-L23",
+    "owner": "Q3",
+    "ac": "AC-Q3-L23",
+    "source": "skills/prism/config/native-worker.ts:16-23",
+    "target": "skills/prism/engine/worker-envelope.ts:7-24",
+    "forward": "ENV → prismEngineContentDigest → WorkerProfileV3",
+    "reverse": "Profil braucht Engine-Identität vor Berechnung des Profildigests",
+    "contract": "D. Produktion verlangt gültige Identität. Nur ausserhalb Produktion ist Ersatz für fehlenden Digest erlaubt.",
+    "actual": "Leerer Wert in Produktion wirft vor Fallback. Sonst kann development:true genutzt werden. Das ist keine zweite manuell gepflegte Releasequelle.",
+    "probe": "Statisch gleicher leerer Wert, NODE_ENV production → PRISM_NATIVE_ENGINE_CONTENT_IDENTITY_REQUIRED, sonst Entwicklungswert. Gültiger Digest geht vor.",
+    "verdict": "PASS",
+    "reuse": "KEEP Trennung der Profile",
+    "risk": "Wegfall der harten Produktionsprüfung würde Testidentität zulassen.",
+    "next": "Q4 nachweisen, dass Ziel tatsächlich production und freigegebenen Digest setzt. A15-P003/K11 bleibt offen.",
+    "findings": [],
+    "issues": [
+      "PRISM-LEASE-PROFILE-001"
+    ],
+    "k": [
+      "PASS Konfiguration normalisiert",
+      "PASS Produktion vor Ersatz",
+      "PASS Profil importiert Funktion",
+      "BLOCKED A15-P003/K04 weitere Defaults offen",
+      "PASS enger Funktionsvertrag",
+      "N/A kein Schreibvorgang beim Profilaufbau",
+      "PASS Fehlercode konkret",
+      "BLOCKED Zielidentität D2 offen",
+      "N/A einmalige lokale Wertwahl ohne Job",
+      "PASS Verzweigung deterministisch",
+      "PASS Übergabe im Code belegt",
+      "BLOCKED A15-P003/K12 Q4/Q6"
+    ]
+  },
+  {
+    "id": "Q3-L24",
+    "owner": "Q3",
+    "ac": "AC-Q3-L24",
+    "source": "skills/prism/control/project-status.ts:5-11",
+    "target": "skills/prism/studio/app.tsx:137-146",
+    "forward": "Projektstatus → control-server.ts 299–300 → UI",
+    "reverse": "role=status L565 benötigt summary auch ohne Dokument",
+    "contract": "GET v1/projects/id/status. Bei aktiver Anforderung aktuelle Runde, ohne Job not_started.",
+    "actual": "LEFT JOIN und separater Dokumentpfad. Kein Erstellungsaufruf im Statusleser.",
+    "probe": "probe.mjs mit SQL-Stub. NULL → not_started, needs_nova → Hinweis auf Abgleich, keine Zeile → Prism project not found. Gegenprobe ohne Ausgangsbefund für diese Statusauswahl. Bestehende UI-Probe zählt nur POST.",
+    "verdict": "PASS",
+    "reuse": "KEEP Status unabhängig vom Vorhandensein eines Entwurfs",
+    "risk": "Leere Ansicht kann fälschlich als Anlass einer weiteren Generation dienen.",
+    "next": "P4 Projekt ohne Dokument öffnen, GET wiederholen, keine mutierende Methode und unveränderte Jobzahl. Q6 Statusformulierungen prüfen.",
+    "findings": [
+      "S3-A15-P024-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Control liest",
+      "PASS Dokument hat UI-Vorrang",
+      "PASS GET vorhanden",
+      "PASS keine Neuanlage",
+      "PASS Lesefunktion isoliert",
+      "PASS SELECT ohne Schreibauftrag",
+      "PASS fehlendes Projekt wirft",
+      "PASS Route nach authenticated L292",
+      "PASS LIMIT 1 je Unterabfrage",
+      "FINDING UI-Test erfasst nur POST",
+      "PASS Status ohne Dokument",
+      "PASS Status nennt Nova-Abgleich"
+    ]
+  },
+  {
+    "id": "Q3-L25",
+    "owner": "Q3",
+    "ac": "AC-Q3-L25",
+    "source": "skills/prism/studio/puck-adapter.ts:53-58",
+    "target": "skills/prism/renderer/index.ts:261-262",
+    "forward": "PrismBlock → chart-data → renderNode L177–189",
+    "reverse": "Sichtbare Daten müssen aus gebundenen Werten kommen",
+    "contract": "Prism v1 chart. Titel und Art allein transportieren die Datenreihe nicht.",
+    "actual": "Renderer liest nur title und kind für die Figur. studio/puck-config.tsx 75–94 bietet generische Felder.",
+    "probe": "probe.mjs mit identischem Titel und Werten 2 bzw. 80 liefert identisches Markup. Alle sieben renderer.test.mts bestehen dennoch, einschliesslich Katalogtest L123.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE gebundene Daten und barrierefreie Darstellung, keine zusätzliche Chart-Engine ohne Anforderung",
+    "risk": "Gleiche Vorschau bei abweichenden Werten",
+    "next": "P4 Datenänderung mit sichtbarem und zugänglichem Unterschied, fehlende Daten als eigener Zustand.",
+    "findings": [
+      "S5-A15-P015-F01",
+      "S2-A15-P028-F01",
+      "S2-A15-P023-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Renderer zuständig",
+      "FINDING Titel statt Werte",
+      "PASS Chart im Katalog",
+      "FINDING generische Felder reichen nicht",
+      "FINDING mehrere Typabbildungen",
+      "N/A stateless Rendering",
+      "FINDING kein Datenhinweis",
+      "PASS Text escaped",
+      "BLOCKED A15-P015/K09 grosse Mengen offen",
+      "FINDING Bestand erkennt Gleichheit nicht",
+      "FINDING Daten fehlen",
+      "N/A keine Bedienanweisung im Markup"
+    ],
+    "support": [
+      "skills/prism/tests/renderer.test.mts:123-142"
+    ]
+  },
+  {
+    "id": "Q3-L26",
+    "owner": "Q3",
+    "ac": "AC-Q3-L26",
+    "source": "skills/prism/evaluation/index.ts:214-235",
+    "target": "skills/prism/server/control-server.ts:559-566",
+    "forward": "evaluate → approval → Anforderung L664",
+    "reverse": "Deklarierte Recovery muss erreichbares Ziel haben",
+    "contract": "Prism v1. blocking vor review, keine Freigabe mit unerfüllbarer Recovery.",
+    "actual": "Leere Auth-Recovery blockiert, aber Länge ersetzt Zielprüfung. Control stoppt hier nur blocked.",
+    "probe": "A15-P010 AC10-R/X. Gültiges Ziel ready, fehlendes referenziertes Recovery-Ziel ebenfalls ready, defekter Start blockiert. Kein vollständiger Approval-Lauf.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Recovery beim selben Zielvalidator prüfen",
+    "risk": "Nicht erfüllbarer Wiederanlauf gelangt in Abnahme.",
+    "next": "P4 ungültige Recovery muss vor Approval mit Flow-Bezug blockieren, korrigierte Revision erneut prüfen.",
+    "findings": [
+      "S3-A15-P010-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Evaluator liefert Status",
+      "PASS blocking zuerst",
+      "PASS Control konsumiert",
+      "FINDING Zielregel nicht einheitlich",
+      "FINDING neue Referenzarten separat",
+      "PASS AC10-X wiederholbar",
+      "FINDING kein Zielhinweis",
+      "N/A keine Autorisierung durch Qualitätsstatus",
+      "BLOCKED A15-P010/K09 Skalierung offen",
+      "PASS AC10-R",
+      "FINDING ready unzureichend",
+      "FINDING prism-data.md 257"
+    ]
+  },
+  {
+    "id": "Q3-L27",
+    "owner": "Q3",
+    "ac": "AC-Q3-L27",
+    "source": "skills/prism/storage/index.ts:21-66",
+    "target": "skills/prism/tests/native/database-upgrade.mts:56-74",
+    "forward": "Sortierte SQL-Migrationen → alter Schreibvertrag",
+    "reverse": "Altwriter benötigt wire_event_id ohne neue Pflichtangabe",
+    "contract": "Migrationsjournal 001–019. Neues Schema muss alte Ereignisse lesen und fehlende Struktur erkennen.",
+    "actual": "Dateiname entscheidet über Überspringen. Nativer Test verlangt alten Writer. 019 trennt Chat von Preference-FK.",
+    "probe": "AC20-R aus P020: nach Entfernen einer Spalte aus 009 trotz unverändertem Namen Erfolg. Unveränderter Stand überspringt korrekt. A15-P029 nativer Writer hier nur Quellbeleg.",
+    "verdict": "FINDING",
+    "reuse": "KEEP geordnete Migrationen und Altwriterprobe, IMPROVE Strukturprüfung",
+    "risk": "Start auf inkompatibler Wiederherstellung",
+    "next": "P4 Restore vor 011 mit echtem pgvector 0.8.6, Migration zweimal, alter Writer ergibt wire_event_id und doppelte ID scheitert. Q6 Liste 018/019 ergänzen.",
+    "findings": [
+      "S3-A15-P020-F01",
+      "S5-A15-P021-F02",
+      "S6-R6-F01"
+    ],
+    "issues": [
+      "IFR-26-001"
+    ],
+    "k": [
+      "PASS Storage migriert",
+      "PASS Name entscheidet",
+      "PASS dynamischer Dateiscan",
+      "FINDING Name ersetzt Struktur",
+      "PASS neue SQL-Datei lokal",
+      "FINDING Drift unentdeckt",
+      "FINDING kein Drifthinweis",
+      "PASS Schemaeigner geprüft",
+      "BLOCKED A15-P021/K09 Sperrdauer",
+      "BLOCKED A15-P020/K10 natives Paar",
+      "FINDING Erfolg trotz Lücke",
+      "FINDING prism-data.md 878–880,985–1009"
+    ],
+    "support": [
+      "skills/prism/storage/migrations/019_session_chat.sql:2-6"
+    ]
+  },
+  {
+    "id": "Q3-L28",
+    "owner": "Q3",
+    "ac": "AC-Q3-L28",
+    "source": "skills/prism/storage/migrations/015_product_decisions.sql:2-17",
+    "target": "skills/prism/storage/product-decisions.ts:6-25",
+    "forward": "Bootstrap server/database-roles.ts 49–58 und 015 → Journal",
+    "reverse": "Intent und Quittung benötigen Lesen und einmaliges Anlegen",
+    "contract": "Entscheidungsjournal an D. Gleiche ID und anderer Akteur oder Inhalt müssen scheitern.",
+    "actual": "Schreiber vergleicht actor_id und Digest. Die schmalere Deklaration in 015 ersetzt breitere Rollenregeln nicht automatisch.",
+    "probe": "A15-P021 AC05 und product-decisions.test.mts 62–71. Gleiche Absicht erhält Umschlag, geänderte scheitert. Isolierter Test ersetzt keinen kompletten Bootstrap.",
+    "verdict": "FINDING",
+    "reuse": "KEEP getrennten Intent und Receipt, IMPROVE gemeinsames Betriebs- und Testrollenmodell",
+    "risk": "Testfreigabe ohne nachgewiesenen Journalschutz",
+    "next": "Q4/Q5 P4 isolierter Rollenaufbau mit allen Migrationen. Erstschreiben und identisches Replay erlaubt, unzulässige Änderung wirksam abgelehnt.",
+    "findings": [
+      "S5-A15-P021-F01",
+      "S5-A15-P027-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Speicher trennt Receipt",
+      "FINDING Regeln addieren sich",
+      "PASS Bootstrap relevant",
+      "FINDING doppelte Regelquelle",
+      "FINDING Änderung an zwei Orten",
+      "PASS Replay liest zurück",
+      "PASS Konflikt benannt",
+      "FINDING isolierte Rechteprobe unzureichend",
+      "N/A kein zusätzlicher Prozess für Journalschnitt",
+      "FINDING Testkontext enger",
+      "FINDING Rollenübergang offen",
+      "N/A interner Speichervertrag"
+    ],
+    "support": [
+      "skills/prism/server/database-roles.ts:49-58",
+      "skills/prism/tests/product-decisions.test.mts:62-71"
+    ]
+  },
+  {
+    "id": "Q3-L29",
+    "owner": "Q3",
+    "ac": "AC-Q3-L29",
+    "source": "skills/prism/server/agent-job-runner.mjs:28-52",
+    "target": "skills/prism/control/agent-jobs.ts:39-53",
+    "forward": "Gateway readiness → Profil → Claim",
+    "reverse": "Dauerhafte Zuweisung verlangt aktiven Runner und passenden Profildigest",
+    "contract": "Agentjob an D. Nach Stop keinen neuen Auftrag übernehmen, unklaren Ausgang abgleichen.",
+    "actual": "Stopprüfung vor await launcherProfile. Anschliessend Claim ohne erneute Prüfung. Profilkonflikt liefert null.",
+    "probe": "Stop vor L30 verhindert Claim, Stop während L32 lässt L33 zu. S2-A15-P016-F01. Ablaufbehandlung weist needs_nova zu.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Stopgrenze vor Zuweisung, KEEP Fence und Abgleich",
+    "risk": "Draining-Runner übernimmt neuen Auftrag.",
+    "next": "P4 Stop während Profilermittlung und nach Claim injizieren, vor Claim kein Besitz, danach genau ein abgeglichener Ausgang. Q5 kontrolliert Neustart.",
+    "findings": [
+      "S2-A15-P016-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Control besitzt Claim",
+      "PASS Profil vor Übergabe",
+      "PASS Runner nutzt Claim",
+      "PASS ein dauerhafter Writer",
+      "FINDING Abbruch über await",
+      "FINDING Stopfenster",
+      "PASS needs_nova vorgesehen",
+      "PASS Runner und Fence geprüft",
+      "PASS 10s Claim, 16min Lease",
+      "PASS Zeitpunkte trennbar",
+      "FINDING Stop nicht bindend",
+      "N/A interne Laufgrenze"
+    ]
+  },
+  {
+    "id": "Q3-L30",
+    "owner": "Q3",
+    "ac": "AC-Q3-L30",
+    "source": "skills/prism/server/agent-bridge.mjs:22-30",
+    "target": "skills/prism/control/agent-admission.ts:15-21",
+    "forward": "Legacy-Endpunkte lesen Job statt selbst zuzulassen",
+    "reverse": "Gleicher Jobstatus im Control-Receipt und Bridge-Format",
+    "contract": "v1/design-set und v1/revise. Vergleich zweier Statusprojektionen, kein Direktaufruf von agentReceipt.",
+    "actual": "Bridge verlangt dauerhafte ID, liefert NeedsNova als 202. agentReceipt wirft bei needs_nova. Downstreamfehler fallen im Bridge-Catch unter 422.",
+    "probe": "Ohne ID 422, mit bestehendem needs_nova 202 samt Status, bei fehlender Control-Antwort ebenfalls 422. Keine erneute Ausführung allein durch Lesen.",
+    "verdict": "FINDING",
+    "reuse": "VERIFY externe Altleser vor Rückbau, IMPROVE gemeinsame Zustandssemantik",
+    "risk": "HTTP-Annahme könnte als Ergebnis gelten.",
+    "next": "P5 Bridge-Nutzer nachweisen. Erst nach Umstellung und Replayvergleich Alias abkündigen, alten Leser für Rückweg behalten. Q6 Statusmatrix.",
+    "findings": [
+      "S2-A15-P016-F03"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Bridge liest",
+      "PASS ID zwingend",
+      "PASS Control liest Job",
+      "FINDING Status zweimal abgebildet",
+      "FINDING Fehlerklassen vermischt",
+      "PASS kein zweiter Start",
+      "FINDING 422 mehrdeutig",
+      "PASS Loopback L34",
+      "PASS 10s Frist",
+      "PASS Zustandszweige vergleichbar",
+      "FINDING 202 trotz Klärungsbedarf",
+      "N/A externe Nutzung offen, kein CLI im Alias"
+    ],
+    "support": [
+      "skills/prism/tests/agent-bridge-admission.test.mjs:7-16"
+    ]
+  },
+  {
+    "id": "Q3-L31",
+    "owner": "Q3",
+    "ac": "AC-Q3-L31",
+    "source": "skills/prism/integration/corpus-pool.mts:6-26",
+    "target": "skills/prism/corpus/index.ts:84-108",
+    "forward": "Dynamischer Modulimport → ingest bei L46 und L76",
+    "reverse": "Artefakt und Corpus-Eintrag brauchen einen gebundenen DB-Client",
+    "contract": "Prism an D. PRISM_CORPUS_MODULE vor lokalem Import. Pooltest soll jeden Aufbau vollständig aufräumen.",
+    "actual": "Owner verbindet L11, Admin L15 vor try L24. Normalpfad schliesst Owner L90.",
+    "probe": "Zweiter Verbindungsfehler vor L24 erreicht finally nicht. Spätere Fehler liegen im Schutzbereich. Statische Grenze, kein nativer Abnahmelauf.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Setup ab erstem Ressourcenerwerb schützen",
+    "risk": "Blockierende Testdatenbank verfälscht Folgeläufe.",
+    "next": "P4 eigene PostgreSQL-Instanz mit pgvector, zweites Setup unterbrechen, keine verbleibende Verbindung, danach 12 gleiche Ingests und ein Datensatz je Tabelle.",
+    "findings": [
+      "S5-A15-P011-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Harness besitzt Pool",
+      "PASS ENV vor lokal",
+      "PASS dynamischer Import",
+      "PASS Alternativmodul testgebunden",
+      "PASS Austausch über ingest",
+      "FINDING früher Fehler vor finally",
+      "BLOCKED A15-P011/K07 native Diagnose",
+      "BLOCKED A15-P011/K08 Testrolle",
+      "FINDING Owner vor Schutz",
+      "BLOCKED A15-P011/K10 echte DB offen",
+      "BLOCKED A15-P011/K11 Konkurrenz offen",
+      "PASS P011 nennt test:corpus-pool"
+    ]
+  },
+  {
+    "id": "Q3-L32",
+    "owner": "Q3",
+    "ac": "AC-Q3-L32",
+    "source": "skills/prism/tests/native/postgres-suite.mts:8-38",
+    "target": "skills/prism/tests/native/worker-readiness-gate.mts:5-20",
+    "forward": "worker-readiness → isolierte Datenbank → Gate",
+    "reverse": "Der Node-Runner muss genau den benannten Test erfolgreich melden",
+    "contract": "Node-Testereignisse an D. Eine aktive native Ausführung ohne skipped, todo oder cancelled.",
+    "actual": "transactions nutzt anderen Einstieg ohne automatische Migration. worker-readiness migriert und wertet genau einen nativen Erfolg aus.",
+    "probe": "fullyPassed L9–12. Erfolg mit einem Pass und null Skips → true. Übersprungener Fall oder zweiter Test → false. Ohne PRISM_TEST_PG_URL Abbruch L27.",
+    "verdict": "PASS",
+    "reuse": "KEEP strenge Testidentität, IMPROVE Usage",
+    "risk": "Eine grüne Datei könnte einen ausgefallenen nativen Test verdecken.",
+    "next": "Q6 Usage auf postgres-suite.mts berichtigen. P4 isolierte DB bereitstellen, Queryabbruch und zurückgegebenen Client nachweisen.",
+    "findings": [
+      "S1-A15-P030-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Runner zählt",
+      "PASS Suite wählt Migration",
+      "PASS Gate ruft konkrete Testdatei auf",
+      "PASS keine doppelte Readinesslogik",
+      "FINDING Testname separat gebunden",
+      "BLOCKED A15-P030/K06 DB-Aufräumen",
+      "PASS fehlende URL klar",
+      "PASS Loopback verlangt, Zielrolle offen",
+      "PASS Connect 5s",
+      "BLOCKED A15-P030/K10 nativ offen",
+      "PASS Skip zählt nicht",
+      "FINDING Usage falscher Name"
+    ]
+  },
+  {
+    "id": "Q3-L33",
+    "owner": "Q3",
+    "ac": "AC-Q3-L33",
+    "source": "skills/prism/studio/app.tsx:650-660",
+    "target": "skills/prism/control/direction-decisions.ts:26-39",
+    "forward": "Choose → Auswahl einer Richtung",
+    "reverse": "Server verlangt proposed vor Zustandswechsel",
+    "contract": "Prism an D. Abgelehnte Richtung darf nicht weiter auswählbar sein.",
+    "actual": "Erste Ansicht deaktiviert selected und Beschäftigung, zweite L761 verlangt proposed. Control erzwingt proposed.",
+    "probe": "Bei rejected ohne laufende Aktion ist erster Button aktiv, zweiter gesperrt. Server wirft direction is not available. Bei proposed sind beide aktiv.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR UI-Regel gemeinsam, KEEP zusätzliche Prüfung am Server",
+    "risk": "Divergierende Bedienung trotz korrekter Servergrenze",
+    "next": "P4 beide Ansichten vor und nach Ablehnung, kein weiterer Auswahlaufruf. Q6 Anleitung an sichtbaren Schaltern prüfen.",
+    "findings": [
+      "S5-A15-P022-F04",
+      "S5-A15-P022-F05"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Control besitzt Zustand",
+      "PASS Server entscheidet",
+      "PASS Richtung über ID",
+      "FINDING UI doppelt",
+      "FINDING Änderung zweimal",
+      "PASS Ablehnung bleibt",
+      "PASS Fehlermeldung im Control",
+      "PASS Zustandsprüfung serverseitig",
+      "FINDING vermeidbarer Aufruf",
+      "PASS Gegenfall rejected",
+      "FINDING UI widerspricht Server",
+      "FINDING Bedienhinweis veraltet"
+    ]
+  },
+  {
+    "id": "Q3-L34",
+    "owner": "Q3",
+    "ac": "AC-Q3-L34",
+    "source": "skills/prism/studio/app.tsx:836-836",
+    "target": "skills/prism/studio/StudioChat.tsx:12-29",
+    "forward": "Zwei Einbettungen L836 und L939 → je eigener Effect",
+    "reverse": "GET chat liest pro Dokument und Nutzer in control-server.ts 293–294",
+    "contract": "Studio an D. Gemeinsame Historie für dasselbe Dokument.",
+    "actual": "Je gemounteter Instanz eigener Timer für 2 oder 5 Sekunden und eigener Satz abgeschlossener Jobs.",
+    "probe": "Ein Mount → ein load, zwei gleichzeitige Mounts mit gleicher ID → zwei Initialaufrufe. Unmount entfernt eigenen Timer. Statischer Vergleich, keine Lastmessung.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR ein dokumentgebundener Loader, unabhängige Präsentation",
+    "risk": "Zusammenlegung ohne Benutzer- und Dokumentgrenze vermischt Sitzungen.",
+    "next": "Zwei Ansichten mit gleicher Identität, ein Pollzyklus. Nach Wechsel dürfen alte Antworten keine neuen Nachrichten ersetzen.",
+    "findings": [
+      "S5-A15-P022-F02"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Ansichten teilen Daten",
+      "PASS Pending bestimmt Frequenz",
+      "PASS GET Pfad belegt",
+      "FINDING doppelte Timer",
+      "FINDING Besitz pro Ansicht",
+      "PASS Pending bleibt bei altem GET",
+      "PASS Fehler setzt Hinweis",
+      "PASS Benutzerbindung im Control",
+      "FINDING zusätzliche GETs",
+      "PASS Effect pro Mount",
+      "FINDING mehrere Listener",
+      "N/A kein eigener Agentenprompt"
+    ]
+  },
+  {
+    "id": "Q3-L35",
+    "owner": "Q3",
+    "ac": "AC-Q3-L35",
+    "source": "skills/prism/control/product-decisions.ts:23-24",
+    "target": "skills/prism/tests/control-product-composition.test.mts:63-83",
+    "forward": "Optionale Autorität → Control-Start → Test",
+    "reverse": "Deaktivierte Instanz muss ohne Schlüssel funktionieren",
+    "contract": "PRISM_PRODUCT_DECISIONS_ENABLED an D. Nur true aktiviert, unvollständig aktiviert muss Start abbrechen.",
+    "actual": "Ohne Flag sofort undefined. Der unabhängige Test importiert seine Fixtures aus einer Datei mit eigenen Top-Level-Tests.",
+    "probe": "product-decisions.test.mts 36–37 prüft {} gegen true. control-product-independent.test.mts 6 registriert durch den Import fremde Fälle zusätzlich.",
+    "verdict": "PASS",
+    "reuse": "KEEP optionalen Opt-in, IMPROVE unabhängige Fixtures ohne Registrierung",
+    "risk": "Zusammengelegter Teststart verschleiert Zahl der tatsächlich unabhängigen Fälle.",
+    "next": "Q4 zwei Starts mit fehlender Option bzw. unvollständig aktiv. Nur erster hört. Separater Fixture-Import registriert null Fälle.",
+    "findings": [
+      "S3-A15-P026-F02"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Feature liest Flag",
+      "PASS exakt true",
+      "FINDING Testimport mit Nebenwirkung",
+      "FINDING Fälle mehrfach registriert",
+      "FINDING Setup nicht getrennt",
+      "N/A kein Write für deaktivierte Option",
+      "PASS Startup ablehnbar",
+      "PASS Autorität explizit aktiviert",
+      "FINDING zusätzliche Teststarts",
+      "FINDING Unabhängigkeit begrenzt",
+      "PASS deaktiviert ohne Schlüssel",
+      "N/A Flag-Quelle bei Q4"
+    ],
+    "support": [
+      "skills/prism/tests/control-product-independent.test.mts:1-11"
+    ]
+  },
+  {
+    "id": "Q3-L36",
+    "owner": "Q3",
+    "ac": "AC-Q3-L36",
+    "source": "skills/prism/studio/app.tsx:148-151",
+    "target": "skills/prism/studio/tests/project-status.spec.mjs:30-36",
+    "forward": "GET projects → Liste → Projekt öffnen → Refresh",
+    "reverse": "Test benötigt sichtbaren Projektlink für Status",
+    "contract": "Studio an D. Fehler und leere Liste müssen unterscheidbar bleiben.",
+    "actual": "Initial [] L89 bleibt bei HTTP-Fehler unverändert. Die Dokumentroute L153–154 wirft hingegen bei Fehler.",
+    "probe": "200 mit items [] und 503 in derselben neuen Ansicht → beide ohne Projektzeile. Test wählt existierenden Eintrag und zählt nur POST.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE expliziten Status für Ladefehler",
+    "risk": "Bestehende Projekte scheinen verschwunden.",
+    "next": "P4 503, leere Liste, verfügbare Liste getrennt darstellen. Retry stellt Link wieder her, keine Änderung des Projekts.",
+    "findings": [
+      "S5-A15-P022-F03",
+      "S3-A15-P024-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Studio lädt",
+      "FINDING Initialwert bei Fehler",
+      "PASS Test braucht Link",
+      "FINDING Ladefehler unterschiedlich",
+      "FINDING Fehlerpfade uneinheitlich",
+      "N/A Listenabruf ohne Write",
+      "FINDING 503 verschwiegen",
+      "N/A keine Rollenentscheidung im UI-Listenvergleich",
+      "N/A kein Polling in dieser Auswahl",
+      "FINDING Negativfall fehlt",
+      "FINDING leer und Fehler gleich",
+      "N/A interne Ladebehandlung"
+    ]
+  },
+  {
+    "id": "Q3-L37",
+    "owner": "Q3",
+    "ac": "AC-Q3-L37",
+    "source": "skills/prism/server/worker-config.ts:3-14",
+    "target": "skills/prism/server/worker.ts:40-45",
+    "forward": "loadWorkerConfig → server.listen",
+    "reverse": "Lauschender Worker verlangt gültigen Dienstport",
+    "contract": "Worker an D. ENV PORT vor 8080, Konfigurationsfehler vor Bindung erklären.",
+    "actual": "Number statt Bereichsprüfung, ungültige Zeichen ergeben NaN, Leerwert 0.",
+    "probe": "Statisch PORT fehlt → 8080, PORT leer → 0 statt Standard. Keine Socketöffnung.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Portprüfung in loadWorkerConfig",
+    "risk": "Arbeitsfähiger Worker am falschen Port nicht erreichbar.",
+    "next": "Q4 freigegebenen Bereich festlegen und ungültige Werte vor listen mit eindeutiger Meldung ablehnen.",
+    "findings": [
+      "S1-A15-P018-F02"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Worker liest",
+      "FINDING Leerwert übersteuert",
+      "PASS listen belegt",
+      "PASS ein Leser",
+      "PASS Änderung lokal",
+      "N/A kein Zustand vor Bindung",
+      "FINDING Diagnose beim Verbraucher",
+      "N/A kein Rechtewechsel in Zahlkonvertierung",
+      "N/A keine Allokation bei Zahlumwandlung",
+      "PASS Number deterministisch",
+      "FINDING Port ungeprüft",
+      "BLOCKED A15-P017/K12 Zielbeschreibung"
+    ]
+  },
+  {
+    "id": "Q3-L38",
+    "owner": "Q3",
+    "ac": "AC-Q3-L38",
+    "source": "skills/prism/studio/app.tsx:137-146",
+    "target": "skills/prism/studio/tests/project-status.spec.mjs:17-35",
+    "forward": "Refresh → Status statt Neuanlage",
+    "reverse": "Abnahme verlangt keine Mutation beim Projektaufruf",
+    "contract": "Projektstatus an D. Navigation und erneute Abfrage dürfen keine Daten verändern.",
+    "actual": "Negativzähler im Test reagiert nur auf POST.",
+    "probe": "GET → null, POST → erhöht. PUT oder DELETE → ebenfalls null. Statischer Methodenvergleich, kein Nachweis einer realen Mutation.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE nur explizite Lesemethoden zulassen und Zustand prüfen",
+    "risk": "Unbemerkte Regression bei Wechsel der HTTP-Methode",
+    "next": "P4 Methode und DB-Vorher/Nachher vergleichen, negative Kontrolle muss Test rot machen.",
+    "findings": [
+      "S3-A15-P024-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS UI-Test prüft",
+      "FINDING POST allein",
+      "PASS Refresh vorhanden",
+      "PASS getrennt vom Statusleser",
+      "FINDING zu enges Verfahren",
+      "FINDING Schreibfreiheit nicht bewiesen",
+      "FINDING kein Hinweis bei PUT",
+      "N/A Testzähler ohne Berechtigung",
+      "N/A keine zusätzliche Laufzeitressource",
+      "FINDING Negativkontrolle fehlt",
+      "FINDING Null nicht hinreichend",
+      "N/A kein CLI-Bezug"
     ]
   }
 ]
