@@ -1,0 +1,63 @@
+{
+  "team": "T04",
+  "assignment": "A24",
+  "D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a24-t04",
+  "base": "a09649f0bb7a7b241cfdf9aebb18ee832a473044",
+  "authors": {
+    "alpha": "P020 1–6",
+    "beta": "P020 7–12",
+    "root": "P021 und Gesamtprüfung",
+    "review": "Unabhängige Gegenprüfung"
+  },
+  "gate": "A01-P001/002 zentral REVIEWED + 2.2.1. A22 157 und A23 133 eindeutige Soll-IDs. Alle CROSS_CHECKED, Reviewer benannt, review.commit = evidence_commit, 290 Berichte an Beleg und HANDOVER-Pin inhaltsgleich.",
+  "pins": [
+    "5060d88cfb6173c56e55f4929322778ed83cd47f",
+    "a199a547b7ac12b9827a281c43b3e72a5d987108",
+    "82f924426cbdc99425db01cf7295c5a0c80981e8",
+    "3434e0b42a6b8949f011101ebb8ad80e5d1be715",
+    "724bc2d464c5da4543f983a2624f27f32b7ef3f5",
+    "e021e2f4a5ea76602c8697ad3b40b1cecd4f8e28",
+    "61f61f63e0d92313b5f3675cf8daa67c354ad0a2",
+    "0f28e69ff0505fb99766a6c24d2298c401bd1ca4",
+    "6bdd3aa388777b0e01221fbad93e1c76ec9e49c1",
+    "80946ff4434aaa157401b37d50a53047f7eb1a34",
+    "cafb877ee95a1617ef9c8cc67986527b7c462f9e",
+    "27f144092c00602f197821f1381393ad71b03da5",
+    "aabd19ae1b7386b4074f10f9bf5ba411a7edd759",
+    "b936cf3cc938d053e946346a7cbd5b14707a878e",
+    "b0fa0c38d7735aca464b93f331ae18ac07723c28",
+    "c4e84cb0046548cd0f0521ec2ed310b3b3bc7876",
+    "ffb23ec30a7d58f4798481310ef5f320f9540bd7",
+    "eb1a3cb1daf091c195c2eaaf9ef84da32dcaa65b",
+    "270d670089a5635299f8abbae214f6e33755a692",
+    "d3dfa7e4ffbf418bdc127cd8351ee93521b5e65d"
+  ],
+  "packages": [
+    {
+      "id": "A24-P020",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T04/A24-P020.md",
+      "criteria": [],
+      "evidence_commit": null,
+      "review": null,
+      "blocked": [],
+      "restfragen": [
+        "Laufgrenzen und K01–12 prüfen"
+      ]
+    },
+    {
+      "id": "A24-P021",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T04/A24-P021.md",
+      "criteria": [],
+      "evidence_commit": null,
+      "review": null,
+      "blocked": [],
+      "restfragen": [
+        "Laufgrenzen und K01–12 prüfen"
+      ]
+    }
+  ],
+  "next_step": "D-Baum ed0a3973006d3eae9af490a58d2c426bcb603e4b bestätigt. Nach Executor-Ausfall Einzelproben und Gegenprüfung abschliessen."
+}
