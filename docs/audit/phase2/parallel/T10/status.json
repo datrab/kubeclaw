@@ -1,0 +1,277 @@
+{
+  "team": "T10",
+  "assignment": "docs/audit/phase2/auftraege/A23.md@335499849f334ece2cc4fdedddeca1f32778e30e",
+  "D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t10",
+  "packages": [
+    {
+      "id": "A23-P006",
+      "report": "A23-P006.md",
+      "status": "PENDING_REVIEW",
+      "evidence_commit": "5123b675fbd6ce0504d637946e2ac0392fa643fe",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": [
+        "T10-A23-P006-F01 Inventarquelle vor Wiederverwendung klären",
+        "T10-A23-P006-F02 Bei Wiederverwendung Frist und Abbruchtest ergänzen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P015",
+      "report": "A23-P015.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P018",
+      "report": "A23-P018.md",
+      "status": "CROSS_CHECKED",
+      "evidence_commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": [],
+      "review": {
+        "reviewer": "qa",
+        "commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, OIDs, Ajv TTTFFF, 4 Handlerfälle, Retention und Quittungen, Versionsdaten. Keine Gesamtjourney oder historischen Builds."
+      }
+    },
+    {
+      "id": "A23-P046",
+      "report": "A23-P046.md",
+      "status": "CROSS_CHECKED",
+      "evidence_commit": "7394f30dcdc5ec53e4d0807a6a41301a57bb4a4e",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining": [
+        "T10-A23-P046-F01 IMPROVE beide Zweige samt Pfadgrenze zeigen und nach P127 neu generieren. Bestehenden Kurzaufruf erhalten."
+      ],
+      "review": {
+        "reviewer": "qa",
+        "commit": "7394f30dcdc5ec53e4d0807a6a41301a57bb4a4e",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, fünf Bereiche, 119 Tupel, 38 Werte, 551+235 Regelwerte, terminalOnly ± und Überlänge, SDK-Suite 16/21, kontrollierter Diff. Keine eigene Neugenerierung mit geänderten Pins oder Ausführung aller Fragmente."
+      }
+    },
+    {
+      "id": "A23-P059",
+      "report": "A23-P059.md",
+      "status": "CROSS_CHECKED",
+      "evidence_commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "remaining": [],
+      "review": {
+        "reviewer": "qa",
+        "commit": "2bdcf7334abb352d5c11189c9de491995eef8b54",
+        "result": "CROSS_CHECKED",
+        "scope": "K01–12, OIDs, Ajv TTTFFF, 4 Handlerfälle, Retention und Quittungen, Versionsdaten. Keine Gesamtjourney oder historischen Builds."
+      }
+    },
+    {
+      "id": "A23-P062",
+      "report": "A23-P062.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P070",
+      "report": "A23-P070.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P085",
+      "report": "A23-P085.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P101",
+      "report": "A23-P101.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P110",
+      "report": "A23-P110.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P111",
+      "report": "A23-P111.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P120",
+      "report": "A23-P120.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P122",
+      "report": "A23-P122.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P124",
+      "report": "A23-P124.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P126",
+      "report": "A23-P126.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P127",
+      "report": "A23-P127.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    },
+    {
+      "id": "A23-P129",
+      "report": "A23-P129.md",
+      "status": "OPEN",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": [
+        "Prüfung offen"
+      ],
+      "review": null
+    }
+  ],
+  "next_step": "Offene Pakete bearbeiten, Gegenprüfungen abschliessen"
+}
