@@ -543,7 +543,7 @@
       "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
     }
   ],
-  "next_step": "Unabhängige Gesamtprüfung am vollständigen Stand",
+  "next_step": "Abgeschlossen und angehalten. Keine Konsolidierung oder Folgephase.",
   "counts": {
     "PASS": 118,
     "FINDING": 86,
@@ -560,5 +560,12 @@
     "P2": 15,
     "P3": 13
   },
-  "scope": "Nur A23 T06. Drei Subagenten alpha, beta, qa. Keine Produktänderungen, Nova-Ausführungen oder Live-Freigabe. Alte Befunde referenziert, keine A23-Erstzuständigkeit im zentralen Vorgangsregister. Keine Übernahme von Vorschlägen in Originalurteile."
+  "scope": "Nur A23 T06. Drei Subagenten alpha, beta, qa. Keine Produktänderungen, Nova-Ausführungen oder Live-Freigabe. Alte Befunde referenziert, keine A23-Erstzuständigkeit im zentralen Vorgangsregister. Keine Übernahme von Vorschlägen in Originalurteile.",
+  "final_review": {
+    "reviewer": "qa · unabhängiger T06-Prüfer",
+    "commit": "658f3b484986ee215823dbc035ae13bd9de3df0a",
+    "result": "CROSS_CHECKED",
+    "scope": "17 Pakete, 52 Dateien, 34 Einheiten, 53681 Zeilen, 204 Urteile. 118 PASS, 86 FINDING, kein BLOCKED oder N/A. 28 neue Befunde, 15 P2 und 13 P3. Berichte und Registerzeilen unverändert gegenüber Belegcommits. 52 GitHub-Quellen bytegenau an D, Vorgänger, Verweise und Schreibbereich bestätigt. Kritische Gegenproben zu Rezepten, CRD-Cache, Versionsdaten, Empfängerverträgen, Statusdaten, SPIFFE und Plugins reproduziert. Keine Beanstandung.",
+    "limits": "Historische Remote-Anker, sämtliche Testvarianten und die zweite Go-Toolchain nicht vollständig wiederholt. Grenzen der Gruppenprüfungen siehe Einzelurteile. Keine Live- oder Betriebsfreigabe."
+  }
 }
