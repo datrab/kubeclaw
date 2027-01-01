@@ -1,0 +1,883 @@
+name,ENV_Zeile,Zitat_mit_Name_an_D,Zitat_ohne_Name_an_D,Literal_im_Code,Markdown_Treffer
+ACTIVE,,,,scripts/tests/api-output-custody.test.mjs:202 scripts/tests/api-output-custody.test.mjs:238 scripts/tests/api-output-custody.test.mjs:239,1
+ADMIN_DATABASE_URL,51,charts/prism/templates/jobs.yaml skills/prism/config/database-bootstrap.ts,skills/prism/server/bootstrap-database.ts,,2
+AFTER_CLASS_NEW_SETTING,,,,scripts/tests/python-environment-discovery.test.mjs:307,0
+AFTER_CLASS_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:248,0
+AFTER_SHADOW_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:276,0
+AGENT_HELM_TIMEOUT,52,scripts/deploy.sh,,,1
+AGENT_NAME,53,charts/kubeclaw/templates/deployment.yaml,,tests/verification/e2e/run-v2-production-pipeline.mts:48,2
+AGENT_ROLE,54,charts/kubeclaw/templates/deployment.yaml,,tests/verification/e2e/run-v2-production-pipeline.mts:48,1
+AGENT_ROLLOUT_TIMEOUT,55,scripts/deploy.sh,,,1
+ALIAS_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:600 scripts/tests/python-environment-discovery.test.mjs:601 scripts/tests/python-environment-discovery.test.mjs:602,0
+ALLOW_PARTIAL_INFRA,56,scripts/deploy.sh,,,6
+ANNOTATED_NO_VALUE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:169,0
+ANNOTATED_ONLY_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:632,0
+ANNOTATED_TARGET_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:168,0
+ANNOTATION_TARGET_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:817 scripts/tests/python-environment-discovery.test.mjs:818 scripts/tests/python-environment-discovery.test.mjs:819,0
+AP98_CAPTURED_THEN_UNSET,,,,scripts/check-configuration-drift-mutations.mjs:1074,0
+AP98_GO_DIRECT,,,,scripts/check-configuration-drift-mutations.mjs:1093,0
+AP98_NEW_RUNTIME_VALUE,,,,scripts/check-configuration-drift-mutations.mjs:116,0
+AP98_PYTHON_GET,,,,scripts/check-configuration-drift-mutations.mjs:1124 scripts/check-configuration-drift-mutations.mjs:732 scripts/tests/python-environment-discovery.test.mjs:1826,0
+AP98_PYTHON_GETENV,,,,scripts/check-configuration-drift-mutations.mjs:1124 scripts/check-configuration-drift-mutations.mjs:732 scripts/tests/python-environment-discovery.test.mjs:1826 scripts/tests/python-environment-discovery.test.mjs:1843,0
+AP98_PYTHON_INDEX,,,,scripts/check-configuration-drift-mutations.mjs:1124 scripts/check-configuration-drift-mutations.mjs:732 scripts/tests/python-environment-discovery.test.mjs:1826,0
+AP98_STRING_ONLY,,,,scripts/check-configuration-drift-mutations.mjs:1233,0
+API_TOKEN,,,,skills/nova/plugins/review/tests/review-fact-extractors.unit.test.mjs:162,1
+APPEND_LOCK_FILE,,,,tests/verification/contracts/check-plugin-system-v2-phase7.mjs:19,0
+APPEND_LOCK_READY,,,,tests/verification/contracts/check-plugin-system-v2-phase7.mjs:20,0
+ARCHVIEWER_TEST_NGINX,57,scripts/reliability-tests.mjs,,tests/verification/reliability/archviewer-native.test.mjs:11 tests/verification/reliability/archviewer-native.test.mjs:32,5
+ARGOCD_HELM_REPO,58,scripts/deploy-argocd.sh,,,1
+ARGOCD_NAMESPACE,59,tools/ops-mcp/src/config.mjs,charts/ops-pod/templates/workload.yaml ops/pod/verify.py tools/ops-mcp/Dockerfile tools/ops-mcp/src/server.mjs,,2
+ARGOCD_TAILSCALE_INGRESS,60,scripts/deploy-argocd.sh,,,1
+ARGOCD_VALUES_FILE,61,scripts/deploy-argocd.sh,,,1
+ARGO_HELM_CHART_ROOT,,,,tests/verification/deployment/gitops-bootstrap.test.mjs:11,0
+ARGO_RENDERED_CRDS,,,,tests/verification/deployment/gitops-release.test.mjs:97 tests/verification/deployment/gitops-release.test.mjs:98,0
+ARG_ANNOTATION_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:375,0
+ARTIFACT_ROOT,62,charts/prism/files/prism-backup.sh skills/prism/server/control-config.ts,charts/prism/templates/backup.yaml,,4
+BACKUP_APPLICATION_IMAGE,63,scripts/postgresql-recovery.sh,,,4
+BACKUP_CREDENTIAL_AUTHORITY_REF,64,scripts/postgresql-recovery.sh,,,5
+BACKUP_EXPECTED_SERVER_VERSION,65,scripts/postgresql-recovery.sh,,,5
+BACKUP_INTERVAL_SECONDS,66,scripts/postgresql-recovery.sh,,,1
+BACKUP_MAXIMUM_AGE_SECONDS,67,scripts/postgresql-recovery.sh,,,3
+BACKUP_MAXIMUM_BYTES,68,charts/prism/files/prism-backup.sh scripts/postgresql-recovery.sh,charts/prism/templates/backup.yaml,,15
+BACKUP_MAXIMUM_DURATION_SECONDS,69,charts/prism/files/prism-backup.sh scripts/postgresql-recovery.sh,charts/prism/templates/backup.yaml,,15
+BACKUP_MAXIMUM_RETAINED_BYTES,70,charts/prism/files/prism-backup.sh scripts/postgresql-recovery.sh,charts/prism/templates/backup.yaml,,15
+BACKUP_ROOT,71,charts/prism/files/prism-backup.sh scripts/postgresql-recovery.sh,charts/prism/templates/backup.yaml,,12
+BOUNDED_DEPTH_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1497,0
+BROKEN,,,,scripts/tests/python-environment-discovery.test.mjs:210,0
+BUILDKIT_HOST,72,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:241,4
+BUILDKIT_OTEL_SOCKET_PATH,73,docker/buster-runtime-entrypoint.sh,,,2
+BUILDKIT_ROOTLESS_PREFLIGHT_IMAGE,74,scripts/deploy.sh,,,2
+BUILDKIT_ROOTLESS_PREFLIGHT_TIMEOUT,75,scripts/deploy.sh,,,1
+BUILDKIT_STATE_DIR,76,docker/buster-runtime-entrypoint.sh,,,3
+BUILT_TOOLCHAIN_DIGEST,,,,scripts/ci/toolchain.mjs:63,0
+BUNDLE_TMP_ROOT,77,charts/kubeclaw/templates/deployment.yaml,,,1
+BUSTER_ALLOWED_ACCESS_JSON,78,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_ALLOWED_NAMESPACE_PREFIXES,79,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,2
+BUSTER_ALLOWED_SOURCE_SECRETS,80,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,docker/Dockerfile.buster-runtime docker/Dockerfile.namespace-controller skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/production.ts,cmd/buster-namespace-controller/main.go:195 docker/buster-runtime-entrypoint.sh:255,4
+BUSTER_BROWSER_AXE_EXACT_ORIGINS,81,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/browser-axe-runtime.ts skills/buster/engine/test-gates/browser-lighthouse-runtime.ts skills/buster/engine/test-gates/browser-playwright-runtime.ts skills/buster/engine/test-gates/browser-visual-runtime.ts skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:182,1
+BUSTER_BROWSER_PLAYWRIGHT_CGROUP_ROOT,82,docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,docker/Dockerfile.buster-runtime skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:321,2
+BUSTER_CODE_BUNDLE_ARCHIVE_URL,83,scripts/deploy.sh,,,1
+BUSTER_CODE_BUNDLE_AUTH_SECRET,84,scripts/deploy.sh,,,1
+BUSTER_CODE_BUNDLE_AUTH_SECRET_KEY,85,scripts/deploy.sh,,,1
+BUSTER_CODE_BUNDLE_CONTRACT_VERSION,86,scripts/deploy.sh,,,1
+BUSTER_CODE_BUNDLE_EXPECTED_COMMIT,87,scripts/deploy.sh,,,2
+BUSTER_CONTROLLER_IMAGE_REPOSITORY,88,scripts/deploy.sh,,,2
+BUSTER_CONTROLLER_IMAGE_TAG,89,scripts/deploy.sh,,,2
+BUSTER_CONTROLLER_POLL_MS,90,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,cmd/buster-namespace-controller/main.go:1948,1
+BUSTER_CONTROLLER_SERVICE_ACCOUNT,91,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_DEFAULT_TTL_SECONDS,92,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_DEPLOYER_ROLE_NAME,93,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_FIXTURE_FAILURE_DIAGNOSIS,,,,docker/buster-runtime-entrypoint.sh:248 docker/buster-runtime-entrypoint.sh:249,0
+BUSTER_GATEWAY_IMAGE_REPOSITORY,94,scripts/deploy.sh,,,1
+BUSTER_GATEWAY_IMAGE_TAG,95,scripts/deploy.sh,,,1
+BUSTER_GATEWAY_REPOSITORY_ROOT,96,my-values/nova-values.yaml,,tests/verification/e2e/run-v2-production-pipeline.mts:234,1
+BUSTER_GATEWAY_TOKEN,97,my-values/nova-values.yaml,,tests/verification/e2e/run-v2-production-pipeline.mts:236,3
+BUSTER_KUBERNETES_SERVICE_ACCOUNT_ROOT,98,docker/buster-runtime-entrypoint.sh,,,2
+BUSTER_LEASE_API_GROUP,99,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go docker/buster-runtime-entrypoint.sh,docker/Dockerfile.namespace-controller skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:252 docker/buster-runtime-entrypoint.sh:264 docker/buster-runtime-entrypoint.sh:341,1
+BUSTER_LEASE_API_VERSION,100,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go docker/buster-runtime-entrypoint.sh,docker/Dockerfile.namespace-controller skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:253 docker/buster-runtime-entrypoint.sh:265,1
+BUSTER_MAX_TTL_SECONDS,101,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_NETWORK_HTTP_ALLOW_WEBSOCKET,102,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/network-http-runtime.ts skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:273,1
+BUSTER_NETWORK_HTTP_EXACT_ORIGINS,103,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/network-http-runtime.ts skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:180,1
+BUSTER_OPS_MCP_NAMESPACE,,,,cmd/buster-namespace-controller/main.go:174,0
+BUSTER_OPS_MCP_RELEASE,,,,cmd/buster-namespace-controller/main.go:175,0
+BUSTER_PLAN_CONFIG_ROOT,104,docker/buster-runtime-entrypoint.sh,,,2
+BUSTER_PLAN_PORT,105,docker/Dockerfile.buster-runtime docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-runtime.ts,docker/buster-runtime-entrypoint.sh:194,1
+BUSTER_PLAN_RUN_DIR,106,docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,docker/Dockerfile.buster-runtime skills/buster/engine/test-gates/production.ts,,3
+BUSTER_PLAN_STATE_DIR,107,docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,docker/Dockerfile.buster-runtime skills/buster/engine/test-gates/production.ts,,3
+BUSTER_PLAN_TRUSTED_SOURCE_AUTHORITY,108,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-service.ts,docker/buster-runtime-entrypoint.sh:199,1
+BUSTER_PRODUCT_ACTORS_JSON,109,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-product.go,,cmd/buster-namespace-controller/demo-product.go:82,1
+BUSTER_PRODUCT_AUDIENCE,110,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-product.go,,cmd/buster-namespace-controller/demo-product.go:80,1
+BUSTER_PRODUCT_ENABLED,111,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-product.go,,cmd/buster-namespace-controller/demo-product.go:71,18
+BUSTER_PRODUCT_ISSUER,112,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-product.go,,cmd/buster-namespace-controller/demo-product.go:80,1
+BUSTER_PRODUCT_PRODUCER,113,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-product.go,,cmd/buster-namespace-controller/demo-product.go:80,1
+BUSTER_PRODUCT_VERIFY_KEY,114,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-product.go,,cmd/buster-namespace-controller/demo-product.go:78,1
+BUSTER_READY_AUDIENCE,115,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-readiness-lifecycle.go,cmd/buster-namespace-controller/demo-readiness.go,cmd/buster-namespace-controller/demo-readiness-lifecycle.go:21,1
+BUSTER_READY_LISTEN,116,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-readiness-lifecycle.go,,cmd/buster-namespace-controller/demo-readiness-lifecycle.go:18 cmd/buster-namespace-controller/demo-readiness-lifecycle.go:21,5
+BUSTER_READY_PRODUCER,117,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-readiness-lifecycle.go,cmd/buster-namespace-controller/demo-readiness.go,cmd/buster-namespace-controller/demo-readiness-lifecycle.go:21,2
+BUSTER_READY_TLS_CERT,118,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-readiness-lifecycle.go,,cmd/buster-namespace-controller/demo-readiness-lifecycle.go:21,1
+BUSTER_READY_TLS_KEY,119,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/demo-readiness-lifecycle.go,,cmd/buster-namespace-controller/demo-readiness-lifecycle.go:21,1
+BUSTER_REMOTE_TOKEN,,,,tests/verification/contracts/check-pipeline-phase8-vertical.mts:26,0
+BUSTER_SECRET_ROLE_NAME,120,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_SOURCE_ATTESTATION_PRIVATE_KEY,121,my-values/nova-values.yaml,skills/nova/core/test-gates/runtime-config.ts,tests/verification/e2e/nova-a11y-production-preflight.mts:13 tests/verification/e2e/nova-api-production-preflight.mts:13 tests/verification/e2e/nova-buildkit-production-preflight.mts:21 tests/verification/e2e/nova-e2e-production-preflight.mts:4 tests/verification/e2e/nova-http-production-preflight.mts:13 tests/verification/e2e/nova-kubernetes-fixture-production-preflight.mts:14 tests/verification/e2e/nova-lighthouse-production-preflight.mts:14 tests/verification/e2e/nova-security-production-preflight.mts:4 tests/verification/e2e/nova-tailscale-production-preflight.mts:18 tests/verification/e2e/nova-unit-production-preflight.mts:22 tests/verification/e2e/nova-visual-production-preflight.mts:6 tests/verification/e2e/run-v2-production-pipeline.mts:221,4
+BUSTER_SOURCE_ATTESTATION_PUBLIC_KEY,122,docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml skills/buster/engine/test-gates/production.ts,docker/Dockerfile.buster-runtime skills/buster/engine/test-gates/remote-plan-service.ts,,5
+BUSTER_TESTER_ROLE_NAME,123,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,,1
+BUSTER_TRUSTED_PEER_SPIFFE_ID,124,docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,docker/Dockerfile.buster-runtime skills/buster/engine/test-gates/remote-plan-http.ts,docker/buster-runtime-entrypoint.sh:195 docker/buster-runtime-entrypoint.sh:196,3
+BUSTER_V2_DISCARD_LEGACY_JOURNAL,,,,docker/buster-runtime-entrypoint.sh:200,1
+BUSTER_V2_KUBERNETES_CREDENTIALS,125,docker/Dockerfile.buster-runtime my-values/buster-values.yaml,docker/buster-runtime-entrypoint.sh,,1
+BUSTER_V2_MAX_ACTIVE_JOBS,126,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-service.ts,docker/buster-runtime-entrypoint.sh:210,2
+BUSTER_V2_MAX_ARCHIVE_BYTES,127,docker/Dockerfile.buster-runtime docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-service.ts,docker/buster-runtime-entrypoint.sh:209,1
+BUSTER_V2_MAX_CONCURRENT_ATTEMPTS,128,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-service.ts,docker/buster-runtime-entrypoint.sh:212,1
+BUSTER_V2_MAX_EXTRACTED_BYTES,129,docker/Dockerfile.buster-runtime docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-service.ts,docker/buster-runtime-entrypoint.sh:213,1
+BUSTER_V2_MAX_QUEUED_JOBS,130,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-service.ts,docker/buster-runtime-entrypoint.sh:211,1
+BUSTER_V2_RESULT_ROOT,131,docker/Dockerfile.buster-runtime my-values/buster-values.yaml,docker/buster-runtime-entrypoint.sh,,1
+BUSTER_V2_RETENTION_DAYS,,,,docker/buster-runtime-entrypoint.sh:202,1
+BUSTER_V2_RETENTION_MODE,,,,docker/buster-runtime-entrypoint.sh:201 docker/buster-runtime-entrypoint.sh:203 docker/buster-runtime-entrypoint.sh:204,2
+BUSTER_V2_RUN_DIR,132,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:206,1
+BUSTER_V2_STATE_DIR,133,docker/buster-runtime-entrypoint.sh,skills/buster/engine/test-gates/production.ts,docker/buster-runtime-entrypoint.sh:205,2
+BUSTER_V2_TOKEN,134,docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml my-values/nova-values.yaml,docker/Dockerfile.buster-runtime skills/buster/engine/test-gates/production.ts skills/buster/engine/test-gates/remote-plan-http.ts skills/nova/core/test-gates/runtime-config.ts,tests/verification/e2e/nova-a11y-production-preflight.mts:12 tests/verification/e2e/nova-api-production-preflight.mts:12 tests/verification/e2e/nova-buildkit-production-preflight.mts:20 tests/verification/e2e/nova-e2e-production-preflight.mts:4 tests/verification/e2e/nova-http-production-preflight.mts:12 tests/verification/e2e/nova-kubernetes-fixture-production-preflight.mts:13 tests/verification/e2e/nova-lighthouse-production-preflight.mts:13 tests/verification/e2e/nova-security-production-preflight.mts:4 tests/verification/e2e/nova-tailscale-production-preflight.mts:17 tests/verification/e2e/nova-unit-production-preflight.mts:21 tests/verification/e2e/nova-visual-production-preflight.mts:6 tests/verification/e2e/run-v2-production-pipeline.mts:214,8
+BUSTER_VALUES_FILE,135,scripts/deploy.sh,,,336
+CALLBACK_ARGUMENT_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:794 scripts/tests/python-environment-discovery.test.mjs:795,0
+CHILD,,,,scripts/tests/documentation-variable-child-custody.test.mjs:119,0
+CI,136,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,tests/verification/contracts/check-pipeline-phase8-vertical.mts:24 tests/verification/contracts/check-pipeline-phase8-vertical.mts:55,354
+CILIUM_DATAPLANE_VERIFIED,137,scripts/migrate-kubeclaw-network-policies-to-cilium.sh,,,1
+CILIUM_K3S_READY,138,scripts/deploy-cilium.sh,,,1
+CILIUM_TRAFFIC_VERIFIED,139,scripts/migrate-kubeclaw-network-policies-to-cilium.sh,,,1
+CLASS_COMPREHENSION_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:247,0
+CLASS_COMP_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:106,0
+CLASS_LAMBDA_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:246,0
+CLASS_SHADOW_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:626,0
+CLASS_STRING_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:629,0
+CLASS_TIMING_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:618,0
+CODE_BUNDLE_ARCHIVE_PATH,140,charts/kubeclaw/templates/deployment.yaml,,,1
+CODE_BUNDLE_ARCHIVE_URL,141,charts/kubeclaw/templates/deployment.yaml,,,2
+CODE_BUNDLE_AUTH_TOKEN,142,charts/kubeclaw/templates/deployment.yaml,,,1
+CODE_BUNDLE_CONTRACT_VERSION,143,charts/kubeclaw/templates/deployment.yaml,,,2
+CODE_BUNDLE_ENABLED,144,charts/kubeclaw/templates/deployment.yaml,,,2
+CODE_BUNDLE_EXPECTED_COMMIT,145,charts/kubeclaw/templates/deployment.yaml,,,2
+CODE_BUNDLE_GITHUB_REPOSITORY,146,scripts/deploy.sh,,,1
+CODE_BUNDLE_PREFLIGHT_SKIP,147,scripts/deploy.sh,,,1
+CODE_BUNDLE_RELEASE_TAG,148,scripts/deploy.sh,,,1
+CODE_BUNDLE_SHA256,149,charts/kubeclaw/templates/deployment.yaml,,,2
+COMBINED_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:688,0
+COMMENT_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:142 scripts/tests/python-environment-discovery.test.mjs:237,0
+COMPILED_GATEWAY_TOKEN,,,,docs/use/workflows/examples/compiled-project.mjs:73 docs/use/workflows/examples/minimal-compiled-redis.mjs:76,4
+COMPREHENSION_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:317,0
+COMP_TARGET_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:76,0
+CONTAINER_BUILD_BUILDKIT_HOST,150,my-values/buster-values.yaml,docker/Dockerfile.buster-runtime docker/buster-runtime-entrypoint.sh,tests/verification/contracts/check-pipeline-container-build-production.mts:10 tests/verification/contracts/check-pipeline-container-build-recovery.mts:7,5
+CONTAINER_BUILD_REGISTRY_BASE_URL,,,,tests/verification/contracts/check-pipeline-container-build-production.mts:12 tests/verification/contracts/check-pipeline-container-build-recovery.mts:9,1
+CONTAINER_BUILD_REGISTRY_REFERENCE,,,,tests/verification/contracts/check-pipeline-container-build-production.mts:11 tests/verification/contracts/check-pipeline-container-build-recovery.mts:8,1
+CONTAINER_HOST,151,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+CONTROLLER_NAMESPACE,152,docker/buster-runtime-entrypoint.sh,,docker/buster-runtime-entrypoint.sh:251 docker/buster-runtime-entrypoint.sh:263 docker/buster-runtime-entrypoint.sh:340,1
+CONTROL_URL,,,,scripts/tests/plugin-source-closure.test.mjs:195,0
+CURRENT_PROJECT,153,charts/kubeclaw/templates/deployment.yaml,,,1
+DATABASE_URL,154,charts/prism/templates/jobs.yaml charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/migrate.ts skills/prism/server/worker-config.ts,skills/prism/server/control.ts skills/prism/server/studio-config.ts skills/prism/server/worker.ts,skills/prism/server/migrate.ts:3,40
+DECODED_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:964 scripts/tests/environment-custody-boundaries.test.mjs:982,0
+DEFAULT_PARAMETER_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:275,0
+DELETE_ONLY,,,,scripts/tests/environment-custody-boundaries.test.mjs:175,0
+DELETE_TARGET_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:167,0
+DELIMITER_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:191,0
+DICT_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:271,0
+DIRECT_GETTER_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1303,0
+DIRECT_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:863,0
+DIRECT_REFLECTION_CONTROL,,,,scripts/tests/python-environment-discovery.test.mjs:1250,0
+DISABLE_IMAGE_PULL_SECRETS,155,scripts/deploy.sh,,,1
+DISCORD_CHANNEL,156,charts/kubeclaw/templates/deployment.yaml,,tests/verification/e2e/check-real-e2e-capabilities.mjs:116 tests/verification/e2e/run-real-pipeline-e2e.mjs:685,5
+DISCORD_CHANNEL_ID,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:115 tests/verification/e2e/run-real-pipeline-e2e.mjs:684,0
+DISCORD_TOKEN,157,charts/kubeclaw/templates/deployment.yaml,,,12
+DISCORD_WEBHOOK,158,charts/kubeclaw/templates/deployment.yaml,,scripts/tests/python-environment-discovery.test.mjs:1838 tests/verification/e2e/capabilities.mts:238 tests/verification/e2e/capabilities.mts:55 tests/verification/e2e/check-real-e2e-capabilities.mjs:123 tests/verification/e2e/real-run-workspace.mjs:1568 tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:1867 tests/verification/e2e/run-v2-production-pipeline.mts:237,6
+DISCORD_WEBHOOK_URL,,,,tests/verification/e2e/capabilities.mts:238 tests/verification/e2e/capabilities.mts:55,0
+DOCKER_HOST,159,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+DOCSTRING_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:143,0
+DYNAMIC_ARGV_STDIN_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:487,0
+DYNAMIC_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:286,0
+DYNAMIC_PYTHON_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:287,0
+EARLY_CALL_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:351,0
+EMPTY_DIRECT_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:334,0
+EXPRESSION_A,,,,scripts/tests/python-environment-discovery.test.mjs:294,0
+EXTERNAL_BODY,,,,scripts/tests/api-output-node-entry-custody.test.mjs:44,0
+EXTERNAL_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:570,0
+EXTRA_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:891,0
+FD3_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:539 scripts/tests/python-environment-discovery.test.mjs:542,0
+FILE_STDIN_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1577,0
+FILTER_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:273,0
+FIRST_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:547,0
+FIRST_ITERABLE_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1489,0
+FLAG,,,,scripts/tests/api-reference.test.mjs:524,0
+FLOWS_API_ADDR,160,my-values/infra/cilium-values.yaml,,,1
+FOREIGN_SOURCE_ROOT,,,,scripts/tests/api-output-custody.test.mjs:356,0
+FORMATTED_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:146,0
+FOR_TARGET_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:75,0
+FSTRING_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:146,0
+FUTURE_CLASS_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:628,0
+FUTURE_EVALUATED_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:388,0
+GATEWAY_PORT,161,charts/kubeclaw/templates/deployment.yaml,,,2
+GENERAL_IMAGE_REPOSITORY,162,scripts/deploy.sh,,,2
+GENERAL_IMAGE_TAG,163,scripts/deploy.sh,,,1
+GENERATOR_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:272,0
+GH_TOKEN,164,charts/ops-pod/templates/workload.yaml,,,9
+GITHUB_ACTIONS,167,scripts/prepare-image-build-runner.sh,,,1
+GITHUB_ENV,168,scripts/prepare-reliability-services.sh,,,2
+GITHUB_EVENT_NAME,169,scripts/updates/runtime-inputs.mjs,,scripts/updates/runtime-inputs.mjs:80 scripts/updates/runtime-inputs.mjs:84,1
+GITHUB_EVENT_PATH,170,scripts/updates/runtime-inputs.mjs,,scripts/updates/runtime-inputs.mjs:78,1
+GITHUB_OUTPUT,171,scripts/updates/runtime-inputs.mjs scripts/updates/select-runtime-deployment.mjs,,scripts/ci/cache-profile.mjs:12 scripts/ci/toolchain.mjs:51 scripts/updates/runtime-inputs.mjs:92 scripts/updates/select-runtime-deployment.mjs:86,1
+GITHUB_REPOSITORY,172,scripts/updates/renovate.cjs scripts/updates/select-runtime-deployment.mjs scripts/updates/verify-release-source.mjs,,scripts/ci/timings.mjs:61 scripts/updates/renovate.cjs:4 scripts/updates/scan-releases.mjs:12 scripts/updates/scan-releases.mjs:13 scripts/updates/select-runtime-deployment.mjs:11 scripts/updates/verify-release-source.mjs:76,5
+GITHUB_REPOSITORY_OWNER,,,,scripts/ci/cache-profile.mjs:4 scripts/ci/toolchain.mjs:56,0
+GITHUB_RUN_ATTEMPT,173,scripts/updates/code-release.mjs,,scripts/updates/code-release.mjs:104,1
+GITHUB_RUN_ID,174,scripts/updates/code-release.mjs,,scripts/ci/timings.mjs:61 scripts/updates/code-release.mjs:103 scripts/updates/scan-releases.mjs:12 scripts/updates/scan-releases.mjs:13,1
+GITHUB_SHA,175,scripts/package-agent-skill-bundle.sh scripts/updates/runtime-inputs.mjs,,scripts/ci/reliability-reporter.mjs:25 scripts/updates/code-release.mjs:100 scripts/updates/runtime-inputs.mjs:77 scripts/updates/scan-releases.mjs:11 tests/verification/contracts/workflow-trust-split.test.mjs:83 tests/verification/live/prism-nova-production-e2e.mjs:204,2
+GITHUB_STEP_SUMMARY,,,,scripts/ci/timings.mjs:68 scripts/updates/scan-releases.mjs:28,0
+GITHUB_TOKEN,176,scripts/updates/select-runtime-deployment.mjs scripts/updates/verify-release-source.mjs,,scripts/ci/timings.mjs:61 scripts/updates/select-runtime-deployment.mjs:11 scripts/updates/verify-release-source.mjs:76,6
+GITOPS_RETAINED_BASELINE,,,,scripts/gitops-continuous.mjs:200 scripts/updates/code-release.mjs:115 scripts/updates/code-release.mjs:94 scripts/updates/code-release.mjs:97 scripts/updates/release-images.mjs:58 scripts/updates/release-images.mjs:63 scripts/updates/release-images.mjs:68 scripts/updates/runtime-inputs.mjs:87 scripts/updates/verify-release-source.mjs:76,0
+GIT_CONFIG_GLOBAL,,,,skills/nova/plugins/lint/tests/remediation.test.mjs:178 skills/nova/plugins/lint/tests/remediation.test.mjs:189 skills/nova/plugins/lint/tests/remediation.test.mjs:212 skills/nova/plugins/lint/tests/remediation.test.mjs:213,0
+GIT_EDITOR,165,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+GIT_REPO_URL,166,charts/kubeclaw/templates/deployment.yaml,,,1
+GO,,,,tests/verification/integration/product-native-api.mjs:111,1
+GOCACHE,177,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,scripts/tests/docs-runtime-receiving-custody.test.mjs:172 scripts/tests/docs-runtime-receiving-custody.test.mjs:174 scripts/tests/docs-runtime-receiving-custody.test.mjs:175 scripts/tests/docs-runtime-receiving-custody.test.mjs:181,3
+GOENV,,,,scripts/tests/docs-prepared-go-parsers.test.mjs:52 scripts/tests/docs-prepared-go-parsers.test.mjs:55,0
+GOFLAGS,178,scripts/docs-api-go-output-role-adapter.go scripts/docs-api-output-discovery.mjs,,scripts/docs-api-go-output-role-adapter.go:1503 scripts/docs-api-output-discovery.mjs:6485 scripts/docs-prepare-go-parsers.mjs:15 scripts/docs-prepared-go-parsers.mjs:61 scripts/docs-prepared-go-parsers.mjs:86 scripts/tests/docs-prepared-go-parsers.test.mjs:52 scripts/tests/docs-prepared-go-parsers.test.mjs:54 scripts/tests/docs-prepared-go-parsers.test.mjs:59 scripts/tests/go-cache-authority.test.mjs:24 scripts/tests/go-cache-authority.test.mjs:28 scripts/tests/go-cache-authority.test.mjs:30 scripts/tests/go-cache-authority.test.mjs:31 scripts/tests/go-cache-authority.test.mjs:55 scripts/tests/go-cache-authority.test.mjs:67 scripts/tests/go-cache-authority.test.mjs:70 scripts/tests/go-cache-authority.test.mjs:82,1
+GOMODCACHE,179,scripts/docs-api-go-output-role-adapter.go scripts/docs-api-output-discovery.mjs skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,scripts/docs-api-go-output-role-adapter.go:1751 scripts/docs-api-output-discovery.mjs:6496 scripts/tests/go-cache-authority.test.mjs:44 scripts/tests/native-output-adapter-custody.test.py:380,4
+GOOGLE_APPLICATION_CREDENTIALS,180,gitops/platform/litellm/resources.yaml my-values/infra/litellm-deployment.yaml my-values/infra/litellm-values.yaml,,,3
+GOPATH,181,scripts/docs-api-go-output-role-adapter.go scripts/docs-api-output-discovery.mjs,,scripts/docs-api-go-output-role-adapter.go:1753 scripts/docs-api-output-discovery.mjs:6496 scripts/tests/go-cache-authority.test.mjs:44,2
+GOROOT,,,,scripts/tests/docs-prepared-go-parsers.test.mjs:52 scripts/tests/docs-prepared-go-parsers.test.mjs:55 scripts/tests/docs-prepared-go-parsers.test.mjs:57,0
+GOWORK,182,scripts/docs-api-go-output-role-adapter.go scripts/docs-api-output-discovery.mjs,,scripts/docs-api-go-output-role-adapter.go:1488 scripts/docs-api-go-output-role-adapter.go:1500 scripts/docs-api-output-discovery.mjs:6495 scripts/docs-api-output-discovery.mjs:6496 scripts/docs-prepared-go-parsers.mjs:62 scripts/tests/docs-prepared-go-parsers.test.mjs:52 scripts/tests/docs-prepared-go-parsers.test.mjs:54 scripts/tests/docs-prepared-go-parsers.test.mjs:58 scripts/tests/docs-prepared-go-parsers.test.mjs:59 scripts/tests/go-cache-authority.test.mjs:24 scripts/tests/go-cache-authority.test.mjs:32 scripts/tests/go-cache-authority.test.mjs:33 scripts/tests/go-cache-authority.test.mjs:34,1
+GO_BINARY,,,,scripts/tests/auth-delete-receiver.test.mjs:26,0
+HELM,,,,tests/verification/contracts/infra-private-access.test.mjs:8 tests/verification/contracts/infrastructure-chart-lock.test.mjs:15 tests/verification/contracts/infrastructure-chart-lock.test.mjs:22 tests/verification/contracts/infrastructure-chart-lock.test.mjs:43 tests/verification/contracts/kubernetes-api-policy.test.mjs:33 tests/verification/integration/product-native-api.mjs:92 tests/verification/integration/product-native-fence.mjs:14,1
+HELM_BIN,183,scripts/check-monitoring.mjs scripts/check-platform-services.mjs,,ops/pod/test/deployment.test.mjs:11 scripts/check-monitoring.mjs:24 scripts/check-platform-services.mjs:27 tests/verification/deployment/argocd-chart-order.test.mjs:6 tests/verification/deployment/gitops-bootstrap.test.mjs:20 tests/verification/deployment/gitops-release.test.mjs:94 tests/verification/deployment/postgresql-recovery-render.test.mjs:13 tests/verification/deployment/prism-agent-health.test.mjs:14 tests/verification/deployment/prism-backup.test.mts:149 tests/verification/deployment/prism-backup.test.mts:169 tests/verification/deployment/prism-backup.test.mts:221 tests/verification/deployment/prism-backup.test.mts:246 tests/verification/deployment/stateful-network-policies.test.mjs:10 tests/verification/reliability/stateful-release-pins.test.mjs:10,2
+HEREDOC_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:199,0
+HEREDOC_FILE_ADJACENT,,,,scripts/tests/python-environment-discovery.test.mjs:1596,0
+HEREDOC_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:199 scripts/tests/python-environment-discovery.test.mjs:401,0
+HERESTRING_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:524,0
+HOME,184,charts/kubeclaw/templates/deployment.yaml charts/ops-pod/templates/workload.yaml docker/buster-runtime-entrypoint.sh scripts/prepare-postgresql-production-upgrade.sh skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/kubernetes-runtime-security.ts skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,scripts/tests/docs-runtime-receiving-custody.test.mjs:172 scripts/tests/docs-runtime-receiving-custody.test.mjs:173 scripts/tests/docs-runtime-receiving-custody.test.mjs:175 scripts/tests/docs-runtime-receiving-custody.test.mjs:180 scripts/tests/recover-openclaw-audit-input.integration.mjs:12 skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts:589 skills/buster/engine/test-gates/kubernetes-runtime-security.ts:78 tests/verification/contracts/check-pipeline-direct-command-provider.mts:34 tests/verification/contracts/check-pipeline-phase8-vertical.mts:25,22
+HOST,185,charts/ops-pod/templates/workload.yaml tools/ops-mcp/Dockerfile tools/ops-mcp/src/config.mjs tools/ops-mcp/src/server.mjs,ops/pod/verify.py,,12
+HOSTNAME,186,charts/kubeclaw/templates/deployment.yaml,,,3
+HUBBLE_BIN,187,tools/ops-mcp/src/hubble.mjs,,tools/ops-mcp/src/hubble.mjs:26,2
+HUBBLE_SERVER,188,tools/ops-mcp/src/hubble.mjs,,tools/ops-mcp/src/hubble.mjs:27,2
+IDENTITY_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:694 scripts/tests/python-environment-discovery.test.mjs:695 scripts/tests/python-environment-discovery.test.mjs:696 scripts/tests/python-environment-discovery.test.mjs:697 scripts/tests/python-environment-discovery.test.mjs:698 scripts/tests/python-environment-discovery.test.mjs:700,0
+IGNORED_PIPE_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1666,0
+INIT_RUN_AS_ROOT,189,charts/kubeclaw/templates/deployment.yaml,,,1
+INIT_SSH_HOME,190,charts/kubeclaw/templates/deployment.yaml,,,1
+INLINE_FILE_ADJACENT,,,,scripts/tests/python-environment-discovery.test.mjs:1592,0
+INLINE_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:199,0
+KEEP_PROJECTION_TMP,,,,tests/verification/reliability/nova-dispatch-projection.test.mjs:42 tests/verification/reliability/nova-dispatch-projection.test.mjs:43,0
+KEEP_TEST_TMP,,,,tests/verification/contracts/check-pipeline-committed-source-snapshot.mts:72 tests/verification/contracts/check-pipeline-remote-result-import.mts:122,0
+KIND,,,,scripts/tests/api-reference.test.mjs:531,0
+KNOWN_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:890 scripts/tests/environment-custody-boundaries.test.mjs:893,0
+KUBEBUILDER_ASSETS,,,,tests/verification/integration/product-native-api.mjs:15,0
+KUBECLAW_A11Y_PREFLIGHT_IMAGE,192,scripts/deploy.sh,,scripts/docs-api-output-discovery.mjs:6355 tests/verification/e2e/nova-a11y-production-preflight.mts:14,1
+KUBECLAW_ALLOW_LEGACY_REPO_SETUP,193,scripts/setup.sh,,,1
+KUBECLAW_API_PREFLIGHT_IMAGE,194,scripts/deploy.sh,,tests/verification/e2e/nova-api-production-preflight.mts:14,1
+KUBECLAW_BUILD_REVISION,195,skills/buster/engine/test-gates/production.ts,,tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:27,6
+KUBECLAW_CAPABILITY_PROVIDERS,196,charts/kubeclaw/templates/deployment.yaml,,tests/verification/contracts/check-pipeline-remote-plan-runtime.mts:285 tests/verification/contracts/check-pipeline-remote-plan-runtime.mts:288 tests/verification/contracts/check-pipeline-remote-plan-runtime.mts:295 tests/verification/contracts/check-pipeline-remote-plan-runtime.mts:296 tests/verification/e2e/provider-catalog.mjs:8,5
+KUBECLAW_CODE_BUNDLE_AGENT,197,charts/kubeclaw/templates/deployment.yaml,,,2
+KUBECLAW_CODE_BUNDLE_CONTRACT_VERSION,198,charts/kubeclaw/templates/deployment.yaml,,,2
+KUBECLAW_CODE_BUNDLE_ENABLED,199,charts/kubeclaw/templates/deployment.yaml,,,2
+KUBECLAW_CODE_BUNDLE_EXPECTED_COMMIT,200,charts/kubeclaw/templates/deployment.yaml,,,2
+KUBECLAW_CODE_BUNDLE_MANIFEST,201,charts/kubeclaw/templates/deployment.yaml,,,2
+KUBECLAW_CONTAINER_ROLE,202,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_CONTROLLER_NAMESPACE,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:12,0
+KUBECLAW_DELIVERY_CANCELLATION_PROOF_OUTPUT,,,,tests/verification/reliability/delivery-manifest-v3-cancellation.test.mjs:123 tests/verification/reliability/delivery-manifest-v3-cancellation.test.mjs:124,0
+KUBECLAW_DELIVERY_DURABILITY_PROOF_OUTPUT,,,,tests/verification/reliability/delivery-manifest-v3-durability.test.mjs:20 tests/verification/reliability/delivery-manifest-v3-durability.test.mjs:21,0
+KUBECLAW_DELIVERY_GATE_PROOF_OUTPUT,,,,tests/verification/reliability/delivery-manifest-gate-reference.test.mjs:41 tests/verification/reliability/delivery-manifest-gate-reference.test.mjs:42,0
+KUBECLAW_DELIVERY_IMPORT_PROOF_OUTPUT,,,,tests/verification/reliability/delivery-manifest-import-boundary.test.mjs:76 tests/verification/reliability/delivery-manifest-import-boundary.test.mjs:77,0
+KUBECLAW_DELIVERY_MANIFEST_PROOF_OUTPUT,,,,tests/verification/historical-branch-acceptance/delivery-manifest-stage-boundary.test.mjs:13 tests/verification/reliability/delivery-manifest-v3-stage-boundary.test.mjs:13,0
+KUBECLAW_DEMO_AUTH_TEST_GO,,,,tests/verification/integration/demo-auth-smoke-live.test.ts:27,0
+KUBECLAW_DEMO_AUTH_TEST_OUTPUT,,,,cmd/buster-namespace-controller/demo-auth-credentials_test.go:78,0
+KUBECLAW_DEMO_AUTH_TEST_RESULT,,,,tests/verification/integration/demo-auth-smoke-live.test.ts:94,0
+KUBECLAW_DEMO_AUTH_TEST_TLS_ROOT,,,,tests/verification/integration/demo-auth-smoke-live.test.ts:31,0
+KUBECLAW_DEMO_HANDOFF_INTEROP_INPUT,,,,cmd/buster-namespace-controller/demo-producer-interop_test.go:19,0
+KUBECLAW_DEMO_HANDOFF_INTEROP_OUTPUT,,,,cmd/buster-namespace-controller/demo-producer-interop_test.go:90,0
+KUBECLAW_DEMO_READY_AUDIENCE,203,charts/kubeclaw/templates/_demo-ready-client.tpl,charts/kubeclaw/templates/deployment.yaml,,1
+KUBECLAW_DEMO_READY_CA_PATH,204,charts/kubeclaw/templates/_demo-ready-client.tpl,charts/kubeclaw/templates/deployment.yaml,,1
+KUBECLAW_DEMO_READY_ENDPOINT,205,charts/kubeclaw/templates/_demo-ready-client.tpl,charts/kubeclaw/templates/deployment.yaml,,1
+KUBECLAW_DEMO_READY_TOKEN_PATH,206,charts/kubeclaw/templates/_demo-ready-client.tpl,charts/kubeclaw/templates/deployment.yaml,,1
+KUBECLAW_DEPLOY_LAB_DOCKERHUB_MIRROR,207,scripts/deploy.sh,,,3
+KUBECLAW_DEPLOY_LAB_REGISTRY,208,scripts/deploy.sh,,,3
+KUBECLAW_DEPLOY_LITELLM,209,my-values/setup-secrets.sh scripts/deploy.sh,,,10
+KUBECLAW_DEPLOY_POSTGRESQL,210,my-values/setup-secrets.sh scripts/deploy.sh,,,4
+KUBECLAW_DEPLOY_PRISM,211,scripts/deploy.sh,,,18
+KUBECLAW_DEPLOY_RENDER_ONLY,212,scripts/deploy.sh,,,1
+KUBECLAW_DEPLOY_SPIRE,213,scripts/deploy.sh,,,1
+KUBECLAW_DISABLE_DISCORD_WEBHOOKS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:1921 tests/verification/e2e/run-real-pipeline-failure-matrix.test.mjs:733,0
+KUBECLAW_DOCS_GO_BINARY,214,scripts/docs-api-documentation-role-custody.mjs,scripts/docs-api-output-discovery.mjs,scripts/docs-api-documentation-role-custody.mjs:11887 scripts/docs-prepare-go-parsers.mjs:13 scripts/docs-prepared-go-parsers.mjs:63 scripts/tests/api-output-cli-native-protocol-custody.test.mjs:22 scripts/tests/api-reference.test.mjs:1195 scripts/tests/api-reference.test.mjs:1209 scripts/tests/api-reference.test.mjs:1259 scripts/tests/api-reference.test.mjs:1300 scripts/tests/api-reference.test.mjs:1329 scripts/tests/api-reference.test.mjs:1354 scripts/tests/api-reference.test.mjs:1398 scripts/tests/api-reference.test.mjs:1408 scripts/tests/api-reference.test.mjs:1480 scripts/tests/api-reference.test.mjs:905 scripts/tests/go-cache-authority.test.mjs:65 scripts/tests/native-output-adapter-custody.test.py:26,2
+KUBECLAW_DOCS_GO_PARSERS_DIR,,,,scripts/docs-prepare-go-parsers.mjs:12 scripts/docs-prepared-go-parsers.mjs:46 scripts/docs-prepared-go-parsers.mjs:64 scripts/tests/docs-prepared-go-parsers.test.mjs:11 scripts/tests/docs-prepared-go-parsers.test.mjs:21 scripts/tests/docs-prepared-go-parsers.test.mjs:37 scripts/tests/docs-prepared-go-parsers.test.mjs:64 scripts/tests/docs-prepared-go-parsers.test.mjs:68 scripts/tests/docs-prepared-go-parsers.test.mjs:82,1
+KUBECLAW_DOCS_ISOLATED_MUTATION,215,scripts/docs-generate.mjs scripts/docs-platform-surface-inventory.mjs,,scripts/docs-api-documentation-role-custody.mjs:11821 scripts/docs-generate.mjs:70 scripts/docs-platform-surface-inventory.mjs:20,1
+KUBECLAW_DOCS_KUBERNETES_SOURCE_DIR,,,,scripts/tests/cronjob-deferred-child-defaults.test.mjs:52 scripts/tests/daemonset-template-semantics.test.mjs:29,0
+KUBECLAW_DOCS_PUBLICATION_SCHEMAS_DIR,,,,scripts/docs-publication-embedded-yaml.mjs:43,1
+KUBECLAW_DOCS_SHFMT_BINARY,,,,scripts/lib/cli/shell-cli-adapter.mjs:17,1
+KUBECLAW_DOCS_SOURCE_ROOT,216,scripts/docs-platform-surface-inventory.mjs,,scripts/docs-api-documentation-role-custody.mjs:11820 scripts/docs-platform-surface-inventory.mjs:19,2
+KUBECLAW_DRAIN_FILE,217,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_E2E_PREFLIGHT_IMAGE,218,scripts/deploy.sh,,tests/verification/e2e/nova-e2e-production-preflight.mts:4,1
+KUBECLAW_EMPTY_SECRET,,,,skills/common/plugins/secret-resolver/tests/live-function.test.ts:39 skills/common/plugins/secret-resolver/tests/live-function.test.ts:6,0
+KUBECLAW_EXAMPLE_SOURCE_ROOT,,,,docs/use/workflows/examples/quality-validation.mjs:2 docs/use/workflows/examples/uncertain-effect/journey.mjs:13,1
+KUBECLAW_HEALTH_CHECK_GATEWAY,219,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_HEALTH_CHECK_LITELLM,220,charts/kubeclaw/templates/deployment.yaml,,,4
+KUBECLAW_HEALTH_CHECK_REDIS,221,charts/kubeclaw/templates/deployment.yaml,,,4
+KUBECLAW_HEALTH_CHECK_REDIS_STREAM,222,charts/kubeclaw/templates/deployment.yaml,,,4
+KUBECLAW_HEALTH_CHECK_REGISTRIES,223,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_HEALTH_REDIS_STREAM,224,charts/kubeclaw/templates/deployment.yaml,,,5
+KUBECLAW_HEALTH_REDIS_STREAM_MAX_LEN,225,charts/kubeclaw/templates/deployment.yaml,,,4
+KUBECLAW_HEALTH_REGISTRIES,226,charts/kubeclaw/templates/deployment.yaml,,,9
+KUBECLAW_HEALTH_REQUIRE_STARTUP_MARKER,227,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_HEALTH_STARTUP_EVENT_LOG_PATH,228,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_HEALTH_STARTUP_STATUS_PATH,229,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_HEALTH_TIMEOUT_MS,230,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_HTTP_LIVE,,,,tests/verification/contracts/check-pipeline-http-live.mts:9,0
+KUBECLAW_HTTP_LIVE_ORIGIN,,,,tests/verification/contracts/check-pipeline-http-live.mts:11,1
+KUBECLAW_HTTP_LIVE_PATH,,,,tests/verification/contracts/check-pipeline-http-live.mts:13,0
+KUBECLAW_HTTP_PREFLIGHT_EXPECTED_TEXT,231,scripts/deploy.sh,,tests/verification/e2e/nova-http-production-preflight.mts:15,1
+KUBECLAW_HTTP_PREFLIGHT_IMAGE,232,scripts/deploy.sh,,scripts/docs-api-output-discovery.mjs:6362 tests/verification/e2e/nova-http-production-preflight.mts:14,1
+KUBECLAW_KUBERNETES_FIXTURE_LIVE,,,,tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:16,0
+KUBECLAW_KUBERNETES_PREFLIGHT_IMAGE,233,scripts/deploy.sh,,scripts/docs-api-output-discovery.mjs:6369 tests/verification/e2e/nova-kubernetes-fixture-production-preflight.mts:15,2
+KUBECLAW_KUBERNETES_PREFLIGHT_SECRET,234,scripts/deploy.sh,,tests/verification/e2e/nova-kubernetes-fixture-production-preflight.mts:16,3
+KUBECLAW_LAB_REGISTRY_STORAGE_CONFIG,235,scripts/deploy.sh,,,95
+KUBECLAW_LEASE_API_GROUP,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:14,0
+KUBECLAW_LIGHTHOUSE_PREFLIGHT_IMAGE,236,scripts/deploy.sh,,scripts/docs-api-output-discovery.mjs:6376 tests/verification/e2e/nova-lighthouse-production-preflight.mts:15,1
+KUBECLAW_LOCAL_REGISTRY,,,,tests/verification/e2e/fixtures/ops-diamond/prepare.mjs:100,3
+KUBECLAW_NAMESPACE,237,charts/kubeclaw/templates/buster-namespace-controller.yaml cmd/buster-namespace-controller/main.go,docker/Dockerfile.namespace-controller,tests/verification/e2e/check-real-e2e-capabilities.mjs:543 tests/verification/e2e/check-real-e2e-capabilities.mjs:550 tests/verification/e2e/check-real-e2e-capabilities.mjs:563 tests/verification/e2e/real-run-workspace.mjs:1693,1
+KUBECLAW_NATIVE_SCOPE,238,skills/prism/config/native-worker.ts,,,7
+KUBECLAW_NATIVE_SUPERVISOR_PID,239,skills/worker/core/worker/native-worker-launcher.c skills/worker/core/worker/native-worker-ownership.ts,,,2
+KUBECLAW_NATIVE_TEST_CONFIG,,,,cmd/buster-namespace-controller/demo-product-native_test.go:30,0
+KUBECLAW_PRESTOP_DRAIN_SECONDS,240,charts/kubeclaw/templates/deployment.yaml,,,1
+KUBECLAW_PRISM_READINESS_TEST_DATABASE,,,,skills/prism/tests/native/worker-readiness-gate.mts:36 skills/prism/tests/worker-readiness.test.mts:22 skills/prism/tests/worker-readiness.test.mts:23 skills/prism/tests/worker-readiness.test.mts:24,0
+KUBECLAW_PRISM_TRANSACTION_TEST_DATABASE,,,,tests/verification/contracts/check-prism-postgres-transactions.mts:10,5
+KUBECLAW_PRODUCTION_PREFLIGHT_IMAGE,241,scripts/deploy.sh,,,2
+KUBECLAW_PRODUCTION_RECEIPT_PRIVATE_KEY_FILE,242,scripts/deploy.sh,,,5
+KUBECLAW_PROFILE_LOCAL_TOKEN,,,,tests/verification/reliability/runtime-dispatch-native-profile.test.mjs:70,0
+KUBECLAW_READINESS_PRIVATE_TEST,,,,tests/verification/deployment/buster-readiness.test.mts:28 tests/verification/deployment/buster-readiness.test.mts:29 tests/verification/deployment/buster-readiness.test.mts:31 tests/verification/deployment/buster-readiness.test.mts:36,0
+KUBECLAW_REGISTRY_BINARY,,,,tests/verification/integration/registry-local-gc.test.mjs:14,3
+KUBECLAW_REGISTRY_CONFIG,243,charts/kubeclaw/templates/_registry-clients.tpl docker/buster-runtime-entrypoint.sh,charts/kubeclaw/templates/deployment.yaml my-values/buster-values.yaml scripts/registry-client-config.mjs,tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:96 tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:97 tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:99 tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:23 tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:100 tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:101 tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:103 tests/verification/deployment/registry-health.test.mts:103 tests/verification/deployment/registry-health.test.mts:105 tests/verification/deployment/registry-health.test.mts:115 tests/verification/deployment/registry-health.test.mts:92 tests/verification/deployment/registry-health.test.mts:99 tests/verification/e2e/audit-failure-matrix-contracts.mjs:30 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:54 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:55 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:62 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:63 tests/verification/e2e/check-v2-production-contracts.mts:17 tests/verification/e2e/fixture-coverage.test.mjs:10 tests/verification/e2e/fixtures/ops-diamond/prepare.mjs:86 tests/verification/e2e/fixtures/ops-diamond/prepare.mjs:93 tests/verification/e2e/production-graph-validation.test.mts:283 tests/verification/e2e/production-graph-validation.test.mts:40 tests/verification/e2e/production-graph-validation.test.mts:41 tests/verification/e2e/real-run-evidence.test.mjs:133 tests/verification/e2e/real-run-evidence.test.mjs:134 tests/verification/e2e/real-run-evidence.test.mjs:136 tests/verification/e2e/real-run-evidence.test.mjs:137 tests/verification/e2e/real-run-workspace.test.mjs:35,11
+KUBECLAW_REGISTRY_PASSWORD,244,charts/kubeclaw/templates/_registry-clients.tpl,charts/kubeclaw/templates/deployment.yaml docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml scripts/registry-client-config.mjs,,4
+KUBECLAW_REGISTRY_USERNAME,245,charts/kubeclaw/templates/_registry-clients.tpl,charts/kubeclaw/templates/deployment.yaml docker/buster-runtime-entrypoint.sh my-values/buster-values.yaml scripts/registry-client-config.mjs,,4
+KUBECLAW_RELIABILITY_TIMINGS,,,,scripts/ci/reliability-reporter.mjs:22,0
+KUBECLAW_REVIEW_BASELINE_ROOT,,,,tests/verification/historical-branch-acceptance/delivery-manifest-v3-compiler-recovery-independent.test.mjs:10,1
+KUBECLAW_REVIEW_SOURCE_ROOT,,,,scripts/tests/api-output-custody.test.mjs:356 tests/verification/historical-branch-acceptance/delivery-manifest-v2-reader-corpus-child.mjs:6 tests/verification/historical-branch-acceptance/delivery-manifest-v2-reader-corpus-independent.test.mjs:6 tests/verification/historical-branch-acceptance/delivery-manifest-v3-compiler-recovery-independent.test.mjs:9 tests/verification/historical-branch-acceptance/delivery-manifest-v3-contract-independent.test.mjs:11 tests/verification/historical-branch-acceptance/delivery-manifest-v3-public-types-independent.test.mjs:8 tests/verification/historical-branch-acceptance/delivery-manifest-v3-summary-mode-independent.test.mjs:11,1
+KUBECLAW_REVIEW_V2_PROOF_ROOT,,,,tests/verification/historical-branch-acceptance/delivery-manifest-v2-reader-corpus-child.mjs:7 tests/verification/historical-branch-acceptance/delivery-manifest-v2-reader-corpus-independent.test.mjs:7,1
+KUBECLAW_RUN_SECRET_SETUP,246,scripts/deploy.sh,,,3
+KUBECLAW_SECRETS_OVERWRITE,248,my-values/setup-secrets.sh,,,5
+KUBECLAW_SECRET_SETUP_MODE,247,my-values/setup-secrets.sh,,,5
+KUBECLAW_SECURITY_PREFLIGHT_IMAGE,249,scripts/deploy.sh,,scripts/docs-api-output-discovery.mjs:6383 tests/verification/e2e/nova-security-production-preflight.mts:4,1
+KUBECLAW_SECURITY_TEST_CACHE,,,,skills/buster/plugins/security-providers/tests/database-freshness.test.mts:15 skills/buster/plugins/security-providers/tests/live-function.test.ts:21 tests/verification/contracts/check-pipeline-security-remote-vertical.mts:22,1
+KUBECLAW_SECURITY_TEST_TRIVY,,,,skills/buster/plugins/security-providers/tests/database-freshness.test.mts:14 skills/buster/plugins/security-providers/tests/live-function.test.ts:29 tests/verification/contracts/check-pipeline-security-remote-vertical.mts:25,1
+KUBECLAW_SEMANTIC_PRODUCER_MODE,,,,tests/verification/historical-branch-acceptance/run11-semantic-producer-locales.test.mjs:11,1
+KUBECLAW_SEMANTIC_PRODUCER_TOKEN,,,,tests/verification/historical-branch-acceptance/run11-semantic-producer-child.mjs:46,0
+KUBECLAW_TAILSCALE_EXPOSURE_LIVE,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:4,0
+KUBECLAW_TAILSCALE_LIVE_EXPIRES_AT,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:9,0
+KUBECLAW_TAILSCALE_LIVE_LEASE,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:5,0
+KUBECLAW_TAILSCALE_LIVE_NAMESPACE,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:6,0
+KUBECLAW_TAILSCALE_LIVE_PORT,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:8,0
+KUBECLAW_TAILSCALE_LIVE_SERVICE,,,,tests/verification/contracts/check-pipeline-tailscale-exposure-live.mts:7,0
+KUBECLAW_TAILSCALE_PREFLIGHT_EXPECTED_TEXT,250,scripts/deploy.sh,,tests/verification/e2e/nova-tailscale-production-preflight.mts:20,1
+KUBECLAW_TAILSCALE_PREFLIGHT_IMAGE,251,scripts/deploy.sh,,scripts/docs-api-output-discovery.mjs:6390 tests/verification/e2e/nova-tailscale-production-preflight.mts:19,1
+KUBECLAW_TEST_ENVOY,,,,tests/verification/deployment/check-worker-trust-envoy-native.mjs:10,0
+KUBECLAW_TEST_HELM,,,,tests/verification/contracts/check-demo-ready-controller.mts:6 tests/verification/deployment/prism-ingestion-resources.test.mjs:6,0
+KUBECLAW_TEST_SECRET,,,,skills/common/plugins/secret-resolver/tests/live-function.test.ts:38 skills/common/plugins/secret-resolver/tests/live-function.test.ts:5,0
+KUBECLAW_TOOL_CACHE,252,scripts/scan-runtime-images.sh,,,1
+KUBECLAW_TRANSPORT_PROXY_AUDIT,,,,tests/fixtures/runtime-regressions/run9-sdk-transport-proxy-audit.mjs:16 tests/fixtures/runtime-regressions/run9-sdk-transport-proxy-audit.mjs:44,0
+KUBECLAW_TRANSPORT_TEST_KEY,,,,skills/common/plugins/transport-publisher/tests/live-function.test.ts:10 skills/common/plugins/transport-publisher/tests/live-function.test.ts:433,0
+KUBECLAW_TRIVY_REPORT_DIR,253,scripts/scan-runtime-images.sh,,scripts/updates/scan-releases.mjs:9,2
+KUBECLAW_VISUAL_PREFLIGHT_IMAGE,254,scripts/deploy.sh,,tests/verification/e2e/nova-visual-production-preflight.mts:6,1
+KUBECLAW_WORKER_TEST_CGROUP_ROOT,,,,tests/verification/reliability/worker-native-scope-live.mts:19,4
+KUBECLAW_WORKER_TEST_LAUNCHER,,,,tests/verification/reliability/worker-native-scope-live.mts:96,4
+KUBECLAW_WORKER_TEST_NODE_IDENTITY_FILE,,,,tests/verification/reliability/worker-native-scope-live.mts:102,4
+KUBECLAW_WORKER_TEST_POOL_LIMITS_FILE,,,,tests/verification/reliability/worker-native-scope-live.mts:104,5
+KUBECLAW_WORKSPACE_NAMESPACE_FILE,255,scripts/deploy.sh,,,1
+KUBECLAW_WORKSPACE_PROMPT,256,scripts/deploy.sh,,,1
+KUBECONFIG,257,skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/kubernetes-runtime-security.ts skills/buster/engine/test-gates/tailscale-exposure-runtime.ts,charts/ops-pod/templates/workload.yaml,ops/pod/verify.py:28 skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts:589 skills/buster/engine/test-gates/kubernetes-runtime-security.ts:78 skills/buster/engine/test-gates/tailscale-exposure-runtime.ts:97 tests/verification/reliability/demo-exposure-handoff.test.mjs:14 tests/verification/reliability/demo-exposure-handoff.test.mjs:38 tests/verification/reliability/tailscale-generation.test.mjs:12 tests/verification/reliability/tailscale-generation.test.mjs:72,32
+KUBERNETES_API_URL,258,tools/ops-mcp/src/kubernetes.mjs,,tools/ops-mcp/src/exec.mjs:6 tools/ops-mcp/src/kubernetes.mjs:9 tools/ops-mcp/src/namespace-access.mjs:24 tools/ops-mcp/src/provision.mjs:32,3
+KUBERNETES_CA_FILE,259,tools/ops-mcp/src/kubernetes.mjs,,tools/ops-mcp/src/exec.mjs:8 tools/ops-mcp/src/kubernetes.mjs:11 tools/ops-mcp/src/namespace-access.mjs:26 tools/ops-mcp/src/provision.mjs:34,2
+KUBERNETES_SERVICE_HOST,260,cmd/buster-namespace-controller/main.go docker/buster-runtime-entrypoint.sh skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/kubernetes-runtime-security.ts skills/buster/engine/test-gates/tailscale-exposure-runtime.ts,,cmd/buster-namespace-controller/main.go:137 skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts:590 skills/buster/engine/test-gates/kubernetes-runtime-security.ts:79 skills/buster/engine/test-gates/tailscale-exposure-runtime.ts:98 tests/verification/e2e/capabilities.mts:108,3
+KUBERNETES_SERVICE_PORT,261,cmd/buster-namespace-controller/main.go docker/buster-runtime-entrypoint.sh skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts skills/buster/engine/test-gates/kubernetes-runtime-security.ts skills/buster/engine/test-gates/tailscale-exposure-runtime.ts,,skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts:591 skills/buster/engine/test-gates/kubernetes-runtime-security.ts:80 skills/buster/engine/test-gates/tailscale-exposure-runtime.ts:99 tests/verification/e2e/capabilities.mts:109,2
+KUBERNETES_TOKEN_FILE,262,tools/ops-mcp/src/kubernetes.mjs,,tools/ops-mcp/src/exec.mjs:7 tools/ops-mcp/src/kubernetes.mjs:10 tools/ops-mcp/src/namespace-access.mjs:25 tools/ops-mcp/src/provision.mjs:33,2
+KUBE_CONTEXT,191,ops/pod/bootstrap.py scripts/align-spire-webhook-order.py scripts/check-platform-adoption-live.py scripts/check-runtime-adoption-live.py scripts/configure-prism-job-cleanup.sh scripts/deploy-ops-pod.sh scripts/inspect-data-plane-mtls.py scripts/inspect-platform-adoption.py scripts/install/register-runtime-argo.mjs scripts/prepare-nova-archviewer-auth.sh scripts/prepare-postgresql-production-upgrade.sh scripts/remove-qdrant.sh,,ops/pod/bootstrap.py:10 scripts/align-spire-webhook-order.py:32 scripts/check-platform-adoption-live.py:8 scripts/check-runtime-adoption-live.py:24 scripts/check-runtime-adoption-live.py:25 scripts/docs-api-python-output-adapter.py:208 scripts/docs-api-python-output-adapter.py:36 scripts/inspect-data-plane-mtls.py:77 scripts/inspect-platform-adoption.py:9 scripts/install/register-runtime-argo.mjs:14 scripts/tests/api-reference.test.mjs:1439,43
+KWARGS_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:268,0
+LAMBDA_DEFAULT_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:275,0
+LAMBDA_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:266 scripts/tests/python-environment-discovery.test.mjs:317,0
+LANG,263,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,3
+LANGUAGE,264,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+LATER_ITERABLE_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:273,0
+LATE_GLOBAL_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:345,0
+LATE_METHOD_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:367,0
+LC_ALL,265,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+LC_CTYPE,266,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+LD_LIBRARY_PATH,,,,docs/use/workflows/examples/minimal-redis-inspection.mjs:7,2
+LEFT_METHOD_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:781,0
+LEXICAL_OWNER_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1123 scripts/tests/python-environment-discovery.test.mjs:1125,0
+LIST_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:269,0
+LITELLM_API_KEY,267,charts/kubeclaw/templates/deployment.yaml,,,20
+LITELLM_MASTER_KEY,268,scripts/postgresql-recovery.sh,,,11
+LITELLM_NATIVE_PYTHON,,,,tests/verification/deployment/postgresql-recovery-native.mts:15,1
+LITELLM_NODE_PORT,269,scripts/deploy.sh,,,10
+LITELLM_SALT_KEY,270,scripts/postgresql-recovery.sh,,,7
+LITELLM_URL,271,charts/kubeclaw/templates/deployment.yaml,,,11
+LITERAL_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:896 scripts/tests/environment-custody-boundaries.test.mjs:897 scripts/tests/environment-custody-boundaries.test.mjs:898,0
+LOCAL_ANNOTATION_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:376,0
+LOCAL_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:501,0
+LOGNAME,272,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+LUA_ARGS,,,,tests/verification/deployment/gitops-health.test.mjs:66,0
+LUA_BIN,,,,tests/verification/deployment/gitops-health.test.mjs:66,0
+M,,,,scripts/tests/environment-custody-boundaries.test.mjs:797 scripts/tests/python-environment-discovery.test.mjs:1784,0
+MCP_ALLOWED_ORIGINS,273,tools/ops-mcp/src/config.mjs,,,2
+METHOD,,,,scripts/platform-surface-source-discovery.mjs:1392,0
+METHOD_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:245,0
+MODULE,,,,scripts/tests/api-output-publication.test.mjs:234 scripts/tests/api-output-publication.test.mjs:251 scripts/tests/api-output-publication.test.mjs:256 scripts/tests/api-output-publication.test.mjs:264 scripts/tests/api-output-publication.test.mjs:282 scripts/tests/api-output-publication.test.mjs:320 scripts/tests/api-output-publication.test.mjs:321,5
+MODULE_PATH,,,,scripts/tests/api-output-publication.test.mjs:168 scripts/tests/api-output-publication.test.mjs:188 scripts/tests/api-output-publication.test.mjs:387,0
+MONITORING_RENDER_DIR,274,scripts/check-monitoring.mjs,,scripts/check-monitoring.mjs:22 scripts/check-monitoring.mjs:23,2
+NAMESPACE,275,my-values/setup-secrets.sh scripts/deploy.sh scripts/migrate-kubeclaw-network-policies-to-cilium.sh,,,534
+NAMESPACE_CONTROLLER_IMAGE_REPOSITORY,276,scripts/deploy.sh,,,2
+NAMESPACE_CONTROLLER_IMAGE_TAG,277,scripts/deploy.sh,,,1
+NATIVE_CHART,,,,tests/verification/integration/product-native-api.mjs:91,0
+NATIVE_CONTROLLER,,,,tests/verification/integration/product-native-api.mjs:107,0
+NATIVE_EVIDENCE_DIR,,,,tests/verification/integration/product-native-api.mjs:17,0
+NATIVE_KEY,,,,scripts/tests/python-environment-discovery.test.mjs:1011 scripts/tests/python-environment-discovery.test.mjs:1032 scripts/tests/python-environment-discovery.test.mjs:1051 scripts/tests/python-environment-discovery.test.mjs:1063 scripts/tests/python-environment-discovery.test.mjs:1073 scripts/tests/python-environment-discovery.test.mjs:1084 scripts/tests/python-environment-discovery.test.mjs:1139 scripts/tests/python-environment-discovery.test.mjs:1164 scripts/tests/python-environment-discovery.test.mjs:1165 scripts/tests/python-environment-discovery.test.mjs:1166 scripts/tests/python-environment-discovery.test.mjs:1167 scripts/tests/python-environment-discovery.test.mjs:1173 scripts/tests/python-environment-discovery.test.mjs:1179 scripts/tests/python-environment-discovery.test.mjs:1181 scripts/tests/python-environment-discovery.test.mjs:1205 scripts/tests/python-environment-discovery.test.mjs:671 scripts/tests/python-environment-discovery.test.mjs:672 scripts/tests/python-environment-discovery.test.mjs:673 scripts/tests/python-environment-discovery.test.mjs:680 scripts/tests/python-environment-discovery.test.mjs:681 scripts/tests/python-environment-discovery.test.mjs:761 scripts/tests/python-environment-discovery.test.mjs:762 scripts/tests/python-environment-discovery.test.mjs:763 scripts/tests/python-environment-discovery.test.mjs:770 scripts/tests/python-environment-discovery.test.mjs:772 scripts/tests/python-environment-discovery.test.mjs:833 scripts/tests/python-environment-discovery.test.mjs:840 scripts/tests/python-environment-discovery.test.mjs:900 scripts/tests/python-environment-discovery.test.mjs:902 scripts/tests/python-environment-discovery.test.mjs:903 scripts/tests/python-environment-discovery.test.mjs:904 scripts/tests/python-environment-discovery.test.mjs:915 scripts/tests/python-environment-discovery.test.mjs:927 scripts/tests/python-environment-discovery.test.mjs:934 scripts/tests/python-environment-discovery.test.mjs:952 scripts/tests/python-environment-discovery.test.mjs:958 scripts/tests/python-environment-discovery.test.mjs:967 scripts/tests/python-environment-discovery.test.mjs:978 scripts/tests/python-environment-discovery.test.mjs:986,0
+NATIVE_WORKER_NODE_POLICY_FILE,278,scripts/deploy.sh,,,3
+NESTED_CLASS_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:254,0
+NESTED_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:850,0
+NEW_ANNOTATION,,,,scripts/tests/python-environment-discovery.test.mjs:447,0
+NEW_EMPTY_DIRECT,,,,scripts/tests/python-environment-discovery.test.mjs:446,0
+NEW_MODULE,,,,scripts/tests/api-output-publication.test.mjs:593 scripts/tests/api-output-publication.test.mjs:600,0
+NEW_YAML_ARGV,,,,scripts/tests/python-environment-discovery.test.mjs:455,0
+NODE_CUSTODY_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:249,0
+NODE_DELETED_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:504,0
+NODE_DELIMITER_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:227 scripts/tests/python-environment-discovery.test.mjs:1827 scripts/tests/python-environment-discovery.test.mjs:1850,0
+NODE_DESCRIPTOR_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:463 scripts/tests/environment-custody-boundaries.test.mjs:468,0
+NODE_ENV,279,skills/nova/plugins/lint/src/engine/execution.ts skills/prism/config/native-worker.ts,skills/nova/plugins/lint/src/engine/process.ts,,8
+NODE_ESCAPED_OFFSET_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:437 scripts/tests/environment-custody-boundaries.test.mjs:441,0
+NODE_EXTRA_CA_CERTS,280,charts/kubeclaw/templates/_registry-clients.tpl,charts/kubeclaw/templates/deployment.yaml,tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:31 tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:32,5
+NODE_FD3_PASSIVE,,,,scripts/tests/environment-custody-boundaries.test.mjs:254,0
+NODE_LEGACY_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:473,0
+NODE_OLD_PASSIVE,,,,scripts/tests/environment-custody-boundaries.test.mjs:253,0
+NODE_OPTIONS,281,charts/kubeclaw/templates/deployment.yaml scripts/docs-api-documentation-role-custody.mjs,,scripts/docs-api-documentation-role-custody.mjs:32756 scripts/tests/api-output-node-entry-custody.test.mjs:99,8
+NODE_PATH,282,charts/kubeclaw/templates/deployment.yaml skills/common/plugin-runtime/foundation/registry/import-audit.ts,,skills/common/plugin-runtime/foundation/registry/import-audit.ts:52,1
+NODE_PURE_PROCESS,,,,scripts/tests/environment-custody-boundaries.test.mjs:497 scripts/tests/environment-custody-boundaries.test.mjs:498 scripts/tests/environment-custody-boundaries.test.mjs:499,0
+NODE_SEPARATOR_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:134 scripts/tests/environment-custody-boundaries.test.mjs:146,0
+NODE_STORED_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:504,0
+NODE_SUBSTITUTION_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:328 scripts/tests/environment-custody-boundaries.test.mjs:333,0
+NODE_YAML_CUSTODY_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:273 scripts/tests/environment-custody-boundaries.test.mjs:279,0
+NOVA_CODE_BUNDLE_ARCHIVE_URL,283,scripts/deploy.sh,,,1
+NOVA_CODE_BUNDLE_AUTH_SECRET,284,scripts/deploy.sh,,,1
+NOVA_CODE_BUNDLE_AUTH_SECRET_KEY,285,scripts/deploy.sh,,,1
+NOVA_CODE_BUNDLE_CONTRACT_VERSION,286,scripts/deploy.sh,,,1
+NOVA_CODE_BUNDLE_EXPECTED_COMMIT,287,scripts/deploy.sh,,,2
+NOVA_IMAGE_REPOSITORY,288,scripts/deploy.sh,,,2
+NOVA_IMAGE_TAG,289,scripts/deploy.sh,,,2
+NOVA_JOURNAL_SCALE_MIB,,,,tests/verification/contracts/check-nova-journal-scale.mts:8,1
+NOVA_VALUES_FILE,290,scripts/deploy.sh,,,207
+NPM_CONFIG_CACHE,291,scripts/bootstrap-prism-tests.sh,,tests/verification/deployment/versions.test.mjs:147 tests/verification/deployment/versions.test.mjs:153 tests/verification/deployment/versions.test.mjs:169 tests/verification/deployment/versions.test.mjs:170,3
+OBSERVABILITY_REPLAY_SOURCE_ROOT,,,,tests/verification/reliability/observability-replay.test.mjs:10,0
+OBSERVER_TEST_REPOSITORY,,,,scripts/tests/observer-materialized-source.test.mjs:9,0
+OPENAI_API_KEY,,,,tests/verification/contracts/check-plugin-system-v2-isolation.mjs:80 tests/verification/contracts/check-plugin-system-v2-phase11.mts:149,0
+OPENCLAW_CONFIG,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:15 tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:27,0
+OPENCLAW_GATEWAY_TOKEN,293,charts/kubeclaw/templates/deployment.yaml my-values/prism-agent-values.yaml,skills/prism/server/agent-process.ts,tests/verification/e2e/capabilities.mts:171 tests/verification/e2e/capabilities.test.mjs:12 tests/verification/e2e/capabilities.test.mjs:29 tests/verification/e2e/capabilities.test.mjs:30 tests/verification/e2e/capabilities.test.mjs:38 tests/verification/e2e/capabilities.test.mjs:41 tests/verification/e2e/capabilities.test.mjs:50 tests/verification/e2e/capabilities.test.mjs:51 tests/verification/e2e/capabilities.test.mjs:59 tests/verification/e2e/capabilities.test.mjs:62 tests/verification/e2e/capabilities.test.mjs:71 tests/verification/e2e/capabilities.test.mjs:72 tests/verification/e2e/capabilities.test.mjs:8 tests/verification/e2e/capabilities.test.mjs:80 tests/verification/e2e/capabilities.test.mjs:84 tests/verification/e2e/capabilities.test.mjs:93 tests/verification/e2e/capabilities.test.mjs:94 tests/verification/e2e/check-real-e2e-capabilities.mjs:250 tests/verification/e2e/run-v2-production-pipeline.mts:209,3
+OPENCLAW_GATEWAY_TOOLS_URL,,,,tests/verification/e2e/capabilities.mts:175 tests/verification/e2e/capabilities.test.mjs:13 tests/verification/e2e/capabilities.test.mjs:31 tests/verification/e2e/capabilities.test.mjs:32 tests/verification/e2e/capabilities.test.mjs:39 tests/verification/e2e/capabilities.test.mjs:42 tests/verification/e2e/capabilities.test.mjs:52 tests/verification/e2e/capabilities.test.mjs:53 tests/verification/e2e/capabilities.test.mjs:60 tests/verification/e2e/capabilities.test.mjs:63 tests/verification/e2e/capabilities.test.mjs:73 tests/verification/e2e/capabilities.test.mjs:74 tests/verification/e2e/capabilities.test.mjs:81 tests/verification/e2e/capabilities.test.mjs:85 tests/verification/e2e/capabilities.test.mjs:9 tests/verification/e2e/capabilities.test.mjs:95 tests/verification/e2e/capabilities.test.mjs:96 tests/verification/e2e/check-real-e2e-capabilities.mjs:252,0
+OPENCLAW_GATEWAY_URL,294,charts/kubeclaw/templates/deployment.yaml,,tests/verification/e2e/capabilities.mts:178,7
+OPENCLAW_NOTIFY_ACCOUNT,295,scripts/pipeline-light-openclaw-notify.sh,,,2
+OPENCLAW_NOTIFY_AGENT_DELIVER,296,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_ID,297,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_ON_STATUSES,298,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_REPLY_ACCOUNT,299,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_REPLY_CHANNEL,300,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_REPLY_TARGET,301,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_SESSION_KEY,302,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_AGENT_TIMEOUT_SECONDS,303,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_CHANNEL,304,scripts/pipeline-light-openclaw-notify.sh,,,2
+OPENCLAW_NOTIFY_SESSION_KEY,305,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_SESSION_MODE,306,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_SILENT,307,scripts/pipeline-light-openclaw-notify.sh,,,1
+OPENCLAW_NOTIFY_TARGET,308,scripts/pipeline-light-openclaw-notify.sh,,,2
+OPENCLAW_STATE_DIR,,,,scripts/tests/recover-openclaw-audit-input.integration.mjs:11,0
+OPERATOR_TASK_EXECUTION_ROOT,309,scripts/check-operator-task-registry.mjs,,scripts/check-operator-task-registry.mjs:177 scripts/check-operator-task-registry.mjs:178,1
+OPERATOR_TASK_IMPLEMENTATION_ROOT,310,scripts/generate-operator-task-registry.mjs,,scripts/generate-operator-task-registry.mjs:10 scripts/generate-operator-task-registry.mjs:9,1
+OPERATOR_TASK_SITE_ROOT,311,scripts/check-operator-task-registry.mjs,,scripts/check-operator-task-registry.mjs:175 scripts/check-operator-task-registry.mjs:176,1
+OPERATOR_TASK_USE_ROOT,312,scripts/check-operator-task-registry.mjs,,scripts/check-operator-task-registry.mjs:76 scripts/check-operator-task-registry.mjs:77,2
+OPS_ALLOWED_NAMESPACES,313,tools/ops-mcp/src/config.mjs,charts/ops-pod/templates/workload.yaml ops/pod/verify.py tools/ops-mcp/Dockerfile tools/ops-mcp/src/server.mjs,,4
+OPS_CODEX_IMAGE,314,scripts/deploy-ops-pod.sh,,,3
+OPS_COPY_PULL_SECRET,315,ops/pod/bootstrap.py,,ops/pod/bootstrap.py:56 scripts/docs-api-python-output-adapter.py:76,3
+OPS_DEFAULT_NAMESPACE,316,charts/ops-pod/templates/workload.yaml ops/pod/verify.py scripts/deploy-ops-pod.sh tools/ops-mcp/src/config.mjs,tools/ops-mcp/Dockerfile tools/ops-mcp/src/server.mjs,ops/pod/verify.py:31 scripts/deploy-ops-pod.sh:53 scripts/docs-api-output-discovery.mjs:7582 scripts/docs-api-output-discovery.mjs:7745,6
+OPS_DISCOVERY_VALUES,317,scripts/deploy-ops-pod.sh,,,2
+OPS_EXEC_NAMESPACES,318,,charts/ops-pod/templates/workload.yaml ops/pod/verify.py,,1
+OPS_GITHUB_TOKEN_FILE,319,ops/pod/bootstrap.py scripts/deploy-ops-pod.sh,charts/ops-pod/templates/workload.yaml,,4
+OPS_HOST_STATUS_IP,,,,tools/ops-mcp/src/server.mjs:276 tools/ops-mcp/src/server.mjs:283,0
+OPS_LOCAL_ONLY,320,tools/ops-mcp/src/config.mjs,charts/ops-pod/templates/workload.yaml ops/pod/verify.py tools/ops-mcp/Dockerfile tools/ops-mcp/src/server.mjs,,3
+OPS_MCP_BEARER_TOKEN,321,tools/ops-mcp/src/config.mjs,,,4
+OPS_MCP_BEARER_TOKEN_FILE,322,tools/ops-mcp/src/config.mjs,charts/ops-pod/templates/workload.yaml ops/pod/verify.py tools/ops-mcp/Dockerfile tools/ops-mcp/src/server.mjs,,4
+OPS_MCP_IMAGE,323,scripts/deploy-ops-pod.sh,,,3
+OPS_MCP_OPENCLAW_BIN,,,,tools/ops-mcp/test/tls-client.test.mjs:69 tools/ops-mcp/test/tls-client.test.mjs:76,1
+OPS_MCP_PROVISION_FILE,,,,tools/ops-mcp/src/provision.mjs:142,0
+OPS_MCP_TLS_CERT_FILE,,,,tools/ops-mcp/src/server.mjs:663,1
+OPS_MCP_TLS_KEY_FILE,,,,tools/ops-mcp/src/server.mjs:664,1
+OPS_MCP_URL,,,,ops/pod/shell.sh:17 ops/pod/supervisor.py:85 ops/pod/verify.py:13,0
+OPS_NAMESPACE,324,ops/pod/bootstrap.py scripts/deploy-ops-pod.sh,,ops/pod/bootstrap.py:11 scripts/docs-api-python-output-adapter.py:37 scripts/tests/api-reference.test.mjs:575 scripts/tests/python-environment-discovery.test.mjs:582 scripts/tests/python-environment-discovery.test.mjs:584,12
+OPS_POD_VALUES,325,scripts/deploy-ops-pod.sh,,,7
+OPS_PROMETHEUS_ORIGIN,,,,tools/ops-mcp/src/monitoring.mjs:12,0
+OPS_PULL_SECRET_SOURCE_NAMESPACE,326,ops/pod/bootstrap.py,,ops/pod/bootstrap.py:57 scripts/docs-api-python-output-adapter.py:77,3
+OPS_READ_NAMESPACES,327,ops/pod/bootstrap.py,,ops/pod/bootstrap.py:44 scripts/docs-api-python-output-adapter.py:64,4
+OPS_RELEASE,328,scripts/deploy-ops-pod.sh,,,11
+OPS_SECRET_BRIDGE,,,,tools/ops-mcp/src/server.mjs:265,0
+OPS_TAILSCALE_AUTHKEY_FILE,329,ops/pod/bootstrap.py scripts/deploy-ops-pod.sh,charts/ops-pod/templates/workload.yaml,,5
+OPTION_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:943,0
+ORDINARY_CALL_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:826,0
+OTEL_TRACES_EXPORTER,330,my-values/infra/registry-local.yaml,,,1
+OUTER_ITERABLE_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:274,0
+OUTPUT_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:637,0
+OVERRIDE_SWARM_CONFIG,331,charts/kubeclaw/templates/deployment.yaml,,,2
+OVERRIDE_WORKSPACE,332,charts/kubeclaw/templates/deployment.yaml,,,1
+PARAMETER_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:178,0
+PASSIVE,,,,scripts/tests/api-output-custody.test.mjs:202 scripts/tests/api-output-custody.test.mjs:238 scripts/tests/api-output-custody.test.mjs:239,0
+PASSIVE_ARGV,,,,scripts/tests/python-environment-discovery.test.mjs:577,0
+PASSIVE_BODY,,,,scripts/tests/environment-custody-boundaries.test.mjs:83,0
+PASSIVE_DESCRIPTOR_OLD,,,,scripts/tests/environment-custody-boundaries.test.mjs:463,0
+PASSIVE_DYNAMIC_ARGUMENT,,,,scripts/tests/environment-custody-boundaries.test.mjs:492,0
+PASSIVE_FD3_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1763,0
+PASSIVE_FILTER,,,,scripts/tests/environment-custody-boundaries.test.mjs:84,0
+PASSIVE_HEREDOC_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:399,0
+PASSIVE_KEY,,,,scripts/tests/environment-custody-boundaries.test.mjs:86,0
+PASSIVE_LATER,,,,scripts/tests/environment-custody-boundaries.test.mjs:85,0
+PASSIVE_LEGACY,,,,scripts/tests/environment-custody-boundaries.test.mjs:477,0
+PASSIVE_MODULE,,,,scripts/tests/python-environment-discovery.test.mjs:1399,0
+PASSIVE_NESTED,,,,scripts/tests/environment-custody-boundaries.test.mjs:860,0
+PASSIVE_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:536,0
+PASSIVE_NODE_FAKE,,,,scripts/tests/environment-custody-boundaries.test.mjs:239 scripts/tests/environment-custody-boundaries.test.mjs:244,0
+PASSIVE_OLD_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1763,0
+PASSIVE_RECIPE,,,,scripts/tests/python-environment-discovery.test.mjs:1397,0
+PASSIVE_RECIPE_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1752 scripts/tests/python-environment-discovery.test.mjs:1763,0
+PASSIVE_RESULT,,,,scripts/tests/environment-custody-boundaries.test.mjs:84 scripts/tests/environment-custody-boundaries.test.mjs:85,0
+PASSIVE_SCRIPT,,,,scripts/tests/python-environment-discovery.test.mjs:1400,0
+PASSIVE_SELECTOR_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:1019,0
+PASSIVE_SEPARATOR_FAKE,,,,scripts/tests/environment-custody-boundaries.test.mjs:151,0
+PASSIVE_SET,,,,scripts/tests/environment-custody-boundaries.test.mjs:87,0
+PASSIVE_STRING,,,,scripts/tests/python-environment-discovery.test.mjs:1302,0
+PASSIVE_SUBSTITUTION,,,,scripts/tests/environment-custody-boundaries.test.mjs:334,0
+PASSIVE_TARGET,,,,scripts/tests/environment-custody-boundaries.test.mjs:83 scripts/tests/environment-custody-boundaries.test.mjs:85,0
+PASSIVE_VALUE,,,,scripts/tests/environment-custody-boundaries.test.mjs:86,0
+PASSIVE_WRAPPER_ARGV,,,,scripts/tests/python-environment-discovery.test.mjs:1334 scripts/tests/python-environment-discovery.test.mjs:1335,0
+PASSIVE_YAML_ARGV,,,,scripts/tests/python-environment-discovery.test.mjs:724,0
+PATH,333,scripts/docs-api-documentation-role-custody.mjs scripts/docs-api-output-discovery.mjs scripts/docs-publication-embedded-yaml.mjs scripts/docs-publication-example-assets.mjs scripts/docs-publication-sdk-examples.mjs skills/buster/engine/test-gates/tailscale-exposure-runtime.ts skills/common/plugin-runtime/foundation/registry/import-audit.ts skills/nova/plugins/lint/src/engine/execution.ts tools/ops-mcp/src/hubble.mjs,skills/nova/plugins/lint/src/engine/process.ts,docs/use/workflows/examples/compiled-project.mjs:120 docs/use/workflows/examples/compiled-project.mjs:78 docs/use/workflows/examples/minimal-compiled-redis.mjs:137 docs/use/workflows/examples/minimal-compiled-redis.mjs:81 docs/use/workflows/examples/minimal-redis-inspection.mjs:59 docs/use/workflows/examples/minimal-redis-inspection.mjs:7 ops/pod/test/deployment.test.mjs:96 scripts/docs-api-documentation-role-custody.mjs:32757 scripts/docs-api-documentation-role-custody.mjs:32761 scripts/docs-api-output-discovery.mjs:1325 scripts/docs-api-output-discovery.mjs:1336 scripts/docs-api-output-discovery.mjs:1666 scripts/docs-api-output-discovery.mjs:1670 scripts/docs-api-output-discovery.mjs:2914 scripts/docs-api-output-discovery.mjs:2944 scripts/docs-api-output-discovery.mjs:5897 scripts/docs-api-output-discovery.mjs:7955 scripts/docs-api-output-discovery.mjs:8132 scripts/docs-prepared-go-parsers.mjs:69 scripts/docs-publication-embedded-yaml.mjs:72 scripts/docs-publication-example-assets.mjs:19 scripts/docs-publication-sdk-examples.mjs:82 scripts/docs-runtime-consumer-contracts.mjs:1694 scripts/tests/docs-publication-examples.test.mjs:242 scripts/tests/repository-review-operations.test.mjs:169 scripts/tests/vendor-external-helm-authorities.test.mjs:55 skills/buster/engine/test-gates/tailscale-exposure-runtime.ts:97 skills/common/plugin-runtime/foundation/registry/import-audit.ts:51 skills/nova/plugins/lint/tests/remediation.test.mjs:13 tests/verification/contracts/check-pipeline-direct-command-provider.mts:34 tests/verification/contracts/check-pipeline-phase8-vertical.mts:25 tests/verification/contracts/check-runtime-bundle-builder.mjs:65 tests/verification/contracts/check-runtime-bundle-builder.mjs:74 tests/verification/contracts/check-runtime-bundle-builder.mjs:79 tests/verification/contracts/check-runtime-bundle-isolation.mjs:205 tests/verification/contracts/check-runtime-package-cutover.mjs:47 tests/verification/contracts/check-runtime-package-cutover.mjs:54 tests/verification/contracts/support/resolve-executable.mts:4 tests/verification/deployment/ci-performance.test.mjs:124 tests/verification/deployment/ci-second-round.test.mjs:82 tests/verification/deployment/deployment-release.test.mjs:40 tests/verification/deployment/gitops-bootstrap.test.mjs:24 tests/verification/deployment/gitops-release.test.mjs:233 tests/verification/deployment/postgresql-recovery-native.mts:76 tests/verification/deployment/prism-backup.test.mts:26 tests/verification/deployment/runtime-tool-locks-native.mjs:44 tests/verification/docs/check-install-schema-step.mjs:86 tests/verification/e2e/check-real-e2e-capabilities.mjs:42 tests/verification/e2e/github-checkout.mjs:24 tests/verification/e2e/run-real-pipeline-e2e.mjs:1111 tests/verification/e2e/run-real-pipeline-e2e.test.mjs:60 tests/verification/reliability/forge-workspace.test.mts:9 tests/verification/reliability/prism-native-startup.test.mts:52 tools/ops-mcp/src/hubble.mjs:41 tools/ops-mcp/test/bootstrap.test.mjs:16 tools/ops-mcp/test/provision.test.mjs:7 tools/ops-mcp/test/tls-reload.test.mjs:11,88
+PAYLOAD,,,,scripts/tests/api-output-custody.test.mjs:21 scripts/tests/api-output-custody.test.mjs:27 scripts/tests/api-output-custody.test.mjs:593 scripts/tests/api-output-custody.test.mjs:597 scripts/tests/api-output-custody.test.mjs:614 scripts/tests/api-output-custody.test.mjs:618 scripts/tests/api-output-custody.test.mjs:655,29
+PENDING_HEREDOC_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1740 scripts/tests/python-environment-discovery.test.mjs:1763 scripts/tests/python-environment-discovery.test.mjs:1767,0
+PGCONNECT_TIMEOUT,334,,charts/prism/templates/backup.yaml,,1
+PGDATA,335,charts/prism/templates/postgresql.yaml,,,4
+PGDATABASE,336,charts/prism/files/prism-backup.sh scripts/postgresql-recovery.sh,charts/prism/templates/backup.yaml,,5
+PGHOST,337,scripts/postgresql-recovery.sh,charts/prism/files/prism-backup.sh charts/prism/templates/backup.yaml,,6
+PGPASSWORD,338,,charts/prism/templates/backup.yaml,,7
+PGUSER,339,scripts/postgresql-recovery.sh,charts/prism/files/prism-backup.sh charts/prism/templates/backup.yaml,,6
+PIPELINE01_REDIS_AUTH,,,,docs/use/workflows/examples/minimal-compiled-redis.mjs:133 docs/use/workflows/examples/minimal-compiled-redis.mjs:75,1
+PIPELINE01_REDIS_CLI,,,,docs/use/workflows/examples/minimal-redis-inspection.mjs:7,2
+PIPELINE01_REDIS_URL,,,,docs/use/workflows/examples/minimal-redis-inspection.mjs:5 docs/use/workflows/examples/minimal-redis-inspection.mjs:6 docs/use/workflows/examples/minimal-redis-inspection.mjs:69,1
+PIPELINE01_SOURCE_ROOT,,,,docs/use/workflows/examples/minimal-compiled-redis.mjs:15 docs/use/workflows/examples/minimal-project.mjs:4,14
+PIPELINE_LIGHT_LEVEL,340,scripts/pipeline-light-openclaw-notify.sh,,,2
+PIPELINE_LIGHT_MESSAGE,341,scripts/pipeline-light-openclaw-notify.sh,,,2
+PIPELINE_LIGHT_RUN_PID,342,scripts/pipeline-light-openclaw-notify.sh,,,2
+PIPELINE_LIGHT_STATUS_FILE,343,scripts/pipeline-light-openclaw-notify.sh,,,2
+PIPELINE_LIGHT_WATCHDOG_HEARTBEAT_SECONDS,344,scripts/pipeline-light-watchdog.sh,,,1
+PIPELINE_LIGHT_WATCHDOG_LOG_FILE,345,scripts/pipeline-light-openclaw-notify.sh,,,2
+PIPELINE_LIGHT_WATCHDOG_POLL_SECONDS,346,scripts/pipeline-light-watchdog.sh,,,1
+PIPE_KEY_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1647,0
+PLATFORM_RENDER_DIR,347,scripts/check-platform-services.mjs,,scripts/check-platform-services.mjs:25 scripts/check-platform-services.mjs:26,2
+PLAYWRIGHT_BROWSERS_PATH,348,skills/prism/config/native-worker.ts,,skills/buster/plugins/playwright/tests/live-function.test.ts:10,6
+PLAYWRIGHT_TEST_BASE_URL,,,,skills/buster/plugins/playwright/tests/fixture/playwright.config.ts:8 tests/verification/e2e/nova-e2e-production-preflight.mts:7 tests/verification/e2e/real-run-workspace.mjs:1157,1
+POLICY_FILE,349,scripts/migrate-kubeclaw-network-policies-to-cilium.sh,,,1
+PORT,350,charts/prism/templates/ingestion.yaml charts/prism/templates/workloads.yaml docker/Dockerfile.prism-ingestion my-values/prism-agent-values.yaml skills/prism/server/agent-bridge.mjs skills/prism/server/control-config.ts skills/prism/server/ingestion.ts skills/prism/server/studio-config.ts skills/prism/server/worker-config.ts tools/ops-mcp/src/config.mjs,skills/prism/openclaw-plugin/index.mjs skills/prism/server/control.ts skills/prism/server/worker.ts,skills/prism/server/agent-bridge.mjs:4 skills/prism/server/ingestion.ts:97,30
+POSTGRESQL_POSTGRES_PASSWORD_FILE,355,scripts/prepare-postgresql-production-upgrade.sh,,,2
+POSTGRESQL_RELEASE,356,scripts/deploy.sh,,,8
+POSTGRESQL_VALUES_FILE,357,scripts/deploy.sh,,,31
+POSTGRES_DB,351,charts/prism/templates/postgresql.yaml,,,2
+POSTGRES_NATIVE_CLIENT_BIN,,,,tests/verification/deployment/postgresql-recovery-native.mts:14,1
+POSTGRES_NATIVE_DESTINATION_URL,,,,tests/verification/deployment/postgresql-recovery-native.mts:13,1
+POSTGRES_NATIVE_SOURCE_URL,,,,tests/verification/deployment/postgresql-recovery-native.mts:12,1
+POSTGRES_NATIVE_SOURCE_VERSION,,,,tests/verification/deployment/postgresql-recovery-native.mts:16,0
+POSTGRES_PASSWORD,352,charts/prism/templates/postgresql.yaml,,,2
+POSTGRES_POSTGRES_PASSWORD_FILE,353,scripts/prepare-postgresql-production-upgrade.sh,,,2
+POSTGRES_USER,354,charts/prism/templates/postgresql.yaml,,,2
+POST_SELECTOR_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:1061 scripts/tests/environment-custody-boundaries.test.mjs:1087,0
+PRISM_AGENT_URL,358,charts/prism/templates/workloads.yaml,,,4
+PRISM_AGENT_VALUES_FILE,359,scripts/deploy.sh,,,154
+PRISM_BACKUP_IMAGE,360,charts/prism/files/prism-backup.sh,charts/prism/templates/backup.yaml,,3
+PRISM_CODE_BUNDLE_ARCHIVE_URL,361,scripts/deploy.sh,,,2
+PRISM_CODE_BUNDLE_AUTH_SECRET,362,scripts/deploy.sh,,,2
+PRISM_CODE_BUNDLE_AUTH_SECRET_KEY,363,scripts/deploy.sh,,,2
+PRISM_CODE_BUNDLE_CONTRACT_VERSION,364,scripts/deploy.sh,,,2
+PRISM_CODE_BUNDLE_EXPECTED_COMMIT,365,scripts/deploy.sh,,,2
+PRISM_CONTROL_IMAGE_DIGEST,366,scripts/deploy.sh,,,2
+PRISM_CONTROL_IMAGE_REPOSITORY,367,scripts/deploy.sh,,,2
+PRISM_CONTROL_INTERNAL_URL,368,charts/prism/templates/workloads.yaml skills/prism/config/native-worker.ts skills/prism/server/control-config.ts skills/prism/server/worker-config.ts,skills/prism/server/control.ts skills/prism/server/studio-config.ts skills/prism/server/worker.ts,,7
+PRISM_CONTROL_SPIFFE_ID,369,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,2
+PRISM_CONTROL_TIMEOUT_MS,370,skills/prism/server/studio-config.ts,,,1
+PRISM_CONTROL_URL,371,charts/prism/templates/workloads.yaml my-values/prism-agent-values.yaml skills/prism/openclaw-plugin/index.mjs skills/prism/server/agent-bridge.mjs skills/prism/server/studio-config.ts,docker/Dockerfile.prism-studio skills/prism/server/studio.ts,scripts/check-configuration-drift-mutations.mjs:115 scripts/docs-configuration-inventory.mjs:4919 skills/prism/openclaw-plugin/index.mjs:11 skills/prism/server/agent-bridge.mjs:5,15
+PRISM_CORPUS_MODULE,372,skills/prism/integration/corpus-pool.mts,,skills/prism/integration/corpus-pool.mts:6,1
+PRISM_DATABASE_SECRET_NAME,373,scripts/deploy.sh,,,3
+PRISM_DISPATCH_SECRET,374,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control-server.ts skills/prism/server/control.ts,,2
+PRISM_E2E_RUN_FAILURES,375,scripts/deploy.sh,,,2
+PRISM_E2E_USER,377,scripts/deploy.sh,,,4
+PRISM_E2E_USE_LEASE,376,scripts/deploy.sh,,,2
+PRISM_ENGINE_CONTENT_DIGEST,378,charts/prism/templates/workloads.yaml skills/prism/config/native-worker.ts,skills/prism/server/worker.ts,,7
+PRISM_EXPECTED_COMMIT,,,,tests/verification/live/check-prism-release-evidence.mjs:9,0
+PRISM_EXPECTED_IMAGE_REFERENCES,,,,tests/verification/live/check-prism-release-evidence.mjs:10,0
+PRISM_HELM_TIMEOUT,379,scripts/deploy.sh,,,2
+PRISM_IMAGE_PULL_SECRET_NAME,380,scripts/deploy.sh,,,2
+PRISM_INGESTION_IMAGE_DIGEST,381,scripts/deploy.sh,,,2
+PRISM_INGESTION_IMAGE_REPOSITORY,382,scripts/deploy.sh,,,2
+PRISM_INGESTION_SECRET,383,charts/prism/templates/ingestion.yaml charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/ingestion.ts,docker/Dockerfile.prism-control docker/Dockerfile.prism-ingestion skills/prism/server/control.ts,skills/prism/server/ingestion.ts:10,4
+PRISM_INGESTION_URL,384,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,3
+PRISM_INGRESS_SECRET,385,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/studio-config.ts,docker/Dockerfile.prism-studio skills/prism/control/session.ts skills/prism/server/studio-request.ts,,3
+PRISM_LIVE_EVIDENCE_FILE,,,,tests/verification/live/check-prism-release-evidence.mjs:5,0
+PRISM_LIVE_EVIDENCE_HMAC_KEY,,,,tests/verification/live/check-prism-release-evidence.mjs:8,0
+PRISM_MIGRATOR_PASSWORD,386,charts/prism/templates/jobs.yaml charts/prism/templates/postgresql.yaml skills/prism/config/database-bootstrap.ts,skills/prism/server/bootstrap-database.ts,,3
+PRISM_NAMESPACE,387,scripts/deploy.sh,,scripts/docs-api-prism-native-request-capability.mjs:6 tests/verification/live/prism-nova-production-e2e.mjs:207 tests/verification/live/prism-production-failures.mjs:5,87
+PRISM_NATIVE_CLOSE_TIMEOUT_MS,388,charts/prism/templates/workloads.yaml skills/prism/config/native-worker.ts,skills/prism/server/worker.ts,,2
+PRISM_NATIVE_CPU_TIME_MS,389,skills/prism/config/native-worker.ts,,,2
+PRISM_NATIVE_DISPATCH_TIMEOUT_MS,390,skills/prism/config/native-worker.ts,,,4
+PRISM_NATIVE_DRAIN_TIMEOUT_MS,391,skills/prism/config/native-worker.ts,,,2
+PRISM_NATIVE_GID,392,skills/prism/config/native-worker.ts,,,2
+PRISM_NATIVE_ISOLATED_TEST_POOL,,,,skills/prism/tests/native/worker-harness.mts:14 skills/prism/tests/worker-process-shutdown.native.mts:15,2
+PRISM_NATIVE_LAUNCHER,393,skills/prism/config/native-worker.ts,,,4
+PRISM_NATIVE_MAXIMUM_INPUT_BYTES,394,skills/prism/config/native-worker.ts skills/prism/server/worker-config.ts,,,6
+PRISM_NATIVE_MAXIMUM_JOURNAL_BYTES,395,skills/prism/config/native-worker.ts,,,3
+PRISM_NATIVE_MAXIMUM_OUTPUT_BYTES,396,skills/prism/config/native-worker.ts,,,3
+PRISM_NATIVE_MAXIMUM_OWNERSHIP_BYTES,397,skills/prism/config/native-worker.ts,,,3
+PRISM_NATIVE_MAXIMUM_OWNERSHIP_RECORDS,398,skills/prism/config/native-worker.ts,,,3
+PRISM_NATIVE_MAXIMUM_RESULT_BYTES,399,skills/prism/config/native-worker.ts,,,4
+PRISM_NATIVE_MEMORY_BYTES,400,skills/prism/config/native-worker.ts,,,2
+PRISM_NATIVE_OPERATION_TEST_ADMIN_URL,,,,skills/prism/tests/native/operation-journal.mts:19,2
+PRISM_NATIVE_OPERATION_TEST_DATABASE_URL,,,,skills/prism/tests/native/operation-http.mts:15 skills/prism/tests/native/worker-harness.mts:19 tests/fixtures/prism-native-operation-writer.mts:6 tests/fixtures/prism-native-operation-writer.mts:7,3
+PRISM_NATIVE_POLL_INTERVAL_MS,401,skills/prism/config/native-worker.ts,,,2
+PRISM_NATIVE_POOL_POLICY_FILE,402,skills/prism/config/native-worker.ts,skills/worker/core/worker/native-pool-policy.ts,,4
+PRISM_NATIVE_POSTGRES_BIN,,,,skills/prism/tests/native/database-upgrade.mts:16,0
+PRISM_NATIVE_RESTORE_DATABASE_URL,,,,skills/prism/tests/native/database-upgrade.mts:15,0
+PRISM_NATIVE_TASKS,403,skills/prism/config/native-worker.ts,,,2
+PRISM_NATIVE_TEST_DATABASE_URL,,,,skills/prism/tests/native/database-upgrade.mts:14,0
+PRISM_NATIVE_UID,404,skills/prism/config/native-worker.ts,,,2
+PRISM_PIPELINE_PREFERENCE_SUBJECT,405,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,4
+PRISM_PRODUCT_CONTROLLER_CA_FILE,406,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts skills/prism/server/product-controller.ts,,3
+PRISM_PRODUCT_CONTROLLER_TOKEN_FILE,407,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts skills/prism/server/product-controller.ts,,3
+PRISM_PRODUCT_CONTROLLER_URL,408,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts skills/prism/server/product-controller.ts,,3
+PRISM_PRODUCT_DECISIONS_ENABLED,409,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts,,12
+PRISM_PRODUCT_ISSUER,410,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts,,3
+PRISM_PRODUCT_OPERATORS,411,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts,,4
+PRISM_PRODUCT_ORIGIN,412,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts,,3
+PRISM_PRODUCT_PRIVATE_KEY_FILE,413,charts/prism/templates/_product-decisions.tpl skills/prism/control/product-decisions.ts,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts skills/prism/server/control-server.ts skills/prism/server/control.ts,,3
+PRISM_QUARANTINE_ROOT,414,charts/prism/templates/ingestion.yaml skills/prism/server/ingestion.ts,docker/Dockerfile.prism-ingestion,skills/prism/server/ingestion.ts:12,1
+PRISM_QUARANTINE_TTL_MS,415,charts/prism/templates/ingestion.yaml skills/prism/server/ingestion.ts,docker/Dockerfile.prism-ingestion,skills/prism/server/ingestion.ts:14,1
+PRISM_READONLY_PASSWORD,416,charts/prism/templates/jobs.yaml charts/prism/templates/postgresql.yaml skills/prism/config/database-bootstrap.ts,skills/prism/server/bootstrap-database.ts,,3
+PRISM_RELEASE,417,scripts/deploy.sh,,,2
+PRISM_ROLLOUT_TIMEOUT,418,scripts/deploy.sh,,,2
+PRISM_RUNTIME_PASSWORD,419,charts/prism/templates/jobs.yaml charts/prism/templates/postgresql.yaml skills/prism/config/database-bootstrap.ts,skills/prism/server/bootstrap-database.ts,,3
+PRISM_RUNTIME_SECRET_NAME,420,scripts/deploy.sh,,,3
+PRISM_SESSION_SECRET,421,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,3
+PRISM_SPIKE_DATABASE_URL,,,,spikes/prism/postgres-retrieval/verify.mjs:5,0
+PRISM_SPIKE_ROWS,,,,spikes/prism/postgres-retrieval/verify-local.mjs:5 spikes/prism/postgres-retrieval/verify.mjs:11,0
+PRISM_STUDIO_IMAGE_DIGEST,422,scripts/deploy.sh,,,2
+PRISM_STUDIO_IMAGE_REPOSITORY,423,scripts/deploy.sh,,,2
+PRISM_STUDIO_PUBLIC_URL,424,my-values/prism-agent-values.yaml skills/prism/server/control-config.ts,skills/prism/server/agent-process.ts,,4
+PRISM_TEST_PG_URL,425,skills/prism/integration/corpus-pool.mts,,skills/prism/integration/corpus-pool.mts:8 skills/prism/integration/corpus-pool.mts:9 skills/prism/tests/native/postgres-suite.mts:27 skills/prism/tests/native/postgres-suite.mts:28,2
+PRISM_TRUSTED_AGENT_SPIFFE_ID,426,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,4
+PRISM_TRUSTED_CONTROL_SPIFFE_ID,427,charts/prism/templates/workloads.yaml skills/prism/server/worker-config.ts,skills/prism/server/worker.ts,,3
+PRISM_TRUSTED_NOVA_SPIFFE_ID,428,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,2
+PRISM_TRUSTED_TEST_RUNNER_SPIFFE_ID,429,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,2
+PRISM_TRUSTED_WORKER_SPIFFE_ID,430,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,2
+PRISM_VALUES_FILE,431,scripts/deploy.sh,,,91
+PRISM_WORKER_IMAGE_DIGEST,432,scripts/deploy.sh,,,2
+PRISM_WORKER_IMAGE_REPOSITORY,433,scripts/deploy.sh,,,2
+PRISM_WORKER_MAXIMUM_ACTIVE_REQUESTS,434,skills/prism/server/worker-config.ts,,,2
+PRISM_WORKER_MAXIMUM_CONNECTIONS,435,skills/prism/server/worker-config.ts,,,2
+PRISM_WORKER_MAXIMUM_PROBE_REQUESTS,436,skills/prism/server/worker-config.ts,,,2
+PRISM_WORKER_REQUEST_BODY_TIMEOUT_MS,437,skills/prism/server/worker-config.ts,,,2
+PRISM_WORKER_SECRET,438,charts/prism/templates/workloads.yaml skills/prism/config/native-worker.ts skills/prism/server/control-config.ts skills/prism/server/worker-config.ts,skills/prism/server/control.ts skills/prism/server/native-worker-host.ts skills/prism/server/studio-config.ts skills/prism/server/worker-artifacts.ts skills/prism/server/worker.ts,,5
+PRISM_WORKER_SHUTDOWN_TIMEOUT_MS,439,charts/prism/templates/workloads.yaml skills/prism/server/worker-config.ts,skills/prism/server/worker.ts,,2
+PRISM_WORKER_URL,440,charts/prism/templates/workloads.yaml skills/prism/server/control-config.ts,docker/Dockerfile.prism-control skills/prism/server/control.ts,,4
+PRODUCT_TS_EXPORTER,,,,cmd/buster-namespace-controller/demo-product_test.go:202,0
+PROJECT_TEST_SOURCE_KEY,,,,tests/fixtures/runtime-regressions/run5-adapter-legacy-cli-diagnostic.mjs:40,0
+PROJECT_TEST_TOKEN,,,,tests/fixtures/runtime-regressions/run5-adapter-legacy-cli-diagnostic.mjs:40,0
+PROTOCOL_KWARGS_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1355,0
+PUBLIC_LINK_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:341,0
+PYTHON_NEW_OPERATIONAL_SETTING,,,,scripts/tests/python-environment-discovery.test.mjs:220 scripts/tests/python-environment-discovery.test.mjs:223,0
+QUA010_CHANGED_DISCORD_WEBHOOK,,,,scripts/tests/python-environment-discovery.test.mjs:1839,0
+QUA010_CHANGED_RUNTIME_CONFIG_ROOT,,,,scripts/tests/python-environment-discovery.test.mjs:1833,0
+QUA010_PYTHON_CHANGED,,,,scripts/tests/python-environment-discovery.test.mjs:1843,0
+QUA010_YAML_CHANGED,,,,scripts/tests/python-environment-discovery.test.mjs:1851,0
+RANDOM,441,charts/prism/files/prism-backup.sh,,,1
+REAL_E2E_ACP_POLL_ATTEMPTS,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:280,0
+REAL_E2E_ACP_POLL_MS,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:299,0
+REAL_E2E_APPROVAL_DECISION,,,,tests/verification/e2e/approval-operator.mts:41 tests/verification/e2e/run-real-pipeline-e2e.mjs:1174,0
+REAL_E2E_APPROVAL_OPERATOR_POLL_MS,,,,tests/verification/e2e/approval-operator.mts:44,0
+REAL_E2E_APPROVAL_OPERATOR_TIMEOUT_MS,,,,tests/verification/e2e/approval-operator.mts:43 tests/verification/e2e/run-real-pipeline-e2e.mjs:1161,0
+REAL_E2E_APPROVAL_REASON,,,,tests/verification/e2e/approval-operator.mts:42 tests/verification/e2e/run-real-pipeline-e2e.mjs:1175,0
+REAL_E2E_APPROVAL_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1226,0
+REAL_E2E_ARCH_APPROVAL_DECISION,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1182,0
+REAL_E2E_ARCH_APPROVAL_REASON,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1183,0
+REAL_E2E_BUSTER_IDENTITY_FAILURE_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1299 tests/verification/e2e/failure-scenarios.mjs:863,0
+REAL_E2E_BUSTER_MODULE_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1355 tests/verification/e2e/failure-scenarios.mjs:920,0
+REAL_E2E_BUSTER_SIMULATOR_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1136,0
+REAL_E2E_CAPTURE_CHECKPOINT_ROOT,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:69,0
+REAL_E2E_CAPTURE_CHECKPOINT_SEED_ID,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:70,0
+REAL_E2E_DEPLOYMENT_IMAGE,,,,tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:100 tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:101 tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:94 tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:95 tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:63 tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:64 tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:68 tests/verification/contracts/check-pipeline-kubernetes-fixture-live.mts:69 tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:104 tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:98 tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:99 tests/verification/deployment/registry-health.test.mts:116 tests/verification/deployment/registry-health.test.mts:92 tests/verification/deployment/registry-health.test.mts:94 tests/verification/e2e/audit-failure-matrix-contracts.mjs:32 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:56 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:58 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:64 tests/verification/e2e/check-real-e2e-capabilities.test.mjs:65 tests/verification/e2e/check-v2-production-contracts.mts:18 tests/verification/e2e/fixture-coverage.test.mjs:11 tests/verification/e2e/fixtures/ops-diamond/prepare.mjs:102 tests/verification/e2e/production-graph-validation.test.mts:120 tests/verification/e2e/production-graph-validation.test.mts:284 tests/verification/e2e/production-graph-validation.test.mts:42 tests/verification/e2e/production-graph-validation.test.mts:43 tests/verification/e2e/real-run-workspace.test.mjs:40,3
+REAL_E2E_DIAGNOSTIC_CAPTURE_LIMIT,,,,tests/verification/e2e/bounded-output-capture.mjs:4,0
+REAL_E2E_DIAGNOSTIC_FATAL_LINE_LIMIT,,,,tests/verification/e2e/bounded-output-capture.mjs:5,0
+REAL_E2E_DIAGNOSTIC_FATAL_LINE_TEXT_LIMIT,,,,tests/verification/e2e/bounded-output-capture.mjs:7,0
+REAL_E2E_DIAGNOSTIC_PARTIAL_LINE_LIMIT,,,,tests/verification/e2e/bounded-output-capture.mjs:6,0
+REAL_E2E_DISCORD_CHANNEL_ID,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:114 tests/verification/e2e/run-real-pipeline-e2e.mjs:683,0
+REAL_E2E_DISCORD_TARGET,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:113 tests/verification/e2e/run-real-pipeline-e2e.mjs:682,0
+REAL_E2E_DISCORD_TIMEOUT_MS,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:452,0
+REAL_E2E_DISCORD_WEBHOOK,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:122 tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:1866,0
+REAL_E2E_ECHO_GATE_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1361 tests/verification/e2e/failure-scenarios.mjs:925,0
+REAL_E2E_ECHO_MALFORMED_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1294 tests/verification/e2e/failure-scenarios.mjs:858,0
+REAL_E2E_EXECUTION_BOUNDARY,,,,tests/verification/e2e/fixtures/ops-diamond/prepare.mjs:38 tests/verification/e2e/real-run-workspace.mjs:401 tests/verification/e2e/run-real-pipeline-failure-matrix.test.mjs:695 tests/verification/e2e/run-real-pipeline-failure-matrix.test.mjs:731,0
+REAL_E2E_FAILURE_MATRIX_REPORT,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:43,0
+REAL_E2E_FINAL_REVIEW_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1367 tests/verification/e2e/failure-scenarios.mjs:930,0
+REAL_E2E_FORGE_MALFORMED_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1284 tests/verification/e2e/failure-scenarios.mjs:848,0
+REAL_E2E_FORGE_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1350 tests/verification/e2e/failure-scenarios.mjs:915,0
+REAL_E2E_HELPER_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1140,0
+REAL_E2E_HTTP_DIAMOND,,,,tests/verification/e2e/fixture-coverage.mjs:36 tests/verification/e2e/fixture-coverage.mjs:48 tests/verification/e2e/fixtures/ops-diamond/prepare.mjs:37 tests/verification/e2e/real-run-workspace.mjs:133,0
+REAL_E2E_KEEP_ARTIFACTS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:65 tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:41,1
+REAL_E2E_MALFORMED_OUTPUT_PUBLISHER_POLL_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1201,0
+REAL_E2E_MALFORMED_OUTPUT_PUBLISHER_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1199,0
+REAL_E2E_MATRIX_CHECKPOINT_MODE,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:50,0
+REAL_E2E_MATRIX_CHECKPOINT_ROOT,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:51,0
+REAL_E2E_MATRIX_CHECKPOINT_SEED_ID,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:52,0
+REAL_E2E_MATRIX_CRASH_RESUME_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:30,0
+REAL_E2E_MATRIX_DISCORD_NOTIFICATIONS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:48,0
+REAL_E2E_MATRIX_DISCORD_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:34,0
+REAL_E2E_MATRIX_DISCORD_WEBHOOK,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:1865,0
+REAL_E2E_MATRIX_FORCE_REFRESH_CHECKPOINTS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:53,0
+REAL_E2E_MATRIX_FROM_SCENARIO,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:54,0
+REAL_E2E_MATRIX_GLOBAL_BLOCKER_THRESHOLD,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:49,0
+REAL_E2E_MATRIX_HAPPY_PATH_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:29,0
+REAL_E2E_MATRIX_RATE_LIMIT_TIMEOUT_EXTENSION_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1133 tests/verification/e2e/run-real-pipeline-e2e.mjs:55 tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:32,0
+REAL_E2E_MATRIX_SCENARIO,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:55,0
+REAL_E2E_MATRIX_SCENARIO_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:44,0
+REAL_E2E_MODEL,,,,tests/verification/e2e/real-run-workspace.mjs:355 tests/verification/e2e/run-real-pipeline-e2e.mjs:1222 tests/verification/e2e/run-real-pipeline-e2e.mjs:1386 tests/verification/e2e/run-real-pipeline-e2e.mjs:172,1
+REAL_E2E_MUTE_EXPECTED_FAILURE_WEBHOOKS,,,,tests/verification/e2e/run-real-pipeline-failure-matrix.mjs:47,0
+REAL_E2E_NOVA_CHANNEL,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:681,0
+REAL_E2E_PIPELINE_REVIEW_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1437 tests/verification/e2e/failure-scenarios.mjs:935,0
+REAL_E2E_PIPELINE_TIMEOUT_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1130,1
+REAL_E2E_RATE_LIMIT_MAX_PAUSES,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:58,0
+REAL_E2E_RATE_LIMIT_TIMEOUT_EXTENSION_MS,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1132 tests/verification/e2e/run-real-pipeline-e2e.mjs:54,0
+REAL_E2E_REAL_GIT,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:1104,0
+REAL_E2E_REDIS_PREFIX,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:371,0
+REAL_E2E_RESTORE_CHECKPOINT_DIR,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:67,0
+REAL_E2E_RESTORE_CHECKPOINT_NAME,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:68,0
+REAL_E2E_RESULT_PATH,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:66,0
+REAL_E2E_RETRY_FIX_MALFORMED_TIMEOUT_MINUTES,,,,tests/verification/e2e/failure-scenarios.mjs:1259 tests/verification/e2e/failure-scenarios.mjs:827,0
+REAL_E2E_RUN_ID,,,,tests/verification/e2e/run-v2-production-pipeline.mts:179,0
+REAL_E2E_SCENARIO,,,,tests/verification/e2e/run-real-pipeline-e2e.mjs:63,0
+REAL_E2E_TERMINAL_EXTRAS,,,,tests/verification/e2e/real-run-workspace.mjs:388 tests/verification/e2e/run-real-pipeline-failure-matrix.test.mjs:696 tests/verification/e2e/run-real-pipeline-failure-matrix.test.mjs:732,0
+REAL_E2E_THINKING,,,,tests/verification/e2e/real-run-workspace.mjs:359 tests/verification/e2e/run-real-pipeline-e2e.mjs:1224,1
+REAL_E2E_V2_RUNTIME,,,,tests/verification/e2e/approval-operator.mts:156 tests/verification/e2e/approval-operator.test.mts:127 tests/verification/e2e/approval-operator.test.mts:128 tests/verification/e2e/approval-operator.test.mts:135 tests/verification/e2e/approval-operator.test.mts:136 tests/verification/e2e/approval-operator.test.mts:35 tests/verification/e2e/approval-operator.test.mts:36 tests/verification/e2e/approval-operator.test.mts:43 tests/verification/e2e/approval-operator.test.mts:44 tests/verification/e2e/approval-operator.test.mts:57 tests/verification/e2e/approval-operator.test.mts:58 tests/verification/e2e/approval-operator.test.mts:79 tests/verification/e2e/approval-operator.test.mts:80,0
+REBOUND_ANNOTATION_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:710,0
+REBOUND_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:611,0
+RECIPE_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:144,0
+RECURSIVE_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:613,0
+REDIS_CHECK_RDB,442,scripts/redis-prepare-migration.sh,,,3
+REDIS_CLI,443,scripts/redis-prepare-migration.sh,,,3
+REDIS_HOST,444,charts/kubeclaw/templates/deployment.yaml,,scripts/check-configuration-drift-mutations.mjs:140 tests/verification/e2e/capabilities.mts:24 tests/verification/e2e/check-real-e2e-capabilities.mjs:367,15
+REDIS_MIGRATION_MAXIMUM_BYTES,445,scripts/redis-prepare-migration.sh,,,2
+REDIS_MIGRATION_MAXIMUM_SECONDS,446,scripts/redis-prepare-migration.sh,,,2
+REDIS_PASSWORD,447,charts/kubeclaw/templates/deployment.yaml,,tests/verification/e2e/capabilities.mts:26,8
+REDIS_PORT,448,charts/kubeclaw/templates/deployment.yaml,,tests/verification/e2e/capabilities.mts:25,10
+REDIS_RELEASE,449,scripts/deploy.sh,,,8
+REDIS_SERVER,450,scripts/redis-prepare-migration.sh scripts/reliability-tests.mjs,,tests/verification/reliability/redis-durability.test.mts:14 tests/verification/reliability/redis-migration.test.mts:13 tests/verification/reliability/redis-transport.test.mts:25,7
+REDIS_SOURCE_SERVER,451,scripts/reliability-tests.mjs,,tests/verification/reliability/redis-migration.test.mts:14,2
+REDIS_TLS,,,,tests/verification/e2e/capabilities.mts:30,3
+REDIS_TLS_ENABLED,,,,tests/verification/e2e/capabilities.mts:30,0
+REDIS_USERNAME,452,charts/kubeclaw/templates/deployment.yaml,,,4
+REDIS_VALUES_FILE,453,scripts/deploy.sh,,,29
+REFLECTED_NATIVE,,,,scripts/tests/python-environment-discovery.test.mjs:1224 scripts/tests/python-environment-discovery.test.mjs:1225 scripts/tests/python-environment-discovery.test.mjs:1226 scripts/tests/python-environment-discovery.test.mjs:1227 scripts/tests/python-environment-discovery.test.mjs:1237 scripts/tests/python-environment-discovery.test.mjs:1253 scripts/tests/python-environment-discovery.test.mjs:1254,0
+REGISTRY_CLIENT_RUNTIME,454,docker/buster-runtime-entrypoint.sh,,docker/buster-runtime-entrypoint.sh:242 docker/buster-runtime-entrypoint.sh:326,1
+REGISTRY_HEALTH_TEST_CHILD,,,,tests/verification/deployment/registry-health.test.mts:47 tests/verification/deployment/registry-health.test.mts:48,0
+REGISTRY_HEALTH_TEST_ORIGIN,,,,tests/verification/deployment/registry-health.test.mts:48,0
+REGISTRY_HEALTH_TEST_ROOT,,,,tests/verification/deployment/registry-health.test.mts:48,0
+REGISTRY_PROXY_REMOTEURL,455,my-values/infra/registry-mirror.yaml,,,3
+REGISTRY_REFERENCE,456,docker/buster-runtime-entrypoint.sh,,docker/buster-runtime-entrypoint.sh:178,1
+REGISTRY_STORAGE_DELETE_ENABLED,457,gitops/platform/registry-local/resources.yaml my-values/infra/registry-mirror.yaml,,,1
+REGISTRY_TRIVY_BINARY,,,,tests/verification/deployment/registry-trivy-native.test.mts:25,0
+REGISTRY_TRIVY_CACHE,,,,tests/verification/deployment/registry-trivy-native.test.mts:25,0
+RELEASE_COMMIT,,,,scripts/check-platform-specialist-guides.mjs:382,18
+RENOVATE_PACKAGE_ROOT,458,scripts/updates/check-renovate.mjs,,scripts/updates/check-renovate.mjs:6,1
+RENOVATE_TOKEN,459,scripts/updates/refresh-versions.mjs,,scripts/updates/refresh-versions.mjs:19,1
+REPLACED_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:553,0
+REPO_ROOT,460,charts/kubeclaw/templates/deployment.yaml,,,2
+RETURN_ANNOTATION_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:375,0
+REVIEW_HISTORICAL_CORE,,,,tests/fixtures/runtime-regressions/run5-adapter-legacy-cli-diagnostic.mjs:39,0
+REVIEW_TEST_CAPTURE,,,,scripts/tests/repository-review-operations.test.mjs:160,0
+REVIEW_TEST_EVENTS,,,,scripts/tests/repository-review-operations.test.mjs:161,0
+RIGHT_METHOD_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:781,0
+ROOT,,,,scripts/tests/docs-cli-typed.test.mjs:26,31
+RUNNER_ENVIRONMENT,461,scripts/prepare-image-build-runner.sh,,,1
+RUNNER_TEMP,462,scripts/prepare-reliability-services.sh,,,3
+RUNTIME_CONFIG_ROOT,463,docker/buster-runtime-entrypoint.sh,,docker/buster-runtime-entrypoint.sh:177 scripts/tests/python-environment-discovery.test.mjs:1832,2
+RUNTIME_LOCK_GO,,,,tests/verification/deployment/go-tool-locks-native.mjs:9,2
+RUNTIME_LOCK_PYTHON,,,,tests/verification/deployment/runtime-tool-locks-native.mjs:8,2
+RUNTIME_PUBLICATION_SCOPE,,,,scripts/updates/select-runtime-deployment.mjs:77 scripts/updates/select-runtime-deployment.mjs:80,0
+RUNTIME_RECEIPT_SCOPE,,,,scripts/updates/code-release.mjs:92 scripts/updates/release-images.mjs:56,0
+SCAN_EVENTS,,,,tests/verification/deployment/runtime-scan-parallel.test.mjs:22,0
+SCHEMA_TEST_TRACE,,,,tests/verification/docs/check-install-schema-step.mjs:77,0
+SCRIPT_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:644,0
+SECOND_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:547 scripts/tests/python-environment-discovery.test.mjs:550,0
+SECRET,,,,tests/verification/contracts/check-plugin-system-v2-boundaries.mjs:357,8
+SELECTED_STDIN_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:884,0
+SELECTOR_CASE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:991,0
+SEMGREP_LOG_FILE,464,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,3
+SET_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:270,0
+SHADOW_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:612,0
+SHELL_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:513 scripts/tests/python-environment-discovery.test.mjs:514 scripts/tests/python-environment-discovery.test.mjs:515,0
+SOPS_FILE,465,my-values/setup-secrets.sh,,,2
+SOURCE_RUN_ATTEMPT,466,scripts/updates/release-images.mjs scripts/updates/select-runtime-deployment.mjs,,scripts/updates/release-images.mjs:65 scripts/updates/release-images.mjs:71 scripts/updates/select-runtime-deployment.mjs:12,1
+SOURCE_RUN_ID,467,scripts/updates/release-images.mjs scripts/updates/select-runtime-deployment.mjs,,scripts/updates/release-images.mjs:65 scripts/updates/release-images.mjs:69 scripts/updates/select-runtime-deployment.mjs:12,1
+SPIFFE_ENDPOINT_SOCKET,468,charts/kubeclaw/templates/deployment.yaml charts/prism/templates/workloads.yaml,,,6
+SPIFFE_HELM_REPO,469,scripts/deploy.sh,,,1
+SPIRE_CHART_VERSION,470,scripts/deploy.sh,,,1
+SPIRE_CRDS_CHART_VERSION,471,scripts/deploy.sh,,,1
+SPIRE_VALUES_FILE,472,scripts/deploy.sh,,,50
+SPLIT_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:425 scripts/tests/python-environment-discovery.test.mjs:426,0
+SRC_NS,473,my-values/setup-secrets.sh,,,3
+SSH_AUTH_SOCK,474,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+STALE_GLOBAL_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:358,0
+STATICCHECK_CACHE,475,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+STATIC_AFTER_RAISE,,,,scripts/tests/python-environment-discovery.test.mjs:211,0
+STDIN_NODE_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:871,0
+STITCH_API_KEY,476,charts/kubeclaw/templates/deployment.yaml,,,1
+STORE_MODEL_IN_DB,477,gitops/platform/litellm/resources.yaml my-values/infra/litellm-deployment.yaml,,,2
+STRING_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:145,0
+STRING_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:501,0
+STUDIO_ROOT,478,skills/prism/server/studio-config.ts,,,2
+SUBMODULE_IMPORT_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:95,0
+SUBSTITUTION_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:401,0
+SWARM_CONFIG,479,charts/kubeclaw/templates/deployment.yaml,,scripts/check-configuration-drift-mutations.mjs:852,5
+TABBED_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:229 scripts/tests/python-environment-discovery.test.mjs:230,0
+TABS_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:201,0
+TAILSCALE_HELM_REPO,480,scripts/deploy.sh,,,1
+TAILSCALE_OAUTH_CLIENT_ID,481,my-values/setup-secrets.sh scripts/deploy.sh,,,2
+TAILSCALE_OAUTH_CLIENT_SECRET,482,my-values/setup-secrets.sh scripts/deploy.sh,,,1
+TAILSCALE_OAUTH_SECRET_NAME,483,my-values/setup-secrets.sh scripts/deploy.sh,charts/kubeclaw/templates/deployment.yaml,tests/verification/e2e/check-real-e2e-capabilities.mjs:607,7
+TAILSCALE_OPERATOR_ENABLED,484,my-values/setup-secrets.sh scripts/deploy.sh,,,3
+TAILSCALE_OPERATOR_NAMESPACE,485,my-values/setup-secrets.sh scripts/deploy.sh,charts/kubeclaw/templates/deployment.yaml,tests/verification/e2e/check-real-e2e-capabilities.mjs:570 tests/verification/e2e/check-real-e2e-capabilities.mjs:578 tests/verification/e2e/check-real-e2e-capabilities.mjs:606,32
+TAILSCALE_OPERATOR_POD_SELECTOR,,,,tests/verification/e2e/check-real-e2e-capabilities.mjs:571 tests/verification/e2e/check-real-e2e-capabilities.mjs:579,0
+TAILSCALE_OPERATOR_RELEASE,486,scripts/deploy.sh,,,1
+TAILSCALE_VALUES_FILE,487,scripts/deploy.sh,,,1
+TARGET_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:166,0
+TEMP,488,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+TEST_DATABASE_URL,,,,skills/prism/tests/native/database-upgrade.mts:84,0
+TF_CLI_CONFIG_FILE,489,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+TF_DATA_DIR,490,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+TIMED_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:486 scripts/tests/python-environment-discovery.test.mjs:487 scripts/tests/python-environment-discovery.test.mjs:488 scripts/tests/python-environment-discovery.test.mjs:489,0
+TMP,491,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+TMPDIR,492,charts/kubeclaw/templates/deployment.yaml scripts/scan-runtime-images.sh skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,scripts/tests/argocd-checked-artifacts.test.mjs:322 scripts/tests/argocd-checked-artifacts.test.mjs:324 scripts/tests/argocd-checked-artifacts.test.mjs:325 scripts/tests/argocd-checked-artifacts.test.mjs:336 scripts/tests/environment-custody-boundaries.test.mjs:320 tests/verification/contracts/check-pipeline-direct-command-provider.mts:34 tests/verification/contracts/check-pipeline-phase8-vertical.mts:25,25
+TRIVY_CACHE_DIR,493,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+TS_AUTHKEY,495,charts/ops-pod/templates/workload.yaml,,,3
+TS_AUTH_ONCE,494,charts/ops-pod/templates/workload.yaml,,,4
+TS_EXTRA_ARGS,496,charts/ops-pod/templates/workload.yaml,,,1
+TS_HOSTNAME,497,charts/ops-pod/templates/workload.yaml,,,2
+TS_KUBE_SECRET,498,charts/ops-pod/templates/workload.yaml,,,1
+TS_SOCKET,499,charts/ops-pod/templates/workload.yaml,,,1
+TS_SOCKS5_SERVER,500,charts/ops-pod/templates/workload.yaml,,,1
+TS_STATE_DIR,501,charts/ops-pod/templates/workload.yaml,,,3
+TS_USERSPACE,502,charts/ops-pod/templates/workload.yaml,,,1
+UNBOUND_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:360,0
+UNCERTAIN_EFFECT_EVIDENCE_EXPORTED,,,,docs/use/workflows/examples/uncertain-effect/journey.mjs:58,1
+UNEXECUTED_BODY_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:329,0
+UNEXPANDED_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:660,0
+UNICODE_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:193,0
+UNKNOWN_MODULE,,,,scripts/tests/api-output-custody.test.mjs:359,0
+UNRESOLVED_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:711,0
+UNREVIEWED_TEXT,,,,scripts/tests/api-output-custody.test.mjs:157,0
+UNSUPPORTED_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:747,0
+UNSUPPORTED_POST_SELECTOR_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:1107,0
+UNSUPPORTED_SELECTOR_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:1051,0
+UNUSED_SECRET,,,,scripts/tests/plugin-source-closure.test.mjs:177,0
+UPPERCASE_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:1813,0
+USER,503,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,9
+VALUE,,,,skills/nova/plugins/lint/tests/eslint-discipline.test.mjs:33 skills/nova/plugins/lint/tests/eslint-discipline.test.mjs:34,10
+VARARGS_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:267,0
+VARIABLE_ANNOTATION_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:374,0
+WEBHOOK_SELECTED_EVIDENCE,,,,scripts/tests/webhook-selected-receiver.test.mjs:51 scripts/tests/webhook-selected-receiver.test.mjs:52 scripts/tests/webhook-selected-receiver.test.mjs:53,0
+WITH_DIRECT_NEW,,,,scripts/tests/environment-custody-boundaries.test.mjs:187,0
+WORKER_TRUST_SPIFFE_ENABLED,504,charts/prism/templates/workloads.yaml skills/prism/config/native-worker.ts skills/prism/server/control-config.ts skills/prism/server/worker-config.ts,skills/prism/server/control.ts skills/prism/server/studio-config.ts skills/prism/server/worker.ts,,14
+WRAPPER_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:525,0
+WRITE_ONLY,,,,scripts/tests/environment-custody-boundaries.test.mjs:175,0
+XDG_CACHE_HOME,505,charts/kubeclaw/templates/deployment.yaml scripts/scan-runtime-images.sh skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,3
+XDG_CONFIG_HOME,506,skills/nova/plugins/lint/src/engine/execution.ts,skills/nova/plugins/lint/src/engine/process.ts,,2
+XDG_RUNTIME_DIR,507,docker/buster-runtime-entrypoint.sh,,,2
+YAML_ARGV_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:411,0
+YAML_FAKE,,,,scripts/tests/python-environment-discovery.test.mjs:418 scripts/tests/python-environment-discovery.test.mjs:419,0
+YAML_WRAPPER_NEW,,,,scripts/tests/python-environment-discovery.test.mjs:716,0
+ZERO_WHILE_REAL,,,,scripts/tests/python-environment-discovery.test.mjs:481,0
+npm_execpath,292,scripts/docs-api-documentation-role-custody.mjs,,,0

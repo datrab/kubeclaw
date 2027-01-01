@@ -1171,5 +1171,159 @@
    "FINDING Inventar nicht erneuerbar"
   ],
   "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D31",
+  "owner": "Q6",
+  "ac": "AC-Q6-D31-A20-P009",
+  "contract": "Ops → optionale Hostdiagnose",
+  "version": "D",
+  "refs": [
+   "charts/ops-pod/values.yaml:57-60",
+   "charts/ops-pod/templates/mcp.yaml:2-8,83-85,106-107",
+   "tools/ops-mcp/src/server.mjs:276-283",
+   "tools/ops-mcp/src/host-status.mjs:15-36",
+   "docs/use/ops-environment.md:611-617",
+   "docs/reference/environment-variables.md:313-325"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "mcp.hostStatus.enabled ist standardmässig false. True projiziert die Adresse als OPS_HOST_STATUS_IP.",
+  "reverse": "Werkzeugregistrierung verlangt zusätzlich Policy und Leseberechtigung. Kubernetes-Zustand bleibt ein anderer Nachweis.",
+  "expected": "Operator kann zwischen abgeschaltet, fehlender Rolle und unbekanntem Hostzustand unterscheiden.",
+  "actual": "Q6-D31. Default im Leitfaden plausibel. Kein wörtlicher Variablenanker im Markdown-Bestand. Toolbeschreibung erklärt Zeitbezug erst bei Registrierung.",
+  "probe": "Flag aus, an mit fehlender Leseberechtigung und an mit allen Vorbedingungen statisch verglichen. Keine Diagnose angefordert.",
+  "next": "Q4 isolierte Toollisten bei allen drei Fällen abgleichen. Nur letzte Liste darf Hostbeobachtung enthalten.",
+  "reuse": "IMPROVE Aktivierungsvoraussetzungen beim Runbook nennen. Sonst fehlendes Werkzeug als Hostfehler deutbar.",
+  "K": [
+   "PASS Chart und Leser getrennt",
+   "PASS Flag vor Adresse",
+   "PASS Registrierung bedingt",
+   "PASS kein zusätzlicher Daemon behauptet",
+   "FINDING Auswahl fehlt",
+   "N/A kein Schreibvorgang",
+   "FINDING Abwesenheit nicht erklärt",
+   "PASS Leserbedingung im Code",
+   "N/A kein aktiver Abruf",
+   "PASS drei Zweige",
+   "FINDING Projektion unerklärt",
+   "FINDING Name fehlt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D32",
+  "owner": "Q6",
+  "ac": "AC-Q6-D32-A20-P010",
+  "contract": "Ops → Provisionierungsdatei",
+  "version": "D",
+  "refs": [
+   "charts/ops-pod/templates/_provision.tpl:20-29",
+   "tools/ops-mcp/src/provision.mjs:140-150",
+   "docs/use/ops-environment.md:184-211",
+   "docs/reference/environment-variables.md:313-325"
+  ],
+  "findings": [
+   "S2-A18-P018-F02"
+  ],
+  "issues": [],
+  "forward": "Job mountet /etc/ops-provision, startet Node-Einstieg.",
+  "reverse": "OPS_MCP_PROVISION_FILE gewinnt über Standarddatei bei jedem definierten Wert.",
+  "expected": "Ursache einer fehlenden Konfiguration erkennen, ohne Inhalte auszugeben.",
+  "actual": "Q6-D32. Default passt zum Mount. Leerstring verdrängt durch ?? ebenfalls den Default. Dateifehler und spätere Fehler teilen generischen Exit 1. Keine namentliche Markdown-Anleitung.",
+  "probe": "Statisch undefined gegen leeren Wert im readFileSync vor provision. Kein Jobstart.",
+  "next": "Q4 leere und fehlende Testdatei vor allen Schreibaktionen getrennt melden. Keine vertraulichen Inhalte protokollieren.",
+  "reuse": "IMPROVE Stufe der Diagnose nennen, sichere Ausgabe bewahren.",
+  "K": [
+   "PASS Prozess liest",
+   "PASS Nullregel eindeutig",
+   "PASS Mount vorhanden",
+   "PASS Standard im Leser",
+   "FINDING Leerfall fehlt",
+   "N/A Abbruch vor Wirkung betrachtet",
+   "FINDING Ursachen vereint",
+   "PASS keine Rohdaten im catch",
+   "N/A kein Netz im Dateivergleich",
+   "PASS Zweigvergleich",
+   "FINDING Korrekturgrund fehlt",
+   "FINDING Override nicht erwähnt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D33",
+  "owner": "Q6",
+  "ac": "AC-Q6-D33-A18-P018",
+  "contract": "Ops → optionale Bridge-Werkzeuge",
+  "version": "D",
+  "refs": [
+   "tools/ops-mcp/src/server.mjs:265-274",
+   "tools/ops-mcp/src/secret-bridge.mjs:7-15",
+   "charts/ops-pod/templates/mcp.yaml:81-100",
+   "docs/reference/environment-variables.md:313-325"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "Zusätzliche Gruppe ist im Server vorhanden.",
+  "reverse": "Nur exakte 1 für OPS_SECRET_BRIDGE bei vorhandener Policy, keine entsprechende Projektion im betrachteten Chartabschnitt.",
+  "expected": "Leser muss Verfügbarkeit und Wirkung vor einer Betriebsentscheidung kennen.",
+  "actual": "Q6-D33. Weder leeres Feld noch true wählen die Gruppe. Markdown nennt den Schalter nicht. Kein Nachweis eines aktiven externen Lieferanten.",
+  "probe": "Nur Registrierungsbedingung und Trennung lesend gegen verändernd geprüft. Kein Werkzeugaufruf.",
+  "next": "Q4 externe Konfiguration und autorisierte Liste vor jeder Übernahme klären. Keine Aktivierung aus Quellfund ableiten.",
+  "reuse": "VERIFY optionalen Vertrag mit konkretem Betreiber klären. Kein Entfall aus Chart-Abwesenheit.",
+  "K": [
+   "PASS Server entscheidet",
+   "PASS exakter Wert",
+   "PASS bedingte Werkzeuggruppe",
+   "N/A kein zweiter Anbieter nachgewiesen",
+   "FINDING Auswahl fehlt",
+   "N/A keine Wirkung ausgelöst",
+   "N/A kein Laufzeitfehler untersucht",
+   "PASS Wirkung im Hinweis differenziert",
+   "N/A kein externer Lauf",
+   "PASS Vergleich fest vorgegeben",
+   "FINDING Quelle im Lieferweg offen",
+   "FINDING Name fehlt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D34",
+  "owner": "Q6",
+  "ac": "AC1 / Ops Status",
+  "contract": "Ops → Nova-Status und Evidenz",
+  "version": "D",
+  "refs": [
+   "docs/use/ops-environment.md:250-261,287-298",
+   "tools/ops-mcp/src/server.mjs:242-254",
+   "tools/ops-mcp/src/nova.mjs:4-26,46-55",
+   "tools/ops-mcp/src/nova-command.txt:165-175,181-207"
+  ],
+  "findings": [
+   "S2-A18-P018-F04"
+  ],
+  "issues": [],
+  "forward": "Leitfaden benennt Integration, ohne nova_control-Antworten zu unterscheiden.",
+  "reverse": "Status liest Laufzustand, evidence vergleicht Journal und Telemetrie. Adapter übernimmt Zähler nur bei vorhandenem evidence-Objekt.",
+  "expected": "Ohne sechs geprüfte Zähler kein Abgleichnachweis.",
+  "actual": "Q6-D34. status gibt auch bei gelieferten Zahlen nur Lauf und Zustand zurück. evidence ohne Objekt lässt succeeded allein passieren. Unvollständiges Objekt führt zu NOVA_EVIDENCE_INVALID. Keine Behauptung, dass der reguläre Produzent so antwortet.",
+  "probe": "callNova lokal für ops-test-q6 mit einer synthetischen Ready-Auswahl und exec-Dummy Exit 0, stdout JSON state succeeded. Kontrollobjekt source=observed=1, missing=unexpected=duplicates=changed=0 wird übernommen. Feld weglassen, danach nur missing=-1. Keine echte Verbindung.",
+  "next": "Q5 nach verlorener Antwort erneut lesen. Nur sechs gültige, fachlich abgeglichene Zähler für denselben Lauf akzeptieren.",
+  "reuse": "IMPROVE Runbook mit Pflichtbeleg. Sonst Status als Nachweis missverstanden.",
+  "K": [
+   "PASS Ops projiziert",
+   "PASS Aktion bestimmt Ausgabe",
+   "PASS Journal und Sink",
+   "PASS getrennte Semantik",
+   "FINDING Antwortformen fehlen",
+   "PASS Lesefälle getrennt",
+   "FINDING Fehlen bleibt stumm",
+   "PASS Rollenbedingung geprüft",
+   "PASS 10s Adapterlimit",
+   "PASS sechs lokale Varianten",
+   "FINDING keine Evidenzpflicht beim Empfänger",
+   "FINDING Aktionen fehlen"
+  ],
+  "verdict": "FINDING"
  }
 ]
