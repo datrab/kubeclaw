@@ -237,53 +237,143 @@
     },
     {
       "id": "A23-P075",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P075.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P084",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P084.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
+        "result": "CROSS_CHECKED",
+        "scope": "An ead285e8 Workflow-Syntax, Matrix und Verifikationsgrenzen geprüft. L91 am Folgecommit berichtigt und gegen D nachgeprüft. Keine Wiederholung der Worker-Tests."
+      }
     },
     {
       "id": "A23-P094",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P094.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P095",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P095.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P096",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P096.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
+        "result": "CROSS_CHECKED",
+        "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
+      }
     },
     {
       "id": "A23-P108",
@@ -389,14 +479,14 @@
       ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": "b0440587d2f77583f44da0e43e874650b6325709",
+      "evidence_commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
       "review": {
         "reviewer": "T09 /root/review",
-        "commit": "b0440587d2f77583f44da0e43e874650b6325709",
+        "commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
         "result": "CROSS_CHECKED",
-        "scope": "Alle GitHub-Patches bytegleich. Katalog, Helm-Render und Kontexte sowie Provider- und Fehlergenerator geprüft. Keine Ausführung im Cluster, keine Qualifikation für Chart 91.9.0."
+        "scope": "Generatoren an b0440587 geprüft. Korrektur L307 am Folgecommit erneut gegen D geprüft. Keine Veröffentlichung."
       }
     }
   ],
-  "next_step": "A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN"
+  "next_step": "Unabhängige Schlussprüfung"
 }
