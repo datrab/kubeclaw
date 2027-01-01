@@ -40,10 +40,16 @@
     "S6-R6-F02"
   ],
   "review": {
-    "result": "PENDING_REVIEW",
-    "reviewer": "qa"
+    "result": "CROSS_CHECKED",
+    "reviewer": "qa · unabhängiger dritter Subagent",
+    "commit": "a7556b0d510c92f9f56f2be3cc7751a3c55538b2",
+    "base": "4e717531bbf2f88e8560b75c6e3d901874f074ba",
+    "scope": "12 Commits ausschliesslich sechs S6-Dateien. 731 Pakete mit 8772 Originalurteilen, 608 ursprüngliche Blockaden plus 21 S8-Fragen. Alle 605 R6-Zeilen rekonstruierbar. Keine offene Beanstandung.",
+    "assessment": "629 technische Schlüssel, 77 PASS, 23 FINDING und 529 BLOCKED, davon 32 P1. A01-P001/K08 separat. S6-R5-B02 umfasst K06 und K09 bei A22-P077, K11 bleibt begrenzt.",
+    "repeated": "Vier Installationsprüfungen, Git-Verzögerung und lokale Grant- und Issuer-Prüfung unabhängig reproduziert. Promptgrenzen gegengeprüft. Reader-Ausgaben und zentrale Browserbelege abgeglichen.",
+    "limits": "Keine vollständige Wiederholung aller früheren Tests, keine Betriebsfreigabe und keine zentrale Übernahme."
   },
-  "next": "Unabhängige Schlussprüfung R7 am Belegstand. Keine Konsolidierung.",
+  "next": "R7 abgeschlossen und angehalten. Bei gesondertem Folgeauftrag den geprüften Stand und results.csv nach Paket/Kriterium verwenden. 32 P1 vor der jeweiligen Übernahme prüfen. Keine zentrale Konsolidierung oder Phase 3 durch S6.",
   "round1": {
     "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
     "activity": {
@@ -872,10 +878,12 @@
       },
       {
         "scope": "K09 gemeinsam mit K06 unter S6-R5-B02. Unverändertes K11.",
-        "result": "PENDING_REVIEW"
+        "result": "CROSS_CHECKED",
+        "commit": "a7556b0d510c92f9f56f2be3cc7751a3c55538b2",
+        "reviewer": "qa"
       }
     ],
-    "status": "PENDING_REVIEW",
+    "status": "CROSS_CHECKED",
     "evidence": "replay-r7.md",
     "limits": "Vorschläge am D-Baum, keine Originalhistorie, Betriebsabnahme oder zentrale Übernahme. 529 technische Fragen offen. Übernahmebedingungen pro Schlüssel in results.csv.",
     "extended_observations": {
@@ -883,6 +891,16 @@
         "A22-P077/K06",
         "A22-P077/K09"
       ]
+    },
+    "final_review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "qa · unabhängiger dritter Subagent",
+      "commit": "a7556b0d510c92f9f56f2be3cc7751a3c55538b2",
+      "base": "4e717531bbf2f88e8560b75c6e3d901874f074ba",
+      "scope": "12 Commits ausschliesslich sechs S6-Dateien. 731 Pakete mit 8772 Originalurteilen, 608 ursprüngliche Blockaden plus 21 S8-Fragen. Alle 605 R6-Zeilen rekonstruierbar. Keine offene Beanstandung.",
+      "assessment": "629 technische Schlüssel, 77 PASS, 23 FINDING und 529 BLOCKED, davon 32 P1. A01-P001/K08 separat. S6-R5-B02 umfasst K06 und K09 bei A22-P077, K11 bleibt begrenzt.",
+      "repeated": "Vier Installationsprüfungen, Git-Verzögerung und lokale Grant- und Issuer-Prüfung unabhängig reproduziert. Promptgrenzen gegengeprüft. Reader-Ausgaben und zentrale Browserbelege abgeglichen.",
+      "limits": "Keine vollständige Wiederholung aller früheren Tests, keine Betriebsfreigabe und keine zentrale Übernahme."
     }
   }
 }
