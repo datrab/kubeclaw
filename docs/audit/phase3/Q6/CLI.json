@@ -571,5 +571,448 @@
       "FINDING Pflichtgruppe ergänzen"
     ],
     "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C15",
+    "owner": "Q6",
+    "ac": "AC-T09-A23-P037",
+    "contract": "Buster · Aufbewahrungsparameter",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:126-134",
+    "reverse": "skills/buster/engine/test-gates/run-retention.ts:113-126",
+    "refs": [
+      "docs/reference/environment-variables.md:126-134",
+      "docs/runtime/buster-run-retention.md:30-35",
+      "my-values/buster-values.yaml:96-97",
+      "docker/buster-runtime-entrypoint.sh:200-204",
+      "skills/buster/engine/test-gates/production.ts:216-221",
+      "skills/buster/engine/test-gates/run-retention.ts:20-31",
+      "skills/buster/engine/test-gates/run-retention.ts:113-126"
+    ],
+    "findings": [
+      "T09-A23-P037-F01",
+      "T05-A23-P051-F01"
+    ],
+    "issues": [],
+    "expected": "Modus, Bereich und Leerwert bis zur Frist nachvollziehen.",
+    "actual": "BUSTER_V2_RETENTION_MODE fehlt → delete_after_delivery, so auch in Values. Nur retain_days liest BUSTER_V2_RETENTION_DAYS. Leer ergibt 14. Bei 2 greift Fälligkeit auch ohne Quittung ab Tag 2, vorbehaltlich Ruhe und Schutz. Die pauschale Vierzehntageaussage ist unsicher.",
+    "probe": "Node-Objektauszug mit echter retentionPolicy. Fehlend, leerer Modus, retain_days mit leer, 2 und 15 → Standard, BUSTER_RETENTION_INVALID, 14, 2, ungültig. Zeitwirkung statisch und A23-P051.",
+    "next": "Q4/Q5. Mit Testdaten nach Neustart Tag 1, 2 und 14 ohne ACK vergleichen. Keine Übernahme der Frist ohne verbindliche Verlustgrenze und verifizierte Quittung.",
+    "reuse": "IMPROVE P18. Modus und Frist getrennt beschreiben, sonst droht verspäteter Import.",
+    "K": [
+      "PASS Container liest Werte",
+      "FINDING Leerer Tag und leerer Modus verschieden",
+      "PASS Values bis Sammler",
+      "FINDING Matrix führt Parameter nicht",
+      "FINDING Zusatzwissen aus Quellcode nötig",
+      "FINDING Unbestätigte Daten früher fällig",
+      "PASS Ungültige Grenze abgewiesen",
+      "N/A Keine Journalaktion in Probe",
+      "PASS Maximal 14 Tage",
+      "PASS Parser und Zeitentscheidung getrennt",
+      "FINDING Fristverkürzung nicht abgebildet",
+      "FINDING Tag 14 nicht generell"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C16",
+    "owner": "Q6",
+    "ac": "AC-Q6-C16-A23-P037",
+    "contract": "Buster · Altjournal beim Start",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:126-134",
+    "reverse": "skills/buster/engine/test-gates/discard-legacy-journal.ts:95-138",
+    "refs": [
+      "docs/reference/environment-variables.md:126-134",
+      "docs/runtime/buster-run-retention.md:69-80",
+      "my-values/buster-values.yaml:98-99",
+      "docker/buster-runtime-entrypoint.sh:200",
+      "skills/buster/engine/test-gates/production.ts:216-218",
+      "skills/buster/engine/test-gates/run-records.ts:19-33",
+      "skills/buster/engine/test-gates/discard-legacy-journal.ts:95-138"
+    ],
+    "findings": [
+      "T09-A23-P037-F01"
+    ],
+    "issues": [],
+    "expected": "Operator muss normale Ablehnung von explizitem Cutover unterscheiden können.",
+    "actual": "BUSTER_V2_DISCARD_LEGACY_JOURNAL nur bei Zeichen 1 aktiv. Values setzen 1. Produktion selektiert dann prepareStorage. Der Laufzeitleitfaden benennt das Verfahren, ENV-Index nicht.",
+    "probe": "Node-Ausdruck 1 → true und true → false. Statisch ohne Altdatei keine Aktion, aktive Jobs oder Layoutmix blockieren, sonst vor unlink dauerhafte Receipts und erneute Dateikontrolle.",
+    "next": "Q3/Q5. Abbruch nach erstem Receipt in isolierter Kopie und Konflikt prüfen. Erst nach vollständigem Abgleich, Rückweg und Nachweis fehlender Altleser über Entfernung entscheiden.",
+    "reuse": "VERIFY. Zustandsprüfung bewahren, kein pauschales Löschen oder automatischer Dauerbetrieb.",
+    "K": [
+      "PASS Betreiberwahl im Container",
+      "PASS Nur 1 schaltet um",
+      "PASS Startup bis Altleser",
+      "FINDING Schalter im Index unsichtbar",
+      "PASS Runbook beschreibt Sonderfall",
+      "PASS Receipt vor unlink, Crashlauf offen",
+      "PASS Konfliktcodes getrennt",
+      "PASS Aktive Jobs sperren Übergang",
+      "PASS Bytes und Datensätze begrenzt",
+      "PASS Schalter mit Gegenwert verglichen",
+      "PASS Vorbereitung bedingt ausgewählt",
+      "FINDING Matrixverweis fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C17",
+    "owner": "Q6",
+    "ac": "AC-Q6-C17-A23-P037",
+    "contract": "Release · Quittung für Image und Code",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:25-32",
+    "reverse": "scripts/updates/code-release.mjs:91-99",
+    "refs": [
+      "docs/reference/environment-variables.md:25-32",
+      ".github/workflows/build-images.yaml:32-33",
+      ".github/workflows/publish-image-receipts.yaml:20-22",
+      "scripts/updates/release-images.mjs:55-68",
+      "scripts/updates/code-release.mjs:91-99"
+    ],
+    "findings": [
+      "T09-A23-P037-F01"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "expected": "Eingabe beim erzeugenden Schritt korrigieren können.",
+    "actual": "RUNTIME_RECEIPT_SCOPE ist bei beiden Schreibern massgeblich. CI normalisiert leer zu all, lokale nullish-Voreinstellung nur bei Abwesenheit. Leerer String meldet irreführend RUNTIME_PUBLICATION_SCOPE_REQUIRED.",
+    "probe": "Node mit beiden Dreizeilern. Fehlend all, leer Fehler mit falschem Namen, buster ohne GITOPS_RETAINED_BASELINE → RETAINED_BASELINE_REQUIRED, buster mit x passiert nur die Präsenzkontrolle.",
+    "next": "Q4. Identische Eingaben für beide Schreiber. Fehler müssen RECEIPT nennen und bei fehlender oder falscher Basis vor Publikation stoppen. Nicht die Veröffentlichungsrechte erweitern.",
+    "reuse": "IMPROVE D09. Erzeugungsbereich getrennt benennen, gemeinsame Fehlermeldung am Leser prüfen.",
+    "K": [
+      "PASS Zwei Receipt-Schreiber",
+      "FINDING CI und lokaler Leerwert verschieden",
+      "PASS Workflow-Übergabe bestimmt",
+      "FINDING Doppelte Diagnose verweist falsch",
+      "FINDING Fehler führt zum falschen Schalter",
+      "PASS Prüfung vor Ausgabe",
+      "FINDING PUBLICATION statt RECEIPT",
+      "PASS Basis bei Teilumfang verlangt, keine Autorisierungsprüfung hier",
+      "N/A Skalarprüfung vor Build",
+      "PASS Zwei echte Prüfauszüge",
+      "FINDING Falsches Reparaturziel",
+      "FINDING Schalter im Index fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C18",
+    "owner": "Q6",
+    "ac": "AC-Q6-C18-A23-P037",
+    "contract": "Release · Freigabe zur Veröffentlichung",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:25-32",
+    "reverse": "scripts/updates/runtime-publication-scope.mjs:68-81",
+    "refs": [
+      "docs/reference/environment-variables.md:25-32",
+      ".github/workflows/auto-promote-runtime.yaml:28",
+      "scripts/updates/select-runtime-deployment.mjs:73-82",
+      "scripts/updates/runtime-publication-scope.mjs:68-81"
+    ],
+    "findings": [
+      "T09-A23-P037-F01"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "expected": "Build und Veröffentlichungsrecht müssen unterscheidbar bleiben.",
+    "actual": "Auto-Promotion setzt RUNTIME_PUBLICATION_SCOPE auf all. Auswahl prüft den abgeleiteten Export vor Mutation. buster autorisiert nur export-buster. RUNTIME_RECEIPT_SCOPE ist hier kein Ersatz.",
+    "probe": "Statisch gegen assertRuntimePublicationScope. export-buster mit buster zulässig, export mit buster → RUNTIME_PUBLICATION_SCOPE_EXCEEDED:buster. Ohne gültigen Scope REQUIRED.",
+    "next": "Q4. Kandidat mit Nova-Änderung und buster-Berechtigung darf keine ausgewählten Receipts ändern. Rechteentscheidung separat bestätigen.",
+    "reuse": "KEEP Sperre, IMPROVE Anleitung. Sonst kann Teilfreigabe als Vollfreigabe gelesen werden.",
+    "K": [
+      "PASS Auswahl prüft Berechtigung",
+      "PASS Publikationswert entscheidet",
+      "PASS Workflow bis Export",
+      "PASS Unabhängige Kontrolle gerechtfertigt",
+      "FINDING Beide Namen im Index nicht trennbar",
+      "PASS Prüfung vor Mutation",
+      "PASS Exceeded für zu breiten Export",
+      "PASS Teilfreigabe eingeschränkt",
+      "N/A Autorisierung je Skalar",
+      "PASS Beide Exportarten geprüft",
+      "PASS Export gegen Rechte geprüft",
+      "FINDING Fehlender Veröffentlichungseintrag"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C19",
+    "owner": "Q6",
+    "ac": "AC-Q6-C19-A23-P037",
+    "contract": "Helm · Zeitlimit der Agenten",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:52",
+    "reverse": "scripts/deploy.sh:1415",
+    "refs": [
+      "docs/reference/environment-variables.md:52",
+      "scripts/deploy.sh:118",
+      "scripts/deploy.sh:1415"
+    ],
+    "findings": [],
+    "issues": [],
+    "expected": "Leerer Wert soll 45m, explizite Zeit den angegebenen Wert an Helm geben.",
+    "actual": "AGENT_HELM_TIMEOUT mit :-45m geht an --atomic --cleanup-on-fail --wait --timeout. Keine eigene Zeitvalidierung an der Übergabe.",
+    "probe": "Bash-Zuweisung mit leer, 12m und bad ergibt 45m, 12m und bad. Statisch reicht der Aufruf das Resultat weiter.",
+    "next": "Q4. Helm-Version im Ziel mit ungültiger Dauer und Timeout prüfen. Reale Rückkehr zum vorherigen Stand gesondert nachweisen.",
+    "reuse": "KEEP Prozessbezug und Default, keine zweite Dauergrammatik.",
+    "K": [
+      "PASS Shell liefert Helmwert",
+      "PASS Leerer Wert belegt",
+      "PASS Aufruf gebunden",
+      "PASS Helm interpretiert",
+      "PASS Ein Default",
+      "N/A Kein Rollback in Wertprobe",
+      "N/A Parserdiagnose bei Helm ausserhalb",
+      "N/A Keine Rechte im Wertvergleich",
+      "PASS Zeitgrenze übergeben",
+      "PASS Drei Eingaben",
+      "PASS Unveränderte Übergabe",
+      "PASS 45m stimmt"
+    ],
+    "verdict": "PASS"
+  },
+  {
+    "id": "Q6-C20",
+    "owner": "Q6",
+    "ac": "AC-Q6-C20-A23-P037",
+    "contract": "Infra · Teilerfolg",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:56",
+    "reverse": "scripts/deploy.sh:222-233",
+    "refs": [
+      "docs/reference/environment-variables.md:56",
+      "docs/reference/environment-variables.md:537",
+      "scripts/deploy.sh:117",
+      "scripts/deploy.sh:709-713",
+      "scripts/deploy.sh:943-951",
+      "scripts/deploy.sh:222-233"
+    ],
+    "findings": [],
+    "issues": [],
+    "expected": "Erforderlicher Rolloutfehler muss standardmässig stoppen.",
+    "actual": "ALLOW_PARTIAL_INFRA default false. Explizit true ermöglicht bei dieser Rolloutkontrolle Warnung mit Rückgabe 0. Kein Beleg für funktionierende Abhängigkeit.",
+    "probe": "Statischer Fehlerzweig mit isolierter Boolean-Prüfung. On aktiviert Teilmodus, false und typo nicht. Erfolgreicher Rollout kehrt zuvor mit 0 zurück.",
+    "next": "Q4. Fehlenden Rollout simulieren. Ohne Opt-in Abbruch, mit Opt-in Warnung und kein fachliches Ready bis zur Nachprüfung.",
+    "reuse": "KEEP. Diagnosemodus getrennt von Freigabe.",
+    "K": [
+      "PASS Rollout-Helfer zuständig",
+      "PASS Fail closed bei unbekannt",
+      "PASS Schalter bis Rückgabe",
+      "PASS Boolean-Helfer wiederverwendet",
+      "PASS Warnmodus sichtbar",
+      "N/A Keine Wiederanlaufprobe für Auswahl",
+      "PASS Warnung und Fehler getrennt",
+      "N/A Keine Rechteausweitung im Helfer",
+      "N/A Schalter steuert Folge, nicht Timeout",
+      "PASS Beide Zweige verglichen",
+      "PASS Warnung kein Ready",
+      "PASS Troubleshooting ausgewiesen"
+    ],
+    "verdict": "PASS"
+  },
+  {
+    "id": "Q6-C21",
+    "owner": "Q6",
+    "ac": "AC-Q6-C21-A23-P037",
+    "contract": "Namespace-Controller · gemeinsame Ops-Bindung",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:78-135",
+    "reverse": "cmd/buster-namespace-controller/rbac.go:53-61",
+    "refs": [
+      "docs/reference/environment-variables.md:78-135",
+      "charts/kubeclaw/templates/buster-namespace-controller.yaml:209-214",
+      "cmd/buster-namespace-controller/main.go:174-181",
+      "cmd/buster-namespace-controller/ops-mcp-rbac_test.go:8-66",
+      "cmd/buster-namespace-controller/rbac.go:53-61"
+    ],
+    "findings": [
+      "T09-A23-P037-F01"
+    ],
+    "issues": [],
+    "expected": "Bei optionalem Ops-Zugriff Besitzer, Wertepaar und Abwesenheit auffindbar machen.",
+    "actual": "BUSTER_OPS_MCP_NAMESPACE und BUSTER_OPS_MCP_RELEASE fehlen als Namen in Markdown. Bei enabled fordert das Chart beide. Controller erkennt zwei benannte Bindungen unter test-Präfix an, verwaltet diese nicht selbst.",
+    "probe": "Statischer Vergleich mit Bestandstest. Beide leer → keine Zusätze, nur einer → invalid Ops MCP platform binding configuration. Vollständig unter test-owned zwei erwartete Rollen, prod-test ausserhalb.",
+    "next": "Q4. Werte rendern und Ablehnung eines fehlenden Partners belegen. Im Ziel keine zusätzliche Bindung ausserhalb der erlaubten Präfixe, ohne Rollennachweis kein Freigabeschluss.",
+    "reuse": "IMPROVE P18. Paarregel und Autorität erhalten, sonst falsche Zuständigkeit.",
+    "K": [
+      "PASS Controller erkennt nur an",
+      "PASS Aktivierung vor Wertepaar",
+      "PASS Chart bis erwartete Bindung",
+      "PASS Prüfung auch beim Leser sinnvoll",
+      "FINDING Keine direkte Markdown-Suche möglich",
+      "N/A Keine Mutation durch Sollbildung",
+      "PASS Fehlendes Paar gemeldet",
+      "PASS Präfix und Namen statisch begrenzt",
+      "PASS Zwei Zusätze",
+      "PASS Vorhandene Gegenfälle gelesen",
+      "PASS Paar vollständig transportiert",
+      "FINDING Namen fehlen"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C22",
+    "owner": "Q6",
+    "ac": "AC-Q6-C22-A23-P037",
+    "contract": "Kubernetes-Fixture · optionale Fehlerdiagnose",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:78-135",
+    "reverse": "skills/buster/engine/test-gates/fixture-diagnosis-agent.ts:9-33",
+    "refs": [
+      "docs/reference/environment-variables.md:78-135",
+      "my-values/buster-values.yaml:100-107",
+      "docker/buster-runtime-entrypoint.sh:247-251",
+      "skills/buster/engine/test-gates/production.ts:273",
+      "skills/buster/engine/test-gates/fixture-diagnosis-agent.ts:9-33"
+    ],
+    "findings": [
+      "T09-A23-P037-F01"
+    ],
+    "issues": [],
+    "expected": "Diagnosekonfiguration an der Operatorquelle auffinden, Ausfall von Testfehler trennen.",
+    "actual": "BUSTER_FIXTURE_FAILURE_DIAGNOSIS fehlt als Name in Markdown. Buster-Values liefern JSON mit eigener Rolle und 120000 ms. Container parst vor der typisierten Kontrolle, Auswahl nicht über Projektmanifest.",
+    "probe": "Statische Auswertung wegen externer Diagnose. Leer → Feld entfällt. Fehlerhaftes JSON → Parsefehler. Objekt mit timeoutMs 999 → BUSTER_DIAGNOSIS_CONFIG_INVALID. 120000 innerhalb der Grenze, übrige Bedingungen bleiben.",
+    "next": "Q4/Q2. In isolierter Fixture fehlende Diagnose, ungültige Konfiguration und erlaubte Read-only-Rolle prüfen. Diagnoseausfall darf Testergebnis nicht ersetzen.",
+    "reuse": "IMPROVE. Optionale Diagnose und Rollenprüfung erhalten. Sonst werden Infrastruktur und Produktfehler verwechselt.",
+    "K": [
+      "PASS Operator bestimmt Ziel",
+      "PASS Leer lässt Option aus",
+      "PASS Values über Prozess zum Agenten",
+      "PASS Konfiguration und Validierung getrennt",
+      "FINDING Suchbarer Schalter fehlt",
+      "N/A Keine Wiederholung im Konfigurationsauszug",
+      "PASS Strukturfehler beim Leser benannt",
+      "PASS Rollen- und Zielprüfung, Durchsetzung extern",
+      "PASS 1000–120000 ms",
+      "PASS Fehlerstufen getrennt",
+      "PASS Option bei Abwesenheit ausgelassen",
+      "FINDING Matrix ohne Einstieg"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C23",
+    "owner": "Q6",
+    "ac": "AC-Q6-C23-A23-P037",
+    "contract": "Ops · Monitoring als optionaler Leser",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:25-32",
+    "reverse": "tools/ops-mcp/src/monitoring.mjs:12-56",
+    "refs": [
+      "docs/reference/environment-variables.md:25-32",
+      "charts/ops-pod/values.yaml:61-65",
+      "charts/ops-pod/templates/mcp.yaml:93-95",
+      "tools/ops-mcp/src/server.mjs:31",
+      "tools/ops-mcp/src/server.mjs:337-348",
+      "tools/ops-mcp/src/monitoring.mjs:12-56"
+    ],
+    "findings": [],
+    "issues": [],
+    "expected": "Fehlende Quelle von leerer Messung und Nullwert unterscheiden.",
+    "actual": "Q6-C23 neu. OPS_PROMETHEUS_ORIGIN ist weder in Markdown noch der ENV-Tabelle namentlich auffindbar. Chartstandard disabled, bei Aktivierung DNS-Ursprung aus Service, Namespace und Port. Server konstruiert Reader ohne Parameter. Tooltext beschreibt leere Daten, nicht die Auswahl.",
+    "probe": "Node-Import rein lokal. createMonitoring({origin:\"\"}).alerts() → OPS_MONITORING_NOT_CONFIGURED vor fetch. http://example.invalid/path → Konfigurationsfehler. http://example.invalid konstruiert Reader ohne Anfrage.",
+    "next": "Q4/Q5. Nur isoliert mit synthetischen Antworten prüfen. Ohne Ziel explizit unkonfiguriert, leere Zeitreihe als nicht verfügbar, echter Nullwert bleibt 0. Zugriff getrennt prüfen.",
+    "reuse": "IMPROVE. Beschränkte Abfragen und optionale Konfiguration behalten, sonst Fehlentscheidung über Kapazität.",
+    "K": [
+      "PASS Ops-Reader entscheidet",
+      "PASS Expliziter Parameter vor ENV",
+      "PASS Chart bis Leser",
+      "PASS Kein Alternativziel bei Fehlen",
+      "FINDING Ursprungsname nicht dokumentiert",
+      "N/A Nur lesender Konfigurationspfad",
+      "PASS Eigener Fehler bei fehlender Quelle",
+      "PASS Ursprung ohne Pfad und Zugangsdaten",
+      "PASS 10 Sekunden, 2 MiB",
+      "PASS Drei lokale Fälle",
+      "PASS Fehlende Konfiguration nicht Null",
+      "FINDING Betreiberweg fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C24",
+    "owner": "Q6",
+    "ac": "AC-Q6-C24-A23-P037",
+    "contract": "Prism · PostgreSQL-Umgebung beim Backup",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:334",
+    "reverse": "charts/prism/templates/_backup-job.tpl:40-51",
+    "refs": [
+      "docs/reference/environment-variables.md:334",
+      "docs/reference/environment-variables.md:338",
+      "charts/prism/templates/backup.yaml:39",
+      "charts/prism/templates/backup.yaml:63",
+      "charts/prism/templates/_backup-job.tpl:40-51"
+    ],
+    "findings": [
+      "T09-A23-P037-F02"
+    ],
+    "issues": [],
+    "expected": "Injektion je Modus am aktuellen Template finden und vom externen Leser unterscheiden.",
+    "actual": "PGCONNECT_TIMEOUT und PGPASSWORD fehlen wörtlich am historischen Pfadziel in D. Beide Backup-Einstiege verwenden inzwischen das Job-Template. Dort Zeit 15 und Secret-Verweis nur ausserhalb verify.",
+    "probe": "Statisch weil der Entscheid am Template liegt. verify → kein Paar aus diesem Block, anderer Modus → beide Felder. Fehlender Direktfund ist kein Entfernungsbeweis.",
+    "next": "Q4. Beide Modi rendern, nur Variablennamen und korrektes Referenzziel prüfen. Keine Zugangsdaten protokollieren. Restore gesondert beurteilen.",
+    "reuse": "IMPROVE P18. Gemeinsames Template behalten und Aufrufer verlinken, andernfalls falsche Altlasteneinstufung.",
+    "K": [
+      "PASS Chart injiziert",
+      "PASS Modus steuert Auswahl",
+      "PASS Zwei Includes verfolgen",
+      "PASS Gemeinsame Vorlage",
+      "FINDING Alter Link reicht nicht zur Feldstelle",
+      "N/A Kein Restore aus Injektion ableitbar",
+      "N/A Kein Prozessfehler im Templatevergleich",
+      "PASS Secret-Referenz und Ausnahme sichtbar",
+      "PASS Zeitwert transportiert",
+      "PASS Modusvergleich",
+      "PASS Injektion noch vorhanden",
+      "FINDING Fundstelle zum Template führen"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C25",
+    "owner": "Q6",
+    "ac": "AC-Q6-C25-A23-P037",
+    "contract": "Ops · historische Namespace-Variable",
+    "version": "D",
+    "forward": "docs/reference/environment-variables.md:318",
+    "reverse": "charts/ops-pod/templates/rbac.yaml:94-96",
+    "refs": [
+      "docs/reference/environment-variables.md:318",
+      "charts/ops-pod/templates/workload.yaml:50-58",
+      "ops/pod/verify.py:25-33",
+      "ops/pod/test/deployment.test.mjs:131-139",
+      "charts/ops-pod/templates/mcp.yaml:35",
+      "charts/ops-pod/templates/rbac.yaml:94-96"
+    ],
+    "findings": [
+      "T09-A23-P037-F02"
+    ],
+    "issues": [],
+    "expected": "Tatsächliche Autorität statt historischer Client-ENV erklären.",
+    "actual": "OPS_EXEC_NAMESPACES fehlt an beiden referenzierten D-Pfaden. Aktuelle Quelle rbac.execNamespaces in der begrenzten Variante, MCP- und RBAC-Prüfungen getrennt.",
+    "probe": "Bestandstest statisch. Deaktivierte Variante erwartet Abwesenheit, benannte Namespaces als Rollen, Stern abgewiesen. Nicht auf externe Aufrufer übertragen.",
+    "next": "Q4/Q3. Beide Rollenvarianten und verbotenen Namensraum in isolierter Abnahme prüfen. Keine Löschentscheidung ohne externe Verbraucher und Rückweg.",
+    "reuse": "IMPROVE. Über MCP vermittelte Zugriffe und getrennte Ablehnungsprüfung erhalten.",
+    "K": [
+      "PASS Chart und MCP zuständig",
+      "PASS Kein Override aus diesem Clientfeld",
+      "FINDING Historischer Verbraucherbezug falsch",
+      "PASS Mehrstufige Prüfung sinnvoll",
+      "FINDING Alte Zuordnung irritiert",
+      "N/A Nur Quellabgleich",
+      "PASS Chartfehler konkret",
+      "PASS Prüfung am Grant erhalten, Live offen",
+      "N/A Kein Prozessstart im Vergleich",
+      "PASS Negativer Bestandstest sichtbar",
+      "FINDING Historischer Transport fehlt",
+      "FINDING Regel am Besitzer verlinken"
+    ],
+    "verdict": "FINDING"
   }
 ]
