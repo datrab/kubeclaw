@@ -1,0 +1,168 @@
+[
+  {
+    "id": "Q5-M01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A21-P113-M01",
+    "sources": [
+      {
+        "path": "scripts/redis-prepare-migration.sh",
+        "package": "A21-P113",
+        "oid": "9226481c405892207411b560b6eaebd20e00b4a5",
+        "lines": "17-109"
+      },
+      {
+        "path": "tests/verification/reliability/redis-migration.test.mts",
+        "package": "A22-P141",
+        "oid": "8aa1b8cd8aa246b4fa5f3a53a040ec56b387d4d6",
+        "lines": "12-86"
+      },
+      {
+        "path": "docs/use/redis-migration.md",
+        "package": "A23-P081",
+        "oid": "ef221ae77498597fa779a14dbea697308b29fdaf",
+        "lines": "42-188"
+      },
+      {
+        "path": "scripts/stateful-release-preflight.mjs",
+        "package": "A21-P114",
+        "oid": "81cf1e2339d87a80772ffd559dc3bfbcf93fae9e",
+        "lines": "16-96"
+      }
+    ],
+    "links": [],
+    "operation": "Offline-RDB → AOF → Redis-Leser nach Umschaltung",
+    "forward": "Operator stoppt Schreiber. Digest und gewählte Version begrenzen Quelle und Ziel. Exklusives Ziel lädt RDB, aktiviert AOF, entfernt die RDB-Kopie aus dem Ziel und startet erneut. Receipt und SHA256SUMS vor sync. Q4 hält die Clientumschaltung getrennt.",
+    "backward": "Vom Empfänger zurück über Stream-ID, Gruppe, Pending und absoluten Dedupe-Ablauf zum Snapshot. Preflight prüft Version und Laufzeitpolicy. Weder diese Prüfung noch cutover=not-performed quittiert E08/E09 oder M03.",
+    "positive": "AC-P113-F statisch. A22-P141 vergleicht XRANGE, XPENDING, PEXPIRETIME und Replay mit XLEN 1. Assertions im D-Test, kein hier bestätigter Ziellauf.",
+    "negative": "Nach Abbruch bleibt das Ziel belegt. Falscher Digest und Wiederverwendung des Verzeichnisses führen zur Ablehnung. Ein späterer Retry nach Ablauf kann erneut publizieren.",
+    "judgment": "BLOCKED",
+    "next": "D3 A21-P113 und A22-P141 K06. Mit gepinnten Binärdateien eine offene Zustellung vor Snapshot erzeugen, Antwort verlieren, vor Receipt stoppen. Bestand sichern, in frisches Ziel wiederholen. Vor Ablauf gleiche ID und Länge 1, gleicher absoluter Ablauf und Pending, nach Übernahme Empfängerquittung und leere Pending-Liste prüfen.",
+    "reuse": "KEEP getrennte Konvertierung. VERIFY Datenvergleich und Verbraucherfreigabe vor Cutover.",
+    "K": {
+      "K01": "PASS · Operator und Redis getrennt",
+      "K02": "PASS · versions.json vor Start",
+      "K03": "PASS · CLI, Policy und AOF-Manifest",
+      "K04": "PASS · Preflight prüft Betrieb, Konverter neues Ziel",
+      "K05": "PASS · Receipt trennt Cutover",
+      "K06": "BLOCKED · Pending und Ablauf im Ziel",
+      "K07": "PASS · Digest und Startfehler getrennt",
+      "K08": "PASS · neues Ziel exklusiv",
+      "K09": "PASS · Deadline, Grössenlimit und Stage-Cleanup, Teilziel bleibt",
+      "K10": "BLOCKED · Originalpaar ausstehend",
+      "K11": "BLOCKED · Verbraucherübernahme",
+      "K12": "PASS · Anleitung fordert eigenen Vergleich"
+    }
+  },
+  {
+    "id": "Q5-M02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A21-P113-M02",
+    "sources": [
+      {
+        "path": "scripts/recover-openclaw-audit-input.mjs",
+        "package": "A21-P113",
+        "oid": "1637de036b183c8090de5959ffa66768a01be6bb",
+        "lines": "19-87"
+      },
+      {
+        "path": "scripts/tests/recover-openclaw-audit-input.integration.mjs",
+        "package": "A22-P050",
+        "oid": "6a58abbf8700b815dddcf83deecbf26de912ee46",
+        "lines": "11-42"
+      },
+      {
+        "path": "scripts/tests/recover-openclaw-audit-input.test.mjs",
+        "package": "A22-P050",
+        "oid": "b607af2f7a57bc70d24ff18ba486a26be9e72e0e",
+        "lines": "10-69"
+      },
+      {
+        "path": "docs/use/openclaw-audit-recovery.md",
+        "package": "A23-P076",
+        "oid": "f1c859adc8b733126d8b161b572c937d591a2792",
+        "lines": "26-76"
+      }
+    ],
+    "links": [],
+    "operation": "Bereinigtes Archiv → Ersatzdatei → Doctor → SQLite",
+    "forward": "Operator hält Schreiber an. Beide Hashes, Scrub und fehlender Generationscheckpoint sind Voraussetzung. Apply synchronisiert Backup und temporäre Datei, benennt um und synchronisiert das Verzeichnis. Nur Doctor importiert.",
+    "backward": "Vom config-audit-Datensatz und migration.legacy-audit-raw zurück zu generationKey aus relativem Pfad. applied belegt den Austausch. Vorhandene Datensätze können schon aus dem ersten Import stammen.",
+    "positive": "Node 24.24.0, node --test scripts/tests/recover-openclaw-audit-input.test.mjs 4/4 an D. SQLite unverändert, Backup und Ersatz bytegleich zu ihren Quellen. AC-050-2 im zweiten instrumentierten Durchlauf je ein Datensatz und Checkpoint.",
+    "negative": "AC-050-2 Erstlauf Exit 1 ungeklärt. Vor rename blockiert vorhandenes .recovering das exklusive Öffnen. Nach rename und Antwortverlust scheitert Wiederholung mit altem Hash. Kein Lock über SQLite und Dateitausch.",
+    "judgment": "BLOCKED",
+    "next": "D3 A22-P050/K06. Doctor 2026.12.17 an gebundenem Image mit und ohne bestehende Zeile. Abbruch beidseits rename, Restdatei und Backup prüfen, Schreiber gestoppt halten, kontrolliert fortsetzen. Zweimal Doctor, je Scope genau eine Zeile und keine Warnung.",
+    "reuse": "KEEP Dry-run und Sicherung. VERIFY Wiederaufnahme ohne automatisches Verwerfen einer Restdatei.",
+    "K": {
+      "K01": "PASS · Operator bereitet vor, Doctor schreibt",
+      "K02": "PASS · Checkpoint sperrt Apply",
+      "K03": "PASS · SQLite readOnly und Dateisystem",
+      "K04": "PASS · kein zweiter Importer",
+      "K05": "PASS · Validierung vor Austausch",
+      "K06": "BLOCKED · stabiler Folgeimport",
+      "K07": "FINDING · EEXIST ohne fachliche Resume-Anweisung",
+      "K08": "BLOCKED · externer Schreibstopp",
+      "K09": "FINDING · komplette Archive im RAM ohne Grössenlimit",
+      "K10": "PASS · vier Originalproben lokal",
+      "K11": "BLOCKED · Erstfehler offen",
+      "K12": "PASS · Anleitung trennt Apply und Doctor, Modulname buildabhängig"
+    }
+  },
+  {
+    "id": "Q5-M03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A04-P026-M03",
+    "sources": [
+      {
+        "path": "skills/common/plugins/redis-transport/src/adapter.ts",
+        "package": "A04-P026",
+        "oid": "d062459c5143abe1cd347acbf9b5108deffd7ad9",
+        "lines": "14-91"
+      },
+      {
+        "path": "skills/common/plugins/redis-transport/src/exchange.ts",
+        "package": "A04-P026",
+        "oid": "04773edf200eefdc79ca9dbfa79e6c604e54a8fd",
+        "lines": "7-37"
+      },
+      {
+        "path": "tests/verification/reliability/redis-transport.test.mts",
+        "package": "A22-P141",
+        "oid": "e37bc5cab6cead3dcfff8f25e4975fcdc5ffa590",
+        "lines": "24-109"
+      },
+      {
+        "path": "skills/common/plugins/redis-transport/README.md",
+        "package": "A04-P026",
+        "oid": "61c2b123bf43cdbd627484f8fae379b150e8a8a9",
+        "lines": "3-32"
+      }
+    ],
+    "links": [
+      "S2-A04-P026-F01",
+      "S2-A04-P026-F02",
+      "S2-A04-P026-F03"
+    ],
+    "operation": "Optionaler Publisher oder Telemetrieadapter → Redis Streams v2 → XRANGE",
+    "forward": "Bei Aktivierung prüft der Adapter Operation und Ressource, im nicht vertraulichen Pfad den Fence vor der Auflösung. Nach Resolver und Grössenprüfung führt Redis GET oder XADD und SET PX im Lua-Aufruf aus. Nur gültige Entry-ID ergibt accepted.",
+    "backward": "Von XRANGE über Stream, Ziel und Schlüssel zurück zum Request. Der Rückgabewert kann aus GET stammen, auch ohne erneutes XADD. Keine Gruppenquittung. E08/E09 betreffen eine andere Anbindung. Keine automatische Überführung alter Streamnamen.",
+    "positive": "AC26-R1 aus A04-P026 mit Redis 8.0.2 und eingegrenztem Barrel-Import 3/3, vier getrennte Streams bei Coordinator-Neustart. Kein Redis-Neustart.",
+    "negative": "AC26-R2 trotz 10 ms Timeout nach 100 ms im Resolver, Abbruch erst danach erkannt. Bei getrimmtem Eintrag und weiter gültigem Dedupe-Key liefert Lua statisch die alte ID. Nach Ablauf kann dieselbe Anforderung eine weitere ID erhalten.",
+    "judgment": "FINDING",
+    "next": "Q3 und Q5. Antwort nach EVAL verlieren, vor Ablauf wiederholen, Eintrag trimmen, GET und XRANGE vergleichen. Nach Ablauf erneut zustellen und fachliche Wirkung zählen. Resolver separat blockieren und Ende gegen Gesamtfrist messen.",
+    "reuse": "KEEP getrennte Zielidentitäten. IMPROVE Diagnose und Frist über Resolver und Transport. VERIFY reale Leser und Altbestand.",
+    "K": {
+      "K01": "PASS · optionaler Provider",
+      "K02": "FINDING · Schema und Aktivierung weichen ab",
+      "K03": "PASS · Resolver vor exchange",
+      "K04": "PASS · v2 und Host separat",
+      "K05": "PASS · gemeinsames Lua für beide Operationen",
+      "K06": "BLOCKED · Neustart und Dedupe-Fenster",
+      "K07": "FINDING · externer Fehlertext laut F02",
+      "K08": "PASS · Prüfung der Ressourcenkategorie",
+      "K09": "FINDING · Resolver ausserhalb Timeout",
+      "K10": "PASS · AC26-R1/R2",
+      "K11": "BLOCKED · kein Konsum-ACK",
+      "K12": "PASS · README trennt alte Namen und Host"
+    }
+  }
+]
