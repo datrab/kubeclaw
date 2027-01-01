@@ -1,0 +1,575 @@
+[
+  {
+    "id": "Q6-C01",
+    "owner": "Q6",
+    "ac": "AC-Q6-C01-A09-P012",
+    "contract": "nova-project.v2 · Moduswahl bei Compile und Wiederaufnahme",
+    "version": "D",
+    "forward": "skills/nova/project/README.md:5-14",
+    "reverse": "skills/nova/project/cli.ts:14-62",
+    "refs": [
+      "skills/nova/project/README.md:5-14",
+      "docs/use/operate.md:574-586",
+      "docs/use/operate.md:688-700",
+      "tests/verification/contracts/check-project-compiler.mts:174-195",
+      "package.json:42",
+      "skills/nova/pipeline.ts:9-14",
+      "packaging/runtime/roles/nova.json:2-10",
+      "skills/nova/project/cli.ts:14-62"
+    ],
+    "findings": [
+      "T08-A22-P094-F02"
+    ],
+    "issues": [
+      "DELIVERY-PREP-001"
+    ],
+    "expected": "Explizites --compile darf nur validieren und neu schreiben. --recover und --signal dürfen nur fortsetzen. Leerer Operand muss stoppen.",
+    "actual": "Q6-C01 neu. Vor dem Lesen kontrolliert der Projektparser Namen, Duplikate und fehlende Werte, aber nicht die leere Zeichenkette. filter(Boolean) und Zweigwahl behandeln sie als abwesend. Nach Validierung, passender Basis und sauberem Git wird runPipelineV2 gewählt. Keine tatsächliche Ausführung belegt. T08 betrifft nur die Stärke des Negativtests.",
+    "probe": "Node-Doppelprobe in CLI.md. --compile new → write wx, --recover R → recover, --signal msg → resume, jeweils mit leerem Wert → run. Zwei belegte Modi → PROJECT_COMMAND_CONFLICT, doppelt --compile → PROJECT_ARGUMENT_INVALID.",
+    "next": "Q1/Q2. In isolierter Compilerfixture jeden Operand leer übergeben. Erwarte explizite Argumentdiagnose, keine Datei, keinen Run und null Adapteraufrufe. Timeout nicht akzeptieren. Bis dahin Variablen vor Expansion auf nichtleer prüfen.",
+    "reuse": "IMPROVE J13. Compile ohne Ausführung und exklusive Ausgabe bewahren, sonst unerwarteter Start.",
+    "K": [
+      "PASS Projektparser trennt Modi",
+      "FINDING Leer verdrängt expliziten Modus",
+      "PASS Quelle und Rollenstart führen zur Projekt-CLI",
+      "FINDING Kontrolle und Auswahl prüfen Präsenz unterschiedlich",
+      "FINDING Leerfall in Befehlsübersicht offen",
+      "FINDING Wiederaufnahme wechselt zum Startzweig",
+      "FINDING Keine Diagnose für leeren Operand",
+      "PASS Runtimeprüfung vor Verzweigung bleibt bestehen, Rechtewirkung nicht getestet",
+      "FINDING Start statt lokalem Compile kann Arbeit auslösen",
+      "FINDING Negativtest prüft nur Nichtnull und Dateifehlen für ungültige Stage",
+      "FINDING Run statt Compile gewählt",
+      "FINDING Nötige Vorprüfung fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C02",
+    "owner": "Q6",
+    "ac": "AC-A23-P087",
+    "contract": "nova-project.v2 · altes Resume-Beispiel",
+    "version": "D",
+    "forward": "examples/nova-values.yaml:85-120",
+    "reverse": "skills/nova/project/cli.ts:14-62",
+    "refs": [
+      "examples/nova-values.yaml:85-120",
+      "skills/nova/project/README.md:8-14",
+      "docs/use/operate.md:460-466",
+      "package.json:42",
+      "skills/nova/pipeline.ts:9-14",
+      "packaging/runtime/roles/nova.json:2-10",
+      "skills/nova/project/cli.ts:14-62"
+    ],
+    "findings": [
+      "T08-A23-P087-F01"
+    ],
+    "issues": [],
+    "expected": "Wartenden Lauf mit gültigem Signal und ursprünglicher Plattform fortsetzen.",
+    "actual": "Beispiel --project P --resume hat weder signal noch Plattform. Projektmodus erlaubt --signal Datei, --resume ist unbekannt. Beispieltext ist kein Beweis geladener Instruktion.",
+    "probe": "Node-Dispatcher mit --project p --platform s --resume weist schon den Schalter ab, --signal msg erreicht resume. Ohne Plattform bleibt der Schalter ungültig.",
+    "next": "Mit Test-Wait und demselben Signal zweimal prüfen. Genau eine Auflösung, gleiche Run-ID, neuer Versuch. Kein blindes Wiederholen.",
+    "reuse": "IMPROVE. Beispiel aus Projektanleitung ableiten, Wait-Identität erhalten.",
+    "K": [
+      "PASS Beispiel vom Laufpfad abgegrenzt",
+      "PASS Projekt-Whitelist gewinnt",
+      "PASS Launcher lädt Projekt",
+      "FINDING Alte Syntax konkurriert",
+      "FINDING Beispiel nicht ausführbar",
+      "PASS Ablehnung vor Run",
+      "PASS Ungültiges Flag benannt",
+      "N/A Verworfene Syntax vor Autorisierung",
+      "PASS Frühe Ablehnung vor Modell",
+      "PASS Gegenpaar trennt Signal und Resume",
+      "FINDING Beispiel erreicht Resume nicht",
+      "FINDING --resume ersetzen"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C03",
+    "owner": "Q6",
+    "ac": "AC62-C",
+    "contract": "Core v2 · expliziter Graph und Recovery",
+    "version": "D",
+    "forward": "docs/use/operate.md:589-610",
+    "reverse": "skills/nova/core/cli.ts:16-81",
+    "refs": [
+      "docs/use/operate.md:589-610",
+      "docs/use/operate.md:702-720",
+      "package.json:42",
+      "skills/nova/pipeline.ts:9-14",
+      "packaging/runtime/roles/nova.json:2-10",
+      "skills/nova/project/cli.ts:14-62",
+      "skills/nova/core/cli.ts:16-81"
+    ],
+    "findings": [
+      "S4-A06-P002-F01"
+    ],
+    "issues": [],
+    "expected": "--pipeline und --recover R binden an R. Unbekannte oder doppelte Selektoren stoppen.",
+    "actual": "Ohne --project und Import delegiert Nova an Core. Beliebige Paare werden übernommen, der letzte Wert gewinnt. Ohne erkannten Selektor folgt nach gültigem Laden ein Startaufruf. --signal braucht run-id, recover verträgt kein signal.",
+    "probe": "Node argumentsOf mit --pipeline p --platform s und --recover R → R, --recvoer R → ohne recover, zweimal recover R und S → S. --audit R daneben → usage 2. Statischer Abgleich des Aufrufs nach Parser.",
+    "next": "Q1. Auf festem Graph bei Tippfehler und doppelter ID vor Run-Schreibzugriff abbrechen. Bei gültigem R Originalgraph und R nachweisen.",
+    "reuse": "IMPROVE. Projekt und Graph getrennt erklären, einheitliche Argumentfehler, nie fremde Wiederaufnahme.",
+    "K": [
+      "PASS Core besitzt Graphmodus",
+      "FINDING Späterer Wert überschreibt",
+      "PASS Delegation ohne Projekt",
+      "FINDING Abweichende Duplikatregeln",
+      "FINDING Parserwechsel im Rezept unsichtbar",
+      "FINDING Wiederaufnahme nicht eindeutig",
+      "FINDING Tippfehler bleibt still",
+      "N/A Nur Auswahl, keine Aussage zum Speicherzugriff",
+      "FINDING Neustart statt Rückfrage möglich",
+      "PASS Parserpaar wiederholt",
+      "FINDING Falsche ID möglich",
+      "FINDING Warnung vor stiller Fehlwahl fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C04",
+    "owner": "Q6",
+    "ac": "AC62-A",
+    "contract": "pipeline-audit.v1 · passiver Export",
+    "version": "D",
+    "forward": "docs/use/operate.md:438-455",
+    "reverse": "skills/nova/core/cli.ts:16-81",
+    "refs": [
+      "docs/use/operate.md:438-455",
+      "docs/use/workflows/README.md:368-381",
+      "skills/nova/core/telemetry/audit.ts:14-28",
+      "skills/nova/core/cli.ts:16-81"
+    ],
+    "findings": [
+      "S4-A06-P002-F02"
+    ],
+    "issues": [],
+    "expected": "Audit-JSON vollständig gegen Run, Journal und vertrauenswürdigen Kopf prüfen.",
+    "actual": "--audit selektiert über Plattform und Run. Projektion mit Digest. Fehlende Datei bzw. fremder Lauf führen zu AUDIT_JOURNAL_MISSING bzw. AUDIT_RUN_MISSING. process.exit(0) unmittelbar nach stdout.write garantiert keine vollständige Pipe. Anleitung warnt vor npm-Banner und verlangt Gegenvergleich.",
+    "probe": "Statisch. Vorhandenes Journal mit passendem Eintrag produziert v1, ohne Treffer Fehler. AC62-A aus Phase 2 ergänzt grossen Pipe-Fall. Kein erneuter Pipe-Lauf behauptet.",
+    "next": "Q5. Grosses Journal mit langsamem Leser und Abbruch testen. Nur vollständiges parsebares Objekt mit erwarteter Run-ID, Digest und unabhängigem Kopf akzeptieren.",
+    "reuse": "IMPROVE. Abgleich und Rohjournal behalten. Sonst kann abgeschnittener Export als Beleg gelten.",
+    "K": [
+      "PASS Core liest passiv",
+      "PASS Audit exklusiv",
+      "PASS Runroot und Journal gebunden",
+      "PASS Projektion kein zweiter Schreiber",
+      "PASS Banner im Runbook",
+      "PASS Rohjournal bleibt Quelle",
+      "FINDING Exit 0 trotz möglichem Verlust",
+      "PASS Schlüsselredaktion im Quellpfad, keine Freigabe beliebiger Inhalte",
+      "FINDING Grosser Puffer gefährdet Ausgabe",
+      "PASS AC62-A reproduzierbarer Grenzfall",
+      "FINDING Schreibabschluss nicht bestätigt",
+      "PASS Gegenvergleich explizit"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C05",
+    "owner": "Q6",
+    "ac": "AC-Q6-C05-A09-P012",
+    "contract": "Legacy v1 · einmaliger Authoring-Import",
+    "version": "D",
+    "forward": "skills/nova/project/README.md:143-150",
+    "reverse": "skills/nova/project/legacy-import-cli.ts:8-29",
+    "refs": [
+      "skills/nova/project/README.md:143-150",
+      "skills/nova/project_setup/SKILL.md:234",
+      "tests/verification/contracts/project-legacy-import-cases.mts:51-62",
+      "skills/nova/project/cli.ts:14-18",
+      "skills/nova/project/legacy-import-cli.ts:8-29"
+    ],
+    "findings": [
+      "Q011"
+    ],
+    "issues": [],
+    "expected": "Alte Eingabe als neue Projektdatei validieren, nie als Lauf fortsetzen.",
+    "actual": "--import-legacy gewinnt vor --project. Genau vier Paare mit authoring, platform und output. Realpath und Registry vor wx. Kein Dispatch.",
+    "probe": "Statische Kontrolle gegen Bestandstest. Neue Ausgabe mit Projektvergleich, erneut gleicher Name EEXIST und unveränderte Bytes. Fehlender Grant verhindert Datei, Test prüft hier lediglich Nichtnull und Abwesenheit.",
+    "next": "Q3. Altprojekte und externe Aufrufer vor Entfernung inventarisieren. Fehlende Grants mit konkretem Ablehnungsgrund prüfen, vor und nach Migration gleichen Graph vergleichen.",
+    "reuse": "KEEP J13 für explizite Konversion. Ohne Übergang verlieren Altprojekte den Einstieg.",
+    "K": [
+      "PASS Import eigener Empfänger",
+      "PASS Expliziter Vorrang",
+      "PASS Setup und Test nutzen Import",
+      "PASS Migration von Recovery getrennt",
+      "PASS Vier Argumente im Rezept",
+      "PASS wx verhindert Überschreiben",
+      "PASS EEXIST im Test geprüft",
+      "PASS Runtimevalidierung vor Schreiben, externe Grants offen",
+      "PASS Kein Stage-Start in CLI",
+      "PASS Dateiinhalte und Wiederholung getestet",
+      "PASS Projekt vor Compile",
+      "PASS Altformat abgegrenzt"
+    ],
+    "verdict": "PASS"
+  },
+  {
+    "id": "Q6-C06",
+    "owner": "Q6",
+    "ac": "AC-T05-029-C",
+    "contract": "npm · Auflösung aus Arbeitsverzeichnis",
+    "version": "D",
+    "forward": "docs/reference/cli.md:11403-11882",
+    "reverse": "package.json:195-203",
+    "refs": [
+      "docs/reference/cli.md:11403-11882",
+      "docs/use/install.md:423",
+      "docs/extend/documentation-maintenance.md:18-38",
+      "scripts/docs-reader/build.mjs:88-95",
+      "package.json:195-203"
+    ],
+    "findings": [
+      "T05-A23-P029-F02",
+      "T09-A23-P075-F01"
+    ],
+    "issues": [],
+    "expected": "Nur im jeweiligen Manifest deklarierte Skripte anbieten. Reader-Prüfung begrenzt auf Publikation.",
+    "actual": "480 alte Schlüssel, 351 aktuelle, 348 gemeinsam, 132 nur alt. Nur neu docs:build, docs:serve, docs:test. docs:check:generated fehlt trotz Installationsschritt. Reader check/build sind getrennte Modi.",
+    "probe": "Python-Mengenabgleich in CLI.md. docs:check vorhanden, docs:inventory:check und docs:generate:check aus CLI 11915–16 fehlen. Warnung 10–17 gilt, aktuelle Wartungsseite hat die drei neuen Befehle.",
+    "next": "Q3. Bei geänderten Befehlen alle nicht historischen Rezepte je Arbeitsverzeichnis und Aufrufziel prüfen. Unbekannter gebundener Name muss Prüfung stoppen. Kein Deploymentnachweis aus Reader.",
+    "reuse": "REFACTOR. Aktuelle Rezepte und Prüfumfang erhalten, alte Tabellen als historische Referenz.",
+    "K": [
+      "PASS Manifest pro Verzeichnis",
+      "PASS Pfad und Name statt Name allein",
+      "FINDING Entfernte Skripte zitiert",
+      "FINDING Doppelte Referenz veraltet",
+      "FINDING Installationsweg blockiert",
+      "N/A Namensprüfung schreibt nichts",
+      "FINDING Veraltete Reparaturanweisung",
+      "N/A Auflösungsvergleich ohne Installation",
+      "PASS 85 Manifeste einmal indexierbar",
+      "PASS Bidirektionaler Schlüsselvergleich",
+      "FINDING Verifikation nicht aufrufbar",
+      "FINDING Snapshot trotz Warnung im Rezept"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C07",
+    "owner": "Q6",
+    "ac": "AC-T05-029-A",
+    "contract": "deploy.sh · Befehlsnamen und Alias",
+    "version": "D",
+    "forward": "docs/reference/cli.md:31-71",
+    "reverse": "scripts/deploy.sh:2858-2995",
+    "refs": [
+      "docs/reference/cli.md:31-71",
+      "scripts/deploy.sh:2880-2897",
+      "scripts/deploy.sh:2858-2995"
+    ],
+    "findings": [],
+    "issues": [],
+    "expected": "Alle dokumentierten Hauptverben auswählen können. Deprecated Alias an dieselbe Funktion binden.",
+    "actual": "41 Schreibweisen, 39 Namen, 39 case-Ziele. buster-buildkit-smoke warnt und ruft wie nova-buildkit-preflight cmd_nova_buildkit_preflight.",
+    "probe": "Statischer Namensvergleich in CLI.md. native-node-render mit OUT zulässig, ohne OUT Fehler 1. Ohne POLICY greift INFRA_DIR/native-worker-pools.yaml.",
+    "next": "Q3. Externe Alias-Nutzung vor Streichung erheben. Bei Dummyziel genau ein Aufruf pro Name und Warnung nur für Alias.",
+    "reuse": "KEEP J22. Namensauflösung und Übergangswarnung schützen alte Aufrufer.",
+    "K": [
+      "PASS Dispatcher zentral",
+      "PASS POLICY überschreibt Default",
+      "PASS Alias auf identische Funktion",
+      "PASS Keine zweite Implementierung",
+      "PASS Neue Namen in case und Tabelle prüfbar",
+      "N/A Namensabgleich ohne Mutation",
+      "PASS Usage bei fehlendem OUT",
+      "N/A Kein Rechteentscheid bei Namensauflösung",
+      "PASS Ein Funktionsaufruf je Alias",
+      "PASS Vollständiger Mengenvergleich",
+      "PASS Beide Wege gebunden",
+      "PASS 39 Namen konsistent"
+    ],
+    "verdict": "PASS"
+  },
+  {
+    "id": "Q6-C08",
+    "owner": "Q6",
+    "ac": "AC-T05-029-B",
+    "contract": "deploy.sh · Release-Auswahl je Rolle",
+    "version": "D",
+    "forward": "docs/reference/cli.md:243",
+    "reverse": "scripts/updates/deployment-release.mjs:181-187",
+    "refs": [
+      "docs/reference/cli.md:243",
+      "scripts/deploy.sh:542-552",
+      "scripts/deploy.sh:2840-2864",
+      "scripts/updates/deployment-release.mjs:181-187"
+    ],
+    "findings": [
+      "T05-A23-P029-F01"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "expected": "Je gewählter Rolle die verifizierte Bundle-Revision angeben.",
+    "actual": "SELECTED_RUNTIME_COMMIT ist historisch. Vor render wird für alle drei Rollen verify aufgerufen, bei vorhandenem Code und Rolle gewinnt componentSource(...,role,bundle).commit. Ohne Rolle Code- bzw. Receipt-Commit.",
+    "probe": "Statisch weil der echte Einstieg weitere Aktionen kennt. Übereinstimmende oder leere Erwartung und Vertrag v2 passieren die lokale Kontrolle, abweichender Rollensollwert oder andere Version brechen vor Render ab.",
+    "next": "Q4. Geteilte Revisionen und absichtlich falsche Buster-Erwartung isoliert rendern. Je Rolle richtige Quelle oder Abbruch vor Ausgabe. Keine Auslieferung ableiten.",
+    "reuse": "IMPROVE J22. Rollenbindung erhalten, sonst falscher Nachweis bei Teilrelease.",
+    "K": [
+      "PASS Verifikation im Release-Leser",
+      "FINDING Globale Formel irreführend",
+      "PASS Rollenargument verfolgt",
+      "FINDING Veraltete Projektion",
+      "FINDING Änderung schwer aus Tabelle erkennbar",
+      "PASS Prüfung vor Render",
+      "PASS Rollenfehler benannt",
+      "PASS Nur bekannte Rollen",
+      "PASS Drei Prüfungen auch für Einzelaufruf",
+      "PASS Konfliktzweig lokal bestimmt",
+      "FINDING Historischer Wert unzureichend",
+      "FINDING Rollenformel korrigieren"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C09",
+    "owner": "Q6",
+    "ac": "AC-Q6-C09-A23-P029",
+    "contract": "deploy.sh · Prism überspringen",
+    "version": "D",
+    "forward": "docs/reference/cli.md:73-78",
+    "reverse": "scripts/deploy.sh:1668-1672",
+    "refs": [
+      "docs/reference/cli.md:73-78",
+      "docs/reference/environment-variables.md:211",
+      "docs/use/install.md:332-343",
+      "scripts/deploy.sh:97",
+      "scripts/deploy.sh:709-713",
+      "scripts/deploy.sh:943-951",
+      "scripts/deploy.sh:1668-1672"
+    ],
+    "findings": [
+      "T05-A23-P029-F01"
+    ],
+    "issues": [],
+    "expected": "Unterscheide ausgeführtes Rendern und Abwahl.",
+    "actual": "Nach erfolgreicher Release-Vorprüfung setzt leer oder fehlend true. Mit false oder unbekanntem Text meldet cmd_prism disabled und kehrt 0 zurück. Installationsanleitung beschränkt auf true und false, CLI-Liste lässt Auswahl aus.",
+    "probe": "Bash isoliert normalisiert On zu true, false und typo nicht aktiv. Statisch prüft cmd_prism erst anschliessend Helm.",
+    "next": "Q4. Ohne Cluster Vergleich render prism mit true und false bei gültigem Receipt. Nur nichtleere erwartete Ressourcen als erfolgreichen Render werten, Abwahl separat, ungültige Auswahl ablehnen.",
+    "reuse": "IMPROVE. Explizite Abwahl bewahren. Exit allein verschleiert fehlendes Ergebnis.",
+    "K": [
+      "PASS Schalter beim Operator",
+      "PASS Default bei leer",
+      "PASS Installationsseite und Leser verknüpft",
+      "FINDING CLI-Liste weicht ab",
+      "PASS Installationsseite prüft Auswahl",
+      "N/A Nur Renderauswahl",
+      "FINDING Tippfehler wie Abwahl",
+      "N/A Hier keine Live-Autorisierung",
+      "PASS Frühe Rückkehr vor Helm",
+      "PASS Booleanpaar lokal",
+      "FINDING Null ohne Rendering",
+      "FINDING CLI-Schalter ergänzen"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C10",
+    "owner": "Q6",
+    "ac": "AC-T05-029-D",
+    "contract": "deploy.sh · Suite-Preflight und Statusgenerator",
+    "version": "D",
+    "forward": "docs/reference/cli.md:52",
+    "reverse": "scripts/deploy.sh:2602-2635",
+    "refs": [
+      "docs/reference/cli.md:52",
+      "package.json:153-154",
+      "scripts/generate-suite-migration-status.mjs:7-11",
+      "scripts/check-suite-migration-workflow.mjs:19-62",
+      "scripts/deploy.sh:2928-2930",
+      "scripts/deploy.sh:2602-2635"
+    ],
+    "findings": [
+      "Q002"
+    ],
+    "issues": [],
+    "expected": "Sammelprüfung muss vor Durchführung exakt 13 eindeutige Suites, 11 orchestrierte und vollständigen Cutover bestätigen.",
+    "actual": "Das konfigurierte JSON fehlt in D. migration:status:generate liest dieselbe Datei und erzeugt nur Markdown. Image und Secret als Argument vor ENV, dann leeres Bild bzw. kubeclaw-fixture-preflight. Keine Live-Ausführung.",
+    "probe": "Isolierter Node-Heredoc aus deploy.sh. D → ENOENT, synthetisch 13 korrekt → Exit 0, eine fehlend → Exit 1. Keine Suite gestartet.",
+    "next": "Q3/Q4. Autoritative Quelle und aktive Verbraucher vor Ablösung vereinbaren. Frischer Checkout muss echten Vorcheck und fehlende Suite unterscheiden. Kein Produktionsnachweis.",
+    "reuse": "VERIFY. Eindeutigkeit und Freigabe vor Testauswahl erhalten. Andernfalls fehlen Pflichtprüfungen unerkannt.",
+    "K": [
+      "PASS Generator liest Status",
+      "PASS Argument vor ENV",
+      "FINDING Quelle fehlt",
+      "FINDING Alter Pfad aktiv",
+      "FINDING Generate repariert nicht",
+      "N/A Reine Vorprüfung",
+      "FINDING ENOENT ohne Bezugsquelle",
+      "PASS Abbruch vor Clusterarbeit",
+      "PASS Vorprüfung vermeidet Start",
+      "PASS 13 und 12 verglichen",
+      "FINDING Vorbedingung unerfüllbar",
+      "FINDING Fehlende Voraussetzung nennen"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C11",
+    "owner": "Q6",
+    "ac": "AC-Q6-C11-A23-P029",
+    "contract": "lint:report · Parser und Ergebnis",
+    "version": "D",
+    "forward": "docs/reference/cli.md:80-99",
+    "reverse": "scripts/run-lint-report.mjs:97-146",
+    "refs": [
+      "docs/reference/cli.md:80-99",
+      "package.json:152",
+      "scripts/run-lint-report.mjs:26-95",
+      "scripts/run-lint-report.mjs:97-146"
+    ],
+    "findings": [],
+    "issues": [],
+    "expected": "Parser muss Pflichtwerte prüfen, Skalar zuletzt und Listen kumulativ auflösen, Fehler von Blockern trennen.",
+    "actual": "Default full, cwd, leere Listen und zwei false. ok meldet Berichtsausgabe. Toolfehler 1 hat Vorrang vor Blocker 3. Argumentfehler 2. Ohne Fehler 0.",
+    "probe": "Node parseArguments mit --policy p --policy-project x --output o. Doppelt project old/new und changed-file a/b ergibt new bzw. [a,b]. --tier bad und --unknown erzeugen Fehler. --help liefert Hilfe. Exitpfade statisch.",
+    "next": "Q2. Mit bekanntem Bericht Toolfehler und Blocker kombinieren. Erwartet Exit 1 und beide Zähler. Engine und Baseline Q001 separat, kein Qualitätspass aus Parser.",
+    "reuse": "KEEP. Optionsliste, atomare Ablage und Exitpriorität erhalten. Andernfalls droht falsches Grün.",
+    "K": [
+      "PASS Bericht beim Skript",
+      "PASS Explizite Wiederholungsregeln",
+      "PASS Manifest-Aufruf und Parser",
+      "PASS Zentrale Optionstabellen",
+      "PASS Eindeutige Defaults",
+      "PASS Temporär wx und rename, keine Crashgarantie",
+      "PASS Fehlercodes getrennt",
+      "N/A Lokale Syntaxprüfung ohne Rollenentscheidung",
+      "PASS Ein Schleifendurchlauf",
+      "PASS Wiederholung und Fehler isoliert",
+      "PASS Zähler plus Exit",
+      "PASS Tabelle stimmt für geprüfte Optionen"
+    ],
+    "verdict": "PASS"
+  },
+  {
+    "id": "Q6-C12",
+    "owner": "Q6",
+    "ac": "AC-Q6-C12-A23-P029",
+    "contract": "nova-remote-test-gate-runtime.v1 · Timeout",
+    "version": "D",
+    "forward": "docs/reference/cli.md:180",
+    "reverse": "skills/nova/core/test-gates/deadline.ts:19-32",
+    "refs": [
+      "docs/reference/cli.md:180",
+      "tests/verification/contracts/check-pipeline-remote-process-restart.mts:24-25",
+      "tests/verification/contracts/check-pipeline-remote-process-restart.mts:77",
+      "skills/nova/core/test-gates/remote-gate-cli.ts:8-39",
+      "skills/nova/core/test-gates/runtime-config.ts:26-34",
+      "skills/nova/core/test-gates/production.ts:62-66",
+      "skills/nova/core/test-gates/deadline.ts:19-32"
+    ],
+    "findings": [
+      "S3-A12-P010-F04"
+    ],
+    "issues": [],
+    "expected": "Pflichtwert timeout-ms muss als ausführbare positive Dauer beim Gate ankommen.",
+    "actual": "Teststarter übergibt 30000. Parser übernimmt den letzten Wert und überschreibt damit Request-Timeout. Deadline übergibt sichere positive Ganzzahlen direkt an setTimeout. 2147483648 ist nicht als diese Dauer wirksam.",
+    "probe": "Node-Parser mit config c und job j. 30000 bleibt, 0 → Usage, 2 dann 3 → 3. GateDeadline in lokaler Timerprobe nach 20 ms bei 30000 offen, bei 2147483648 abgebrochen.",
+    "next": "Q2. Grenzwerte bis 2147483647 und darüber vor Auftrag prüfen. Erwartet eindeutige Ablehnung vor Dispatch statt scheinbarem Job-Timeout.",
+    "reuse": "IMPROVE. Endliche Frist mit wirksamer Obergrenze erhalten, unnötige Wiederholungen vermeiden.",
+    "K": [
+      "PASS Delegierter Testaufruf",
+      "PASS CLI vor Request",
+      "PASS Loader bis Deadline",
+      "FINDING Beide Integerprüfungen ohne Timermaximum",
+      "FINDING Grenze nicht sichtbar",
+      "N/A Keine Jobmutation in Timerprobe",
+      "FINDING Überlauf statt Eingabefehler",
+      "N/A Timer unabhängig von Grants",
+      "FINDING Frist kollabiert",
+      "PASS Parser und Timer isoliert",
+      "FINDING Zahl nicht als Dauer wirksam",
+      "FINDING Maximum fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C13",
+    "owner": "Q6",
+    "ac": "AC-Q6-C13-A23-P029",
+    "contract": "buster-remote-runtime-ready.v1 · Prozessbeginn",
+    "version": "D",
+    "forward": "docs/reference/cli.md:144-145",
+    "reverse": "skills/buster/engine/remote-plan-cli.ts:6-27",
+    "refs": [
+      "docs/reference/cli.md:144-145",
+      "docs/extend/developer-handbook.md:1017-1022",
+      "docker/buster-runtime-entrypoint.sh:354-369",
+      "skills/buster/engine/remote-plan-cli.ts:6-27"
+    ],
+    "findings": [
+      "S1-A12-P002-F01",
+      "S1-A12-P002-F02"
+    ],
+    "issues": [
+      "PCR-BUSTER-ENGINE-004"
+    ],
+    "expected": "Start, Readiness und geordneter Stopp müssen unterscheidbar sein.",
+    "actual": "Beide Containerzweige starten genau --config runtime.json mit setpriv. CLI akzeptiert nur ein Paar. Adresse nach start(), Signalhandler erst danach. Rohmeldung auf stderr.",
+    "probe": "Kontrollflussvergleich statt Workerstart. Genau ein nichtleerer Wert → start, zusätzliches Argument → Usage und 1. SIGTERM nach Listener → stop, während start keine CLI-Zusage.",
+    "next": "Q5. Start künstlich verzögern, vor und nach Readiness stoppen. Keine verwaisten Prozesse, kein Ready nach Abbruch, sichere Phasendiagnose und getrennte Endmeldung.",
+    "reuse": "IMPROVE. Versioniertes Ready-Signal behalten, sonst verwechselt Aufrufer Start mit Testabschluss.",
+    "K": [
+      "PASS Entrypoint startet Worker",
+      "PASS Exakte Argumentzahl",
+      "PASS Beide Startzweige gebunden",
+      "PASS Gemeinsame CLI",
+      "PASS Eindeutige Syntax",
+      "FINDING Stopp vor Ready offen",
+      "FINDING Rohfehler ohne Phase",
+      "PASS Identität am Start begrenzt, Durchsetzung nicht belegt",
+      "FINDING Stopplücke beim Aufbau",
+      "PASS Beide Signalzeitpunkte unterscheidbar",
+      "FINDING Ready keine Stoppquittung",
+      "FINDING Signalgrenze im Optionshinweis fehlt"
+    ],
+    "verdict": "FINDING"
+  },
+  {
+    "id": "Q6-C14",
+    "owner": "Q6",
+    "ac": "AC-T09-A23-P020",
+    "contract": "Agent Observer · Priorität des Hook-Kontexts",
+    "version": "D",
+    "forward": "docs/extend/plugin-catalogue/kubeclaw-agent-observer.md:65-105",
+    "reverse": "skills/common/plugins/openclaw-agent-observer/src/config.ts:39-112",
+    "refs": [
+      "docs/extend/plugin-catalogue/kubeclaw-agent-observer.md:65-105",
+      "skills/common/plugins/openclaw-agent-observer/src/index.ts:58-87",
+      "skills/common/plugins/openclaw-agent-observer/src/index.ts:195-200",
+      "skills/common/plugins/openclaw-agent-observer/src/observer-support.ts:17-30",
+      "contracts/agent-observability/v1/src/constants.ts:11",
+      "contracts/agent-observability/v1/src/routing.ts:33-45",
+      "skills/common/plugins/openclaw-agent-observer/src/config.ts:39-112"
+    ],
+    "findings": [
+      "T09-A23-P020-F02",
+      "S1-A17-P008-F02"
+    ],
+    "issues": [],
+    "expected": "Trotz optionalem Schema die effektiven Pflichtwerte und Vorrang je Hook erklären.",
+    "actual": "Definierter Hook vor Service vor Registrierung vor ENV, undefined übersprungen. Null und leer blockieren den ENV-Rückfall. Konstruktor liest bereits vor Service. Unbekannter nichtleerer Text ergibt false. Hook-Konfigurationsfehler verwirft Ereignis.",
+    "probe": "Node-Resolver, Pflicht-ENV jeweils 1. Ohne overrides true, Registrierung false → false, Service true → true, Hook typo → false, leer und null → enabled must be configured as a boolean. Queue 0 verworfen.",
+    "next": "Q4/Q5. Gleiche Konfiguration bei Start und Ereignis prüfen, falschen Text sichtbar ablehnen. Zustellung separat am Empfänger bestätigen.",
+    "reuse": "IMPROVE P18. Vorrang nur am Resolver pflegen. Sonst kann Beobachtung unbemerkt fehlen.",
+    "K": [
+      "PASS Resolver am Plugin",
+      "FINDING Vorrang in Anleitung fehlt",
+      "PASS Hook bis ENV",
+      "PASS Merge und Auflösung getrennt",
+      "FINDING Schema allein reicht nicht",
+      "FINDING Verworfenes Ereignis nicht durch Erfolg rekonstruierbar",
+      "FINDING Unbekannter Text lautlos",
+      "N/A Keine reale Verbindung in Resolverprobe",
+      "PASS Queue muss positiv sein",
+      "PASS Vier Ebenen geprüft",
+      "FINDING Deaktivierung trotz gültiger ENV",
+      "FINDING Pflichtgruppe ergänzen"
+    ],
+    "verdict": "FINDING"
+  }
+]
