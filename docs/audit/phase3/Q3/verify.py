@@ -95,3 +95,11 @@ for x in rows('areas'):
         assert int(x[side])==len({a['id'] for a in A if a['package'].startswith(area) and a['side']==side})
 print(len(C),'Pakete',len(A),'Anker',len(T),'Übergaben',dict(Counter(t['verdict'] for t in T.values())))
 print('K01–K12',dict(Counter(k.split()[0] for t in T.values() for k in t['k'])))
+
+for x in rows('issues'):
+    assert set(x['explicit'].split())=={t['id'] for t in T.values() if x['issue'] in t['issues']},x
+    assert set(x['packages'].split())=={p for p,c in C.items() if x['issue'] in c['issues'].split()},x
+for x in rows('priority'):
+    assert set(x['direct'].split())=={t['id'] for t in T.values() if x['finding'] in t['findings']},x
+for row in rows('phase4'):
+    assert set(row['refs'].split())<=set(T) and all(row.values()),row

@@ -15,7 +15,7 @@ IFR-28-001,A18,,,Unabhängigen Wiederaufbau ohne laufenden Ops-Pod belegen.
 GITHUB-7,A21,,A21-P003,Neueste Ergebnisse den ausgewählten Digests zuordnen. Offenstatus allein beweist keinen Fehler.
 DOC-AP03-GITOPS-001,A21,,A21-P019,"Branch, ausgewählten Commit und gesundes Ende derselben Synchronisation verbinden."
 DOC-AP04-PREFERENCE-001,A15,Q3-L03,A15-P004 A15-P014 A15-P018,Entscheidungsstatus klären und Score nach 0 und 180 Tagen vergleichen.
-DOC-AP08-BOUNDARY-CHECK-001,A12,,A12-P008 A12-P012 A12-P013,Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
+DOC-AP08-BOUNDARY-CHECK-001,A12,Q3-R33,A12-P008 A12-P012 A12-P013,Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
 DOC-AP08-EFFECT-RECONCILIATION-002,A07,,A07-P004,Für jeden Adapter unterstützten Receipt-Import und sichere Fortsetzung nachweisen.
 DOC-AP08-RUNTIME-CHECKS-003,A12,,,"Runner, Reportadapter, Bundle-Isolation und Publisher getrennt auf unterstütztem Host prüfen."
 DOC-AP08-PRISM-TOOL-LIMITS-004,A15,Q3-L08 Q3-L09 Q3-L10,A15-P012 A15-P016,"Gesamtdeadline, Abbruch und maximale Antwortgrösse je Tool inklusive Gateway testen."
