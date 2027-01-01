@@ -1,0 +1,88 @@
+id,priority,origin,lead_question,interface,limit
+Q001,P0,A14-P001,Q2,Q5-B06,Profilabbruch nie als negatives Testergebnis deuten
+Q002,P1,A22-P008,Q6,Q5-E04,Altstatus ist keine aktuelle Run-Quelle
+Q003,P1,A03-P009,Q2,Q5-B06,Fehlende Ausführung von rotem Check trennen
+Q004,P1,A09-P012,Q1,Q5-R01,Parallelität nur am gewählten Graphen zählen
+Q005,P1,A03-P009,Q2,Q5-B06,Skip und Advisory separat ausweisen
+Q006,P1,A20-P034,Q1,Q5-R11,Budget aus gespeicherten Versuchen statt Text ableiten
+Q007,P1,A22-P112,Q1,Q5-R08,Finale Korrektur nicht ungeprüft dem letzten Modul zurechnen
+Q014,P1,A09-P012,Q1,Q5-R08,Kein Retry ohne gebundenes Ziel
+Q015,P1,A22-P108,Q1,Q5-R01,Materialisierung an Quellrevision binden
+S1-A17-P014-F01,P1,A17-P014,Q5,Q5-E02,Keine erfolgreiche Zustellung aus leerem Fehlertext
+S1-A20-P027-F01,P1,A20-P027,Q4,Q5-D02,Vor Podwechsel vorhandene Digests tatsächlich lesen
+S1-A10-P001-F01,P1,A10-P001,Q2,Q5-B05,Abbruch bis Prozessende verfolgen
+S1-A14-P001-F01,P1,A14-P001,Q4,Q5-B06,Vor Profilurteil tatsächlich geladenes Pack belegen
+S1-A12-P005-F01,P1,A12-P005,Q2,Q5-C02,Pod-Ready reicht nicht für Imagebindung
+S1-A13-P005-F01,P1,A13-P005,Q2,Q5-B06,Coverage gegen ausgeführte Fälle prüfen
+S1-A13-P007-F01,P1,A13-P007,Q2,Q5-R08,Altbericht von aktueller Wirkung trennen
+S2-A03-P004-F01,P1,A03-P004,Q1,Q5-R01,Zwischenstand und finalen Digest unterscheiden
+S2-A03-P009-F01,P1,A03-P009,Q2,Q5-B06,completed ist kein positiver Fall
+S2-A04-P019-F01,P1,A04-P019,Q2,Q5-R11,Wiederaufnahme erfordert erneute Quellbindung
+S2-A15-P014-F01,P1,A15-P014,Q5,Q5-P07,Snapshot reproduziert möglicherweise ungewollte Halbierung
+S2-A20-P013-F01,P1,A20-P013,Q4,Q5-P02,Netzwerkpfad vor Worker-Erfolg belegen
+S2-A21-P110-F01,P1,A21-P110,Q4,Q5-D02,Receiptmenge ist kein Rückrollnachweis
+S2-A10-P004-F01,P1,A10-P004,Q2,Q5-X03,Fachblockade trotz fertigem Transport erhalten
+S2-A12-P015-F01,P1,A12-P015,Q2,Q5-B02,Emit-Fehler verhindert Importnachweis
+S2-A14-P005-F01,P1,A14-P005,Q2,Q5-B06,Leere Projektion trotz Objekt nicht werten
+S2-A14-P007-F01,P1,A14-P007,Q2,Q5-B06,Methodenauswahl vor Coverage nachweisen
+S2-A11-P013-F01,P1,A11-P013,Q2,Q5-R08,Offene Anforderung im Ergebnis erhalten
+S2-A11-P013-F02,P1,A11-P013,Q2,Q5-R08,Identischer Fingerprint ersetzt keinen Konfliktentscheid
+S2-A12-P007-F02,P1,A12-P007,Q2,Q5-B06,Ausführungsfehler von Assertion trennen
+S2-A12-P008-F01,P1,A12-P008,Q5,Q5-B05,Besitz aller Geschwister vor Cleanup klären
+S2-A12-P008-F02,P1,A12-P008,Q5,Q5-R17,Vor Retry Commit abgleichen
+S2-A13-P002-F01,P1,A13-P002,Q2,Q5-B06,HTTP-Erfolg am Sollcode messen
+S2-A13-P003-F01,P1,A13-P003,Q2,Q5-B06,Mindestens eine anwendbare Regel nachweisen
+S2-A13-P010-F01,P1,A13-P010,Q2,Q5-B06,Infrastrukturfehler separat ablegen
+S3-A04-P005-F01,P1,A04-P005,Q3,Q5-R22,Compilerfehler vor Pluginaufnahme diagnostizieren
+S3-A04-P006-F01,P1,A04-P006,Q3,Q5-R22,Inventarfehler verhindert Vollprüfung
+S3-A07-P001-F01,P1,A07-P001,Q5,Q5-R07,Übergrösse darf Kapazität nicht dauerhaft binden
+S3-A08-P003-F02,P1,A08-P003,Q5,Q5-R04,Journal- und Pluginfehler unterscheiden
+S3-A08-P003-F03,P1,A08-P003,Q1,Q5-R12,Laufzeitpin vor Approval-Dispatch prüfen
+S3-A20-P018-F01,P1,A20-P018,Q4,Q5-D03,Registrierung belegt keine operative Übernahme
+S3-A20-P036-F02,P1,A20-P036,Q4,Q5-D02,Auswahl und PVC zusammen nachweisen
+S3-A21-P003-F01,P1,A21-P003,Q4,Q5-D02,Code-Receipt vor Rollback mitführen
+S3-A21-P116-F01,P1,A21-P116,Q3,Q5-R22,SDK-Import vor Einsatz prüfen
+S3-A10-P002-F03,P1,A10-P002,Q2,Q5-B05,Signal bis Ende des Kindes verfolgen
+S3-A14-P009-F01,P1,A14-P009,Q2,Q5-B06,Leeres Ergebnis gegen Pflichtumfang prüfen
+S3-A12-P010-F01,P1,A12-P010,Q2,Q5-B06,Skip ohne Attempt nicht als Lauf zählen
+S3-A13-P009-F01,P1,A13-P009,Q2,Q5-B06,JUnit-Summen und Einzelfall abgleichen
+S3-A13-P012-F01,P1,A13-P012,Q2,Q5-B06,Datums- und Längenkriterien unabhängig prüfen
+S4-A04-P013-F01,P1,A04-P013,Q5,Q5-E15,ACK-Typ vor Ausbuchung binden
+S4-A04-P002-F02,P1,A04-P002,Q3,Q5-R22,Generierung vor Vertragsvergleich prüfen
+S4-A16-P005-F01,P1,A16-P005,Q5,Q5-X01,Startabstand pro realer Instanz messen
+S4-A16-P005-F02,P1,A16-P005,Q5,Q5-X02,Angefordertes und beobachtetes Modell unterscheiden
+S4-A08-P001-F01,P1,A08-P001,Q1,Q5-R14,Abbruch ohne quiescence bleibt offen
+S4-A20-P005-F02,P1,A20-P005,Q5,Q5-O05,ID und Resultat in beiden Transportformen prüfen
+S4-A21-P111-F01,P1,A21-P111,Q4,Q5-D02,Fremden Abschluss nicht dem eigenen Digest zuordnen
+S4-A21-P010-F01,P1,A21-P010,Q4,Q5-D02,Codeauswahl vor und nach Rollback vergleichen
+S4-A12-P006-F01,P1,A12-P006,Q5,Q5-B04,Widerspruch vor Journalaufnahme ablehnen
+S4-A12-P013-F01,P1,A12-P013,Q3,Q5-R22,Getrennte Buildgrenzen belegen keine integrierte Ladefähigkeit
+S4-A14-P002-F01,P1,A14-P002,Q2,Q5-B06,Baselinefehler vor Abnahme sichtbar halten
+S5-A08-P002-F01,P1,A08-P002,Q5,Q5-R14,Schreibende bis zum letzten Versuch verfolgen
+S5-A20-P004-F01,P1,A20-P004,Q5,Q5-D03,Kein Single-Writer-Beweis durch Default
+S5-A20-P016-F01,P1,A20-P016,Q5,Q5-C02,Reservierung überlebt lokalen Besitzer
+S5-A21-P108-F01,P1,A21-P108,Q4,Q5-D04,Eigentümer vor PVC-Auswahl feststellen
+S5-A12-P004-F01,P1,A12-P004,Q2,Q5-B06,Parseabweichung als unbekannt kennzeichnen
+T01-A22-P085-F01,P1,A22-P085,Q6,Q5-E04,Alte Erstlesequellen vor Diagnose ausschliessen
+T01-A22-P107-F01,P1,A22-P107,Q2,Q5-B06,Widersprechende Fähigkeitsbelege ablehnen
+T01-A22-P107-F02,P1,A22-P107,Q1,Q5-R08,Freigabe auf aktuellen Lauf und Phase begrenzen
+T02-A22-P112-F01,P1,A22-P112,Q2,Q5-B06,Kindstatus gegen Inhalt prüfen
+T03-A22-P086-F04,P1,A22-P086,Q5,Q5-C01,Lookupfehler ist kein Abwesenheitsbeleg
+T03-A22-P111-F01,P1,A22-P111,Q2,Q5-B05,Cleanupfehler neben Git-Fehler erhalten
+T03-A22-P139-F01,P1,A22-P139,Q2,Q5-O04,Callbackfehler beweist keine fachliche Ablehnung
+T04-A22-P128-F01,P1,A22-P128,Q2,Q5-R01,Fixture gegen deklarierte Revision prüfen
+T05-A22-P092-F01,P1,A22-P092,Q2,Q5-R07,Ungültiger Aufruf kein Checkpointbeweis
+T05-A22-P092-F02,P1,A22-P092,Q3,Q5-R22,Fehlende Vertragsbasis sperrt positive Aussage
+T05-A22-P133-F01,P1,A22-P133,Q2,Q5-B06,Widersprechende Buster-Ergebnisse zurückweisen
+T05-A22-P098-F01,P1,A22-P098,Q2,Q5-B06,Teilumfang sichtbar ausweisen
+T05-A22-P090-F01,P1,A22-P090,Q3,Q5-R22,Fehlende Vorlagen verhindern Vollständigkeitsurteil
+T06-A22-P091-F01,P1,A22-P091,Q2,Q5-B06,Fehlende Testeingaben sperren Freigabe
+T06-A22-P091-F02,P1,A22-P091,Q2,Q5-B06,Keine Abnahme leerer Belege
+T07-A22-P106-F02,P1,A22-P106,Q2,Q5-B06,Null Matrixfälle als fehlende Ausführung kennzeichnen
+T07-A22-P110-F02,P1,A22-P110,Q1,Q5-R08,Workspace und Bericht an denselben Run binden
+T08-A22-P093-F01,P1,A22-P093,Q2,Q5-R22,Veralteter Sollumfang verhindert unabhängigen Vergleich
+T08-A22-P094-F02,P1,A22-P094,Q2,Q5-O04,Prozessabbruch nie mit gezielter Ablehnung gleichsetzen
+T05-A23-P029-F03,P1,A23-P029,Q6,Q5-D04,Abbruchcode und Namespaceumfang korrekt nennen
+T05-A23-P051-F01,P1,A23-P051,Q6,Q5-B03,Unbestätigte Frist von Policy ableiten
+T05-A23-P064-F01,P1,A23-P064,Q6,Q5-R02,Altjournal und Sammlung vor Restore prüfen
+S6-R6-F01,P1,A20-P012,Q5,Q5-P06,Keine Freigabe ohne alle referenzierten Bytes
