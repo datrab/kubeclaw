@@ -23,7 +23,7 @@ docs/use/workflows/examples/repair-retry.mjs,100644,blob,80160dcc034bd62a255c872
 docs/use/workflows/examples/request-trace-redis-unavailable.json,100644,blob,df1dee4c23a66d556f239749e348a2c4eb7daf07,3822,61,A23,CONFIG,docs/use/workflows/examples,A23-P085,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docs/use/workflows/examples/request-trace-success.json,100644,blob,794431be7e7deeb460793ca02b4587d979c53c00,18647,255,A23,CONFIG,docs/use/workflows/examples,A23-P085,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 docs/use/workflows/examples/uncertain-effect.pipeline.json,100644,blob,3d6fe4f8f6169960238b3a0fc4d62c5af2d72b9a,387,19,A23,CONFIG,docs/use/workflows/examples,A23-P085,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
-scripts/docs-api-top-level-script-purpose-authority.json,100644,blob,23b47dd75c4061e3184567c1b363ebb6a91b5a6a,546885,11179,A23,DATA,scripts/docs-api,A23-P101,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
+scripts/docs-api-top-level-script-purpose-authority.json,100644,blob,23b47dd75c4061e3184567c1b363ebb6a91b5a6a,546885,11179,A23,DATA,scripts/docs-api,A23-P101,CLASSIFIED,PENDING_REVIEW,Siehe A23-P101.md K03/K11,Siehe A23-P101.md K02/K03,A23-P101.md
 scripts/docs-deployment-config-output-custody.mjs,100644,blob,fb61a83e0859e6957f67a27bc8cce306a0ab3e85,2861,53,A23,CODE,scripts/docs-deployment,A23-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/docs-deployment-scalar-occurrence-custody.mjs,100644,blob,9ac100748ede5a8ced4b4693a0be0b518aaf1976,7604,114,A23,CODE,scripts/docs-deployment,A23-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
 scripts/docs-documentation-owner-purpose-custody.mjs,100644,blob,0acb8257a1e5670fa1386bfe0c52a0921a83bc3a,64531,2459,A23,CODE,scripts/docs-documentation,A23-P110,CLASSIFIED,OPEN,UNKNOWN,UNKNOWN,
