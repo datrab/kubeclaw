@@ -40,10 +40,16 @@
     "S6-R6-F02"
   ],
   "review": {
-    "result": "PENDING_REVIEW",
-    "reviewer": "review · unabhängiger Subagent"
+    "result": "CROSS_CHECKED",
+    "reviewer": "review · unabhängiger dritter Subagent",
+    "commit": "e90aa7426c7f4f6805df9b88c522312116f20d2c",
+    "base": "f376754355866677ece29a72aae66fbeac23b7b2",
+    "scope": "35 eindeutige Schlüssel aus sechs Gruppen, 11 Commits, vier S6-Dateien. Alle 605 ursprünglichen Zeilen einschliesslich aller alten Felder verlustfrei rekonstruierbar. Korrekturen PG und LAB bestätigt. Keine offene Beanstandung.",
+    "assessment": "3 PASS, 2 FINDING und 30 BLOCKED. S6 gesamt 67/20/518. Zentrale Vorschläge separat.",
+    "repeated": "Alle drei PASS und beide FINDING unabhängig reproduziert. PostgreSQL 17.12 → 18.6 scheiterte, 17.11 und 18.6 bestanden. Weitere Teilproben zu Kernel, Sandbox, Rollen und Manifesten.",
+    "limits": "17.10 nur im Hauptlauf. Keine vollständige Wiederholung aller Teilproben, keine Betriebsfreigabe."
   },
-  "next": "Unabhängige Schlussprüfung R6",
+  "next": "R6 abgeschlossen und angehalten. Bei neuem Auftrag vor Übernahme D1–D6 und Voraussetzungen je Schlüssel in replay-r6.md abgleichen. A22-P134/K06 und A22-P138/K06 separat zentral führen.",
   "round1": {
     "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
     "activity": {
@@ -759,10 +765,10 @@
         "count": 4,
         "commit": "c059489db9309f7bef0f7bfa304ecceaacb47ec9",
         "reviewer": "review",
-        "result": "PENDING_REVIEW"
+        "result": "CROSS_CHECKED"
       }
     ],
-    "corrections": "PG fachlich bestätigt. Rollenbeschreibung und Querverweis präzisiert, LAB-Formulierung präzisiert. Nachprüfung am Schlussstand.",
+    "corrections": "PG-Rollen und Querverweis sowie LAB-Formulierung an d795a0e8 präzisiert, am Schlussstand unabhängig bestätigt.",
     "proposed": {
       "PASS": 3,
       "FINDING": 2,
@@ -782,6 +788,17 @@
       "P3": 114,
       "P4": 278
     },
-    "limits": "Erste Shell ausgefallen, Teilkopien wiederaufgebaut. Keine Live- oder Betriebsfreigabe. Keine zentrale Buchung."
+    "limits": "Erste Shell ausgefallen, Teilkopien wiederaufgebaut. Keine Live- oder Betriebsfreigabe. Keine zentrale Buchung.",
+    "status": "CROSS_CHECKED",
+    "final_review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "review · unabhängiger dritter Subagent",
+      "commit": "e90aa7426c7f4f6805df9b88c522312116f20d2c",
+      "base": "f376754355866677ece29a72aae66fbeac23b7b2",
+      "scope": "35 eindeutige Schlüssel aus sechs Gruppen, 11 Commits, vier S6-Dateien. Alle 605 ursprünglichen Zeilen einschliesslich aller alten Felder verlustfrei rekonstruierbar. Korrekturen PG und LAB bestätigt. Keine offene Beanstandung.",
+      "assessment": "3 PASS, 2 FINDING und 30 BLOCKED. S6 gesamt 67/20/518. Zentrale Vorschläge separat.",
+      "repeated": "Alle drei PASS und beide FINDING unabhängig reproduziert. PostgreSQL 17.12 → 18.6 scheiterte, 17.11 und 18.6 bestanden. Weitere Teilproben zu Kernel, Sandbox, Rollen und Manifesten.",
+      "limits": "17.10 nur im Hauptlauf. Keine vollständige Wiederholung aller Teilproben, keine Betriebsfreigabe."
+    }
   }
 }
