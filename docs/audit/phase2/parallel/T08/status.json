@@ -518,7 +518,7 @@
       }
     }
   ],
-  "next_step": "Unabhängige Schlussprüfung",
+  "next_step": "T08 abgeschlossen. Anhalten.",
   "totals": {
     "packages": 17,
     "files": 59,
@@ -548,5 +548,14 @@
     "b": "054 061 069 076 077 083",
     "root": "044 086 087 104 107 und Integration",
     "qa": "unabhängiger Sollabgleich, Gruppen und Schlussprüfung"
-  }
+  },
+  "final_review": {
+    "reviewer": "qa",
+    "commit": "ac58adb2277e8108fe851e8f6ec609605f8bf267",
+    "result": "CROSS_CHECKED",
+    "scope": "Vergleich ab Auftragsbasis 22 Dateien, 2+4+4+7 Berichte ab den vier Belegcommits unverändert. 59 D-OIDs neu berechnet, 17 Pakete, 31 Einheiten, 40072 Zeilen. Alle 204 Urteile deckungsgleich, 147 PASS, 57 FINDING, 16 Befunde (14 P2, 2 P3). Register, Zuordnungen und Reviewbindungen korrekt. Keine Beanstandung.",
+    "repeated": "P044 Ajv und Provider, P083 Capability-Baseline, P069 vier Recovery-Vektoren, P086 beide Dispatchpfade, P087 CLI und Flow, P104 82er Map, P107 2×858 und acht negative Joins.",
+    "limits": "Keine Neuinstallation, keine erneute Abfrage aller externen Anker, Vollworkflows, CI, Nova oder Live-Abnahme. Bei einzelnen fetch_file-403 Remote-Unverändertheit über compare_commits und Commitdiff belegt."
+  },
+  "status": "CROSS_CHECKED"
 }
