@@ -27,7 +27,7 @@
       "id": "A24-P006",
       "status": "PENDING_REVIEW",
       "report": "A24-P006.md",
-      "evidence_commit": null,
+      "evidence_commit": "a9985e63fedf1e63c553b52eaa66bf6b410e46d2",
       "criteria": [
         "PASS",
         "PASS",
@@ -52,7 +52,7 @@
       "id": "A24-P007",
       "status": "PENDING_REVIEW",
       "report": "A24-P007.md",
-      "evidence_commit": null,
+      "evidence_commit": "a9985e63fedf1e63c553b52eaa66bf6b410e46d2",
       "criteria": [
         "PASS",
         "PASS",
@@ -137,7 +137,7 @@
       "id": "A24-P014",
       "status": "PENDING_REVIEW",
       "report": "A24-P014.md",
-      "evidence_commit": null,
+      "evidence_commit": "a9985e63fedf1e63c553b52eaa66bf6b410e46d2",
       "criteria": [
         "PASS",
         "PASS",
@@ -160,25 +160,51 @@
     },
     {
       "id": "A24-P015",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P015.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Welche Nachrichtenregeln gelten für den aktiven Studio-Frame?"
       ],
       "review": null
     },
     {
       "id": "A24-P016",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P016.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Welche der getesteten Eigenschaften bleiben im Studio und in weiteren Browsern nachweisbar?"
       ],
       "review": null
     }
