@@ -4,7 +4,33 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Koordination · 01.01.2027 · Stand der verlinkten Commits
 
-**Phase 2 · 719 von 740 Paketen bestätigt (97,2 %)**. 586 bis einschliesslich A22 und 133 aus A23. Seit 327cc8a2 sind 55 Bestätigungen hinzugekommen. 3’842 von 3’896 Dateien. [progress.json](progress.json) bleibt der zentral übernommene Stand. Keine technische Betriebsfreigabe.
+**Phase 2 · 740/740 Pakete fachlich geprüft, 3’896/3’896 Pfade.** Die dezentrale Erstprüfung ist vollständig. Der zentrale Paketimport, die Nachträge und die unabhängige Gesamtabnahme stehen aus. [progress.json](progress.json) zählt weiterhin die zentral übernommenen Pakete. Keine Betriebsfreigabe. main unverändert bei 09a8fe8d2d75a5148c74cba195b39fff7728d0c5, D bleibt fest.
+
+### Zentrale QA der sieben Lieferungen · 01.01.2027
+
+| Abschlussstand | geprüfter Commit | Umfang |
+|---|---|---|
+| [T01 · 64e1ad0e](https://github.com/datrab/kubeclaw/tree/64e1ad0ef0ee39dc1c141992921ba6a5a3650021/docs/audit/phase2/parallel/T01) | [1857fd1e](https://github.com/datrab/kubeclaw/commit/1857fd1e8f3b8aa542afdfa4d49b5c455b240a70) | 4 Pakete |
+| [T02 · b0c55836](https://github.com/datrab/kubeclaw/tree/b0c55836bd580258af3afc18598ab5665f1d7392/docs/audit/phase2/parallel/T02) | [9df0f198](https://github.com/datrab/kubeclaw/commit/9df0f198f800c7367e35e5ed711b0eb6b31eb921) | 8 Pakete |
+| [T03 · fb24a243](https://github.com/datrab/kubeclaw/tree/fb24a24369928a63d80d33abcccfc8428ceced4c/docs/audit/phase2/parallel/T03) | [cd444380](https://github.com/datrab/kubeclaw/commit/cd4443806cef79f9ea47e06da4216118e89f528b) | 7 Pakete |
+| [T04 · 577afd2b](https://github.com/datrab/kubeclaw/tree/577afd2bf688f2f7ed1a233ccacdeb7363f49fdc/docs/audit/phase2/parallel/T04) | [69ee93aa](https://github.com/datrab/kubeclaw/commit/69ee93aaa43325810a7f840a03a6294ce39c6272) | 2 Pakete |
+| [S6 · 4e717531](https://github.com/datrab/kubeclaw/tree/4e717531bbf2f88e8560b75c6e3d901874f074ba/docs/audit/phase2/parallel/S6) | [e90aa742](https://github.com/datrab/kubeclaw/commit/e90aa7426c7f4f6805df9b88c522312116f20d2c) | 35 P1 |
+| [S7 · 79b9e537](https://github.com/datrab/kubeclaw/tree/79b9e537e9e365eb7050b7c4cd8342609d7020be/docs/audit/phase2/parallel/S7) | [2763dd4a](https://github.com/datrab/kubeclaw/commit/2763dd4aede82cd21df4bf211af382387e928262) | 710 Pakete |
+| [S8 · 8f165054](https://github.com/datrab/kubeclaw/tree/8f16505426be521eb5fa94f9da2a1a77c0634be0/docs/audit/phase2/parallel/S8) | [0d41cd22](https://github.com/datrab/kubeclaw/commit/0d41cd22a20779cdc61b28f5a0b667064d3bb15f) | A23, Register und Nachprüfung |
+
+Alle sieben Schlussvergleiche enthalten nur Status oder Schlussurteil. A24 umfasst 21 eindeutige Pakete, 54 Pfade, 15’523 Textzeilen, 22 Einheiten. Alle Berichte am jeweiligen Beleg- und Gegenprüfungscommit mit der Lieferung verglichen. Inventarpfade und OIDs sowie 252 Urteile abgeglichen. 158 PASS, 93 FINDING, 1 BLOCKED, keine N/A. 32 neue IDs (22 P2, 10 P3), noch nicht importiert. Keine Wiederholung aller technischen Teamläufe. Teamstände und zentrale Prüfungen getrennt behandeln.
+
+**AC-Z-A24-011.** T02/P011/K11 zur Umwertung auf PASS vorgeschlagen. Isolierte D-Kopie des Mobile Editors, alle neun Dateien inkl. Lock an den Git-Blobs abgeglichen. Node 24.24.0, Playwright 1.66.0. Nach ENOTCACHED im Standardcache 157 Pakete über npm ci --offline --cache ./cache --ignore-scripts --no-audit --no-fund mit Kopie des T02-Caches installiert. T03-Browserverzeichnis kopiert. Chrome for Testing 160.0.8195.19, Shell 1259. PLAYWRIGHT_BROWSERS_PATH=$PWD/pw npm run verify unverändert zweimal ausgeführt. Typprüfung und 12/12 je Lauf erfolgreich, danach Port 4180 jeweils ECONNREFUSED. Je 15 AutoFrame-Warnungen zum Stylesheet. Keine visuelle Vollabnahme. PRISM-SPIKE-BROWSER-PATH-001 gemeinsam mit T03/P015 einmal entscheiden. S8 prüft die Umwertung unabhängig.
+
+**Gegenproben an D mit Node 24.24.0.** AC-Z-PUCK, spikes/prism/puck-adapter/src/domain.ts, applyOperation mit Revision 0 und Stack-Baum root(a(b),c). node.move für a unter c an Index 0 erhält a und b. Unter b bleibt bei Revision 1 nur c, statt die Operation abzulehnen. Bestätigt T02-A24-P018-F01. AC-Z-L25, skills/prism/pipeline-adapter/index.ts, Baseline mit sha256 und 64 Einsen, Projekt demo, zwei compact-Ziele auf a und b. Bei verschiedenen IDs erhalten toBusterPlan und toForgeAssignments für M mit allen eindeutigen IDs beide Pfade. Bei zweimal one erhält Buster a und b, Forge nur b. Lokale Adapterbeobachtungen, keine Live-Aussage.
+
+**S6–S8.** 605 S6-Schlüssel und 35 R6-Nachweise gegen R5 verglichen. Drei neue PASS und zwei FINDING, 30 der 35 noch offen. S7 hat 710 eindeutige Paketzuordnungen und 117 Empfehlungen, alle bisherigen 85 textgleich erhalten. S8 erhält 30 frühere Vorschläge und priorisiert 21 neue Nachweisfragen, davon acht P1. Die [fünf Bezugskorrekturen](https://github.com/datrab/kubeclaw/commit/7e985bc01cec083a72ea4b47e3dd6c520ff55cf6) aus [R4-Import](https://github.com/datrab/kubeclaw/blob/8f16505426be521eb5fa94f9da2a1a77c0634be0/docs/audit/phase2/parallel/S8/R4-Import.md) sind nach Abgleich der vier Originalberichte zentral eingetragen. Keine Änderung der K-Werte. Bei Konsolidierung gemeinsame nginx-Ursache, abgegrenzte Vergleiche und separate Fristfragen berücksichtigen.
+
+**Rechnerischer Stand.** Original A01–A24 mit 4’996 PASS, 3’018 FINDING, 609 BLOCKED, 257 N/A. Bei Annahme der bisherigen Vorschläge 541 − 5 aus S6 R6 + 1 aus A24 = 537 BLOCKED. Mit AC-Z-A24-011 wären es 536 (5’059 PASS, 3’047 FINDING, 238 N/A). Unter den offenen Nachweisen sind 30 + 8 = 38 P1-Arbeitsprioritäten. Keine automatische Buchung. Die Browser- und Restore-Grenzen sowie die ausstehenden vollständigen Quellen- und Deklarationsprüfungen bleiben sichtbar.
+
+**Nächster Auftrag.** [Abschluss Schritt 2](phase2/auftraege/Abschluss.md) mit obigen Pins. S6 R7 übernimmt A23 und A24 sowie die S8-Nachweisfragen, S7 R5 und S8 R5 ergänzen A24. Danach separate zentrale Konsolidierung und unabhängige Schlussprüfung. Phase 3 bleibt gesperrt.
+
+### Vorherige Kontrollstände und Quellen bis A23
 
 Phasen 0 und 1 abgeschlossen. Phase 2 läuft. Offen bleiben 3 Querschnitt, 4 Ende-zu-Ende und Wiederanlauf, 5 Gegenprüfung und 6 Zielbild mit priorisiertem Backlog. Phase 7 (Umbau) ist nicht freigegeben.
 
@@ -75,7 +101,7 @@ Die [Zuteilung T01–T10](phase2/auftraege/A22.md) ist für A22 verbindlich. Bei
 
 **Register übernommen.** [Nachprüfung A01–A23](phase2/2.23.1.md) und [1’094 eindeutige IDs](findings.csv) einschliesslich Q039. Kein erneutes Anhängen der Teilregister. Beim Import der Berichte die ursprünglichen K-Werte behalten und Änderungen separat entscheiden. Die zentralen Paketzähler in progress.json sind noch auf A01–A02 begrenzt.
 
-**A24 pausiert.** Vor Fortsetzung technische Nachweise und Gegenprüfung gemäss [2.23.1](phase2/2.23.1.md). S6 und S8 über zwei gemeinsame Schlüssel abgeglichen. Vier weitere PASS für A22 sowie zwei FINDING für A23-P126/K11 und P129/K11 vorgeschlagen. Rechnerisch 541 BLOCKED bei vollständiger Annahme aller Vorschläge. Keine Änderung der Originalurteile. Noch 21 Pakete, 54 Dateien, 15’523 Zeilen und 22 Einheiten in A24. Erst nach Wiederaufnahme A01, A22 und A23 an den Pins abgleichen. Später S6–S8 um A23 und A24 ergänzen. S8 prüft P040/K09, P088/K06 und K09 sowie P011/K06 aus A23. Keine Phase 3 vor zentralem Abschluss.
+Die damalige A24-Pause wurde durch die Einzelaufträge aufgehoben. Aktueller Stand siehe zentrale QA oben.
 
 ### Zusatzprüfungen mit unterschiedlichen Bezugsständen
 
