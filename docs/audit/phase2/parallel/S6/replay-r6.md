@@ -101,3 +101,129 @@ Voraussetzung — D-Launcher mit lesbarer Kindprozesssicht
 Abnahme — provider-semantics-remediation mit null Kontakten bei Ablehnung und einem erlaubten Loopback-Aufruf, Ursachen getrennt.
 
 AC-94-A → AC-R6-POOL-94. T/check-provider-semantics-remediation.mts Z10–18,32–40,50–65. Der Test zählt Kontakte, enthält nur fehlende Eingabe und zwei verweigerte Ziele. Der Launcherabbruch belegt keine Zielentscheidung. D2 vor Wiederverwendung node T/check-provider-semantics-remediation.mts nach erfolgreicher Sandboxprobe. Fehlende Referenz muss failed sein, api-flow und openapi je errored mit HTTP_REQUEST_ORIGIN_DENIED, jeweils null Kontakte. Zusätzlich in getrennter Testkopie einen gültigen Flow mit url: origin und Pfad / ausführen, genau eine bestätigte Loopback-Anfrage verlangen. Manifest bis dahin nicht als Laufzeitfreigabe werten.
+
+## HOST
+
+AC R6-H je Schlüssel, Primärberichte in source. Linux x86_64, Node 24.24.0, npm 11.21.3. Workspace-Links und sechs SHA512-geprüfte Tarballs aus package-lock.json (Ajv 8.20.0, ajv-formats 3.0.1, fast-uri 3.1.9, fast-deep-equal 3.1.3, json-schema-traverse 1.0.0, require-from-string 2.0.2). Fehlende Schema- und Importdateien aus D ergänzt. versions.json NODE_BASE als node-v26.15.0-linux-x64.tar.xz von nodejs.org gegen SHASUMS256.txt geprüft, ./node -v v26.15.0. /usr/bin/go kein Go-Compiler, go1.27.5.linux-amd64.tar.gz von go.dev gegen versions.json GO_SHA256_AMD64 geprüft, go version go1.27.5 linux/amd64. Keine Imagegleichheit. Erster Executor bei Anforderung der HTTP-Probe offline, Start unbekannt. Für die Wiederaufnahme Node-Pin und Integritäten auf frischem Executor erneut geprüft. Temporäre Prüfhüllen wie nachstehend, keine Originalskripte im Repo.
+
+AC R6-H16 (A16-P001 und P002). ./node recv.mjs startet Loopback-HTTP auf Zufallsport. Pro Aufruf eigener ./node send.mjs mit activate aus skills/common/plugins/operator-messaging/src/adapter.ts, FileDurableRecordStore, echter flock, lokalem Fence und Testports für secrets.read und HTTP via fetch (3 s). Zwei Konfigurationen a/b mit eigenem Speicher und Ziel je Rolle. Run R, Stage S, deliveryId d-<Rolle>, je Versuch n neue IDs A<n> und k-<n>. operator.request publish, JSON type=test,message=1234 (32 Bytes, Grenze 32). GET /<Rolle>/status mit ID und SHA-256 des Bodys, POST erzeugt exklusiv gespeicherten Digest (wx, flush) und trennt Verbindung vor Antwort. Empfänger prüft Signatur und ID, GET liefert kubeclaw.operator-delivery.v1 mit Status absent oder accepted und messageId m-<Rolle>, bei bestehendem Eintrag nur nach vollständigem Digestvergleich. Je Rolle Fremdziel, Original, Wiederöffnung, Replay, 1235 und 12345. 12 Prozesse, zwei Empfängereffekte. Log je ID GET absent, POST, GET accepted mit Digestpräfix 379679e5, sonst kein HTTP. Je Speicher request.v2, failure.v1 possible und receipt.v1 accepted mit passender messageId. Kein Gateway, keine Registry und kein Observer.
+
+### A07-P005/K08 · D1 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/5c12855cb83d7eb8deb21928759ca6fecb450de5/docs/audit/phase2/parallel/S5/A07-P005.md) · AC-R6-A07-P005-K08
+
+Voraussetzung — Gepinnter Dienst oder Host mit synthetischen Rollen und eigenem Empfänger · Dateijournal, Sperren, Wiederanlauf und Last
+
+Abnahme — Im Originaljournal genau eine zusätzliche Reparatur bei identischer Freigabe, null bei falschem Aussteller oder veraltetem Ledger, auch nach Neustart
+
+BLOCKED · AC-A07-P005-T, skills/nova/core/lifecycle/{repair-authorization.ts:16–30,repair-budget.ts:27–56,86–95}. ./node repair.mjs auf 26.15.0. a mit fix:1, maximumOrchestratorOrders=1 und einem fix im Ledger, b fordert request_fix→a, Generation 1, R. pendingRepair, authorizedRepair mit gültigem Digest, Wait w und Aussteller x. Fremdes y ergibt REPAIR_AUTHORIZATION_ISSUER_INVALID. recordRepairOrder zweimal mit gleicher Freigabe ergibt Ledgerlänge 2 und 2, erneute Freigabe am alten Digest REPAIR_AUTHORIZATION_STALE. Speicherlogik als Regression nützlich. Mit Originalhost und FileJournal über Neustart je Ablehnung null und positiv genau eine Zusatzbuchung nachweisen. D1 bis dahin keine automatische Budgeterhöhung.
+
+### A08-P003/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/ffc289ed17b278959d7561546c7660ed1b345b5a/docs/audit/phase2/parallel/S3/A08-P003.md) · AC-R6-A08-P003-K08
+
+Voraussetzung — Gepinnter Dienst oder Host mit synthetischen Rollen und eigenem Empfänger · Parallele Ausführung und echte Adapterbindung
+
+Abnahme — Auf dem Pin führt eine gültige Anfrage zu einem POST mit vorangehendem Wait, ein fremdes Ziel oder ein falscher Issuer zu null weiteren POSTs
+
+BLOCKED · AC8-C, skills/nova/core/execution/stage-executor.ts:54–147 und skills/nova/plugins/human-approval/tests/live-function.test.ts:195–230. Test verlangt gespeicherten Wait beim Empfang, einen POST, abweichenden Issuer ohne Zuwachs. Fremdziel zusätzlich nötig. Reproduktion im Plugin nach skills/common/plugin-runtime/foundation/registry/import-audit.ts:35–62 mit absolutem D-Pfad CHILD zu import-audit-child.mjs. env -i PATH="$PATH" "$NODE" --permission '--allow-fs-read=*' "$CHILD" "$PWD/src/stage.ts" execute. Node 26.15.0 bricht an CHILD:97 über Webstorage-Warnung mit REGISTRY_IMPORT_SIDE_EFFECT:process.nextTick vor dem Stageimport ab, 24.24.0 meldet REGISTRY_IMPORT_AUDIT_OK:execute. Bestätigt AC8-C, kein Beleg unerlaubter Stagewirkung. R6-H16 umgeht Registrierung. Mit D-Registry und Node 26.15.0 im Plugin node tests/live-function.test.ts plus abweichendes Operatorziel ausführen, Wait vor einzigem POST, beide Ablehnungen ohne Folgewirkung. D2 kein Versand allein aus aufgelöstem Grant.
+
+### A16-P001/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/abf09c0b102d916625615de3218240e937e4a622/docs/audit/phase2/parallel/S1/A16-P001.md) · AC-R6-A16-P001-K08
+
+Voraussetzung — Gepinnter Dienst oder Host mit synthetischen Rollen und eigenem Empfänger · Operator, HTTP, Quittierung und Rollenidentitäten
+
+Abnahme — Mit zwei echten Testrollen dieselbe Zielmatrix am Adapter prüfen, genau eine erlaubte Zustellung und null Zustellungen an gesperrte Ziele
+
+BLOCKED · AC16-A/B, operator-messaging/src/{config.ts:51–107,adapter.ts:78–95}. R6-H16 je Rolle fremdes Ziel OPERATOR_TARGET_DENIED, 33 Bytes OPERATOR_PAYLOAD_SIZE_EXCEEDED, ein erlaubter Effekt bei 32. Zwei Konfigurationen ersetzen keine wirksamen Rollen. Mit zwei getrennten Registry-Identitäten dieselbe Matrix wiederholen, je erlaubtem Ziel eine Zustellung, fremd und Übergrösse null. D2 keine implizite Rollenfreigabe.
+
+### A16-P002/K06 · D1 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/2413b7b038779f887be45f10b7e7133c0721adc8/docs/audit/phase2/parallel/S3/A16-P002.md) · AC-R6-A16-P002-K06
+
+Voraussetzung — Gepinnter Dienst oder Host mit synthetischen Rollen und eigenem Empfänger · Operator, HTTP, Quittierung und Rollenidentitäten
+
+Abnahme — Observer nach Senden vor Empfang der Antwort neu öffnen, kein zweiter POST ohne Statusabgleich und kein erledigter Checkpoint bei unklarer Wirkung
+
+BLOCKED · AC16-L, operator-messaging/src/{delivery-records.ts:31–58,77–84,adapter.ts:39–63}. R6-H16 neuer Prozess mit GET vor erneutem Versand, kein zweiter POST. Kontrollierter Antwortverlust mit geschriebenem Fehler ist kein Absturz des Observers. Echten Observer vor Antwort stoppen, mit identischem Checkpoint neu starten. Kein erneuter POST ohne Abgleich, bei unklarem Status kein Abschluss. D1 ungeklärt dauerhaft behalten.
+
+### A16-P002/K11 · D1 · PASS
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/2413b7b038779f887be45f10b7e7133c0721adc8/docs/audit/phase2/parallel/S3/A16-P002.md) · AC-R6-A16-P002-K11
+
+Voraussetzung — Gepinnter Dienst oder Host mit synthetischen Rollen und eigenem Empfänger · Operator, HTTP, Quittierung und Rollenidentitäten
+
+Abnahme — Unabhängiger Testempfänger zählt genau eine Wirkung pro ID, Statusabfrage liefert denselben Digest, geänderte Nutzlast wird abgewiesen
+
+PASS · AC16-L, operator-messaging/src/{receiver.ts:4–20,delivery-records.ts:31–46,adapter.ts:51–61}. R6-H16 erfüllt das lokale JSON-Empfängerkriterium für beide IDs. Je eine externe Wirkung trotz fetch failed, Status mit identischem Digest, Quittung und Replay in getrennten Prozessen bestätigt, Änderung auf 1235 mit DURABLE_RECORD_IDEMPOTENCY_CONFLICT ohne weiteren Empfang abgewiesen. D1 Statusabgleich und Empfängerdeduplizierung als Vertrag übernehmen. Keine Übertragung auf Discord, gleichzeitige Zustellungen oder Live-Betrieb.
+
+### A16-P004/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/9a3c3157d0cb6c9d21c17f1288b5045972fdecd5/docs/audit/phase2/parallel/S5/A16-P004.md) · AC-R6-A16-P004-K08
+
+Voraussetzung — Gepinnter Dienst oder Host mit synthetischen Rollen und eigenem Empfänger · Operator, HTTP, Quittierung und Rollenidentitäten
+
+Abnahme — Je zwei Rollen und Ziele über das Gateway, je erlaubtem Fall eine Quittung mit Run und Versuch, sonst keine Wirkung
+
+BLOCKED · AC-A16-P004-B, skills/common/plugins/runtime-dispatch/src/{dispatch-adapter.ts:20–35,openclaw-adapter.ts:1–24}. Zielmap vor dispatch, keine wirksame Modelltrennung am gemeinsamen main belegt. Gateway-Doppel aus S5 reicht nicht. Mit autorisiertem isoliertem Gateway zwei Rollen × zwei Ziele vergleichen, je zulässigem Paar eine Quittung mit Run und Versuch, sonst keine Wirkung. D2 gemeinsame Identität nicht als Rollennachweis verwenden.
+
+### A09-P006/K06 · D1 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/6ede772287310bad80f344f4cd357c08f2a55432/docs/audit/phase2/parallel/S1/A09-P006.md#L39) · AC-R6-A09-P006-K06
+
+Voraussetzung — Persistenter Zustand und quittierender Testcontroller
+
+Abnahme — Vor POST und nach verlorener Antwort abbrechen, je Fall ein eindeutiger Endentscheid, höchstens eine Wirkung und identisches Replay
+
+BLOCKED · AC-006-C/G, skills/nova/plugins/demo-handoff/tests/controller-client.test.mts:11–33, handoff.test.mts:23–37,73–108. node --test skills/nova/plugins/demo-handoff/tests/controller-client.test.mts unter 24.24.0 nach Schema-Nachlieferung 1/1. TLS-Loopback mit temporärem Zertifikat, {} → received, hängender Body <1500 ms beendet, zu grosse Antwort abgelehnt, 16385 Byte Eingabe bzw. lokale Zugangsdaten und FIFO ohne weitere HTTP-Aufrufe. Kein Ready-CAS. Mit Go-Pin, Originalfristen, kompletter Registry und eigenem persistentem Controller handoff.test.mts ausführen und zusätzlich nach Intent vor POST sowie nach Wirkung vor Antwort unterbrechen. Je ein Endentscheid, maximal eine Wirkung und Replay mit identischer Quittung. D1 ungeklärt anzeigen, kein erneuter Versand oder Ready aus Transporterfolg.
+
+### A09-P012/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/6ede772287310bad80f344f4cd357c08f2a55432/docs/audit/phase2/parallel/S1/A09-P012.md#L48) · AC-R6-A09-P012-K08
+
+Voraussetzung — Zwei Testrepos mit abgestuften Rechten
+
+Abnahme — Identisches Projekt gegen zwei Testrepos prüfen, ein erlaubtes Ziel und null Änderungen am gesperrten
+
+BLOCKED · AC-012-C, skills/nova/project/{legacy-import.ts:44–68,source.ts:42–65}. Lokale Pfadbindung und Übergabe an source-preflight im Code, lokale 1:1-Fixture laut S1 belegt keinen Grant. Zwei unterschiedlich autorisierte Testrepos mit identischem api/ui-Projekt und gleichem Import verwenden, Vorher/Nachher-Refs und Rollenentscheid vergleichen. Ein erlaubtes Ziel, null fremde Änderungen. D2 bis dahin nur lokale Konvertierung, keine Schreibfreigabe aus Pfadprüfung.
+
+### A13-P014/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/bf0e4133d475ce489a50d3bdbc5d6a6a62b0b92c/docs/audit/phase2/parallel/S1/A13-P014.md#L29) · AC-R6-A13-P014-K08
+
+Voraussetzung — Bereinigte autorisierte Freigabebelege
+
+Abnahme — Für denselben Testlauf zwei freigegebene Brokerprotokolle vergleichen, erlaubte Übergabe einmal und abgewiesene ohne Ausführung belegen.
+
+BLOCKED · AC14-E, skills/buster/plugins/security-providers/src/{headers.js:102–103,kubernetes-runtime.js:39–55}. URL bzw. Namespace geht an context.invoke. Lokale Schemaabwehr und R6-H15 mit Testantwort belegen keine Brokerentscheidung. Bereinigte, autorisierte Brokerprotokolle desselben Testlaufs für erlaubtes und fremdes Ziel mit Empfängerzahl vergleichen. Genau eine erlaubte Übergabe, keine Ausführung nach Ablehnung. D2 Providerkonfiguration nicht zur Autorität machen.
+
+### A13-P015/K06 · D5 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/6ff4cb682edd64000f4a19dc739c0c8ad279aef7/docs/audit/phase2/parallel/S3/A13-P015.md#L39) · AC-R6-A13-P015-K06
+
+Voraussetzung — Synthetische Beobachtungen und persistente Lease
+
+Abnahme — Zwei versionierte Beobachtungen derselben Lease zuordnen, ursprünglichen Digest behalten und Abweichung explizit melden.
+
+BLOCKED · AC R6-H15, skills/buster/plugins/security-providers/src/kubernetes-runtime.js:5–23,39–56. ./node lease.mjs 1 und 2 unter 26.15.0. Wie AC-A13-P015-B mit kind: List und items: [] je LF, Lease l, Namespace n, Image i, identischem Manifestdigest, strict-v1 und leeren findings. Synthetische Antwort observedAt 2027-01-01T00:00:01Z bzw. 02Z und resultDigest SHA256 der Ziffer 1 bzw. 2. Je Prozess counts.passed=1 und zurückgegebener Digest 6b86b273… bzw. d4735e3a… ohne Vergleich. Kein Produktfehler aus isoliertem Mapper ableitbar. Mit persistenter Originallease wiederöffnen, ersten Digest erhalten und Wechsel ausdrücklich melden. D5 keine Gleichsetzung erneuter Messung mit Replay.
+
+### A21-P002/K08 · D6 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/364b4e2bb2b27bf2378822f3a2f43e9fc5286e90/docs/audit/phase2/parallel/S5/A21-P002.md#L39) · AC-R6-A21-P002-K08
+
+Voraussetzung — Installationsrechte und erfolgreicher Tokenbeleg
+
+Abnahme — Bereinigte Belege einer erfolgreichen Tokenstufe im erlaubten Repo und abgelehnter Fremdfreigabe prüfen, null Freigaben ausserhalb des Ziels
+
+BLOCKED · AC02-C/Q038, .github/workflows/dependency-updates.yaml:25–50. Vorprüfung der Konfiguration, owner und repositories begrenzen den Antrag, kein erfolgreicher Ausstellungsbeleg im Ausgangsbericht. Kein CI-Start. D6 vor Übernahme bereinigte Installationsrechte und Entscheide für eigenes und fremdes Repo derselben App vergleichen. Erfolgreiche Zielstufe und null Fremdfreigaben verlangen, bis dahin Automation ohne Freigabe belassen.
+
+### A22-P109/K08 · D2 · BLOCKED
+
+[Original und AC](https://github.com/datrab/kubeclaw/blob/4fef00199b56ab32badad0f0a42955b65611849e/docs/audit/phase2/parallel/T06/A22-P109.md#L45) · AC-R6-A22-P109-K08
+
+Voraussetzung — Bereinigte Testrollen- und Empfängerprotokolle
+
+Abnahme — Erlaubtes und verweigertes Ziel mit identischer Eingabe, nur ein autorisierter Start und korrelierter Beleg.
+
+BLOCKED · AC109-A, tests/verification/e2e/nova-http-production-preflight.mts:109–148. Positivpfad prüft Job-ID, Decision-Digest, Namespace und HTTP-Status. Kein verweigerter Gegenlauf daraus ableitbar. Keine Ops-Ausführung. D2 vor Übernahme autorisierte Testrollen- und Empfängerprotokolle für gleiche Eingabe mit erlaubtem und gesperrtem Ziel über Job-ID und Digest abgleichen, genau ein berechtigter Start. Keine Betriebsberechtigung aus erfolgreicher Graphprüfung.
