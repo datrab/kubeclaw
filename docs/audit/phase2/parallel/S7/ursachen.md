@@ -413,3 +413,15 @@ R5T04 A24-P021 AC-03/04. Historische Pair-Fixture ohne Modus erreicht 2/4, mit p
 ## D16 · Fristen für historische Testprozesse · REFACTOR
 
 R5T04 A24-P020 F04 und P021 F03/04. Eltern der Compiler- und Review-Proben warten unbegrenzt oder vergeben summiert zu lange Teilfristen. Vollständige Laufdaten erschweren sichere Diagnose. Im jeweiligen Testaufruf das Restbudget des Elternprozesses weitergeben (P12/P17), keine zusätzliche Runner-Schicht. Hängendes Kind vor Fristende abbrechen und bereinigen, Timeout von fachlicher Ablehnung trennen. Nur Fall, Versuch, Komponente, Limit, Code, Wirkung und nächsten Schritt ausgeben. Prüfen, dass kein Kind verbleibt, der Beleg unvollständig bleibt und ein frischer Lauf erfolgreich ist.
+
+## U25 · Mobile Wirkung je Schritt · REFACTOR
+
+R5T02 A24-P013 AC-T02-013-A/B. tests/mobile.spec.mjs 3–53 kann kompensierende Aktionen übersehen. Statt derselben Endansicht nach Gegenbewegungen die unabhängige J32-Folge nach jeder Aktion an Frame und Reload beobachten. Services als tatsächlichen Text, reale Breite und mindestens 44 px Bedienhöhe messen. Bei 844×390 liegt y=700 ausserhalb. Swipe im sichtbaren Bereich mit positivem Scrollweg, unverändertem Dokument und erfolgreicher Folgeeingabe verlangen. Mausrad genügt dafür nicht. Aktive skills/prism/studio/tests/editor-interaction.spec.mjs 53–72,123–144,175ff für Touch-Abbruch und Reload separat erhalten.
+
+## U26 · Persistenz statt Projektionsvergleich · IMPROVE
+
+R5T02 A24-P019 AC019-B. 6/6 grün trotz gemeinsam entfernter Identitätsprüfung und unterdrücktem Status-Write. J33 allein würde verlorene Änderungen nicht entdecken. Beide Mutationen einzeln gegen unabhängige Erwartungen prüfen. ID- und Typwechsel müssen scheitern. Nach gültigem Write und Reload Degraded, Revision 2 und keine Puck-internen Daten verlangen. Bei fehlerhaftem zweiten Batch-Schritt unveränderten Ausgang lesen. Erst wenn jede Mutation ihren eigenen Test bricht, ist der Ersatz aussagekräftig.
+
+### S7-AC19 · Gegenprobe zu L25 und J33
+
+AC-Z-L25 auf D lokal wiederholt mit Node 24.24.0 und node --input-type=module. skills/prism/pipeline-adapter/index.ts 20–57, baselineDigest sha256: plus 64 Einsen, projectId demo, view v, state default, compact, exact. toBusterPlan und toForgeAssignments für M mit allen eindeutigen IDs. one/two liefern beide Pfade in Eingabereihenfolge. one/one liefert bei a,b für Buster a,b und Forge b, bei b,a entsprechend b,a und a. Die Map behält den letzten Wert. Vor beiden Plänen doppelte IDs sperren, bei gültigen Aufträgen Zielbindung je Modul und Gesamtmenge gegen freigegebene Baseline prüfen. Das ist ein anderer Fehler als J34. Keine gemeinsame generische Identitätsschicht und keine Aussage über einen realen Dispatch.
