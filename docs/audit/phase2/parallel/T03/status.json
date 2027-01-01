@@ -1,0 +1,112 @@
+{
+  "team": "T03",
+  "assignment": "A24",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "base": "a09649f0bb7a7b241cfdf9aebb18ee832a473044",
+  "branch": "audit/p2-a24-t03",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "gate": "Zentrale f5fa8ac18b980318d4815e17f649ef0a1da4c468 · HANDOVER und progress gegen A01-P001/002 REVIEWED mit je 12 K und 2.2.1, A22 157 und A23 133 eindeutige CROSS_CHECKED mit reviewer, commit und Urteil an 20 Pins. 290 Berichtstexte direkt identisch am jeweiligen evidence_commit und Teampin. Gesamt 292. Offene Nachprüfungen gemäss 2.23.1 bleiben separat. Pause nur T03 aufgehoben.",
+  "roles": {
+    "retrieval": [
+      6,
+      14
+    ],
+    "preview": [
+      7,
+      15,
+      16
+    ],
+    "root": [
+      9,
+      10
+    ],
+    "review": "unabhängige Prüfung nach Sicherung"
+  },
+  "packages": [
+    {
+      "id": "A24-P006",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    },
+    {
+      "id": "A24-P007",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    },
+    {
+      "id": "A24-P009",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    },
+    {
+      "id": "A24-P010",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    },
+    {
+      "id": "A24-P014",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    },
+    {
+      "id": "A24-P015",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    },
+    {
+      "id": "A24-P016",
+      "status": "IN_PROGRESS",
+      "report": null,
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Fachprüfung und unabhängiges Urteil ausstehend"
+      ],
+      "review": null
+    }
+  ],
+  "next": "P009 und P010 sichern, anschliessend Locks und Fachproben."
+}
