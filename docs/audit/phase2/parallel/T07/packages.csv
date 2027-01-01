@@ -2,18 +2,18 @@ id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidenc
 A23-P004,A23,Artefakte · scripts/vendor/api-authorities,3,0,382440,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P004.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P005,A23,Artefakte · scripts/vendor/external-helm-charts,4,0,1252931,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P005.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P008,A23,Artefakte · scripts/vendor/external-helm-charts,1,0,4493,ARTIFACT,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P008.md,"Unabhängige Prüfung, aktueller Stand in status.json"
-A23-P022,A23,docs/extend/plugin-catalogue,12,1960,103007,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P022,A23,docs/extend/plugin-catalogue,12,1960,103007,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P022.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P026,A23,docs/reference,1,1199,650063,SLICE,4,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P026.md,"Unabhängige Prüfung, aktueller Stand in status.json"
-A23-P034,A23,docs/reference,3,1947,178577,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P034,A23,docs/reference,3,1947,178577,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P034.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P036,A23,docs/reference,1,225,62181,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P036.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P052,A23,docs/status,4,2547,168803,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P052.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P055,A23,docs/status/evidence,1,4338,158363,SLICE,2,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P055.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P057,A23,docs/testing,1,41,2299,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P057.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P058,A23,docs/testing/version-update-20261209,12,809,35074,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P058.md,"Unabhängige Prüfung, aktueller Stand in status.json"
-A23-P073,A23,docs/use,7,1702,120819,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
-A23-P079,A23,docs/use,4,399,20454,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P073,A23,docs/use,7,1702,120819,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P073.md,"Unabhängige Prüfung, aktueller Stand in status.json"
+A23-P079,A23,docs/use,4,399,20454,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P079.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P105,A23,scripts/docs,1,2455,553568,SLICE,4,OPEN,A01 A09 A21 A22,K01-K12,,
 A23-P109,A23,scripts/docs,1,10494,1095327,SLICE,7,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P109.md,"Unabhängige Prüfung, aktueller Stand in status.json"
 A23-P113,A23,scripts/docs,1,1236,399065,SLICE,3,OPEN,A01 A09 A21 A22,K01-K12,,
 A23-P114,A23,scripts/docs,2,243,72633,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
-A23-P128,A23,scripts/docs,2,908,117653,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P128,A23,scripts/docs,2,908,117653,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,phase2/parallel/T07/A23-P128.md,"Unabhängige Prüfung, aktueller Stand in status.json"
