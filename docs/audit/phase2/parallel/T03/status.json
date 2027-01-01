@@ -68,19 +68,32 @@
     },
     {
       "id": "A23-P035",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P035.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**IMPROVE** Alte Wartungsanleitung ablösen, den knappen Reader-Pfad und die unabhängigen Tests für Routenverlust, Versions- und Publikationsfehler beibehalten. Keine neue Generatorinfrastruktur. Vor Entfernung historischer Werkzeuge verbleibende direkte Aufrufer prüfen. Offene Entscheidung, ob die Familie wieder generiert oder als gekennzeichneter Snapshot gepflegt wird."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "3aa7e63b92a8d735f33575e1d02359cdeed61fc9",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "3aa7e63b92a8d735f33575e1d02359cdeed61fc9",
+        "result": "CROSS_CHECKED",
+        "scope": "24 K, 10 OIDs, F-ID. Schema, Reader-Ablehnungen, 10 Routen, 147 Swaggerpfade, 121/100 und 6 Ablehnungen, 5 Tests, 1165 Fälle, 7098 Belege, 342 Paare, Helm/Rohdatei und ausgewählte Upstream-Regeln. Kein Rendering oder Server, 313 Quellen nicht vollständig wiederholt."
       }
     },
     {
@@ -180,7 +193,8 @@
       ],
       "blocked": [],
       "open_questions": [
-        "**KEEP als Beispiel.** Bei Übernahme zuerst zentralen Rollout und Endpoint-Realisierung verifizieren, dann die projektspezifische Regel separat prüfen. Offen bleibt die effektive Konnektivität in der jeweiligen Zielumgebung. Keine Live-Aktion, keine Aussage über andere Cluster oder weitere Allows."
+        "**KEEP als Beispiel.** Bei Übernahme zuerst zentralen Rollout und Endpoint-Realisierung verifizieren, dann die projektspezifische Regel separat prüfen. Offen bleibt die effektive Konnektivität in der jeweiligen Zielumgebung. Keine Live-Aktion, keine Aussage über andere Cluster oder weitere Allows.",
+        "A20 CILIUM-POLICY-EMPTY-001 bleibt separat offen. Effektive Flüsse und realisierte Baseline prüfen."
       ],
       "evidence_commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
       "review": {
@@ -209,19 +223,32 @@
     },
     {
       "id": "A23-P102",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P102.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**REFACTOR bei Weiterverwendung.** Vorher entscheiden, ob ein alter Inventarlauf überhaupt noch benötigt wird (verwandt mit Q021, hier vorhandene statt fehlender Eingaben). Bei Bedarf Positionsdaten aus einem versionierten Klassifikator ableiten, fachliche Zweckfreigabe getrennt gegen unveränderte Rohrollen testen. Abnahme durch erneuten vollständigen Quellen- und Rollenvergleich samt Negativfällen und ohne Berechtigungsaufwertung. Änderungen an Dateipins allein reichen nicht. Keine Entfernung ohne Aufruferprüfung. Kein neuer Dienst."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "4bca3fb6aa3f6f5712bf3ff252feb336f9f8723f",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "4bca3fb6aa3f6f5712bf3ff252feb336f9f8723f",
+        "result": "CROSS_CHECKED",
+        "scope": "12 K, F-ID, OID, H/R/T, 61/207 und 23/95 Abweichungen, 21 Tests 3/18, kein Erfolg nach Guard. Keine Live-Ausführung. Reduzierter Observer nicht wiederholt."
       }
     },
     {
@@ -243,19 +270,32 @@
     },
     {
       "id": "A23-P112",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P112.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**KEEP** der Fallvektoren, getrennten Zuständigkeiten und Vollständigkeitsprobe. Vor erneuter Nutzung im Generator die expliziten Selektoren zusätzlich gegen die Version prüfen und wiederkehrende Belege allenfalls als lokale Referenzen ablegen. Alle Feldzuordnungen und der gerenderte Text müssten identisch bleiben. Eine neue Registry oder ein Dienst ist dafür nicht erforderlich. Offen bleibt die spätere Auswahl des Generators. Reale Cluster-Version, Controllerlauf und private Overlays liegen ausserhalb der Abnahme."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "3aa7e63b92a8d735f33575e1d02359cdeed61fc9",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "3aa7e63b92a8d735f33575e1d02359cdeed61fc9",
+        "result": "CROSS_CHECKED",
+        "scope": "24 K, 10 OIDs, F-ID. Schema, Reader-Ablehnungen, 10 Routen, 147 Swaggerpfade, 121/100 und 6 Ablehnungen, 5 Tests, 1165 Fälle, 7098 Belege, 342 Paare, Helm/Rohdatei und ausgewählte Upstream-Regeln. Kein Rendering oder Server, 313 Quellen nicht vollständig wiederholt."
       }
     },
     {
