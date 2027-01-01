@@ -147,5 +147,12 @@
     "P3": 2,
     "CROSS_CHECKED": 4
   },
-  "next": "Unabhängige Gesamtabschlussprüfung des Statuscommits."
+  "next": null,
+  "final_review": {
+    "reviewer": "review",
+    "commit": "1857fd1e8f3b8aa542afdfa4d49b5c455b240a70",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle acht Belegdateien unverändert gegenüber e5fea8ee7a06c2a2acaaee1d4d0d082094e80e16. Status, Prüferzuordnung, Restfragen und sämtliche Zähler bestätigt. Vier Pakete, elf Dateien, fünf Einheiten, 6781 Textzeilen und 6900225 Binärbytes. 26 PASS, 22 FINDING, keine BLOCKED oder N/A. Sieben Befunde, fünf P2 und zwei P3. Keine offenen Prüfbeanstandungen.",
+    "limits": "Externe Nutzung, Aufbewahrung, Veröffentlichung und Betriebsfreigabe offen. Keine Löschentscheidung oder zentrale Freigabe."
+  }
 }
