@@ -7,9 +7,9 @@
   "inventory": "blocked.csv",
   "proposals": "results.csv",
   "summary": "README.md",
-  "packages_cross_checked": 577,
-  "criteria": 6924,
-  "initial_blocked": 605,
+  "packages_cross_checked": 731,
+  "criteria": 8772,
+  "initial_blocked": 608,
   "activity": {
     "r2_input": 344,
     "r2_packages": 142,
@@ -18,9 +18,9 @@
     "r2_source_checks_only": 219
   },
   "proposed": {
-    "BLOCKED": 518,
-    "FINDING": 20,
-    "PASS": 67,
+    "PASS": 72,
+    "FINDING": 22,
+    "BLOCKED": 514,
     "N/A": 0
   },
   "new_observations": [
@@ -37,19 +37,14 @@
     "S6-R5-C01",
     "S6-R5-C02",
     "S6-R6-F01",
-    "S6-R6-F02"
+    "S6-R6-F02",
+    "S6-R7-F01"
   ],
   "review": {
-    "result": "CROSS_CHECKED",
-    "reviewer": "review · unabhängiger dritter Subagent",
-    "commit": "e90aa7426c7f4f6805df9b88c522312116f20d2c",
-    "base": "f376754355866677ece29a72aae66fbeac23b7b2",
-    "scope": "35 eindeutige Schlüssel aus sechs Gruppen, 11 Commits, vier S6-Dateien. Alle 605 ursprünglichen Zeilen einschliesslich aller alten Felder verlustfrei rekonstruierbar. Korrekturen PG und LAB bestätigt. Keine offene Beanstandung.",
-    "assessment": "3 PASS, 2 FINDING und 30 BLOCKED. S6 gesamt 67/20/518. Zentrale Vorschläge separat.",
-    "repeated": "Alle drei PASS und beide FINDING unabhängig reproduziert. PostgreSQL 17.12 → 18.6 scheiterte, 17.11 und 18.6 bestanden. Weitere Teilproben zu Kernel, Sandbox, Rollen und Manifesten.",
-    "limits": "17.10 nur im Hauptlauf. Keine vollständige Wiederholung aller Teilproben, keine Betriebsfreigabe."
+    "result": "PENDING_REVIEW",
+    "reviewer": "qa"
   },
-  "next": "R6 abgeschlossen und angehalten. Bei neuem Auftrag vor Übernahme D1–D6 und Voraussetzungen je Schlüssel in replay-r6.md abgleichen. A22-P134/K06 und A22-P138/K06 separat zentral führen.",
+  "next": "Unabhängige Schlussprüfung R7 am Belegstand. Keine Konsolidierung.",
   "round1": {
     "revision": "90e71b095ebdc1662c2df5738ce7a73b447ddb51",
     "activity": {
@@ -800,5 +795,85 @@
       "repeated": "Alle drei PASS und beide FINDING unabhängig reproduziert. PostgreSQL 17.12 → 18.6 scheiterte, 17.11 und 18.6 bestanden. Weitere Teilproben zu Kernel, Sandbox, Rollen und Manifesten.",
       "limits": "17.10 nur im Hauptlauf. Keine vollständige Wiederholung aller Teilproben, keine Betriebsfreigabe."
     }
+  },
+  "round7": {
+    "previous": "4e717531bbf2f88e8560b75c6e3d901874f074ba",
+    "task": "7675b81b7b8833e2071e52e0587f33d8b6940b18",
+    "handover": "a24a6902f498ff9bfe798a00855d035c4ad8a8ed",
+    "added_packages": 154,
+    "added_criteria": 1848,
+    "packages": 731,
+    "criteria": 8772,
+    "original": {
+      "PASS": 4922,
+      "FINDING": 2987,
+      "BLOCKED": 608,
+      "N/A": 255
+    },
+    "original_blocked_proposals": {
+      "PASS": 72,
+      "FINDING": 22,
+      "BLOCKED": 514,
+      "N/A": 0
+    },
+    "s8_additional": {
+      "PASS": 5,
+      "FINDING": 1,
+      "BLOCKED": 15
+    },
+    "technical": {
+      "keys": 629,
+      "PASS": 77,
+      "FINDING": 23,
+      "BLOCKED": 529
+    },
+    "projection_parallel": {
+      "PASS": 4990,
+      "FINDING": 3017,
+      "BLOCKED": 529,
+      "N/A": 236
+    },
+    "central_excluded": "A01-P001/K08",
+    "open_by_priority": {
+      "P1": 32,
+      "P2": 103,
+      "P3": 116,
+      "P4": 278
+    },
+    "p1": {
+      "D1": 6,
+      "D2": 18,
+      "D3": 2,
+      "D4": 2,
+      "D5": 3,
+      "D6": 1
+    },
+    "s8_overlap": [
+      "A21-P016/K06",
+      "A22-P022/K11"
+    ],
+    "groups": [
+      {
+        "scope": "Inventar",
+        "commit": "f30ec768e21f7ad354539c11e87859a357c37145",
+        "reviewer": "qa",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "scope": "A T01/T04, B T02, Hauptagent T03 und A23, SRI, P126 korrigiert und Git-Retry",
+        "commit": "d415b62c14e1b1256f5de2108f259c74711e2386",
+        "reviewer": "qa",
+        "result": "CROSS_CHECKED"
+      },
+      {
+        "scope": "Recovery und übrige S8-Proben",
+        "commit": "2a44630baffbfb3715af6ecdd1c77055afa5fb43",
+        "reviewer": "qa",
+        "result": "CROSS_CHECKED"
+      }
+    ],
+    "status": "PENDING_REVIEW",
+    "evidence": "replay-r7.md",
+    "limits": "Vorschläge am D-Baum, keine Originalhistorie, Betriebsabnahme oder zentrale Übernahme. 529 technische Fragen offen. Übernahmebedingungen pro Schlüssel in results.csv."
   }
 }
