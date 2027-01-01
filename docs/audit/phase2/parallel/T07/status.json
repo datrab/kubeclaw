@@ -14,53 +14,92 @@
   "packages": [
     {
       "id": "A23-P004",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P004.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "64097ddfa4b40211ca51ef6f1f8cf9a5e18b948d",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "64097ddfa4b40211ca51ef6f1f8cf9a5e18b948d",
+        "result": "CROSS_CHECKED",
+        "scope": "8 OIDs, 3 Einheiten, 36 K und 6 Findings. Gzip, 597 Mitglieder, Digest/Kürzung, 305 GVK, ENOENT→0, 4 Vendor-Tests, Helm show chart 5/5, GitOps und S5/T06. Keine neue externe Beschaffung, kein Rollout, nicht alle Snapshot-Feldableitungen erneut."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P004.md"
       ]
     },
     {
       "id": "A23-P005",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P005.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "64097ddfa4b40211ca51ef6f1f8cf9a5e18b948d",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "64097ddfa4b40211ca51ef6f1f8cf9a5e18b948d",
+        "result": "CROSS_CHECKED",
+        "scope": "8 OIDs, 3 Einheiten, 36 K und 6 Findings. Gzip, 597 Mitglieder, Digest/Kürzung, 305 GVK, ENOENT→0, 4 Vendor-Tests, Helm show chart 5/5, GitOps und S5/T06. Keine neue externe Beschaffung, kein Rollout, nicht alle Snapshot-Feldableitungen erneut."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P005.md"
       ]
     },
     {
       "id": "A23-P008",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P008.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "64097ddfa4b40211ca51ef6f1f8cf9a5e18b948d",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "64097ddfa4b40211ca51ef6f1f8cf9a5e18b948d",
+        "result": "CROSS_CHECKED",
+        "scope": "8 OIDs, 3 Einheiten, 36 K und 6 Findings. Gzip, 597 Mitglieder, Digest/Kürzung, 305 GVK, ENOENT→0, 4 Vendor-Tests, Helm show chart 5/5, GitOps und S5/T06. Keine neue externe Beschaffung, kein Rollout, nicht alle Snapshot-Feldableitungen erneut."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P008.md"
       ]
     },
     {
@@ -129,36 +168,62 @@
     },
     {
       "id": "A23-P036",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P036.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "907a5ff470cd85c9194378c9aab33ea83819e98c",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "907a5ff470cd85c9194378c9aab33ea83819e98c",
+        "result": "CROSS_CHECKED",
+        "scope": "5 OIDs, 2 Einheiten, 24 K. Renderer Defaults und Ablehnung, 159 Zeilen und 141 Anker, 39 Status-IDs, Regeneration, ENOENT 15/15 und korrigiert grün 15/15. Kein historischer Fullbuild oder Live/CI, keine Wiederholung aller historischen Einzelverweise."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P036.md"
       ]
     },
     {
       "id": "A23-P052",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P052.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "907a5ff470cd85c9194378c9aab33ea83819e98c",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "907a5ff470cd85c9194378c9aab33ea83819e98c",
+        "result": "CROSS_CHECKED",
+        "scope": "5 OIDs, 2 Einheiten, 24 K. Renderer Defaults und Ablehnung, 159 Zeilen und 141 Anker, 39 Status-IDs, Regeneration, ENOENT 15/15 und korrigiert grün 15/15. Kein historischer Fullbuild oder Live/CI, keine Wiederholung aller historischen Einzelverweise."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Grenzen und Folgefragen siehe A23-P052.md"
       ]
     },
     {
@@ -358,5 +423,5 @@
       ]
     }
   ],
-  "next_step": "A23-P004 A23-P005 A23-P008 A23-P022 A23-P034 A23-P036 A23-P052 A23-P058 A23-P073 A23-P079 A23-P105 A23-P109 A23-P113 A23-P114 A23-P128"
+  "next_step": "A23-P022 A23-P034 A23-P058 A23-P073 A23-P079 A23-P105 A23-P109 A23-P113 A23-P114 A23-P128"
 }
