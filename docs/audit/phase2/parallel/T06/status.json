@@ -1,0 +1,291 @@
+{
+  "strand": "T06",
+  "assignment": "docs/audit/phase2/auftraege/A23.md",
+  "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "product_revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t06",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "gate": "297/297. A01 2 REVIEWED, A09 15, A21 123, A22 157 CROSS_CHECKED. Einzelvergleich inkl. Belegcommit und Bericht. Alle 18 Pins bei Eingang unverändert. Keine Addition S6–8. main 39 Pfade abweichend inkl. GitOps und Native Worker, keine Übertragung auf D.",
+  "pins": {
+    "S1": "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+    "S2": "6b644b6e15077df8999b29751d6e81c62560f827",
+    "S3": "9c66b7efaf47949de257775dee3224b9e8411854",
+    "S4": "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+    "S5": "80cc714b450ad4f40fc7961d9dec059f6cc9b333",
+    "S6": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
+    "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
+    "T01": "5060d88cfb6173c56e55f4929322778ed83cd47f",
+    "T02": "a199a547b7ac12b9827a281c43b3e72a5d987108",
+    "T03": "82f924426cbdc99425db01cf7295c5a0c80981e8",
+    "T04": "3434e0b42a6b8949f011101ebb8ad80e5d1be715",
+    "T05": "724bc2d464c5da4543f983a2624f27f32b7ef3f5",
+    "T06": "e021e2f4a5ea76602c8697ad3b40b1cecd4f8e28",
+    "T07": "61f61f63e0d92313b5f3675cf8daa67c354ad0a2",
+    "T08": "0f28e69ff0505fb99766a6c24d2298c401bd1ca4",
+    "T09": "6bdd3aa388777b0e01221fbad93e1c76ec9e49c1",
+    "T10": "80946ff4434aaa157401b37d50a53047f7eb1a34"
+  },
+  "authors": {
+    "alpha": "014 017 043 050 060 067",
+    "beta": "100 103 115 125 131 132",
+    "root": "072 078 092 093 097"
+  },
+  "packages": [
+    {
+      "id": "A23-P014",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P014.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P017",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P017.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P043",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P043.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P050",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P050.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P060",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P060.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P067",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P067.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P072",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P072.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P078",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P078.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P092",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T06/A23-P092.md",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "restfragen": [
+        "Direkte externe Verbraucher vor Ablösung klären"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "0f0842c387f591e37d84ba76244ce0d17be53575",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 4 OIDs, 12 Einheiten, Register, Referenzen. P092 Rezepte/Closure/Globs, Quotierung, Harness 0/11. P125 6/9 Pins, D 0/7, Mischfixture 6/6. P131/132 Statusprüfung, Kollisionsannahme, fehlende Abhängigkeit abgewiesen, prioritätsblinde Ausgabe, Pfadkorrektur 15/15. Keine vollständige Wiederholung von 59 Tests, 345 purposeInputs, 129 historischen Abrufen oder Abbruchsimulation."
+      },
+      "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
+    },
+    {
+      "id": "A23-P093",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P093.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P097",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P097.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P100",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P100.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P103",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P103.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P115",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T06/A23-P115.md",
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": null,
+      "evidence_commit": null
+    },
+    {
+      "id": "A23-P125",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T06/A23-P125.md",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "restfragen": [
+        "Externe Discovery-Verbraucher"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "0f0842c387f591e37d84ba76244ce0d17be53575",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 4 OIDs, 12 Einheiten, Register, Referenzen. P092 Rezepte/Closure/Globs, Quotierung, Harness 0/11. P125 6/9 Pins, D 0/7, Mischfixture 6/6. P131/132 Statusprüfung, Kollisionsannahme, fehlende Abhängigkeit abgewiesen, prioritätsblinde Ausgabe, Pfadkorrektur 15/15. Keine vollständige Wiederholung von 59 Tests, 345 purposeInputs, 129 historischen Abrufen oder Abbruchsimulation."
+      },
+      "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
+    },
+    {
+      "id": "A23-P131",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T06/A23-P131.md",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [],
+      "restfragen": [
+        "Gemeinsame ID-Prüfung"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "0f0842c387f591e37d84ba76244ce0d17be53575",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 4 OIDs, 12 Einheiten, Register, Referenzen. P092 Rezepte/Closure/Globs, Quotierung, Harness 0/11. P125 6/9 Pins, D 0/7, Mischfixture 6/6. P131/132 Statusprüfung, Kollisionsannahme, fehlende Abhängigkeit abgewiesen, prioritätsblinde Ausgabe, Pfadkorrektur 15/15. Keine vollständige Wiederholung von 59 Tests, 345 purposeInputs, 129 historischen Abrufen oder Abbruchsimulation."
+      },
+      "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
+    },
+    {
+      "id": "A23-P132",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T06/A23-P132.md",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
+      "blocked": [],
+      "restfragen": [
+        "Statusprojektion und Abhängigkeiten"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "0f0842c387f591e37d84ba76244ce0d17be53575",
+        "result": "CROSS_CHECKED",
+        "scope": "48 Kriterien, 4 OIDs, 12 Einheiten, Register, Referenzen. P092 Rezepte/Closure/Globs, Quotierung, Harness 0/11. P125 6/9 Pins, D 0/7, Mischfixture 6/6. P131/132 Statusprüfung, Kollisionsannahme, fehlende Abhängigkeit abgewiesen, prioritätsblinde Ausgabe, Pfadkorrektur 15/15. Keine vollständige Wiederholung von 59 Tests, 345 purposeInputs, 129 historischen Abrufen oder Abbruchsimulation."
+      },
+      "evidence_commit": "0f0842c387f591e37d84ba76244ce0d17be53575"
+    }
+  ],
+  "next_step": "Offene Pakete bearbeiten und gegenprüfen",
+  "counts": {
+    "PASS": 24,
+    "FINDING": 24
+  }
+}
