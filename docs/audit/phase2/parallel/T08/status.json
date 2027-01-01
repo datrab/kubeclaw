@@ -39,17 +39,32 @@
     },
     {
       "id": "A23-P012",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P012.md",
-      "criteria": [],
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "IMPROVE. Fünf schmale Rollen und echte Ablehnungsproben erhalten. Handgepflegte Zähler durch Verweis auf geprüfte Manifeste ersetzen. Ergänzend I als Regression des Paketvertrags übernehmen. Offen bleibt, ob providerspezifische Blockierbedingungen künftig beim Anbieter validiert werden können, ohne die Host-Abnahme abzugeben. Keine Architekturentscheidung."
+      ],
+      "evidence_commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
+        "result": "CROSS_CHECKED",
+        "scope": "15 OIDs, 48 Urteile, 4 Findings. 68 Registrierungen und Aktivierung statisch, ACK fünf Fälle, vier Recovery-Vektoren, Dry-Run und 2× EEXIST bei unveränderter Raw-Datei und 0600. Keine erneute historische Hashrekonstruktion, Import-Child-, Live- oder Volltests."
       }
     },
     {
@@ -129,17 +144,32 @@
     },
     {
       "id": "A23-P038",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P038.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "KEEP für die Entscheidungshilfe und die kleinen Prüfvektoren A/O. Aufwand ist Aktualisierung benannter Quellidentitäten bei Änderungen. Der in Zeile 11 verlinkte Katalog hat eine eigene Wartungslücke (T08-A23-P031-F01), keine Wiederholung als neuer Fehler. Offen bleibt die reale Reconciliation beim jeweiligen Empfänger. Kein Betriebs- oder Wiederherstellungsnachweis."
+      ],
+      "evidence_commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
+        "result": "CROSS_CHECKED",
+        "scope": "15 OIDs, 48 Urteile, 4 Findings. 68 Registrierungen und Aktivierung statisch, ACK fünf Fälle, vier Recovery-Vektoren, Dry-Run und 2× EEXIST bei unveränderter Raw-Datei und 0600. Keine erneute historische Hashrekonstruktion, Import-Child-, Live- oder Volltests."
       }
     },
     {
@@ -235,32 +265,62 @@
     },
     {
       "id": "A23-P069",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P069.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "## Empfehlung und Restfrage"
+      ],
+      "evidence_commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
+        "result": "CROSS_CHECKED",
+        "scope": "15 OIDs, 48 Urteile, 4 Findings. 68 Registrierungen und Aktivierung statisch, ACK fünf Fälle, vier Recovery-Vektoren, Dry-Run und 2× EEXIST bei unveränderter Raw-Datei und 0600. Keine erneute historische Hashrekonstruktion, Import-Child-, Live- oder Volltests."
       }
     },
     {
       "id": "A23-P076",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P076.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "## Empfehlung und Restfrage"
+      ],
+      "evidence_commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "3f05c4f6d21333a4317a1f001bcec8de83aa0e99",
+        "result": "CROSS_CHECKED",
+        "scope": "15 OIDs, 48 Urteile, 4 Findings. 68 Registrierungen und Aktivierung statisch, ACK fünf Fälle, vier Recovery-Vektoren, Dry-Run und 2× EEXIST bei unveränderter Raw-Datei und 0600. Keine erneute historische Hashrekonstruktion, Import-Child-, Live- oder Volltests."
       }
     },
     {
@@ -340,7 +400,7 @@
     },
     {
       "id": "A23-P107",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/T08/A23-P107.md",
       "criteria": [],
       "blocked": [],
