@@ -37,5 +37,11 @@
       }
     }
   ],
-  "next": "Unabhängige Gesamtprüfung am Statuscommit"
+  "next": null,
+  "final_review": {
+    "reviewer": "review",
+    "commit": "729687ae768bfc8748d509760bb132ffcf200c7e",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle sechs Dateien, fünf Belegdateien unverändert. Originalregister und Status, 110 Einheiten, zwölf Kriterien (K01 und K10 PASS, sonst FINDING), fünf Befunde, keine Blockaden. OID, Umfang, H/D-Feldvergleich, 106 Matrixzeilen, 10’316 Verweise, Helm-Typunterschied, Buster-Ablehnung und Ressourcen sowie 144 statt 93 Boolesche Einträge erneut bestätigt. AX41, Reader-Einzelproben, Bundle und weitere Helm-Gegenproben aus der unveränderten Paketprüfung übernommen. Vollständiger Reader-Build, Helm-Profilserie, Authority-Hashes, Inventargenerierung und alle API-Zeilennachweise nicht vollständig wiederholt. Keine Live-Qualifikation."
+  }
 }
