@@ -12,17 +12,32 @@
   "packages": [
     {
       "id": "A23-P007",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P007.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P007.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
@@ -72,92 +87,182 @@
     },
     {
       "id": "A23-P032",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P032.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P032.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
       "id": "A23-P039",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P039.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P039.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
       "id": "A23-P047",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P047.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P047.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
       "id": "A23-P049",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P049.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P049.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
       "id": "A23-P056",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P056.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P056.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
       "id": "A23-P065",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P065.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P065.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
@@ -177,7 +282,7 @@
     },
     {
       "id": "A23-P080",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "report": "docs/audit/phase2/parallel/T04/A23-P080.md",
       "evidence_commit": null,
       "criteria": [],
@@ -251,5 +356,5 @@
       }
     }
   ],
-  "next_step": "P039 Quellabgleich abschliessen"
+  "next_step": "Unabhängige Prüfung und Abschluss offener Pakete"
 }
