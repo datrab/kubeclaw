@@ -204,23 +204,63 @@
     },
     {
       "id": "A23-P093",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P093.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Go-Pins und GitOps-Zeugen gemeinsam qualifizieren"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "6dc838722e94ea2827ca7e6e4140f7eac1dc6cf8",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Kriterien, 3 OIDs, 2 Einheiten, Register. Go 1.26.5 Direktbuild, 18+7 gleiche Operationen, vier unknown, [], Exit 2/3 reproduziert. GitOps 49/71, 13/13 Payloads, Ablehnung applications.yaml. Probe39 fünf Abweichungen, ConfigMap und Job samt Helper zur Aufnahme, Ablehnung versions.json und Fremdquittung, 1/7. Timeout-Verweis P092-F02 belegt. Keine zweite 1.27.5-Binärreproduktion oder externe Ausführung."
+      },
+      "evidence_commit": "6dc838722e94ea2827ca7e6e4140f7eac1dc6cf8"
     },
     {
       "id": "A23-P097",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P097.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Aktuelle Bindung getrennt vom historischen Zeugnis prüfen"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "6dc838722e94ea2827ca7e6e4140f7eac1dc6cf8",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Kriterien, 3 OIDs, 2 Einheiten, Register. Go 1.26.5 Direktbuild, 18+7 gleiche Operationen, vier unknown, [], Exit 2/3 reproduziert. GitOps 49/71, 13/13 Payloads, Ablehnung applications.yaml. Probe39 fünf Abweichungen, ConfigMap und Job samt Helper zur Aufnahme, Ablehnung versions.json und Fremdquittung, 1/7. Timeout-Verweis P092-F02 belegt. Keine zweite 1.27.5-Binärreproduktion oder externe Ausführung."
+      },
+      "evidence_commit": "6dc838722e94ea2827ca7e6e4140f7eac1dc6cf8"
     },
     {
       "id": "A23-P100",
@@ -345,7 +385,7 @@
   ],
   "next_step": "Offene Pakete bearbeiten und gegenprüfen",
   "counts": {
-    "PASS": 52,
-    "FINDING": 32
+    "PASS": 63,
+    "FINDING": 45
   }
 }
