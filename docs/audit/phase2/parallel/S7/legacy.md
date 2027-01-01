@@ -157,3 +157,68 @@ D · `scripts/cleanup-consolidated-branches.py:18-28` · `scripts/pipeline-unit-
 **Aufbewahrung und Rücknahme.** .github/workflows/publish-image-receipts.yaml:49–61 bewahrt Imagequittungen als Release über die CI-Artefaktfrist hinaus. Daraus folgt keine Frist für gerenderte Dateien. scripts/gitops-rollback.mjs:14–50 erlaubt previous über die erste Elternlinie oder einen expliziten Vorfahren mit abweichender Auswahl. Er prüft Scope und unveränderte Quittung samt drei Manifesten in HEAD. scripts/gitops.mjs:34–41 prüft zusätzlich den Chart. Ein früherer Stand ist kein Gesundheitsnachweis. Weder ein verbindliches Zeitfenster noch die Zahl der weiterhin zugesagten Ziele ist aus diesen Verträgen ableitbar.
 
 **Offene Entscheidung zu L10/L11.** Vor einer Bereinigung muss der Betreiber das Rückkehrfenster und seine externen Nachweispflichten festlegen. Je Ziel sind aktive und manuelle Pfade, Baselines, Codearchive, Images, Chartstand, Datenkompatibilität und Restore-Dauer gegen eine isolierte Wiederherstellung zu prüfen. Auch ein nicht aktuell gewählter Pfad bleibt bis zur Klärung geschützt. Erst die Differenz zum vollständig belegten Bedarf ist ein möglicher Entfernungskandidat. Kein Manifest wurde entfernt.
+
+## L14 · Zweiten Resolver für Review-Verzeichnisse ablösen
+
+**REMOVE** · S6 D1/D3
+
+**D und bestätigte Beobachtung.** Core und Skripte suchen denselben Run. v2 hat Vorrang, bei r:x und r_x entscheidet ein 28-Byte-Journal richtig. Nur Core mit explizitem Limit 16 verweigert. Fehlendes Journal sperrt, defektes oder übergrosses kann zu v2 führen. Heartbeat kann trotz neuer Samples veraltet sein.
+
+`scripts/lib/repository-review-run-root.mjs:8–65` · `skills/nova/core/execution/run-root.ts:8–76` · `scripts/supervise-repository-review.mjs:210–217,247` · `scripts/repository-review-status.mjs:55–75,117,152` · `scripts/lib/repository-review-supervisor-heartbeat.mjs:47–70`  
+R3S5/A11-P002.md:7–17,28 S5-A11-P002-F01 S5-A11-P002-F02 S5-A11-P002-F03
+
+**Vorschlag.** Ausschliesslich die Skriptkopie zur Entfernung vormerken. Ein gemeinsamer Resolver mit explizitem Budget für Status, Supervisor und Core reduziert doppelte Pflege. IDs und Journalzugriff erhalten. Samples nach Run, Attempt und Sequenz abgleichen, nie allein zur Übernahme nutzen.
+
+**Abnahme und Rückweg.** AC2-B mit Kollision, 16/28/262181 Bytes, fehlenden und defekten Einträgen über beide CLI und Recovery. Unklar sperrt. Erst nach Entscheidungsparität, bestandenem Restore, null ungeklärten Läufen und null Direktimporten Kopie entfernen. Bei Abweichung auf gepinnten Leser und schreibgeschützten Snapshot zurück.
+
+## L15 · Produktive Altjournalbereinigung und historische Testdaten
+
+**VERIFY** · S6 D2/D3/D5
+
+**D und bestätigte Beobachtung.** Der Buster-Schalter ist verdrahtet. Eine fehlerhafte leere Liste kann die Datensatzprüfung vor unlink umgehen, keine beobachtete Löschung. Dagegen erhalten historische Profile wertvolle Ablehnungen gegen Registry-Wechsel. Falsche Länge fiel auf, fünf gleiche Provenienzeinträge bestanden. Unicode verhält sich je Locale verschieden.
+
+`skills/buster/engine/test-gates/discard-legacy-journal.ts:37–48,105–134` · `skills/buster/engine/test-gates/production.ts:216–221` · `my-values/buster-values.yaml:98–99` · `tests/verification/reliability/runtime-dispatch-native-profile.test.mjs:45–68` · `tests/verification/reliability/fixtures/legacy-transport-profile/provenance.json:1–7` · `tests/fixtures/runtime-regressions/provenance.json:1–41`  
+R3S5/A12-P004.md:19–26 S5-A12-P004-F01 S5-A12-P004-F02 S5-A12-P004-F03 · R3T03/A22-P157.md:16–33 T03-A22-P157-F01 · R3T05/A22-P154.md:9–13 T05-A22-P154-F01 · R3T03/A22-P079.md:21–27 T03-A22-P079-F01
+
+**Vorschlag.** Altdaten vor jeder Bereinigung strikt parsen und zuordnen. Regressionsdaten als passive Vektoren behalten. Ein aktiver Kompatibilitätszweig braucht einen nachgewiesenen Leser. Bei Browserverteilung nur gleiche Reihenfolge teilen, Abbruchzeitpunkt separat spezifizieren.
+
+**Abnahme und Rückweg.** AC04-B ohne Löschung mit defekten Kommas, AC79-A/B mit vertauschtem, fehlendem und wiederholtem Blob sowie AC154-B in en/sv. Exakte Menge aus Revision, Pfad, Blob und Schema verlangen. Vor Ausstieg null offene Snapshots und belegter Restore, bei Drift Originalbytes zurück und Bereinigung sperren.
+
+## L16 · Verwaiste Baselines und selbstbestätigende Parität
+
+**REWRITE** · S6 D6
+
+**D und bestätigte Beobachtung.** 22 fehlende Architekturpfade in Traceability, fünf zusätzliche Erstlesequellen bei HTTP/E2E und vier blockierte Unit/Visual-Reader betreffen die Herkunft. Zählungen nicht addieren. Separat bestehen leere Ersatzdaten oder fehlende Beweise. Beim Ledger scheitert der einzelne Verlust, gemeinsamer Verlust kann bestehen. Der strengere Migrationspfad setzt weitere Eingaben voraus.
+
+`tests/verification/contracts/check-pipeline-test-gate-traceability.mjs:4–27` · `tests/verification/contracts/check-pipeline-e2e-baseline.mjs:1–4` · `tests/verification/contracts/check-pipeline-unit-parity-ledger.mjs:1–57` · `tests/verification/contracts/check-pipeline-visual-parity.mts:1–5` · `scripts/check-suite-parity-ledger.mjs:10–18,40–47,69` · `scripts/check-suite-migration-workflow.mjs:155–180`  
+R3T01/A22-P085.md:20–26 T01-A22-P085-F01 T01-A22-P085-F02 · R3T05/A22-P090.md:19–25 T05-A22-P090-F01 T05-A22-P090-F02 · R3T06/A22-P091.md:27–29 T06-A22-P091-F01 T06-A22-P091-F02 · R3T05/A22-P008.md:14–20 T05-A22-P008-F01 T05-A22-P008-F02 T05-A22-P008-F03 · R3T03/A22-P086.md:31–35 T03-A22-P086-F01
+
+**Vorschlag.** Nur den Paritätsentscheid neu formulieren. Die frühere Referenz und die beobachtete Auswahl können zusammen verschwinden, ein weiterer Dateiexistenztest löst das nicht. Unabhängig freigegebene Fall-IDs und Erwartungen vor dem Build versionieren, Runner liefert Ist. Schema- und Providerproben separat erhalten.
+
+**Abnahme und Rückweg.** AC008-A–D und AC091-1–3 mit Soll A, A samt Proof, fehlendem Proof, doppeltem A, 0/0 und fehlender Quelle. Nur der belegte Fall besteht. Alle npm-Leser erst nach vollständiger Zuordnung wechseln. Bei Differenz Originalledger zur Diagnose, kein automatisches Erzeugen leerer Baselines.
+
+## L17 · Quellpin der Evidence Discovery
+
+**VERIFY** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** T02 und T04 treffen denselben Loader, sieben von acht Quellen stimmen. Nach einzelner Pinänderung in Kopie neun von neun unter Node 26. Unter 24 grüner Driftfall und vier erkannte Mutationen, aber zwei rote YAML-Marker im Teilprotokoll. Kein Nachweis einer Ursache in der Node-Version.
+
+`tests/verification/helpers/observed-evidence-discovery.mjs:9–68` · `tests/verification/integration/evidence-discovery-adapter.test.mts:22–121` · `skills/buster/engine/test-gates/provider-loader.ts:1–35`  
+R3T02/A22-P127.md:19–28 T02-A22-P127-F01 · R3T04/A22-P128.md:11–29 T04-A22-P128-F01
+
+**Vorschlag.** Buster verantwortet Loader, unabhängige Abnahme den erwarteten Stand. Nicht automatisch aus dem aktuellen Quelltext genehmigen. Erkennung tatsächlicher Byteänderung erhalten.
+
+**Abnahme und Rückweg.** Je Version kalt und warm YAML/JSON × selected/error × vollständig/Verlust. Capture vor Store mit ausgelieferten Bytes vergleichen und bis Prozessende mutieren. Erst bei erklärten Markern und allen korrekten Ablehnungen Pin freigeben. Bis dahin alten Sollwert erhalten.
+
+## L18 · Toolchain und Testversionen
+
+**REFACTOR** · S6 D4/D6
+
+**D und bestätigte Beobachtung.** Test erwartet kubectl 1.35.6 gegenüber 1.35.12 in der Versionsquelle. Go 1.27.5 ergab bei gleichem CLI-Quellhash einen anderen Binärhash als der Pin. Separat entwertet optimiertes Python Assertions in zwei Prüfungen, darunter 31 gemeldete Erfolge trotz Mutation.
+
+`versions.json:13,27,30` · `scripts/tests/buster-authored-unknown-field.test.mjs:24,39–40,60–61` · `scripts/docs-prepare-go-parsers.mjs:16–29` · `scripts/docs-prepared-go-parsers.mjs:1–30` · `scripts/tests/docs_cli_go_test.py:1–27` · `scripts/tests/docs_cli_python_test.py:1–30`  
+R3T01/A22-P015.md:10–16 T01-A22-P015-F01 T01-A22-P015-F02 T01-A22-P015-F03 · R3T04/A22-P026.md:28–30 T04-A22-P026-F01 · R3T04/A22-P028.md:17–21 T04-A22-P028-F01 T04-A22-P028-F02 · R3T10/A22-P029.md:7–16 T10-A22-P029-F01
+
+**Vorschlag.** D09 um Plattform und Toolchain je Buildquittung ergänzen. Gemeinsames Versionssoll, unabhängig genehmigte Ausgabe. Syntaxauswertung ohne Quellausführung und Negativfälle unbekannter Felder erhalten. Prüfungen brauchen explizite Fehler und Fristen.
+
+**Abnahme und Rückweg.** AC026-B zweimal sauber pro Plattform bauen, Version und Hash einzeln ändern. AC028 und AC-029-M normal und optimiert mit falscher Erwartung ausführen. Kein grüner Mutant. Bei Drift auf belegtes Versionspaar zurück und neue Artefakte sperren.
