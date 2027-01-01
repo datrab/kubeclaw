@@ -1,5 +1,8 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
 A23-P009,A23,docs,2,303,37540,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P009.md,Siehe status.json und Bericht
 A23-P016,A23,docs/extend/deep-guides,3,627,47407,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P016.md,Siehe status.json und Bericht
+A23-P023,A23,docs/extend/plugin-catalogue,12,2144,122454,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P023.md,Siehe status.json und Bericht
+A23-P051,A23,docs/runtime,1,84,4557,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P051.md,Siehe status.json und Bericht
+A23-P089,A23,scripts,4,743,36965,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P089.md,Siehe status.json und Bericht
 A23-P116,A23,scripts/docs,2,134,23301,STANDARD,1,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P116.md,Siehe status.json und Bericht
 A23-P117,A23,scripts/docs,1,742,186836,SLICE,2,REVIEWED,A01 A09 A21 A22,K01-K12,phase2/parallel/T05/A23-P117.md,Siehe status.json und Bericht
