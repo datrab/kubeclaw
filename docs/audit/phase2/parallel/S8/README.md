@@ -1,3 +1,50 @@
+# S8 · Runde 3 · Qualität der Parallelprüfungen und alle N/A
+
+**234 von 253 Ausschlüssen bleiben im jeweils begründeten Umfang bestehen. Für 17 fehlt ein erforderlicher Nachweis, zwei betreffen einen beobachteten Fehler.** Diese 19 enthalten fünf ältere Vorschläge. Neu sind 14 Korrekturen von N/A und eine eng begrenzte Bestätigung eines vormals blockierten Übergangs. [Abweichungen.csv](Abweichungen.csv) enthält die bisherigen 15 Vorschläge unverändert und 15 zusätzliche. Kein Originalurteil wurde umgebucht.
+
+## Bilanz der Originalurteile
+
+| Gruppe | Pakete | K-Werte | PASS | FINDING | BLOCKED | N/A |
+|---|---:|---:|---:|---:|---:|---:|
+| Bisher parallel | 353 | 4’236 | 2’382 | 1’236 | 468 | 150 |
+| A10–A14 | 67 | 804 | 371 | 375 | 38 | 20 |
+| A22 | 157 | 1’884 | 1’115 | 589 | 99 | 81 |
+| Parallel | 577 | 6’924 | 3’868 | 2’200 | 605 | 251 |
+| Zentral A01–A02 gemäss 2.2.1 | 9 | 108 | 74 | 31 | 1 | 2 |
+| N/A-Prüfmenge | 586 | 7’032 | 3’942 | 2’231 | 606 | 253 |
+
+Die 224 neuen Pakete umfassen 1’421 Dateien, insgesamt parallel 3’328. 1’486 neue PASS sind im jeweils abgegrenzten Berichtsumfang vertretbar. Die fachliche Wiederholung war risikobasiert. Aus einer positiven Aussage über Teilfunktionen folgt kein VERIFIED für das Gesamtpaket. A23 ist ausgeschlossen.
+
+## Was geändert werden sollte
+
+| Kriterium | N/A original | bestätigt | BLOCKED vorgeschlagen | FINDING vorgeschlagen |
+|---|---:|---:|---:|---:|
+| K02 | 6 | 6 | 0 | 0 |
+| K04 | 1 | 1 | 0 | 0 |
+| K06 | 68 | 68 | 0 | 0 |
+| K07 | 10 | 10 | 0 | 0 |
+| K08 | 45 | 40 | 4 | 1 |
+| K09 | 109 | 99 | 9 | 1 |
+| K12 | 14 | 10 | 4 | 0 |
+
+- **P1 vor Übernahme.** Verlorene Quittungen erfordern einen Vergleich von Git-Stand, Journal und fachlichem Ergebnis vor dem nächsten Versuch. A22-P077 erzeugt bei direkter Wiederholung einen zweiten Commit. K06 bleibt für den realen Wiederanlauf BLOCKED. Bei P091 und P106 kann eine leere Pflichtmenge erfolgreich erscheinen, bei P094 ein Timeout als erwartete Ablehnung. P107 zeigt widersprüchliche Capability-Ergebnisse, P128 eine abweichende Loader-Bindung. Konkrete Proben und Grenzen stehen in B und C. Übernommene Prioritäten bezeichnen die jeweiligen Befunde.
+- **P022 K09 und K11 getrennt entscheiden.** TERM kann eine temporäre Values-Datei hinterlassen. Das ist ein beobachteter Bereinigungsfehler. Gleichzeitig bestätigen sieben Originalfälle den zuvor offenen Übergang mit js-yaml 4.3.3. Die Mutation vertauschter Parameter bleibt unentdeckt. K11 nur für diese Bibliotheksübergabe auf PASS setzen. K10 bleibt FINDING. Keine produktive Ausführung.
+- **Fristen gehören zum Ausführungspfad.** Bei P037 sind 20 MiB eine Ausgabegrenze. Bei P077 gilt die Jobfrist ausserhalb des blockierenden Git-Aufrufs. A09-P010 und P008 lesen wachsende Dateimengen in den Speicher. Einen erfolgreichen kleinen Lauf und die äussere CI-Frist nicht auf Speicher, Kindende oder Wiederaufnahme übertragen. Eine fehlende Zielzahl genügt nicht zum Ausschluss. Für P054 bleibt die Ressourcengrenze der historischen Mutationsprüfung bei vollständigem Input offen, selbst wenn der heutige Aufruf vor mkdtemp scheitert.
+- **KEEP mit Abnahmebedingung.** Bewahren würde ich die kleinen kontrollierten Vertragsvektoren, getrennte Negativfälle und belegte Diagnosepfade. Für eine Übernahme braucht jeder Test eine unabhängige Erwartung, vollständige Pflichtfallliste, Lauf- und Revisionsbindung sowie einen endlichen Ausstieg. Den Eigentümer am bestehenden Aufrufer belassen. S6 zu ausgelöster Wirkung und S7 zur Zuordnung von Modul, Integration und Test sind hier Entscheidungshilfen. Keine pauschale Migration in neue Jobs oder neue Dienste. Historische Quellen nur mit benanntem Leser und Wiederherstellungsbedarf fortführen.
+- **Vergleich.** A10–A14 prüfen überwiegend Übergaben aktiver Adapter. T01–T05 enthalten neben Prozess- und Auswahlprüfungen viele passive Fixtures. T06–T10 kombinieren historische Prüfer, Generatoren und reale Adapter. Entsprechend unterscheiden sich die Nachweispflichten. Ein Archiv kann über Dateibindung ausreichend geprüft sein. Ein ausführbarer Kontrollpfad benötigt passende Fehler-, Abbruch- und Endzustandsbelege. Der wiederkehrende methodische Fehler ist die Übertragung eines eng bestandenen Teilvergleichs auf eine grössere Aussage. Für Folgeaufträge Status und Reichweite gemeinsam exportieren, Pflichtmenge und tatsächlich ausgeführte Fälle vergleichen und Abbruchursache, Versuch, verbleibende Prozesse und nächsten sicheren Schritt protokollieren.
+
+## Register und Nachweise
+
+- [Feste Quellen](R3-Revisionen.json) und [Integritätsregister](integrity.csv). Produkt D, main 09a8fe8d separat. Der zentrale Sollbaum aus 3’896 Modus-, Pfad- und OID-Einträgen ergibt ed0a3973006d3eae9af490a58d2c426bcb603e4b wie progress.json. Alle 1’421 neuen Zuordnungen in den Teilinventaren und Berichten gegen diesen Bestand geprüft. Direkter Dateiabgleich ergänzend, bei den drei Binärpfaden Packages.gz, pgdg.gpg und home-desktop.png beruht der globale Vergleich auf dem Baum. 224 von 224 Berichten am Beleg und Pin identisch, 110 unterschiedliche Belegcommits. Review-Commit und Ergebnis stimmen. Das belegt keine persönliche Identität der früheren Prüfer.
+- [Alle 2’688 neuen Urteile](R3-Kriterien.csv) mit Berichtzeile und Belegcommit. Die gleichnamige Paketdatei liegt beim jeweiligen Strang. 422 lokale Befunde, davon 45 P1, 321 P2 und 56 P3. 299 FINDING-Zellen sind aus der gleichpaketigen check-Spalte allein nicht ableitbar. Die CSV ergänzt ausgeschriebene lokale IDs im Zellentext. Gemeinsame, zentrale und abgekürzte Verweise im Bericht mitlesen. Alle 20 nichtleeren issue_id-Einträge haben einen lokalen Bezug. DELIVERY-E2E-001 ist über zehn T-Register genau ein offener Vorgang.
+- **Registerzeitpunkt.** Bei S2 lagen die 20 neuen Befundzeilen noch nicht an den 13 einzelnen Berichtscommits vor. Die separaten Registerstände 4caff2b5, fbcbe1c6, d04f4342, 1d3e885c, f9a207a4 und 53db3b47 enthalten die zum Pin passenden Zeilen. T02 präzisierte bei elf Paketen das evidence-Feld auf den Pfad mit gleichem Dateinamen. Die übrigen verglichenen paketbezogenen Befundzeilen entsprechen dem Belegstand. Künftig Bericht und Register gegen denselben Stand prüfen oder beide Referenzen verbindlich speichern.
+- [253 N/A-Einzelentscheidungen](R3-NA.csv) gegen CHECKLIST.md und D, einschliesslich Originalbeleg, Verbraucher, Anwendbarkeit, Vorschlag und verbleibendem Nachweis. Z bezeichnet die zentrale Prüfung. Bei Mehrdateienpaketen ist der Paketeinstieg eine Orientierung, die im Codebeleg genannte Funktion bestimmt den Prüfort. Die früheren Belegtabellen bleiben historisch erhalten.
+- [Teil A](R3-QA-A.md) von qa_a deckt 67 neue Pakete und 90 N/A ab. [Teil B](R3-QA-B.md) von qa_b umfasst 79 neue Pakete und 133 N/A. [Teil C](R3-QA-C.md) der Hauptprüfung umfasst 78 neue Pakete und 30 N/A sowie zusätzliche kritische Kontrollläufe. Die Hauptprüfung führte alle Register und Querverweise zusammen. review3 prüft unabhängig Soll, Gruppen und die Gesamtlieferung. Massgeblich ist das separate Schlussprotokoll R3-Schlusspruefung.md am geprüften Stand. Keine Konsolidierung mit neuen S6/S7-Ergebnissen.
+
+---
+
+## Archiv der Runden 1 und 2
+
 # S8 · Runde 2 · Projektplanung, CI und Releases
 
 **138 zusätzliche Pakete mit 670 Dateien und 1’656 Originalurteilen sind vollständig zugeordnet. Zwei Bewertungen sollten geändert werden.** Die Gegenprüfung der Berichte trägt keine Freigabe für einen produktiven Rollout. Die 215 Pakete aus [Runde 1](https://github.com/datrab/kubeclaw/tree/ba7f6e2972aaeea6eed6bd9d5abb22028da866b9/docs/audit/phase2/parallel/S8) sind übernommen.
