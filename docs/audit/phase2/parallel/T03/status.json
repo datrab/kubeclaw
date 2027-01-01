@@ -158,19 +158,32 @@
     },
     {
       "id": "A23-P066",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P066.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**IMPROVE.** Bestehende Parser-, Journal- und Ingress-Proben erhalten. Nova-Verantwortliche sollten das aktuelle Payload-Paar und den Quittierungsausfall nach Commit in der Anleitung verankern. Host- und Adapterverantwortliche sollten Registrierungstest, Chat-Abschluss, Observer-Start und terminalOnly neben den jeweiligen Grenzen dokumentieren. Eine weitere gemeinsame Dispatch-Abstraktion würde die verschiedenen Wiederanlaufregeln verdecken. Offen bleiben echte Zustellung, Reconciliation und Live-Konnektivität. Weder Nova noch eine Pipeline wurde gestartet."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
+        "result": "CROSS_CHECKED",
+        "scope": "48 K, 10 OIDs, 9 IDs. P066 152 Links, Korrektur 15/11, Prism-Parser, Ack und Host, terminalOnly. P098 32 Abschnitte, 391 OIDs, 19/27, 194 Stopps, isoliert 67/2/4/0, Shell 892/915, Python 61, Go Text 39/37, Graph. P106 20/26 und Map 150/183, P130 22/22, HTTP/Git und 3 Fetch-Doubles. Nicht alle Unterrezepte, vollständiger Go-AST, Observer-Last, Remote- oder Live-Läufe wiederholt."
       }
     },
     {
@@ -206,19 +219,32 @@
     },
     {
       "id": "A23-P098",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P098.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**KEEP** echte Rezeptbindung, Ablehnung beim blossen Hashwechsel und positive Kontrollvektoren. **VERIFY** vor einer Reaktivierung den Bedarf an vollständiger alter API-Generierung und alle direkten Test-, CI- und Fremdverbraucher. **REFACTOR** nur bei bestätigtem Bedarf. Ein gemeinsamer unveränderlicher Modulvektor mit Referenzen, je Produzent nur fachliche Entscheidung und ausgewählte Empfänger, abgeleitete Syntax und Pfadlisten aus D berechnen. Änderungen an gemeinsamem Code weiterhin alle betroffenen Rollen invalidieren. Gegenüber heutiger Pflege entfallen rechnerisch 3’542 wiederholte Positionen. Keine gemessene Beschleunigung. Separate Jobs, SDK oder Dienst lösen keine Zuordnungsabweichung. Vor Ablösung alte Ausgabe und negative Mutationen gegen neue Projektion vergleichen, bei Differenz alte Version für historische Belege behalten. Offen sind Verbraucher ausserhalb des Repos und die spätere native Gesamtqualifikation nach bewusster Neuprüfung. Keine Löschfreigabe."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
+        "result": "CROSS_CHECKED",
+        "scope": "48 K, 10 OIDs, 9 IDs. P066 152 Links, Korrektur 15/11, Prism-Parser, Ack und Host, terminalOnly. P098 32 Abschnitte, 391 OIDs, 19/27, 194 Stopps, isoliert 67/2/4/0, Shell 892/915, Python 61, Go Text 39/37, Graph. P106 20/26 und Map 150/183, P130 22/22, HTTP/Git und 3 Fetch-Doubles. Nicht alle Unterrezepte, vollständiger Go-AST, Observer-Last, Remote- oder Live-Läufe wiederholt."
       }
     },
     {
@@ -253,19 +279,32 @@
     },
     {
       "id": "A23-P106",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P106.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**Vorschlag.** Lease-Regeln am fachlichen Besitzer erhalten. Strukturelle Grenzen direkt vom ausgewählten Schema beziehen, nur die fachliche Semantik separat führen. Bei Wiederverwendung des alten CLI nur noch einen Linkparser verwenden, eine leere Pflichtmenge ablehnen, externe Pins getrennt prüfen und die Git-Frist am Aufrufer setzen. Vor Bereinigung direkte Testimporte und historische Wiederherstellungsanforderungen klären. Keine Aussage über Live-Admission oder einen durchgeführten Rollback."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
+        "result": "CROSS_CHECKED",
+        "scope": "48 K, 10 OIDs, 9 IDs. P066 152 Links, Korrektur 15/11, Prism-Parser, Ack und Host, terminalOnly. P098 32 Abschnitte, 391 OIDs, 19/27, 194 Stopps, isoliert 67/2/4/0, Shell 892/915, Python 61, Go Text 39/37, Graph. P106 20/26 und Map 150/183, P130 22/22, HTTP/Git und 3 Fetch-Doubles. Nicht alle Unterrezepte, vollständiger Go-AST, Observer-Last, Remote- oder Live-Läufe wiederholt."
       }
     },
     {
@@ -300,21 +339,76 @@
     },
     {
       "id": "A23-P130",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "A23-P130.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
       "open_questions": [
-        "Prüfung und Gegenprüfung abschliessen"
+        "**KEEP** lokale Vorschau und exakte Git-Prüfung mit A–C erhalten. **IMPROVE** Zweckzuordnung an der Quelle berichtigen. Keine separate Serverinfrastruktur. Offen bleibt, ob externe Primärbelege wieder ein verbindlicher CI-Schritt werden sollen. Dafür erst externe Verfügbarkeit und Gesamtlaufzeit qualifizieren."
       ],
-      "evidence_commit": null,
+      "evidence_commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
       "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "/root/review",
+        "commit": "72fb92f25c29d34a336e6f9739cf653d976dabd2",
+        "result": "CROSS_CHECKED",
+        "scope": "48 K, 10 OIDs, 9 IDs. P066 152 Links, Korrektur 15/11, Prism-Parser, Ack und Host, terminalOnly. P098 32 Abschnitte, 391 OIDs, 19/27, 194 Stopps, isoliert 67/2/4/0, Shell 892/915, Python 61, Go Text 39/37, Graph. P106 20/26 und Map 150/183, P130 22/22, HTTP/Git und 3 Fetch-Doubles. Nicht alle Unterrezepte, vollständiger Go-AST, Observer-Last, Remote- oder Live-Läufe wiederholt."
       }
     }
   ],
-  "next": "Offene Pakete gemäss Status, dann unabhängige Gesamtprüfung."
+  "next": "Unabhängige Gesamtprüfung am vollständigen Stand.",
+  "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "coverage": {
+    "packages": 12,
+    "files": 29,
+    "blocks": 43,
+    "bytes": 6790448,
+    "text_lines": 119755,
+    "criteria": {
+      "PASS": 79,
+      "FINDING": 62,
+      "N/A": 3,
+      "BLOCKED": 0
+    },
+    "findings": {
+      "P2": 9,
+      "P3": 8,
+      "P4": 1
+    }
+  },
+  "roles": {
+    "alpha": [
+      "027",
+      "028",
+      "035",
+      "040",
+      "063"
+    ],
+    "beta": [
+      "066",
+      "088",
+      "102",
+      "106",
+      "112"
+    ],
+    "root": [
+      "098",
+      "130"
+    ],
+    "review": "Unabhängige Paket- und Gesamtprüfung. Keine Autorenschaft."
+  },
+  "limits": "Keine Produktänderungen, Nova-Ausführungen, Live-Pipeline oder Betriebsabnahme. Altes API-Inventar an D nicht vollständig erzeugbar. Go-Operationen textuell gegengeprüft, kein erfolgreicher Go-Parserlauf. Drei N/A siehe P040 K09 und P088 K06/K09.",
+  "registers": "REVIEWED in CSV bezeichnet die abgeschlossene Inhaltsprüfung. CROSS_CHECKED und Zuordnung zum unveränderten Belegcommit in packages dieses Status."
 }
