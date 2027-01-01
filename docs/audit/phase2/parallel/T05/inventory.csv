@@ -1,0 +1,4 @@
+path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+scripts/docs-kubernetes-envelope-receiver-contracts.mjs,100644,blob,30a62453dd1aa6f8f83c4bd02c380498fe91a921,9285,85,A23,CODE,scripts/docs-kubernetes,A23-P116,CLASSIFIED,REVIEWED,A23-P116.md,A23-P116.md,phase2/parallel/T05/A23-P116.md
+scripts/docs-kubernetes-identity-secret-receiver-contracts.mjs,100644,blob,450cf2e46e3757f81580c053d933d7cb4a2be244,14016,49,A23,CODE,scripts/docs-kubernetes,A23-P116,CLASSIFIED,REVIEWED,A23-P116.md,A23-P116.md,phase2/parallel/T05/A23-P116.md
+scripts/docs-kubernetes-metadata-receiver-contracts.mjs,100644,blob,ad794fce3f07504c1325afa91fad4b65b6245b2d,186836,742,A23,CODE,scripts/docs-kubernetes,A23-P117,CLASSIFIED,REVIEWED,A23-P117.md,A23-P117.md,phase2/parallel/T05/A23-P117.md
