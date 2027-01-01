@@ -1,3 +1,6 @@
+import {PORTABLE_JSON_ENCODING as P} from '@kubeclaw/plugin-sdk'
+import {PROJECT_REVIEW_SEMANTIC_ENCODING as M} from './skills/nova/project/review-semantics.ts'
+import {DELIVERY_MANIFEST_ENCODING as E} from './skills/nova/project/delivery-manifest.ts'
 import {gateCoverageDigest} from '@kubeclaw/pipeline-test-gate-contract';
 // Copy next to package.json in a disposable D tree. Synthetic transport and artifact context.
 import fs from 'node:fs';
@@ -19,7 +22,8 @@ const temporary=fs.mkdtempSync(path.join(process.cwd(),'q2-'));
 const f=await projectSourceFixture(temporary);
 const repository=f.repository;
 for(const item of [...f.project.modules,f.project.final])item.test.testAgentEnabled=false;
-const stages=compileProject(f.project).definition.stages;
+const mode=process.argv.includes('--v2')?undefined:E;
+const stages=(mode?compileProject(f.project,P,P,M,E):compileProject(f.project)).definition.stages;
 const control=process.argv.includes('--control');
 if(control){
  fs.writeFileSync(path.join(repository,'exists.test.mjs'),"import fs from 'node:fs'; import assert from 'node:assert/strict'; assert.equal(fs.existsSync('api.mjs'),true);");
@@ -29,7 +33,7 @@ const revision=f.git('rev-parse','HEAD'),runId=f.runId;
 const artifacts=[], savedArtifacts=new Map();
 function put(stageId,namespace,artifactId,value){
  const jsonBytes=JSON.stringify(value),digest=sha256Text(jsonBytes),sizeBytes=Buffer.byteLength(jsonBytes);
- const artifact={producer:{runId,stageId,attemptNumber:1},artifactId,namespace,digest,sizeBytes,mediaType:'application/json'};
+ const artifact={producer:{runId,stageId,attemptId:'try:'+stageId,attemptNumber:1},artifactId,namespace,digest,sizeBytes,mediaType:'application/json'};
  artifacts.push(artifact);
  savedArtifacts.set(artifactId,{schemaVersion:'artifact-json-bytes.v1',jsonBytes,digest,sizeBytes,artifact,value});
  return {artifact};
@@ -69,7 +73,7 @@ async function evaluate(stageId){
    return d;
   }};
  if(stageId==='project-summary'){
-  const result=await buildSummary(input,context);
+  const result=await buildSummary(input,context,mode);
   const successful=await summaryStage(input,context);
   assert.equal(successful.outcome,'passed');
   console.log(result.schemaVersion,result.final.coverage.checks);
@@ -77,12 +81,12 @@ async function evaluate(stageId){
   changed.final.expectedCoverage.modules[0].requirements[0].statement='Updated AC';
   const {policyDigest,...policy}=changed.final.expectedCoverage;
   changed.final.expectedCoverage.policyDigest=gateCoverageDigest(policy);
-  await assert.rejects(buildSummary(changed,context),/DELIVERY_CUMULATIVE_MODULES_MISMATCH/);
+  await assert.rejects(buildSummary(changed,context,mode),/DELIVERY_CUMULATIVE_MODULES_MISMATCH/);
   const mod=changed.modules[0].expectedCoverage;
   mod.modules[0].requirements[0].statement='Updated AC';
   const {policyDigest:old,...unsigned}=mod;
   mod.policyDigest=gateCoverageDigest(unsigned);
-  await assert.rejects(buildSummary(changed,context),/COVERAGE_EXPECTED_POLICY_MISMATCH/);
+  await assert.rejects(buildSummary(changed,context,mode),/COVERAGE_EXPECTED_POLICY_MISMATCH/);
   console.log('changed final requirement rejected');return successful;
  }else{
   const result=await execute(input,context);
