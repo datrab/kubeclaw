@@ -6,7 +6,11 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 [Ergebnisse und Grenzen](phase2/Abschluss.md) · [740 Berichte](phase2/Berichte.md) · [Urteile](phase2/Kriterien.csv) · [530 Restfragen](phase2/Restfragen.csv) · [137 Empfehlungen](phase2/Wiederverwendung.md)
 
-Schritte 3–6 konsolidiert. 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. Die unabhängige Abschlussprüfung am festen Commit steht aus. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+**Phase 2 zentral abgeschlossen.** 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. [Schritt 7 bestanden](phase2/Schlusspruefung.md). 9 Pakete REVIEWED, 731 CROSS_CHECKED, 0 VERIFIED. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+
+### Wiedereinstieg
+
+Die Querschnittsprüfung kann nach separatem Auftrag auf D beginnen. Zuerst [Konsolidierung](phase2/Abschluss.md), [137 Vorschläge](phase2/Empfehlungen.csv) und [main-Delta](phase2/main-delta.csv) lesen. Bis zur Klärung der 18 P1-Fragen zu D2 keine Ausführungs- oder Identitätsverträge übernehmen. Der bestätigte P0 Q001 betrifft das Standardprofil an D. Keine Änderung der Prüfbasis ohne vollständigen Neuabgleich.
 
 ## Historischer Arbeitsstand vor der Konsolidierung
 
@@ -14,7 +18,7 @@ Schritte 3–6 konsolidiert. 118 Änderungen angenommen. 3’896 Pfade und 1’0
 
 **Phase 2 · 740 Originalberichte zentral verfügbar.** [Paketübersicht mit Belegcommits und Nachträgen](phase2/Berichte.md). Im ersten Teil der [Konsolidierung](phase2/auftraege/Abschluss.md) wurden die 29 Stränge auf Paketebene zusammengeführt. 731 neue Berichte und 15 ergänzende Belege aus den festgehaltenen Lieferständen, neun zentrale Berichte aus A01–A02 unverändert. Kein Merge von Produktcode oder konkurrierenden Teilregistern.
 
-**Nächster Schritt ist die gemeinsame Entscheidung über 118 Abweichungen.** Die Projektion weiter unten bleibt ein Vorschlag. Die 8’880 Originalurteile sind unverändert. Die Paket- und Dateizähler in progress.json und den zentralen CSV-Dateien bilden weiterhin den früheren Registerstand ab. Die Register werden erst nach den Entscheidungen synchronisiert. Die technische Gesamtfreigabe und Phase 3 bleiben offen.
+**Historisch, durch den Beschluss aller 118 Abweichungen abgelöst.** Die Projektion weiter unten bleibt ein Vorschlag. Die 8’880 Originalurteile sind unverändert. Die Paket- und Dateizähler in progress.json und den zentralen CSV-Dateien bilden weiterhin den früheren Registerstand ab. Die Register werden erst nach den Entscheidungen synchronisiert. Die technische Gesamtfreigabe und Phase 3 bleiben offen.
 
 ### Zentrale QA der Nachträge · 01.01.2027
 

@@ -18,12 +18,12 @@
   "blocks": 1068,
   "phase0": "COMPLETE",
   "phase1": "COMPLETE",
-  "phase2": "PENDING_FINAL_REVIEW",
+  "phase2": "COMPLETE",
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Schritt 7 · unabhängige Abschlussprüfung am Konsolidierungscommit",
-  "last_completed": "Phase 2 · Schritte 3–6 · 118 Beschlüsse und 137 Empfehlungen integriert",
+  "next_step": "Auf separaten Auftrag für Phase 3 warten. Technische Restfragen vor Vertragsübernahme klären.",
+  "last_completed": "Phase 2 · Schritt 7 · unabhängige Gesamtabschlussprüfung der Konsolidierung bestanden",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -801,7 +801,23 @@
     "phase2/Kriterien.csv",
     "phase2/Restfragen.csv",
     "phase2/Wiederverwendung.md",
-    "phase2/main-delta.csv"
+    "phase2/main-delta.csv",
+    "phase2/A01-P001-K08.md",
+    "phase2/A03-tele.md",
+    "phase2/A15-Nachtrag.md",
+    "phase2/DT-Labs.md",
+    "phase2/Linux.md",
+    "phase2/Pruefnachtrag.md",
+    "phase2/A04-Linux.md",
+    "phase2/A21-Reproduktion.md",
+    "phase2/Nachlauf.md",
+    "phase2/Neubewertung.md",
+    "phase2/DT-Labs-R2.md",
+    "phase2/Nachtrag-Linux.md",
+    "phase2/Eingang.md",
+    "phase2/Pruefumfang.md",
+    "phase2/Schlussurteil.md",
+    "phase2/Schlusspruefung.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -6247,5 +6263,13 @@
     "CROSS_CHECKED": 3839,
     "REVIEWED": 57
   },
-  "main_comparison": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+  "main_comparison": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "phase2_final_review": {
+    "commit": "8cac69664b45fa340bcd8cd2b32a52fedf431b09",
+    "result": "PASSED",
+    "scope": "Zentrale Konsolidierung auf D",
+    "evidence": "phase2/Schlusspruefung.md",
+    "operational_approval": false,
+    "architecture_approved": false
+  }
 }

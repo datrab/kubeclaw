@@ -20,7 +20,7 @@ Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC beze
 
 [Ergebnisse und Grenzen](phase2/Abschluss.md) · [740 Berichte](phase2/Berichte.md) · [Urteile](phase2/Kriterien.csv) · [530 Restfragen](phase2/Restfragen.csv) · [137 Empfehlungen](phase2/Wiederverwendung.md)
 
-Schritte 3–6 konsolidiert. 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. Die unabhängige Abschlussprüfung am festen Commit steht aus. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+**Phase 2 zentral abgeschlossen.** 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. [Schritt 7 bestanden](phase2/Schlusspruefung.md). 9 Pakete REVIEWED, 731 CROSS_CHECKED, 0 VERIFIED. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
 
 ## Nachprüfung vom 29.12.2026
 
