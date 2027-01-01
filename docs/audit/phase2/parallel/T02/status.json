@@ -1,0 +1,103 @@
+{
+  "strand": "T02",
+  "assignment": "docs/audit/phase2/auftraege/A24.md",
+  "base": "a09649f0bb7a7b241cfdf9aebb18ee832a473044",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a24-t02",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "predecessors": {
+    "source": "f5fa8ac18b980318d4815e17f649ef0a1da4c468",
+    "scope": "packages.csv A01 REVIEWED mit phase2/A01-P001.md und A01-P002.md je 12 K und 2.2.1. HANDOVER.md 20 Statuspins A22/A23, 157+133 eindeutige Soll-IDs. Pro Paket CROSS_CHECKED, 40-stellige Beleg- und Review-SHA, reviewer, scope und CROSS_CHECKED-Urteil. Alle 20 Schlusscommits im zugehörigen Status belegt. Keine Wiederholung der Fachtests.",
+    "total": 292
+  },
+  "agents": {
+    "root": "005 008, Vorgänger, D, Register, GitHub",
+    "mobile": "011–013",
+    "puck": "017–019",
+    "review": "Unabhängige Soll-, Beleg- und Abschlussprüfung"
+  },
+  "identity": "D mit 9 Mobile- bzw. 6 Puck-Einträgen getrennt via Git Trees überlagert, jeweils dieselbe Tree-SHA ed0a3973006d3eae9af490a58d2c426bcb603e4b. Disjunkte Teilmengen bestätigen damit unveränderte Pfade, Modi 100644 und OIDs beider Gruppen. Git-Blob-Hash, Bytes und Zeilen zusätzlich lokal geprüft.",
+  "packages": [
+    {
+      "id": "A24-P005",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P005.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P008",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P008.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P011",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P011.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P012",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P012.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P013",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P013.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P017",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P017.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P018",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P018.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    },
+    {
+      "id": "A24-P019",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T02/A24-P019.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "remaining": "Prüfung und unabhängiges Urteil ausstehend",
+      "review": null
+    }
+  ],
+  "next_step": "Lockfile-Proben P005/P008 sichern, dann Mobile- und Adapterberichte prüfen. Keine zentrale Freigabe."
+}
