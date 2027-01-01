@@ -240,3 +240,13 @@ Vor Übernahme Herkunft, Zeit, Geltungsbereich und Signatur gegen Originale prü
 P001,011,013,031,036,070,075. package.json:195–203 bietet kein docs:check:generated. P011 erwartet 22 fehlende Architekturdateien. Ein als Testmodul funktionierendes Beispiel beweist keinen Real-E2E-Einstieg. Historische Ports, Tracker, Compilerangaben und Digestrezepte können Agenten zum falschen Ziel führen.
 
 Abnahme aus leerer Arbeitskopie mit effektiver Toolchain. Den aktuellen FamilyClaw-Initialisierungsweg bis zur Ausgabekonfiguration verfolgen, Studio-Service und Zielport am ausgewählten Manifest prüfen. Fehlende Voraussetzung vor Schreibzugriff mit Pfad, Version und nächster Prüfung melden. Nach Korrektur aus gleichem Stand fortsetzen. Alte Bridge erst nach Zuordnung ihrer Regressionen und Prüfung externer Verweise aus dem aktiven Handbuch nehmen. Erreichbarkeit externer Tracker und realer Dienste offen.
+
+## P25 · Manifest bis zur tatsächlichen Gate-Wirkung · IMPROVE
+
+R5T04 A24-P020 AC-02/04/05. Registrierte Summary schreibt über ArtifactStore und Journal, Remote Test Gate liest die Übergabe. Die historische Textprüfung im Child 187 verkennt bei cs-CZ blocked mit DELIVERY_MANIFEST_INVALID nach einem Read. Der englische Pfad hat zwei Reads. V2-Byteintegrität und portable v3-Gleichheit getrennt abnehmen. Vor Vergleich Import und vollständige Fixture verlangen. Pro Locale Status, Code, Owner, Digest, Receipt, Read-Folge und persistierten Endzustand prüfen. Fehlende oder widersprüchliche Belege dürfen kein accepted vortäuschen.
+
+Gegenprobe zu P22/U17. Drei Paritätsfälle bestanden selbst bei zwei stets zustimmenden Prüfern. Leere Coverage und Überlänge explizit ablehnen, Grenzen 128/129 sowie unzulässige Artefakt-/Semantikkombination ohne Stage in Typ- und Laufprüfung testen. Für den Folgeversuch zwei tatsächlich unterschiedliche Locales, genau den zertifizierten Vorgängerpfad, Tag und erwarteten Wert vorgeben. Zwei gleiche Fehlwerte müssen scheitern.
+
+## P26 · Reproduzierbare Review-Evidenz · KEEP
+
+R5T04 A24-P021 AC-02/04/05. Vom Git-Fixture über registriertes Review zur Summary bleiben zulässige Legacy-Bytes, Prüfung ohne Getter und die Trennung von Fachinhalt und Versuch wichtig. Sonst könnte ein stabiler Befund beim Wiederholen als anderer Inhalt gelten oder ein alter Report dem neuen Versuch zugerechnet werden. Mit fester Git-Zeit gate, lean, audit je en-US und cs-CZ wiederholen. Sechs portable lokale POSTs, sechs reproduzierbare Bundles, je Versuch eigener Report mit passender attemptId. Nicht zugelassener Agent muss vor dem ersten POST stoppen. Das lokale Gegenstück belegt keine Modellqualität. U24 regelt die explizite Auswahl.

@@ -401,3 +401,15 @@ Erwerb und reine Auswertung trennen. Hash von Archiv und gewähltem Member sowie
 P108,124,127. scripts/docs-common-error-catalogue.mjs:80–83 schreibt pro Seite. Zwei JSON-Eingänge fehlen. P108 zeigt einen Quellverweis ausserhalb der Projektwurzel trotz Katalogprüfung. P124 koppelt die Abnahme an eine feste Anweisungszahl und frühere Pfade. P127-B hinterlässt nach render-Fehler STOP zwei leere Dateien und beim zweiten Versuch SDK_REFERENCE_STAGE_OUTPUT_EXISTS. Bei einer Zeile mit abschliessendem LF akzeptiert P127-D Zeile 2 fälschlich.
 
 Zusammengehörige Ausgaben vor Austausch vollständig prüfen. Eine gültige einzelne Zeile akzeptieren, Zeile 2 und fremde Quelle ablehnen. Beim Beispiel Operation statt Anzahl prüfen. Fehler zwischen beiden Dateien injizieren, vorherige Ausgabe muss lesbar bleiben, Wiederanlauf darf keine leeren Platzhalter übernehmen. Nur bei tatsächlich gemeinsamen Veröffentlichungsgrenzen zusammenfassen. Aktiver Statuscheck ersetzt keine SDK-Freigabe. Bedarf der alten Kompatibilitätsaufrufe offen.
+
+## U23 · Transportvollständigkeit · IMPROVE
+
+R5T01 A24-P002 beide Bereiche 1–3000 und 3001–5974 sowie P003 verify-transfer.py 7–23. Empfänger prüft Manifest, Tar und optional WIP. 582+594 eindeutige Mitglieder und 31’582’089 Nutzbytes sichern die Übertragung, neun vollständige und acht partielle Stände brauchen getrennte Kennzeichnung. Ein Set verwischt Duplikate, optimiertes Python überspringt assert. D10/L16/P23 ergänzen. Unabhängig gepinnte Pflichtlisten vor Entpacken explizit mit Anzahl, Pfaden, Grössen und Hashes vergleichen. Leere Liste, Duplikat, Kürzung und falscher WIP-Schalter müssen mit und ohne -O sperren und Pfad, Soll/Ist und nächsten Prüfschritt melden. Transport darf die redaktionelle Abnahme nie ersetzen.
+
+## U24 · Review-Modus und Versionspaar · IMPROVE
+
+R5T04 A24-P021 AC-03/04. Historische Pair-Fixture ohne Modus erreicht 2/4, mit passender Auswahl 4/4. Ein Tippfehler kann beim Fixture sechs Aufrufe im falschen Modus erzeugen. Auswahl wie im aktiven stage.ts 43–49,132–135 binden. Für Bundle/Report/Governor v1/v2/v1 und v2/v3/v2 jeweils Schema, Digest und konsumierte Summary prüfen. Unbekannten Modus vor Produktion und gemischte Versionen vor Abnahme sperren. P26 schützt das portable Ergebnis, keine stillschweigende Legacy-Wahl.
+
+## D16 · Fristen für historische Testprozesse · REFACTOR
+
+R5T04 A24-P020 F04 und P021 F03/04. Eltern der Compiler- und Review-Proben warten unbegrenzt oder vergeben summiert zu lange Teilfristen. Vollständige Laufdaten erschweren sichere Diagnose. Im jeweiligen Testaufruf das Restbudget des Elternprozesses weitergeben (P12/P17), keine zusätzliche Runner-Schicht. Hängendes Kind vor Fristende abbrechen und bereinigen, Timeout von fachlicher Ablehnung trennen. Nur Fall, Versuch, Komponente, Limit, Code, Wirkung und nächsten Schritt ausgeben. Prüfen, dass kein Kind verbleibt, der Beleg unvollständig bleibt und ein frischer Lauf erfolgreich ist.

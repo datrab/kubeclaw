@@ -294,3 +294,9 @@ Abnahme je Version, Kind und Pfad. Typwechsel auch bei bekanntem Go-Typ verwerfe
 P131,132. scripts/docs-status.mjs:25–105,108–169. Fremde Abhängigkeit abgelehnt, Integrations-ID gleich Original zugelassen, P0 auf P3 unsichtbar und gleiche Titel kollidieren. Am alten Pfad 0/15 Tests, nur in angepasster Wegwerfkopie 15/15. Die aktive Projektion kann dadurch einen anderen Eintrag zeigen.
 
 IDs und Anker global eindeutig, Priorität einmal pflegen. Gleiche Titel mit getrennten IDs darstellen. Widersprüchliche Disposition vor Veröffentlichung sperren, nach Neustart identisch neu rendern. Unveränderten Testpfad vor Übernahme bestätigen.
+
+## J31 · Gespeicherte Graphsemantik · KEEP
+
+R5T04 A24-P020 AC-03–06. skills/nova/project/cli.ts 33–36 wählt für neue Kompilierung v3, compiler.ts 156–161 hat einen Legacy-Default, recovery.ts 37–51 folgt dem gespeicherten Graphen. Erhalten werden diese Revisionsbindung und Ablehnungen. Erneutes Kompilieren beim Resume könnte andere Pflichten einfügen. Sechs Vorgängerfälle und zwölf Kombinationen am historischen Vergleich prüfen (Vor-v3 84e849db6453ee73e41425cf4ac3c82e0b7c6004 und Proof f3ddec16b5a1c2787e956b5bc9d1556281660831 ausserhalb D, genaue Artefakte AC-03).
+
+J21/L24 ergänzen. Nach Defaultwechsel gespeicherte Bytes und Reihenfolge vergleichen, unbekannte Selektoren sperren, ungültiger Summary-Modus vor jedem Read stoppen. Erster Versuch darf ohne Basis beginnen, Remediation ohne zertifizierte Baseline muss stoppen. Erst nach Migration oder Abschluss aller alten Läufe und erprobter Rückkehr den alten Leser aus der aktiven Auswahl lösen. Kein alter Default für neue Läufe.

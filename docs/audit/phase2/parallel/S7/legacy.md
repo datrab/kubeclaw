@@ -274,3 +274,13 @@ Vor Verzweigung doppelte IDs und fremdes Projekt ablehnen. Dieselbe Projekt-, Zi
 P130 und zentral Q039. scripts/docs-reader/source-links.mjs:7–20 verlangt für GitHub blob/tree 40 Hexstellen. AC-P130-B/C prüft drei Fixtures, 404 und über 64 MiB, einmaliges Lesen pro Objekt. Die zusätzliche Prüfung gehört nicht zum Ablauf in .github/workflows/docs-checks.yaml:23–28. AC-Q039 in phase2/2.23.1.md findet unter 21060 Zielen drei abgewiesene Tags, davon zwei containerd-Ziele und ein mehrfach verlinktes Argo-CD-Ziel. 20996 syntaktisch akzeptiert und 61 ausserhalb des Filters.
 
 Jede Revision fachlich zuordnen und mit Historie, Zielbytes und Fragmenten erneut prüfen. Abbruch muss unbesuchte Ziele ausweisen. Nach erneutem Abruf gleiche Zuordnung verlangen. Fehlende Historie und Chromium 158 statt 160 begrenzen den Nachweis. P129/K11 bleibt ursprünglich BLOCKED. Ein Abbruch allein belegt keine Zielvollständigkeit.
+
+## L27 · Cloud-Einstieg von PR13 · REMOVE
+
+Bedingt nur den alten Arbeitsauftrag und die doppelte Auslieferung aus dem normalen Einstieg lösen. R5T01 A24-P001 AC-A/C und P004 AC-03 belegen manuelle Leser über CLOUD-PROMPT 1–7 und README 9–23. Der heutige Reader braucht diesen Weg nach bisherigem Abgleich nicht. Workspace-Kopien und externe Leser bleiben möglich. Zwei Anleitungen riskieren Arbeit auf einer falschen Basis. J27 und U19 schützen weiter die fachliche Endprüfung.
+
+Docs-Verantwortliche müssen Links, Paketierung, externe Übergaben und CI bestätigen, einen frischen Agenten zum gültigen Reader führen und L28 aus dem fixierten Archiv wiederholen. Erst nach Parität und Freigabe aus dem Einstieg nehmen. Bei fehlendem Leser oder Restore altes Paket samt Anleitung aus D wieder einbinden. Keine historische Quelle löschen.
+
+## L28 · Umkehrbare Teilübergabe · KEEP
+
+R5T01 A24-P001 AC-B und P004 AC-02/04. Der manuelle Empfänger kann unfertige Änderungen gezielt wiederherstellen. Auf 0ed7480ee0aee25a61acaa6cca9d559d58a735ed stimmen 14+2 Zielhashes, Rücknahme hinterlässt leeren Diff, erneutes Anwenden gelingt. Diesen Rundlauf als Regression sichern, sonst würde eine scheinbar vollständige Übernahme Zwischenarbeit verlieren. Der heutige Auftrag garantiert keine Vorprüfung. Vor Schreibzugriff Basis, unberührten Ausgang und U23 prüfen. Falsche Basis D, bereits angewendetes Paket oder abweichender Hash müssen ohne Teiländerung stoppen. Bei Abbruch nur aus geprüfter Kopie neu beginnen. Kein Produktions-Restorebeleg.
