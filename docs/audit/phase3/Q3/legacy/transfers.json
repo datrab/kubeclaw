@@ -463,5 +463,307 @@
       "FINDING POST abhängig von Last",
       "N/A interne Probenklassifikation, Deployment Q4"
     ]
+  },
+  {
+    "id": "Q3-L14",
+    "owner": "Q3",
+    "ac": "AC-Q3-L14",
+    "source": "skills/prism/tmp:1-1",
+    "target": "scripts/build-runtime-role-bundle.mjs:145-166",
+    "forward": "package-ownership.json 18–19 → roles/prism.json 10–15 → selectedFiles 27–44",
+    "reverse": "Paketdigest hängt auch an LF im Ziel skills/packages/prism-engine/tmp",
+    "contract": "pipeline-runtime-role.v1. Node-Paket kopiert Auswahl, Entrypoint nur runtime.ts.",
+    "actual": "1 Byte 0a hat eine Build-Wirkung, keine erkennbare Fachfunktion.",
+    "probe": "A24-P009 Probe A mit veränderter Auswahl ergibt abweichenden Digest und Abbruch, nach Restore ursprünglicher Digest. Ausschlüsse betreffen Verzeichnisse.",
+    "verdict": "PASS",
+    "reuse": "VERIFY L30, auch ohne Import keinen Löschentscheid treffen",
+    "risk": "Ungeplante Änderung am Paketbeleg",
+    "next": "P5 Rollenbesitzer muss Zweck oder Entfall entscheiden. Q4 beide Bündel mit und ohne LF vergleichen, alte Bytes und vorherigen Digest für Rückweg behalten.",
+    "findings": [
+      "Q013"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Paketbesitzer Prism",
+      "PASS Rolle wählt beide",
+      "PASS Dateiauswahl rekursiv",
+      "PASS Einstieg und Paket getrennt",
+      "FINDING Zweck unklar",
+      "PASS Restore reproduziert Auswahl",
+      "PASS Änderung bricht ab",
+      "N/A LF ohne Zugriffsentscheidung",
+      "PASS ein Byte gezählt",
+      "PASS Probe A",
+      "PASS Digest einbezogen",
+      "FINDING kein Zweck dokumentiert"
+    ]
+  },
+  {
+    "id": "Q3-L15",
+    "owner": "Q3",
+    "ac": "AC-Q3-L15",
+    "source": ".codex/handoffs/documentation-cloud/README.md:3-18",
+    "target": ".codex/handoffs/documentation-cloud/verify-transfer.py:7-23",
+    "forward": "PR13 Cloud-Prompt → manuelle Wiederherstellung und Verifikation",
+    "reverse": "PASS-Meldung stützt sich auf Transferliste, evidence-index und bei --worktree die Zielmenge",
+    "contract": "Historisches WIP an 0ed7480ee0aee25a61acaa6cca9d559d58a735ed. Nur vollständige, passende 16 Ziele und intaktes Archiv dürften quittiert werden.",
+    "actual": "Verifier prüft mit assert und Mengenvergleich. Keine automatische Bindung des Patchbefehls an die Basis. Manuelle Nutzer bleiben möglich.",
+    "probe": "A24-P001 B und P003 C. Passende Basis rekonstruierbar, leere Zielliste liefert weiterhin Erfolg. Doppelte Archivnamen im Set ununterscheidbar. Keine erneute Anwendung auf D.",
+    "verdict": "FINDING",
+    "reuse": "REMOVE L27 nur den veralteten Einstieg nach Abnahme. KEEP L28 reversible Teilübergabe und Belegzuordnung.",
+    "risk": "Historischer Kontext und wiederherstellbarer Zwischenstand gehen verloren.",
+    "next": "P5 mit Q6 PR13-Eigentümer und externe Leser klären. Erst nach geprüfter Ersatzanleitung, vollständigem Restore und Verweis auf unveränderten Archivcommit aus dem Einstieg nehmen. Rückweg per gepinnter Anleitung.",
+    "findings": [
+      "T01-A24-P001-F01",
+      "T01-A24-P001-F02",
+      "T01-A24-P002-F01",
+      "T01-A24-P003-F01",
+      "T01-A24-P003-F02",
+      "T01-A24-P003-F03",
+      "T01-A24-P004-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Archiv manuell",
+      "FINDING Basispin nicht erzwungen",
+      "PASS Skript liest Manifest",
+      "FINDING Altauftrag noch sichtbar",
+      "FINDING mehrere Listen",
+      "FINDING leere Liste grün",
+      "FINDING Option ohne Diagnose",
+      "FINDING abschaltbare Prüfschritte",
+      "N/A keine normale Laufzeitlast, einmaliger Offline-Transfer",
+      "PASS P003 C negative Kontrolle",
+      "FINDING Vollständigkeit offen",
+      "FINDING Q6 Cloud-Einstieg überholt"
+    ]
+  },
+  {
+    "id": "Q3-L16",
+    "owner": "Q3",
+    "ac": "AC-Q3-L16",
+    "source": "package.json:28-41",
+    "target": "spikes/prism/README.md:1-12",
+    "forward": "Root-Skript verkettet vier verify-Aufrufe",
+    "reverse": "Vier Testpakete benötigen je eigene Installation, README nennt einen Einstieg",
+    "contract": "Spikes an D. verify:prism setzt Puck, Mobile, Preview und Retrieval voraus.",
+    "actual": "Nicht importierte Prototypen bleiben aktive Prüfabhängigkeiten. Die README-Anleitung installiert nur Puck.",
+    "probe": "Start mit nur Puck-Installation gegen vier --prefix-Schritte. Solange Module der Folgepakete fehlen, ist keine vollständige Prüfung belegt. A24-P011/K11 nach S8 lokal PASS bleibt gültig.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE L29/L31 pro Lock reproduzierbare Installation und Fehlermeldung",
+    "risk": "Löschen eines Spikes kann verify:prism unterbrechen.",
+    "next": "Q4 Pins und Browser prüfen, Q6 vollständige Anleitung. P5 erst nach unabhängigem Ersatz je Assertion den Pflichtaufruf umstellen.",
+    "findings": [
+      "T03-A24-P010-F01",
+      "T02-A24-P017-F01"
+    ],
+    "issues": [
+      "PRISM-SPIKE-BROWSER-PATH-001"
+    ],
+    "k": [
+      "PASS Root verknüpft",
+      "PASS Reihenfolge durch &&",
+      "PASS vier Pakete",
+      "PASS getrennte Locks für isolierte Versuche",
+      "FINDING Erweiterung trifft Root",
+      "N/A keine Produktdaten im Installationsvergleich",
+      "PASS Fehler stoppt Kette",
+      "N/A kein Modulzugriff auf Produktionsdaten erforderlich",
+      "FINDING serielle Pflicht aller vier",
+      "FINDING TSX-Typprüfung lückenhaft",
+      "FINDING Anleitung deckt nur ersten Install ab",
+      "FINDING README L9 ergänzen"
+    ]
+  },
+  {
+    "id": "Q3-L17",
+    "owner": "Q3",
+    "ac": "AC-Q3-L17",
+    "source": "spikes/prism/mobile-editor/src/main.tsx:54-85",
+    "target": "spikes/prism/mobile-editor/tests/mobile.spec.mjs:8-19",
+    "forward": "Button → Revision → localStorage",
+    "reverse": "Nach Reload liest Test gespeicherte Daten, kein zweiter Insert",
+    "contract": "Mobile-Spike an D. Aktionen ohne Drag, IDs auch über Reload eindeutig.",
+    "actual": "load liest Data, revision startet wieder bei 1. moveStatus benutzt auch Index -1.",
+    "probe": "Erster Insert → button-1, Reload, nächster Insert → wieder button-1. Ohne Status führt splice(-1,1) zum letzten Element. Der Test prüft erst nach kombinierter Klickfolge.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE J32/U25 tastaturfähige Einzelaktionen und eindeutige ID-Vergabe erhalten",
+    "risk": "Fremdes Element kann verschoben werden.",
+    "next": "P4 zwei Inserts mit Reload, fehlender Status ohne Mutation, je Klick Reihenfolge und Fokus prüfen. Separat Gerät mit Touch.",
+    "findings": [
+      "T02-A24-P012-F01",
+      "T02-A24-P012-F02",
+      "T02-A24-P012-F03",
+      "T02-A24-P013-F01",
+      "T02-A24-P013-F02"
+    ],
+    "issues": [
+      "PRISM-SPIKE-BROWSER-PATH-001"
+    ],
+    "k": [
+      "PASS Spike besitzt lokalen Stand",
+      "FINDING Revision vor Altstand",
+      "PASS localStorage gelesen",
+      "PASS kein aktiver Studio-Writer",
+      "PASS Buttons eigenständig",
+      "FINDING ID-Neustart",
+      "FINDING JSON.parse ohne Behandlung",
+      "N/A kein Serverrecht beim lokalen ID-Vergleich",
+      "PASS Einzelkopie pro Aktion",
+      "FINDING Klickfolge maskiert Fehler",
+      "FINDING Reload kollidiert",
+      "N/A Gerätewirkung separat, kein Agentenprompt"
+    ]
+  },
+  {
+    "id": "Q3-L18",
+    "owner": "Q3",
+    "ac": "AC-Q3-L18",
+    "source": "spikes/prism/postgres-retrieval/schema.sql:36-70",
+    "target": "skills/prism/corpus/index.ts:153-184",
+    "forward": "Vergleich der SQL-Pfade über erlaubte Kandidaten",
+    "reverse": "Text- und Hybridleser verlangen aktuelle Revision und zulässige Nutzung vor dem Ranking",
+    "contract": "Spike-RRF und hybrid-rrf-v1 bzw. text-v1. Dieselbe gesperrte Referenz darf nicht erscheinen.",
+    "actual": "Beide filtern aktiv und allow_design_use vor Auswahl. Aktiv zusätzlich Policy-Ablauf, aktueller Zeiger und im Hybridfall Modell. Kein direkter Austausch.",
+    "probe": "Statisch false → ausgeschlossen, aktiv und erlaubt aber abgelaufen → Aktivpfad schliesst zusätzlich aus. Spike verify.mjs 102–114 fordert Recall ≥0.8, verify-local.mjs 77–83 ohne Recall.",
+    "verdict": "PASS",
+    "reuse": "KEEP J35 nur Vorfilter. IMPROVE U27 Relevanz und Laufzeit separat.",
+    "risk": "Übernahme des Spike-SQL verliert Ablaufkontrolle.",
+    "next": "P4 identischer Korpus mit widerrufenen, abgelaufenen und früheren Versionen. Null unzulässige Treffer, Recall und p95 getrennt messen. Q4 legt Datenbankpaar offen.",
+    "findings": [
+      "T03-A24-P014-F01",
+      "T03-A24-P014-F02",
+      "T03-A24-P014-F03",
+      "S4-A15-P006-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Corpus besitzt Auswahl",
+      "PASS Aktivität vor Rang",
+      "PASS Policy-Join",
+      "BLOCKED A15-P006/K04 alternative Leser offen",
+      "PASS Textpfad ohne Vektor",
+      "PASS aktueller Zeiger gefordert",
+      "N/A leere Auswahl ist kein diagnostischer Fehler",
+      "PASS Filter statisch belegt",
+      "FINDING gebrochene Grenze L247",
+      "FINDING lokaler Recall fehlt",
+      "PASS beide prüfen Erlaubnis",
+      "PASS docs/decisions/prism.md 95–101 trennt Limits"
+    ]
+  },
+  {
+    "id": "Q3-L19",
+    "owner": "Q3",
+    "ac": "AC-Q3-L19",
+    "source": "spikes/prism/preview-isolation/server.mjs:10-37",
+    "target": "spikes/prism/preview-isolation/tests/isolation.spec.mjs:6-15",
+    "forward": "Demo-Elternseite sendet preview.load mit sequence 1",
+    "reverse": "Frame erwartet positive Sequenz, Antwortleser steigende Werte",
+    "contract": "prism-preview.v1 im Spike. Beide Richtungen separat prüfen.",
+    "actual": "Elternseite vergleicht mit bisherigem Maximum, Kind nur mit 1 als Untergrenze. Test beobachtet gerenderten Text und Antwort.",
+    "probe": "Erstnachricht 1 gültig. Identische 1 zurück an den Elternleser wird verworfen, zweites Laden im Kind trifft wieder den Verarbeitungszweig. Lokaler Browsernachweis aus S8 deckt keinen aktiven Studiovertrag.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR J36 Beispiel nur als Isolationstest, keine zweite produktive Protokollimplementierung",
+    "risk": "Fälschliche Übernahme einer Demo-Garantie",
+    "next": "P4 wiederholtes Laden und Neustart je Sitzung, sichtbarer Inhalt und Antwortfolge am echten Verbraucher prüfen.",
+    "findings": [
+      "T03-A24-P015-F01",
+      "T03-A24-P016-F01"
+    ],
+    "issues": [
+      "PRISM-SPIKE-BROWSER-PATH-001"
+    ],
+    "k": [
+      "PASS Demo getrennt",
+      "FINDING Sequenzregeln verschieden",
+      "PASS Parent und Frame",
+      "PASS Spike separat",
+      "FINDING Testsession fest",
+      "FINDING Wiederholung akzeptiert",
+      "N/A Demo verwirft ohne fachlichen Fehlerauftrag",
+      "PASS Quelle beidseits verglichen, Isolation offen",
+      "PASS 8192-Zeichen-Prüfung Kind",
+      "FINDING Antwort ersetzt Wirkungsnachweis",
+      "FINDING Sequenz asymmetrisch",
+      "PASS README nennt isolierten Proof"
+    ]
+  },
+  {
+    "id": "Q3-L20",
+    "owner": "Q3",
+    "ac": "AC-Q3-L20",
+    "source": "tests/verification/historical-branch-acceptance/delivery-manifest-stage-boundary-child.mjs:162-195",
+    "target": "tests/verification/historical-branch-acceptance/delivery-manifest-stage-boundary.test.mjs:35-47",
+    "forward": "test:historical-branch-acceptance package.json 188 → Child → Proof",
+    "reverse": "Consumer-Erfolg muss durch Receipt und erreichte Grenze belegt sein",
+    "contract": "Historischer v2-Manifestübergang. Gleicher Inhalt über Locales muss zum vorgesehenen Empfänger gelangen.",
+    "actual": "Child klassifiziert über exakten alten Meldungstext. Parent erwartet false für manifestIntegrityRejected. Das sagt nichts über eine anders benannte Ablehnung.",
+    "probe": "A24-P020 Abschnitt 02. Gleiche Bytes, andere Locale. Abweichender Ablehnungstext → false trotz blockiertem Consumer. Positivfall braucht das nachgelagerte Importereignis.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE P25, KEEP J31 historische Graphsemantik und konkrete Vektoren",
+    "risk": "Alte Negativreproduktion würde als heutige Freigabe gelesen.",
+    "next": "Q1 gespeicherten Graph, Q2 Receipt und Folgeeffekt prüfen. P5 Reproduktionsziel je Parent kennzeichnen, vor Ablösung beide Vektoren erhalten.",
+    "findings": [
+      "T04-A24-P020-F01",
+      "T04-A24-P020-F02",
+      "T04-A24-P020-F03",
+      "T04-A24-P020-F04",
+      "T04-A24-P020-F05"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "k": [
+      "PASS Child liefert Proof",
+      "FINDING Text vor Status",
+      "PASS Root opt-in",
+      "FINDING abweichende Eltern",
+      "FINDING Textvergleich fragil",
+      "FINDING Teilstand ungesichert",
+      "FINDING veraltete Meldung",
+      "N/A keine Produktionsrolle bei Beweisvergleich",
+      "FINDING Fristen im benachbarten V2-Korpus offen, D16",
+      "FINDING Fehlakzeptanz",
+      "FINDING Receipt nicht hinreichend",
+      "FINDING README 3–9 historische Voraussetzungen"
+    ]
+  },
+  {
+    "id": "Q3-L21",
+    "owner": "Q3",
+    "ac": "AC-Q3-L21",
+    "source": "tests/verification/historical-branch-acceptance/review-semantic-summary-independent.test.mjs:30-54",
+    "target": "skills/nova/plugins/project-summary/src/review-semantics.ts:31-45",
+    "forward": "Historischer Test konstruiert Alt- und Neupaar",
+    "reverse": "Summary erwartet zu Encoding passendes Bundle, Report und Governor",
+    "contract": "Ohne Encoding v1/v2/v1, portable v2/v3/v2. Unversioniert nur bei beidseitiger Abwesenheit und ohne Encoding.",
+    "actual": "Leser unterscheidet streng. Testaufbau erreicht für zwei Pflichtfälle die Summary nicht. Locale-Gleichheit des Produzenten allein lässt den Modus offen.",
+    "probe": "A24-P021 Abschnitt 03 und 04. Fehlender zweiter Resolverparameter unterbricht früher. Gemischtes Paar würde am Versionsvergleich scheitern, beide ohne Version nutzen Altzweig.",
+    "verdict": "FINDING",
+    "reuse": "KEEP P26 reproduzierbare Review-Evidenz, IMPROVE U24 Modus explizit prüfen",
+    "risk": "Altberichte bleiben beim Entfernen ungelesen.",
+    "next": "P5 alle drei Paare plus Mischfall bis zum tatsächlichen Summary-Aufruf verfolgen. Vor Entfall historische Leser und Rollback-Inventar prüfen.",
+    "findings": [
+      "T04-A24-P021-F01",
+      "T04-A24-P021-F02",
+      "T04-A24-P021-F03",
+      "T04-A24-P021-F04"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Summary besitzt Leser",
+      "PASS Encoding bestimmt Paar",
+      "FINDING Fixture veraltet",
+      "PASS Altzweig eng",
+      "FINDING Resolverkopplung",
+      "PASS Wiederholung im P021-Test",
+      "FINDING Modusfehler still",
+      "N/A reine Versionszuordnung",
+      "FINDING Teilprozesse ohne feste Frist P021",
+      "FINDING Locale allein reicht nicht",
+      "FINDING vor Consumer gestoppt",
+      "FINDING README ohne Moduswerte"
+    ]
   }
 ]

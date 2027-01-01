@@ -29,3 +29,23 @@ prism_apply_revision /v1/agent/revisions 200
 result { error: 'HTTP 200' }
 prism_apply_revision /v1/agent/revisions 503
 throws HTTP 503
+chart 2 <figure data-prism-id="chart-one" data-prism-type="chart" role="img"><figcaption>Values</figcaption><div data-chart-kind="line"></div></figure>
+chart 80 <figure data-prism-id="chart-one" data-prism-type="chart" role="img"><figcaption>Values</figcaption><div data-chart-kind="line"></div></figure>
+status null {
+  id: 'p',
+  name: 'test',
+  state: 'not_started',
+  summary: 'No design action has started yet.',
+  documentId: null
+}
+status needs_nova {
+  id: 'p',
+  name: 'test',
+  state: 'needs_nova',
+  summary: 'Design generation stopped. Nova must reconcile the failed attempt before retrying.',
+  documentId: null
+}
+Prism project not found
+directions 0 false false
+directions 1 true true
+directions 3 true true

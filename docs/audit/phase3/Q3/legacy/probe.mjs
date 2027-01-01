@@ -52,3 +52,15 @@ for(const tool of tools)for(const [status,body] of [[200,'{"ok":true}'],[200,'no
  globalThis.fetch=async url=>{console.log(tool.name,url.pathname,status);return new Response(body,{status})}
  try{console.log('result', (await tool.execute('local',{})).details)}catch(e){console.log('throws',e.message)}
 }
+
+const {renderNode}=await from(root+'renderer/index.ts')
+for(const value of [2,80])console.log('chart',value,renderNode({id:'chart-one',type:'chart',props:{title:'Values',kind:'line',data:{$data:'chart-data'},yFields:['value']}},{},{data:{'chart-data':[{value}]}}))
+const {projectDesignStatus}=await from(root+'control/project-status.ts')
+for(const state of [null,'needs_nova','empty'])try{console.log('status',state,await projectDesignStatus({query:async sql=>{if(!sql.startsWith('SELECT '))throw Error('unexpected write');return {rows:state==='empty'?[]:[{id:'p',name:'test',state,document_id:null}]}}},'p'))}catch(e){console.log(e.message)}
+const {saveRound,completeRound}=await from(root+'studio/design-round-client.ts')
+for(const n of [0,1,3]){
+ let v=null
+ const c={projectId:'one',userId:'demo',storage:{getItem:()=>v,setItem:(_,s)=>v=s,removeItem:()=>v=null}}
+ saveRound(c,{documentId:'demo',expectedRevision:1,idempotencyKey:'test',generationId:'sample'})
+ console.log('directions',n,completeRound(c,Array.from({length:n},(_,i)=>({id:String(i),generation_id:'sample'}))),v===null)
+}
