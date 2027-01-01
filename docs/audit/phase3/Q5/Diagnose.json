@@ -1,0 +1,211 @@
+[
+  {
+    "id": "Q5-O01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P018-O01",
+    "sources": [
+      {
+        "path": "tools/ops-mcp/src/nova-command.txt",
+        "package": "A18-P018",
+        "oid": "98073e7e6124f830caf7abafa6a92ae65659dd38",
+        "lines": "184-212"
+      },
+      {
+        "path": "tools/ops-mcp/src/nova.mjs",
+        "package": "A18-P018",
+        "oid": "ce0395cc7c1d2aa308d3c929b39e0895b806a524",
+        "lines": "12-55"
+      },
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "242-257"
+      }
+    ],
+    "links": [
+      "S2-A18-P018-F01",
+      "S2-A18-P018-F04",
+      "S5-A18-P020-F01"
+    ],
+    "operation": "nova_control evidence an D → MCP-Ausgabe",
+    "forward": "policyFile und bridge-nova für nova_control. Audit und telemetry-envelope.v2 per Run und Event-ID abgleichen. Duplikate, abweichende Reihenfolge und Lücken zählen.",
+    "backward": "Sechs Zähler beim Leser nur geprüft, wenn evidence truthy. Rückgabe enthält angefragten Run, keine vollständige Ursachenkette.",
+    "positive": "proben.mjs O01 vollständiges 1/1 akzeptiert, leeres Objekt abgelehnt.",
+    "negative": "Ohne Objekt bei exitCode 0 und succeeded gibt callNova Erfolg ohne Zahlen zurück. Double am Exec-Rand, normaler Produzent liefert Zähler.",
+    "judgment": "FINDING",
+    "next": "ClawDeck bei fehlenden Zahlen unknown anzeigen, selbst 0/0 gegen erwartete Run-Ereignisse prüfen. Negative Fixture darf nicht grün sein.",
+    "reuse": "IMPROVE Pflichtfelder am Leser, geordnete Gegenprüfung erhalten.",
+    "K": {
+      "K01": "PASS · Ops zählt",
+      "K02": "PASS · Runfilter",
+      "K03": "PASS · Journal und Store",
+      "K04": "FINDING · optionale Leseregel",
+      "K05": "FINDING · Feldvertrag doppelt",
+      "K06": "PASS · lesend",
+      "K07": "FINDING · fehlender Nachweis still",
+      "K08": "PASS · genau ein Ziel",
+      "K09": "PASS · 4096 Bytes",
+      "K10": "PASS · O01",
+      "K11": "FINDING · Erfolg ohne Beleg",
+      "K12": "FINDING · Leitfaden F04"
+    }
+  },
+  {
+    "id": "Q5-O02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P018-O02",
+    "sources": [
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "542-569"
+      },
+      {
+        "path": "tools/ops-mcp/src/diagnostics.mjs",
+        "package": "A18-P017",
+        "oid": "653e2780a92e895c9d8eda90658d9f484d5d7a55",
+        "lines": "1-29"
+      }
+    ],
+    "links": [],
+    "operation": "Kubernetes Pod log → MCP Ausschnitt an D",
+    "forward": "Default 200 Zeilen ohne sinceTime, Sentinelbyte über 64 KiB, Zeitstempel angefordert.",
+    "backward": "Vom letzten Zeitstempel rückwärts nur aktueller oder voriger Container, kein verlustfreier Cursor. Kein automatischer Join zu Attempts.",
+    "positive": "proben.mjs O02 Grenze mitten in ä hält 65535 gültige Bytes, byteLimited true.",
+    "negative": "Bei Rotation oder gleichem Zeitstempel ist Vollständigkeit unknown, auch bei leerem Text. Kein Beweis für Ereignislosigkeit.",
+    "judgment": "PASS",
+    "next": "Phase 4 zwei gleichzeitige Einträge, Neustart und Rotation. Grenzen sichtbar halten, eindeutige Run-Referenz über separaten Auditpfad auflösen.",
+    "reuse": "KEEP explizite Grenzen und Hinweise, kein Pflicht-Logarchiv daraus ableiten.",
+    "K": {
+      "K01": "PASS · Leser",
+      "K02": "PASS · sinceTime vor Default",
+      "K03": "PASS · Podlog",
+      "K04": "PASS · kein zweiter Store",
+      "K05": "PASS · Bytefunktion",
+      "K06": "PASS · keine Schreibwirkung",
+      "K07": "PASS · Grenze explizit",
+      "K08": "PASS · nur abgefragtes Ziel, keine Inhaltsfilterung",
+      "K09": "PASS · 64 KiB",
+      "K10": "PASS · O02",
+      "K11": "PASS · unknown",
+      "K12": "PASS · continuation vorhanden"
+    }
+  },
+  {
+    "id": "Q5-O03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P007-O03",
+    "sources": [
+      {
+        "path": "ops/host-diagnostics/collect.py",
+        "package": "A18-P007",
+        "oid": "61ac64df956fcd48897921c43974f9af2d7f0cda",
+        "lines": "34-82"
+      },
+      {
+        "path": "ops/host-diagnostics/serve.py",
+        "package": "A18-P007",
+        "oid": "7e3156f85a1a0015084ae3678c57663983536dfb",
+        "lines": "1-63"
+      },
+      {
+        "path": "tools/ops-mcp/src/host-status.mjs",
+        "package": "A18-P017",
+        "oid": "da3b476fbf49c1625a0688a162b4fb7287a7f8f1",
+        "lines": "11-53"
+      },
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "277-294"
+      }
+    ],
+    "links": [
+      "S4-A18-P007-F01",
+      "S4-A18-P007-F02",
+      "S4-A18-P007-F03"
+    ],
+    "operation": "Hosttimer → Snapshot → MCP an D",
+    "forward": "Probe schreibt atomar je Tool. Leser fordert ok und vollständiges Schema mit Alter unter 180 s.",
+    "backward": "Von unavailable lässt sich Transport, Teilmenge oder Probeausnahme nicht eindeutig zurückverfolgen. Kein gemeinsamer Zyklus.",
+    "positive": "A18-P007 AC187-T Alter 179 akzeptiert, 180 verworfen.",
+    "negative": "AC187-F SwapFree fehlt, lokal ok und beim Empfänger unavailable. Alter Snapshot vor replace noch gültig.",
+    "judgment": "FINDING",
+    "next": "Synthetische Teilmenge, abgelaufene Datei und Netzfehler getrennt einspeisen. Jeweils sichere Fehlerklasse, Tool und Zeitpunkt erhalten.",
+    "reuse": "IMPROVE Diagnose bei getrennter privilegierter Erhebung.",
+    "K": {
+      "K01": "PASS · Timer",
+      "K02": "PASS · Alter vor Anzeige",
+      "K03": "PASS · Datei und Dienst",
+      "K04": "FINDING · Pflichtfelder differieren",
+      "K05": "FINDING · Schema verteilen vermeiden",
+      "K06": "FINDING · alter Stand möglich",
+      "K07": "FINDING · Ursache fehlt",
+      "K08": "PASS · getrennte Rollen",
+      "K09": "PASS · Zeitlimit",
+      "K10": "PASS · AC187-F",
+      "K11": "FINDING · lokal ok",
+      "K12": "FINDING · Intervall F03"
+    }
+  },
+  {
+    "id": "Q5-O04",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P018-O04",
+    "sources": [
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "242-257"
+      },
+      {
+        "path": "tools/ops-mcp/src/nova.mjs",
+        "package": "A18-P018",
+        "oid": "ce0395cc7c1d2aa308d3c929b39e0895b806a524",
+        "lines": "6-26"
+      },
+      {
+        "path": "tools/ops-mcp/src/nova-command.txt",
+        "package": "A18-P018",
+        "oid": "98073e7e6124f830caf7abafa6a92ae65659dd38",
+        "lines": "163-170"
+      },
+      {
+        "path": "tools/ops-mcp/src/nova-command.txt",
+        "package": "A18-P018",
+        "oid": "98073e7e6124f830caf7abafa6a92ae65659dd38",
+        "lines": "215-239"
+      }
+    ],
+    "links": [
+      "S6-C01",
+      "S2-A18-P018-F04"
+    ],
+    "operation": "nova_control recover → lokaler Claim → Worker an D",
+    "forward": "policyFile und bridge-nova erforderlich. Recover nur unknown ohne Stop. mkdir vor Zustandswrite vor detached Spawn.",
+    "backward": "recovering bestätigt nur Startabsicht, tatsächlicher Worker ruft recoverPipelineV2. busy identifiziert keinen aktiven Besitzer.",
+    "positive": "Ein erster Aufruf passiert die Sperre, konkurrierender Aufruf soll nicht starten.",
+    "negative": "S6 linux.md AC5 an zwei Abbruchpunkten vier Folgeversuche gesperrt. mkdir-Fehler pauschal busy.",
+    "judgment": "FINDING",
+    "next": "Q1 nach Claim und vor Spawn abbrechen. Prozess, Journal und Besitz abgleichen. Nur bei belegtem Stillstand neue Generation zulassen.",
+    "reuse": "IMPROVE Übernahmebedingung, exklusiven Start erhalten.",
+    "K": {
+      "K01": "PASS · Ops",
+      "K02": "PASS · Stop vor Recover",
+      "K03": "PASS · Child und Nova",
+      "K04": "FINDING · Datei und Lauf",
+      "K05": "FINDING · Fehlerklassifikation",
+      "K06": "FINDING · verwaister Claim",
+      "K07": "FINDING · busy",
+      "K08": "PASS · Runformat",
+      "K09": "PASS · 10 s Exec",
+      "K10": "PASS · AC5",
+      "K11": "FINDING · keine Ausführung garantiert",
+      "K12": "FINDING · F04"
+    }
+  }
+]

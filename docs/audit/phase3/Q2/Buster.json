@@ -1,0 +1,6216 @@
+[
+ {
+  "id": "B01",
+  "owner": "Q2",
+  "ac": "Q2-B01",
+  "packages": [
+   "A22-P108",
+   "A22-P110",
+   "A22-P112"
+  ],
+  "contract": "HTTP-Diamond → Forge-Auftrag → Modul-Buster → Echo → finaler Buster/Echo, gate-coverage.v1. Basis vor Folgecommits festhalten.",
+  "forward": {
+   "path": "tests/verification/e2e/http-diamond.mjs",
+   "oid": "bb95d7554de436bc376c5292b5c179eb48b3d0e2",
+   "lines": "3-19",
+   "package": "A22-P108",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+   "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+   "lines": "602-666,702-732",
+   "package": "A22-P112",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "tests/verification/e2e/real-run-workspace.mjs",
+    "oid": "f5d7251c177f29355520dd5eaeab59c8068d6875",
+    "lines": "981-1002,1358-1364",
+    "package": "A22-P110",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "tests/verification/e2e/fixture-coverage.mjs",
+    "oid": "c1c10554dd3e45148ec5ba773bdea41152cb195a",
+    "lines": "31-61",
+    "package": "A22-P108",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "D Git-Test laut Buster.md und statischer Routingvergleich",
+   "normal": "Unveränderte Basis beim Resume erhalten, Modul und Integration unterscheiden. Git-Bestandstest 1/1.",
+   "negative": "Fehler an erstem Modul nach Integration müsste dieses adressieren. request_fix zeigt auf letztes Modul."
+  },
+  "observed": "Quellreview filtert Integrationsanforderungen weg, Finalreview bekommt die ganze Policy. Zielwahl folgt Reihenfolge.",
+  "verdict": "FINDING",
+  "findings": [
+   "Q007"
+  ],
+  "issues": [
+   "DELIVERY-REFS-001"
+  ],
+  "limit": "Keine Neuberechnung eines Graphen durch Q2.",
+  "next": "Q1 ändert erstes und letztes Modul getrennt. Nur betroffene Nachweise erneuern, Budget monoton verbrauchen.",
+  "reuse": "J11 IMPROVE, sonst falsche Reparatur.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "BLOCKED",
+    "PASS"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001"
+  ],
+  "openKeys": [
+   "A22-P108/K08",
+   "A22-P110/K09"
+  ]
+ },
+ {
+  "id": "B02",
+  "owner": "Q2",
+  "ac": "Q2-B02",
+  "packages": [
+   "A12-P010",
+   "A12-P012",
+   "A12-P014"
+  ],
+  "contract": "Nova Scope → ResolvedTestPlanV1 → test.plan.execute. Registrierung vor Retrywunsch, Auswahl und Grants pro Knoten.",
+  "forward": {
+   "path": "skills/nova/core/test-gates/pipeline.ts",
+   "oid": "c507cc903597a251ee951d0eb6cdb6fe273dbec2",
+   "lines": "32-42",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+   "oid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+   "lines": "32-43,64-102",
+   "package": "A12-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "411-435,554-600,720-746",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+    "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+    "lines": "7-36",
+    "package": "A12-P012",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Playwright ohne explizites Retry erhält null Wiederholungen, vorgesehene Coverage wird eingereicht.",
+   "negative": "Unsafe-Retry ohne Zustimmung abweisen. Zusätzlich gültigen geerbten Objektnamen als Suite zulassen, D kollidiert."
+  },
+  "observed": "Optionale Coverage und bedingter Skip sind unterschiedliche Felder. Blockierender Test ist keine Garantie für Ausführung.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A12-P010-F03",
+   "S5-A12-P012-F01"
+  ],
+  "issues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "limit": "Build- und Importgrenze bleiben separat.",
+  "next": "Q1 ändert Spec bei identischer Suite. Alte Policy am Eingang verwerfen und neue Revision im Gate verlangen.",
+  "reuse": "J08 IMPROVE, J17 KEEP, sonst unnötige Agentenaufrufe vor Pflichtprüfung.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K03": [
+    "PASS",
+    "FINDING",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K10": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": []
+ },
+ {
+  "id": "B03",
+  "owner": "Q2",
+  "ac": "Q2-B03",
+  "packages": [
+   "A12-P002",
+   "A12-P006",
+   "A12-P007"
+  ],
+  "contract": "CLI --config → Produktionskonfiguration → buster-remote-runtime-ready.v1 und HTTP-Readiness",
+  "forward": {
+   "path": "skills/buster/engine/remote-plan-cli.ts",
+   "oid": "56b521412e48224abd285c18ac3012eb050471f0",
+   "lines": "6-26",
+   "package": "A12-P002",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+   "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+   "lines": "98-138",
+   "package": "A12-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/production.ts",
+    "oid": "aa6187d7ee7e6573f90310d0f9ac16329385ba17",
+    "lines": "203-221",
+    "package": "A12-P006",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/remote-plan-runtime.ts",
+    "oid": "a4809d9fdc9f51fc9cb0de9aa2736a23d15bfcce",
+    "lines": "39-75",
+    "package": "A12-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Konfiguration mit erforderlichem cgroupRoot erreicht den Start, Ready erst nach start.",
+   "negative": "Fehlt der Root bleibt der Browserpfad gesperrt. Abbruch während start soll kontrolliert stoppen, Handler werden erst danach gesetzt."
+  },
+  "observed": "Konfigurationsfehler und Bereitschaft getrennt, rohe Ausnahme am CLI.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A12-P002-F01",
+   "S1-A12-P002-F02"
+  ],
+  "issues": [
+   "IFR-10-001"
+  ],
+  "limit": "Kein Pod-Start, Shutdown während Retention offen.",
+  "next": "A12-P002/K09 mit laufender Sammlung abbrechen. Timer und Prozess müssen vor Grace-Ende ohne verlorene Quittung enden.",
+  "reuse": "P17 IMPROVE, Bereitschaft und Stop separat bewahren.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "PCR-BUSTER-ENGINE-001"
+  ],
+  "openKeys": [
+   "A12-P002/K09",
+   "A12-P007/K12"
+  ]
+ },
+ {
+  "id": "B04",
+  "owner": "Q2",
+  "ac": "Q2-B04",
+  "packages": [
+   "A12-P010",
+   "A12-P007"
+  ],
+  "contract": "Nova GET/POST → RemotePlanJobV1 → Buster Submit und Recovery. Status hat Vorrang.",
+  "forward": {
+   "path": "skills/nova/core/test-gates/dispatch-operation.ts",
+   "oid": "049ee22f09bddbed82e000694616e8707807d317",
+   "lines": "37-54,70-85",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+   "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+   "lines": "560-621,684-715",
+   "package": "A12-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+    "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+    "lines": "130-144",
+    "package": "A12-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Bei vorhandenem terminalem Status kein Submit. Recovery prüft accepted erneut und markiert running unterbrochen.",
+   "negative": "Antwortverlust und folgendes 404 dürfen keine zweite Wirkung auslösen. Poll schaltet erneut auf POST."
+  },
+  "observed": "Erneuter Versand möglich. Kein Nachweis einer doppelten Wirkung bei intaktem Jobstore.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A12-P010-F02",
+   "S2-A12-P007-F01"
+  ],
+  "issues": [
+   "DELIVERY-CACHE-001"
+  ],
+  "limit": "Unklare Remotequittung bleibt Q5.",
+  "next": "Nach Speicherung Antwort unterbrechen und Store abgleichen. Eine Job-ID, ein Besitzer und maximal eine Wirkung.",
+  "reuse": "J18 REFACTOR, Statusabgleich erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "BLOCKED"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [],
+  "openKeys": [
+   "A12-P007/K12"
+  ]
+ },
+ {
+  "id": "B05",
+  "owner": "Q2",
+  "ac": "Q2-B05",
+  "packages": [
+   "A12-P007",
+   "A12-P006",
+   "A12-P008"
+  ],
+  "contract": "Registry → Provider-RPC → Capability → provider-result.v1. Nur für den Job angeforderte Routen aktivieren.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+   "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+   "lines": "794-879",
+   "package": "A12-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/provider-loader.ts",
+    "oid": "b8132d90106ae1ba4f614a582b1de09c9b4dcd2a",
+    "lines": "285-300",
+    "package": "A12-P006",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/provider-capabilities.ts",
+    "oid": "66174b9f461d2d8838aeb37ac82310f5f064fd9a",
+    "lines": "10-40",
+    "package": "A12-P006",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer RPC-Vergleich und D node --test skills/buster/engine/test-gates/tests/*.ts 4/4. Kein End-to-End-RPC.",
+   "normal": "Erlaubte Operation liefert validierten Wert. Aktuelle D-Engine-Tests 4/4.",
+   "negative": "Ungültige Zählersumme abweisen. Kindfehler muss Operation identifizieren, Fehlerkontext geht im RPC verloren."
+  },
+  "observed": "Zähler und Evidenzdeklaration geprüft, fachliche Regel bleibt beim Provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A12-P006-F03",
+   "S4-A12-P006-F04",
+   "S4-A12-P006-F05"
+  ],
+  "issues": [
+   "PCR-BUSTER-ENGINE-001"
+  ],
+  "limit": "Host-CPU nicht aus Kindwerten ableiten.",
+  "next": "A12-P008/K09 lokale und externe Last je Attempt einschliesslich Abbruch messen, Grenze und Diagnose prüfen.",
+  "reuse": "D11 VERIFY, unabhängige Validierung trotz DRY erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "PCR-BUSTER-ENGINE-001",
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P007/K12",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B06",
+  "owner": "Q2",
+  "ac": "Q2-B06",
+  "packages": [
+   "A12-P008",
+   "A12-P007"
+  ],
+  "contract": "Attempt → persistierte Completion → erneuter Versuch und Ressourcenfreigabe. retryCount+1 ist Obergrenze.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "790-899,1032-1057,1613-1668,1742-1858,1996-2012",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/terminal-workspace.ts",
+   "oid": "60d55b5eb2259264313a92b1986d1beb86012dfd",
+   "lines": "6-26",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+    "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+    "lines": "866-907",
+    "package": "A12-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Erfolg oder fehlgeschlagene Bereinigung stoppt Retry. Retained Fixture bleibt bis Cleanup.",
+   "negative": "Bei Persistenzfehler erst abgleichen, bei Parallelfehler erst alle Leser stoppen. Fehlerpfad kann Retry bzw. finally vor Abschluss erreichen."
+  },
+  "observed": "Promise.race und Cleanup beweisen keine Ruhe paralleler Verbraucher. Quittierung und Retry sind unabhängig.",
+  "verdict": "FINDING",
+  "findings": [
+   "S2-A12-P008-F01",
+   "S2-A12-P008-F02"
+  ],
+  "issues": [
+   "PCR-BUSTER-ENGINE-004"
+  ],
+  "limit": "Dauerhafte Wirkung und tatsächliche Ressourcenfreigabe fehlen.",
+  "next": "Q5 unterbricht vor Receipt bei zwei Lesern. Kein zweiter Writer und Freigabe erst nach Ende beider Leser.",
+  "reuse": "J18 REFACTOR, Attempt-Historie und Abbruch erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "BLOCKED"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09",
+   "A12-P007/K12"
+  ]
+ },
+ {
+  "id": "B07",
+  "owner": "Q2",
+  "ac": "Q2-B07",
+  "packages": [
+   "A13-P010",
+   "A12-P005"
+  ],
+  "contract": "Deployment mit geprüftem Manifest → Lease, Pod und Endpunkt → kubernetes-deployment-fixture.v1",
+  "forward": {
+   "path": "skills/buster/plugins/kubernetes-fixture/src/provider.js",
+   "oid": "136adede145be04b3d4311a64af36d9741284f2a",
+   "lines": "98-120,156-190",
+   "package": "A13-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/kubernetes-pod-readiness.ts",
+   "oid": "ee3584213e7a1dc2bd3e82a145ccaf1fb7390c7c",
+   "lines": "2-13",
+   "package": "A12-P005",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/kubernetes-fixture-runtime.ts",
+    "oid": "6e72b3e330d5cccb2166394a13df60d73f8d65aa",
+    "lines": "633-698,732-744,827-857",
+    "package": "A12-P005",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Ready-Service und erreichbare Endpunkte zulassen. Succeeded nur mit Job-Controller als abgeschlossen bewerten.",
+   "negative": "Gleiches Ready, abweichendes Image muss sperren. Prädikat liest Status und ggf. Besitzer, keine Laufzeit-Image-ID."
+  },
+  "observed": "Eingabedigest geprüft. Tatsächlich ausgeführtes Image daraus nicht ableitbar. Technisches ok=false wird failed.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A12-P005-F01",
+   "S2-A13-P010-F01"
+  ],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "D2-Rechte und reale Bereitstellung offen.",
+  "next": "A12-P005/K08 zwei isolierte Leases und gewechseltes Image. Nur passender Digest und berechtigter Leser erhalten das Ziel.",
+  "reuse": "J19 KEEP für Wiederfinden, Imageabgleich ergänzen.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "FINDING"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "BLOCKED"
+   ],
+   "K09": [
+    "PASS",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [],
+  "openKeys": [
+   "A12-P005/K08",
+   "A12-P005/K09"
+  ]
+ },
+ {
+  "id": "B08",
+  "owner": "Q2",
+  "ac": "Q2-B08",
+  "packages": [
+   "A12-P006",
+   "A12-P005",
+   "A12-P003",
+   "A12-P008"
+  ],
+  "contract": "Optionale native Ready-API → Journal und Bestätigung, Gegenvergleich mit aktivem Runner.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/native-fixture-state.ts",
+   "oid": "a680d0bdbaee4f1644c7f0b0be72910a73c63e39",
+   "lines": "52-71",
+   "package": "A12-P006",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "325-335,1233-1237",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/native-fixture-control.ts",
+    "oid": "fc99c58766088fe1d557e9d2bfc482849a29a874",
+    "lines": "76-95",
+    "package": "A12-P005",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/src/index.ts",
+    "oid": "79a76fe9a995875533ab0759d9f0e9df20d6c3fa",
+    "lines": "1-14",
+    "package": "A12-P003",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "1/1 positiv bei gültiger Admission zulassen.",
+   "negative": "passed mit total=1 und failed=1 muss scheitern. Native Summe stimmt, Runner verwirft."
+  },
+  "observed": "Native Bestätigung erst nach Journal, aber abweichendes Prädikat. Export aktiviert keinen Scheduler.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A12-P006-F01"
+  ],
+  "issues": [],
+  "limit": "Einseitiger Treffer. Produktiver Aufrufer dieser Alternative nicht belegt.",
+  "next": "Q3 vor Umstellung selben Widerspruch an beiden Lesern ablehnen, Reconnect mit gleicher Generation wiederholen.",
+  "reuse": "J19 KEEP für Journalordnung, DRY beim Zählervertrag.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "N/A",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "BLOCKED",
+    "N/A",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "BLOCKED",
+    "N/A",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "PCR-BUSTER-ENGINE-001",
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P005/K08",
+   "A12-P005/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B09",
+  "owner": "Q2",
+  "ac": "Q2-B09",
+  "packages": [
+   "A13-P007",
+   "A13-P009",
+   "A12-P007",
+   "A12-P008",
+   "A12-P010"
+  ],
+  "contract": "junit-required → junit/1 → aggregierter Provider → Nova. Detailzahlen und Prozessausgang entscheiden zusammen.",
+  "forward": {
+   "path": "skills/buster/plugins/direct-command/src/provider.js",
+   "oid": "aa2a9a78930fec61fdf360be81c00a162082c848",
+   "lines": "140-199",
+   "package": "A13-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+   "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+   "lines": "117-120,140-169",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/plugins/junit-report-adapter/src/adapter.js",
+    "oid": "8002e521e0aed7c0c788c3d982fe55c0cb016d58",
+    "lines": "190-199,221-242,332-353",
+    "package": "A13-P009",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/report-finalizer.ts",
+    "oid": "86dd76ad3c74e05013ec99b4cb36bbba13f52b13",
+    "lines": "9-38",
+    "package": "A12-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/runner.ts",
+    "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "lines": "1469-1514",
+    "package": "A12-P008",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Vergleich und separater D-Adapter-Bestandstest laut Buster.md.",
+   "normal": "Ausgeführter positiver Fall ohne Prozessfehler besteht. Null Fälle lösen TEST_REPORT_ZERO_CASES aus.",
+   "negative": "Alter Bericht bei leerem Befehl und widersprüchliche Summen müssen sperren. Detailfall kann beide passieren. Reiner Skip blockiert den finalen Pflichtfall."
+  },
+  "observed": "failed und errored im Kurzresultat vereint. Rohbericht erhalten, keinen Produktfehler aus einem Parserfehler ableiten.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P007-F01",
+   "S3-A13-P009-F01",
+   "S2-A12-P007-F02"
+  ],
+  "issues": [],
+  "limit": "Parser-Bestandstest grün, keine Zusicherung der Frische.",
+  "next": "Unveränderte Eingabedatei vor Start, frisches Ergebnis, Error und Failure getrennt vergleichen. Nur aktueller konsistenter Lauf freigabefähig.",
+  "reuse": "U15 REFACTOR, Einzelbefunde und Pflichtfall bewahren.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P009/K09",
+   "A12-P007/K12",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B10",
+  "owner": "Q2",
+  "ac": "Q2-B10",
+  "packages": [
+   "A22-P110",
+   "A22-P108",
+   "A13-P013",
+   "A12-P008",
+   "A12-P010",
+   "A03-P009"
+  ],
+  "contract": "Q2-B-HTTP playwright → browser-playwright-result.v1 → provider-result.v1 → gate-coverage-result.v1. Zwei verschiedene Backend-IDs sichtbar.",
+  "forward": {
+   "path": "tests/verification/e2e/real-run-workspace.mjs",
+   "oid": "f5d7251c177f29355520dd5eaeab59c8068d6875",
+   "lines": "1048-1051,1155-1163,1362-1364",
+   "package": "A22-P110",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "contracts/pipeline-test-gate/v1/src/coverage-result.ts",
+   "oid": "823f90d95f8dbc0ca4f3efac13efa0156b11dd1e",
+   "lines": "17-27,51-53",
+   "package": "A03-P009",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "tests/verification/e2e/http-diamond.mjs",
+    "oid": "bb95d7554de436bc376c5292b5c179eb48b3d0e2",
+    "lines": "22-43",
+    "package": "A22-P108",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/playwright/src/provider.js",
+    "oid": "64277be006950dd097e856df55f077d842520c9d",
+    "lines": "34-58,76-92",
+    "package": "A13-P013",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/runner.ts",
+    "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "lines": "325-338,1228-1237",
+    "package": "A12-P008",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+    "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+    "lines": "123-127,148-189",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "contracts/pipeline-test-gate/v1/src/coverage.ts",
+    "oid": "3a7f85172561c015d3726cfdf7df60b6874f5d8f",
+    "lines": "97-111",
+    "package": "A03-P009",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Buster.md Q2-B-HTTP, acht isolierte Kombinationen",
+   "normal": "Marker und zwei verschiedene IDs positiv, Gate passed. Identische IDs bei D-Assertion failed.",
+   "negative": "Gleiche IDs dürfen auch bei skip oder erwartetem Fehler nicht grün sein. Ohne Titelliste zweimal passed, mit Titelliste nur beim erwarteten Fehler passed."
+  },
+  "observed": "Knotenerfolg belegt keine positive Ausführung jedes Pflichtfalls. Position beeinflusst die Test-ID.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A13-P013-F01",
+   "S4-A13-P013-F02"
+  ],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "Kontrollierte Capability und übrige Knoten, keine vollständige Pipeline.",
+  "next": "Phase 4 tatsächliches Deployment mit konstanten IDs. Marker darf Einzelprüfung weder ersetzen noch Fehlererwartung als positive Wirkung zählen.",
+  "reuse": "J08 IMPROVE und U12 IMPROVE. Marker und unabhängige DOM/HTTP-Gegenprobe behalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K05": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "BLOCKED",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "PASS",
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001",
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A22-P110/K09",
+   "A22-P108/K08",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B11",
+  "owner": "Q2",
+  "ac": "Q2-B11",
+  "packages": [
+   "A13-P013",
+   "A12-P006",
+   "A12-P005",
+   "A12-P004"
+  ],
+  "contract": "D browser.playwright → Sandbox → JSON-Bericht. Explizite URL oder Fixture, Prozess- und Planbudget gemeinsam.",
+  "forward": {
+   "path": "skills/buster/plugins/playwright/src/provider.js",
+   "oid": "64277be006950dd097e856df55f077d842520c9d",
+   "lines": "10-20,61-76",
+   "package": "A13-P013",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/plugins/playwright/src/provider.js",
+   "oid": "64277be006950dd097e856df55f077d842520c9d",
+   "lines": "76-88",
+   "package": "A13-P013",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/production.ts",
+    "oid": "aa6187d7ee7e6573f90310d0f9ac16329385ba17",
+    "lines": "203-207",
+    "package": "A12-P006",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/fixture-authority.ts",
+    "oid": "a88598cdc552c574999a8ea12c835ad3ee05a5d1",
+    "lines": "7-43",
+    "package": "A12-P005",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/browser-playwright-runtime.ts",
+    "oid": "f6a2130809e73774b488ab21c0c4b5f9ab242f3b",
+    "lines": "102-119",
+    "package": "A12-P004",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Eindeutiger Origin, gültiger Report und Exit 0 liefern Ergebnis. Tatsächliche Workerzahl ist gedeckelt.",
+   "negative": "Mehrdeutige Quelle und fehlender Report müssen sperren. Beides gesperrt, aber Anhang erst nach Vollread gegen Budget geprüft."
+  },
+  "observed": "Schutz der Ergebnisgrösse belegt keine obere Speicherschranke.",
+  "verdict": "FINDING",
+  "findings": [
+   "S5-A12-P004-F04",
+   "S4-A13-P013-F03"
+  ],
+  "issues": [
+   "PCR-BUSTER-ENGINE-001"
+  ],
+  "limit": "A12-P004/K08 D2 bleibt trotz lokalem Browser offen.",
+  "next": "Im isolierten Ziel bei Abbruch und paralleler Lease getrennte Verzeichnisse, UID und CPU/RAM bis zum letzten Prozess nachweisen.",
+  "reuse": "P17 IMPROVE, eindeutige Auswahl und Reportpflicht erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "FINDING",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "PCR-BUSTER-ENGINE-001",
+   "PCR-BUSTER-ENGINE-004"
+  ],
+  "openKeys": [
+   "A12-P005/K08",
+   "A12-P005/K09",
+   "A12-P004/K08"
+  ]
+ },
+ {
+  "id": "B12",
+  "owner": "Q2",
+  "ac": "Q2-B12",
+  "packages": [
+   "A20-P004",
+   "A20-P032",
+   "A12-P006",
+   "A12-P004"
+  ],
+  "contract": "Nur main. jobImage → suite Job batch/v1 → Attach, Worker und complete → delete. Chart false, AX41 true.",
+  "forward": {
+   "path": "charts/kubeclaw/values.yaml",
+   "oid": "df1573f0c2f06b216b71fed167dd400f3c8342a9",
+   "lines": "387-388,573",
+   "package": "A20-P004",
+   "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+  },
+  "backward": {
+   "path": "tests/verification/reliability/playwright-job.test.mts",
+   "oid": "a24fe793835b3b365bc299dc4365a7ca1eda303b",
+   "lines": "1-42",
+   "package": null,
+   "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+  },
+  "via": [
+   {
+    "path": "gitops/production/overlays/buster-ax41.yaml",
+    "oid": "10def9b2ef0feba2ef8b906de725e0699483b0ec",
+    "lines": "2-3,69-70",
+    "package": "A20-P032",
+    "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/production.ts",
+    "oid": "7335cc88173397da5eb1563192faad1d977c830f",
+    "lines": "203-210,387-389",
+    "package": "A12-P006",
+    "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/browser-playwright-runtime.ts",
+    "oid": "c87b501a4d3fe256b411a1535705fe822c9fa6c3",
+    "lines": "110-119",
+    "package": "A12-P004",
+    "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/playwright-job.ts",
+    "oid": "b034fbf11b3a110bf4d7f04a99ff4c8f16c37b52",
+    "lines": "14-42,82-136",
+    "package": null,
+    "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/playwright-job-worker.ts",
+    "oid": "eb7bbf52eded5b80704a0bccb884d7204cbef11b",
+    "lines": "47-58",
+    "package": null,
+    "ref": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5"
+   }
+  ],
+  "probe": {
+   "method": "Separater main-Pin, lokal node --test laut Buster.md und Vergleich der finally-Grenze",
+   "normal": "3/3 Auswahl, Manifest und Dateistrom lokal. Genau eine passende Lease-Fixture, gepinntes Image, keine SA-Tokenmontage.",
+   "negative": "Reine URL ist hier kein zulässiges Fixture. Antwortverlust bei create vor UID überspringt späteres finally. Keine Delete-Garantie."
+  },
+  "observed": "Deadline plus TTL und separater Delete-Versuch, kein Beobachtungsbeleg am Cluster.",
+  "verdict": "BLOCKED",
+  "findings": [],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "Kein autorisiertes Wegwerfcluster. Statische Quelle und lokale Tests entscheiden weder Admission noch Verbrauch.",
+  "next": "Phase 4 Q4/Q5 Job nach create abbrechen. UID, Resultat, Jobende, Ressourcen und Löschung abgleichen. Nur eine Wirkung, Rückweg und Host-Drain belegen.",
+  "reuse": "VERIFY, sonst Verlust der URL-Ziele und laufender Host-Aufträge.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "BLOCKED",
+    "PASS",
+    "BLOCKED"
+   ],
+   "K09": [
+    "FINDING",
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "PASS",
+    "BLOCKED",
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "PASS",
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "D-Ausgangsbezüge zu den geänderten Dateien in packages-Reihenfolge, keine Umbuchung auf main.",
+  "packageIssues": [
+   "IFR-29-001",
+   "PCR-BUSTER-ENGINE-001",
+   "PCR-BUSTER-ENGINE-004"
+  ],
+  "openKeys": [
+   "A20-P004/K08",
+   "A20-P032/K06",
+   "A20-P032/K08",
+   "A20-P032/K09",
+   "A20-P032/K10",
+   "A12-P004/K08"
+  ]
+ },
+ {
+  "id": "B13",
+  "owner": "Q2",
+  "ac": "Q2-B13",
+  "packages": [
+   "A12-P007",
+   "A12-P010"
+  ],
+  "contract": "remote-plan-result → nova-test-gate-import.v2. Identität und Beleggrenzen vor Zustellbestätigung.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+   "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+   "lines": "882-909",
+   "package": "A12-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+   "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+   "lines": "35-111",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+    "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+    "lines": "144-158",
+    "package": "A12-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/nova/core/test-gates/remote-result-import.ts",
+    "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+    "lines": "105-111,166-205,222-261",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Vollständiger Import vor ACK. Gleicher Job mit identischer Quelle und Ergebnis kann gespeicherte Entscheidung erneut auswerten.",
+   "negative": "Fremder Digest muss den Pfad sperren. Vergleiche bei Konflikt und erneut berechneter Entscheidung werfen, bevor erneut bestätigt wird."
+  },
+  "observed": "PASS nur für Reihenfolge und Konfliktprüfung im Quellpfad.",
+  "verdict": "PASS",
+  "findings": [],
+  "issues": [
+   "DELIVERY-CACHE-001"
+  ],
+  "limit": "Kein Nachweis einer atomaren externen Zustellung.",
+  "next": "Q5 nach complete vor ACK stoppen. Neustart bestätigt dasselbe Ergebnis ohne neue Ausführung und behält alle Blobs.",
+  "reuse": "J18 REFACTOR mit unverändertem Quittierungsvertrag.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "BLOCKED",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [],
+  "openKeys": [
+   "A12-P007/K12"
+  ]
+ },
+ {
+  "id": "B14",
+  "owner": "Q2",
+  "ac": "Q2-B14",
+  "packages": [
+   "A12-P008",
+   "A12-P010",
+   "A03-P009",
+   "A12-P012"
+  ],
+  "contract": "NodeResultV1 → GateDecisionV1. Einzelner blocking-Knoten ohne Versuch.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "790-802,831-845",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+   "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+   "lines": "20-36",
+   "package": "A12-P012",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+    "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+    "lines": "70-81,123-127,148-189",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "contracts/pipeline-test-gate/v1/src/coverage.ts",
+    "oid": "3a7f85172561c015d3726cfdf7df60b6874f5d8f",
+    "lines": "97-111",
+    "package": "A03-P009",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "contracts/pipeline-test-gate/v1/src/coverage-result.ts",
+    "oid": "823f90d95f8dbc0ca4f3efac13efa0156b11dd1e",
+    "lines": "51-53",
+    "package": "A03-P009",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Gebundener Pflichtknoten skipped verhindert positives Coverage-Urteil. Fehler im Cleanup eines abgeschlossenen Knotens wird execution_error.",
+   "negative": "Ungeplanter Skip darf keinen Pflichtfall erfüllen. Ohne Coverage kann der einzige Skip bei passed enden."
+  },
+  "observed": "Skip-Grund wird nicht gegen jede Ursache des Plans rekonstruiert. Keine Behauptung, dass ein nachgeschaltetes Policy-Gate ohne Coverage freigibt.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A12-P010-F01",
+   "Q003",
+   "Q005"
+  ],
+  "issues": [],
+  "limit": "Zulässige optionale Skips von ungeplanten unterscheiden.",
+  "next": "Q1 identische Pflichtprüfung mit und ohne Bindung. Nie grün bei ausgelassener Pflicht, optionalen Beitrag ohne Pflicht zulassen.",
+  "reuse": "J17 KEEP und U12 IMPROVE.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B15",
+  "owner": "Q2",
+  "ac": "Q2-B15",
+  "packages": [
+   "A12-P010",
+   "A12-P014"
+  ],
+  "contract": "test.plan.evidence/demo → Manifest → verifizierter Import. Genau ein Entscheidungsverweis.",
+  "forward": {
+   "path": "skills/nova/core/test-gates/remote-result-import.ts",
+   "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+   "lines": "114-140",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/plugins/remote-test-gate/src/evidence-adapter.ts",
+   "oid": "1b84fea555d057554168df8e39aa44070e8a71f5",
+   "lines": "31-63",
+   "package": "A12-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+    "oid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+    "lines": "44-66,92-102",
+    "package": "A12-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Passende Stage, Lauf, Coverage und Digest führen zur Projektion.",
+   "negative": "Abweichendes Ergebnis oder zweite Referenz sperrt, auch ein anders aufgelöstes stateRoot kann valide Belege unerreichbar machen."
+  },
+  "observed": "Fachliche Ablehnung und fehlende Speicherbindung auseinanderhalten.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A12-P014-F01",
+   "S4-A12-P014-F02"
+  ],
+  "issues": [],
+  "limit": "Deploymentpfade und tatsächliche Ausgabe offen.",
+  "next": "Beide Adapter mit identischer und abweichender relativer Wurzel laden. Ein gültiger Import, sichere Konfliktdiagnose für Fremdbeleg.",
+  "reuse": "J18 REFACTOR, keine ungebundene Belegkopie.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "FINDING"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "PASS"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "PASS"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [],
+  "openKeys": []
+ },
+ {
+  "id": "B16",
+  "owner": "Q2",
+  "ac": "Q2-B16",
+  "packages": [
+   "A12-P006",
+   "A12-P004",
+   "A12-P007"
+  ],
+  "contract": "Explizites discardLegacyJournal beim Start und periodische Aufbewahrung. Alte Belege vor Verwerfen prüfen.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/production.ts",
+   "oid": "aa6187d7ee7e6573f90310d0f9ac16329385ba17",
+   "lines": "216-221",
+   "package": "A12-P006",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/run-retention.ts",
+   "oid": "0d9f5809e24bcf81b4d035d23d9064fde76705d8",
+   "lines": "20-55",
+   "package": "A12-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/discard-legacy-journal.ts",
+    "oid": "d67738797ef82dd24d8f8eb210dfa1773d291903",
+    "lines": "23-88,89-144",
+    "package": "A12-P004",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/test-gates/remote-plan-runtime.ts",
+    "oid": "a4809d9fdc9f51fc9cb0de9aa2736a23d15bfcce",
+    "lines": "39-70",
+    "package": "A12-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Ohne Opt-in keine explizite Verwerfung. Sammlung startet erneut nur ohne laufende Sammlung.",
+   "negative": "Fehlerhafte Trennzeichen müssen Verwerfung verhindern, bisher nicht durchgehend."
+  },
+  "observed": "Journalmigration und reguläre Retention sind getrennte Pfade.",
+  "verdict": "FINDING",
+  "findings": [
+   "S5-A12-P004-F01"
+  ],
+  "issues": [],
+  "limit": "Altbestände und Rollback-Verbraucher unbestätigt.",
+  "next": "Q5 nur in Kopie mit beschädigtem Journal, offener Lieferung und Restore testen. Alle ungeklärten Belege erhalten.",
+  "reuse": "L15 VERIFY, keine Löschfreigabe.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "BLOCKED",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "PCR-BUSTER-ENGINE-001",
+   "PCR-BUSTER-ENGINE-004"
+  ],
+  "openKeys": [
+   "A12-P004/K08",
+   "A12-P007/K12"
+  ]
+ },
+ {
+  "id": "B17",
+  "owner": "Q2",
+  "ac": "Q2-B17",
+  "packages": [
+   "A22-P107",
+   "A22-P111"
+  ],
+  "contract": "Matrix → wiederverwendeter Capability-Bericht → E2E-Start.",
+  "forward": {
+   "path": "tests/verification/e2e/check-real-e2e-capabilities.mjs",
+   "oid": "d2063ed1221bef4f5ee2a1349134e69f22056fea",
+   "lines": "170-200,640-647",
+   "package": "A22-P107",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "tests/verification/e2e/run-real-pipeline-e2e.mjs",
+   "oid": "17c1b746ff64a3b3bfcfbb06c56371efc8cd1cdf",
+   "lines": "1388-1416",
+   "package": "A22-P111",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [],
+  "probe": {
+   "method": "D readReusedCapabilityProbeResult, Buster.md br.mjs",
+   "normal": "Negativer Check ohne failures blockiert, wie gefordert.",
+   "negative": "Gleicher negativer Check mit failures=[] und ok=true muss ebenfalls blockieren, liefert true."
+  },
+  "observed": "Explizite Fehlerliste gewinnt. Lokales false/true belegt nur die Eingangsschranke.",
+  "verdict": "FINDING",
+  "findings": [
+   "T01-A22-P107-F01"
+  ],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "Kein Zielzugriff.",
+  "next": "AC107-3 alle Pflichtchecks aus unabhängiger Liste rekonstruieren, widersprüchlichen Bericht vor Start ablehnen.",
+  "reuse": "U17 REFACTOR, Capability-Vorprüfung bewahren.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "FINDING"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING"
+   ],
+   "K10": [
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001"
+  ],
+  "openKeys": [
+   "A22-P107/K10"
+  ]
+ },
+ {
+  "id": "B18",
+  "owner": "Q2",
+  "ac": "Q2-B18",
+  "packages": [
+   "A22-P107",
+   "A22-P111",
+   "A22-P110"
+  ],
+  "contract": "Checkpoint und kanonischer Lauf → Success Evidence, Run-ID gegen Workspace prüfen.",
+  "forward": {
+   "path": "tests/verification/e2e/checkpoints.mjs",
+   "oid": "2f8287d9d3b9eda0bc3a2af2c5d18834cd9e8e03",
+   "lines": "126-133,304-418",
+   "package": "A22-P107",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "tests/verification/e2e/real-run-evidence.mjs",
+   "oid": "6bd2695cfea2cbc97ed6e97bd8c6819fc402ec2e",
+   "lines": "288-305,340-350,397-447",
+   "package": "A22-P110",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "tests/verification/e2e/run-real-pipeline-e2e.mjs",
+    "oid": "17c1b746ff64a3b3bfcfbb06c56371efc8cd1cdf",
+    "lines": "1315-1347",
+    "package": "A22-P111",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Passende Artefakte desselben Laufs und Terminalerfolg erforderlich. Entscheidung wird gegen kanonische Run-ID geprüft.",
+   "negative": "Fremder oder terminaler pre-forge-Beleg sowie intern konsistenter Fremdlauf dürfen aktuellen Workspace nicht bestätigen. Projektion bzw. Quellwahl reichen lokal nicht."
+  },
+  "observed": "Abgleich innerhalb des gewählten Ergebnisses ersetzt die unabhängige Workspace-Bindung nicht.",
+  "verdict": "FINDING",
+  "findings": [
+   "T01-A22-P107-F02",
+   "T07-A22-P110-F02"
+  ],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "Nicht auf alle Checkpoints hochrechnen.",
+  "next": "AC107-4 und AC110 je zwei Läufe vertauschen. Keine fremde Stage oder Evidenz darf die Freigabe überleben.",
+  "reuse": "P15 VERIFY und U17 REFACTOR.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "FINDING",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001"
+  ],
+  "openKeys": [
+   "A22-P107/K10",
+   "A22-P110/K09"
+  ]
+ },
+ {
+  "id": "B19",
+  "owner": "Q2",
+  "ac": "Q2-B19",
+  "packages": [
+   "A22-P111",
+   "A22-P112",
+   "A22-P106"
+  ],
+  "contract": "Negativszenario → Cleanup → Kindurteil → Matrix. Exit und ok zusammen auswerten.",
+  "forward": {
+   "path": "tests/verification/e2e/run-real-pipeline-e2e.mjs",
+   "oid": "17c1b746ff64a3b3bfcfbb06c56371efc8cd1cdf",
+   "lines": "202-293,1532-1551",
+   "package": "A22-P111",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "tests/verification/e2e/audit-failure-matrix-contracts.mjs",
+   "oid": "776c8c75ebd77a3228957e7bf5db25dce7fca823",
+   "lines": "326-343",
+   "package": "A22-P106",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "tests/verification/e2e/run-real-pipeline-failure-matrix.mjs",
+    "oid": "49c19db67fc4506fbdb77dff6f0cef881bdc34bc",
+    "lines": "676-690,1770-1784",
+    "package": "A22-P112",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Vorgesehener Git-Fehler mit erfolgreicher Beseitigung als Negativkontrolle anerkennen.",
+   "negative": "Zusatzfehler, widersprüchliches Kind und null Fälle müssen sperren. cleanupFailureObserved, result.ok und leere Fehlerliste reichen jeweils lokal."
+  },
+  "observed": "Drei lokale Schranken mit unterschiedlicher Ursache. Keine Gleichsetzung mit Produktgate.",
+  "verdict": "FINDING",
+  "findings": [
+   "T03-A22-P111-F01",
+   "T02-A22-P112-F01",
+   "T07-A22-P106-F02"
+  ],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "Kein Real-Matrix-Lauf.",
+  "next": "AC111-D, AC-112-B, AC106 mit zweitem Fehler, Szenariowechsel und leerer Auswahl getrennt testen. Nur vollständige erwartete Fehlerkette akzeptieren.",
+  "reuse": "U17 REFACTOR und U18 IMPROVE, Zusatzfehler sichtbar halten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001"
+  ],
+  "openKeys": []
+ },
+ {
+  "id": "B20",
+  "owner": "Q2",
+  "ac": "Q2-B20",
+  "packages": [
+   "A22-P108",
+   "A12-P010"
+  ],
+  "contract": "Preflight → Importauswahl → nova-e2e-production-preflight.v1.",
+  "forward": {
+   "path": "tests/verification/e2e/nova-e2e-production-preflight.mts",
+   "oid": "7941ad13f7ebdcb3808bd9102e3a23f7ad568e5e",
+   "lines": "7-12",
+   "package": "A22-P108",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "tests/verification/e2e/nova-e2e-production-preflight.mts",
+   "oid": "7941ad13f7ebdcb3808bd9102e3a23f7ad568e5e",
+   "lines": "10-12",
+   "package": "A22-P108",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/remote-result-import.ts",
+    "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+    "lines": "105-119",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Ein passender Eintrag liefert Browser- und Fixture-Beleg. cleanupVerified bleibt explizit false.",
+   "negative": "Mit zwei Importen muss der zugehörige Job entscheiden. find wählt ersten Streamtreffer. Zusätzlich Marker durch Textform statt Manifeststruktur erzeugt."
+  },
+  "observed": "Grüner Preflight ist kein beobachteter Clusterabbau.",
+  "verdict": "FINDING",
+  "findings": [
+   "Q015",
+   "T09-A22-P108-F01"
+  ],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "limit": "Getrennte Testdaten und Laufumgebung nicht belegt.",
+  "next": "Q4 YAML-Feldreihenfolge variieren und zwei Imports in Gegenreihenfolge lesen. Nur richtiger Job und tatsächlicher Marker gelten.",
+  "reuse": "U17 REFACTOR, negative Aussage zur Bereinigung erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001"
+  ],
+  "openKeys": [
+   "A22-P108/K08"
+  ]
+ },
+ {
+  "id": "B21",
+  "owner": "Q2",
+  "ac": "Q2-B21",
+  "packages": [
+   "A13-P002",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.api-flow@1 (test) → provider-result.v1. network.http. retrySafe=false.",
+  "forward": {
+   "path": "skills/buster/plugins/api-flow/plugin.json",
+   "oid": "0b1704e80ac98790ddc47d3e4e6ebf06ef368ffc",
+   "lines": "1-18",
+   "package": "A13-P002",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/api-flow/src/provider.js",
+    "oid": "928552783674cba37ce5732cb2d5919c9ee92f33",
+    "lines": "109-148",
+    "package": "A13-P002",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "status=200 und 200 passieren.",
+   "negative": "500 muss ein positives AC verfehlen. Ohne Statusregel fehlt das Veto."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze api-flow liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S2-A13-P002-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Explizite Statusregel wie im Nginx-Flow beibehalten, 500 sperrt.",
+  "reuse": "IMPROVE, kubeclaw.api-flow@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": false,
+   "capabilities": [
+    "network.http"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B22",
+  "owner": "Q2",
+  "ac": "Q2-B22",
+  "packages": [
+   "A13-P003",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.axe@1 (test) → provider-result.v1. browser.axe. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/axe/plugin.json",
+   "oid": "e56b9759e12b0be12b34328ab7a2c1b354e654e6",
+   "lines": "1-15",
+   "package": "A13-P003",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/axe/src/provider.js",
+    "oid": "07f6bceed3a5d18a0d4bc0ef889a67e9eb881c36",
+    "lines": "75-108",
+    "package": "A13-P003",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Regeln ohne Verletzungen bestehen.",
+   "negative": "Keine ausgewertete Regel sollte blockieren. Null Verletzungen führen zu passed."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze axe liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S2-A13-P003-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Regelanzahl unabhängig prüfen und leere Browserauswertung abweisen.",
+  "reuse": "IMPROVE, kubeclaw.axe@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "browser.axe"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P003/K12",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B23",
+  "owner": "Q2",
+  "ac": "Q2-B23",
+  "packages": [
+   "A13-P004",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.container-build@1 (test) → provider-result.v1. container.build. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/container-build/plugin.json",
+   "oid": "6c844be7e24deb73fa22deef2957d4e660a6a673",
+   "lines": "1-77",
+   "package": "A13-P004",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/container-build/src/provider.js",
+    "oid": "9f794dd1664d2021ccc3ad88fd7ffeff2bf9ad08",
+    "lines": "100-133",
+    "package": "A13-P004",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Erfolg liefert Image mit Referenz und Digest.",
+   "negative": "Buildfehler liefert failed. A13-P004/K06 früherer Push nach unterbrochener Bestätigung ungeklärt."
+  },
+  "observed": "Der Build gibt nur im Erfolgszweig einen Imagewert weiter. Ein wiederholter externer Push bleibt offen.",
+  "verdict": "BLOCKED",
+  "findings": [],
+  "issues": [],
+  "limit": "A13-P004/K06. Buildantwort und Manifestbindung statisch geprüft, ein Push mit Antwortverlust braucht eine Wegwerfregistry. Keine Aussage über Doppelausführung.",
+  "next": "Q5 unterbricht vor Receipt und liest Tag plus Digest vor zweitem Push. Genau ein Artefakt.",
+  "reuse": "IMPROVE, kubeclaw.container-build@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [],
+   "outputs": [
+    "image"
+   ],
+   "retrySafe": true,
+   "capabilities": [
+    "container.build"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P004/K06",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B24",
+  "owner": "Q2",
+  "ac": "Q2-B24",
+  "packages": [
+   "A13-P004",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.image-manifest@1 (test) → provider-result.v1. lokale Auswertung. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/container-build/plugin.json",
+   "oid": "6c844be7e24deb73fa22deef2957d4e660a6a673",
+   "lines": "1-77",
+   "package": "A13-P004",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/container-build/src/image-manifest.js",
+    "oid": "a75dfd082104e61e8e1f50d002293fad819d9b73",
+    "lines": "27-56",
+    "package": "A13-P004",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Ein Seed und passender Digest ergeben gebundenes Manifest.",
+   "negative": "Buildname ausserhalb des engeren Musters ergibt IMAGE_MANIFEST_BUILD_INVALID trotz Erzeugung."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze image-manifest liegt im registrierten Export manifestProvider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S5-A13-P004-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Zulässige Referenzmenge an beiden Seiten identisch testen.",
+  "reuse": "IMPROVE, kubeclaw.image-manifest@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/image-manifest.js",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [
+    "artifact-1"
+   ],
+   "retrySafe": true,
+   "capabilities": []
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P004/K06",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B25",
+  "owner": "Q2",
+  "ac": "Q2-B25",
+  "packages": [
+   "A13-P005",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.coverage-budget@1 (test) → provider-result.v1. lokale Auswertung. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/coverage-budget/plugin.json",
+   "oid": "dada001e1c1517281c2b4cfe5e237524644ca846",
+   "lines": "1-23",
+   "package": "A13-P005",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/coverage-budget/src/provider.js",
+    "oid": "4bc82c6b056755527151c18671e4aa657ea9e3b0",
+    "lines": "14-41,80-96",
+    "package": "A13-P005",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "DA-Zähler erreichen Schwelle.",
+   "negative": "Widerspruch zu LF oder LH muss sperren. DA gewinnt, 100 Prozent möglich."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze coverage-budget liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P005-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "LCOV mit identischer DA-Liste und widersprüchlicher Summe abweisen.",
+  "reuse": "IMPROVE, kubeclaw.coverage-budget@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "coverage-1",
+    "coverage-2",
+    "coverage-3",
+    "coverage-4",
+    "coverage-5",
+    "coverage-6",
+    "coverage-7",
+    "coverage-8"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": []
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B26",
+  "owner": "Q2",
+  "ac": "Q2-B26",
+  "packages": [
+   "A13-P006",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.demo-auth-smoke@1 (test) → provider-result.v1. network.http. retrySafe=false.",
+  "forward": {
+   "path": "skills/buster/plugins/demo-auth-smoke/plugin.json",
+   "oid": "0a77955e1b02da10b599649d4ef3b74881f9b0e2",
+   "lines": "1-66",
+   "package": "A13-P006",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/demo-auth-smoke/src/provider.js",
+    "oid": "ac77b3b806ed77dc45220fe7ee0ac2d5a6c60462",
+    "lines": "37-56",
+    "package": "A13-P006",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/demo-auth-smoke/src/protocol.js",
+    "oid": "183567cd9520a7de3882eb8ae9ec90b57f9e3b91",
+    "lines": "24-35",
+    "package": "A13-P006",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Negativkontrolle 401/403 vor Login und Geschäftsprüfung.",
+   "negative": "Widersprüchliche Werte für denselben Pointer sollten vor Start scheitern. Erst Assertion fällt."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze demo-auth-smoke liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A13-P006-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Vor erster Anfrage doppelte widersprüchliche Assertions benennen.",
+  "reuse": "IMPROVE, kubeclaw.demo-auth-smoke@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "credentials",
+    "exposure"
+   ],
+   "outputs": [
+    "authentication"
+   ],
+   "retrySafe": false,
+   "capabilities": [
+    "network.http"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B27",
+  "owner": "Q2",
+  "ac": "Q2-B27",
+  "packages": [
+   "A13-P007",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.direct-command@1 (test) → provider-result.v1. command.execute. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/direct-command/plugin.json",
+   "oid": "f4dad31e2a3d8922d1aa99882bd6b649d98bfecd",
+   "lines": "1-47",
+   "package": "A13-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/direct-command/src/provider.js",
+    "oid": "aa2a9a78930fec61fdf360be81c00a162082c848",
+    "lines": "140-198",
+    "package": "A13-P007",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "exit-code mit 0 ohne Signal bestätigt den Befehl.",
+   "negative": "Exit ungleich 0 führt zu failed. Vorbestehender Bericht reicht im JUnit-Zweig weiter, siehe B09."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze direct-command liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P007-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Ohne neue Ausgabe keinen Pflichtfall bestätigen.",
+  "reuse": "IMPROVE, kubeclaw.direct-command@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [],
+   "outputs": [
+    "coverage-1",
+    "coverage-2",
+    "coverage-3",
+    "coverage-4",
+    "coverage-5",
+    "coverage-6",
+    "coverage-7",
+    "coverage-8",
+    "artifact-1",
+    "artifact-2",
+    "artifact-3",
+    "artifact-4",
+    "artifact-5",
+    "artifact-6",
+    "artifact-7",
+    "artifact-8"
+   ],
+   "retrySafe": true,
+   "capabilities": [
+    "command.execute"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B28",
+  "owner": "Q2",
+  "ac": "Q2-B28",
+  "packages": [
+   "A13-P008",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.http@1 (test) → provider-result.v1. network.http. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/http/plugin.json",
+   "oid": "160e9ee1c544c34516d4fbd4dfe8311e1ea51ced",
+   "lines": "1-43",
+   "package": "A13-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/http/src/provider.js",
+    "oid": "b9873c4dc5e6aedfd826e5c5bd2c31a6dad548d7",
+    "lines": "121-171",
+    "package": "A13-P008",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Status und enthaltener Marker erfüllen die konfigurierte Textregel.",
+   "negative": "healthy trifft auch unhealthy. Timeout erscheint ebenfalls als failed."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze http liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A13-P008-F01",
+   "S3-A13-P008-F02"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Exakte Zustandsprüfung gegen falschen Marker stellen und Timeout separat routen.",
+  "reuse": "IMPROVE, kubeclaw.http@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "network.http"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B29",
+  "owner": "Q2",
+  "ac": "Q2-B29",
+  "packages": [
+   "A13-P010",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.kubernetes-fixture@1 (fixture) → provider-result.v1. kubernetes.fixture. retrySafe=false.",
+  "forward": {
+   "path": "skills/buster/plugins/kubernetes-fixture/plugin.json",
+   "oid": "6b174b4684d2ea724c076fb105d0cd1515fc5e89",
+   "lines": "1-62",
+   "package": "A13-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/kubernetes-fixture/src/provider.js",
+    "oid": "136adede145be04b3d4311a64af36d9741284f2a",
+    "lines": "156-211",
+    "package": "A13-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Gültige Vorbereitung liefert Deployment.",
+   "negative": "Technisches ok=false wird failed. Release ohne positives ok wirft."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze kubernetes-fixture liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S2-A13-P010-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Vor Produktreparatur zwischen Bereitschaft, Transport und fehlender Quittung unterscheiden.",
+  "reuse": "IMPROVE, kubeclaw.kubernetes-fixture@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "image",
+    "checked-manifest"
+   ],
+   "outputs": [
+    "demo-credentials",
+    "deployment",
+    "image"
+   ],
+   "retrySafe": false,
+   "capabilities": [
+    "kubernetes.fixture"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B30",
+  "owner": "Q2",
+  "ac": "Q2-B30",
+  "packages": [
+   "A13-P011",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.lighthouse@1 (test) → provider-result.v1. browser.lighthouse. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/lighthouse/plugin.json",
+   "oid": "0f29387e2f9f1cbae5baa4de8a5fbb45c4f18e81",
+   "lines": "1-15",
+   "package": "A13-P011",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/lighthouse/src/provider.js",
+    "oid": "c549bef0e5445a23251567c3cd4d540152bdbada",
+    "lines": "89-143",
+    "package": "A13-P011",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Vertraglich vollständige Reports ohne Budgetverletzung bestehen.",
+   "negative": "Fehlender erwarteter Audit kann trotz positiver gelieferter Werte bestehen."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze lighthouse liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S5-A13-P011-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Je Route genau die bestellten Audit-IDs gegen den Report prüfen.",
+  "reuse": "IMPROVE, kubeclaw.lighthouse@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "browser.lighthouse"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P011/K06",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B31",
+  "owner": "Q2",
+  "ac": "Q2-B31",
+  "packages": [
+   "A13-P012",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.openapi@1 (test) → provider-result.v1. network.http. retrySafe=false.",
+  "forward": {
+   "path": "skills/buster/plugins/openapi/plugin.json",
+   "oid": "551c7255da953db54f0d6d6225a90c9300c74574",
+   "lines": "1-15",
+   "package": "A13-P012",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/openapi/src/provider.js",
+    "oid": "a1a1a29a7b38275125a1ad6f87cc5ea4a9ae68dd",
+    "lines": "85-89,208-260",
+    "package": "A13-P012",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Gültiges Datum und passende Länge bestehen.",
+   "negative": "Date.parse akzeptiert auch verkürzte Daten. Astrales Zeichen hat JS-Länge zwei."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze openapi liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A13-P012-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Datum ohne Uhrzeit ablehnen und einzelnes Unicode-Zeichen bei maxLength=1 akzeptieren.",
+  "reuse": "IMPROVE, kubeclaw.openapi@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": false,
+   "capabilities": [
+    "network.http"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B32",
+  "owner": "Q2",
+  "ac": "Q2-B32",
+  "packages": [
+   "A13-P013",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.playwright@1 (test) → provider-result.v1. browser.playwright. retrySafe=false.",
+  "forward": {
+   "path": "skills/buster/plugins/playwright/plugin.json",
+   "oid": "388393ca587bbc93aaadc0d9255194663dd9baaa",
+   "lines": "1-15",
+   "package": "A13-P013",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/playwright/src/provider.js",
+    "oid": "64277be006950dd097e856df55f077d842520c9d",
+    "lines": "34-59,76-92",
+    "package": "A13-P013",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Buster.md Q2-B-HTTP, acht isolierte Kombinationen",
+   "normal": "Mindestens ein positiver Test kann den Knoten erfüllen.",
+   "negative": "Erwarteter Fehler zählt positiv. Regulärer Fehler scheitert."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze playwright liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A13-P013-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Q2-B-HTTP aus B10 als Regression binden.",
+  "reuse": "IMPROVE, kubeclaw.playwright@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "PASS",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": false,
+   "capabilities": [
+    "browser.playwright"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B33",
+  "owner": "Q2",
+  "ac": "Q2-B33",
+  "packages": [
+   "A13-P014",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.security-headers@1 (test) → provider-result.v1. network.http. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/security-providers/plugin.json",
+   "oid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+   "lines": "1-50",
+   "package": "A13-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/headers.js",
+    "oid": "c397d42b9348d6fc958efb04b3258bfdc7c974e7",
+    "lines": "92-117",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/common.js",
+    "oid": "7c9c814b2ccd037649b7b6c84b136336d3a500f1",
+    "lines": "84-99",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Positive Richtlinienauswertung nimmt Headerantwort an.",
+   "negative": "Fehlender Regelvergleich scheitert erst nach Schemaannahme."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze security-headers liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P014-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Unvollständige Regel vor Abruf abweisen.",
+  "reuse": "IMPROVE, kubeclaw.security-headers@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/headers.js",
+   "inputs": [
+    "deployment"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "network.http"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P014/K08",
+   "A13-P014/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B34",
+  "owner": "Q2",
+  "ac": "Q2-B34",
+  "packages": [
+   "A13-P014",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.dependency-scan-trivy@1 (test) → provider-result.v1. security.scan. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/security-providers/plugin.json",
+   "oid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+   "lines": "1-50",
+   "package": "A13-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/dependency.js",
+    "oid": "72d2d43e97ef858fda568963e580e12beb4ec0c8",
+    "lines": "25-39",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/common.js",
+    "oid": "7c9c814b2ccd037649b7b6c84b136336d3a500f1",
+    "lines": "84-99",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Richtlinie wertet übergebene Findings aus.",
+   "negative": "Keine Findings werden als ein bestandener Check gezählt, keine Anzahl untersuchter Pakete."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze dependency-scan-trivy liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P014-F02"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Bei gleicher Befundzahl unterschiedliche Paketanzahlen im Beleg erhalten.",
+  "reuse": "IMPROVE, kubeclaw.dependency-scan-trivy@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/dependency.js",
+   "inputs": [],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "security.scan"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P014/K08",
+   "A13-P014/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B35",
+  "owner": "Q2",
+  "ac": "Q2-B35",
+  "packages": [
+   "A13-P014",
+   "A12-P010",
+   "A13-P015",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.image-scan-trivy@1 (test) → provider-result.v1. security.scan. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/security-providers/plugin.json",
+   "oid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+   "lines": "1-50",
+   "package": "A13-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/image.js",
+    "oid": "2a8b07bf87326a8c86bd96c453170158ad931da9",
+    "lines": "28-42",
+    "package": "A13-P015",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/common.js",
+    "oid": "7c9c814b2ccd037649b7b6c84b136336d3a500f1",
+    "lines": "84-99",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Imageprüfung übergibt Findings zur Policy.",
+   "negative": "Null Findings ergeben einen Check ohne belegte Zahl untersuchter Schichten."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze image-scan-trivy liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P014-F02"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Gleiches Urteil bei zwei Images darf unterschiedliche Digests nicht verschleiern.",
+  "reuse": "IMPROVE, kubeclaw.image-scan-trivy@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/image.js",
+   "inputs": [
+    "image"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "security.scan"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P014/K08",
+   "A13-P014/K09",
+   "A13-P015/K06",
+   "A13-P015/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B36",
+  "owner": "Q2",
+  "ac": "Q2-B36",
+  "packages": [
+   "A13-P014",
+   "A12-P010",
+   "A13-P015",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.kubernetes-policy-security@1 (test) → provider-result.v1. security.scan. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/security-providers/plugin.json",
+   "oid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+   "lines": "1-50",
+   "package": "A13-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/kubernetes-policy.js",
+    "oid": "89779d802c80cd067b25e4de18e4250916de2bf5",
+    "lines": "34-46",
+    "package": "A13-P015",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/common.js",
+    "oid": "7c9c814b2ccd037649b7b6c84b136336d3a500f1",
+    "lines": "84-99",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Passender Operationstyp reicht Findings weiter.",
+   "negative": "Falscher Typ wird verworfen. Ein Check bei null Findings ist keine Regelabdeckung."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze kubernetes-policy-security liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P014-F02"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Manifest und Zahl angewandter Regeln neben Findings unabhängig binden.",
+  "reuse": "IMPROVE, kubeclaw.kubernetes-policy-security@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/kubernetes-policy.js",
+   "inputs": [
+    "checked-manifest"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "security.scan"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P014/K08",
+   "A13-P014/K09",
+   "A13-P015/K06",
+   "A13-P015/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B37",
+  "owner": "Q2",
+  "ac": "Q2-B37",
+  "packages": [
+   "A13-P014",
+   "A12-P010",
+   "A13-P015",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.kubernetes-runtime-security@1 (test) → provider-result.v1. kubernetes.runtime-security. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/security-providers/plugin.json",
+   "oid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+   "lines": "1-50",
+   "package": "A13-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/kubernetes-runtime.js",
+    "oid": "06a0ff600ce3f7647f15db2f1fbd7dccf8860832",
+    "lines": "39-58",
+    "package": "A13-P015",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/security-providers/src/common.js",
+    "oid": "7c9c814b2ccd037649b7b6c84b136336d3a500f1",
+    "lines": "84-99",
+    "package": "A13-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Runtime-Antwort wird gegen Policy gewertet.",
+   "negative": "Detailbelege nur teilweise übernommen. Gültigkeit nach geänderter Beobachtung ungeklärt."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze kubernetes-runtime-security liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A13-P015-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "A13-P015/K06 Digest vor und nach Wechsel vergleichen, nur aktuelle Beobachtung akzeptieren.",
+  "reuse": "IMPROVE, kubeclaw.kubernetes-runtime-security@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "BLOCKED",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/kubernetes-runtime.js",
+   "inputs": [
+    "deployment",
+    "checked-manifest"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "kubernetes.runtime-security"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P014/K08",
+   "A13-P014/K09",
+   "A13-P015/K06",
+   "A13-P015/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B38",
+  "owner": "Q2",
+  "ac": "Q2-B38",
+  "packages": [
+   "A13-P016",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.size-budget@1 (test) → provider-result.v1. lokale Auswertung. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/size-budget/plugin.json",
+   "oid": "b01c6220d55f555fbab3538a434402450652947e",
+   "lines": "1-56",
+   "package": "A13-P016",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/size-budget/src/provider.js",
+    "oid": "59a113ae4054b9661d2cb9293eacb2b7e2ed13f5",
+    "lines": "329-349",
+    "package": "A13-P016",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Regel mit exakt erlaubter Grösse besteht.",
+   "negative": "Advisory ohne Regel ergibt einen positiven Check aus Math.max(1,…)."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze size-budget liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S5-A13-P016-F03"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Null Regeln explizit als reine Messung statt bestandene Schranke ausweisen.",
+  "reuse": "IMPROVE, kubeclaw.size-budget@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "build-output",
+    "baseline"
+   ],
+   "outputs": [
+    "baseline"
+   ],
+   "retrySafe": true,
+   "capabilities": []
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B39",
+  "owner": "Q2",
+  "ac": "Q2-B39",
+  "packages": [
+   "A13-P017",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.tailscale-exposure@1 (fixture) → provider-result.v1. kubernetes.exposure. retrySafe=false.",
+  "forward": {
+   "path": "skills/buster/plugins/tailscale-exposure/plugin.json",
+   "oid": "2e131871c0deb25e3734044ba673d4578d2fe38e",
+   "lines": "1-26",
+   "package": "A13-P017",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/tailscale-exposure/src/provider.js",
+    "oid": "3540cd8c41d7c19a63dd5f9b02b6d5cf33df4c0c",
+    "lines": "73-104",
+    "package": "A13-P017",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Erreichbarer Endpunkt ergibt Fixture.",
+   "negative": "Unvollständige Zeit- und Identitätsübergabe kann am Providerrand positiv sein."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze tailscale-exposure liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S1-A13-P017-F01"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Vor Nutzung Besitzer und Gültigkeit prüfen, Freigabe und Rücknahme getrennt bestätigen.",
+  "reuse": "IMPROVE, kubeclaw.tailscale-exposure@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment"
+   ],
+   "outputs": [
+    "exposure"
+   ],
+   "retrySafe": false,
+   "capabilities": [
+    "kubernetes.exposure"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A13-P017/K09",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B40",
+  "owner": "Q2",
+  "ac": "Q2-B40",
+  "packages": [
+   "A13-P018",
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "kubeclaw.visual@1 (test) → provider-result.v1. browser.visual. retrySafe=true.",
+  "forward": {
+   "path": "skills/buster/plugins/visual/plugin.json",
+   "oid": "5159ad09433e9e2c6f8c28cfd5b31938e4913eb0",
+   "lines": "1-15",
+   "package": "A13-P018",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "1228-1242",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/core/test-gates/resolver.ts",
+    "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+    "lines": "554-560",
+    "package": "A12-P010",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/plugins/visual/src/provider.js",
+    "oid": "6d3be1ff58a5b36afe31bdf186bda7e579193e1b",
+    "lines": "141-190",
+    "package": "A13-P018",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Differenz bis zum Grenzwert besteht.",
+   "negative": "Negative Differenz erfüllt <= trotz ungültiger Messung."
+  },
+  "observed": "Runner prüft Ergebnisstruktur. Entscheidungsgrenze visual liegt im registrierten Export provider.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A13-P018-F02"
+  ],
+  "issues": [],
+  "limit": "Aktivierbar bei Registrierung und Auswahl. Kein flächendeckender Deploymentbeleg.",
+  "next": "Negativwert ablehnen, exakt zulässige Differenz bestehen lassen.",
+  "reuse": "IMPROVE, kubeclaw.visual@1 mit der Positivkontrolle erhalten. Ohne die negative Gegenprobe fehlt die Abgrenzung des gültigen Ergebnisses.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "selection": {
+   "module": "src/provider.js",
+   "inputs": [
+    "deployment",
+    "endpoint"
+   ],
+   "outputs": [],
+   "retrySafe": true,
+   "capabilities": [
+    "browser.visual"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B41",
+  "owner": "Q2",
+  "ac": "Q2-B41",
+  "packages": [
+   "A12-P010",
+   "A12-P008"
+  ],
+  "contract": "ResolvedPlanNodeV1 → RegistrySnapshot. Paket und Adapteridentität vor der Ausführung überprüfen.",
+  "forward": {
+   "path": "skills/nova/core/test-gates/resolver.ts",
+   "oid": "4ba279012ff408857ea4175e8eb376cd0741e0c2",
+   "lines": "566-599,720-745",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "234-268,626",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Gleiches Paket, gleiche Version, gleicher Content und Adaptervertrag passieren die Identitätsprüfung.",
+   "negative": "Bei gleicher Versionsnummer mit geändertem Paketinhalt muss der Runner sperren. Digests werden zusätzlich zu Version und Registrierung verglichen."
+  },
+  "observed": "Plan, Registry, Provider und Reportadapter bilden separate Prüfgrenzen.",
+  "verdict": "PASS",
+  "findings": [],
+  "issues": [],
+  "limit": "Vergleich bestätigt keine externe Auslieferung des Artefakts.",
+  "next": "Q4 bei identischer Version Paketinhalt austauschen. Vor Providerstart expliziten Identitätsfehler nachweisen.",
+  "reuse": "KEEP für versionierte Bindung, sonst verdeckte Änderungen der Prüfbasis.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "BLOCKED"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B42",
+  "owner": "Q2",
+  "ac": "Q2-B42",
+  "packages": [
+   "A12-P007",
+   "A12-P008",
+   "A12-P009"
+  ],
+  "contract": "Rückwärtstreffer ohne eigenen Ausgangsbefund. Terminaler Arbeitsbereich → bereinigte Inputs und erhaltene Evidenz.",
+  "forward": {
+   "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+   "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+   "lines": "875-885",
+   "package": "A12-P007",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/tests/terminal-workspace.test.ts",
+   "oid": "b26039a9d3d75ae096d8132041efc9ca1b4bb76c",
+   "lines": "6-17",
+   "package": "A12-P009",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/test-gates/terminal-workspace.ts",
+    "oid": "60d55b5eb2259264313a92b1986d1beb86012dfd",
+    "lines": "4-25",
+    "package": "A12-P008",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "D node --test skills/buster/engine/test-gates/tests/terminal-workspace.test.ts",
+   "normal": "Zweimal bereinigt, drei reproduzierbare Eingaben entfernt und sechs dauerhafte Dateien inhaltlich erhalten.",
+   "negative": "Zweite Bereinigung fehlender Eingaben darf weder abbrechen noch Ergebnisdaten entfernen. Test bleibt grün."
+  },
+  "observed": "Idempotenz bei feststehendem Verzeichnis beobachtet.",
+  "verdict": "PASS",
+  "findings": [],
+  "issues": [],
+  "limit": "Quieszenz des Aufrufers ist Voraussetzung und wird hier nicht bewiesen.",
+  "next": "Q5 offenen Schreiber vor Terminalmeldung verzögern. Erst nach Bestätigung bereinigen, Belege erhalten.",
+  "reuse": "KEEP für Trennung von Eingaben und Nachweisen.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K12": [
+    "BLOCKED",
+    "FINDING",
+    "PASS"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A12-P007/K12",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B43",
+  "owner": "Q2",
+  "ac": "Q2-B43",
+  "packages": [
+   "A19-P014",
+   "A12-P002",
+   "A12-P003",
+   "A12-P001"
+  ],
+  "contract": "Docker-Start → Quell-CLI. Rückwärts Bundlenutzer → Fassade und Exporte.",
+  "forward": {
+   "path": "docker/buster-runtime-entrypoint.sh",
+   "oid": "625a654ee5eac5934e3b264100afacfa50c2ae0e",
+   "lines": "179-193,359-365",
+   "package": "A19-P014",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/runtime.ts",
+   "oid": "d8e20ba161cc159494255ec316562ccbb282dd83",
+   "lines": "1-3",
+   "package": "A12-P001",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/buster/engine/remote-plan-cli.ts",
+    "oid": "56b521412e48224abd285c18ac3012eb050471f0",
+    "lines": "4-15",
+    "package": "A12-P002",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/buster/engine/src/index.ts",
+    "oid": "79a76fe9a995875533ab0759d9f0e9df20d6c3fa",
+    "lines": "1-21",
+    "package": "A12-P003",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "D startet remote-plan-cli.ts direkt mit Konfiguration und Pluginkatalog.",
+   "negative": "Geänderter Fassadenexport darf Produktverhalten nicht ungeprüft verändern. Root- und Bundleoberfläche separat geführt."
+  },
+  "observed": "Einseitige Produktbindung der Fassade. Sternexport ist keine Aktivierung einer Alternative.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A12-P001-F01",
+   "S5-A12-P003-F01"
+  ],
+  "issues": [
+   "IFR-10-001"
+  ],
+  "limit": "Kein vollständiger Imagebeleg, A12-P001/K11 bleibt offen.",
+  "next": "Q4 im gepinnten Image Modulpfad und Bundle mit identischem Auftrag vergleichen. Gleicher ausgewählter Provider und Versionsbeleg erforderlich.",
+  "reuse": "D11 VERIFY, CLI-Einstieg nicht versehentlich entfernen.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "BLOCKED",
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "BLOCKED",
+    "FINDING",
+    "N/A",
+    "N/A"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K08": [
+    "BLOCKED",
+    "FINDING",
+    "N/A",
+    "PASS"
+   ],
+   "K09": [
+    "BLOCKED",
+    "BLOCKED",
+    "N/A",
+    "BLOCKED"
+   ],
+   "K10": [
+    "BLOCKED",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K11": [
+    "BLOCKED",
+    "PASS",
+    "PASS",
+    "BLOCKED"
+   ],
+   "K12": [
+    "FINDING",
+    "PASS",
+    "PASS",
+    "PASS"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [],
+  "openKeys": [
+   "A19-P014/K05",
+   "A19-P014/K06",
+   "A19-P014/K08",
+   "A19-P014/K09",
+   "A19-P014/K10",
+   "A19-P014/K11",
+   "A12-P002/K09",
+   "A12-P001/K09",
+   "A12-P001/K11"
+  ]
+ },
+ {
+  "id": "B44",
+  "owner": "Q2",
+  "ac": "Q2-B44",
+  "packages": [
+   "A12-P015",
+   "A12-P014",
+   "A12-P013",
+   "A12-P012"
+  ],
+  "contract": "Quellaktivierung der Teststufen → Plugin- und Root-Build.",
+  "forward": {
+   "path": "skills/nova/plugins/remote-test-gate/tsconfig.json",
+   "oid": "425924a45d776fbefc896b6b11fa096f86d915b1",
+   "lines": "1-5",
+   "package": "A12-P015",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+   "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+   "lines": "1-22",
+   "package": "A12-P012",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+    "oid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+    "lines": "64-102",
+    "package": "A12-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   },
+   {
+    "path": "skills/nova/plugins/buster-quality-gate/tsconfig.json",
+    "oid": "b67479e670cb8e2d453cb4bc8e27cfec919d6562",
+    "lines": "1-11",
+    "package": "A12-P013",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Lokale Quellauflösung findet Stages und Adapter.",
+   "negative": "Build muss dieselben Importe akzeptieren. AC15-C meldet TS5011 im zentralen Emit, AC1213-B sperrt Stage-Import nur in der Root-Prüfung."
+  },
+  "observed": "Lokaler Exportnachweis trägt keine Buildfreigabe.",
+  "verdict": "FINDING",
+  "findings": [
+   "S2-A12-P015-F01",
+   "S4-A12-P013-F01"
+  ],
+  "issues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "limit": "Keine Übertragung auf bereits ausgelieferte Images.",
+  "next": "Q4 mit gleichem TS-Pin Projekt und zentralen Emit sowie Registry-Auflösung vergleichen. Beide bauen und laden dieselbe Fassung.",
+  "reuse": "D11 VERIFY, Paketgrenzen samt ausführbarem Test bewahren.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K04": [
+    "PASS",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K06": [
+    "N/A",
+    "PASS",
+    "N/A",
+    "PASS"
+   ],
+   "K07": [
+    "PASS",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ],
+   "K08": [
+    "N/A",
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "PASS",
+    "N/A",
+    "PASS"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K11": [
+    "FINDING",
+    "PASS",
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "N/A",
+    "FINDING",
+    "PASS",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": []
+ },
+ {
+  "id": "B45",
+  "owner": "Q2",
+  "ac": "Q2-B45",
+  "packages": [
+   "A13-P001",
+   "A19-P014",
+   "A12-P008"
+  ],
+  "contract": "Paketkandidaten → Buster-Wurzel → ausgewählte Registry.",
+  "forward": {
+   "path": "skills/buster/plugins/README.buster.md",
+   "oid": "a71ca7c14f52c67d148f4e8686882e39b1994d91",
+   "lines": "3-8",
+   "package": "A13-P001",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/buster/engine/test-gates/runner.ts",
+   "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+   "lines": "234-268,626",
+   "package": "A12-P008",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "docker/buster-runtime-entrypoint.sh",
+    "oid": "625a654ee5eac5934e3b264100afacfa50c2ae0e",
+    "lines": "179-193",
+    "package": "A19-P014",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Passende Registrierungen mit gebundener Paketversion können starten.",
+   "negative": "README nennt das allgemeine Overlay. Im Worker zeigt die Wurzel auf den Buster-Pfad. Falsche Installation verfehlt Registrierung."
+  },
+  "observed": "Dynamische Auswahl am konkreten Rollenpfad prüfen.",
+  "verdict": "FINDING",
+  "findings": [
+   "S4-A13-P001-F01"
+  ],
+  "issues": [],
+  "limit": "Keine generelle Parität aller Installationsprofile.",
+  "next": "Q6 beide Wurzeln gegen dieselbe Liste sichtbarer Verträge vergleichen. Keine unbemerkte Rollendifferenz.",
+  "reuse": "D11 VERIFY, Rollenschnitt bewahren.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "FINDING",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS",
+    "FINDING"
+   ],
+   "K05": [
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K06": [
+    "N/A",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K07": [
+    "N/A",
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "N/A",
+    "BLOCKED",
+    "PASS"
+   ],
+   "K09": [
+    "N/A",
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "K10": [
+    "PASS",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "BLOCKED",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DOC-AP08-BOUNDARY-CHECK-001"
+  ],
+  "openKeys": [
+   "A19-P014/K05",
+   "A19-P014/K06",
+   "A19-P014/K08",
+   "A19-P014/K09",
+   "A19-P014/K10",
+   "A19-P014/K11",
+   "A12-P008/K09"
+  ]
+ },
+ {
+  "id": "B46",
+  "owner": "Q2",
+  "ac": "Q2-B46",
+  "packages": [
+   "A12-P011",
+   "A12-P010"
+  ],
+  "contract": "Nova Testtransport → Remotejob, Konfigurationsmodus vor HTTP-Aufruf.",
+  "forward": {
+   "path": "skills/nova/core/test-gates/runtime-config.ts",
+   "oid": "87fd0849685ef35a971844fb4971624373f0a7fa",
+   "lines": "35-54",
+   "package": "A12-P011",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "skills/nova/core/test-gates/remote-dispatch.ts",
+   "oid": "05ebcaaeb269fe0b0381199d34305829407c237c",
+   "lines": "116-142",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [],
+  "probe": {
+   "method": "Statischer Zweigvergleich an D, keine Laufbehauptung",
+   "normal": "Explizites spiffe-proxy legt den Modus fest.",
+   "negative": "Ungültiger Modus sollte als Konfigurationsfehler enden, wird auf bearer abgebildet."
+  },
+  "observed": "Falsche Transportwahl ist kein fehlgeschlagener Produkttest.",
+  "verdict": "FINDING",
+  "findings": [
+   "S3-A12-P011-F01"
+  ],
+  "issues": [],
+  "limit": "Keine echte Verbindung oder Aussage über Clusterrechte.",
+  "next": "Q4 ungültige Auswahl vor jedem Versand explizit sperren.",
+  "reuse": "IMPROVE, klare Konfigurationsdiagnose erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "FINDING",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "FINDING",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "PASS",
+    "FINDING"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "PASS"
+   ],
+   "K09": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K10": [
+    "PASS",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "FINDING"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [],
+  "openKeys": []
+ },
+ {
+  "id": "B47",
+  "owner": "Q2",
+  "ac": "Q2-B47",
+  "packages": [
+   "A12-P010",
+   "A22-P109"
+  ],
+  "contract": "nova-test-execution-graph.v1 → HTTP-Preflight. Import als Quelle der Projektion.",
+  "forward": {
+   "path": "skills/nova/core/test-gates/remote-result-import.ts",
+   "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+   "lines": "80-93,155-161",
+   "package": "A12-P010",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "backward": {
+   "path": "tests/verification/e2e/nova-http-production-preflight.mts",
+   "oid": "19ded510df659c74da448a560085566e4815e9d4",
+   "lines": "145-148",
+   "package": "A22-P109",
+   "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  "via": [
+   {
+    "path": "tests/verification/e2e/production-graph-validation.test.mts",
+    "package": "A22-P109",
+    "oid": "78c1c1703c648a71a6d3e651784dd4aa2c1aa582",
+    "lines": "32-72,192-220",
+    "ref": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+   }
+  ],
+  "probe": {
+   "method": "Statischer AC109-D-Vergleich. Separat node --test tests/verification/e2e/production-graph-validation.test.mts auf D 2/2 (Graph und Modul-Gates, keine HTTP-Liveprüfung).",
+   "normal": "Vollständige abgeschlossene Ergebnisse erfüllen every.",
+   "negative": "Leerer Ergebnissatz erfüllt every ebenfalls. Streamsuche und abgeleitete Projektion getrennt prüfen."
+  },
+  "observed": "Lokales Prädikat bestätigt keine Vollständigkeit. Der historische Stream darf nicht als unabhängige zweite Wahrheit gelten.",
+  "verdict": "FINDING",
+  "findings": [
+   "T06-A22-P109-F01"
+  ],
+  "issues": [],
+  "limit": "Keine Aussage, dass der gesamte Preflight mit leerem Graph erfolgreich wäre.",
+  "next": "AC109-D Q5 konkrete Import-IDs mit Sollmenge vergleichen. Leere und doppelte Ergebnismengen ablehnen.",
+  "reuse": "U17 REFACTOR, Ein-Quellen-Projektion erhalten.",
+  "K": {
+   "K01": [
+    "PASS",
+    "PASS"
+   ],
+   "K02": [
+    "PASS",
+    "PASS"
+   ],
+   "K03": [
+    "PASS",
+    "PASS"
+   ],
+   "K04": [
+    "PASS",
+    "PASS"
+   ],
+   "K05": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K06": [
+    "FINDING",
+    "PASS"
+   ],
+   "K07": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K08": [
+    "PASS",
+    "BLOCKED"
+   ],
+   "K09": [
+    "FINDING",
+    "PASS"
+   ],
+   "K10": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K11": [
+    "FINDING",
+    "FINDING"
+   ],
+   "K12": [
+    "FINDING",
+    "PASS"
+   ]
+  },
+  "K_source": "phase2/Kriterien.csv accepted je K in packages-Reihenfolge, Kontext der Endpunkte. Q2-Urteil nur unter verdict.",
+  "packageIssues": [
+   "DELIVERY-E2E-001"
+  ],
+  "openKeys": [
+   "A22-P109/K08"
+  ]
+ }
+]

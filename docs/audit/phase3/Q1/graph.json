@@ -1,0 +1,1540 @@
+[
+  {
+    "id": "Q1-G01",
+    "owner": "Q1",
+    "ac": "AC-Q1-G01",
+    "operation": "Projekt-CLI → Compiler → sortierte Module",
+    "actual": "1–128 Module. Kollisionsprüfung auf gleiche oder verschachtelte Präfixe. Erste verfügbare ID aus sortiertem Rest. Die Referenz nennt Projekt-IDs für dependsOn, gelesen werden Modul-IDs.",
+    "reuse": "KEEP Sortierung und Besitzprüfung, IMPROVE Anleitung Q6. Sonst abweichende Pläne oder falsche Eingaben.",
+    "next": "Zwei unabhängig verfasste Projekte in frischer Installation kompilieren. Vertauschung muss identische Reihenfolge ergeben, falsche Projekt-ID darf keine Datei erzeugen.",
+    "findings": [
+      "Q008"
+    ],
+    "recommendations": [
+      "J10",
+      "J21"
+    ],
+    "issues": [],
+    "limits": "Keine Dateisystem-Autorisierung durch Präfixe. Zugriff auf zwei unterschiedlich erlaubte Repositories prüfen.",
+    "questions": [
+      "A09-P012/K08"
+    ],
+    "packages": [
+      "A09-P012",
+      "A22-P094",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "lines": "30-42"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "116-149"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "162-185"
+      },
+      {
+        "package": "A22-P094",
+        "path": "tests/verification/contracts/check-project-compiler.mts",
+        "oid": "73e75f654b09a1558b5844b43b7fcea135e06e20",
+        "lines": "80-130"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "lines": "135-136"
+      }
+    ],
+    "contract": "nova-project.v2 · Projekt-CLI → Compiler → sortierte Module",
+    "forward": "Neuauftrag aus --project. Module mit ID, dependsOn, ownedPaths, Anforderungen und Testplänen. Compiler prüft vor Ausgabe.",
+    "reverse": "Die erste zulässige ID setzt sämtliche bereits entfernten Vorgänger voraus. Fremde Projekt-ID fehlt als Modulschlüssel.",
+    "expect": "Nur konfliktfreie Module, Abhängigkeiten vor Verbrauchern, stabile Auswahl.",
+    "probe": "Statisch am Schleifeninvariant und D-Bestandstest. a,b ohne Kanten in beiden Reihenfolgen → a,b. b benötigt a → a,b. Projekt-ID p ohne Modul p → PROJECT_DEPENDENCY_UNKNOWN:p. a↔b → PROJECT_DEPENDENCY_CYCLE. app und app/nested → PROJECT_OWNERSHIP_OVERLAP.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Compiler besitzt Topologie",
+      "K02": "PASS · Modul-ID gewinnt",
+      "K03": "PASS · Explizite Abhängigkeiten geprüft",
+      "K04": "PASS · Sortierung im Compiler",
+      "K05": "PASS · Modul lokal ergänzbar",
+      "K06": "PASS · Reine Sortierung ohne Zustandswirkung",
+      "K07": "PASS · Zyklus und unbekannt getrennt",
+      "K08": "BLOCKED · Zielrechte ungeprüft",
+      "K09": "PASS · 128 Module begrenzt",
+      "K10": "PASS · Permutation als Bestandstest",
+      "K11": "PASS · Vor Ausgabe geordnet",
+      "K12": "FINDING · Projekt-ID in Referenz"
+    }
+  },
+  {
+    "id": "Q1-G02",
+    "owner": "Q1",
+    "ac": "AC-Q1-G02",
+    "operation": "Compiler → Core → serielle Modulfolge",
+    "actual": "Jede Implementierung erhält Tests deklarierter Vorgänger UND das vorherige Gate. Implementierung → Lint → optional Review → Test. Gemeinsames Merge-Ziel mit eigener Branch je Modul. Der Compiler setzt fest 1.",
+    "reuse": "REFACTOR J10. Fachkante beim konsumierenden Modul behalten, Schreibkonflikt erst am gemeinsamen Ziel serialisieren. Frühe Freigabe bei gemeinsamem HEAD gefährdet Quellenbindung.",
+    "next": "A und B isoliert ab gleicher Basis, C verbraucht beide. Gegen Serie Queuezeit, Modellversuche, Kosten, Commit und Konflikte messen. Nur gleicher integrierter Stand und grüne verbindliche Prüfungen erlauben Vergleich.",
+    "findings": [
+      "Q004"
+    ],
+    "recommendations": [
+      "J01",
+      "J10"
+    ],
+    "issues": [
+      "DELIVERY-PARALLEL-001"
+    ],
+    "limits": "Absichtliche Publikationsspur. Keine gemessene Beschleunigung. Gemeinsame Lockfiles und Migrationen explizit sperren.",
+    "questions": [
+      "A09-P012/K09"
+    ],
+    "packages": [
+      "A09-P012",
+      "A08-P003",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "48-86"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "180-192"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/runner.ts",
+        "oid": "36909821577ebbae3a8257c1d513f7066f2162d2",
+        "lines": "55-72"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "20-35"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/README.md",
+        "oid": "2903e3df736c169c26a3aa5290839f8435cbf6b2",
+        "lines": "14-14"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "lines": "250-264"
+      }
+    ],
+    "contract": "pipeline-definition.v2 · Compiler → Core → serielle Modulfolge",
+    "forward": "Topologisch geordnete Module. previousGate startet bei blueprint-sync. Projektcompiler bestimmt maxConcurrency.",
+    "reverse": "Aus dem wartenden implement-b führt test-a auch ohne deklarierte Abhängigkeit auf previousGate zurück.",
+    "expect": "Abhängigkeiten und Integrationsreihenfolge nachvollziehbar trennen.",
+    "probe": "Statisch aus previousGate-Zuweisung. Bei A und B ohne Fachkante wartet B auf test-A. Bei B abhängig von A entsteht über Set dieselbe Kante. Beide Gründe sind danach ununterscheidbar. Mehr Runner-Kapazität allein entsperrt B nicht.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Compiler setzt Sperre",
+      "K02": "PASS · Vorheriges Gate zusätzlich",
+      "K03": "PASS · Testreferenzen pro Modul",
+      "K04": "FINDING · Sondergenerator G03 weicht ab",
+      "K05": "FINDING · Publikation und Fachkante vermischt",
+      "K06": "PASS · Sperre hält gemeinsame Basis geordnet",
+      "K07": "FINDING · Ursache der Zusatzkante nicht im Graph",
+      "K08": "BLOCKED · Worktree-Pfad ist keine Freigabe",
+      "K09": "FINDING · Unabhängige Module warten",
+      "K10": "PASS · Gegenpaar belegt gleiche Kante",
+      "K11": "FINDING · Keine Unterscheidung der Gründe",
+      "K12": "PASS · Publikationsspur dokumentiert"
+    }
+  },
+  {
+    "id": "Q1-G03",
+    "owner": "Q1",
+    "ac": "AC-Q1-G03",
+    "operation": "HTTP-Referenzgenerator → explizite Pipeline → Core",
+    "actual": "Zwischen 02 und 03 entsteht forge-02 als Zusatzvorgänger von forge-03. 04 verlangt beide Buster-Ergebnisse. Zwei mögliche gleichzeitige Stages sind Buster 02 und Forge 03. Forge 02 und Forge 03 bleiben geordnet.",
+    "reuse": "KEEP Veröffentlichungsschutz. Übernahme nur für diese Topologie. Sonst Gefahr, Referenzlauf auf Projektcompiler hochzurechnen.",
+    "next": "D5 mit absichtlich verzögertem Buster 02 prüfen. Start 03 nach Forge 02 und vor Ende Buster 02, Start 04 erst nach beiden Gate-Quittungen. Commit jedes Tests separat nachweisen.",
+    "findings": [
+      "Q004"
+    ],
+    "recommendations": [
+      "P15",
+      "J10"
+    ],
+    "issues": [
+      "DELIVERY-PARALLEL-001"
+    ],
+    "limits": "PASS betrifft ausschliesslich die erzeugten Kanten. Kein Laufnachweis. Ausführungsidentität und Isolation bleiben offen.",
+    "questions": [
+      "A22-P109/K08"
+    ],
+    "packages": [
+      "A22-P112",
+      "A22-P109",
+      "A08-P002"
+    ],
+    "evidence": [
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "186-193"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "594-641"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "737-755"
+      },
+      {
+        "package": "A22-P109",
+        "path": "tests/verification/e2e/production-graph-validation.test.mts",
+        "oid": "78c1c1703c648a71a6d3e651784dd4aa2c1aa582",
+        "lines": "63-89"
+      },
+      {
+        "package": "A22-P109",
+        "path": "tests/verification/e2e/production-graph-validation.test.mts",
+        "oid": "78c1c1703c648a71a6d3e651784dd4aa2c1aa582",
+        "lines": "112-117"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "52-54"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "20-35"
+      }
+    ],
+    "contract": "pipeline-definition.v2 · HTTP-Referenzgenerator → explizite Pipeline → Core",
+    "forward": "--parallel-diamond true ändert die zusätzliche Vorgängerkante. Deklarierte Abhängigkeiten behalten Vorrang.",
+    "reverse": "Die Assertion für forge-03 fordert forge-02. Herkunft ist die Zusatzkante des Generators, keine zweite Forge im selben Publikationsfenster.",
+    "expect": "Gemeinsamen HEAD geschützt publizieren und unabhängige Prüfung überlappen.",
+    "probe": "Statischer Vergleich mit Dry-Run-Assertions. Ohne Schalter zusätzliche buster-Kante und Limit 1, mit Schalter forge-Kante und Limit 2. Zwei getrennte Worktrees teilen Merge-Ziel. Bei HTTP ohne erforderliche Topologie HTTP_DIAMOND_TOPOLOGY_REQUIRED.",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Fixture eigener Erzeuger",
+      "K02": "PASS · Schalter nur explizit",
+      "K03": "PASS · Vorgänger-Buster erhalten",
+      "K04": "FINDING · Zweite Graphbildung Q004",
+      "K05": "FINDING · Sondertopologie für HTTP",
+      "K06": "PASS · Forge-Publikation geordnet",
+      "K07": "PASS · Topologiefehler benannt",
+      "K08": "BLOCKED · Zielbindung im Betrieb",
+      "K09": "PASS · Limit 2 nachweisbar",
+      "K10": "PASS · Dry-Run prüft Kanten",
+      "K11": "PASS · Beide Zweige vor 04",
+      "K12": "PASS · Kommentar Z599 erklärt HEAD"
+    }
+  },
+  {
+    "id": "Q1-G04",
+    "owner": "Q1",
+    "ac": "AC-Q1-G04",
+    "operation": "Explizite Pipeline → Registry → ausführbarer Stagetyp",
+    "actual": "prepareRuntime löst Pakete, Besitzer, Rechte und Konfiguration auf. Runner prüft Graph, config und input gegen Registrierungen. Ausführung liest aktivierte Implementierung per type und validiert Resultat.",
+    "reuse": "KEEP typgebundene Auswahl, ohne feste Forge/Buster-Tabelle. Sonst erfordert jede Erweiterung Core-Änderungen.",
+    "next": "Bekannte und unbekannte Registrierung sowie entzogenes Recht durch dieselbe Plattform schicken. Ein erlaubter Aufruf, null Aufrufe bei Ablehnung und sichere Zuordnung zum Versuch.",
+    "findings": [
+      "S3-A08-P003-F03",
+      "S5-A08-P002-F02"
+    ],
+    "recommendations": [
+      "P02"
+    ],
+    "issues": [],
+    "limits": "Statischer Kontrollfluss. Importproblem unter Node 26 und effektive Rollen bleiben eigenständig.",
+    "questions": [
+      "A08-P003/K08"
+    ],
+    "packages": [
+      "A06-P002",
+      "A08-P002",
+      "A04-P008",
+      "A08-P003",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A06-P002",
+        "path": "skills/nova/core/cli.ts",
+        "oid": "08700f001afa73dadf523e1c48e6fdfd9e206cf5",
+        "lines": "55-72"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine.ts",
+        "oid": "b7d7fac92bb9241401a8b29d8d5779b54f2a7fd0",
+        "lines": "12-25"
+      },
+      {
+        "package": "A04-P008",
+        "path": "skills/common/plugin-runtime/contracts/plugin-system/v2/plugin-system-v2.schema.json",
+        "oid": "edf1a4c58cf50de9eadf163181b65cc4a7ec4e52",
+        "lines": "450-529"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-runtime.ts",
+        "oid": "c0422a3bfa1ded55cacf951ab4d9dc29c3cf0354",
+        "lines": "29-50"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/runner.ts",
+        "oid": "36909821577ebbae3a8257c1d513f7066f2162d2",
+        "lines": "40-56"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "36-45"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/pipeline-definition.md",
+        "oid": "fdd1ca23785060b6d12dfde3b4e8324dd39b46aa",
+        "lines": "46-54"
+      }
+    ],
+    "contract": "pipeline-definition.v2 / pipeline-plugin-v2 · Explizite Pipeline → Registry → ausführbarer Stagetyp",
+    "forward": "--pipeline lädt eine Definition. Stagetyp bestimmt Registrierung. Plattform bestimmt Vertrauenswurzeln, aktive Adapter und Grants.",
+    "reverse": "Vom Aufruf execute rückwärts über aktivierten Typ, Manifest-ID und Plattform zur Eingabedatei.",
+    "expect": "Nur installierte, konfigurierte und aktivierte Besitzer erhalten passende Eingaben.",
+    "probe": "Statischer Vergleich an getrennten Prüfstellen. Fehlender Typ stoppt mit PIPELINE_STAGE_OWNER_MISSING. Vorhandener Besitzer ohne Aktivierung erreicht PIPELINE_STAGE_NOT_ACTIVATED. Erfolgspfad führt zu execute(input, context, signal).",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Registry besitzt Typ",
+      "K02": "PASS · Plattform selektiert",
+      "K03": "PASS · Dynamischer Eigentümer",
+      "K04": "PASS · Kein Core-Fall je Plugin",
+      "K05": "PASS · Erweiterung über Registrierung",
+      "K06": "PASS · Neue Aktivierung vor Ausführung",
+      "K07": "PASS · Eigentümer und Aktivierung getrennt",
+      "K08": "BLOCKED · Rechte am Ziel",
+      "K09": "PASS · Fehlende Registrierung vor Ausführung abgefangen, Importproblem getrennt",
+      "K10": "PASS · Getrennte Ablehnungsstellen",
+      "K11": "PASS · Eingabe und Resultat validiert",
+      "K12": "PASS · Typbesitz dokumentiert"
+    }
+  },
+  {
+    "id": "Q1-G05",
+    "owner": "Q1",
+    "ac": "AC-Q1-G05",
+    "operation": "Stage-Liste → gewöhnliche Kanten → Bereitschaft",
+    "actual": "Kopie wird eingefroren. DFS prüft Zyklen. ready prüft alle Vorgänger und entfernt laufende sowie reine Reparaturziele. Keine frei gewichteten weichen Kanten im Schema.",
+    "reuse": "KEEP DAG-Prüfung mit Rückwärtsindex. Weiche Hinweise als dokumentierte Präferenz bewerten, keine zusätzliche Pflichtkante ohne konsumierte Leistung.",
+    "next": "Fan-in mit einer verzögerten und einer blockierten Quelle prüfen. Kein Start vor beiden Bestätigungen, eindeutige Sperrursache.",
+    "findings": [],
+    "recommendations": [
+      "J01"
+    ],
+    "issues": [],
+    "limits": "Graphprüfung liest nur lokale Daten. Ein beendeter Vorgänger beweist keine Testwirkung.",
+    "questions": [],
+    "packages": [
+      "A08-P003",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/runner.ts",
+        "oid": "36909821577ebbae3a8257c1d513f7066f2162d2",
+        "lines": "40-46"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph-build.ts",
+        "oid": "e90d68c5f4d39790aa95d1edfccd82ec59b4f9ca",
+        "lines": "17-35"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph-build.ts",
+        "oid": "e90d68c5f4d39790aa95d1edfccd82ec59b4f9ca",
+        "lines": "47-55"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "23-35"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "52-54"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "86-102"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/pipeline-definition.md",
+        "oid": "fdd1ca23785060b6d12dfde3b4e8324dd39b46aa",
+        "lines": "83-90"
+      }
+    ],
+    "contract": "pipeline-definition.v2 · Stage-Liste → gewöhnliche Kanten → Bereitschaft",
+    "forward": "Registrierte Stages mit eindeutigen IDs und dependsOn.",
+    "reverse": "Von ready(c) rückwärts zu completed(a), dependsOn und aufgelöster Stage-ID im kopierten Knotenbestand.",
+    "expect": "Nur alle erfüllten Vorgänger geben einen inaktiven Knoten frei.",
+    "probe": "Lokale Probe graphProbe. c nach a mit freiem b → a→c. Doppeltes a, fehlendes a und a↔c liefern GRAPH_DUPLICATE_STAGE:a, GRAPH_DEPENDENCY_MISSING:c:a und GRAPH_CYCLE:a.",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Core besitzt DAG",
+      "K02": "PASS · Alle Vorgänger gemeinsam",
+      "K03": "PASS · Knoten und Gegenindex",
+      "K04": "PASS · Ein Graphbauer",
+      "K05": "PASS · DFS getrennt von Ausführung",
+      "K06": "PASS · Kopie gegen Mutation",
+      "K07": "PASS · Spezifischer Graphfehler",
+      "K08": "N/A · Reine lokale Datenprüfung ohne Rollen",
+      "K09": "PASS · Vor jedem Start geprüft",
+      "K10": "PASS · Doppel-ID und Zyklus erprobt",
+      "K11": "PASS · Keine freie Kante zu fehlender Stage",
+      "K12": "PASS · Azyklizität beschrieben"
+    },
+    "probeFiles": {
+      "instructions": "In isolierter Kopie von Produkt D im Root die beiden enthaltenen Dateien temporär anlegen. Jeweils LC_ALL=en_US.UTF-8 und LC_ALL=cs_CZ.UTF-8 vor node --import ./map.mjs probe.mjs setzen. Loader bildet nur importierte SDK-Werte und FrozenMap auf die Originaldateien ab. Graph, PipelineLoop, DecisionRecorder und Reducer unverändert. Ereignisse in Speicher, Executor und Checkpoints synthetisch, keine Prüfung der Registry, Lease oder Datenträger. Die ersten Vergleiche nutzen den Graph direkt. Kein produktiver Job.",
+      "map.mjs": "import {registerHooks} from 'node:module';\nregisterHooks({resolve(s,c,next){const p={'@kubeclaw/plugin-sdk':'sdk/src/values.ts','@kubeclaw/plugin-foundation/registry/frozen-map':'foundation/registry/frozen-map.ts'}[s];return p?{url:new URL('./skills/common/plugin-runtime/'+p,import.meta.url).href,shortCircuit:true}:next(s,c)}})\n",
+      "probe.mjs": "import {ExecutionGraph as Graph} from './skills/nova/core/execution/graph.ts'\nimport {PipelineLoop} from './skills/nova/core/execution/pipeline-loop.ts'\nconst stage=(id,dependsOn=[],extra={})=>({id,dependsOn,type:'example.fixture',input:{},config:{},execution:{maxAttempts:2,maxRemediationCycles:1,timeoutMs:1000},...extra})\nconst a=stage('a'),b=stage('b'),c=stage('c',['a'])\nfor (const stages of [[c,a,b],[a,a],[c],[stage('a',['c']),c],[a,b,{...c,on:{request_fix:'b'}}],[a,{...b,activation:{sourceStage:'a',fact:'demo.ready',equals:true}}],[a,{...c,on:{request_fix:'a'}}],[a,{...c,on:{request_fix:'a'}},stage('x',['a'],{on:{request_fix:'a'}})]])try{console.log(new Graph(stages).ordinaryEdges())}catch(e){console.log(e.message)}\nlet g=new Graph([a,b,c]); console.log('identity',g.snapshot('p',2).digest===new Graph([c,b,a]).snapshot('p',2).digest,g.snapshot('p',2).digest===new Graph([a,b,c,stage('d')]).snapshot('p',2).digest)\nconst ord=new Graph([stage('d'),stage('ch'),stage('h')]);console.log('order',ord.ready(new Set(),new Set()).map(s=>s.id),ord.snapshot('p',2).digest)\nasync function run(stages,mode,limit=2){\nlet release;const hold=new Promise(r=>release=r);let events=[];\nconst graph=new Graph(stages);const loop=new PipelineLoop({graph,options:{},maxConcurrency:limit,overrides:new Set(),append(type,{stageId}){events.push(type+(stageId?':'+stageId:''))},flush:async()=>{},checkpoints:{completedResult(){}},executor:{async execute(_,state){let id=state.stageId;if(id==='b')await hold;if(id==='a'&&mode==='throw')throw Error('interrupted');events.push('done:'+id);return {action:{type:'complete'},result:{schemaVersion:'stage-result.v2',outcome:'passed',artifacts:[]},state:{...state,status:'succeeded',facts:mode==='true'?{'demo.ready':true}:{}}}}},result:(_,status)=>status})\nlet p=loop.run({runId:'probe'}).catch(e=>{events.push('rejected');return e.message});await new Promise(r=>setImmediate(r));events.push('release');release();let result=await p;console.log(mode,limit,result,events.join(' '))}\nawait run([a,b,c],'slow');await run([a,b,c],'slow',1);await run([a,b,c],'throw')\nfor(let m of ['true','absent'])await run([a,{...c,activation:{sourceStage:'a',fact:'demo.ready',equals:true}},stage('d',['c'])],m)\nfor(const ceiling of [2,3]){try{const input={...a,execution:{...a.execution,maxAttempts:ceiling,maxTechnicalRetries:1,repairBudget:{categories:{lint:1},maximumOrchestratorOrders:0}}};console.log('ceiling',ceiling,new Graph([input]).stages().length)}catch(e){console.log(e.message)}}\nfor(const stages of [[a,b,stage('join',['a','b'])],[a,b,stage('join',['b','a'])]]) console.log('join',new Graph(stages).snapshot('p',2).digest)\nimport {applyStageResult} from './skills/nova/core/lifecycle/reducer.ts'\nfor(const [id,maxAttempts,maxRemediationCycles,target] of [['final-test',2,0,null],['final-buster',1,0,'forge-04'],['buster-01',2,1,'forge-01']]){try{const decision=applyStageResult({...stage(id),execution:{maxAttempts,maxRemediationCycles,timeoutMs:1000},...(target?{on:{request_fix:target}}:{})},{stageId:id,status:'running',attemptNumber:0,attemptsUsed:0,remediationCyclesUsed:0},{schemaVersion:'stage-result.v2',outcome:'request_fix',reason:{code:'probe.error',message:'probe'},artifacts:[]});console.log(id,decision.state.status,decision.action)}catch(e){console.log(e.message)}}\nimport {repairRequest} from './skills/nova/core/lifecycle/remediation.ts'\nfor(const dep of ['ta','ia',null]){const defs=[stage('ia'),stage('ta',['ia']),stage('ib',dep?[dep]:[]),stage('tb',['ib']),stage('join',['ta','tb'])];console.log('invalidate',dep,repairRequest(defs,'ta','ia',1,{schemaVersion:'stage-result.v2',outcome:'request_fix',artifacts:[],reason:{code:'probe.error',message:'probe'}}).invalidatedStageIds)}\n"
+    }
+  },
+  {
+    "id": "Q1-G06",
+    "owner": "Q1",
+    "ac": "AC-Q1-G06",
+    "operation": "Reparaturdeklaration → Budget- und Ordnungsprüfung",
+    "actual": "Summe der Kategorien plus Orchestratorlimit, technischer Reserve und Erstversuch. Ohne Review 7, mit Review 9 als Obergrenze je generierter Modulstufe. Rein nachgelagerte Reparatur muss Blatt sein. Erzwungener Start priorisiert genau ein Ziel.",
+    "reuse": "KEEP getrennte Zähler und kontrollierte Rückkante. Aus Stage-Obergrenzen keine Modellaufrufe ableiten.",
+    "next": "Nach Reparatur exakt betroffene Prüfungen erneut zählen. Einen weiteren unerlaubten Auftrag vor Dispatch sperren.",
+    "findings": [],
+    "recommendations": [
+      "J01",
+      "J11"
+    ],
+    "issues": [],
+    "limits": "Kontrolle der deklarierten Regeln. Fehlende Zieldeklarationen beim Ergebnis separat G13.",
+    "questions": [],
+    "packages": [
+      "A09-P012",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "58-85"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph-repair-budget.ts",
+        "oid": "6ee1834b43dc804bc03d32c6de27df00fb26aebd",
+        "lines": "9-34"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph-build.ts",
+        "oid": "e90d68c5f4d39790aa95d1edfccd82ec59b4f9ca",
+        "lines": "37-45"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph-build.ts",
+        "oid": "e90d68c5f4d39790aa95d1edfccd82ec59b4f9ca",
+        "lines": "65-96"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "36-39"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "97-102"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/pipeline-definition.md",
+        "oid": "fdd1ca23785060b6d12dfde3b4e8324dd39b46aa",
+        "lines": "74-91"
+      }
+    ],
+    "contract": "pipeline-definition.v2 / on.request_fix · Reparaturdeklaration → Budget- und Ordnungsprüfung",
+    "forward": "Kategorien beim Implementierer, Auftraggeber mit Referenz zum Ziel.",
+    "reverse": "Das erzwungene Ziel benötigt geordnete Anforderer, Rückkehr und passende Kategorie am Besitzer.",
+    "expect": "Nur geordnete Reparaturen mit finanzierbarem Versuchsrahmen zulassen.",
+    "probe": "graphProbe. c nach a kann a anfordern, b als unabhängiges Ziel scheitert mit GRAPH_REMEDIATION_TARGET_UNORDERED. Zwei ungeordnete Anforderer c,x an a ergeben GRAPH_SHARED_REMEDIATION_TARGET. Eine Lint-Reparatur, kein Nova-Zusatz und ein technischer Retry akzeptieren Limit 3 und lehnen 2 mit GRAPH_REPAIR_ATTEMPT_CEILING_INVALID ab.",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Graph prüft Reparaturen",
+      "K02": "PASS · Kategorie am Besitzer",
+      "K03": "PASS · Rückkante geordnet",
+      "K04": "PASS · Budgetvalidierung vor Lauf",
+      "K05": "PASS · Generisch nach Kategorie",
+      "K06": "PASS · Erzwungener Start priorisiert",
+      "K07": "PASS · Budgetgrenze diagnostiziert",
+      "K08": "N/A · Keine Operatorfreigabe in Strukturprüfung",
+      "K09": "PASS · Technische Reserve getrennt",
+      "K10": "PASS · Grenzwerte 2 und 3",
+      "K11": "PASS · Zielkonflikt erkannt",
+      "K12": "PASS · Blattregel dokumentiert"
+    }
+  },
+  {
+    "id": "Q1-G07",
+    "owner": "Q1",
+    "ac": "AC-Q1-G07",
+    "operation": "Architekturfakt → bedingte Freigabe → Blueprint",
+    "actual": "Ohne Review direkte Kante von Preflight zum Sync. Mit Review und Findings bei passed wird Approval aktiv, clean überspringt es. Blockierter Review liefert keinen Erfolg. skipped zählt als erfüllte gewöhnliche Abhängigkeit.",
+    "reuse": "KEEP bedingte Aktivierung. Q2 muss Pflichtbelege selbst prüfen. Fehlender Fakt darf bei Pflichtfreigaben nie ungeprüft als clean interpretiert werden.",
+    "next": "Bei Wiederaufnahme Review-Fakt entfernen und mit clean sowie approval_required vergleichen. Erforderliche Zustimmung vor Sync, sonst klarer Stopp bei unbekannter Pflichtlage.",
+    "findings": [
+      "S5-A07-P005-F01"
+    ],
+    "recommendations": [
+      "J04"
+    ],
+    "issues": [],
+    "limits": "Generic skip entspricht Vertrag. Im regulären Architektur-Erfolgspfad wird der Fakt gesetzt. Kein Beleg einer umgangenen Freigabe.",
+    "questions": [],
+    "packages": [
+      "A09-P012",
+      "A09-P001",
+      "A07-P005",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "lines": "49-66"
+      },
+      {
+        "package": "A09-P001",
+        "path": "skills/nova/plugins/architecture-validator/src/stage.ts",
+        "oid": "f6a9b7cdc09efaa4d05039af6e7c26edeefc4d2a",
+        "lines": "36-57"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "lines": "74-78"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph-build.ts",
+        "oid": "e90d68c5f4d39790aa95d1edfccd82ec59b4f9ca",
+        "lines": "81-85"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "86-115"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "137-143"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/pipeline-definition.md",
+        "oid": "fdd1ca23785060b6d12dfde3b4e8324dd39b46aa",
+        "lines": "137-147"
+      }
+    ],
+    "contract": "stage-result.v2 / activation · Architekturfakt → bedingte Freigabe → Blueprint",
+    "forward": "Optionaler Review wird vorab eingeplant. architecture.review aus erfolgreich geprüftem Ergebnis steuert approval_required.",
+    "reverse": "Ein startendes blueprint-sync setzt den Abschluss von approval voraus, wenn Review vorhanden ist. skipped genügt nur als Ablaufstatus.",
+    "expect": "Nur im erforderlichen Fall eine Entscheidung anfordern.",
+    "probe": "Statisch am D-Produzenten. Lokal graphProbe mit analogem booleschem demo.ready. true → c und d gestartet, fehlendes Faktum → stage.skipped:c und d gestartet, beide Male succeeded. Fremder nicht vorgelagerter Quellknoten → GRAPH_ACTIVATION_SOURCE_NOT_ANCESTOR.",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Core entscheidet Aktivierung, A06 liefert Fakt",
+      "K02": "PASS · Exakter Vergleich",
+      "K03": "PASS · Vorfahr nötig",
+      "K04": "PASS · Keine Sonderregel für Architektur",
+      "K05": "PASS · Bedingung deklarativ",
+      "K06": "FINDING · S5-A07-P005-F01 belegt alte Fakten im Replaypräfix. Keine Aussage zu abweichender finaler Freigabe.",
+      "K07": "PASS · Skip-Grund mit Faktpräsenz",
+      "K08": "N/A · Kein Zustimmungsnachweis durch Skip, siehe A08",
+      "K09": "PASS · Optionaler Aufruf entfällt",
+      "K10": "PASS · Fehlender Fakt getestet",
+      "K11": "PASS · Skip erfüllt gewöhnliche Kante",
+      "K12": "PASS · Fehlender Fakt dokumentiert"
+    }
+  },
+  {
+    "id": "Q1-G08",
+    "owner": "Q1",
+    "ac": "AC-Q1-G08",
+    "operation": "Graphsnapshot → Wiederaufnahme und Erweiterung",
+    "actual": "V3 ordnet Knoten und Kanten portabel. V2 nutzt historische Kanonisierung. Verify vergleicht Pipeline-ID und Digest. Aktivierung und Reparatur betreffen geplante Stages. Keine Erweiterung dieses Snapshots durch Resume.",
+    "reuse": "KEEP Versionsbindung. Bei Erweiterung Folgeversion mit Bezug zum Vorgänger prüfen. Frühere Digests nie still umkodieren. Vor Wiederverwendung tatsächliche Eingabegleichheit nachweisen.",
+    "next": "Q5 alten Snapshot und neue Datei gleichzeitig bereitstellen. Alte Version bleibt reproduzierbar, neue Eingabe erreicht im alten Lauf keinen Versuch. Unveränderten Nebenast einzeln nachweisen.",
+    "findings": [
+      "Q010"
+    ],
+    "recommendations": [
+      "J13",
+      "J21",
+      "J31",
+      "P15"
+    ],
+    "issues": [],
+    "limits": "Digestprobe lokal, kein vollständiger Restore. Umordnung von Abhängigkeiten ist kein Beweis geänderter Fachwirkung.",
+    "questions": [],
+    "packages": [
+      "A08-P002",
+      "A04-P019",
+      "A09-P012",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "23-50"
+      },
+      {
+        "package": "A04-P019",
+        "path": "skills/common/plugin-runtime/sdk/src/values.ts",
+        "oid": "8c929f75a7eb22830fffc39347f541ffc8d89eb6",
+        "lines": "60-80"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "36-42"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "lines": "68-73"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/recovery.ts",
+        "oid": "da9fbbd04cf20dad8bd9a38b50689d57361a3354",
+        "lines": "36-51"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/pipeline-definition.md",
+        "oid": "fdd1ca23785060b6d12dfde3b4e8324dd39b46aa",
+        "lines": "155-165"
+      }
+    ],
+    "contract": "execution-graph-snapshot.v2/v3 · Graphsnapshot → Wiederaufnahme und Erweiterung",
+    "forward": "Aktueller Graph aus Definition, hinterlegte Version aus run-snapshot. Projekt liest historische Quell-, Review- und Manifestmodi.",
+    "reverse": "Die gespeicherte Vergleichsidentität kommt aus dem rekonstruierten Graph mit der bisherigen Snapshot-Version, keine dynamisch ergänzte Stufe.",
+    "expect": "Bestehender Lauf darf keine zusätzlichen Knoten oder neue Semantik übernehmen.",
+    "probe": "graphProbe. Stage-Liste c,b,a gegenüber a,b,c erzeugt gleichen Digest. Neuen Knoten d anhängen ändert ihn. Bei join ändert schon dependsOn [a,b] → [b,a] den Digest a57d6d8f… → ff972b37… trotz gleicher Kantenmenge. Statisch folgt RECOVERY_GRAPH_DIGEST_MISMATCH.",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Core besitzt Graphidentität",
+      "K02": "PASS · Gespeicherte Version gewinnt",
+      "K03": "PASS · Projekt-Recovery A11 separat",
+      "K04": "PASS · Legacy braucht v2",
+      "K05": "PASS · Kodierungswechsel explizit",
+      "K06": "PASS · Drift abgelehnt",
+      "K07": "PASS · Digest und Pipeline-ID getrennt",
+      "K08": "N/A · Vergleich erteilt keine Rechte",
+      "K09": "FINDING · Umordnung sperrt Wiederaufnahme trotz gleicher Kanten",
+      "K10": "PASS · Knoten und Liste variiert",
+      "K11": "PASS · Kanonischer Vergleich",
+      "K12": "PASS · Unveränderte Definition verlangt"
+    }
+  },
+  {
+    "id": "Q1-G09",
+    "owner": "Q1",
+    "ac": "AC-Q1-G09",
+    "operation": "Bereitschaft → Auswahl der ersten freien Plätze",
+    "actual": "Q1-G09. ready sortiert mit localeCompare, v3-Snapshot per UTF-16. Die ersten beiden Plätze hängen von der Prozessumgebung ab.",
+    "reuse": "IMPROVE Auswahlregel für Gleichstand explizit festlegen. Portable Snapshot-Reihenfolge als Option. Kein Wechsel der historischen Snapshot-Kodierung.",
+    "next": "Beide Locales mit identischem Angebot und verzögertem ersten Paar wiederholen. Identische Startmenge und dokumentierte Reihenfolge bei gleichen freien Plätzen fordern.",
+    "findings": [],
+    "recommendations": [
+      "J21"
+    ],
+    "issues": [],
+    "limits": "Neue Q1-Beobachtung zur Reproduzierbarkeit. Keine Aussage zu abweichenden Endergebnissen oder zum Gebrauch beider Locales im Cluster.",
+    "questions": [],
+    "packages": [
+      "A04-P008",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A04-P008",
+        "path": "skills/common/plugin-runtime/contracts/plugin-system/v2/plugin-system-v2.schema.json",
+        "oid": "edf1a4c58cf50de9eadf163181b65cc4a7ec4e52",
+        "lines": "73-77"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "26-29"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "lines": "40-53"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "23-26"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/pipeline-definition.md",
+        "oid": "fdd1ca23785060b6d12dfde3b4e8324dd39b46aa",
+        "lines": "29-36"
+      }
+    ],
+    "contract": "execution-graph-snapshot.v3 / ready · Bereitschaft → Auswahl der ersten freien Plätze",
+    "forward": "Drei gleichbereite gültige lokale IDs ch, d, h. Limit 2.",
+    "reverse": "Vom Index 0 und 1 der Auswahl zurück zur Sortierung in ready und den vom Schema zugelassenen IDs.",
+    "expect": "Für reproduzierbare Platzvergabe dieselbe Auswahl bei gleicher Definition und Bereitschaft.",
+    "probe": "graphProbe, je eigener Prozess. LC_ALL=en_US.UTF-8 ergibt ch,d,h. LC_ALL=cs_CZ.UTF-8 ergibt d,h,ch. Beide sha256:0d898598228ef52f4a0dbafc49d596674caed37bc57589c2463442ac941557ca. Slice wählt damit ch,d bzw. d,h.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Core ordnet Start",
+      "K02": "FINDING · Locale bestimmt Gleichstand",
+      "K03": "PASS · ICU wirkt auf Auswahl",
+      "K04": "FINDING · Zwei Ordnungsregeln",
+      "K05": "FINDING · Sortierung an mehreren Stellen",
+      "K06": "FINDING · Gleiche v3-Identität, andere Reihenfolge",
+      "K07": "FINDING · Digest zeigt Unterschied nicht",
+      "K08": "N/A · Lokale Sortierung ohne Grant",
+      "K09": "FINDING · Andere erste Platzvergabe",
+      "K10": "PASS · Zwei Locales reproduziert",
+      "K11": "FINDING · Auswahl weicht bei gleichem Digest ab",
+      "K12": "N/A · Referenz garantiert keine Ordnung gleichbereiter IDs"
+    }
+  },
+  {
+    "id": "Q1-G10",
+    "owner": "Q1",
+    "ac": "AC-Q1-G10",
+    "operation": "Runner-Limit → parallele Ausführung und Rückmeldung",
+    "actual": "Q1-G10. Promise.all wartet im Normalfall auf die ganze Gruppe. Erst dann werden Abschlüsse und zuletzt Reparaturen übernommen. Der direkte Runner liest das mutable Definitionslimit noch einmal, runNewPipeline friert eine Kopie ein.",
+    "reuse": "REFACTOR nur nach Prüfung des gemeinsamen Reparaturfensters. Korrekte Invalidierung vor Optimierung. Eigene Entwurfsoption, den nächsten konfliktfreien Knoten erst nach dauerhafter Einzelquittung freizugeben.",
+    "next": "Langsames b bei freiem Platz und unabhängiges c messen. Bei Abbruch Sperre bis zum letzten bestätigten Ende oder erfolgreicher Übernahme halten. Beim Reparaturfall keine späte Erfolgsmeldung über neue Generation schreiben.",
+    "findings": [
+      "S3-A08-P003-F01",
+      "S5-A08-P002-F01"
+    ],
+    "recommendations": [
+      "J01",
+      "J02"
+    ],
+    "issues": [
+      "DELIVERY-PARALLEL-001"
+    ],
+    "limits": "Lokale Barriere, kein Laufzeitgewinn quantifiziert. Fremde Arbeit kann gemeinsame Ressourcen benötigen.",
+    "questions": [
+      "A08-P002/K09"
+    ],
+    "packages": [
+      "A08-P003",
+      "A08-P002",
+      "A08-P001"
+    ],
+    "evidence": [
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/runner.ts",
+        "oid": "36909821577ebbae3a8257c1d513f7066f2162d2",
+        "lines": "51-75"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "36-42"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "20-36"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "118-130"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "lines": "29-39"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/README.md",
+        "oid": "87836091c04757405c97713caabe7409caf580d2",
+        "lines": "9-18"
+      }
+    ],
+    "contract": "pipeline-definition.v2 / lifecycle-event.v2 · Runner-Limit → parallele Ausführung und Rückmeldung",
+    "forward": "Freie a und b, c benötigt nur a. Snapshot-Limit, Auswahl und Abschluss getrennt betrachten.",
+    "reverse": "Das Ereignis stage.succeeded:a hängt über recorder.record an der Rückkehr aller Gruppenmitglieder, auch ohne Graphkante.",
+    "expect": "Keine Überbelegung. Unabhängige Folgearbeit möglichst ohne fremde Wartezeit.",
+    "probe": "graphProbe. Bei Limit 2 starten a,b. Trotz done:a startet c erst nach Freigabe von b. Bei 1 startet b erst nach stage.succeeded:a. Im Fehlerfall verwirft der Aufrufer bei Ausnahme aus a die Gruppe vor done:b. S5-A08-P002-F01 zeigt die weitergehende Sperrwirkung.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Loop steuert Gruppe",
+      "K02": "FINDING · Direktlimit erneut gelesen",
+      "K03": "FINDING · Fremder Abschluss blockiert",
+      "K04": "FINDING · Limit zweimal gelesen",
+      "K05": "FINDING · Gruppenabschluss und Invalidierung gekoppelt",
+      "K06": "FINDING · Spätes Geschwister nach Fehler",
+      "K07": "FINDING · Fehlendes Abschlussereignis bei Ausnahme",
+      "K08": "N/A · Executor ersetzt, Rechte in G15",
+      "K09": "FINDING · Leerer Platz bis Gruppenende",
+      "K10": "PASS · Kontrollierte Barriere",
+      "K11": "FINDING · Ablehnung vor Geschwisterende",
+      "K12": "FINDING · Einfrieren gilt nicht durchgehend für direkten Runner"
+    }
+  },
+  {
+    "id": "Q1-G11",
+    "owner": "Q1",
+    "ac": "AC-Q1-G11",
+    "operation": "Forge → Git-Adapter → integrierte Revision",
+    "actual": "ready_for_testing fordert Commit und Merge an. Die lokale Map mergeTails serialisiert pro Workspace einschliesslich Quellprüfung und erneuter HEAD-Lektüre. Ergebnis kann implementation.source_revision liefern.",
+    "reuse": "KEEP Quellbindung, VERIFY Veröffentlichung. Bei Job-Ausführung einzelne bestätigende Integrationsinstanz als Option prüfen. Sonst konkurrierende HEAD-Auswahl.",
+    "next": "Zwei getrennte Job-Prozesse auf demselben Parent mit gestaffelter Veröffentlichung. Abbruch nach erstem Merge. Q5 gleicht Zielrevision vor Retry ab. Kein verlorener oder doppelter Commit.",
+    "findings": [
+      "S1-A10-P001-F01",
+      "S1-A10-P001-F02"
+    ],
+    "recommendations": [
+      "J14"
+    ],
+    "issues": [
+      "DELIVERY-PARALLEL-001"
+    ],
+    "limits": "D prüft im Prozess. Kein freigegebener gemeinsamer Job-Empfänger oder Zustellversuch, daher keine Aussage zu globaler Exklusivität.",
+    "questions": [
+      "A09-P012/K08",
+      "A09-P012/K09"
+    ],
+    "packages": [
+      "A09-P012",
+      "A10-P003",
+      "A10-P001"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "66-74"
+      },
+      {
+        "package": "A10-P003",
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "lines": "43-60"
+      },
+      {
+        "package": "A10-P003",
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "lines": "146-150"
+      },
+      {
+        "package": "A10-P001",
+        "path": "skills/common/plugins/git-workspace/src/operations.ts",
+        "oid": "4e5211273e4631ce1256a37c7a45051adfe8a12a",
+        "lines": "100-108"
+      },
+      {
+        "package": "A10-P001",
+        "path": "skills/common/plugins/git-workspace/src/operations.ts",
+        "oid": "4e5211273e4631ce1256a37c7a45051adfe8a12a",
+        "lines": "120-145"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/README.md",
+        "oid": "2903e3df736c169c26a3aa5290839f8435cbf6b2",
+        "lines": "98-99"
+      }
+    ],
+    "contract": "pipeline-plugin-v2 / git.merge · Forge → Git-Adapter → integrierte Revision",
+    "forward": "Getrennter Workspace, erwarteter Parent, gemeinsamer Zielpfad und freigegebene Quelle.",
+    "reverse": "implementation.source_revision stammt vom Merge-Ergebnis des Zielpfads. Dessen HEAD wird in derselben lokalen Warteschlange gelesen.",
+    "expect": "Bestätigter Merge liefert die weiterverwendbare Revision.",
+    "probe": "Statisch gleiche Map und gleicher Pfad → zweiter Merge wartet. Bei zwei eigenständigen Prozessen entstehen getrennte Maps. Ungültige Rückgabe scheitert mit IMPLEMENTATION_SOURCE_REVISION_INVALID. Lokale Quellprüfung und Queue ersetzen keinen Nachweis über Prozessgrenzen.",
+    "verdict": "BLOCKED",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Git-Adapter besitzt Merge",
+      "K02": "PASS · Bestätigte Revision vor Branch",
+      "K03": "PASS · Gleiches Ziel wird geordnet",
+      "K04": "PASS · Eine lokale Merge-Queue",
+      "K05": "PASS · Zielabhängige Kapselung",
+      "K06": "BLOCKED · Übernahme über Prozesse",
+      "K07": "PASS · Ungültige Revision erkannt",
+      "K08": "BLOCKED · Fremdes Ziel offen",
+      "K09": "BLOCKED · Queue im Jobverbund",
+      "K10": "BLOCKED · Zwei Writer fehlen",
+      "K11": "BLOCKED · Keine gemeinsame Quittung nachgewiesen",
+      "K12": "PASS · Lineage beschrieben"
+    }
+  },
+  {
+    "id": "Q1-G12",
+    "owner": "Q1",
+    "ac": "AC-Q1-G12",
+    "operation": "Modulprüfungen → Summary → Manifest",
+    "actual": "Bei gleicher Revision ist die Gleichheitsbedingung erfüllt. V3 verwirft jedes ältere Modul trotz passender Einzelbelege. Der HTTP-Generator ohne Encoding geht über v2. Demo-Kette erst nach Summary.",
+    "reuse": "IMPROVE Belegbindung. Frühere Modulevidence und neue Integration getrennt akzeptieren oder gezielt am Finalstand nachprüfen. Keine pauschale Gleichsetzung alter Ergebnisse.",
+    "next": "Q2 mit zwei echten Commits und unverändertem Modul-Test. Q5 prüft gespeicherte Manifestbytes. Wiederverwendung erst bei nachvollziehbarer Abstammung, unveränderten Eingaben und erfolgreicher Integration.",
+    "findings": [
+      "S2-A03-P004-F01",
+      "S4-A09-P011-F01",
+      "S4-A09-P011-F03",
+      "S2-A03-P004-F02"
+    ],
+    "recommendations": [
+      "J10",
+      "P07"
+    ],
+    "issues": [],
+    "limits": "Ein unpassendes Manifest sperrt die Abgabe. Keine Aussage über Häufigkeit im Betrieb.",
+    "questions": [],
+    "packages": [
+      "A09-P012",
+      "A09-P011",
+      "A03-P004",
+      "A22-P112",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/coverage.ts",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "lines": "45-65"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "lines": "128-163"
+      },
+      {
+        "package": "A03-P004",
+        "path": "contracts/delivery-manifest/v3/src/index.ts",
+        "oid": "b5e9b7f763fd009073cacaad270b349e46fde040",
+        "lines": "126-146"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/stage.ts",
+        "oid": "c087c38c6e00a5936587e045ba0f3ca2baf3fbe7",
+        "lines": "11-18"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/demo.ts",
+        "oid": "19e8c3c47382a2e416634ce901839f3bf01b75bb",
+        "lines": "33-39"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "725-734"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "lines": "474-492"
+      }
+    ],
+    "contract": "delivery-manifest.v2 / v3 · Modulprüfungen → Summary → Manifest",
+    "forward": "Letzte Implementierung als Finalquelle. Jede Modulprüfung bindet ihre eigene Revision. deliveryManifestEncoding selektiert v3.",
+    "reverse": "Von validateModules zurück über summary.modules zur tatsächlich gebundenen Implementierungsstufe und vom Finalfeld zur letzten Implementierung.",
+    "expect": "Zwischenstände nachvollziehbar erhalten und gemeinsame Abnahme am integrierten Stand ausweisen.",
+    "probe": "Statischer Vergleich mit S2-A03-P004-F01. Bei Modulen r1,r2 und Final r2 verwirft validateModules r1. Bei r2,r2 greift diese Sperre nicht. Build-Fehler wird project_summary.invalid_evidence. Schreibquittung bleibt eigener Vertrag.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Manifest prüft Revision, A13 Quittung",
+      "K02": "PASS · Encoding aus Konfiguration",
+      "K03": "PASS · Modul und Finalquelle getrennt",
+      "K04": "PASS · V2 nur bei fehlendem Encoding",
+      "K05": "FINDING · Versionswechsel beeinflusst Publikation",
+      "K06": "FINDING · Gestaffelte Revisionen abgelehnt",
+      "K07": "FINDING · Ungenaue Manifestdiagnose",
+      "K08": "N/A · Reiner Revisionsvergleich ohne Berechtigungsentscheidung",
+      "K09": "FINDING · Vollständige Nachprüfung droht",
+      "K10": "PASS · S2-Vergleich gestaffelter Commits",
+      "K11": "FINDING · Modulpass kann V3 sperren",
+      "K12": "PASS · Formate separat beschrieben"
+    }
+  },
+  {
+    "id": "Q1-G13",
+    "owner": "Q1",
+    "ac": "AC-Q1-G13",
+    "operation": "Finale Korrekturanforderung → Reducer",
+    "actual": "Standardfinale hat kein Ziel. Im Referenzgraph verweisen vier Prüfer auf die letzte Forge, mit maxAttempts 1 und maxRemediationCycles 0 endet die Anforderung jedoch vor dem Auftrag.",
+    "reuse": "REFACTOR J11. Ursache und Modul aus Q2 nachweisen, sonst Nova zur Klärung. Budgeterhöhung allein könnte den falschen Eigentümer aktivieren.",
+    "next": "Fehler ausschliesslich in Modul 01 erzeugen. Q2 ordnet zu, Q5 spielt vor und nach request_fix erneut ab. Keine Arbeit an 04 allein aufgrund der Sortierung, keine unklassifizierte Ausnahme.",
+    "findings": [
+      "Q007",
+      "Q014",
+      "Q003"
+    ],
+    "recommendations": [
+      "J11"
+    ],
+    "issues": [],
+    "limits": "Reducer isoliert getestet. Keine Aussage, dass jeder Provider diesen Ausgang liefert.",
+    "questions": [],
+    "packages": [
+      "A09-P012",
+      "A22-P112",
+      "A08-P003",
+      "A07-P005"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/coverage.ts",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "lines": "43-56"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "659-722"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "44-52"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "lines": "86-94"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "lines": "111-135"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/README.md",
+        "oid": "2903e3df736c169c26a3aa5290839f8435cbf6b2",
+        "lines": "44-44"
+      }
+    ],
+    "contract": "stage-result.v2 / request_fix · Finale Korrekturanforderung → Reducer",
+    "forward": "Finale Prüfung meldet Änderungsbedarf mit Grund. Ziel aus on.request_fix vor Budgetprüfung.",
+    "reverse": "Aus stop oder Ausnahme rückwärts zu den effektiven Budgets und on.request_fix des jeweiligen Generators.",
+    "expect": "Eindeutiger Eigentümer oder kontrollierter Stillstand.",
+    "probe": "Lokaler D-Reducer graphProbe. final-test 2/0 ohne Ziel → STAGE_REMEDIATION_UNDECLARED:final-test. final-buster 1/0 mit Ziel → blocked/stop. Modul Buster 2/1 mit Ziel → waiting/schedule_remediation. Q007 belegt mit diesen Budgets keinen tatsächlich fehlgeleiteten Aufruf.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Finalstufe wählt Ziel",
+      "K02": "PASS · Ziel vor Budget",
+      "K03": "FINDING · Letzte Forge statt belegter Ursache",
+      "K04": "FINDING · Standard und Referenz verschieden",
+      "K05": "FINDING · Fehlerziel an Position gekoppelt",
+      "K06": "FINDING · Ausnahme nach Resultat",
+      "K07": "FINDING · Undeklariertes Ziel wirft",
+      "K08": "N/A · Keine Rolle durch Reducer erteilt",
+      "K09": "PASS · Budget verhindert Referenzauftrag",
+      "K10": "PASS · Drei Reducerfälle",
+      "K11": "FINDING · Kein regulärer Stopp ohne Ziel",
+      "K12": "PASS · Modulregel separat beschrieben"
+    }
+  },
+  {
+    "id": "Q1-G14",
+    "owner": "Q1",
+    "ac": "AC-Q1-G14",
+    "operation": "Graphabhängigkeit → Invalidierungsmenge",
+    "actual": "Q1-G14. Transitive Suche ab Ziel und Auftraggeber kann künstliche Serienkante und fachlichen Bedarf nicht unterscheiden. Auch die verkürzte Forge-Kante im Diamond transportiert Invalidierung.",
+    "reuse": "KEEP transitive Hülle für echte Verbraucher. Für Publikationskanten Eingabegleichheit separat prüfen. Ungeprüftes Entfernen kann abhängige Arbeit fälschlich weiterverwenden.",
+    "next": "A ändern und B unverändert lassen. B mit und ohne Artefaktbezug zu A vergleichen. B nur bei identischem verifiziertem Quellstand und unveränderten Eingaben übernehmen. join immer neu belegen.",
+    "findings": [
+      "Q004"
+    ],
+    "recommendations": [
+      "J10",
+      "P15"
+    ],
+    "issues": [],
+    "limits": "PASS für berechnete Menge. Kein Beleg erneuter Modellaufrufe und kein Nachweis dauerhafter Bereinigung im Replay.",
+    "questions": [],
+    "packages": [
+      "A09-P012",
+      "A22-P112",
+      "A08-P002",
+      "A07-P005",
+      "A08-P001"
+    ],
+    "evidence": [
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "lines": "66-73"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "597-608"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "lines": "69-80"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/remediation.ts",
+        "oid": "a9797eed624d10b8eb3f675d6108932d3bb78090",
+        "lines": "15-36"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "29-35"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/README.md",
+        "oid": "87836091c04757405c97713caabe7409caf580d2",
+        "lines": "11-18"
+      }
+    ],
+    "contract": "repair-request.v1 · Graphabhängigkeit → Invalidierungsmenge",
+    "forward": "ta verlangt Reparatur von ia. ib hängt an ta, nur an ia oder an keinem der beiden. join benötigt ta und tb.",
+    "reverse": "Für invalidiertes tb führt der Weg über ib zur künstlichen Publikationskante. Ohne diese Kante gibt es keinen Pfad vom Ziel.",
+    "expect": "Nachfolger einschliesslich Integration erneut prüfen, unabhängige erfolgreiche Arbeit erhalten.",
+    "probe": "graphProbe. ib nach ta oder ia → [ib,join,ta,tb]. Ohne beide Kanten → [join,ta]. ia ist gesondertes Reparaturziel. Die Reihenfolgebarriere kann somit fachfremde Arbeit erneut einplanen, sofern sie bereits lief.",
+    "verdict": "PASS",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Isolierte Gegenprobe D, Node 24.24.0, siehe Q1-G05.probeFiles. Keine externe Ausführung.",
+    "criteria": {
+      "K01": "PASS · Core ermittelt Hülle",
+      "K02": "PASS · Requester und Ziel gemeinsam",
+      "K03": "PASS · Transitive Nachfolger",
+      "K04": "PASS · Gleiche Daten für Live und Replay",
+      "K05": "FINDING · Kantengrund fehlt",
+      "K06": "FINDING · Künstliche Kante erweitert Hülle",
+      "K07": "PASS · Sortierte IDs nachvollziehbar",
+      "K08": "N/A · Lokale Mengenoperation",
+      "K09": "FINDING · Mögliche Mehrarbeit",
+      "K10": "PASS · Drei Kantenvarianten",
+      "K11": "PASS · Unabhängiger Ast erhalten",
+      "K12": "N/A · README beschreibt Kanten ohne selektive Änderungsgarantie"
+    }
+  },
+  {
+    "id": "Q1-G15",
+    "owner": "Q1",
+    "ac": "AC-Q1-G15",
+    "operation": "Implementierungsstufe → Providerwahl → Dispatch",
+    "actual": "HTTP-Referenz wählt openclaw. Mehrere Registrierungen teilen dieselbe Agentenliste. Prüfung auf bekannte Ziel-ID differenziert damit allein keine Rollen. Alternativ registrierter runtime-Adapter sendet per HTTP mit Idempotenzschlüssel.",
+    "reuse": "IMPROVE begrenzte Ziele je Rolle. KEEP ausdrückliche Providerauswahl. Keine zusätzliche Dispatchlogik in den Graph übernehmen.",
+    "next": "Gleichen Zielnamen je einmal als berechtigte und fremde Rolle vorlegen. Nur berechtigter Versuch erzeugt einen nachvollziehbaren Start.",
+    "findings": [
+      "S4-A16-P005-F03",
+      "S3-A08-P003-F03"
+    ],
+    "recommendations": [
+      "J09"
+    ],
+    "issues": [],
+    "limits": "Keine Live-Autorisierung belegt. D2 muss vor Vertragsübernahme geschlossen sein.",
+    "questions": [
+      "A08-P003/K08"
+    ],
+    "packages": [
+      "A10-P003",
+      "A08-P003",
+      "A08-P001",
+      "A16-P004",
+      "A22-P112"
+    ],
+    "evidence": [
+      {
+        "package": "A10-P003",
+        "path": "skills/nova/plugins/implementation-agent/plugin.json",
+        "oid": "0a04c0f781065e9bdbb6d5b4bb10dc7174084c81",
+        "lines": "5-18"
+      },
+      {
+        "package": "A10-P003",
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "lines": "33-40"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "55-62"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "52-64"
+      },
+      {
+        "package": "A16-P004",
+        "path": "skills/common/plugins/runtime-dispatch/plugin.json",
+        "oid": "c2eaa833c95e24d49da28df4edbca12a2b08717b",
+        "lines": "7-33"
+      },
+      {
+        "package": "A16-P004",
+        "path": "skills/common/plugins/runtime-dispatch/src/dispatch-adapter.ts",
+        "oid": "e374868e08b5680c882368299820a5425befccfe",
+        "lines": "25-32"
+      },
+      {
+        "package": "A16-P004",
+        "path": "skills/common/plugins/runtime-dispatch/src/adapter.ts",
+        "oid": "713f666ae36bf73823b63fb299db450386effb62",
+        "lines": "107-139"
+      },
+      {
+        "package": "A16-P004",
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-adapter.ts",
+        "oid": "9da2a2dab147b587f7a2ac2c380179b35bf665f5",
+        "lines": "7-23"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "247-309"
+      }
+    ],
+    "contract": "pipeline-plugin-v2 / runtime.dispatch · Implementierungsstufe → Providerwahl → Dispatch",
+    "forward": "Plugin fordert runtime.agent an. Plattform bestimmt ausgewählten Provider und dessen Ziele.",
+    "reverse": "Vom Empfänger zurück über canonicalId, targets, selectedProviders und das tatsächlich anfordernde Plugin.",
+    "expect": "Jede Rolle erhält nur das erlaubte Ziel.",
+    "probe": "Statisch. Fehlender Provider → CAPABILITY_PROVIDER_MISSING. Unbekannte Ziel-ID → RUNTIME_TARGET_DENIED. Bekanntes Ziel aus fremder Rolle ist in der gemeinsamen Liste enthalten. Wirkung am tatsächlichen Empfänger offen.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Provider aus Plattform",
+      "K02": "PASS · Ziel nach Providerauswahl",
+      "K03": "PASS · Registry plus Adapter",
+      "K04": "PASS · Zwei bewusst verschiedene Transporte",
+      "K05": "PASS · Schmale Capability",
+      "K06": "PASS · Receipt erforderlich",
+      "K07": "PASS · Fehlendes Ziel benannt",
+      "K08": "FINDING · Gemeinsame Agentenliste",
+      "K09": "N/A · Providerwahl zählt keine Ausführungen. Der Startabstand folgt separat in Q1-G16.",
+      "K10": "PASS · Kontrast bekannte und fremde ID",
+      "K11": "FINDING · Keine Trennung allein per Grant",
+      "K12": "PASS · Manifest listet beide Anbieter"
+    }
+  },
+  {
+    "id": "Q1-G16",
+    "owner": "Q1",
+    "ac": "AC-Q1-G16",
+    "operation": "OpenClaw-Adapter → Gateway-Start und Ergebnis",
+    "actual": "Vor Spawn erfolgt Session-Suche. Warteschlange hängt am Kontextobjekt. Neue Kontexte teilen trotz gleichen Zielschlüssels keinen Queue-Eintrag. Resultatprüfung und Aufräumen erfolgen später.",
+    "reuse": "REFACTOR J09. Wiederanschluss und Tokenbudgets erhalten. Bei separaten Jobs Begrenzung am gemeinsamen Empfänger prüfen. Sonst Mehrkosten und überlappende Aufträge.",
+    "next": "Gleichzeitige Versuche und verlorene Startantwort. Q5 liest bestehenden Auftrag. Maximal eine Wirkung pro Identität, korrekter Startabstand und nachgewiesenes tatsächliches Modell.",
+    "findings": [
+      "S4-A16-P005-F01",
+      "S4-A16-P005-F02"
+    ],
+    "recommendations": [
+      "J09",
+      "J07"
+    ],
+    "issues": [],
+    "limits": "D zeigt Gateway-Pfad. Keine Ableitung tatsächlich gestarteter Kubernetes Jobs.",
+    "questions": [
+      "A08-P002/K09"
+    ],
+    "packages": [
+      "A16-P004",
+      "A16-P005",
+      "A08-P001"
+    ],
+    "evidence": [
+      {
+        "package": "A16-P004",
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-adapter.ts",
+        "oid": "9da2a2dab147b587f7a2ac2c380179b35bf665f5",
+        "lines": "18-23"
+      },
+      {
+        "package": "A16-P005",
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "188-208"
+      },
+      {
+        "package": "A16-P005",
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "217-242"
+      },
+      {
+        "package": "A16-P005",
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "256-310"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "58-65"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/README.md",
+        "oid": "87836091c04757405c97713caabe7409caf580d2",
+        "lines": "6-7"
+      }
+    ],
+    "contract": "runtime.dispatch / sessions_spawn · OpenClaw-Adapter → Gateway-Start und Ergebnis",
+    "forward": "Gleiche Controller-Session und Endpoint. Dispatchkontext für jeden Aufruf eingegrenzt.",
+    "reverse": "Die erste Spawn-Freigabe liest den Eintrag am scoped context, dessen Identität den gemeinsamen Controller überlagert.",
+    "expect": "Doppelstarts vermeiden und Abstände auch für parallele Aufträge einhalten.",
+    "probe": "Statisch entlang der WeakMap, ergänzt durch S4-A16-P005-F01 AC165-P. Gleicher Kontext serialisiert. Frischer Kontext trennt Queues. Bei abweichend gemeldetem Modell greift OPENCLAW_SESSION_MODEL_MISMATCH, Herkunft der Angabe beim Reconnect separat prüfen.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · OpenClaw besitzt Spawn",
+      "K02": "PASS · Ziel aus Adapter",
+      "K03": "PASS · Controller und Kontext beteiligt",
+      "K04": "FINDING · Neue Queue je Kontext",
+      "K05": "FINDING · Kontextlebensdauer beeinflusst Takt",
+      "K06": "BLOCKED · Wiederanschluss nach Verlust",
+      "K07": "PASS · Modellabweichung hat Fehlercode",
+      "K08": "FINDING · Collector-Identität nicht gesichert",
+      "K09": "FINDING · Abstand unterschreitbar",
+      "K10": "PASS · S4 AC165-P herangezogen",
+      "K11": "FINDING · Takt nicht geteilt",
+      "K12": "N/A · Core verweist auf Adapter, kein eigenes Taktversprechen"
+    }
+  },
+  {
+    "id": "Q1-G17",
+    "owner": "Q1",
+    "ac": "AC-Q1-G17",
+    "operation": "Buster-Gate → Remote-Plan und Rückgabe an Q2",
+    "actual": "Referenz setzt 4 im Remote-Plan, unabhängig von 1/2 im Core. Adapter prüft Run und bei Coverage Stage, Grenze 64. Remotejob enthält Quellbindung und Request-Digest. Fehlende Antwort mit 404 kann wiederholte POSTs auslösen.",
+    "reuse": "KEEP native Prüfung vor Modell und gebundenen Plan. IMPROVE Q5-Abgleich vor erneuter Wirkung. Planjob ist kein Kubernetes-Ausführungsbeleg.",
+    "next": "Empfänger übernimmt Anfrage, verliert Antwort und liefert vorübergehend 404. Gleiche Job-ID nur einmal ausführen, Ergebnis gegen Run, Digest, Stage und Revision prüfen. Q2 testet fehlende Pflichtfälle.",
+    "findings": [
+      "S3-A12-P010-F02",
+      "S3-A12-P010-F01",
+      "S2-A03-P009-F02"
+    ],
+    "recommendations": [
+      "J17",
+      "J18"
+    ],
+    "issues": [
+      "DELIVERY-PARALLEL-001"
+    ],
+    "limits": "Q1 prüft allein die Ausführungsanfrage. Aus Planobergrenze folgt weder Pod-Anzahl noch fachliche Abnahme.",
+    "questions": [
+      "A08-P002/K09"
+    ],
+    "packages": [
+      "A22-P112",
+      "A12-P012",
+      "A12-P014",
+      "A12-P010",
+      "A23-P043"
+    ],
+    "evidence": [
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "277-287"
+      },
+      {
+        "package": "A22-P112",
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "lines": "421-445"
+      },
+      {
+        "package": "A12-P012",
+        "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+        "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+        "lines": "19-55"
+      },
+      {
+        "package": "A12-P014",
+        "path": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+        "oid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+        "lines": "64-101"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/production.ts",
+        "oid": "c8acb53cf8493f1282d8d8374acff9050dcf4f64",
+        "lines": "68-79"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-dispatch.ts",
+        "oid": "05ebcaaeb269fe0b0381199d34305829407c237c",
+        "lines": "34-54"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/dispatch-operation.ts",
+        "oid": "049ee22f09bddbed82e000694616e8707807d317",
+        "lines": "38-51"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/dispatch-operation.ts",
+        "oid": "049ee22f09bddbed82e000694616e8707807d317",
+        "lines": "71-82"
+      },
+      {
+        "package": "A23-P043",
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "lines": "175-187"
+      }
+    ],
+    "contract": "buster-plan-job.v1 / test.plan.execute · Buster-Gate → Remote-Plan und Rückgabe an Q2",
+    "forward": "Quelle und Stage aus Versuch, Plan und Grants aus providerPlan, eigenes maximumConcurrency.",
+    "reverse": "Der Empfänger sieht die Planobergrenze aus providerPlan. Erst der zurückgelieferte Gate-Entscheid bestimmt, ob ein Modell gefragt wird.",
+    "expect": "Getrennte Limits, eindeutige Zustellung und maschinelle Prüfung vor Modellurteil.",
+    "probe": "Statisch normaler Status → lesen, 404 → submit, 404 beim submit → erneut submit. Abbruch behandelt 404 ausdrücklich als ungenügend. Negatives natives Ergebnis oder deaktivierter Testagent unterdrückt späteren Modellaufruf.",
+    "verdict": "FINDING",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vergleich an D, vorhandene Läufe separat über Phase-2-IDs. Keine Live-Ausführung.",
+    "criteria": {
+      "K01": "PASS · Nova beauftragt, Q2 bewertet",
+      "K02": "PASS · Planlimit unabhängig",
+      "K03": "PASS · Ausgewählter Remote-Adapter",
+      "K04": "PASS · Plan und Core haben getrennte Limits",
+      "K05": "PASS · Modellentscheidung abtrennbar",
+      "K06": "FINDING · POST nach 404 wiederholbar",
+      "K07": "FINDING · 404 nach Submit mehrdeutig",
+      "K08": "PASS · Grants pro Knoten in Anfrage",
+      "K09": "PASS · Native Ablehnung spart Modell",
+      "K10": "PASS · Statusübergänge verglichen",
+      "K11": "FINDING · Annahme nach Verlust unklar",
+      "K12": "PASS · Deaktivierung des Agenten dokumentiert"
+    }
+  }
+]

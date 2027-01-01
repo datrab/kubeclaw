@@ -1,0 +1,2725 @@
+{
+ "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+ "exception": "B12 nur 09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+ "scope": "Jeweils Urteil zur angegebenen Teilfrage der Übergabe. Beleg über id in Buster.json nach forward, via und backward, zusätzliche README je Modul und vertiefende Pfade im OID-Index. Ziffern nach Z verweisen auf Zeilen derselben Datei über den ursprünglichen Einstieg hinaus. Fxx bezeichnet den zugehörigen Paketbefund. Für BLOCKED gelten limit und next des Vertrags sowie Voraussetzung, Abnahme und Verbot des angegebenen Schlüssels in phase2/Restfragen.csv. Die Diagnose eines Teilaspekts ersetzt keinen Laufnachweis.",
+ "clarifications": {
+  "B01": "Q007 betrifft die Zielwahl, Budgetstopp getrennt in G16/F13 prüfen.",
+  "B14": "Ohne Coverage kann die native V1-Entscheidung passed lauten. Die gebundene V2-Pflicht schlägt bei state skipped fehl. Kein Nachweis einer Live-Freigabe.",
+  "B15": "Die Ablehnung einer relativen Wurzel erfolgt beim Aktivieren des Evidence-Adapters vor der korrekten Bindungsprüfung des verifizierten Ergebnisses."
+ },
+ "additional": [
+  {
+   "path": "skills/buster/engine/BOUNDARIES.md",
+   "oid": "1114d56fc59d2514aedc72e32a4c549d7f802da1",
+   "package": "A12-P002",
+   "lines": "1-5"
+  },
+  {
+   "path": "skills/buster/plugins/api-flow/README.md",
+   "oid": "b57e278e3f3ff19d1dd3684d9523ec0e684e53d2",
+   "package": "A13-P002",
+   "lines": "1-26"
+  },
+  {
+   "path": "skills/buster/plugins/axe/README.md",
+   "oid": "8c22bfabede4e36323f28622e59c1ed6b9d92525",
+   "package": "A13-P003",
+   "lines": "1-21"
+  },
+  {
+   "path": "skills/buster/plugins/container-build/README.md",
+   "oid": "91287231cb898ac8b9bb982b6bfb6ce8f06f904a",
+   "package": "A13-P004",
+   "lines": "1-13"
+  },
+  {
+   "path": "skills/buster/plugins/coverage-budget/README.md",
+   "oid": "19e8de10d116e6299225703c0d2c025469444f74",
+   "package": "A13-P005",
+   "lines": "1-14"
+  },
+  {
+   "path": "skills/buster/plugins/demo-auth-smoke/README.md",
+   "oid": "907d52c8077304be58298fd274cd9d7d32215454",
+   "package": "A13-P006",
+   "lines": "1-34"
+  },
+  {
+   "path": "skills/buster/plugins/direct-command/README.md",
+   "oid": "a95cb02c2cbedb926ee7137992a9e2fc1526d89f",
+   "package": "A13-P007",
+   "lines": "1-19"
+  },
+  {
+   "path": "skills/buster/plugins/http/README.md",
+   "oid": "aedae4c0d895ee7ceace9bc6861b81573a4c1267",
+   "package": "A13-P008",
+   "lines": "1-17"
+  },
+  {
+   "path": "skills/buster/plugins/junit-report-adapter/README.md",
+   "oid": "5aa5b59948c56b47e56fd2d37011f95b755220b3",
+   "package": "A13-P009",
+   "lines": "1-43"
+  },
+  {
+   "path": "skills/buster/plugins/kubernetes-fixture/README.md",
+   "oid": "d8fd7dc00dab85c252e472ac6650f95aad256e2f",
+   "package": "A13-P010",
+   "lines": "1-52"
+  },
+  {
+   "path": "skills/buster/plugins/lighthouse/README.md",
+   "oid": "67ea04b3855cc794faac61a40e9e62c13b0ba119",
+   "package": "A13-P011",
+   "lines": "1-21"
+  },
+  {
+   "path": "skills/buster/plugins/openapi/README.md",
+   "oid": "06f470523218ea4a4ea799eec67050fbc4129c33",
+   "package": "A13-P012",
+   "lines": "1-33"
+  },
+  {
+   "path": "skills/buster/plugins/playwright/README.md",
+   "oid": "c730182f589d634b42d22745ad0a83692db4c0eb",
+   "package": "A13-P013",
+   "lines": "1-7"
+  },
+  {
+   "path": "skills/buster/plugins/security-providers/README.md",
+   "oid": "e0315df2551b0ceec149ba80f65bbba036b007af",
+   "package": "A13-P014",
+   "lines": "1-20"
+  },
+  {
+   "path": "skills/buster/plugins/size-budget/README.md",
+   "oid": "de09b8261e6b7f3dd3b6a6978222f352e7404b60",
+   "package": "A13-P016",
+   "lines": "1-11"
+  },
+  {
+   "path": "skills/buster/plugins/tailscale-exposure/README.md",
+   "oid": "e391a29014388ff2e51cafef93489fb994d04515",
+   "package": "A13-P017",
+   "lines": "1-29"
+  },
+  {
+   "path": "skills/buster/plugins/visual/README.md",
+   "oid": "d7e16b61d65bd7df58ad3d9560c4f7140723a0aa",
+   "package": "A13-P018",
+   "lines": "1-25"
+  },
+  {
+   "path": "skills/nova/core/test-gates/verified-output.ts",
+   "oid": "74de76bb8a98bb6165d0b5a351ff35dc0d220a75",
+   "package": "A12-P011",
+   "lines": "1-31"
+  },
+  {
+   "path": "skills/nova/plugins/buster-quality-gate/README.md",
+   "oid": "b8528df29ba25096298471d02cf21cf2d77d82fc",
+   "package": "A12-P012",
+   "lines": "1-11"
+  },
+  {
+   "path": "skills/nova/plugins/remote-test-gate/README.md",
+   "oid": "80fff4188a82105a542baed96ef6a9b31a66006d",
+   "package": "A12-P014",
+   "lines": "1-5"
+  },
+  {
+   "path": "tests/verification/e2e/README.md",
+   "oid": "0ce8205078367a15561de9255bf813d968b5d4b2",
+   "package": "A22-P106",
+   "lines": "1-297"
+  }
+ ],
+ "checks": [
+  {
+   "id": "B01",
+   "ac": "Q2-B01",
+   "source": "Buster.json#B01",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Forge schreibt, Buster prüft, Echo unterscheidet Modul und Abschluss"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Letztes Modul gewinnt vor Verursacher"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Finales Review referenziert final-buster"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Modulansicht aus kumulativer Policy abgeleitet"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Routingänderung betrifft mehrere request_fix-Ziele"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Git-Basistest hält Revision beim Resume"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Rücksprung nennt letztes Modul statt Fehlerort"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Reviewpräfixe aus der Policy, keine Aussage über Clusterrechte"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Abhängigkeit bei parallel auf Forge reduziert, keine Kostenmessung"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Q007 frühe Ursache gegen finales Ziel"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Korrektur kann falschen Besitzer erreichen"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "real-run-workspace:1275,1301 untersagt dem Review eine stille Herabstufung"
+    }
+   }
+  },
+  {
+   "id": "B02",
+   "ac": "Q2-B02",
+   "source": "Buster.json#B02",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Resolver materialisiert, Adapter startet"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "retrySafe=false vor Default, explizite Zustimmung nötig"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Grants über Plan-IDs"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Coverage kommt aus Scope, keine neue Fachregel"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Geerbter Name beeinflusst Erweiterung F03"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Plan kopiert Coverage und sortiert Ausschlüsse"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "TEST_PLAN_RETRY_UNSAFE benennt ID"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Grantliste wird pro Node geprüft"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Unsichere Defaults erzeugen keine Wiederholung"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Gültiger Name kann vor Ausführung kollidieren"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Stage verlangt expectedCoverage bei gebundener Policy"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Buster-Gate-README beschreibt geschlossene Fehlerklasse, Gegenbeleg S5-A12-P012-F02"
+    }
+   }
+  },
+  {
+   "id": "B03",
+   "ac": "Q2-B03",
+   "source": "Buster.json#B03",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "CLI liest, Runtime startet"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Capability verlangt cgroupRoot"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "start vor Ready-Ausgabe"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Config-Leser zentral in production"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Argumentparser auf --config begrenzt"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Signalbehandlung erst nach Start"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Rohe Meldung am CLI"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Keine Bereinigung im Catch vor stderr"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P002/K09 Stop während Sammlung nicht am Ziel belegt"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Ohne cgroupRoot klarer Abbruch"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Kein Ready vor erfolgreichem Start"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Usage nennt genau verlangte Argumentform"
+    }
+   }
+  },
+  {
+   "id": "B04",
+   "ac": "Q2-B04",
+   "source": "Buster.json#B04",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Nova fragt, Buster nimmt an"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "404 schaltet erneut auf POST"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Status- und Submit-Routen getrennt"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Eine Pollschleife für Status und Einlieferung"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Transportoperation getrennt von Store"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "S3-A12-P010-F02 erneuter Schreibversuch nach unbekannter Wirkung"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "S2-A12-P007-F01 Eingabe- und Speicherfehler verwechselt"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Authority erneut bei accepted geprüft"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Polling durch verbleibende Zeit begrenzt"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "running wird bei Recovery als unterbrochen markiert"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Fehlende Quittung sagt nichts über erste Wirkung"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Remote-README Planversand entspricht submit"
+    }
+   }
+  },
+  {
+   "id": "B05",
+   "ac": "Q2-B05",
+   "source": "Buster.json#B05",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Service wählt Route, Runner prüft Resultat"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Nur gewährte Fähigkeiten initialisiert"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Child nutzt Capability-Kanal"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "S4-A12-P006-F04 Policy über mehrere Stellen verteilt"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Capability verlangt abgestimmte Routenänderung"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "S4-A12-P006-F02 Snapshots nach Startfehler"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "S4-A12-P006-F03 Kontextverlust"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Runner verwirft doppelte Evidenzpfade Z339–355"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P008/K09 externe Last nicht in Kindwerten"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Vier lokale Tests, Zählerwiderspruch im Runner explizit abgewiesen"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Ergebnisgrenze vor Verarbeitung"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Engine BOUNDARIES trennt Ausführung und Gate"
+    }
+   }
+  },
+  {
+   "id": "B06",
+   "ac": "Q2-B06",
+   "source": "Buster.json#B06",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Runner verwaltet Versuche"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Cleanupfehler vor Retry"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Retained Fixture mit Ergebnissammlung gekoppelt"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Zentraler Retryentscheid"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "S2-A12-P008-F02 Persistenzfehler teilt Wiederholungspfad mit Fachfehler"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Vor neuem Versuch Wirkung ungeklärt"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Fehlgeschlagener Cleanup wird separat gesammelt Z1727–1739"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Früher Abbau entzieht parallelem Leser die Fixture"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P008/K09 Restlast bei Abbruch ungeklärt"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Promise.race belegt nicht Ende aller Leser"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "S2-A12-P008-F01 Cleanup vor Quieszenz"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Engine BOUNDARIES legt Ausführung beim Runner nahe, kein Versprechen externer Ruhe"
+    }
+   }
+  },
+  {
+   "id": "B07",
+   "ac": "Q2-B07",
+   "source": "Buster.json#B07",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Provider bestellt, Runtime prüft"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Digest im Auftrag vor Bereitstellung"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Service-Endpunkte zusätzlich zu Pod-Status"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Gemeinsames Pod-Prädikat bei Start und Ersatz Z992"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "S1-A12-P005-F04 Engine hängt an Providerinternas"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "S1-A12-P005-F02 unklare Lease nach Apply"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Readiness und Technik beide failed"
+    },
+    "K08": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P005/K08 Zielidentität nicht im Prädikat bewiesen"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P005/K09 Endzeit des Ersatzpfads offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Fremdes Image mit gleicher Readiness nicht unterschieden"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Status belegt keine tatsächlich geladene Revision"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Fixture-README verlangt geprüftes Manifest und Image als Eingabe, keine Bestätigung der Laufzeit-ID"
+    }
+   }
+  },
+  {
+   "id": "B08",
+   "ac": "Q2-B08",
+   "source": "Buster.json#B08",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Export und produktiver Runner getrennt"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Native Summe lässt failed trotz passed zu"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Control schreibt Journal vor Ready"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Zwei Ergebnisprädikate"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Zählerregel müsste beide Leser erreichen"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Ready nach Journal und Quittierungsversuch"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "BUSTER_FIXTURE_NOT_READY fehlt bei konsistent summiertem Widerspruch"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Zeitpunkt an Claim-Fenster gebunden"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Zeitprüfung vor Bereitschaft begrenzt Nutzung des Claims"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "1/1 failed unterscheidet Leser"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Optionale API kann widersprüchliches Ready weitergeben"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Index-Kommentar Z2 bezeichnet Export ausdrücklich als Alternative"
+    }
+   }
+  },
+  {
+   "id": "B09",
+   "ac": "Q2-B09",
+   "source": "Buster.json#B09",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Parser extrahiert, Finalizer verdichtet"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Detail siegt ohne Summenvergleich"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Bericht erforderlich in junit-required"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Zweite Ausführungskontrolle bei Nova ist gerechtfertigt"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Frische nicht im Parser entscheidbar, Ursprung beim Befehl"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Alte Ausgabe kann unverändert erneut zählen"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "errored und failed im Summenwert vereinigt"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Evidenzdeklaration und Adapter getrennt, Runner Z339–357"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P009/K09 Vollspeicherbedarf offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Widersprüchliche Summen bleiben trotz Parser-Bestand möglich"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Reiner Skip sperrt Pflichtentscheidung"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "JUnit README beschreibt Konversion gespeicherter Berichte, keinen Frischenachweis"
+    }
+   }
+  },
+  {
+   "id": "B10",
+   "ac": "Q2-B10",
+   "source": "Buster.json#B10",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Fixture spezifiziert, Provider klassifiziert, Nova entscheidet"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Knotenwirkung vor positivem Einzel-AC"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "HTTP-Diamond fügt den zweiten Test bedingt hinzu"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Coverage und tatsächliche Assertion sind verschiedene Belege"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Zusätzlicher Pflichtfall bleibt ohne stabile Fallbindung"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "ID enthält Position statt stabiler Zuordnung"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Expected failure erscheint als passed"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Browsergegenprobe nur kontrollierte lokale Route, keine Clusterbehauptung"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Provider-Retry 0, Playwright intern 1 laut Workspace Z1157"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Konstante IDs plus test.fail ergeben 2/2"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Auch Pflichttitel lässt erwarteten Fehler passieren"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Playwright README erklärt kein positives AC bei erwarteten Fehlern, Ergänzung nötig"
+    }
+   }
+  },
+  {
+   "id": "B11",
+   "ac": "Q2-B11",
+   "source": "Buster.json#B11",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Provider wählt Ziel, Runtime erzwingt Grenze"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "URL mit Input abgewiesen"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Fixture-Ablauf in AbortSignal"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "S4-A13-P018-F03 ähnliche Auswahl in mehreren Browserprovidern"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Endpointform beträfe parallele Leser"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Overlay und Report im finally entfernt"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlender Report verdeckt Prozessursache"
+    },
+    "K08": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P004/K08 reale UID und Ablehnung unbelegt"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Attachment vor Budgetvergleich gelesen"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Null Tests explizit abgewiesen Z35"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Fehlerhafter Prozess ohne roten Fall wird nicht grün"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Zielalternativen und JSON-Reporter entsprechen Aufruf"
+    }
+   }
+  },
+  {
+   "id": "B12",
+   "ac": "Q2-B12",
+   "source": "Buster.json#B12",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Buster startet Suite, Worker führt aus"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Overlay an, Chart aus, jobImage und cgroupRoot exklusiv"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Genau eine passende Lease-Fixture"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "URL-Modus nicht durch Jobpfad abgedeckt"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Jobmanifest und Worker getrennte Funktionen"
+    },
+    "K06": {
+     "verdict": "BLOCKED",
+     "evidence": "Antwortverlust vor UID ausserhalb finally, Q5-Experiment nötig"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Typisierte Fehler bei Mehrdeutigkeit und fehlender Fertigstellung"
+    },
+    "K08": {
+     "verdict": "BLOCKED",
+     "evidence": "Podmanifest ohne Token, effektive Admission und Löschung unbelegt"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "Deadline und Limits statisch, Verbrauch und Wartezeit offen"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Drei main-Tests für Auswahl, Dateien und Manifest"
+    },
+    "K11": {
+     "verdict": "BLOCKED",
+     "evidence": "Attach und vollständiger Abschluss am Cluster ausstehend"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "AX41-Kommentar Z2 benennt Beibehaltung des Host-Pools"
+    }
+   }
+  },
+  {
+   "id": "B13",
+   "ac": "Q2-B13",
+   "source": "Buster.json#B13",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Importstore bestätigt, Projektion liest"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Gleiche Bindung vor Wiederverwendung"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "HTTP-Ergebnis und Artefakte vor ACK"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Graph ist Projektion, keine zweite Schreibautorität"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Import und Transport trennbar"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "complete vor ACK, Wiederlesen prüft alte Entscheidung"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "NOVA_REMOTE_IMPORT_CONFLICT bei Abweichung"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Artefaktdigest und Quellbindung vor Ablage"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Kumulierte Bytegrenze beim Abruf"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Identischer und fremder Digest trennen Pfade"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Quittierung folgt gespeicherter Entscheidung"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Remote-README beschreibt Import vor Rückgabe"
+    }
+   }
+  },
+  {
+   "id": "B14",
+   "ac": "Q2-B14",
+   "source": "Buster.json#B14",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Nova entscheidet Wirkung des Buster-Knotens"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Skip vor Ausführungsprüfung"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Bindung über requiredChecks"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Zwei verschiedene Skip-Ergebnisse mit und ohne Policy"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Optionalität am Gate explizit zu unterscheiden"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Attempt-IDs und Nummernfolge geprüft"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fallback condition skipped erklärt keinen ungeplanten Skip"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Node-Receipt zusätzlich zur Ergebnisprüfung Z58–67"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Versuchsgrenze retryCount+1"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Ein Skip allein kann ohne Coverage bestehen"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Fehlender Pflichtversuch wird nicht in allen Pfaden negativ"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Buster-Gate-README verspricht Widerspruchskontrollen, Skip-Grenze ergänzen"
+    }
+   }
+  },
+  {
+   "id": "B15",
+   "ac": "Q2-B15",
+   "source": "Buster.json#B15",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Manifestleser fordert verifizierten Import"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Execute löst relativen Root auf, Evidence verlangt absolut normalisiert"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "verified-output.ts:13–30 prüft sechs Bindungsfelder, Beziehungen und Receipt"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "S4-A12-P014-F02 Codec doppelt"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Rootvertrag an zwei Stellen unterschiedlich"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Nur complete mit Ergebnis wird gelesen"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "NOVA_VERIFIED_OUTPUT_BINDING_MISMATCH bei fremder Revision"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Manifeststage und genau ein Entscheidungsbezug verlangt"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Evidence-Store hat feste Record- und Bytegrenzen Z57"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Fremder Digest scheitert, positiver Fall benötigt passende Coverage"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Relative Wurzel kann Zugriff verhindern, kein Beleg für falsche Freigabe"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Remote-README nennt Versand und Import, abweichende Rootvorgabe für Demo ergänzen"
+    }
+   }
+  },
+  {
+   "id": "B16",
+   "ac": "Q2-B16",
+   "source": "Buster.json#B16",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Startmigration und periodische Sammlung getrennt"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Nur explizites true aktiviert discard"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "prepareStorage im Produktionspfad"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Keine zweite Sammlung während laufender Retention"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Altformat an Migration gekapselt"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "S5-A12-P004-F01 beschädigtes Journal ohne Veto"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlerhafte Trennung bleibt ohne Diagnose"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Keine implizite Altverwerfung ohne Konfigurationswahl"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P002/K09 Abbruchfrist offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "AC04-B fehlerhafte Trennzeichen gegen valide Daten"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Fehlende Abweisung vor irreversibler Wirkung"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Kommentar Z87 setzt gestoppten Vorgänger voraus, kein Laufbeleg"
+    }
+   }
+  },
+  {
+   "id": "B17",
+   "ac": "Q2-B17",
+   "source": "Buster.json#B17",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Matrix liefert, Starter übernimmt Probe"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Explizite Fehlerliste vor negativem Check"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Frische und wiederverwendete Probe alternativ"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Zwei Auswertungsregeln für dieselben Checks"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Pflichtfähigkeit muss bei Wiederverwendung sichtbar bleiben"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Altes ok überlebt inkonsistente Checks"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlerliste leer trotz negativem Detail"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Lokale Prüfung ohne Aufruf externer Dienste"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Wiederverwendung verhindert erneute Probe"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "AC107-3 false/true reproduziert"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Ungültige Voraussetzung erreicht positiven Startpfad"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "E2E README Z63 verlangt expliziten Fehler bei fehlender Fähigkeit"
+    }
+   }
+  },
+  {
+   "id": "B18",
+   "ac": "Q2-B18",
+   "source": "Buster.json#B18",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Checkpoint prüft Einstieg, Evidence den Ausgang"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Kanonische Run-ID ohne unabhängige Workspace-Bindung"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Decision gegen kanonische ID geprüft"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Artefaktfilter und Entscheidungsbindung sind getrennte Grenzen"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Verbindliche Laufidentität fehlt beim Workspace-Wechsel"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Terminaler Beleg kann pre-forge erfüllen"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Expliziter Fehler bei interner Run-Abweichung"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Fremdlauf nicht durch interne Übereinstimmung ausgeschlossen"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Filter nach Run beschränkt verarbeitete Artefakte, keine Zeitgarantie"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Zwei Laufkontexte gegeneinander vertauschen, AC110"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Falscher Resume-Kontext möglich"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "E2E README Z132–137 fordert Ablehnung ungültiger Checkpoints"
+    }
+   }
+  },
+  {
+   "id": "B19",
+   "ac": "Q2-B19",
+   "source": "Buster.json#B19",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Kind bestimmt Cleanup, Matrix aggregiert"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Erwarteter Git-Fehler gewinnt trotz Zusatzfehler"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Exit und ok beide nötig"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Lokale Zusammenfassung und Matrix prüfen verschiedene Mengen"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Negativfälle brauchen explizite Zusatzfehlerregel"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Grüner Cleanup ohne vollständige Wiederherstellung"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlerzusatz im Endurteil verloren"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "T03-A22-P111-F02 gleichnamige Belegordner überschreibbar"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "T07-A22-P106-F04 temporäre Matrixbäume bleiben"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Leere Matrix kann Erfolg sein"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Kindbericht nicht an alle Szenariowerte gebunden"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "T02-A22-P112-F04 README gegen tatsächliche success-Auswahl"
+    }
+   }
+  },
+  {
+   "id": "B20",
+   "ac": "Q2-B20",
+   "source": "Buster.json#B20",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Preflight liest Import zu eigenem Auftrag"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Erster Streamtreffer gewinnt"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Testbericht und Deploymentbezug verlangt"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Textuelle Materialisierung neben Produktionspfad Q015"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "YAML-Umstellung kann Markerbildung verändern"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Vorheriger Import kann erneut ausgewählt werden"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "cleanupVerified false bleibt sichtbar"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Jobzugehörigkeit im Testleser nicht geprüft"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Maximale Parallelität eins im Preflight Z10"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Zwei Importe in umgekehrter Folge"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Beleg eines anderen Jobs möglich"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Ausgabetext trennt runnerCleanupVerified und clusterCleanupObserved"
+    }
+   }
+  },
+  {
+   "id": "B21",
+   "ac": "Q2-B21",
+   "source": "Buster.json#B21",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Flow besitzt Schrittabfolge"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Fehlendes expect wird leer"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "HTTP und Websocket über denselben Broker"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Schema und Runtime differieren F02"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Eigene failures-Funktion Z110"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Kein implizites Retry, Cleanup nach Transportfehler versucht"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Pro Schritt Status und Dauer"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Brokeraufruf statt eigener Verbindung"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Timeout auf Attempt begrenzt Z137"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "500 ohne Sollstatus bleibt positiv"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Grüner Schritt ohne positive Assertion"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z3–6 beschreibt Reihenfolge und Broker korrekt"
+    }
+   }
+  },
+  {
+   "id": "B22",
+   "ac": "Q2-B22",
+   "source": "Buster.json#B22",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Axe bewertet Zugänglichkeit"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Null Verstösse vor Existenz ausgewerteter Regeln"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Browser-Scan benötigt Profile und Routen"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Lighthouse lässt Accessibility bei Axe"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Regelauswahl über Tags Z76"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Neuer Scan aus Profil möglich, kein Modellaufruf"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "0/0 erscheint als passed"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Broker übernimmt Browserstart"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Timeout im Scanauftrag Z76"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Leere Auswertung besteht"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Kein Mindestregelbeleg"
+    },
+    "K12": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P003/K12 drei dokumentierte Browser nicht vollständig belegt"
+    }
+   }
+  },
+  {
+   "id": "B23",
+   "ac": "Q2-B23",
+   "source": "Buster.json#B23",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Build erzeugt Image, kein Deployment"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Nur positiver Build liefert Image"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "container.build als Capability"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Manifestbindung an eigenen Provider delegiert"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Getrennte Ausgaben für Image und Bericht"
+    },
+    "K06": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P004/K06 frühere Push-Wirkung offen"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Buildfehler mit Code und Nachricht"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Registryzugriff beim Broker"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Zeit und Loggrenze übergeben Z113"
+    },
+    "K10": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P004/K06 Push-Replay ohne kontrollierte Registry nicht bestätigt"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Erzeugter Name nicht immer vom Manifest akzeptiert B24"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "S5-A13-P004-F03 zweiter Provider in Anleitung fehlt"
+    }
+   }
+  },
+  {
+   "id": "B24",
+   "ac": "Q2-B24",
+   "source": "Buster.json#B24",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Binder schreibt neues Artefakt"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Exakt ein Seed und passender Digest"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "container-image.v1 erforderlich"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Bildnamenregel weicht vom Build ab"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Zwei Namensmuster zu ändern"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Exklusive Neuanlage Z47"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Seed- und Buildfehler getrennt"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Repositorypfad per realpath geprüft"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "64 KiB vor Lesen Z37"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Gültiger Buildname kann zurückgewiesen werden"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Falsch negativ an der Übergabe"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Manifestexport im Build-README nicht erklärt F03"
+    }
+   }
+  },
+  {
+   "id": "B25",
+   "ac": "Q2-B25",
+   "source": "Buster.json#B25",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "LCOV-Messung am Artefakt"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "DA vor LF und LH"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "text/lcov ohne eigene Netzwerkfähigkeit"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Kombination und Einzelwerte aus gleicher Datei"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Minimum unabhängig vom Parsing"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Doppelte Digests verworfen Z62–64"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Summenwiderspruch ohne Meldung"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Dateityp und file-URL verlangt Z59–62"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Grenze nach Vollread F02"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "AC135-C Widerspruch bleibt grün"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "100 Prozent ohne konsistente Eingabe"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Pflichtminimum entspricht Resolver Z568–571"
+    }
+   }
+  },
+  {
+   "id": "B26",
+   "ac": "Q2-B26",
+   "source": "Buster.json#B26",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Demo-Provider prüft Fachassertionen"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Gleicher Pointer mit zwei Sollwerten zulässig"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Deployment, Exposure und Anmeldedaten gekoppelt"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Protokollprüfung vom Request getrennt"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Konfliktregel fehlt im Validator"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Keine automatische Wiederholung voreingestellt"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Kein eindeutiger Assertionindex F02"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Ablehnung vor Login geprüft"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Kleinste Frist und Antwortlimit Z30–39"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Widerspruch verhindert gültige Abnahme"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Unmögliche Assertions erreichen Ausführung"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z3–6 nennt drei benötigte Eingänge"
+    }
+   }
+  },
+  {
+   "id": "B27",
+   "ac": "Q2-B27",
+   "source": "Buster.json#B27",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Befehl erzeugt statt bewertet JUnit"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Exit 0 und kein Signal als Prozesskriterium"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Broker führt Katalogbefehl aus"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Adapter im Runner zuständig"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Host und Provider zählen Umgebung unterschiedlich F04"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Vorhandene Datei erneut übernommen"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "ENOENT ohne Pflichtkontext F05"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Fremde Zieldatei im Fehlerpfad betroffen F02"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Dateibudget erst nach Start F03"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Leere Ausführung mit altem Bericht"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Exit und Bericht zeitlich nicht verbunden"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "README lässt ergänzte Variablen aus F06"
+    }
+   }
+  },
+  {
+   "id": "B28",
+   "ac": "Q2-B28",
+   "source": "Buster.json#B28",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "HTTP prüft Antwort"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Statusliste vor 2xx-Default"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "GET oder HEAD am Broker"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Eigene Transportfehlerabbildung begrenzt auf zwei Codes"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Substring für exakten Zustandswechsel ungeeignet"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Lesende Anfrage bei Wiederholung, keine garantierte Stabilität"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Timeout und Sollabweichung beide failed"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Ziel über expliziten Ursprung oder Fixture"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Anfragefrist und Responsegrenze im Request"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "unhealthy enthält healthy"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Erfolg trägt nur Teilstringaussage"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z3–6 nennt optionale Textprüfung, keine exakte Gleichheit"
+    }
+   }
+  },
+  {
+   "id": "B29",
+   "ac": "Q2-B29",
+   "source": "Buster.json#B29",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Fixture erzeugt Deployment"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Nur bestätigtes Release akzeptiert"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Manifest und Image in Fixture-Wert überführt"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Aufbau und Abbau beim selben Provider"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Fachliche und technische Ursache teilen Rückgabeklasse"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Apply vor sicherer Übernahme B07"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Readinessfehler als failed"
+    },
+    "K08": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P005/K08 effektive Lease-Rechte ungeklärt"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Readiness auf Attempt begrenzt Z119"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Fremdes Ready-Image bleibt B07 offen"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Fehlrouting zur Produktreparatur möglich"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "S2-A13-P010-F02 Erfolgsaussage im Test vor vollständigem Abschluss"
+    }
+   }
+  },
+  {
+   "id": "B30",
+   "ac": "Q2-B30",
+   "source": "Buster.json#B30",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Lighthouse bewertet Leistungsbudget"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Blocking Performance braucht Budget Resolver Z572–575"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Broker und Routenprofil erforderlich"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Brokergrenze und Profil uneinheitlich F03"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Audit-ID ohne vollständige Sollmenge möglich"
+    },
+    "K06": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P011/K06 abgebrochene Auswahl offen"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Zähler als Zeitmass F02"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Browserstart beim Broker"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Vollpufferung vor Limit F04"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Fehlender Audit kann positiv enden"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Ergebnisliste belegt nicht alle bestellten Routen"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Profilzuständigkeit unklar F05"
+    }
+   }
+  },
+  {
+   "id": "B31",
+   "ac": "Q2-B31",
+   "source": "Buster.json#B31",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "OpenAPI prüft ausgewählte Operationen"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Cleanup als fachliche Auswahl möglich"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Broker validiert Antwort vor Schemaauswertung durch Provider"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Schemaunterstützung und Werteprüfung getrennt"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Datumsprüfung an JS-Parser statt Format gebunden"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Kein automatisches Wiederholen schreibender Operationen"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Fehlschlag benennt Label Z85–89"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "HTTP-Zugriff über Capability"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Dateilimit erst nach Lesen F03"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Astrales Zeichen falsch gezählt"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Datum falsch positiv, Länge falsch negativ"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "README Z3–6 verspricht Schemavergleich ohne Einschränkung für Unicode"
+    }
+   }
+  },
+  {
+   "id": "B32",
+   "ac": "Q2-B32",
+   "source": "Buster.json#B32",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Playwright klassifiziert Einzelfälle"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "expected überwiegt fehlgeschlagenes Resultat"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Projektkonfiguration und Browserbroker"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Zielauswahl neben anderen Browserprovidern"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Titel und Position erschweren stabile Fall-ID"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Umordnung verändert Identität F02"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlender JSON-Bericht ohne Erstursache F03"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Mehrdeutige Zielquelle abgelehnt"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Worker und Timeout begrenzt"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "B10 Pflichtfall mit test.fail positiv"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Provider meldet 2/2 bei Fehlererwartung"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Positive Pflichtsemantik im README nicht spezifiziert"
+    }
+   }
+  },
+  {
+   "id": "B33",
+   "ac": "Q2-B33",
+   "source": "Buster.json#B33",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Headerregeln am Deployment"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Unvollständige Regel passiert Schema"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "network.http und Deployment"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "common.js zentralisiert Policy"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Zwei Gültigkeitsgrenzen F01"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Wiederholbarer Leseauftrag laut Manifest"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Befundzahl als Checkzahl"
+    },
+    "K08": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P014/K08 Zielablehnung offen"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P014/K09 serielle Gesamtkosten offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Null Findings sind keine bezifferte Regelmenge"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Zu späte Validierung der Vergleichsregel"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z3–5 trennt fünf Provider"
+    }
+   }
+  },
+  {
+   "id": "B34",
+   "ac": "Q2-B34",
+   "source": "Buster.json#B34",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Dependency-Provider konsumiert Scan"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Antwortoperation muss dependency sein"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "security.scan, kein eigener Scan"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Policy über common"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Projektpfad an Scannerauswahl gebunden"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Antwort trägt resultDigest"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Künstlicher Check bei null Findings"
+    },
+    "K08": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P014/K08 reale Zielgrenze offen"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Timeout für die Anfrage explizit Z11–13"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Checkzahl belegt keine Paketanzahl"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Projektpfad und Datenbankbeleg im Detail Z35–37"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z7–11 trennt saubere und beanstandete Testdaten"
+    }
+   }
+  },
+  {
+   "id": "B35",
+   "ac": "Q2-B35",
+   "source": "Buster.json#B35",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Imageprüfung von Build getrennt"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Imageeingang vor Scan"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Digestgebundenes Image als Eingabe"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "common setzt zentrale Policy um"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Operation image getrennt von dependency"
+    },
+    "K06": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P015/K06 erneute Beobachtung mit geänderter Datenbasis"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Ein Check unabhängig vom Umfang"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Ressource an Image gebunden"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P015/K09 echter Jobrahmen offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Findinganzahl belegt keine Schichtabdeckung"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Image-Digest im Ergebnis Z38–40"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z11–12 verlangt keine leere Befundmenge"
+    }
+   }
+  },
+  {
+   "id": "B36",
+   "ac": "Q2-B36",
+   "source": "Buster.json#B36",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Statische Manifestprüfung"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Operation muss kubernetes-policy sein"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "checked-manifest an Broker"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Policy aus common"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Eigener Konverter für Fundstellen Z23–32"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Digest als Ressourcenbezug"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Zahl geprüfter Regeln nicht aus Anzahl Meldungen rekonstruierbar"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Manifestdigest im Auftrag"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P015/K09 tatsächliche Jobkosten offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Ein Check belegt keine Regelmenge"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Falsche Operation wird abgelehnt"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z3–5 unterscheidet statisch und Runtime"
+    }
+   }
+  },
+  {
+   "id": "B37",
+   "ac": "Q2-B37",
+   "source": "Buster.json#B37",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Runtime-Beobachtung separat"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Lease-Bezug vor Rückgabe"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Benötigt Deployment und Manifest"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Richtlinie in common"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Detailverlust bei Projektion F01"
+    },
+    "K06": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P015/K06 Beobachtungswechsel offen"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Nicht alle Details im Rückgabebeleg"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Lease-Name mit Antwort verglichen Z49"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P015/K09 Jobkosten offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Freshness-Test im TS-Projekt fehlt F02"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Ursprungsbeleg nur teilweise weitergegeben"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z12–13 verlangt separaten Clusterbeleg"
+    }
+   }
+  },
+  {
+   "id": "B38",
+   "ac": "Q2-B38",
+   "source": "Buster.json#B38",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Archivmessung statt Ausführung"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Mindestens ein Check trotz null Regeln"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Build-Artefakt und optionale Baseline"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Limits als Konfigurationswerte"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Top-N abhängig von Locale F05"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Leere Baselineherkunft F02"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Messung als bestandener Check"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Keine Brokerfähigkeit im Manifest"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Namensmenge nicht vom Dateilimit gedeckt F04"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Advisory ohne Regel grün"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Positive Zahl ohne Grenzvergleich"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "README Z3 nennt Limits, Sonderfall reiner Messung ergänzen"
+    }
+   }
+  },
+  {
+   "id": "B39",
+   "ac": "Q2-B39",
+   "source": "Buster.json#B39",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Exposure getrennt von Deployment"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Broker-ok und URL vor Ausgabe"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Deployment an kubernetes.exposure"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Lease verbleibt bei Fixture"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Ausgangsprüfung schwächer als Leser F01"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Release als eigener Brokeraufruf"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlende Bindungsdaten nicht früh benannt"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Zeit- und Identitätsübergabe unvollständig akzeptiert"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A13-P017/K09 beide Wartephasen offen"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Providererfolg ohne vollständigen Übergabebeleg"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Spätere Ablehnung trotz passed möglich"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Dokumentierter Testpfad erreicht Provider nicht F02"
+    }
+   }
+  },
+  {
+   "id": "B40",
+   "ac": "Q2-B40",
+   "source": "Buster.json#B40",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Vergleich gegen Baseline"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Negative Differenz erfüllt Maximum"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Capture und Vergleich am Browserbroker"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Zielwahl mehrfach implementiert F03"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Auswahlregel erfordert parallele Pflege"
+    },
+    "K06": {
+     "verdict": "FINDING",
+     "evidence": "Belegnamen erneut verwendet F04"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Negativer Messwert ohne Fehler"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Baselinepfad und Grössenprüfung vor Vergleich Z100–102"
+    },
+    "K09": {
+     "verdict": "FINDING",
+     "evidence": "Default 30s kann Attempt überschreiten Z143"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Negativwert als positiv gewertet"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Ungültige Vergleichsantwort führt zu passed"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "README Z3–6 beschreibt Bindung an Profil und Baseline"
+    }
+   }
+  },
+  {
+   "id": "B41",
+   "ac": "Q2-B41",
+   "source": "Buster.json#B41",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Resolver bindet, Runner kontrolliert"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Digest zusätzlich zu Versionsnummer"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Adapterformat und Paket separat"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Wiederprüfung am Empfänger gerechtfertigt"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Ein Identitätsvergleich vor Ausführung"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Veraltete Snapshots explizit abgewiesen"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Eigene Fehler für Registry und Adapter"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Fremdes Paket trotz gleichem Namen gesperrt"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Abbruch vor Workerstart Z626"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Gegenfall gleiche Version anderer Inhalt"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Adaptervertragsversion eingeschlossen"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Engine-Grenze BOUNDARIES entspricht lokaler Eingangsprüfung"
+    }
+   }
+  },
+  {
+   "id": "B42",
+   "ac": "Q2-B42",
+   "source": "Buster.json#B42",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Cleanup entfernt nur rekonstruierbaren Input"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Feste Positivliste vor sonstiger Bereinigung"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Service ruft nach fehlerfreier Ausführung"
+    },
+    "K04": {
+     "verdict": "PASS",
+     "evidence": "Ein gemeinsamer Cleanuphelfer"
+    },
+    "K05": {
+     "verdict": "PASS",
+     "evidence": "Weitere geschützte Dateien erfordern keine Erweiterung der Löschliste"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Zweite Bereinigung im Test folgenlos"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Ungültiges Elternverzeichnis eigener Fehler"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Symlink als Elternverzeichnis abgewiesen"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Drei Eingaben entfernt, kein pauschales Löschen"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Sechs Objektinhalte nach zweitem Lauf verifiziert"
+    },
+    "K11": {
+     "verdict": "PASS",
+     "evidence": "Belege bleiben verfügbar, Quieszenz separat B06"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Kommentar Z4–8 entspricht getesteter Auswahl"
+    }
+   }
+  },
+  {
+   "id": "B43",
+   "ac": "Q2-B43",
+   "source": "Buster.json#B43",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Entrypoint ruft CLI unmittelbar"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Explizite Konfiguration vor Runtime-Start"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Bundleexport ist kein Aufruf"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Quell- und Bundlefassade separat"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Sternexport vergrössert Oberfläche implizit"
+    },
+    "K06": {
+     "verdict": "N/A",
+     "evidence": "Reiner Export führt keine Speicherung aus, Start separat B03"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "CLI meldet Status bei Fehler"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Entrypoint benennt Installationswurzel Z179–186"
+    },
+    "K09": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P001/K09 Importkosten im Zielimage offen"
+    },
+    "K10": {
+     "verdict": "BLOCKED",
+     "evidence": "A12-P001/K11 Bundle-Parität offen"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Fassade allein kein Nachweis für CLI-Nutzer"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Index warnt vor Verwechslung mit Scheduler-Aktivierung"
+    }
+   }
+  },
+  {
+   "id": "B44",
+   "ac": "Q2-B44",
+   "source": "Buster.json#B44",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Plugin und zentrale Buildprüfung getrennt"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Root- und Pluginauflösung abweichend"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Stage importiert Vertragswurzel"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Paketgrenze zweifach unterschiedlich durchgesetzt"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Importänderung erfordert Prüfung beider Buildmodi"
+    },
+    "K06": {
+     "verdict": "N/A",
+     "evidence": "noEmit schreibt keinen Laufzustand"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "AC15-C TS5011 bestimmbar"
+    },
+    "K08": {
+     "verdict": "N/A",
+     "evidence": "Statischer Compilervergleich ohne Rollenwechsel"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "noEmit begrenzt lokale Ausgabe, keine Kostenbehauptung"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Lokaler Erfolg deckt zentralen Emit nicht ab"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Quellimport ist kein ausgeliefertes Artefakt"
+    },
+    "K12": {
+     "verdict": "PASS",
+     "evidence": "Remote-README beschreibt Ausführung, kein Versprechen eines erfolgreichen Emit"
+    }
+   }
+  },
+  {
+   "id": "B45",
+   "ac": "Q2-B45",
+   "source": "Buster.json#B45",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Entrypoint bestimmt Worker-Wurzel"
+    },
+    "K02": {
+     "verdict": "PASS",
+     "evidence": "Installation roots vor Katalogsuche"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Runner löst Vertrag über Snapshot auf"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Dokumentierter Overlaypfad und Workerwurzel verschieden"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Rollenwahl für neue Provider nicht ersichtlich"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Snapshotwechsel wird erkannt"
+    },
+    "K07": {
+     "verdict": "PASS",
+     "evidence": "Fehlende Provideridentität nennt Knoten"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Explizite trustedBuiltinRoots Z186"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Fehler bei Initialisierung vor Ausführung"
+    },
+    "K10": {
+     "verdict": "PASS",
+     "evidence": "Abweichendes Paket fällt vor Workerstart auf"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Anleitung allein bestimmt nicht aktive Registrierung"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "README.buster Z7–8 konkrete Workerwurzel ergänzen"
+    }
+   }
+  },
+  {
+   "id": "B46",
+   "ac": "Q2-B46",
+   "source": "Buster.json#B46",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Runtimekonfiguration wählt Authentifizierung"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Unbekannter Modus fällt auf bearer"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Transport übernimmt explizite Auswahl"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Gleiche Fallbackregel auch adapter.ts Z52"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Neue Modi an mehreren Stellen anzupassen"
+    },
+    "K06": {
+     "verdict": "N/A",
+     "evidence": "Auswahl allein schreibt keinen Jobzustand"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Fehlender Modusfehler kann als Folgefehler erscheinen"
+    },
+    "K08": {
+     "verdict": "FINDING",
+     "evidence": "Keine geschlossene Modusprüfung"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "Konfiguration vor HTTP-Anfrage geprüft, keine Messung"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "Tippfehler und bewusste Auswahl nicht unterschieden"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "Falscher Transport ist kein Produktfehler"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "Remote-README nennt authentifizierten Versand, ungültige Auswahl und Default fehlen"
+    }
+   }
+  },
+  {
+   "id": "B47",
+   "ac": "Q2-B47",
+   "source": "Buster.json#B47",
+   "K": {
+    "K01": {
+     "verdict": "PASS",
+     "evidence": "Graph aus verifiziertem Import abgeleitet"
+    },
+    "K02": {
+     "verdict": "FINDING",
+     "evidence": "Streamfilter des Preflight und Projektion verschieden"
+    },
+    "K03": {
+     "verdict": "PASS",
+     "evidence": "Plan-Digest als Bezug"
+    },
+    "K04": {
+     "verdict": "FINDING",
+     "evidence": "Historische Streamannahme neben neuer Ableitung"
+    },
+    "K05": {
+     "verdict": "FINDING",
+     "evidence": "Vollständigkeitsregel muss Plan-IDs kennen"
+    },
+    "K06": {
+     "verdict": "PASS",
+     "evidence": "Graph allein ist keine zweite Schreibquelle"
+    },
+    "K07": {
+     "verdict": "FINDING",
+     "evidence": "Keine Meldung für leere Ergebnisliste"
+    },
+    "K08": {
+     "verdict": "PASS",
+     "evidence": "Plan-Digest geprüft, kein Beleg für Laufidentität"
+    },
+    "K09": {
+     "verdict": "PASS",
+     "evidence": "every bricht bei erster Abweichung ab, keine Jobmessung"
+    },
+    "K10": {
+     "verdict": "FINDING",
+     "evidence": "AC109-D leere Liste positiv"
+    },
+    "K11": {
+     "verdict": "FINDING",
+     "evidence": "completed ohne vollständige ID-Menge unzureichend"
+    },
+    "K12": {
+     "verdict": "FINDING",
+     "evidence": "E2E README Z95 verlangt über Exit hinaus Belege, leere Liste nicht ausreichend"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+IDs b [ '/a', '/b' ] [ '/a', '/b' ] 1440 true
+IDs a [ '/a', '/b' ] [ '/b' ] 1440 true
+move cc spike {"id":"home-root","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"cc","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"aa","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"bb","type":"stack","props":{"direction":"vertical","gap":16},"children":[]}]}]}]}
+studio {"id":"home-root","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"cc","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"aa","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"bb","type":"stack","props":{"direction":"vertical","gap":16},"children":[]}]}]}]}
+move bb spike {"id":"home-root","type":"stack","props":{"direction":"vertical","gap":16},"children":[{"id":"cc","type":"stack","props":{"direction":"vertical","gap":16},"children":[]}]}
+node cannot move into itself or its descendant
+replace { content: 'Services', tone: 'red', id: 'title' }
+replace { content: 'Services', tone: 'green', id: 'title' }
+replace cannot change Prism identity or node type
+no edit null
+editor change { content: 'Services', level: 1 }
+score 0 1 true
+score 180 0.5 true
+prism_request_design_set /v1/agent/chat-design-set 200
+result { ok: true }
+prism_request_design_set /v1/agent/chat-design-set 200
+result { error: 'HTTP 200' }
+prism_request_design_set /v1/agent/chat-design-set 503
+throws HTTP 503
+prism_create_design_set /v1/agent/design-sets 200
+result { ok: true }
+prism_create_design_set /v1/agent/design-sets 200
+result { error: 'HTTP 200' }
+prism_create_design_set /v1/agent/design-sets 503
+throws HTTP 503
+prism_apply_revision /v1/agent/revisions 200
+result { ok: true }
+prism_apply_revision /v1/agent/revisions 200
+result { error: 'HTTP 200' }
+prism_apply_revision /v1/agent/revisions 503
+throws HTTP 503
+chart 2 <figure data-prism-id="chart-one" data-prism-type="chart" role="img"><figcaption>Values</figcaption><div data-chart-kind="line"></div></figure>
+chart 80 <figure data-prism-id="chart-one" data-prism-type="chart" role="img"><figcaption>Values</figcaption><div data-chart-kind="line"></div></figure>
+status null {
+  id: 'p',
+  name: 'test',
+  state: 'not_started',
+  summary: 'No design action has started yet.',
+  documentId: null
+}
+status needs_nova {
+  id: 'p',
+  name: 'test',
+  state: 'needs_nova',
+  summary: 'Design generation stopped. Nova must reconcile the failed attempt before retrying.',
+  documentId: null
+}
+Prism project not found
+directions 0 false false
+directions 1 true true
+directions 3 true true

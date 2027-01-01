@@ -1,0 +1,391 @@
+[
+ {
+  "id": "G35",
+  "owner": "Q2",
+  "ac": "AC-Q2-G35",
+  "packages": [
+   "A22-P112",
+   "A10-P005",
+   "A11-P009"
+  ],
+  "findings": [
+   "S5-A10-P005-F01",
+   "S5-A10-P005-F02"
+  ],
+  "issues": [],
+  "contract": "git.repository.read → Revisionsreferenzen → Echo direct_caller. Nur tatsächliche Aufrufer als Kontext kennzeichnen.",
+  "forward": [
+   {
+    "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+    "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+    "lines": "284,488-491",
+    "package": "A22-P112"
+   },
+   {
+    "path": "skills/nova/plugins/repository-adapter/src/adapter.ts",
+    "oid": "41604200cf2bf1840aba593bfa785decacb70af3",
+    "lines": "12-32",
+    "package": "A10-P005"
+   },
+   {
+    "path": "skills/nova/plugins/repository-adapter/src/revision-reader.ts",
+    "oid": "381d9dc42af32bdd83ffb8875c2ba0d988d0fe67",
+    "lines": "130-156,266-283",
+    "package": "A10-P005"
+   }
+  ],
+  "backward": [
+   {
+    "path": "skills/nova/plugins/review/src/review-context-production.ts",
+    "oid": "b5fc67691a5d54bbcc4101b854b38203cace9265",
+    "lines": "159-174,228-233",
+    "package": "A11-P009"
+   }
+  ],
+  "probe": "Im Plugin package-boundary, live-function, path-safety je bestanden. AC-A10-P005-2 mit comment/direct/real ergibt comment und direct, real fehlt. Suchtreffer beweist keine Ausführung.",
+  "action": "IMPROVE Revisionsbindung bewahren. Kommentar ausschliessen und tatsächlich aufgelösten Indeximport am Verbraucher prüfen.",
+  "K": {
+   "K01": [
+    "PASS",
+    "Adapter sucht"
+   ],
+   "K02": [
+    "FINDING",
+    "Text vor Semantik"
+   ],
+   "K03": [
+    "PASS",
+    "HTTP explizit"
+   ],
+   "K04": [
+    "PASS",
+    "Zentrale Suche"
+   ],
+   "K05": [
+    "FINDING",
+    "Uneindeutige Klassifikation"
+   ],
+   "K06": [
+    "PASS",
+    "Revision gebunden"
+   ],
+   "K07": [
+    "FINDING",
+    "Kommentar als Aufrufer"
+   ],
+   "K08": [
+    "PASS",
+    "Rootwechsel abgewiesen"
+   ],
+   "K09": [
+    "FINDING",
+    "Synchrone Suche"
+   ],
+   "K10": [
+    "PASS",
+    "Drei Originaltests plus AC2"
+   ],
+   "K11": [
+    "FINDING",
+    "Kontextlücke"
+   ],
+   "K12": [
+    "FINDING",
+    "Bezeichnung direct_caller"
+   ]
+  },
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "judgement": "FINDING",
+  "expected": "Nur tatsächliche Aufrufer als Kontext kennzeichnen."
+ },
+ {
+  "id": "G36",
+  "owner": "Q2",
+  "ac": "AC-Q2-G36",
+  "packages": [
+   "A22-P082",
+   "A22-P111"
+  ],
+  "findings": [
+   "T01-A22-P082-F01"
+  ],
+  "issues": [],
+  "contract": "Fast und Full → Verifikationsshell → erste E2E-Stufe. Aufruf muss Start nachweisen.",
+  "forward": [
+   {
+    "path": "tests/verification/run-fast-verification.sh",
+    "oid": "5e1f36e3237952512457a3baa2c8e2facfba48a1",
+    "lines": "1-17",
+    "package": "A22-P082"
+   },
+   {
+    "path": "tests/verification/run-full-verification.sh",
+    "oid": "66bd337c8f6bc858f1be9a4c4088a42b5772c913",
+    "lines": "1-33",
+    "package": "A22-P082"
+   }
+  ],
+  "backward": [
+   {
+    "path": "tests/verification/e2e/run-real-pipeline-e2e.mjs",
+    "oid": "17c1b746ff64a3b3bfcfbb06c56371efc8cd1cdf",
+    "lines": "1428-1433",
+    "package": "A22-P111"
+   },
+   {
+    "path": "tests/verification/run-local-acp-verification.sh",
+    "oid": "d21b14eb6ba4e4ac3ad966790fef4c5b3a02035a",
+    "lines": "12-16",
+    "package": "A22-P082"
+   }
+  ],
+  "probe": "Beide Aufrufe mit bash brechen in Zeile 5 vor erstem Test ab. lib/verification-shell.sh fehlt in D. ACP verweist separat auf fehlenden runtime/check-acp-launch.mjs. Bei vorhandener Shell bleiben Folgeziele gemäss AC-082-1.",
+  "action": "VERIFY Vor Außerbetriebnahme Aufrufer prüfen, Start und Anzahl tatsächlich erreichter Pflichtfälle im Ersatzlauf vergleichen.",
+  "K": {
+   "K01": [
+    "PASS",
+    "Shell steuert"
+   ],
+   "K02": [
+    "PASS",
+    "Erster Fehler stoppt"
+   ],
+   "K03": [
+    "FINDING",
+    "Quelle fehlt"
+   ],
+   "K04": [
+    "FINDING",
+    "Doppelte Altpfade"
+   ],
+   "K05": [
+    "FINDING",
+    "Einstieg unbenutzbar"
+   ],
+   "K06": [
+    "PASS",
+    "Aufruf reproduziert"
+   ],
+   "K07": [
+    "PASS",
+    "Shell nennt Zeile"
+   ],
+   "K08": [
+    "N/A",
+    "Kein Prozessstart eines Tests"
+   ],
+   "K09": [
+    "PASS",
+    "Kein Testaufwand"
+   ],
+   "K10": [
+    "PASS",
+    "Zwei Abbrüche"
+   ],
+   "K11": [
+    "FINDING",
+    "Kein Laufnachweis"
+   ],
+   "K12": [
+    "FINDING",
+    "Angekündigte Prüfungen unerreicht"
+   ]
+  },
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "judgement": "FINDING",
+  "expected": "Aufruf muss Start nachweisen."
+ },
+ {
+  "id": "G37",
+  "owner": "Q2",
+  "ac": "AC-Q2-G37",
+  "packages": [
+   "A09-P012",
+   "A09-P011",
+   "A03-P004"
+  ],
+  "findings": [],
+  "issues": [
+   "DELIVERY-E2E-001"
+  ],
+  "contract": "Projekt-CLI → Compiler und Summary-Modus. Belegumfang technical-only von Demo unterscheiden.",
+  "forward": [
+   {
+    "path": "skills/nova/project/cli.ts",
+    "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+    "lines": "29-42",
+    "package": "A09-P012"
+   },
+   {
+    "path": "skills/nova/project/compiler.ts",
+    "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+    "lines": "156-164",
+    "package": "A09-P012"
+   }
+  ],
+  "backward": [
+   {
+    "path": "skills/nova/project/coverage.ts",
+    "oid": "1d7e534f70980ed04043f01506126834c6022643",
+    "lines": "54-66",
+    "package": "A09-P012"
+   },
+   {
+    "path": "skills/nova/plugins/project-summary/src/summary.ts",
+    "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+    "lines": "155-164",
+    "package": "A09-P011"
+   },
+   {
+    "path": "contracts/delivery-manifest/v3/src/index.ts",
+    "oid": "b5e9b7f763fd009073cacaad270b349e46fde040",
+    "lines": "90-99",
+    "package": "A03-P004"
+   }
+  ],
+  "probe": "CLI-Neustart wählt V3, Recovery lädt vorherigen Modus. Abnahme.mjs v3 und --v2 grün bei gemeinsamem HEAD, ohne attemptId verwirft V3 die Referenz. Keine CLI-Laufbehauptung.",
+  "action": "KEEP Explizite Version und Scope. Q1 und Q5 müssen alten Lauf nach Update mit unverändertem Modus lesen.",
+  "K": {
+   "K01": [
+    "PASS",
+    "CLI selektiert"
+   ],
+   "K02": [
+    "PASS",
+    "Recovery vor Default"
+   ],
+   "K03": [
+    "PASS",
+    "Encoding bis Manifest"
+   ],
+   "K04": [
+    "PASS",
+    "Altpfad sichtbar"
+   ],
+   "K05": [
+    "PASS",
+    "Expliziter Schalter"
+   ],
+   "K06": [
+    "BLOCKED",
+    "Prozesswechsel L2"
+   ],
+   "K07": [
+    "PASS",
+    "Fehlendes Feld abgelehnt"
+   ],
+   "K08": [
+    "BLOCKED",
+    "Grants L1"
+   ],
+   "K09": [
+    "PASS",
+    "Nur Compilerwahl"
+   ],
+   "K10": [
+    "PASS",
+    "Beide Modi"
+   ],
+   "K11": [
+    "PASS",
+    "Versionsweitergabe geprüft"
+   ],
+   "K12": [
+    "PASS",
+    "Summary README 3"
+   ]
+  },
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "judgement": "PASS",
+  "expected": "Belegumfang technical-only von Demo unterscheiden."
+ },
+ {
+  "id": "G38",
+  "owner": "Q2",
+  "ac": "AC-Q2-G38",
+  "packages": [
+   "A23-P011",
+   "A13-P007"
+  ],
+  "findings": [],
+  "issues": [],
+  "contract": "D-115 → direct-command@1. Exit-only zählt exakt einen Befehl, keine erfundenen Testfälle.",
+  "forward": [
+   {
+    "path": "docs/decisions/test-gate.md",
+    "oid": "d8f86844cc3a4ca0a805dd4401da6167b1ba6aa1",
+    "lines": "1163-1179",
+    "package": "A23-P011"
+   },
+   {
+    "path": "skills/buster/plugins/direct-command/README.md",
+    "oid": "a95cb02c2cbedb926ee7137992a9e2fc1526d89f",
+    "lines": "9-11",
+    "package": "A13-P007"
+   }
+  ],
+  "backward": [
+   {
+    "path": "skills/buster/plugins/direct-command/src/provider.js",
+    "oid": "aa2a9a78930fec61fdf360be81c00a162082c848",
+    "lines": "71-77,193-200",
+    "package": "A13-P007"
+   }
+  ],
+  "probe": "Abnahme.mjs zählt bei null Frameworktests einen positiven Befehl. Unabhängige Assertion ergibt einen negativen Befehl. Beide entsprechen D-115 im exit-code-Modus. Fachliche Lücke erst bei G02.",
+  "action": "KEEP Prozesscheck für echte Prozessanforderungen. Frisches strukturiertes Ergebnis für Testpflichten, insbesondere bei Node mit Reporter.",
+  "K": {
+   "K01": [
+    "PASS",
+    "Provider misst Kommando"
+   ],
+   "K02": [
+    "PASS",
+    "Expliziter Modus"
+   ],
+   "K03": [
+    "PASS",
+    "Katalogname"
+   ],
+   "K04": [
+    "PASS",
+    "Getrennt von JUnit"
+   ],
+   "K05": [
+    "PASS",
+    "Eine definierte Einheit"
+   ],
+   "K06": [
+    "PASS",
+    "Direkt wiederholt"
+   ],
+   "K07": [
+    "PASS",
+    "Exit im Ergebnis"
+   ],
+   "K08": [
+    "BLOCKED",
+    "Sandbox L1"
+   ],
+   "K09": [
+    "PASS",
+    "Ein Prozess je Probe"
+   ],
+   "K10": [
+    "PASS",
+    "Zwei Ausgänge"
+   ],
+   "K11": [
+    "PASS",
+    "Ein Befehlscheck"
+   ],
+   "K12": [
+    "PASS",
+    "D-115 eindeutig"
+   ]
+  },
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "judgement": "PASS",
+  "expected": "Exit-only zählt exakt einen Befehl, keine erfundenen Testfälle."
+ }
+]

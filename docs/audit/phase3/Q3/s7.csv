@@ -1,0 +1,138 @@
+s7,action,focus,relatedQ3,reason
+D01,REFACTOR,Q3,Q3-R27,"Tests am jeweiligen Adapter lassen, gemeinsame Pfadmenge ohne doppelte Selbstprüfung bilden."
+D02,REFACTOR,Q3,Q3-R21,Jobvalidierung darf den eigenständigen Planleser nicht verdrängen. Fehlerpräfix und Anzahl sichern.
+D03,REFACTOR,Q5,,Persistente Entscheidung unter Sperre hat Vorrang. Vorprüfung im Adapter als mögliche Doppelpflege markieren.
+D04,IMPROVE,Q3,Q3-R24 Q3-P13,"Memory und Datei gegen dasselbe TTL-0-Beispiel testen, unterschiedliche Persistenz erhalten."
+D05,REFACTOR,Q3,Q3-L04,Eindeutigkeit im jeweiligen ID-Raum vor der Map verlangen. Gemeinsame globale Namensliste wäre zu stark.
+D06,KEEP,Q3,Q3-L13,"Getrennte Readiness erhalten, da erreichbarer Prozess und nutzbare Datenbank verschiedene Funktionen zusagen."
+D07,REFACTOR,Q3,Q3-R25 Q3-R26,"Gemeinsame Bundle-Regel einmal pflegen, eingebettete Kopie reproduzierbar ableiten."
+D08,IMPROVE,Q3,Q3-P07 Q3-P08,Buildmenge und registrierte IDs können unabhängig driften. Beide negativen Kontrollen behalten.
+D09,REFACTOR,Q4,,Rollenauswahl vor Publikation vollständig aus einer Quelle ableiten. Erweiterung braucht Rollenbeitrag.
+D10,IMPROVE,Q4,,Bytegleichheit und unabhängige Sollrollen haben verschiedene Beweisziele.
+D11,VERIFY,Q3,Q3-P07 Q3-P09 Q3-P16 Q3-R32 Q3-R33,"SDK nur nach Check, Emit, Import und Aktivierung desselben Pakets freigeben."
+D12,REFACTOR,Q4,,Baselineprojektion muss auch bei abgelaufener Ausnahme reparierbar bleiben. Q001 sperrt Standardprofil.
+D13,REFACTOR,Q4,,Auswahlquelle von gerendertem Versionswert trennen.
+D14,REFACTOR,Q4,,"Offline-Bezug als Liefergrenze prüfen, kein zusätzlicher Modulmanager."
+D15,IMPROVE,Q6,,Gemeinsame Ausgabe nur bei vollständiger Quellmenge publizieren.
+D16,REFACTOR,Q3,Q3-L20 Q3-L21,Historische Testprozesse mit begrenzter Frist und eigenem Abbruchfall erhalten.
+J01,KEEP,Q1,,Graphreihenfolge schützt abhängige Stufen. Parallelität nur für unabhängige Schreibmengen.
+J02,REFACTOR,Q1,,Abbruchzuständigkeit beim Besitzer des laufenden Versuchs belassen.
+J03,REFACTOR,Q5,,Retry braucht einen bekannten Speicherzustand. Pluginfehler und Journalfehler getrennt halten.
+J04,REFACTOR,Q5,,Dieselben gespeicherten Fakten müssen nach Reparatur bei Replay gleich gelten.
+J05,VERIFY,Q3,Q3-R04 Q3-R07 Q3-R09,Worker-Zulassung und Quittung erhalten. Backendtausch erst nach D1 und D2.
+J06,IMPROVE,Q4,,Singleton und parallele Jobs getrennt skalieren. Kein Schluss aus Replikazahl auf Modulzahl.
+J07,KEEP,Q5,,Generation und Besitz verhindern Cleanup fremder Ressourcen. Ohne sie keine sichere Wiederaufnahme.
+J08,IMPROVE,Q2,,Freigabe erfordert fachlichen AC-Beleg auch bei erfolgreichem Transport.
+J09,REFACTOR,Q1,,Startabstand je Controller und Gesamtbudget unabhängig messen.
+J10,REFACTOR,Q1,,Keine neue Core-Sonderregel für Featuredateien. Lock-Konflikte explizit behandeln.
+J11,IMPROVE,Q1,,"Ziel der Reparatur vor Dispatch prüfen, Endtest muss betroffene Module kennen."
+J12,REFACTOR,Q1,,Die bestehende Freigabe nur an identische Eingaben binden.
+J13,KEEP,Q1,,Projektimport bewahrt Dateibesitz. Geänderte Graphen nur unter Folgeversion prüfen.
+J14,KEEP,Q2,,Geschützte Ausgangsbytes ermöglichen unabhängigen Mergevergleich nach Agentenlauf.
+J15,KEEP,Q2,,Deterministische Neubewertung spart Modellaufrufe und erhält ursprüngliche Evidenz.
+J16,REFACTOR,Q2,,Fehlende Einzelanforderung darf beim Zusammenfassen nicht verschwinden.
+J17,KEEP,Q2,,Pflichtprüfung vor Testagent sichert unabhängiges Veto auch bei überzeugendem Agentenbericht.
+J18,REFACTOR,Q5,,"Versand, Ausführung und dauerhafte Speicherung separat bestätigen."
+J19,KEEP,Q2,,"Persistente Fixture-Identität ermöglicht gezielten Abbau nach Absturz, Readiness neu belegen."
+J20,KEEP,Q2,,Modulprüfung an derselben Revision verhindert Bewertung fremder Stände.
+J21,KEEP,Q1,,"Gespeicherte Eingabe muss denselben Graph ergeben, sonst ist Replay nicht interpretierbar."
+J22,IMPROVE,Q6,,Bedienvertrag und Datenverantwortung beim tatsächlichen Befehlsleser belegen.
+J23,IMPROVE,Q5,,Aufbewahrung darf eine noch nicht übernommene Antwort nicht verlieren.
+J24,KEEP,Q5,,Optionale Observer ohne Veto schützen die Kernfunktion. Pflichtzustellung getrennt bestätigen.
+J25,IMPROVE,Q3,Q3-P02 Q3-P03,Beispiel über die echte Plugin-Registrierung bis zur sichtbaren Wirkung ausführen.
+J26,IMPROVE,Q6,,Effektive Befugnis vor Übernahme einer Rollenbeschreibung prüfen.
+J27,REMOVE,Q3,Q3-R15,Nur Pflicht alter Rezepte nach reproduzierbarem Reader-Ersatz zur Entfernung erwägen.
+J28,REFACTOR,Q4,,Offline-Quelle muss mit dem ausgewählten Artefakt zusammenpassen.
+J29,REFACTOR,Q6,,"Empfänger und Fundstelle sind nötig, um aktive Altverweise zu erkennen."
+J30,IMPROVE,Q6,,Statusreferenz muss auf den belegten Lauf zeigen.
+J31,KEEP,Q3,Q3-R29 Q3-L20,"Gespeicherte Graphsemantik als historische Regression erhalten, damit Altaufträge nach Upgrade lesbar bleiben."
+J32,IMPROVE,Q3,Q3-L17,Tastaturpfad als eigenständige Bedienfunktion gegen dieselbe Operation testen.
+J33,KEEP,Q3,Q3-L05 Q3-L07,Stabile Knoten-ID hält Auswahl und Änderung über Projektion hinweg zusammen.
+J34,REFACTOR,Q3,Q3-L05 Q3-L06,Baumänderung zentral im Dokument prüfen. Projektion darf Unterbäume nicht verlieren.
+J35,KEEP,Q3,Q3-L18,"Rechtefilter vor Ranking erhalten, damit ausgeschlossene Treffer keinen Rang verdrängen."
+J36,REFACTOR,Q3,Q3-L19,"Preview nur mit dem tatsächlich aktiven Vertrag vergleichen, Spike isoliert halten."
+L01,REFACTOR,Q3,Q3-P01 Q3-P02,"Rollen und Startpakete gemeinsam prüfen, Startadapter ohne eigene Fachauswahl."
+L02,REMOVE,Q3,Q3-R12,Nur geschlossene unzugewiesene Hülle bedingt entfernbar. Serialisierung unabhängig erhalten.
+L03,IMPROVE,Q6,,Agentenanweisung muss die gewählte Laufzeitrolle und Aufgabe treffen.
+L04,REFACTOR,Q5,,Mischbestand erfordert lesbare Altzustände und eindeutige Schreibregel.
+L05,VERIFY,Q4,,Overlays nur nach belegter tatsächlicher Buildauswahl beurteilen.
+L06,REFACTOR,Q4,,Zuständigkeit für den Betrieb folgt dem tatsächlichen Controller.
+L07,VERIFY,Q4,,Registry-Rückweg vor Entfernung des alten Speichers belegen.
+L08,IMPROVE,Q3,Q3-P15,Testdouble und produktiver Store müssen dieselbe Grenzentscheidung liefern.
+L09,REMOVE,Q3,Q3-R13,Selektor und Typ-Shim getrennt behandeln. Ablehnung alter Eingaben behalten.
+L10,KEEP,Q4,,Gespeicherte Manifeste ermöglichen Zuordnung der historischen Wahl bei Rollback.
+L11,VERIFY,Q4,,Kopien nur bei gleicher Herkunft als abgeleitet werten.
+L12,REFACTOR,Q4,,Historische Helm-Autorität darf heutige Werte nicht überschreiben.
+L13,VERIFY,Q3,Q3-R15 Q3-R17,Werkzeuge mit möglicher externer Nutzung bleiben bis Verbrauchernachweis offen.
+L14,REMOVE,Q3,Q3-R11,Nur zweite Resolverkopie nach belegter Entscheidungsparität ersetzen.
+L15,VERIFY,Q3,Q3-R23,Altjournal vor Bereinigung auf aktive Recovery-Leser und Testdaten prüfen.
+L16,REWRITE,Q3,Q3-R16,"Unabhängigen Sollentscheid neu fassen, bestehende Einzelbeweise und Negativfälle bewahren."
+L17,VERIFY,Q6,,Evidence Discovery braucht belegte Quellrevision statt redaktioneller Annahme.
+L18,REFACTOR,Q4,,Testwerkzeuge nur mit kompatiblen Projekten zusammenführen.
+L19,IMPROVE,Q4,,Aktive Auswahl vor Prüfung möglicher Altoptionen ermitteln.
+L20,REMOVE,Q3,Q3-R14,"Nur Rückspeisung der Ausgabe ablösen, Annotationen und Quellen erhalten."
+L21,REWRITE,Q3,Q3-R17,Nachweis pro Operation neu entwerfen. Fremde Drift gesondert melden.
+L22,KEEP,Q3,Q3-P05 Q3-P24,Registrierung ohne implizite Rechte erlaubt neue Beiträge ohne Ausweitung des Zugriffs.
+L23,REFACTOR,Q5,,Lease-Felder nur bei tatsächlichem Empfänger als Betriebsregel werten.
+L24,KEEP,Q5,,Dauerhafte Quittung verhindert erneute Wirkung nach verlorener Antwort.
+L25,IMPROVE,Q3,Q3-L04,Forge und Buster müssen dieselbe Zielmenge sehen. Doppelte ID vor Abbildung ablehnen.
+L26,VERIFY,Q6,,Externe Ziele und Historie vor Entfernung alter Links prüfen.
+L27,REMOVE,Q3,Q3-L15,Nur historischen PR13-Einstieg nach Nachweis aller heutigen Leser ausmustern.
+L28,KEEP,Q3,Q3-L15,Umkehrbare Teilübergabe bewahrt bereits gültige Ergebnisse bei Fehler im nächsten Schritt.
+L29,IMPROVE,Q3,Q3-L16,Installierbare Prüfkette je Spike ohne Annahme von Studio-Parität.
+L30,VERIFY,Q3,Q3-L14,Auch LF-Datei kann Selektor ändern. Kein Entfall nach Dateigrösse.
+L31,IMPROVE,Q3,Q3-L16,Testinstallation je Experiment aus seinem eigenen Lock und Einstieg wiederholen.
+P01,VERIFY,Q1,,Revision vor Wiederverwendung einer Freigabe festhalten.
+P02,IMPROVE,Q3,Q3-P01 Q3-P02 Q3-P07,Build und dynamische Registrierung müssen dieselbe Erweiterung adressieren.
+P03,REFACTOR,Q3,Q3-R07,Reservierung vor Folgeänderung prüfen. Kein gemeinsamer Store allein wegen ähnlicher Grenze.
+P04,VERIFY,Q4,,Erreichbarkeit zwischen gewählten Rollen separat belegen.
+P05,IMPROVE,Q4,,Sync muss am tatsächlichen Leser enden.
+P06,REFACTOR,Q5,,Antwort-ID und Ergebnis vor Übernahme prüfen.
+P07,IMPROVE,Q3,Q3-P12 Q3-P22,Optionale Demo darf Pflichtabgabe nicht verdecken.
+P08,KEEP,Q4,,"Automatik und manuelle Freigabe getrennt erhalten, damit ein fehlender Entscheid nicht als Zustimmung gilt."
+P09,REFACTOR,Q4,,Argo-Auswahl und abgeleitete Rechte gemeinsam testen.
+P10,REFACTOR,Q5,,Daten und Objektbindung vor Restore-Übernahme nachweisen.
+P11,IMPROVE,Q4,,Tatsächliche Modellbindung am Leser prüfen.
+P12,IMPROVE,Q4,,Lastverteilung nur am gewählten Deployment bewerten.
+P13,IMPROVE,Q5,,Quittung gegen beobachtete Wirkung prüfen.
+P14,KEEP,Q1,,"Unveränderte Freigabe wiederverwenden, damit identische Eingabe keine neue Entscheidung erzwingt."
+P15,VERIFY,Q1,,Geänderte Suite oder Spezifikation entwertet alte Freigabe bis zur Gegenprobe.
+P16,IMPROVE,Q2,,CI-Fallauswahl am ausgeführten Test abgleichen.
+P17,IMPROVE,Q5,,Korrelation und Ausgabelimit bei Abbruch behalten.
+P18,IMPROVE,Q4,,Effektive Eingaben aus Auswahl und Überschreibung bestimmen.
+P19,KEEP,Q2,,Reproduzierbare Fixture und begrenzter Transport sichern vergleichbare Prüfbedingungen.
+P20,KEEP,Q3,Q3-R12,"Terminal- und Dateiantwort erhalten, weil das SDK beide Ausgabewege explizit unterstützt."
+P21,IMPROVE,Q5,,Zustand vor Wiederholung eines unterbrochenen Versuchs lesen.
+P22,IMPROVE,Q6,,Beispiel muss an falscher Wirkung scheitern können.
+P23,VERIFY,Q6,,Historische Freigabe belegt keinen aktuellen Betriebszustand.
+P24,IMPROVE,Q6,,Einstieg mit verständlichem Fehlerpfad für unabhängige Bearbeitung.
+P25,IMPROVE,Q3,Q3-L20,Historischen Manifesttest gegen tatsächlich ausgewähltes Gate prüfen.
+P26,KEEP,Q3,Q3-L21,Reproduzierbare Review-Evidenz ermöglicht Vergleich ohne neuen Agentenlauf.
+U01,VERIFY,Q3,Q3-L03,Zeitverfall nur einmal berechnen und dieselbe Rangwirkung am Leser prüfen.
+U02,REFACTOR,Q4,,Zugang erst nach Prüfung der endgültigen generierten Auswahl bewerten.
+U03,IMPROVE,Q3,Q3-R28,Gemeinsames Zeitlimit getrennt für Start und Shutdown auf Gültigkeit prüfen.
+U04,IMPROVE,Q3,Q3-R22,Zwei Fünf-Versuche-Regeln nur bei identischer Fehlersemantik konsolidieren.
+U05,IMPROVE,Q5,,Alle sechs Zähler bis zum tatsächlichen Empfänger verfolgen.
+U06,IMPROVE,Q6,,"Herkunftstext am Build korrigieren, keine neue Autorität schaffen."
+U07,IMPROVE,Q3,Q3-R19,Relative Referenzen an Loader und Quellschema gemeinsam prüfen.
+U08,REFACTOR,Q2,,Nachgebaute Ingestion-Fixture gegen produktiven Vertrag abgrenzen.
+U09,REFACTOR,Q1,,Fehler vor Abnahme müssen vor Dispatch sichtbar bleiben.
+U10,REFACTOR,Q4,,Rückweg als eine Wirkung über drei Befunde verfolgen.
+U11,IMPROVE,Q4,,Rollenwechsel muss im Test eine beobachtbare Änderung erzwingen.
+U12,IMPROVE,Q2,,Leere und fremde Erfolge getrennt zurückweisen.
+U13,IMPROVE,Q3,Q3-P09 Q3-P21,Generierte SDK-Oberfläche nur mit echtem Plugin-Import beurteilen.
+U14,IMPROVE,Q2,,Signalabbruch getrennt von fachlicher Ablehnung behandeln.
+U15,REFACTOR,Q2,,Frische vor Semantik des gelieferten Testberichts prüfen.
+U16,KEEP,Q2,,Aktive Regel erhält das fachliche Veto auch wenn die Sonde erfolgreich war.
+U17,REFACTOR,Q2,,Fremder Bericht darf keinen lokalen Pflichtfall vertreten.
+U18,IMPROVE,Q2,,Fehler und unabhängigen Abbau als zwei Nachweise fordern.
+U19,IMPROVE,Q6,,Reader-Ausgabe gegen unabhängige Erwartungen vergleichen.
+U20,REFACTOR,Q6,,Provider und Fehlercode vom selben Einstieg finden.
+U21,REFACTOR,Q4,,Nur ausgewählte Konfiguration ist wirksam.
+U22,REFACTOR,Q5,,Objektidentität vor Anreicherung verifizieren.
+U23,IMPROVE,Q3,Q3-L15,Historische Transportdaten vollständig gegen heutig nötige Eingaben prüfen.
+U24,IMPROVE,Q3,Q3-L21,Review-Modus und Versionspaar zusammen als Regressionsbedingung erhalten.
+U25,REFACTOR,Q3,Q3-L17,Mobile Aktion pro Schritt und am sichtbaren Ziel abnehmen.
+U26,IMPROVE,Q3,Q3-L06 Q3-L07,Nach Speicherung neu laden. Projektionsgleichheit allein reicht nicht.
+U27,IMPROVE,Q3,Q3-L18,Relevanz und Laufzeit nur am gleichen berechtigten Korpus vergleichen.
+U28,IMPROVE,Q3,Q3-L19,Isolation am beobachtbaren Empfänger nachweisen.

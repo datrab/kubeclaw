@@ -1,0 +1,4113 @@
+{
+ "npm": [
+  {
+   "lock": "docker/nova-tools/package-lock.json",
+   "v": 3,
+   "nodes": 220,
+   "edges": 314,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "docker/nova-tools/package.json",
+     "name": "kubeclaw-nova-tools",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "ajv",
+       "8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv-formats",
+       "3.0.1",
+       "3.0.1",
+       true
+      ],
+      [
+       "prod",
+       "dependency-cruiser",
+       "18.9.1",
+       "18.9.1",
+       true
+      ],
+      [
+       "prod",
+       "eslint",
+       "10.17.0",
+       "10.17.0",
+       true
+      ],
+      [
+       "prod",
+       "ioredis",
+       "6.1.1",
+       "6.1.1",
+       true
+      ],
+      [
+       "prod",
+       "js-yaml",
+       "5.6.0",
+       "5.6.0",
+       true
+      ],
+      [
+       "prod",
+       "jscpd",
+       "5.4.3",
+       "5.4.3",
+       true
+      ],
+      [
+       "prod",
+       "knip",
+       "6.55.0",
+       "6.55.0",
+       true
+      ],
+      [
+       "prod",
+       "typescript",
+       "6.0.3",
+       "6.0.3",
+       true
+      ],
+      [
+       "prod",
+       "typescript-eslint",
+       "8.75.0",
+       "8.75.0",
+       true
+      ],
+      [
+       "prod",
+       "uuid",
+       "14.0.3",
+       "14.0.3",
+       true
+      ],
+      [
+       "prod",
+       "ws",
+       "8.23.2",
+       "8.23.2",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "docker/npm-tools/package-lock.json",
+   "v": 3,
+   "nodes": 151,
+   "edges": 362,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "docker/npm-tools/package.json",
+     "name": "kubeclaw-runtime-npm",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "npm",
+       "12.2.3",
+       "12.2.3",
+       true
+      ],
+      [
+       "prod",
+       "undici",
+       "6.29.2",
+       "6.29.2",
+       true
+      ],
+      [
+       "prod",
+       "tar",
+       "8.1.7",
+       "8.1.7",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "docker/openclaw-tools/package-lock.json",
+   "v": 3,
+   "nodes": 8,
+   "edges": 7,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "docker/openclaw-tools/package.json",
+     "name": "kubeclaw-openclaw-tools",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "ioredis",
+       "6.1.1",
+       "6.1.1",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "ops/pod/package-lock.json",
+   "v": 3,
+   "nodes": 9,
+   "edges": 8,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "ops/pod/package.json",
+     "name": "@kubeclaw/codex-ops-pod",
+     "version": "0.1.0",
+     "direct": [
+      [
+       "prod",
+       "@openai/codex",
+       "0.179.0",
+       "0.179.0",
+       true
+      ],
+      [
+       "dev",
+       "yaml",
+       "2.9.1",
+       "2.9.1",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "package-lock.json",
+   "v": 3,
+   "nodes": 564,
+   "edges": 978,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "package.json",
+     "name": "kubeclaw",
+     "direct": [
+      [
+       "prod",
+       "entities",
+       "9.0.0",
+       "9.0.0",
+       true
+      ],
+      [
+       "dev",
+       "@playwright/test",
+       "1.66.0",
+       "1.66.0",
+       true
+      ],
+      [
+       "dev",
+       "@types/js-yaml",
+       "^4.0.9",
+       "4.0.9",
+       true
+      ],
+      [
+       "dev",
+       "ajv",
+       "^8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "dev",
+       "ajv-formats",
+       "^3.0.1",
+       "3.0.1",
+       true
+      ],
+      [
+       "dev",
+       "eslint",
+       "10.17.0",
+       "10.17.0",
+       true
+      ],
+      [
+       "dev",
+       "json-schema-to-typescript",
+       "^16.0.0",
+       "16.0.0",
+       true
+      ],
+      [
+       "dev",
+       "knip",
+       "6.55.0",
+       "6.55.0",
+       true
+      ],
+      [
+       "dev",
+       "parse5",
+       "^8.1.1",
+       "8.1.1",
+       true
+      ],
+      [
+       "dev",
+       "typescript",
+       "6.0.3",
+       "6.0.3",
+       true
+      ],
+      [
+       "dev",
+       "typescript-eslint",
+       "8.75.0",
+       "8.75.0",
+       true
+      ],
+      [
+       "dev",
+       "yaml",
+       "2.9.1",
+       "2.9.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "contracts/agent-observability/v1/package.json",
+     "name": "@kubeclaw/agent-observability-contract",
+     "version": "1.0.0",
+     "direct": []
+    },
+    {
+     "file": "contracts/delivery-manifest/v3/package.json",
+     "name": "@kubeclaw/delivery-manifest-contract",
+     "version": "3.0.0",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "contracts/pipeline-observability/v1/package.json",
+     "name": "@kubeclaw/pipeline-observability-contract",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "ajv",
+       "^8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv-formats",
+       "^3.0.1",
+       "3.0.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "contracts/pipeline-test-gate/v1/package.json",
+     "name": "@kubeclaw/pipeline-test-gate-contract",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/pipeline-observability-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv",
+       "^8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv-formats",
+       "^3.0.1",
+       "3.0.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "contracts/pipeline-worker-core/v1/package.json",
+     "name": "@kubeclaw/pipeline-worker-core-contract",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "ajv",
+       "^8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv-formats",
+       "^3.0.1",
+       "3.0.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "contracts/prism/v1/package.json",
+     "name": "@kubeclaw/prism-contracts-v1",
+     "version": "1.0.0",
+     "direct": [
+      [
+       "prod",
+       "ajv",
+       "^8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv-formats",
+       "^3.0.1",
+       "3.0.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/buster/package.json",
+     "name": "kubeclaw-buster-runtime",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/engine/package.json",
+     "name": "@kubeclaw/buster-engine",
+     "direct": [
+      [
+       "prod",
+       "@axe-core/playwright",
+       "^4.14.1",
+       "4.14.1",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-observability-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-worker-core-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-command-runner",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/worker-core",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "js-yaml",
+       "4.3.3",
+       "4.3.3",
+       true
+      ],
+      [
+       "prod",
+       "lighthouse",
+       "13.8.0",
+       "13.8.0",
+       true
+      ],
+      [
+       "prod",
+       "playwright",
+       "1.66.0",
+       "1.66.0",
+       true
+      ],
+      [
+       "prod",
+       "pixelmatch",
+       "^8.0.0",
+       "8.0.0",
+       true
+      ],
+      [
+       "prod",
+       "pngjs",
+       "^7.0.0",
+       "7.0.0",
+       true
+      ],
+      [
+       "prod",
+       "ws",
+       "^8.23.2",
+       "8.23.2",
+       true
+      ],
+      [
+       "prod",
+       "chrome-launcher",
+       "1.2.3",
+       "1.2.3",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-runtime-dispatch",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/buster/plugins/api-flow/package.json",
+     "name": "@kubeclaw/plugin-api-flow-test-provider",
+     "direct": [
+      [
+       "dev",
+       "ws",
+       "^8.23.2",
+       "8.23.2",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/buster/plugins/axe/package.json",
+     "name": "@kubeclaw/plugin-axe",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/container-build/package.json",
+     "name": "@kubeclaw/plugin-container-build-test-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/coverage-budget/package.json",
+     "name": "@kubeclaw/plugin-coverage-budget-test-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/demo-auth-smoke/package.json",
+     "name": "@kubeclaw/plugin-demo-auth-smoke",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/buster/plugins/direct-command/package.json",
+     "name": "@kubeclaw/plugin-direct-command-test-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/http/package.json",
+     "name": "@kubeclaw/plugin-http-test-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/junit-report-adapter/package.json",
+     "name": "@kubeclaw/plugin-junit-report-adapter",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/kubernetes-fixture/package.json",
+     "name": "@kubeclaw/plugin-kubernetes-fixture-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/lighthouse/package.json",
+     "name": "@kubeclaw/plugin-lighthouse",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/buster-engine",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/buster/plugins/openapi/package.json",
+     "name": "@kubeclaw/plugin-openapi-test-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/playwright/package.json",
+     "name": "@kubeclaw/plugin-playwright",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/buster-engine",
+       "*",
+       "",
+       true
+      ],
+      [
+       "dev",
+       "@playwright/test",
+       "1.66.0",
+       "1.66.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/buster/plugins/security-providers/package.json",
+     "name": "@kubeclaw/plugin-security-providers",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/size-budget/package.json",
+     "name": "@kubeclaw/plugin-size-budget-test-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/tailscale-exposure/package.json",
+     "name": "@kubeclaw/plugin-tailscale-exposure-provider",
+     "direct": []
+    },
+    {
+     "file": "skills/buster/plugins/visual/package.json",
+     "name": "@kubeclaw/plugin-visual",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/buster-engine",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugin-runtime/foundation/package.json",
+     "name": "@kubeclaw/plugin-foundation",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-observability-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-worker-core-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "ajv",
+       "^8.20.0",
+       "8.20.0",
+       true
+      ],
+      [
+       "prod",
+       "ajv-formats",
+       "^3.0.1",
+       "3.0.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugin-runtime/sdk/package.json",
+     "name": "@kubeclaw/plugin-sdk",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/agent-observability/package.json",
+     "name": "@kubeclaw/plugin-agent-observability",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/artifact-store/package.json",
+     "name": "@kubeclaw/plugin-artifact-store",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/command-runner/package.json",
+     "name": "@kubeclaw/plugin-command-runner",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/git-workspace/package.json",
+     "name": "@kubeclaw/plugin-git-workspace",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/network-http/package.json",
+     "name": "@kubeclaw/plugin-network-http",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/notification-observer/package.json",
+     "name": "@kubeclaw/plugin-notification-observer",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/openclaw-agent-events/package.json",
+     "name": "@kubeclaw/plugin-openclaw-agent-events",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/openclaw-agent-observer/package.json",
+     "name": "@kubeclaw/openclaw-agent-observer",
+     "version": "0.0.0",
+     "direct": [
+      [
+       "dev",
+       "@types/node",
+       "24.19.5",
+       "24.19.5",
+       true
+      ],
+      [
+       "dev",
+       "typescript",
+       "6.0.3",
+       "6.0.3",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/operator-messaging/package.json",
+     "name": "@kubeclaw/plugin-operator-messaging",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/prompt-contract/package.json",
+     "name": "@kubeclaw/prompt-contract",
+     "direct": []
+    },
+    {
+     "file": "skills/common/plugins/redis-transport/package.json",
+     "name": "@kubeclaw/plugin-redis-transport",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/runtime-dispatch/package.json",
+     "name": "@kubeclaw/plugin-runtime-dispatch",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "tiktoken",
+       "^1.0.22",
+       "1.0.22",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/secret-resolver/package.json",
+     "name": "@kubeclaw/plugin-secret-resolver",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/state-store/package.json",
+     "name": "@kubeclaw/plugin-state-store",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/telemetry-observer/package.json",
+     "name": "@kubeclaw/plugin-telemetry-observer",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/telemetry-store/package.json",
+     "name": "@kubeclaw/plugin-telemetry-store",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/transport-publisher/package.json",
+     "name": "@kubeclaw/plugin-transport-publisher",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/common/plugins/wait-store/package.json",
+     "name": "@kubeclaw/plugin-wait-store",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/package.json",
+     "name": "kubeclaw-nova-pipeline",
+     "direct": []
+    },
+    {
+     "file": "skills/nova/core/package.json",
+     "name": "@kubeclaw/nova-core",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/pipeline-observability-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-worker-core-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/architecture-validator/package.json",
+     "name": "@kubeclaw/plugin-architecture-validator",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/blueprint-sync/package.json",
+     "name": "@kubeclaw/plugin-blueprint-sync",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/buster-quality-gate/package.json",
+     "name": "@kubeclaw/plugin-buster-quality-gate",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/case-study/package.json",
+     "name": "@kubeclaw/plugin-case-study",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/delivery-lint/package.json",
+     "name": "@kubeclaw/plugin-delivery-lint",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/demo-handoff/package.json",
+     "name": "@kubeclaw/plugin-demo-handoff",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-operator-messaging",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/human-approval/package.json",
+     "name": "@kubeclaw/plugin-human-approval",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/implementation-agent/package.json",
+     "name": "@kubeclaw/plugin-implementation-agent",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/lint/package.json",
+     "name": "@kubeclaw/plugin-lint",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "yaml",
+       "2.9.1",
+       "2.9.1",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/pipeline-review/package.json",
+     "name": "@kubeclaw/plugin-pipeline-review",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/nova-core",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/preflight-contract/package.json",
+     "name": "@kubeclaw/plugin-preflight-contract",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/prism-design/package.json",
+     "name": "@kubeclaw/plugin-prism-design",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/prism-contracts-v1",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/project-summary/package.json",
+     "name": "@kubeclaw/plugin-project-summary",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/delivery-manifest-contract",
+       "*",
+       "3.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/remote-test-gate/package.json",
+     "name": "@kubeclaw/plugin-remote-test-gate",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/delivery-manifest-contract",
+       "*",
+       "3.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/nova-core",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/repository-adapter/package.json",
+     "name": "@kubeclaw/plugin-repository-adapter",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/plugins/review/package.json",
+     "name": "@kubeclaw/plugin-review",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "js-tiktoken",
+       "1.0.21",
+       "1.0.21",
+       true
+      ],
+      [
+       "dev",
+       "tiktoken",
+       "1.0.22",
+       "1.0.22",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/nova/project/package.json",
+     "name": "@kubeclaw/nova-project",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/delivery-manifest-contract",
+       "*",
+       "3.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/nova-core",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-sdk",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-test-gate-contract",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/prism/package.json",
+     "name": "@kubeclaw/prism",
+     "version": "0.1.0",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/pipeline-worker-core-contract",
+       "1.0.0",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/prism-contracts-v1",
+       "1.0.0",
+       "1.0.0",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/worker-core",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@puckeditor/core",
+       "0.24.2",
+       "0.24.2",
+       true
+      ],
+      [
+       "prod",
+       "pg",
+       "8.23.1",
+       "8.23.1",
+       true
+      ],
+      [
+       "prod",
+       "playwright",
+       "1.66.0",
+       "1.66.0",
+       true
+      ],
+      [
+       "prod",
+       "react",
+       "19.3.1",
+       "19.3.1",
+       true
+      ],
+      [
+       "prod",
+       "react-dom",
+       "19.3.1",
+       "19.3.1",
+       true
+      ],
+      [
+       "dev",
+       "@electric-sql/pglite",
+       "0.6.3",
+       "0.6.3",
+       true
+      ],
+      [
+       "dev",
+       "@electric-sql/pglite-pgvector",
+       "0.1.3",
+       "0.1.3",
+       true
+      ],
+      [
+       "dev",
+       "@playwright/test",
+       "1.66.0",
+       "1.66.0",
+       true
+      ],
+      [
+       "dev",
+       "@types/pg",
+       "^8.23.1",
+       "8.23.1",
+       true
+      ],
+      [
+       "dev",
+       "@types/react",
+       "19.3.3",
+       "19.3.3",
+       true
+      ],
+      [
+       "dev",
+       "@types/react-dom",
+       "19.3.0",
+       "19.3.0",
+       true
+      ],
+      [
+       "dev",
+       "@vitejs/plugin-react",
+       "6.3.1",
+       "6.3.1",
+       true
+      ],
+      [
+       "dev",
+       "vite",
+       "8.4.2",
+       "8.4.2",
+       true
+      ]
+     ]
+    },
+    {
+     "file": "skills/worker/core/package.json",
+     "name": "@kubeclaw/worker-core",
+     "direct": [
+      [
+       "prod",
+       "@kubeclaw/plugin-foundation",
+       "*",
+       "",
+       true
+      ],
+      [
+       "prod",
+       "@kubeclaw/pipeline-worker-core-contract",
+       "*",
+       "1.0.0",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "scripts/docs-reader/package-lock.json",
+   "v": 3,
+   "nodes": 138,
+   "edges": 205,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "scripts/docs-reader/package.json",
+     "name": "@kubeclaw/docs-reader",
+     "direct": [
+      [
+       "prod",
+       "markdown-it",
+       "15.0.3",
+       "15.0.3",
+       true
+      ],
+      [
+       "prod",
+       "mermaid",
+       "12.4.1",
+       "12.4.1",
+       true
+      ],
+      [
+       "prod",
+       "sanitize-html",
+       "2.18.2",
+       "2.18.2",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "skills/common/plugins/openclaw-agent-observer/package-lock.json",
+   "v": 3,
+   "nodes": 4,
+   "edges": 3,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "skills/common/plugins/openclaw-agent-observer/package.json",
+     "name": "@kubeclaw/openclaw-agent-observer",
+     "version": "0.0.0",
+     "direct": [
+      [
+       "dev",
+       "@types/node",
+       "24.19.5",
+       "24.19.5",
+       true
+      ],
+      [
+       "dev",
+       "typescript",
+       "6.0.3",
+       "6.0.3",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "spikes/prism/mobile-editor/package-lock.json",
+   "v": 3,
+   "nodes": 185,
+   "edges": 434,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "spikes/prism/mobile-editor/package.json",
+     "name": "prism-mobile-editor-spike",
+     "direct": [
+      [
+       "prod",
+       "@puckeditor/core",
+       "0.24.2",
+       "0.24.2",
+       true
+      ],
+      [
+       "prod",
+       "@vitejs/plugin-react",
+       "6.3.1",
+       "6.3.1",
+       true
+      ],
+      [
+       "prod",
+       "react",
+       "19.3.1",
+       "19.3.1",
+       true
+      ],
+      [
+       "prod",
+       "react-dom",
+       "19.3.1",
+       "19.3.1",
+       true
+      ],
+      [
+       "prod",
+       "vite",
+       "8.4.2",
+       "8.4.2",
+       true
+      ],
+      [
+       "dev",
+       "@playwright/test",
+       "1.66.0",
+       "1.66.0",
+       true
+      ],
+      [
+       "dev",
+       "@types/react",
+       "19.3.3",
+       "19.3.3",
+       true
+      ],
+      [
+       "dev",
+       "@types/react-dom",
+       "19.3.0",
+       "19.3.0",
+       true
+      ],
+      [
+       "dev",
+       "typescript",
+       "6.0.3",
+       "6.0.3",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "spikes/prism/postgres-retrieval/package-lock.json",
+   "v": 3,
+   "nodes": 17,
+   "edges": 19,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "spikes/prism/postgres-retrieval/package.json",
+     "name": "prism-postgres-retrieval-spike",
+     "direct": [
+      [
+       "prod",
+       "pg",
+       "8.23.1",
+       "8.23.1",
+       true
+      ],
+      [
+       "dev",
+       "@electric-sql/pglite",
+       "^0.6.3",
+       "0.6.3",
+       true
+      ],
+      [
+       "dev",
+       "@electric-sql/pglite-pgvector",
+       "^0.1.3",
+       "0.1.3",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "spikes/prism/preview-isolation/package-lock.json",
+   "v": 3,
+   "nodes": 4,
+   "edges": 3,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "spikes/prism/preview-isolation/package.json",
+     "name": "prism-preview-isolation-spike",
+     "direct": [
+      [
+       "dev",
+       "@playwright/test",
+       "1.66.0",
+       "1.66.0",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "spikes/prism/puck-adapter/package-lock.json",
+   "v": 3,
+   "nodes": 201,
+   "edges": 462,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "spikes/prism/puck-adapter/package.json",
+     "name": "prism-puck-adapter-spike",
+     "direct": [
+      [
+       "prod",
+       "@puckeditor/core",
+       "0.24.2",
+       "0.24.2",
+       true
+      ],
+      [
+       "prod",
+       "react",
+       "19.3.1",
+       "19.3.1",
+       true
+      ],
+      [
+       "prod",
+       "react-dom",
+       "19.3.1",
+       "19.3.1",
+       true
+      ],
+      [
+       "dev",
+       "@types/react",
+       "19.3.3",
+       "19.3.3",
+       true
+      ],
+      [
+       "dev",
+       "@types/react-dom",
+       "19.3.0",
+       "19.3.0",
+       true
+      ],
+      [
+       "dev",
+       "typescript",
+       "6.0.3",
+       "6.0.3",
+       true
+      ],
+      [
+       "dev",
+       "vitest",
+       "5.1.2",
+       "5.1.2",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "lock": "tools/ops-mcp/package-lock.json",
+   "v": 3,
+   "nodes": 9,
+   "edges": 14,
+   "invalid": [],
+   "manifests": [
+    {
+     "file": "tools/ops-mcp/package.json",
+     "name": "@kubeclaw/ops-mcp",
+     "version": "0.2.0",
+     "direct": [
+      [
+       "prod",
+       "@modelcontextprotocol/node",
+       "2.1.2",
+       "2.1.2",
+       true
+      ],
+      [
+       "prod",
+       "@modelcontextprotocol/server",
+       "2.5.0",
+       "2.5.0",
+       true
+      ],
+      [
+       "prod",
+       "ws",
+       "8.23.2",
+       "8.23.2",
+       true
+      ],
+      [
+       "prod",
+       "zod",
+       "4.6.7",
+       "4.6.7",
+       true
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "go": [
+  {
+   "file": "contracts/pipeline-observability/v1/go/go.mod",
+   "go": "1.24",
+   "module": "kubeclaw.dev/pipeline-observability/go",
+   "sum": "contracts/pipeline-observability/v1/go/go.sum",
+   "sumLines": 2,
+   "requirements": 1,
+   "direct": [
+    [
+     "github.com/cyberphone/json-canonicalization",
+     "v0.0.0-20241213102144-19d51d7fe467"
+    ]
+   ],
+   "replacements": []
+  },
+  {
+   "file": "docker/go-tools/go.mod",
+   "go": "1.26.5",
+   "module": "kubeclaw.local/runtime-tools",
+   "sum": "docker/go-tools/go.sum",
+   "sumLines": 36,
+   "requirements": 10,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/buildkit/go.mod",
+   "go": "1.27.3",
+   "module": "kubeclaw.local/runtime-buildkit",
+   "sum": "docker/runtime-binaries/buildkit/go.sum",
+   "sumLines": 1483,
+   "requirements": 214,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/helm/go.mod",
+   "go": "1.27.0",
+   "module": "kubeclaw.local/runtime-helm",
+   "sum": "docker/runtime-binaries/helm/go.sum",
+   "sumLines": 590,
+   "requirements": 113,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/kubeconform/go.mod",
+   "go": "1.27.0",
+   "module": "kubeclaw.local/runtime-kubeconform",
+   "sum": "docker/runtime-binaries/kubeconform/go.sum",
+   "sumLines": 108,
+   "requirements": 9,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/kubectl/go.mod",
+   "go": "1.27.0",
+   "module": "kubeclaw.local/runtime-kubectl",
+   "sum": "docker/runtime-binaries/kubectl/go.sum",
+   "sumLines": 363,
+   "requirements": 83,
+   "direct": [
+    [
+     "k8s.io/client-go",
+     "v0.35.12"
+    ],
+    [
+     "k8s.io/component-base",
+     "v0.35.12"
+    ],
+    [
+     "k8s.io/kubectl",
+     "v0.35.12"
+    ]
+   ],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/rootlesskit/go.mod",
+   "go": "1.27.3",
+   "module": "kubeclaw.local/runtime-rootlesskit",
+   "sum": "docker/runtime-binaries/rootlesskit/go.sum",
+   "sumLines": 521,
+   "requirements": 34,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/runc/go.mod",
+   "go": "1.27.3",
+   "module": "kubeclaw.local/runtime-runc",
+   "sum": "docker/runtime-binaries/runc/go.sum",
+   "sumLines": 232,
+   "requirements": 28,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/shfmt/go.mod",
+   "go": "1.27.0",
+   "module": "kubeclaw.local/runtime-shfmt",
+   "sum": "docker/runtime-binaries/shfmt/go.sum",
+   "sumLines": 42,
+   "requirements": 6,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/tflint/go.mod",
+   "go": "1.27.0",
+   "module": "kubeclaw.local/runtime-tflint",
+   "sum": "docker/runtime-binaries/tflint/go.sum",
+   "sumLines": 1491,
+   "requirements": 165,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "docker/runtime-binaries/trivy/go.mod",
+   "go": "1.27.0",
+   "module": "kubeclaw.local/runtime-trivy",
+   "sum": "docker/runtime-binaries/trivy/go.sum",
+   "sumLines": 2408,
+   "requirements": 395,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "go.mod",
+   "go": "1.22",
+   "module": "github.com/datrab/kubeclaw",
+   "sum": null,
+   "sumLines": 0,
+   "requirements": 0,
+   "direct": [],
+   "replacements": []
+  },
+  {
+   "file": "ops/pod/gh-build/go.mod",
+   "go": "1.27.3",
+   "module": "github.com/cli/cli/v2",
+   "sum": "ops/pod/gh-build/go.sum",
+   "sumLines": 611,
+   "requirements": 168,
+   "direct": [
+    [
+     "charm.land/bubbles/v2",
+     "v2.2.2"
+    ],
+    [
+     "charm.land/bubbletea/v2",
+     "v2.3.0"
+    ],
+    [
+     "charm.land/glamour/v2",
+     "v2.0.2-0.20261015065741-010543cac1a0"
+    ],
+    [
+     "charm.land/huh/v2",
+     "v2.0.3"
+    ],
+    [
+     "charm.land/lipgloss/v2",
+     "v2.1.1"
+    ],
+    [
+     "github.com/AlecAivazis/survey/v2",
+     "v2.3.7"
+    ],
+    [
+     "github.com/MakeNowJust/heredoc",
+     "v1.0.0"
+    ],
+    [
+     "github.com/Netflix/go-expect",
+     "v0.0.0-20220104043353-73e0943537d2"
+    ],
+    [
+     "github.com/atotto/clipboard",
+     "v0.1.4"
+    ],
+    [
+     "github.com/briandowns/spinner",
+     "v1.23.2"
+    ],
+    [
+     "github.com/cenkalti/backoff/v4",
+     "v4.3.0"
+    ],
+    [
+     "github.com/cenkalti/backoff/v5",
+     "v5.0.3"
+    ],
+    [
+     "github.com/charmbracelet/x/ansi",
+     "v0.12.0"
+    ],
+    [
+     "github.com/cli/go-gh/v2",
+     "v2.17.1"
+    ],
+    [
+     "github.com/cli/go-internal",
+     "v0.0.0-20241025142207-6c48bcd5ce24"
+    ],
+    [
+     "github.com/cli/oauth",
+     "v1.3.0"
+    ],
+    [
+     "github.com/cli/safeexec",
+     "v1.0.1"
+    ],
+    [
+     "github.com/cpuguy83/go-md2man/v2",
+     "v2.0.7"
+    ],
+    [
+     "github.com/creack/pty",
+     "v1.1.24"
+    ],
+    [
+     "github.com/digitorus/timestamp",
+     "v0.0.0-20250524132541-c45532741eea"
+    ],
+    [
+     "github.com/distribution/reference",
+     "v0.6.0"
+    ],
+    [
+     "github.com/gabriel-vasile/mimetype",
+     "v1.4.16"
+    ],
+    [
+     "github.com/google/go-cmp",
+     "v0.7.0"
+    ],
+    [
+     "github.com/google/go-containerregistry",
+     "v0.22.1"
+    ],
+    [
+     "github.com/google/shlex",
+     "v0.0.0-20191202100458-e7afc7fbc510"
+    ],
+    [
+     "github.com/google/uuid",
+     "v1.6.0"
+    ],
+    [
+     "github.com/gorilla/websocket",
+     "v1.5.4-0.20240701034025-d67f41855da4"
+    ],
+    [
+     "github.com/hashicorp/go-version",
+     "v1.9.0"
+    ],
+    [
+     "github.com/hinshun/vt10x",
+     "v0.0.0-20220119200601-820417d04eec"
+    ],
+    [
+     "github.com/in-toto/attestation",
+     "v1.2.0"
+    ],
+    [
+     "github.com/joho/godotenv",
+     "v1.5.1"
+    ],
+    [
+     "github.com/kballard/go-shellquote",
+     "v0.0.0-20180428030007-95032a82bc51"
+    ],
+    [
+     "github.com/klauspost/compress",
+     "v1.20.5"
+    ],
+    [
+     "github.com/mattn/go-colorable",
+     "v0.1.16"
+    ],
+    [
+     "github.com/mattn/go-isatty",
+     "v0.0.24"
+    ],
+    [
+     "github.com/mgutz/ansi",
+     "v0.0.0-20200706080929-d51e80ef957d"
+    ],
+    [
+     "github.com/microsoft/dev-tunnels",
+     "v0.2.0"
+    ],
+    [
+     "github.com/muhammadmuzzammil1998/jsonc",
+     "v1.0.0"
+    ],
+    [
+     "github.com/opentracing/opentracing-go",
+     "v1.2.0"
+    ],
+    [
+     "github.com/shurcooL/githubv4",
+     "v0.0.0-20240727222349-48295856cce7"
+    ],
+    [
+     "github.com/sigstore/protobuf-specs",
+     "v0.5.3-0.20261112181914-a84bc5ff572a"
+    ],
+    [
+     "github.com/sigstore/sigstore-go",
+     "v1.4.2"
+    ],
+    [
+     "github.com/spf13/cobra",
+     "v1.10.2"
+    ],
+    [
+     "github.com/spf13/pflag",
+     "v1.1.0"
+    ],
+    [
+     "github.com/stretchr/testify",
+     "v1.12.1"
+    ],
+    [
+     "github.com/theupdateframework/go-tuf/v2",
+     "v2.6.0"
+    ],
+    [
+     "github.com/twitchtv/twirp",
+     "v8.1.3+incompatible"
+    ],
+    [
+     "github.com/yuin/goldmark",
+     "v1.8.7"
+    ],
+    [
+     "github.com/zalando/go-keyring",
+     "v0.2.9"
+    ],
+    [
+     "golang.org/x/crypto",
+     "v0.61.0"
+    ],
+    [
+     "golang.org/x/sync",
+     "v0.25.0"
+    ],
+    [
+     "golang.org/x/sys",
+     "v0.51.0"
+    ],
+    [
+     "golang.org/x/term",
+     "v0.49.0"
+    ],
+    [
+     "golang.org/x/text",
+     "v0.45.0"
+    ],
+    [
+     "google.golang.org/grpc",
+     "v1.86.0"
+    ],
+    [
+     "google.golang.org/protobuf",
+     "v1.36.12"
+    ],
+    [
+     "gopkg.in/h2non/gock.v1",
+     "v1.1.2"
+    ],
+    [
+     "gopkg.in/yaml.v3",
+     "v3.0.1"
+    ]
+   ],
+   "replacements": []
+  },
+  {
+   "file": "ops/pod/helm-build/go.mod",
+   "go": "1.26.0",
+   "module": "helm.sh/helm/v3",
+   "sum": "ops/pod/helm-build/go.sum",
+   "sumLines": 744,
+   "requirements": 174,
+   "direct": [
+    [
+     "github.com/AdaLogics/go-fuzz-headers",
+     "v0.0.0-20230811130428-ced1acdcaa24"
+    ],
+    [
+     "github.com/BurntSushi/toml",
+     "v1.6.0"
+    ],
+    [
+     "github.com/DATA-DOG/go-sqlmock",
+     "v1.5.2"
+    ],
+    [
+     "github.com/Masterminds/semver/v3",
+     "v3.5.0"
+    ],
+    [
+     "github.com/Masterminds/sprig/v3",
+     "v3.3.0"
+    ],
+    [
+     "github.com/Masterminds/squirrel",
+     "v1.5.4"
+    ],
+    [
+     "github.com/Masterminds/vcs",
+     "v1.13.3"
+    ],
+    [
+     "github.com/ProtonMail/go-crypto",
+     "v1.4.1"
+    ],
+    [
+     "github.com/asaskevich/govalidator",
+     "v0.0.0-20230301143203-a9d515a09cc2"
+    ],
+    [
+     "github.com/cyphar/filepath-securejoin",
+     "v0.7.0"
+    ],
+    [
+     "github.com/distribution/distribution/v3",
+     "v3.1.2"
+    ],
+    [
+     "github.com/evanphx/json-patch",
+     "v5.9.11+incompatible"
+    ],
+    [
+     "github.com/foxcpp/go-mockdns",
+     "v1.2.0"
+    ],
+    [
+     "github.com/gobwas/glob",
+     "v0.2.3"
+    ],
+    [
+     "github.com/gofrs/flock",
+     "v0.13.0"
+    ],
+    [
+     "github.com/gosuri/uitable",
+     "v0.0.4"
+    ],
+    [
+     "github.com/hashicorp/go-multierror",
+     "v1.1.1"
+    ],
+    [
+     "github.com/jmoiron/sqlx",
+     "v1.4.0"
+    ],
+    [
+     "github.com/lib/pq",
+     "v1.12.3"
+    ],
+    [
+     "github.com/mattn/go-shellwords",
+     "v1.0.14"
+    ],
+    [
+     "github.com/mitchellh/copystructure",
+     "v1.2.0"
+    ],
+    [
+     "github.com/moby/term",
+     "v0.5.2"
+    ],
+    [
+     "github.com/opencontainers/image-spec",
+     "v1.1.1"
+    ],
+    [
+     "github.com/pkg/errors",
+     "v0.9.1"
+    ],
+    [
+     "github.com/rubenv/sql-migrate",
+     "v1.8.1"
+    ],
+    [
+     "github.com/santhosh-tekuri/jsonschema/v6",
+     "v6.0.3"
+    ],
+    [
+     "github.com/spf13/cobra",
+     "v1.10.2"
+    ],
+    [
+     "github.com/spf13/pflag",
+     "v1.0.10"
+    ],
+    [
+     "github.com/stretchr/testify",
+     "v1.12.1"
+    ],
+    [
+     "golang.org/x/crypto",
+     "v0.60.0"
+    ],
+    [
+     "golang.org/x/term",
+     "v0.48.0"
+    ],
+    [
+     "golang.org/x/text",
+     "v0.44.0"
+    ],
+    [
+     "gopkg.in/yaml.v3",
+     "v3.0.1"
+    ],
+    [
+     "k8s.io/api",
+     "v0.37.1"
+    ],
+    [
+     "k8s.io/apiextensions-apiserver",
+     "v0.37.1"
+    ],
+    [
+     "k8s.io/apimachinery",
+     "v0.37.1"
+    ],
+    [
+     "k8s.io/apiserver",
+     "v0.37.1"
+    ],
+    [
+     "k8s.io/cli-runtime",
+     "v0.37.1"
+    ],
+    [
+     "k8s.io/client-go",
+     "v0.37.1"
+    ],
+    [
+     "k8s.io/klog/v2",
+     "v2.140.0"
+    ],
+    [
+     "k8s.io/kubectl",
+     "v0.37.1"
+    ],
+    [
+     "oras.land/oras-go/v2",
+     "v2.6.2"
+    ],
+    [
+     "sigs.k8s.io/yaml",
+     "v1.6.0"
+    ]
+   ],
+   "replacements": []
+  },
+  {
+   "file": "ops/pod/kubectl-build/go.mod",
+   "go": "1.26.8",
+   "module": "kubeclaw.local/ops-kubectl",
+   "sum": "ops/pod/kubectl-build/go.sum",
+   "sumLines": 278,
+   "requirements": 85,
+   "direct": [
+    [
+     "k8s.io/client-go",
+     "v0.34.13"
+    ],
+    [
+     "k8s.io/component-base",
+     "v0.34.13"
+    ],
+    [
+     "k8s.io/kubectl",
+     "v0.34.13"
+    ]
+   ],
+   "replacements": []
+  },
+  {
+   "file": "tools/native-worker-nri/go.mod",
+   "go": "1.26.5",
+   "module": "github.com/datrab/kubeclaw/tools/native-worker-nri",
+   "sum": "tools/native-worker-nri/go.sum",
+   "sumLines": 93,
+   "requirements": 17,
+   "direct": [
+    [
+     "github.com/containerd/nri",
+     "v0.10.0"
+    ],
+    [
+     "github.com/opencontainers/runtime-spec",
+     "v1.1.0"
+    ],
+    [
+     "github.com/opencontainers/runtime-tools",
+     "v0.9.0"
+    ],
+    [
+     "google.golang.org/protobuf",
+     "v1.36.12"
+    ]
+   ],
+   "replacements": [
+    "replace github.com/opencontainers/runtime-tools v0.9.0 => github.com/opencontainers/runtime-tools v0.0.0-20221026201742-946c877fa809"
+   ]
+  },
+  {
+   "file": "tools/ops-mcp/hubble/go.mod",
+   "go": "1.26.8",
+   "module": "kubeclaw.local/ops-hubble",
+   "sum": "tools/ops-mcp/hubble/go.sum",
+   "sumLines": 410,
+   "requirements": 141,
+   "direct": [
+    [
+     "github.com/cilium/cilium",
+     "v1.20.1"
+    ]
+   ],
+   "replacements": []
+  }
+ ],
+ "docker": [
+  {
+   "image": "archviewer",
+   "file": "docker/Dockerfile.archviewer",
+   "args": [
+    [
+     2,
+     "ARCHVIEWER_BASE",
+     "buildArgs",
+     "nginx:1.30-alpine3.24@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce",
+     true
+    ]
+   ],
+   "from": [
+    [
+     15,
+     "FROM ${ARCHVIEWER_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "buster-gateway",
+   "file": "docker/Dockerfile.buster-gateway",
+   "args": [
+    [
+     5,
+     "OPENCLAW_BASE",
+     "openclaw",
+     "ghcr.io/openclaw/openclaw:2026.12.17@sha256:8501b748d5711823652a2cd10daec7db758043f1f1ba095cbbcb103fc5953790",
+     true
+    ],
+    [
+     32,
+     "OPENCLAW_PLUGIN_VERSION",
+     "openclaw",
+     "2026.12.17",
+     true
+    ],
+    [
+     66,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261217T060000Z",
+     true
+    ]
+   ],
+   "from": [
+    [
+     8,
+     "FROM ${OPENCLAW_BASE} AS gateway-assets"
+    ],
+    [
+     62,
+     "FROM ${OPENCLAW_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "buster-runtime",
+   "file": "docker/Dockerfile.buster-runtime",
+   "args": [
+    [
+     2,
+     "BUILDKIT_BASE",
+     "buildArgs",
+     "moby/buildkit:v0.35.2-rootless@sha256:0d706fe3ed5604c894881c3c2b15a15f786f90520c3e40d3954b93c03db52585",
+     true
+    ],
+    [
+     3,
+     "BUSTER_NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
+     true
+    ],
+    [
+     6,
+     "KUBECLAW_TOOLCHAIN",
+     "build",
+     "toolchain",
+     null
+    ],
+    [
+     7,
+     "RUNTIME_GO_BASE",
+     "buildArgs",
+     "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+     true
+    ],
+    [
+     10,
+     "BUILDKIT_VERSION",
+     "buildArgs",
+     "0.35.2",
+     true
+    ],
+    [
+     11,
+     "ROOTLESSKIT_VERSION",
+     "buildArgs",
+     "3.4.0",
+     true
+    ],
+    [
+     12,
+     "RUNC_VERSION",
+     "buildArgs",
+     "1.6.0",
+     true
+    ],
+    [
+     15,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261223T060000Z",
+     true
+    ],
+    [
+     32,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261223T060000Z",
+     true
+    ],
+    [
+     34,
+     "KUBECTL_VERSION",
+     "buildArgs",
+     "1.35.12",
+     true
+    ],
+    [
+     35,
+     "KUBECTL_SHA256_AMD64",
+     "buildArgs",
+     "8f92535a14b567adbda5b48f8192105ad42f53027d9b5f9edb869451809917e6",
+     true
+    ],
+    [
+     36,
+     "KUBECTL_SHA256_ARM64",
+     "buildArgs",
+     "5b00a68918f73c03b370264504ba5d378b39493d3267130b69f29cab0e019569",
+     true
+    ],
+    [
+     37,
+     "TRIVY_VERSION",
+     "buildArgs",
+     "0.77.0",
+     true
+    ],
+    [
+     38,
+     "TRIVY_SHA256_AMD64",
+     "buildArgs",
+     "c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6",
+     true
+    ],
+    [
+     39,
+     "TRIVY_SHA256_ARM64",
+     "buildArgs",
+     "fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595",
+     true
+    ],
+    [
+     93,
+     "RUFF_VERSION",
+     "buildArgs",
+     "0.17.7",
+     true
+    ],
+    [
+     94,
+     "MYPY_VERSION",
+     "buildArgs",
+     "2.4.1",
+     true
+    ],
+    [
+     95,
+     "PIP_AUDIT_VERSION",
+     "buildArgs",
+     "2.10.1",
+     true
+    ],
+    [
+     96,
+     "SEMGREP_VERSION",
+     "imageOverrides",
+     "1.189.0",
+     true
+    ],
+    [
+     116,
+     "KUBECLAW_BUILD_REVISION",
+     "build",
+     "unknown",
+     null
+    ],
+    [
+     143,
+     "TRIVY_DATABASE_REFRESH",
+     "build",
+     "manual",
+     null
+    ]
+   ],
+   "from": [
+    [
+     8,
+     "FROM ${RUNTIME_GO_BASE} AS runtime-binaries"
+    ],
+    [
+     20,
+     "FROM ${BUILDKIT_BASE} AS buildkit"
+    ],
+    [
+     21,
+     "FROM ${BUSTER_NODE_BASE} AS toolchain"
+    ],
+    [
+     112,
+     "FROM ${KUBECLAW_TOOLCHAIN} AS runtime"
+    ]
+   ]
+  },
+  {
+   "image": "namespace-controller",
+   "file": "docker/Dockerfile.namespace-controller",
+   "args": [
+    [
+     2,
+     "CONTROLLER_GO_BASE",
+     "buildArgs",
+     "golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868",
+     true
+    ],
+    [
+     3,
+     "CONTROLLER_RUNTIME_BASE",
+     "buildArgs",
+     "gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab",
+     true
+    ]
+   ],
+   "from": [
+    [
+     9,
+     "FROM ${CONTROLLER_GO_BASE} AS build"
+    ],
+    [
+     19,
+     "FROM ${CONTROLLER_RUNTIME_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "nova",
+   "file": "docker/Dockerfile.nova",
+   "args": [
+    [
+     7,
+     "OPENCLAW_BASE",
+     "openclaw",
+     "ghcr.io/openclaw/openclaw:2026.12.17@sha256:8501b748d5711823652a2cd10daec7db758043f1f1ba095cbbcb103fc5953790",
+     true
+    ],
+    [
+     10,
+     "KUBECLAW_TOOLCHAIN",
+     "build",
+     "toolchain",
+     null
+    ],
+    [
+     12,
+     "RUNTIME_GO_BASE",
+     "buildArgs",
+     "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+     true
+    ],
+    [
+     21,
+     "TERRAFORM_VERSION",
+     "buildArgs",
+     "1.17.3",
+     true
+    ],
+    [
+     22,
+     "TERRAFORM_SOURCE_SHA256",
+     "buildArgs",
+     "ae0f7acfb79e9134081b58228c0e2b407d51c8e748c3791ba6c42fca1f3dcf4f",
+     true
+    ],
+    [
+     36,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261223T060000Z",
+     true
+    ],
+    [
+     90,
+     "RUFF_VERSION",
+     "buildArgs",
+     "0.17.7",
+     true
+    ],
+    [
+     91,
+     "MYPY_VERSION",
+     "buildArgs",
+     "2.4.1",
+     true
+    ],
+    [
+     92,
+     "PIP_AUDIT_VERSION",
+     "buildArgs",
+     "2.10.1",
+     true
+    ],
+    [
+     93,
+     "SEMGREP_VERSION",
+     "buildArgs",
+     "1.189.0",
+     true
+    ],
+    [
+     126,
+     "GO_SHA256_AMD64",
+     "buildArgs",
+     "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+     true
+    ],
+    [
+     127,
+     "GO_SHA256_ARM64",
+     "buildArgs",
+     "6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+     true
+    ],
+    [
+     128,
+     "SHFMT_SHA256_AMD64",
+     "buildArgs",
+     "f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41",
+     true
+    ],
+    [
+     129,
+     "SHFMT_SHA256_ARM64",
+     "buildArgs",
+     "80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a",
+     true
+    ],
+    [
+     130,
+     "TERRAFORM_SHA256_AMD64",
+     "buildArgs",
+     "c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510",
+     true
+    ],
+    [
+     131,
+     "TERRAFORM_SHA256_ARM64",
+     "buildArgs",
+     "f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db",
+     true
+    ],
+    [
+     132,
+     "TFLINT_SHA256_AMD64",
+     "buildArgs",
+     "22be11cadc25cd02401e94c0ccc91aa63467debb8485c2a755d98f4c0a9d1e2e",
+     true
+    ],
+    [
+     133,
+     "TFLINT_SHA256_ARM64",
+     "buildArgs",
+     "1105a0a5ddee7cdac7957a3475571a946b839192ea1bc0c722c6c4686001067e",
+     true
+    ],
+    [
+     134,
+     "TRIVY_SHA256_AMD64",
+     "buildArgs",
+     "c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6",
+     true
+    ],
+    [
+     135,
+     "TRIVY_SHA256_ARM64",
+     "buildArgs",
+     "fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595",
+     true
+    ],
+    [
+     136,
+     "GO_VERSION",
+     "buildArgs",
+     "1.27.5",
+     true
+    ],
+    [
+     137,
+     "STATICCHECK_VERSION",
+     "buildArgs",
+     "2026.2.2",
+     true
+    ],
+    [
+     138,
+     "GOVULNCHECK_VERSION",
+     "buildArgs",
+     "v1.10.0",
+     true
+    ],
+    [
+     139,
+     "GOCYCLO_VERSION",
+     "buildArgs",
+     "v0.6.0",
+     true
+    ],
+    [
+     176,
+     "HADOLINT_VERSION",
+     "buildArgs",
+     "2.16.1",
+     true
+    ],
+    [
+     177,
+     "KUBECONFORM_VERSION",
+     "buildArgs",
+     "0.8.0",
+     true
+    ],
+    [
+     178,
+     "KUBECTL_VERSION",
+     "buildArgs",
+     "1.35.12",
+     true
+    ],
+    [
+     179,
+     "KUBERNETES_JSON_SCHEMA_COMMIT",
+     "buildArgs",
+     "8f3a9bddccbbf525cf0ec3580f752659011e1fa8",
+     true
+    ],
+    [
+     180,
+     "HELM_VERSION",
+     "buildArgs",
+     "3.22.2",
+     true
+    ],
+    [
+     181,
+     "HELM_SHA256_AMD64",
+     "buildArgs",
+     "ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd",
+     true
+    ],
+    [
+     182,
+     "HELM_SHA256_ARM64",
+     "buildArgs",
+     "1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d",
+     true
+    ],
+    [
+     183,
+     "HADOLINT_SHA256_AMD64",
+     "buildArgs",
+     "a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244",
+     true
+    ],
+    [
+     184,
+     "HADOLINT_SHA256_ARM64",
+     "buildArgs",
+     "1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e",
+     true
+    ],
+    [
+     185,
+     "KUBECONFORM_SHA256_AMD64",
+     "buildArgs",
+     "9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883",
+     true
+    ],
+    [
+     186,
+     "KUBECONFORM_SHA256_ARM64",
+     "buildArgs",
+     "1f53fc8e81258197a35e8603054162a5af1de8c5af13746c71ab680d9534ed87",
+     true
+    ],
+    [
+     187,
+     "KUBECTL_SHA256_AMD64",
+     "buildArgs",
+     "8f92535a14b567adbda5b48f8192105ad42f53027d9b5f9edb869451809917e6",
+     true
+    ],
+    [
+     188,
+     "KUBECTL_SHA256_ARM64",
+     "buildArgs",
+     "5b00a68918f73c03b370264504ba5d378b39493d3267130b69f29cab0e019569",
+     true
+    ],
+    [
+     189,
+     "SHFMT_VERSION",
+     "buildArgs",
+     "3.15.0",
+     true
+    ],
+    [
+     190,
+     "TERRAFORM_VERSION",
+     "buildArgs",
+     "1.17.3",
+     true
+    ],
+    [
+     191,
+     "TFLINT_VERSION",
+     "buildArgs",
+     "0.66.0",
+     true
+    ],
+    [
+     192,
+     "TRIVY_VERSION",
+     "buildArgs",
+     "0.77.0",
+     true
+    ],
+    [
+     264,
+     "GH_VERSION",
+     "buildArgs",
+     "2.108.0",
+     true
+    ],
+    [
+     265,
+     "GH_SOURCE_SHA256",
+     "buildArgs",
+     "930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99",
+     true
+    ],
+    [
+     317,
+     "OPENCLAW_PLUGIN_VERSION",
+     "openclaw",
+     "2026.12.17",
+     true
+    ]
+   ],
+   "from": [
+    [
+     13,
+     "FROM ${RUNTIME_GO_BASE} AS runtime-binaries"
+    ],
+    [
+     26,
+     "FROM ${OPENCLAW_BASE} AS toolchain"
+    ],
+    [
+     262,
+     "FROM ${RUNTIME_GO_BASE} AS gh-build"
+    ],
+    [
+     282,
+     "FROM ${KUBECLAW_TOOLCHAIN} AS runtime"
+    ]
+   ]
+  },
+  {
+   "image": "prism-agent",
+   "file": "docker/Dockerfile.prism-agent",
+   "args": [
+    [
+     5,
+     "OPENCLAW_BASE",
+     "openclaw",
+     "ghcr.io/openclaw/openclaw:2026.12.17@sha256:8501b748d5711823652a2cd10daec7db758043f1f1ba095cbbcb103fc5953790",
+     true
+    ],
+    [
+     32,
+     "OPENCLAW_PLUGIN_VERSION",
+     "openclaw",
+     "2026.12.17",
+     true
+    ],
+    [
+     75,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261217T060000Z",
+     true
+    ]
+   ],
+   "from": [
+    [
+     8,
+     "FROM ${OPENCLAW_BASE} AS gateway-assets"
+    ],
+    [
+     63,
+     "FROM ${OPENCLAW_BASE} AS prism-bridge-dependencies"
+    ],
+    [
+     71,
+     "FROM ${OPENCLAW_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "prism-control",
+   "file": "docker/Dockerfile.prism-control",
+   "args": [
+    [
+     2,
+     "NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
+     true
+    ],
+    [
+     13,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261217T060000Z",
+     true
+    ]
+   ],
+   "from": [
+    [
+     3,
+     "FROM ${NODE_BASE} AS build"
+    ],
+    [
+     11,
+     "FROM ${NODE_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "prism-ingestion",
+   "file": "docker/Dockerfile.prism-ingestion",
+   "args": [
+    [
+     2,
+     "NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
+     true
+    ],
+    [
+     13,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261217T060000Z",
+     true
+    ]
+   ],
+   "from": [
+    [
+     3,
+     "FROM ${NODE_BASE} AS build"
+    ],
+    [
+     11,
+     "FROM ${NODE_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "prism-studio",
+   "file": "docker/Dockerfile.prism-studio",
+   "args": [
+    [
+     2,
+     "NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
+     true
+    ],
+    [
+     3,
+     "STUDIO_RUNTIME_BASE",
+     "buildArgs",
+     "gcr.io/distroless/nodejs26-debian13:nonroot@sha256:98f3e55809fbef854a14bbcfc7a83e70906ff818643b60ff1c997a1c9ff49ac9",
+     true
+    ],
+    [
+     19,
+     "DEBIAN_SNAPSHOT",
+     "buildArgs",
+     "20261217T060000Z",
+     true
+    ],
+    [
+     20,
+     "STUDIO_LIBC_VERSION",
+     "runtimePackages.debian.studio",
+     "2.41-12+deb13u6",
+     true
+    ]
+   ],
+   "from": [
+    [
+     4,
+     "FROM ${STUDIO_RUNTIME_BASE} AS studio-base"
+    ],
+    [
+     6,
+     "FROM ${NODE_BASE} AS build"
+    ],
+    [
+     16,
+     "FROM ${NODE_BASE} AS patched-libc"
+    ],
+    [
+     46,
+     "FROM ${STUDIO_RUNTIME_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "prism-worker",
+   "file": "docker/Dockerfile.prism-worker",
+   "args": [
+    [
+     2,
+     "NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f",
+     true
+    ],
+    [
+     4,
+     "DEBIAN_SNAPSHOT",
+     "imageOverrides",
+     "20261223T060000Z",
+     true
+    ]
+   ],
+   "from": [
+    [
+     3,
+     "FROM ${NODE_BASE} AS native-launcher"
+    ],
+    [
+     28,
+     "FROM ${NODE_BASE} AS build"
+    ],
+    [
+     36,
+     "FROM ${NODE_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "ops-pod",
+   "file": "ops/pod/Dockerfile",
+   "args": [
+    [
+     2,
+     "OPS_NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392",
+     true
+    ],
+    [
+     3,
+     "OPS_TOOLS_GO_BASE",
+     "buildArgs",
+     "golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868",
+     true
+    ],
+    [
+     6,
+     "TARGETARCH",
+     "build",
+     "amd64",
+     null
+    ],
+    [
+     7,
+     "GH_VERSION",
+     "buildArgs",
+     "2.108.0",
+     true
+    ],
+    [
+     8,
+     "GH_SOURCE_SHA256",
+     "buildArgs",
+     "930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99",
+     true
+    ],
+    [
+     24,
+     "TARGETARCH",
+     "build",
+     "amd64",
+     null
+    ],
+    [
+     25,
+     "KUBECTL_VERSION",
+     "imageOverrides",
+     "v1.34.13",
+     true
+    ],
+    [
+     40,
+     "TARGETARCH",
+     "build",
+     "amd64",
+     null
+    ],
+    [
+     41,
+     "HELM_VERSION",
+     "imageOverrides",
+     "v3.22.2",
+     true
+    ],
+    [
+     42,
+     "OPS_HELM_SOURCE_SHA256",
+     "buildArgs",
+     "2a8b5d8ae8a947e149a7fdc8fdd16e02666710c4f17e59d830e50d492f0833f8",
+     true
+    ],
+    [
+     43,
+     "OPS_HELM_GIT_COMMIT",
+     "buildArgs",
+     "408a02119ceab973b89c93f17bd2b00400dc9ae5",
+     true
+    ]
+   ],
+   "from": [
+    [
+     5,
+     "FROM ${OPS_TOOLS_GO_BASE} AS gh-build"
+    ],
+    [
+     23,
+     "FROM ${OPS_TOOLS_GO_BASE} AS kubectl-build"
+    ],
+    [
+     39,
+     "FROM ${OPS_TOOLS_GO_BASE} AS helm-build"
+    ],
+    [
+     60,
+     "FROM ${OPS_NODE_BASE}"
+    ]
+   ]
+  },
+  {
+   "image": "ops-mcp",
+   "file": "tools/ops-mcp/Dockerfile",
+   "args": [
+    [
+     2,
+     "OPS_MCP_NODE_BASE",
+     "buildArgs",
+     "node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392",
+     true
+    ],
+    [
+     4,
+     "OPS_TOOLS_GO_BASE",
+     "buildArgs",
+     "golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868",
+     true
+    ],
+    [
+     7,
+     "TARGETARCH",
+     "build",
+     "amd64",
+     null
+    ]
+   ],
+   "from": [
+    [
+     6,
+     "FROM ${OPS_TOOLS_GO_BASE} AS hubble-build"
+    ],
+    [
+     20,
+     "FROM ${OPS_MCP_NODE_BASE}"
+    ]
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "role": "nova",
+   "packages": 13,
+   "plugins": 31,
+   "extensions": [
+    "kubeclaw-agent-observer"
+   ],
+   "entrypoint": {
+    "package": "nova-runtime",
+    "path": "pipeline.ts",
+    "output": "pipeline.ts",
+    "import": "@kubeclaw/nova-core",
+    "execute": "@kubeclaw/nova-project/cli"
+   }
+  },
+  {
+   "role": "buster",
+   "packages": 11,
+   "plugins": 23,
+   "extensions": [
+    "kubeclaw-agent-observer"
+   ],
+   "entrypoint": {
+    "package": "buster-runtime",
+    "path": "runtime.ts",
+    "output": "runtime.ts",
+    "import": "@kubeclaw/buster-engine"
+   }
+  },
+  {
+   "role": "prism",
+   "packages": 11,
+   "plugins": 6,
+   "extensions": [
+    "kubeclaw-agent-observer"
+   ],
+   "entrypoint": {
+    "package": "prism-runtime",
+    "path": "runtime.ts",
+    "output": "runtime.ts",
+    "import": "@kubeclaw/prism"
+   }
+  }
+ ],
+ "objects": {
+  "contracts/agent-observability/v1/package.json": [
+   "A03-P003",
+   "4062cf5366890f0fde382c048342464ac3d01ad0"
+  ],
+  "contracts/delivery-manifest/v3/package.json": [
+   "A03-P004",
+   "bb3d252bd2354fef92332c630a4c916eb5b50b20"
+  ],
+  "contracts/pipeline-observability/v1/go/go.mod": [
+   "A03-P005",
+   "3235e3325fe1636f9ee606f4cccf0bf0a9958c92"
+  ],
+  "contracts/pipeline-observability/v1/go/go.sum": [
+   "A03-P001",
+   "d45fcac18bde1adad965af21ec8e4a0c054ccf44"
+  ],
+  "contracts/pipeline-observability/v1/package.json": [
+   "A03-P005",
+   "877c24fbb6d1505267aad4559e9de92fdda4554f"
+  ],
+  "contracts/pipeline-test-gate/v1/package.json": [
+   "A03-P007",
+   "4374bc8dd26330f83b713680b3fd198613703238"
+  ],
+  "contracts/pipeline-worker-core/v1/package.json": [
+   "A03-P012",
+   "712a2fcfeb9aa466b6ee78c622b1ab2ae1ba7c6d"
+  ],
+  "contracts/prism/v1/package.json": [
+   "A03-P014",
+   "47914e3c66ce7da5f08aaca31f37dc83c279b23e"
+  ],
+  "docker/Dockerfile.archviewer": [
+   "A19-P014",
+   "7164b29c48ca94b7c125c54112883da8359c14a7"
+  ],
+  "docker/Dockerfile.buster-gateway": [
+   "A19-P014",
+   "5f55a2b8e4d69929fff627df63a6300841cb5b8e"
+  ],
+  "docker/Dockerfile.buster-runtime": [
+   "A19-P014",
+   "3d9a7c6d2a636e2d938909d30306886573eeca76"
+  ],
+  "docker/Dockerfile.namespace-controller": [
+   "A19-P014",
+   "dd275da2ef61660df06fe09b81c17eaccb9440f1"
+  ],
+  "docker/Dockerfile.nova": [
+   "A19-P014",
+   "b77d1cd9dd6ed08676fd903f270b36efc1ab1525"
+  ],
+  "docker/Dockerfile.prism-agent": [
+   "A19-P014",
+   "5bdc683b1b4435ea4c06b5590739cfb3684ced3b"
+  ],
+  "docker/Dockerfile.prism-control": [
+   "A19-P014",
+   "a1281889e9c8145a1c24c8c9c0e9266189c48387"
+  ],
+  "docker/Dockerfile.prism-ingestion": [
+   "A19-P014",
+   "387ef032daae5930f4d77073cc3e07dd9e39ab1c"
+  ],
+  "docker/Dockerfile.prism-studio": [
+   "A19-P014",
+   "6a243da1b7084f150eb3a9309d7212d02c191e44"
+  ],
+  "docker/Dockerfile.prism-worker": [
+   "A19-P014",
+   "5bb3a6287bb9f84911e420869e157790332f319b"
+  ],
+  "docker/go-tools/go.mod": [
+   "A19-P016",
+   "d3ba67f18860db0a38e752155b2a2058bf5dc47b"
+  ],
+  "docker/go-tools/go.sum": [
+   "A19-P001",
+   "975a47b282e8b9e0ea849f82389e15bb61706712"
+  ],
+  "docker/nova-tools/package-lock.json": [
+   "A19-P002",
+   "b190d58b808f3610596fc260387e633b9b1f685a"
+  ],
+  "docker/nova-tools/package.json": [
+   "A19-P017",
+   "7f36607de8cb102d276a2b234eb615ac128d8a0f"
+  ],
+  "docker/npm-tools/package-lock.json": [
+   "A19-P003",
+   "439887be1f8ac794c2c0567e059ff70415508c82"
+  ],
+  "docker/npm-tools/package.json": [
+   "A19-P019",
+   "5186d25bc767f25ef8ee685c639b2d9832f78089"
+  ],
+  "docker/openclaw-tools/package-lock.json": [
+   "A19-P004",
+   "0007a746f067ede0629aa19e77cd95f6eec408a4"
+  ],
+  "docker/openclaw-tools/package.json": [
+   "A19-P020",
+   "13fd0202a2deb6584d2128f6cc5a84a199413763"
+  ],
+  "docker/runtime-binaries/buildkit/go.mod": [
+   "A19-P024",
+   "a899bb740a2abd0917a3b7036d448cadaa1ca2a8"
+  ],
+  "docker/runtime-binaries/buildkit/go.sum": [
+   "A19-P005",
+   "96167c48a023a8bf700bc0aa23f94ed52ff695a1"
+  ],
+  "docker/runtime-binaries/helm/go.mod": [
+   "A19-P025",
+   "59f878b0ff8ab21633746fdc0345a1b920ff7fd4"
+  ],
+  "docker/runtime-binaries/helm/go.sum": [
+   "A19-P006",
+   "1d8041b6389df19f1d7ae9f221c602eb43118d8c"
+  ],
+  "docker/runtime-binaries/kubeconform/go.mod": [
+   "A19-P026",
+   "9755689ee380443dc372c8bd476d9b49625daa88"
+  ],
+  "docker/runtime-binaries/kubeconform/go.sum": [
+   "A19-P007",
+   "1dc1c57774968959fbc8145cce5e49383bde83c6"
+  ],
+  "docker/runtime-binaries/kubectl/go.mod": [
+   "A19-P027",
+   "79bfb63e71d38a29a1637a3676c813d132fa17d6"
+  ],
+  "docker/runtime-binaries/kubectl/go.sum": [
+   "A19-P008",
+   "9ed08fd659d0dbafdddd2813183fc9cb242f50f3"
+  ],
+  "docker/runtime-binaries/rootlesskit/go.mod": [
+   "A19-P028",
+   "b4c797049bb3b6179525b3acb115cd4ced35c196"
+  ],
+  "docker/runtime-binaries/rootlesskit/go.sum": [
+   "A19-P009",
+   "1be1f2830d18f85a093528052f3744b295a04b34"
+  ],
+  "docker/runtime-binaries/runc/go.mod": [
+   "A19-P029",
+   "851880ca58c73ab8b4e9dfc704a241d9696596e2"
+  ],
+  "docker/runtime-binaries/runc/go.sum": [
+   "A19-P010",
+   "b6e6b999dd5ad4b1123cdfeaefed8e810564b0e9"
+  ],
+  "docker/runtime-binaries/shfmt/go.mod": [
+   "A19-P030",
+   "1dde82f5207e81fc7dd6604aeca081792c169d49"
+  ],
+  "docker/runtime-binaries/shfmt/go.sum": [
+   "A19-P011",
+   "c6ae4364dfa486591b28da54a8790c9e0e07d333"
+  ],
+  "docker/runtime-binaries/tflint/go.mod": [
+   "A19-P031",
+   "5d155734efab2ec6e3d7f50da6e854a6b86c5194"
+  ],
+  "docker/runtime-binaries/tflint/go.sum": [
+   "A19-P012",
+   "26279eb607b74b062b0427607275b94defaaa9db"
+  ],
+  "docker/runtime-binaries/trivy/go.mod": [
+   "A19-P032",
+   "6ab56f9ca47ccefa43940039acbc5dd012a113a6"
+  ],
+  "docker/runtime-binaries/trivy/go.sum": [
+   "A19-P013",
+   "52f997230be1951a3b5b16f6132e3927fa8907bb"
+  ],
+  "docs/extend/examples/minimal-stage/package.json": [
+   "A23-P017",
+   "f2a9b411a1c521084f1e7b14535fb023a422f2fe"
+  ],
+  "docs/extend/examples/observer-lifecycle/plugin/package.json": [
+   "A23-P017",
+   "93677b5159aa6d1ddbd050e9a60328afe3ea268b"
+  ],
+  "docs/use/workflows/examples/uncertain-effect/plugin/package.json": [
+   "A23-P086",
+   "1c284ce317b103d75c0f8f9e7897f6fda64b61a7"
+  ],
+  "go.mod": [
+   "A01-P001",
+   "f6b5e6001e691343ebb1ba36e0749ae42acbb81c"
+  ],
+  "ops/pod/Dockerfile": [
+   "A18-P008",
+   "f80594313301e02b2b11496c48ab5db695ff3893"
+  ],
+  "ops/pod/gh-build/go.mod": [
+   "A18-P009",
+   "b7f547a7ba618cf6803dbc941ccc95926721291f"
+  ],
+  "ops/pod/gh-build/go.sum": [
+   "A18-P002",
+   "118874e96d3124781b7d5dcd3011d8f5d65cec25"
+  ],
+  "ops/pod/helm-build/go.mod": [
+   "A18-P010",
+   "dd84d89a6ae87fcd0956a0e6611d0c8114aa8996"
+  ],
+  "ops/pod/helm-build/go.sum": [
+   "A18-P003",
+   "56f3c1cdc22ca1093ad6b5baf1ff2fc3c76f2b6c"
+  ],
+  "ops/pod/kubectl-build/go.mod": [
+   "A18-P011",
+   "e1a27713f575c612dc1c2097e1a109b13fad9057"
+  ],
+  "ops/pod/kubectl-build/go.sum": [
+   "A18-P004",
+   "e19b9f0caf82cde3e8c016d28f74f9cbe2ed9b53"
+  ],
+  "ops/pod/package-lock.json": [
+   "A18-P001",
+   "c14347f99ef9c92e4d9a18e10c6ec9528bdabe28"
+  ],
+  "ops/pod/package.json": [
+   "A18-P008",
+   "a1d0a1e10596c6c90ebfb64c5498131cf490a380"
+  ],
+  "package-lock.json": [
+   "A01-P002",
+   "072e70fbf185e237c5280d78d91b8df372944e02"
+  ],
+  "package.json": [
+   "A01-P001",
+   "f3b613605f0fdb27bb12b3c0a655596f6d77d4e2"
+  ],
+  "packaging/runtime/package-ownership.json": [
+   "A19-P033",
+   "e241547f750e88ac2936a98f28666402005fe6b9"
+  ],
+  "packaging/runtime/roles/buster.json": [
+   "A19-P034",
+   "394ffa490550febd0dd6845929e6754b69833fac"
+  ],
+  "packaging/runtime/roles/nova.json": [
+   "A19-P034",
+   "8db5476a9996d2c47fc2beab2d2df548bd5afc70"
+  ],
+  "packaging/runtime/roles/prism.json": [
+   "A19-P034",
+   "0fb1f2c4224c0c75c6d711dce05168379a9877e5"
+  ],
+  "scripts/docs-reader/package-lock.json": [
+   "A23-P003",
+   "00f86f39d2bf7e3327575e7f3c020e82987d0ec5"
+  ],
+  "scripts/docs-reader/package.json": [
+   "A23-P129",
+   "d84add983607b1b4c3a331c8400d3e3016976050"
+  ],
+  "skills/buster/engine/package.json": [
+   "A12-P002",
+   "c9d37f60552161b196ae8a61e858e2d51a19f38a"
+  ],
+  "skills/buster/package.json": [
+   "A12-P001",
+   "da113b3f6e9755de3f9b356c9e2c2b34ffa6a696"
+  ],
+  "skills/buster/plugins/api-flow/package.json": [
+   "A13-P002",
+   "a750153590bad902c0b9e9f78541cd5ce61b5fba"
+  ],
+  "skills/buster/plugins/axe/package.json": [
+   "A13-P003",
+   "e53692558bd41d2a8895e645960f6c41d930fb27"
+  ],
+  "skills/buster/plugins/container-build/package.json": [
+   "A13-P004",
+   "507b8566f26668490e494663bf1e90fea21edf6f"
+  ],
+  "skills/buster/plugins/coverage-budget/package.json": [
+   "A13-P005",
+   "c28d77a6806c25a006d35253da11dd5363447cad"
+  ],
+  "skills/buster/plugins/demo-auth-smoke/package.json": [
+   "A13-P006",
+   "c787895bebcdc9c99a2e30f03a9b13b1b2af8db1"
+  ],
+  "skills/buster/plugins/direct-command/package.json": [
+   "A13-P007",
+   "22953eb9c3d9457bfdc3d4b4fdf0241aaa91e7fa"
+  ],
+  "skills/buster/plugins/http/package.json": [
+   "A13-P008",
+   "e50b0bc19f47cb489ac19b3bf62d9f576727ad70"
+  ],
+  "skills/buster/plugins/junit-report-adapter/package.json": [
+   "A13-P009",
+   "8c6378ff82e3711abda6b3bd4d119f19d0462bad"
+  ],
+  "skills/buster/plugins/kubernetes-fixture/package.json": [
+   "A13-P010",
+   "cb6cef8a26bd84ffa64695ce944d0923f0ff75f9"
+  ],
+  "skills/buster/plugins/lighthouse/package.json": [
+   "A13-P011",
+   "51e30f91dd4e69c519801d8eaff60b982ca63c12"
+  ],
+  "skills/buster/plugins/openapi/package.json": [
+   "A13-P012",
+   "e2b0b1c7785850d6d13ef1f3d0b1c20837d76dc9"
+  ],
+  "skills/buster/plugins/playwright/package.json": [
+   "A13-P013",
+   "e3fe0ed4c7d21004f25a7f1a426a7213d05a838f"
+  ],
+  "skills/buster/plugins/security-providers/package.json": [
+   "A13-P014",
+   "ed95f223c4074899a2cc42aedbd50183d3e8c3fc"
+  ],
+  "skills/buster/plugins/size-budget/package.json": [
+   "A13-P016",
+   "3e4882b5279a9393ded8802ac9116cf24f353b03"
+  ],
+  "skills/buster/plugins/tailscale-exposure/package.json": [
+   "A13-P017",
+   "85e270401698b0ef54b345af4d11fc42a67ac0e3"
+  ],
+  "skills/buster/plugins/visual/package.json": [
+   "A13-P018",
+   "c60939c1078e617648e9034a69fa19e3b44dbfe4"
+  ],
+  "skills/common/plugin-runtime/foundation/package.json": [
+   "A04-P009",
+   "8ff3b650657b58e900b96f2b59f988ba2d7bba97"
+  ],
+  "skills/common/plugin-runtime/package.json": [
+   "A04-P007",
+   "5549506e36f4b00d64dc7538bfed71a51454bb13"
+  ],
+  "skills/common/plugin-runtime/sdk/package.json": [
+   "A04-P018",
+   "5479e15c52973321cb38a01ada2865d1405bdd93"
+  ],
+  "skills/common/plugins/agent-observability/package.json": [
+   "A17-P005",
+   "d905b0805c265da35a4e2a52f39bfc005dbc146b"
+  ],
+  "skills/common/plugins/artifact-store/package.json": [
+   "A07-P001",
+   "c769d0bd2e34c9741e96cd406d3b5365d38bd2fd"
+  ],
+  "skills/common/plugins/command-runner/package.json": [
+   "A04-P023",
+   "ef94663300eb4d66763aad2e63a8f88621afef23"
+  ],
+  "skills/common/plugins/git-workspace/package.json": [
+   "A10-P001",
+   "bad52f3e82397f9fc23238e34725de2cdc3ad85a"
+  ],
+  "skills/common/plugins/network-http/package.json": [
+   "A04-P025",
+   "6434b784593143706e9444e8ec5c155e41c53259"
+  ],
+  "skills/common/plugins/notification-observer/package.json": [
+   "A17-P006",
+   "034a14e73b16b3a3a603ae180579879780e9d1e6"
+  ],
+  "skills/common/plugins/openclaw-agent-events/package.json": [
+   "A17-P007",
+   "777d885dba355be98108ab9123dff82b2bd2a2bd"
+  ],
+  "skills/common/plugins/openclaw-agent-observer/package-lock.json": [
+   "A17-P001",
+   "896ff97726976c13e59cd315a1f4d04481d21581"
+  ],
+  "skills/common/plugins/openclaw-agent-observer/package.json": [
+   "A17-P008",
+   "1a668a87029eb136e2b2c1d14a5acd3c93794e11"
+  ],
+  "skills/common/plugins/operator-messaging/package.json": [
+   "A16-P001",
+   "ccb6d9e73d21feedd8557bf8cb186b74eb5dfe27"
+  ],
+  "skills/common/plugins/prompt-contract/package.json": [
+   "A16-P003",
+   "61d5c0ca4c3db0a0c34f4de4487e7b2aecf807e3"
+  ],
+  "skills/common/plugins/redis-transport/package.json": [
+   "A04-P026",
+   "7bfb4e5c69f916b8942bf150ae390aa494b52a94"
+  ],
+  "skills/common/plugins/runtime-dispatch/package.json": [
+   "A16-P004",
+   "81d251432596d0b1d4fa88a126e6a574de48df8e"
+  ],
+  "skills/common/plugins/secret-resolver/package.json": [
+   "A04-P027",
+   "6fa7e24d3097f850fbb93d8326b625c1ecc80d1b"
+  ],
+  "skills/common/plugins/state-store/package.json": [
+   "A07-P002",
+   "23b196c59a9d53cd97b90fe1fabea21169de5c72"
+  ],
+  "skills/common/plugins/telemetry-observer/package.json": [
+   "A17-P010",
+   "53bc51dc60525c8ff3e1ceabfae47051992c9f85"
+  ],
+  "skills/common/plugins/telemetry-store/package.json": [
+   "A17-P011",
+   "50ec3c351090d54f6b508aa30871938f5db60acd"
+  ],
+  "skills/common/plugins/transport-publisher/package.json": [
+   "A17-P012",
+   "cdca428be0e5a0a17ccbf99b581ac70d5b9de4a4"
+  ],
+  "skills/common/plugins/wait-store/package.json": [
+   "A07-P003",
+   "74ef0c02dc93e08d2ff8cb0df626695f22d7bb36"
+  ],
+  "skills/nova/core/package.json": [
+   "A06-P002",
+   "0c8801ce1c2fa83491e58e9f17946669b92b10aa"
+  ],
+  "skills/nova/package.json": [
+   "A06-P001",
+   "76b84e30e2242366883fa4f401d28b3992c5619b"
+  ],
+  "skills/nova/plugins/architecture-validator/package.json": [
+   "A09-P001",
+   "367646e9738681d5b6a283ecb152d0925fb1769a"
+  ],
+  "skills/nova/plugins/blueprint-sync/package.json": [
+   "A09-P003",
+   "e301f1ab11a8c8bb9521f869205d63053ed35e4b"
+  ],
+  "skills/nova/plugins/buster-quality-gate/package.json": [
+   "A12-P012",
+   "8bb84edb11aa3f3fbea82c682d167db296810f8b"
+  ],
+  "skills/nova/plugins/case-study/package.json": [
+   "A09-P004",
+   "b32eebbcf66251b0bae8593015fd3ec8363359ff"
+  ],
+  "skills/nova/plugins/delivery-lint/package.json": [
+   "A14-P003",
+   "a90bc3d3786453fb8650032881aeb92748a86b45"
+  ],
+  "skills/nova/plugins/demo-handoff/package.json": [
+   "A09-P005",
+   "f859cf6f8eefb5d7c2e7d615cac0cf6ef724b179"
+  ],
+  "skills/nova/plugins/human-approval/package.json": [
+   "A09-P007",
+   "50b6e78022ad5f61bee76593c1f82f5a25b1227a"
+  ],
+  "skills/nova/plugins/implementation-agent/package.json": [
+   "A10-P003",
+   "f7f323e07592c07b70f731cd45872a328580d75f"
+  ],
+  "skills/nova/plugins/lint/package.json": [
+   "A14-P005",
+   "302b1d676f62663a4139c8b736bba3b3ba664f4e"
+  ],
+  "skills/nova/plugins/pipeline-review/package.json": [
+   "A11-P003",
+   "25740912a276a2e212d2988184cbd660b284457d"
+  ],
+  "skills/nova/plugins/preflight-contract/package.json": [
+   "A09-P009",
+   "8130823632e7f2f319d0ad95439648ea64280038"
+  ],
+  "skills/nova/plugins/prism-design/package.json": [
+   "A15-P001",
+   "ccfdd82187e71334d2b53eab5e5b93c583d96fa0"
+  ],
+  "skills/nova/plugins/project-summary/package.json": [
+   "A09-P011",
+   "5e92fbb6cd4d9653e2b4b18f7e388416864a2052"
+  ],
+  "skills/nova/plugins/remote-test-gate/package.json": [
+   "A12-P014",
+   "27d24160e5a414f6fc5fee1865ee70de023ad188"
+  ],
+  "skills/nova/plugins/repository-adapter/package.json": [
+   "A10-P005",
+   "e36b5bdc088d195e4e66607c60f9de1b3e2c9fc7"
+  ],
+  "skills/nova/plugins/review/package.json": [
+   "A11-P005",
+   "517dea0d1d679f25d1f7b3592152478fecb020a7"
+  ],
+  "skills/nova/project/package.json": [
+   "A09-P012",
+   "f13f48c6da69e64cde47887888c90553cf48d8ea"
+  ],
+  "skills/prism/openclaw-plugin/package.json": [
+   "A15-P012",
+   "dcc87ec89128d1ad66edbbe74a7f9e6035ded04d"
+  ],
+  "skills/prism/package.json": [
+   "A15-P002",
+   "62a8a8fa2ede70d598bc72832fd912c7b9658b65"
+  ],
+  "skills/worker/core/package.json": [
+   "A05-P002",
+   "57bdac6334bbdd07562d592328e5ca66a0342719"
+  ],
+  "spikes/prism/mobile-editor/package-lock.json": [
+   "A24-P005",
+   "69aecc903345a4af63f75b7d61e0d1790294e699"
+  ],
+  "spikes/prism/mobile-editor/package.json": [
+   "A24-P011",
+   "df809f9ec0d62e1a89defee505258c548625d837"
+  ],
+  "spikes/prism/postgres-retrieval/package-lock.json": [
+   "A24-P006",
+   "60a6c8f4edd519ee6bca8d48b291faf6d4a4c46e"
+  ],
+  "spikes/prism/postgres-retrieval/package.json": [
+   "A24-P014",
+   "22608d290e39aeef999edfc3b1d770c07444e954"
+  ],
+  "spikes/prism/preview-isolation/package-lock.json": [
+   "A24-P007",
+   "b8b20e3fe4850880ea45e6d034e5a0cbdd52fe72"
+  ],
+  "spikes/prism/preview-isolation/package.json": [
+   "A24-P015",
+   "d738aabf934a16db30af4e2b36e50515dda2232f"
+  ],
+  "spikes/prism/puck-adapter/package-lock.json": [
+   "A24-P008",
+   "062e59d52f6d04d392b8a0efe21b3b6940001f39"
+  ],
+  "spikes/prism/puck-adapter/package.json": [
+   "A24-P017",
+   "67426bb642a813906e821df26e1cec55469a04c6"
+  ],
+  "tests/fixtures/plugin-system-v2/graph-plugin/package.json": [
+   "A22-P073",
+   "3cc9bec2a9d8191bcf75b7bfce1372f5d6c73d7c"
+  ],
+  "tests/fixtures/plugin-system-v2/recovery-plugin/package.json": [
+   "A22-P073",
+   "715931e20fc9828cb8e7d0ed8eabe9d824b18114"
+  ],
+  "tests/fixtures/plugin-system-v2/resume-plugin/package.json": [
+   "A22-P074",
+   "d40dc1f87c412bb580773ec4b265e9fb9323f9be"
+  ],
+  "tests/verification/e2e/fixtures/nginx-project/package.json": [
+   "A22-P114",
+   "ff16ea4c90409b6ad09198fcfa2856418de694d2"
+  ],
+  "tools/native-worker-nri/go.mod": [
+   "A05-P007",
+   "b4e296c5cdfc6be1b10507f49f59c6c0e752e7dd"
+  ],
+  "tools/native-worker-nri/go.sum": [
+   "A05-P001",
+   "edf0f5f7be3205e7d57affb25f7b440d04052cdc"
+  ],
+  "tools/ops-mcp/Dockerfile": [
+   "A18-P015",
+   "a683741738d063bf9d274d5dc04b559f16487f37"
+  ],
+  "tools/ops-mcp/hubble/go.mod": [
+   "A18-P016",
+   "fb406953a6c8e27855ec7e4771033edaaafda4f2"
+  ],
+  "tools/ops-mcp/hubble/go.sum": [
+   "A18-P006",
+   "a72799f4f48752a3f91168e38339a0b664d5e757"
+  ],
+  "tools/ops-mcp/package-lock.json": [
+   "A18-P005",
+   "7f8008cf58c30ea228dc4c3e0bfa3c9843dd5736"
+  ],
+  "tools/ops-mcp/package.json": [
+   "A18-P015",
+   "74c9bfffb60ca5ed99dbb8654b8cf52fbda620d3"
+  ],
+  "versions.json": [
+   "A01-P001",
+   "d1be76d8aebe197a9b92f92c61aff373f3b7ffbf"
+  ]
+ },
+ "outside": [
+  [
+   "docs/extend/examples/minimal-stage/package.json",
+   {}
+  ],
+  [
+   "docs/extend/examples/observer-lifecycle/plugin/package.json",
+   {}
+  ],
+  [
+   "docs/use/workflows/examples/uncertain-effect/plugin/package.json",
+   {}
+  ],
+  [
+   "skills/common/plugin-runtime/package.json",
+   {}
+  ],
+  [
+   "skills/prism/openclaw-plugin/package.json",
+   {}
+  ],
+  [
+   "tests/fixtures/plugin-system-v2/graph-plugin/package.json",
+   {}
+  ],
+  [
+   "tests/fixtures/plugin-system-v2/recovery-plugin/package.json",
+   {}
+  ],
+  [
+   "tests/fixtures/plugin-system-v2/resume-plugin/package.json",
+   {}
+  ],
+  [
+   "tests/verification/e2e/fixtures/nginx-project/package.json",
+   {}
+  ]
+ ],
+ "rev": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+ "columns": {
+  "objects": [
+   "package",
+   "oid"
+  ],
+  "direct.npm": [
+   "type",
+   "name",
+   "spec",
+   "resolved",
+   "valid"
+  ],
+  "args": [
+   "line",
+   "name",
+   "origin",
+   "value",
+   "match"
+  ],
+  "from": [
+   "line",
+   "instruction"
+  ],
+  "outside": [
+   "path",
+   "dependencies"
+  ]
+ },
+ "goNote": "Angezeigte require-Zeilen mit v-Präfix ohne Auflösung der Ersetzungen. direct bezeichnet Zeilen ohne indirect-Kommentar, kein Importnachweis."
+}

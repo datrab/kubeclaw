@@ -1,0 +1,485 @@
+[
+  {
+    "id": "Q5-B04",
+    "lead": "Q5",
+    "ac": "AC-Q5-A12-P006-B04",
+    "sources": [
+      {
+        "path": "skills/buster/engine/test-gates/native-fixture-state.ts",
+        "package": "A12-P006",
+        "oid": "a680d0bdbaee4f1644c7f0b0be72910a73c63e39",
+        "lines": "52-71"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/native-fixture-journal.ts",
+        "package": "A12-P006",
+        "oid": "b81f4f511dbe80a075c2d091d88d1fc0ee4cac63",
+        "lines": "57-76"
+      }
+    ],
+    "links": [
+      "S4-A12-P006-F01"
+    ],
+    "operation": "buster-fixture-readiness.v1 → Journal",
+    "forward": "Admission, Scope und Zeitfenster binden Eingabe vor ready.",
+    "backward": "Persistiertes ready erfordert passed und arithmetische Summe. Kein Veto bei failed grösser null.",
+    "positive": "A12-P006 AC1206-J 1/1/0/0 akzeptiert, falsche Summe abgewiesen.",
+    "negative": "1/0/1/0 ebenso akzeptiert. 0/0/0/0 für Setup gesondert klären. Keine Gatefreigabe abgeleitet.",
+    "judgment": "FINDING",
+    "next": "Q2 Widerspruch vor Speicherung stoppen, Wiederöffnung darf kein Ready zeigen.",
+    "reuse": "IMPROVE Zählerregel, unveränderliche Bindung behalten.",
+    "K": {
+      "K01": "PASS · Journal",
+      "K02": "PASS · Zeitfenster",
+      "K03": "PASS · Validator",
+      "K04": "FINDING · Outcome widerspricht Zahl",
+      "K05": "FINDING · gemeinsame Zählerregel",
+      "K06": "PASS · immutable",
+      "K07": "FINDING · kein Widerspruchscode",
+      "K08": "PASS · Admission-Digest",
+      "K09": "PASS · reservierte Bytes",
+      "K10": "PASS · AC1206-J",
+      "K11": "FINDING · falsches Ready",
+      "K12": "N/A · interner Blob"
+    }
+  },
+  {
+    "id": "Q5-B05",
+    "lead": "Q5",
+    "ac": "AC-Q5-A12-P008-B05",
+    "sources": [
+      {
+        "path": "skills/buster/engine/test-gates/runner.ts",
+        "package": "A12-P008",
+        "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+        "lines": "865-899"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/runner.ts",
+        "package": "A12-P008",
+        "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+        "lines": "1105-1120"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "package": "A12-P007",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "865-916"
+      }
+    ],
+    "links": [
+      "S2-A12-P008-F01"
+    ],
+    "operation": "Runner D → Fixture-Cleanup",
+    "forward": "Promise.race übernimmt fertige Tasks vor finally.",
+    "backward": "Cleanup sieht nur registrierte Fixtures. Äussere quiescent-Schranke sammelt keine vergessenen Task-Ergebnisse ein.",
+    "positive": "AC08-D A12-P008 zwei unabhängige Tasks enden vor Cleanup.",
+    "negative": "Sofortiger Throw in a erzeugt cleanup vor b done. Lokale Methodenprobe, keine echten Leases gelöscht.",
+    "judgment": "FINDING",
+    "next": "Q2 Task b reserviert vor verspäteter Rückkehr. Nach Fehler alle Besitzer erfassen, genau ein Cleanup pro Ressource vor quiescent.",
+    "reuse": "IMPROVE Taskabschluss und Registrierung, Parallelität erhalten.",
+    "K": {
+      "K01": "PASS · Runner",
+      "K02": "PASS · Gruppenlimit",
+      "K03": "PASS · Service",
+      "K04": "FINDING · zwei Endgrenzen",
+      "K05": "FINDING · verteilter Besitz",
+      "K06": "FINDING · spätes Ergebnis",
+      "K07": "FINDING · Ursache ohne Folgezustand",
+      "K08": "PASS · keine Freigabe über Store",
+      "K09": "FINDING · Cleanup zu früh",
+      "K10": "PASS · AC08-D",
+      "K11": "FINDING · b fehlt",
+      "K12": "FINDING · A12-P008 K12 Prüfweg"
+    }
+  },
+  {
+    "id": "Q5-B06",
+    "lead": "Q5",
+    "ac": "AC-Q5-A12-P010-B06",
+    "sources": [
+      {
+        "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+        "package": "A12-P010",
+        "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+        "lines": "74-82"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+        "package": "A12-P010",
+        "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+        "lines": "141-185"
+      },
+      {
+        "path": "contracts/pipeline-test-gate/v1/src/coverage.ts",
+        "package": "A03-P009",
+        "oid": "3a7f85172561c015d3726cfdf7df60b6874f5d8f",
+        "lines": "101-111"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "package": "A12-P010",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "233-261"
+      }
+    ],
+    "links": [
+      "S2-A03-P009-F01",
+      "S3-A12-P010-F01",
+      "Q005"
+    ],
+    "operation": "RemotePlan v1 → gespeicherte Entscheidung → Coverage",
+    "forward": "Import prüft Ergebnisbindung, decide erzeugt Effekte, Ledger liest passed.",
+    "backward": "Vom grünen Check fehlen ohne explizite Skip-Wirkung die ausgeführten Fälle. JUnit hat separate Mindestprüfung.",
+    "positive": "Expliziter skipReason wird skipped, fehlender deklarierter Knoten missing.",
+    "negative": "A03-P009 AC09-C completed mit skipped Outcome und null Fällen, A12-P010 D/E ungeplanter Skip ohne Versuch. Zwei Ursachen, gleicher Diagnosebedarf.",
+    "judgment": "FINDING",
+    "next": "Q2 je Vektor unveränderte Pflicht-ID bis zum Gate führen, null Ausführungen nie als bestanden speichern.",
+    "reuse": "IMPROVE Belegbindung statt neuem Auswerter in ClawDeck.",
+    "K": {
+      "K01": "PASS · Nova entscheidet",
+      "K02": "PASS · effect vor Ledger",
+      "K03": "PASS · Coverage",
+      "K04": "FINDING · Status und Outcome",
+      "K05": "FINDING · Prüfregel übertragen",
+      "K06": "PASS · Import bewahrt Urteil",
+      "K07": "FINDING · passed irreführend",
+      "K08": "PASS · Digest kein Fachbeweis",
+      "K09": "PASS · keine Neuausführung",
+      "K10": "PASS · AC09-C",
+      "K11": "FINDING · falsch grün",
+      "K12": "FINDING · A12-P010 K12"
+    }
+  },
+  {
+    "id": "Q5-B07",
+    "lead": "Q5",
+    "ac": "AC-Q5-A13-P004-B07",
+    "sources": [
+      {
+        "path": "skills/buster/plugins/container-build/src/provider.js",
+        "package": "A13-P004",
+        "oid": "9f794dd1664d2021ccc3ad88fd7ffeff2bf9ad08",
+        "lines": "98-141"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/container-build-runtime.ts",
+        "package": "A12-P004",
+        "oid": "a8fd538fbac77eab3f2910fcec1f87fd93444f2e",
+        "lines": "112-154"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/container-build-runtime.ts",
+        "package": "A12-P004",
+        "oid": "a8fd538fbac77eab3f2910fcec1f87fd93444f2e",
+        "lines": "220-265"
+      },
+      {
+        "path": "tests/verification/contracts/check-pipeline-container-build-recovery.mts",
+        "package": "A22-P084",
+        "oid": "cd189ea9a16a37cce6579049191de9a5c5955855",
+        "lines": "22-49"
+      }
+    ],
+    "links": [
+      "IFR-10-001",
+      "DELIVERY-E2E-001"
+    ],
+    "operation": "build_push_verify → Registry-Manifest",
+    "forward": "canonicalId enthält attemptId, Hash bestimmt Tag. Erst Push, dann Metadaten und Manifest prüfen.",
+    "backward": "Vom immutableImage vorher Manifestbytes und optionalen Header gegen Digest prüfen. Tag wechselt mit Attempt.",
+    "positive": "Gleiche ID erzeugt gleichen Tag. Abweichender Digest bricht Verify ab.",
+    "negative": "Verlust nach Push vor Metadaten lässt Publikation offen. Neuer Attempt kann zweiten Tag erzeugen. Cancel-Test belegt keine Abwesenheit.",
+    "judgment": "BLOCKED",
+    "next": "D1 A13-P004/K06 Q4. Testregistry nach erfolgreichem Push trennen, alten Tag und Manifest abgleichen, keine zweite Publikation vor Klärung.",
+    "reuse": "KEEP Manifestprüfung, VERIFY Retrygrenze.",
+    "K": {
+      "K01": "PASS · Runtime",
+      "K02": "PASS · Digest vor Erfolg",
+      "K03": "PASS · Buildkit und Registry",
+      "K04": "PASS · Tag nicht Digest",
+      "K05": "PASS · Verify isoliert",
+      "K06": "BLOCKED · Push unklar",
+      "K07": "PASS · Mismatch",
+      "K08": "PASS · Argumentliste",
+      "K09": "PASS · Deadline",
+      "K10": "PASS · Cancel nur Teil",
+      "K11": "BLOCKED · Registrystand",
+      "K12": "N/A · interne Tagbildung"
+    }
+  },
+  {
+    "id": "Q5-P07",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P014-P07",
+    "sources": [
+      {
+        "path": "skills/prism/preferences/index.ts",
+        "package": "A15-P014",
+        "oid": "fea35f108d9d94995c64d6388393ffe1b83a2c8d",
+        "lines": "45-89"
+      },
+      {
+        "path": "skills/prism/control/preference-snapshot.ts",
+        "package": "A15-P004",
+        "oid": "6c9c8e0674d0e799d5a804e91eecbcaa1e443897",
+        "lines": "15-38"
+      },
+      {
+        "path": "skills/prism/server/agent-prompt.mjs",
+        "package": "A15-P016",
+        "oid": "353149e72ed141a2f922164ca83120a92ce83861",
+        "lines": "26-31"
+      },
+      {
+        "path": "skills/prism/server/preference-prompt.mjs",
+        "package": "A15-P018",
+        "oid": "aa637424ed3d069f3c0d319a7d780860c3584fd5",
+        "lines": "3-8"
+      }
+    ],
+    "links": [
+      "S2-A15-P014-F01",
+      "S2-A15-P014-F02",
+      "S4-A15-P004-F01",
+      "DOC-AP04-PREFERENCE-001"
+    ],
+    "operation": "prism.preference-event.v1 → generation snapshot → Prompt",
+    "forward": "Filter nach Projekt und Zustimmung, eindeutige Events und Rücknahmen, Halbierung und Projektvorrang.",
+    "backward": "Von generationId zu Projekt, Ziel, referenceTime und effective. Snapshot kann abweichende Projektion konservieren.",
+    "positive": "A15-P014 AC14-R1 Rücknahme und Projektbindung, Duplikat einfach.",
+    "negative": "AC14-R2 dieselbe Evidenz nach 0/180/360 Tagen 1/0.5/0.25, äquivalente Zeitformen 2 bzw. 1.9997. Keine Designwirkung bewiesen.",
+    "judgment": "FINDING",
+    "next": "Fachregel vor Neuprojektion entscheiden. Gleicher Zeitpunkt unabhängig von Offset, historische Generation unverändert abrufbar.",
+    "reuse": "KEEP Generation, IMPROVE Zeitpunkt und Policy ohne stille Neuwertung.",
+    "K": {
+      "K01": "PASS · Projekt",
+      "K02": "PASS · Projektvorrang",
+      "K03": "PASS · Snapshot",
+      "K04": "FINDING · Decay-Regel",
+      "K05": "FINDING · Policy versionieren",
+      "K06": "FINDING · Textmaximum",
+      "K07": "PASS · Zielkonflikt",
+      "K08": "PASS · Consent",
+      "K09": "PASS · Deduplizierung",
+      "K10": "PASS · AC14-R2",
+      "K11": "FINDING · andere Scores",
+      "K12": "FINDING · F01"
+    }
+  },
+  {
+    "id": "Q5-D03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A20-P004-D03",
+    "sources": [
+      {
+        "path": "charts/kubeclaw/values.yaml",
+        "package": "A20-P004",
+        "oid": "4920de71ed2adea7b1e9784f1d95f19805804722",
+        "lines": "129-130"
+      },
+      {
+        "path": "charts/kubeclaw/values.yaml",
+        "package": "A20-P004",
+        "oid": "4920de71ed2adea7b1e9784f1d95f19805804722",
+        "lines": "280-291"
+      },
+      {
+        "path": "charts/kubeclaw/templates/deployment.yaml",
+        "package": "A20-P007",
+        "oid": "d51baea1cec95e197e8e8043e2d815d83429fc7a",
+        "lines": "13"
+      },
+      {
+        "path": "charts/kubeclaw/templates/deployment.yaml",
+        "package": "A20-P007",
+        "oid": "d51baea1cec95e197e8e8043e2d815d83429fc7a",
+        "lines": "1740-1759"
+      },
+      {
+        "path": "skills/nova/core/state/journal.ts",
+        "package": "A07-P006",
+        "oid": "7ada254d9be68d75068aef652c27b009facb183a",
+        "lines": "30-37"
+      },
+      {
+        "path": "skills/nova/core/state/file-mutex.ts",
+        "package": "A07-P006",
+        "oid": "fdb21bad9870a7aeca7791cd556dddd29bcaf003",
+        "lines": "4-24"
+      }
+    ],
+    "links": [
+      "S5-A20-P004-F01"
+    ],
+    "operation": "Helm D → gemeinsames Run-Verzeichnis",
+    "forward": "Default 1, replicaCount wird übernommen, feste Claims pro Release.",
+    "backward": "Lokales flock schützt append-Inode. Keine daraus ableitbare Exklusivität des Prozesses oder des ganzen Runs.",
+    "positive": "A20-P004 AC04-A/C Default ein Writer vorgesehen.",
+    "negative": "Mehrere Repliken mit denselben Volumes renderbar. RWO genügt nicht als Nachweis eines exklusiven Besitzers.",
+    "judgment": "FINDING",
+    "next": "Q4 D1 A20-P004/K08 Failover mit zwei Writer-Kandidaten. Alten Writer nach Übergabe vor jedem Effekt ablehnen.",
+    "reuse": "VERIFY Storage-Semantik vor Übernahme, Inode stabil halten.",
+    "K": {
+      "K01": "PASS · Chart",
+      "K02": "PASS · Override",
+      "K03": "PASS · PVC",
+      "K04": "FINDING · Soll ohne Schranke",
+      "K05": "PASS · ein Eigentümer",
+      "K06": "BLOCKED · Failover",
+      "K07": "PASS · Locktimeout",
+      "K08": "BLOCKED · Mehrfachbesitz",
+      "K09": "PASS · 5s Default",
+      "K10": "PASS · AC04-A/C",
+      "K11": "FINDING · Singleton fehlt",
+      "K12": "FINDING · values Z129 gegen AC04-A"
+    }
+  },
+  {
+    "id": "Q5-D04",
+    "lead": "Q5",
+    "ac": "AC-Q5-A21-P108-D04",
+    "sources": [
+      {
+        "path": "scripts/deploy.sh",
+        "package": "A21-P108",
+        "oid": "f66359488cf0d4d4079d60847e7f0efae02d486c",
+        "lines": "2763-2778"
+      },
+      {
+        "path": "scripts/deploy.sh",
+        "package": "A21-P108",
+        "oid": "f66359488cf0d4d4079d60847e7f0efae02d486c",
+        "lines": "2780-2823"
+      },
+      {
+        "path": "scripts/deploy.sh",
+        "package": "A21-P108",
+        "oid": "f66359488cf0d4d4079d60847e7f0efae02d486c",
+        "lines": "3051-3054"
+      }
+    ],
+    "links": [
+      "S5-A21-P108-F01",
+      "T05-A23-P029-F03"
+    ],
+    "operation": "teardown → persistente Volumes",
+    "forward": "Bestätigung yes führt zum destruktiven Pfad, Abbruch beendet mit 0.",
+    "backward": "Löschliste stammt aus Namespace ohne Besitzerfilter. Exiterfolg allein unterscheidet Abbruch nicht.",
+    "positive": "AC108-B lokale Aufzeichnung erfasst Rest-PVCs, kein Live-Aufruf.",
+    "negative": "Fremder Rest-PVC im selben Namespace ebenfalls ausgewählt. Löschung realer Daten nicht belegt.",
+    "judgment": "FINDING",
+    "next": "Q4 nur Aufzeichnungsdouble mit eigenem und fremdem PVC, fremdes Ziel unberührt, Abbruch unterscheidbar.",
+    "reuse": "IMPROVE Besitzprüfung, explizite Bestätigung erhalten.",
+    "K": {
+      "K01": "PASS · Deploy",
+      "K02": "PASS · yes",
+      "K03": "PASS · kubectl",
+      "K04": "FINDING · Namespace statt Owner",
+      "K05": "FINDING · Übergabe zu breit",
+      "K06": "FINDING · Restore nötig",
+      "K07": "FINDING · Abbruch 0",
+      "K08": "FINDING · Fremdziel",
+      "K09": "FINDING · alle PVC",
+      "K10": "PASS · AC108-B",
+      "K11": "FINDING · Umfang",
+      "K12": "FINDING · A23-P029"
+    }
+  },
+  {
+    "id": "Q5-O05",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P018-O05",
+    "sources": [
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "242-257"
+      },
+      {
+        "path": "charts/kubeclaw/files/ops-mcp/client.mjs",
+        "package": "A20-P005",
+        "oid": "d913effd1cc4054de9e1dd000414c0335cee1887",
+        "lines": "9-39"
+      }
+    ],
+    "links": [
+      "S4-A20-P005-F02"
+    ],
+    "operation": "JSON-RPC 2.0 → CLI",
+    "forward": "nova_control setzt policyFile und bridge-nova voraus. Generischer Client setzt ID 1, SSE sucht passende ID, JSON nur parse.",
+    "backward": "Von CLI-Ausgabe zurück zu result. Keine gleichwertige Prüfung der JSON-Zuordnung.",
+    "positive": "SSE mit ID 1 ausgewählt, error verworfen.",
+    "negative": "AC2005-R fremde ID im JSON-Zweig nicht geprüft. Fehlendes result auch bei SSE mit richtiger ID als undefined möglich. Transporterfolg kein Aktionsbeleg.",
+    "judgment": "FINDING",
+    "next": "Gleiche Antwort als SSE und JSON mit falscher ID und leerem Resultat muss deterministisch scheitern.",
+    "reuse": "IMPROVE ein Antwortvertrag nach beiden Decodern.",
+    "K": {
+      "K01": "PASS · Client",
+      "K02": "PASS · Content-Type",
+      "K03": "PASS · MCP",
+      "K04": "FINDING · zwei Regeln",
+      "K05": "FINDING · gemeinsam prüfen",
+      "K06": "PASS · Timeoutwirkung explizit unbekannt",
+      "K07": "FINDING · kein Pflichtfehler",
+      "K08": "PASS · Tokenformat",
+      "K09": "PASS · 2 MiB und 130000 ms",
+      "K10": "PASS · AC2005-R",
+      "K11": "FINDING · falsche Zuordnung",
+      "K12": "N/A · Wireprüfung"
+    }
+  },
+  {
+    "id": "Q5-O06",
+    "lead": "Q5",
+    "ac": "AC-Q5-A17-P002-O06",
+    "sources": [
+      {
+        "path": "scripts/observability-retirement-plan.mjs",
+        "package": "A17-P002",
+        "oid": "ec5af8678581738ca735c5ec3ca4e8c1103aedb9",
+        "lines": "73-114"
+      },
+      {
+        "path": "scripts/observability-retirement/stores.mjs",
+        "package": "A17-P004",
+        "oid": "14c3dedf18457359919d29f6d05784bef443f2f0",
+        "lines": "96-106"
+      },
+      {
+        "path": "scripts/observability-retirement/stores.mjs",
+        "package": "A17-P004",
+        "oid": "14c3dedf18457359919d29f6d05784bef443f2f0",
+        "lines": "147-174"
+      }
+    ],
+    "links": [
+      "S5-A17-P004-F01",
+      "S5-A17-P004-F03",
+      "PCR-OBS-002"
+    ],
+    "operation": "observability-retirement-plan.v1 → Inventar",
+    "forward": "Nicht ausführbarer Plan mit releaseBytes 0. Jobdatei hat Vorrang vor records/store.json.",
+    "backward": "Von Job und Cursor zurück zum Store. Admission belegt nicht den letzten Leser.",
+    "positive": "A17-P004 M alt allein uncertain, neu allein completed.",
+    "negative": "Gemischt nur neuer Job, Warnung über alten fehlt. Kein Löschbeleg. T lässt Verbraucherquittung offen.",
+    "judgment": "FINDING",
+    "next": "Duale Fixture, Neustart nach Teilprojektion. Beide Jobs oder explizite Sperre, alle Leser bis zum letzten Cursor belegen.",
+    "reuse": "REFACTOR Layoutauswahl, keine Entfernung bis Leser und Rückweg belegt.",
+    "K": {
+      "K01": "PASS · Plan",
+      "K02": "PASS · neu vor alt",
+      "K03": "PASS · mehrere Stores",
+      "K04": "FINDING · Mischung",
+      "K05": "FINDING · explizite Wahl",
+      "K06": "BLOCKED · PCR-OBS-002",
+      "K07": "FINDING · Warnung fehlt",
+      "K08": "PASS · kein Vollzug",
+      "K09": "PASS · Budget",
+      "K10": "PASS · M und T",
+      "K11": "FINDING · Altjob fehlt",
+      "K12": "FINDING · Tests F03"
+    }
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "Q5-X01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A16-P005-X01",
+    "sources": [
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "package": "A16-P005",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "188-205"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "package": "A16-P005",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "231-236"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "package": "A16-P005",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "270-275"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-cleanup.ts",
+        "package": "A16-P004",
+        "oid": "e8eb4a55d1a514af6738720073972cd5779a95f3",
+        "lines": "7-15"
+      }
+    ],
+    "links": [
+      "S4-A16-P005-F01"
+    ],
+    "operation": "OpenClaw sessions_spawn an D → Startabstand",
+    "forward": "Pro Dispatch neuer Wrapper für Abortkontext. WeakMap davon abhängig.",
+    "backward": "Vom Gateway-Start zurück zum Kontext und Endpoint. Gleicher Controller kann verschiedene Queues nutzen.",
+    "positive": "A16-P005 AC165-P gleicher Wrapper bei 50 ms ergibt 51 ms.",
+    "negative": "Zwei Wrapper 0 ms im Modell. Keine Messung am Gateway.",
+    "judgment": "FINDING",
+    "next": "Zwei Aufträge desselben Controllers parallel, getrennt abbrechbar und gemessene Startdifferenz mindestens Soll.",
+    "reuse": "IMPROVE Limiterlebensdauer, Abbruch getrennt halten.",
+    "K": {
+      "K01": "PASS · Adapter",
+      "K02": "PASS · Wrapper vor Controller",
+      "K03": "PASS · Gateway",
+      "K04": "FINDING · zwei Queues",
+      "K05": "FINDING · Lebensdauer",
+      "K06": "FINDING · nur instanzlokal",
+      "K07": "PASS · Abortprüfung",
+      "K08": "BLOCKED · D2 A16-P004/K08",
+      "K09": "FINDING · Abstand",
+      "K10": "PASS · AC165-P",
+      "K11": "FINDING · gleichzeitig",
+      "K12": "FINDING · README 17–20"
+    }
+  },
+  {
+    "id": "Q5-X02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A16-P005-X02",
+    "sources": [
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-session.ts",
+        "package": "A16-P005",
+        "oid": "34ab90ad2ee0daff9e9dbc22d747834b09a08f04",
+        "lines": "73-94"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-session.ts",
+        "package": "A16-P005",
+        "oid": "34ab90ad2ee0daff9e9dbc22d747834b09a08f04",
+        "lines": "150-164"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-session.ts",
+        "package": "A16-P005",
+        "oid": "34ab90ad2ee0daff9e9dbc22d747834b09a08f04",
+        "lines": "194-218"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "package": "A16-P005",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "40-48"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "package": "A16-P005",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "lines": "295-305"
+      }
+    ],
+    "links": [
+      "S4-A16-P005-F02"
+    ],
+    "operation": "Session-Reattach D → Collector-Abschluss",
+    "forward": "Registrierung bindet Label und IDs, setzt expectedModel auch ohne Messwert.",
+    "backward": "Collector sucht per runId und gibt identity.model weiter. Normalpolling prüft stärker.",
+    "positive": "AC165-M falsche Run-ID ergibt unknown, expliziter Modellkonflikt bei Registrierung scheitert.",
+    "negative": "Fremde Session und Modell bei gleicher Run-ID im Collector können als Sollmodell durchgehen.",
+    "judgment": "FINDING",
+    "next": "D2 Testgateway ohne Modell und mit Fremdsession. Unbeobachtetes Modell unbekannt, Konflikt muss Abschluss sperren.",
+    "reuse": "IMPROVE beobachtete Identität getrennt halten, keine fingierte Modellmetrik.",
+    "K": {
+      "K01": "PASS · Adapter",
+      "K02": "FINDING · Soll statt Ist",
+      "K03": "PASS · Collector",
+      "K04": "FINDING · zwei Identitäten",
+      "K05": "FINDING · ein Abgleich",
+      "K06": "FINDING · Reattach",
+      "K07": "FINDING · Fehler ohne Run",
+      "K08": "BLOCKED · D2 Rollen",
+      "K09": "PASS · Pollgrenze",
+      "K10": "PASS · AC165-M",
+      "K11": "FINDING · Modell ungesichert",
+      "K12": "FINDING · Test erwartet Soll"
+    }
+  },
+  {
+    "id": "Q5-X03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A16-P004-X03",
+    "sources": [
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-result.ts",
+        "package": "A16-P004",
+        "oid": "3ffbe7069c41287efba804c2e701dd7bc3e6695c",
+        "lines": "48-128"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/result-persistence.ts",
+        "package": "A16-P005",
+        "oid": "d1816884c166e0c143bb72507e701c1ca792f34a",
+        "lines": "45-96"
+      }
+    ],
+    "links": [
+      "S5-A16-P004-F03"
+    ],
+    "operation": "Lokales Ergebnis an D → Repository und Transkript-Digest",
+    "forward": "terminalOnly vor Remote vor lokal. Bei fehlender Datei kann letzte Assistant-History gespeichert werden.",
+    "backward": "Vom Digest zum importierten Inhalt. Lokaler Pfad lässt runId beim History-Aufruf zur Textauswahl weg.",
+    "positive": "A16-P004 H und T korrekter Run lesbar, terminalOnly verwirft old.",
+    "negative": "Lokaler Fallback akzeptiert old und legt Datei an. Idempotente Publikation schützt nicht vor falschem Erstwert.",
+    "judgment": "FINDING",
+    "next": "Q2 gleiche alte Nachricht gegen beide Pfade, keine Publikation, kein grünes Resultat.",
+    "reuse": "IMPROVE ein Identitätsvertrag vor Persistenz, exklusive Datei erhalten.",
+    "K": {
+      "K01": "PASS · Adapter",
+      "K02": "PASS · terminalOnly zuerst",
+      "K03": "PASS · History",
+      "K04": "FINDING · Run optional",
+      "K05": "FINDING · Prüfung vereinheitlichen",
+      "K06": "FINDING · falscher Erstwert",
+      "K07": "FINDING · kein Konflikt",
+      "K08": "FINDING · fremder Run",
+      "K09": "PASS · History 1",
+      "K10": "PASS · H/T",
+      "K11": "FINDING · Digest über falschen Inhalt",
+      "K12": "FINDING · README A16-P004"
+    }
+  },
+  {
+    "id": "Q5-X04",
+    "lead": "Q5",
+    "ac": "AC-Q5-A22-P077-X04",
+    "sources": [
+      {
+        "path": "tests/fixtures/repair-budget/plugin/stage.mjs",
+        "package": "A22-P077",
+        "oid": "1c7ae214b8f1420db086ce9a6c1e0c9f304d3d7e",
+        "lines": "6-26"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "package": "A08-P003",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "82-96"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "package": "A08-P003",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "113-140"
+      }
+    ],
+    "links": [
+      "S6-R5-B02"
+    ],
+    "operation": "Fixture stage-result.v2 → Git → artifacts.write",
+    "forward": "Source erhöht Version und committet vor Aufruf, sofern nicht als Sonderretry markiert.",
+    "backward": "Vom zweiten passed zurück zur Revision und Git-Historie. Artefaktkey wechselt je Attempt.",
+    "positive": "repair.mjs erster Commit vorhanden, zweiter Ergebnisverweis lesbar. A22-P077 K11 PASS nur Referenz.",
+    "negative": "Nach simuliertem Antwortverlust und explizitem zweitem Aufruf Source 1 und Source 2, Endstatus passed. Kein produktiver Autoretry. S6 R5-B10 und AC-R7-077 getrennte Bestätigung.",
+    "judgment": "FINDING",
+    "next": "Q1/Q2 gleiche Absicht nach Timeout über unveränderte Git-Historie abgleichen. Nur ein neuer Commit, beide Attempts sichtbar.",
+    "reuse": "KEEP als Regression für einmalige Wirkung, keine produktive Strategie ableiten.",
+    "K": {
+      "K01": "PASS · Fixture",
+      "K02": "PASS · Modus source",
+      "K03": "PASS · Git und Artifact",
+      "K04": "FINDING · kein Abgleich",
+      "K05": "PASS · lokale Fixture",
+      "K06": "FINDING · zweiter Commit",
+      "K07": "PASS · Gitlog",
+      "K08": "PASS · Wegwerf-Repo",
+      "K09": "FINDING · Mehrarbeit",
+      "K10": "PASS · repair.mjs",
+      "K11": "FINDING · passed trotz zwei Commits",
+      "K12": "N/A · Test ohne Bedienvertrag"
+    }
+  }
+]

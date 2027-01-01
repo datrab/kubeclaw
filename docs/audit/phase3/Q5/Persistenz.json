@@ -1,0 +1,522 @@
+[
+  {
+    "id": "Q5-P01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P017-P01",
+    "sources": [
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "797-816"
+      },
+      {
+        "path": "skills/prism/storage/artifacts.ts",
+        "package": "A15-P020",
+        "oid": "82fb8ac096f7d5838c059099410f4f7f69594cf7",
+        "lines": "39-68"
+      },
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "935-940"
+      }
+    ],
+    "links": [
+      "IFR-26-001"
+    ],
+    "operation": "Prism artifact:sha256 → Baseline → GET",
+    "forward": "put kopiert Bytes vor await, fsync und Link vor SQL-Referenz.",
+    "backward": "Von GET zum Hashpfad, erneute Prüfung der Bytes. Baselinezeile allein garantiert keine Datei.",
+    "positive": "proben.mjs P01 acht gleichzeitige Writes, eine ID, nach Eingabemutation abc.",
+    "negative": "Manipulierte Datei bei Lesen und erneutem put abgelehnt, entfernte Datei ENOENT. Kein SQL-Commit getestet.",
+    "judgment": "PASS",
+    "next": "Nach Link vor INSERT abbrechen, verwaistes Objekt erkennen und erst nach vollständiger Referenzprüfung freigeben.",
+    "reuse": "KEEP Inhaltsprüfung auch bei EEXIST, sonst falsche Baseline.",
+    "K": {
+      "K01": "PASS · Store",
+      "K02": "PASS · Bytes vor ID",
+      "K03": "PASS · fsync und Link",
+      "K04": "PASS · eine Digestprüfung",
+      "K05": "PASS · kleine Objekt-API",
+      "K06": "PASS · paralleles put",
+      "K07": "PASS · CORRUPT",
+      "K08": "PASS · private Datei, keine Nutzerfreigabe",
+      "K09": "PASS · pending entfernt",
+      "K10": "PASS · P01",
+      "K11": "PASS · GET geprüft",
+      "K12": "PASS · A15-P020 K12 für Datenpfad"
+    }
+  },
+  {
+    "id": "Q5-P02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P017-P02",
+    "sources": [
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "128-134"
+      },
+      {
+        "path": "skills/prism/control/native-operation.ts",
+        "package": "A15-P004",
+        "oid": "fde485b9a29fd95d0f45705044fb912fedb0077f",
+        "lines": "12-30"
+      },
+      {
+        "path": "skills/prism/control/native-operation-store.ts",
+        "package": "A15-P004",
+        "oid": "65b0ad59c2eba031f829db7e0bf4790dfb3ce64f",
+        "lines": "17-68"
+      },
+      {
+        "path": "skills/prism/control/worker-operation-transport.ts",
+        "package": "A15-P005",
+        "oid": "7c9aefaafa9cb0075fb086b9cb422156ec880fb2",
+        "lines": "8-35"
+      },
+      {
+        "path": "skills/prism/control/worker-evidence.ts",
+        "package": "A15-P005",
+        "oid": "740bf33df8a052c2f2180f52d742c81f63e61ecf",
+        "lines": "6-32"
+      }
+    ],
+    "links": [
+      "PRISM-LEASE-PROFILE-001"
+    ],
+    "operation": "Prism native v3 → engine_operation → hydrierte Werte",
+    "forward": "Key unter advisory lock reservieren, ursprünglichen Attempt senden, gebundenes Resultat vor Hydration speichern.",
+    "backward": "completed_at nur bei passender executionId und completed. Cache wieder durch Artefaktleser. Frische Transportnonce ist keine neue Ausführungs-ID.",
+    "positive": "Bei gespeicherter Antwort ruft der Zweig nur hydrate und complete auf. Alter vollständiger Cache separat geprüft.",
+    "negative": "Anderer Digest verweigert, alter offener Satz ohne Attempt verlangt Klärung. Bei Antwortverlust vor Ergebnis können zwei Aufrufe denselben Attempt senden.",
+    "judgment": "BLOCKED",
+    "next": "W01 und QA-Rückprobe. Zwei konkurrierende Control-Prozesse, Verlust vor record und nach record. Genau ein Worker-Effekt und gleiche Bytes bei beiden Lesern. Transportdouble belegt keine Hostwirkung.",
+    "reuse": "KEEP ursprünglichen Umschlag und Cache, VERIFY Hostdeduplizierung.",
+    "K": {
+      "K01": "PASS · Control",
+      "K02": "PASS · persistiert vor Vorschlag",
+      "K03": "PASS · Worker-Transport",
+      "K04": "PASS · Legacy pending abgewiesen",
+      "K05": "PASS · Hydration getrennt",
+      "K06": "BLOCKED · Host D1",
+      "K07": "PASS · Konfliktcode",
+      "K08": "PASS · Requestbindung",
+      "K09": "PASS · Bytegrenze",
+      "K10": "PASS · QA A15-P005",
+      "K11": "BLOCKED · Wirkung offen",
+      "K12": "N/A · interne Hydration ohne CLI"
+    }
+  },
+  {
+    "id": "Q5-P03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P016-P03",
+    "sources": [
+      {
+        "path": "skills/prism/server/agent-reconciliation-routes.ts",
+        "package": "A15-P016",
+        "oid": "35834cc0da04ac6cd8685b17b3576b7968a611fa",
+        "lines": "10-41"
+      },
+      {
+        "path": "skills/prism/control/agent-reconciliation.ts",
+        "package": "A15-P004",
+        "oid": "e315c7a0e97c701a217ba7320ecea0e9dea0b273",
+        "lines": "26-65"
+      },
+      {
+        "path": "skills/prism/server/database-roles.ts",
+        "package": "A15-P017",
+        "oid": "c7cbb45a81c4e666e704b9172cae3e6e7d1f9b70",
+        "lines": "48-64"
+      }
+    ],
+    "links": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "operation": "Prism SQL 018 → needs_nova → accepted",
+    "forward": "Vertrauenswürdiger Actor, gelesene Evidenz und explizite Entscheidung vor Transaktion. Sperre mit Admission geteilt.",
+    "backward": "Von attempt_number zurück zum archivierten früheren Job, fence und outcomeDigest. Entscheidungs-ID plus Akteur und Inhalt bestimmen Replay.",
+    "positive": "Bei weiterhin lesbaren Belegobjekten kehrt die gleiche Entscheidung vor UPDATE zurück. Quelle und konkurrierende Session vorher geprüft bei Neuanlage.",
+    "negative": "Fremde Entscheidung, geänderte Quelle oder vorhandenes Resultat sperren. Existenz einer Datei belegt externen Stillstand nicht.",
+    "judgment": "PASS",
+    "next": "Q1 vor Retry Prozessende und Zielzustand nachweisen. Zwei parallele Entscheidungen dürfen nur eine neue Versuchsnummer erzeugen.",
+    "reuse": "KEEP explizite Autorisierung und Historie, kein Ablauf als Ersatz für Abgleich.",
+    "K": {
+      "K01": "PASS · hostseitiger Actor",
+      "K02": "PASS · Replay vor Wechsel",
+      "K03": "PASS · DB und Datei",
+      "K04": "PASS · gemeinsame Sperre",
+      "K05": "PASS · Retry separat",
+      "K06": "PASS · Transaktion",
+      "K07": "PASS · STALE und BUSY",
+      "K08": "PASS · Audit-Revoke",
+      "K09": "PASS · 64 KiB",
+      "K10": "PASS · Gegenpfade 27-65",
+      "K11": "PASS · keine Freigabe mit Resultat",
+      "K12": "N/A · nur SQL-Entscheidung"
+    }
+  },
+  {
+    "id": "Q5-P04",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P017-P04",
+    "sources": [
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "421-429"
+      },
+      {
+        "path": "skills/prism/storage/index.ts",
+        "package": "A15-P020",
+        "oid": "fc2c62bbccebc13085a08bb8aed8cd1f5998434f",
+        "lines": "240-260"
+      },
+      {
+        "path": "skills/prism/storage/index.ts",
+        "package": "A15-P020",
+        "oid": "fc2c62bbccebc13085a08bb8aed8cd1f5998434f",
+        "lines": "294-332"
+      },
+      {
+        "path": "docs/understand/prism-data.md",
+        "package": "A23-P068",
+        "oid": "a523785594b16a8154a4c2eb3b8a80c49a617b08",
+        "lines": "323-324"
+      }
+    ],
+    "links": [],
+    "operation": "POST restore → neue design_revision an D",
+    "forward": "Quelle nach Dokument und Revision lesen. Aktueller Kopf wird je Aufruf erneut zur erwarteten Basis.",
+    "backward": "Vom neuen Kopf zurück über parent und revision.restored zur Quelle. CAS schützt nur den einzelnen Aufruf.",
+    "positive": "restore.mjs ab Revision 3 wird 4 angelegt. Fremde Quelle und stale replace abgelehnt.",
+    "negative": "Q5-P04 identischer zweiter Aufruf nach ignorierter Antwort erzeugt 5. SQL-Double, kein automatischer HTTP-Retry belegt. Bewusst erneuter Restore bleibt legitim.",
+    "judgment": "FINDING",
+    "next": "Phase 5 Entscheidung über absichtliche Wiederholung. Nach verlorener Antwort Kopf und Operation lesen, Replay derselben Absicht darf keine zweite Revision erzeugen, neuer Auftrag schon.",
+    "reuse": "IMPROVE Absichtsbindung, neue Revision statt Überschreiben erhalten.",
+    "K": {
+      "K01": "PASS · Repository",
+      "K02": "PASS · aktueller Kopf gewinnt",
+      "K03": "PASS · POST und SQL",
+      "K04": "PASS · replace verwendet",
+      "K05": "PASS · Absicht am Aufruf klären",
+      "K06": "FINDING · kein Replaybezug",
+      "K07": "PASS · revision conflict",
+      "K08": "PASS · Dokumentbindung",
+      "K09": "FINDING · zusätzliche Revision",
+      "K10": "PASS · restore.mjs",
+      "K11": "FINDING · zwei Wirkungen möglich",
+      "K12": "PASS · A15-P020 AC20-T2"
+    }
+  },
+  {
+    "id": "Q5-P05",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P017-P05",
+    "sources": [
+      {
+        "path": "skills/prism/server/migrate.ts",
+        "package": "A15-P017",
+        "oid": "147ea44aaebe392c4b1b817408f1bf3b304c3051",
+        "lines": "1-8"
+      },
+      {
+        "path": "skills/prism/storage/index.ts",
+        "package": "A15-P020",
+        "oid": "fc2c62bbccebc13085a08bb8aed8cd1f5998434f",
+        "lines": "21-74"
+      },
+      {
+        "path": "skills/prism/storage/migrations/009_corpus_source_evidence.sql",
+        "package": "A15-P020",
+        "oid": "6a2b9113d6d2d17517b2f2a86cbd87507c3d731d",
+        "lines": "1-6"
+      }
+    ],
+    "links": [
+      "S3-A15-P020-F01",
+      "S5-A15-P021-F02"
+    ],
+    "operation": "Prism Migration 001–019 → Struktur",
+    "forward": "Preprovisioned verlangt Schemaeigner. Transaktionssperre, sortierte Dateien, Name entscheidet.",
+    "backward": "Vom Feld source_content_digest zurück zu 009. Ledger prüft weder Feld noch SQL-Inhalt.",
+    "positive": "A15-P020 AC20-D 19 Einträge nach Wiederholung und Kopie.",
+    "negative": "Nach Wegfall der Spalte 009 bei vorhandenem Namen kein erneutes ALTER und keine Driftmeldung. Keine Behauptung realen Datenverlusts.",
+    "judgment": "FINDING",
+    "next": "Q4 Datenkopie mit alter und aktueller Struktur vor Umschaltung. Pflichtspalten, Indizes und Leser müssen passen oder Migration stoppen.",
+    "reuse": "IMPROVE Postconditions, atomare Migration behalten.",
+    "K": {
+      "K01": "PASS · Migrator",
+      "K02": "PASS · Name gewinnt",
+      "K03": "PASS · Dateien und Ledger",
+      "K04": "FINDING · Schema driftet",
+      "K05": "PASS · ein Migrator",
+      "K06": "FINDING · Drift bleibt",
+      "K07": "FINDING · keine Meldung",
+      "K08": "PASS · Owner geprüft",
+      "K09": "PASS · advisory lock",
+      "K10": "PASS · AC20-D",
+      "K11": "FINDING · fehlende Spalte",
+      "K12": "FINDING · Liste A15-P021"
+    }
+  },
+  {
+    "id": "Q5-P06",
+    "lead": "Q5",
+    "ac": "AC-Q5-A20-P013-P06",
+    "sources": [
+      {
+        "path": "charts/prism/templates/_backup-job.tpl",
+        "package": "A20-P013",
+        "oid": "b137d90aa7070d54e827e1d55c549b9c0df69bb6",
+        "lines": "1-68"
+      },
+      {
+        "path": "charts/prism/files/prism-backup.sh",
+        "package": "A20-P012",
+        "oid": "9253633f8547dd168869149b26d5aea755c0253f",
+        "lines": "64-137"
+      },
+      {
+        "path": "charts/prism/files/prism-backup.sh",
+        "package": "A20-P012",
+        "oid": "9253633f8547dd168869149b26d5aea755c0253f",
+        "lines": "147-189"
+      },
+      {
+        "path": "docs/understand/prism-data.md",
+        "package": "A23-P068",
+        "oid": "a523785594b16a8154a4c2eb3b8a80c49a617b08",
+        "lines": "678"
+      },
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "935-940"
+      }
+    ],
+    "links": [
+      "S6-R6-F01",
+      "S1-A20-P012-F01",
+      "IFR-26-001"
+    ],
+    "operation": "prism-db-artifacts-v1 → database-proof → Objektleser",
+    "forward": "Dump und existierende Dateien mit Index, Prüfsummen, Staging und Umbenennung. SQL-Probe lädt eigene DB.",
+    "backward": "Von GET muss jede aktive Referenz zu einem Objekt führen. Index entsteht aus vorgefundenen Dateien, keine Ableitung aus SQL.",
+    "positive": "A15-P020 AC20-D Kopie plus Objekt ergibt example. P01 erkennt beschädigte Bytes.",
+    "negative": "S6 AC-R6-A15-P017-K06 fehlendes Objekt vor Backup bleibt trotz SQL-Erfolg unsichtbar. Sperrkonflikt unpräzise.",
+    "judgment": "FINDING",
+    "next": "Q4 in leerem Ziel jedes referenzierte Objekt nach Projekten zählen und lesen, Hash und Länge vergleichen. Fehlendes Objekt muss Freigabe stoppen, Staging nie wählen.",
+    "reuse": "IMPROVE Abgleich statt zweiter Dateiliste. SQL und Objektgruppe gemeinsam erhalten.",
+    "K": {
+      "K01": "PASS · Job",
+      "K02": "PASS · final vor stage",
+      "K03": "PASS · Dump und CAS",
+      "K04": "FINDING · Index nicht Referenzmenge",
+      "K05": "FINDING · Leservertrag fehlt",
+      "K06": "FINDING · unvollständig",
+      "K07": "FINDING · Lockdiagnose",
+      "K08": "PASS · separate Proof-DB",
+      "K09": "PASS · Zeit und Volumen",
+      "K10": "PASS · S6 und P01",
+      "K11": "FINDING · SQL positiv trotz Lücke",
+      "K12": "PASS · prism-data.md Z678 grenzt Restore ein"
+    }
+  },
+  {
+    "id": "Q5-C03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P018-C03",
+    "sources": [
+      {
+        "path": "skills/prism/server/product-decisions.ts",
+        "package": "A15-P018",
+        "oid": "1d55a6141909ca161bb447ff6f62169f001efdaa",
+        "lines": "9-39"
+      },
+      {
+        "path": "skills/prism/storage/product-decisions.ts",
+        "package": "A15-P020",
+        "oid": "f6848da6655ef1db42912c2a83beb6640ab2fa16",
+        "lines": "9-29"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/demo-product.go",
+        "package": "A20-P015",
+        "oid": "9f5d68c2a5d1415670a02c992d3a4d9e134b7641",
+        "lines": "276-339"
+      },
+      {
+        "path": "cmd/buster-namespace-controller/demo-product.go",
+        "package": "A20-P015",
+        "oid": "9f5d68c2a5d1415670a02c992d3a4d9e134b7641",
+        "lines": "429-434"
+      },
+      {
+        "path": "skills/prism/server/product-decisions.ts",
+        "package": "A15-P018",
+        "oid": "1d55a6141909ca161bb447ff6f62169f001efdaa",
+        "lines": "56-86"
+      },
+      {
+        "path": "skills/prism/storage/migrations/015_product_decisions.sql",
+        "package": "A15-P021",
+        "oid": "1cb0c9bf6a89c692f270665cd832f6028c25f5cd",
+        "lines": "1-17"
+      },
+      {
+        "path": "skills/prism/server/database-roles.ts",
+        "package": "A15-P017",
+        "oid": "c7cbb45a81c4e666e704b9172cae3e6e7d1f9b70",
+        "lines": "48-64"
+      }
+    ],
+    "links": [
+      "S5-A15-P021-F01",
+      "S5-A15-P027-F01",
+      "S3-A20-P015-F01"
+    ],
+    "operation": "demo-product-decision-receipt.v1 → Verlängerung und SQL",
+    "forward": "Prism speichert Intent vor Versand, Status vor Wiederholung desselben Umschlags. Controller prüft UID und bestehende Entscheidung vor neuer Frist.",
+    "backward": "Von gespeicherter Quittung über exakten Vergleich zu Lease und Entscheidung, PATCH mit Version und Readback. Keine Ready-Quittung.",
+    "positive": "AC15-B A20-P015 nach Antwortverlust eine Verlängerung im Modell. Bei gleichem Digest Replay.",
+    "negative": "Andere Actor- oder Intentbindung verweigert, Controllerfehler 409. Bei jedem Statusfehler erneuter Versand desselben Umschlags, ungeklärt bei Prism 202 pending, lokale Autorisierungsablehnung 403. Bootstrap gewährt breitere Rechte als Journalablauf verlangt.",
+    "judgment": "FINDING",
+    "next": "Q4 Rollen nach Bootstrap und Migration gegen reale Schreibmatrix prüfen. Kein Ändern alter Receipts, nach Antwortverlust exakt eine Verlängerung.",
+    "reuse": "KEEP Statusabgleich, IMPROVE Rollenkonsistenz. Ohne Historie droht Mehrfachverlängerung.",
+    "K": {
+      "K01": "PASS · Prism und Controller",
+      "K02": "PASS · Receipt vor Frist",
+      "K03": "PASS · SQL und API",
+      "K04": "FINDING · Grantkonflikt",
+      "K05": "PASS · ein Intent",
+      "K06": "PASS · Readback",
+      "K07": "PASS · uncertain",
+      "K08": "FINDING · Bootstrap",
+      "K09": "PASS · begrenzte Historie",
+      "K10": "FINDING · Negativtest unspezifisch",
+      "K11": "PASS · exakter Vergleich",
+      "K12": "FINDING · Subjektliste A20-P015 K12"
+    }
+  },
+  {
+    "id": "Q5-D01",
+    "lead": "Q5",
+    "ac": "AC-Q5-A21-P118-D01",
+    "sources": [
+      {
+        "path": "scripts/render-postgresql-recovery.mjs",
+        "package": "A21-P118",
+        "oid": "3536c38599287c4052dccc212b147ba9e145d934",
+        "lines": "63-82"
+      },
+      {
+        "path": "scripts/render-postgresql-recovery.mjs",
+        "package": "A21-P118",
+        "oid": "3536c38599287c4052dccc212b147ba9e145d934",
+        "lines": "113-119"
+      },
+      {
+        "path": "scripts/postgresql-recovery.sh",
+        "package": "A21-P112",
+        "oid": "285ee3ed1792b86ca55bb0b8f1b381eb56aab403",
+        "lines": "66-92"
+      },
+      {
+        "path": "scripts/postgresql-recovery.sh",
+        "package": "A21-P112",
+        "oid": "285ee3ed1792b86ca55bb0b8f1b381eb56aab403",
+        "lines": "128-195"
+      },
+      {
+        "path": "tests/verification/deployment/postgresql-recovery-native.mts",
+        "package": "A22-P101",
+        "oid": "9b491c1301a58664072f825a1fcaf4fd1ecfe755",
+        "lines": "130-154"
+      }
+    ],
+    "links": [
+      "S6-R6-F02"
+    ],
+    "operation": "LiteLLM PostgreSQL Recovery an D → Zielbestand",
+    "forward": "CronJob bindet PVC ReadWriteOnce und Skript. flock vor Mutation, stage vor mv.",
+    "backward": "Rückwärts von restauriertem Inhalt zu ausgewählter Serverversion, Archiv und Checksumme. RWO ergibt keine RWOP-Garantie.",
+    "positive": "A22-P101 AC101-D Vergleich der konkreten Paare, erfolgreiche Kontrollen 17.10 und 17.11 laut S6.",
+    "negative": "17.12 → 18.6 scheitert an pg_attver. Major allein unzureichend, kein durchgeführter Volume-Failover.",
+    "judgment": "BLOCKED",
+    "next": "D3 A21-P118/K06 Q4. Zwei Writer und Abbruch vor mv auf Testvolume, letzter vollständiger Stand und fachlicher Leser müssen übereinstimmen. D02 getrennt.",
+    "reuse": "VERIFY konkretes Versionspaar und Exklusivität, Staging erhalten.",
+    "K": {
+      "K01": "PASS · Backupjob",
+      "K02": "PASS · explizite Version",
+      "K03": "PASS · PVC und Skript",
+      "K04": "PASS · kein Prism-Format",
+      "K05": "PASS · getrennte Policy",
+      "K06": "BLOCKED · Volume",
+      "K07": "PASS · BUSY",
+      "K08": "BLOCKED · Writer",
+      "K09": "PASS · Budget",
+      "K10": "PASS · AC101-D",
+      "K11": "FINDING · Version reicht nicht",
+      "K12": "PASS · A21-P118 K12"
+    }
+  },
+  {
+    "id": "Q5-D02",
+    "lead": "Q5",
+    "ac": "AC-Q5-A20-P036-D02",
+    "sources": [
+      {
+        "path": "my-values/infra/registry-local.yaml",
+        "package": "A20-P036",
+        "oid": "63498804295449e7419efeee0c4993af02ec1468",
+        "lines": "1-12"
+      },
+      {
+        "path": "scripts/render-registry-local.mjs",
+        "package": "A21-P118",
+        "oid": "0776f7d157bf673481ace89057ec4552eb4f6903",
+        "lines": "30-68"
+      },
+      {
+        "path": "gitops/platform/registry-local/resources.yaml",
+        "package": "A20-P027",
+        "oid": "62a3eb11e4bbdd9da9ac5f589ab77de26c26e7e5",
+        "lines": "1-32"
+      }
+    ],
+    "links": [
+      "S1-A20-P027-F01",
+      "S3-A20-P036-F02"
+    ],
+    "operation": "Registry-PVC → Renderer an D",
+    "forward": "Lokale Vorgabe ReadWriteOncePod, Renderer kontrolliert genau einen Modus.",
+    "backward": "Von exklusiver Pod-Bindung zum CSI und tatsächlich ausgewählten Backend. Nicht aus dem PostgreSQL-Renderer ableitbar.",
+    "positive": "A21-P118 Renderkontrolle akzeptiert RWOP unter passender Auswahl.",
+    "negative": "RWO abgewiesen. Flüchtige Auswahl erhält durch alternative Registry-Datei keine Persistenz.",
+    "judgment": "BLOCKED",
+    "next": "Q4 D3 A21-P118/K06. Ausgewählten PVC nachweisen, zwei Pods konkurrieren, kein überlappender Writer, bekannte Digests nach Neustart lesbar. Render allein genügt nicht.",
+    "reuse": "VERIFY Auswahl und Rückweg vor Abbau.",
+    "K": {
+      "K01": "PASS · Renderer",
+      "K02": "PASS · gewählte Values",
+      "K03": "PASS · CSI",
+      "K04": "FINDING · alternative Pflege",
+      "K05": "PASS · ein Modus",
+      "K06": "BLOCKED · Volume",
+      "K07": "PASS · Validierung",
+      "K08": "BLOCKED · Schreiber",
+      "K09": "PASS · Kapazität",
+      "K10": "PASS · A21-P118",
+      "K11": "BLOCKED · effektive Wahl",
+      "K12": "PASS · Kommentar RWOP"
+    }
+  }
+]

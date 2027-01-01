@@ -1,0 +1,15 @@
+Prioritaet,Vertrag,Vorbedingung,Fehlerzeitpunkt,Wiederanlauf,Abnahmekriterium
+P1,Q6-C01,Versionierter lokaler Auftrag ohne aktive Adapter,Leerer Operand vor Dispatch,Modus mit eindeutigem Ziel wiederholen,Erster Versuch lehnt ohne Start ab und zweiter erzeugt genau eine gültige Datei
+P1,Q6-R01,Zwei bereinigte Rollen und persistiertes Workspace-Volume,Rollout bei bestehender Altdatei,Mit und ohne Projektion erneut starten,Gelesene Digests und effektive Identität je Sitzung stimmen mit beabsichtigtem Kontext überein
+P1,Q6-R04,Gebundener Forge-Versuch mit fachlicher Blockade,Transport erfolgreich und Antwort vor Speicherung verloren,Gleiches Subject und Revision abgleichen,Fachgrund bleibt erhalten und keine doppelte Integration
+P1,Q6-R15,Isolierte Buster-Diagnose mit autorisiertem Lesefall,Rechteentzug vor optionaler Diagnose,Diagnose separat wiederholen,Verweigerung nachgewiesen und ursprünglicher Fehler unverändert sichtbar
+P1,Q6-R14,Versionierte Pflichtprüfung,Skip oder advisory_failure vor Gate,Ohne neue Modellentscheidung anhand Originalplan auswerten,Kein Pflicht-PASS ohne passenden Nachweis
+P1,Q6-D16,Fiktive Claims unterschiedlicher Besitzer,Abbruch vor Zustimmung oder nach erstem Claim,Restbestand neu lesen,Fremder Claim unverändert und kein falscher Erfolg
+P1,Q6-D18,Terminaler Job mit unbestätigtem Ergebnis,Antwort vor ACK verlieren und Frist überqueren,Receipt und tatsächlichen Payload prüfen,Fehlende Bytes explizit ausgewiesen und keine zweite Wirkung
+P1,Q6-D22,DB und Artefaktgruppe fest gebunden,Vor Sicherung referenzierte Testdatei entfernen,Gruppe isoliert restaurieren,Fehlender Digest sperrt Abnahme trotz grünem SQL
+P1,Q6-D03,Vollständiger Reader erzeugt,Manifest zwischen Ausgabe und Abnahme leeren,Sauber erneut bauen,Unvollständige Ausgabe stoppt und alle erwarteten Seiten sind nach Neubau belegt
+P2,Q6-R08,Gleiche offene Anforderung einzeln und in zwei Slices,Kontextwunsch vor Zusammenführung,Erlaubte Ergänzung gezielt wiederholen,Kein ungültiger zweiter Auftrag und vollständige Kosten je Versuch sichtbar
+P2,Q6-D04,Unveränderte Prism-Jobidentität,Antwort nach Claim verloren,Fence lesen und Jobstatus prüfen,Kein Zweitstart und Stopphinweis im HTML
+P2,Q6-D05,Schlüssel und Richtung gebunden,Antwort nach Commit verloren,Zustand lesen und gleichen Schlüssel verwenden,Ein Ereignis und sichtbarer Hinweis im Reader
+P2,Q6-D21,Sauberer isolierter Baum,Inventar fehlt beim ersten Prüflauf,Beide Prüfungen nach Korrektur wiederholen,Kein neuer Legacy-Pfad und fehlende Registrierung unabhängig erkannt
+P2,Q6-D34,Gebundener Lauf mit Telemetrie,Erfolgsstatus ohne Zähler,Für denselben Lauf Evidenz neu lesen,Unvollständige Antwort bleibt unbekannt bis Journal und Senke übereinstimmen

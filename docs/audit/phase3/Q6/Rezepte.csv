@@ -1,0 +1,105 @@
+path,line,npm,root,D
+.codex/handoffs/documentation-cloud/original-handoff.md,279,docs:drift:config:mutations,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,375,docs:operator-tasks:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,376,docs:inventory:config:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,377,docs:inventory:local-helm:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,378,docs:drift:cli:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,379,docs:drift:config:mutations,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,380,docs:generate:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,381,docs:check:refs,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,382,docs:site-boundary:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,383,docs:publication:check,npm run docs:check,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,384,docs:publication:build,npm run docs:build,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,390,docs:check:generated,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,396,docs:parity:extract:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,397,docs:parity:status:check,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,398,docs:parity:test,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+.codex/handoffs/documentation-cloud/original-handoff.md,491,docs:generate,ohne Root-Registrierung,A24-P003@c7e3392fda0a6b6e71a551c3f66f3edf761f06f2
+docs/extend/contracts.md,439,docs:extensions:observers:check,ohne Root-Registrierung,A23-P012@58919c828a0baed688663153b7c8c925fc8ed36a
+docs/extend/developer-handbook.md,634,docs:core-guides:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,1097,docs:buster-guides:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,1308,docs:prism-guides:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2124,docs:sdk:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2137,docs:core-guides:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2209,docs:core-guides:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2258,docs:inventory,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2259,docs:inventory:local-helm,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2260,docs:inventory:config,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2261,docs:inventory:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2262,docs:inventory:local-helm:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2263,docs:inventory:config:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2265,docs:generate:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2266,docs:governance:generate,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2267,docs:governance:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2268,docs:core-guides:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2328,docs:governance:generate,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2329,docs:generate,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2331,docs:publication:generate,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2343,docs:governance:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2344,docs:generate:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2345,docs:check:refs,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2346,docs:site-boundary:check,ohne Root-Registrierung,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2347,docs:publication:check,npm run docs:check,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/developer-handbook.md,2354,docs:publication:build,npm run docs:build,A23-P013@8ae49fd65c2cf77983110f80eb609a8922a5556e
+docs/extend/documentation-maintenance.md,25,docs:check,node scripts/docs-reader/build.mjs check,A23-P014@e0b22ae46b3d2743cb15cff8831fe884d1ce5daf
+docs/extend/documentation-maintenance.md,26,docs:test,node --test scripts/tests/docs-reader.test.mjs scripts/tests/docs-root-layout.test.mjs,A23-P014@e0b22ae46b3d2743cb15cff8831fe884d1ce5daf
+docs/extend/documentation-maintenance.md,28,docs:build,node scripts/docs-reader/build.mjs build,A23-P014@e0b22ae46b3d2743cb15cff8831fe884d1ce5daf
+docs/extend/documentation-maintenance.md,30,docs:serve,node scripts/docs-reader/serve.mjs .tmp/docs-publication,A23-P014@e0b22ae46b3d2743cb15cff8831fe884d1ce5daf
+docs/extend/documentation-maintenance.md,49,docs:status:generate,node scripts/docs-status.mjs,A23-P014@e0b22ae46b3d2743cb15cff8831fe884d1ce5daf
+docs/extend/effectful-plugin.md,269,docs:extensions:effectful:check,ohne Root-Registrierung,A23-P014@153d0eb7ebc50aba25f0aa7ee96b3f343f7c82c7
+docs/extend/first-plugin.md,138,docs:extensions:minimal-plugin:check,ohne Root-Registrierung,A23-P014@e5c1d90145d266d5e44c0318c834b5a264a5740c
+docs/extend/first-plugin.md,282,docs:extensions:minimal-plugin:check,ohne Root-Registrierung,A23-P014@e5c1d90145d266d5e44c0318c834b5a264a5740c
+docs/extend/first-plugin.md,437,docs:extensions:minimal-plugin:check,ohne Root-Registrierung,A23-P014@e5c1d90145d266d5e44c0318c834b5a264a5740c
+docs/extend/first-plugin.md,438,docs:extensions:choice:check,ohne Root-Registrierung,A23-P014@e5c1d90145d266d5e44c0318c834b5a264a5740c
+docs/extend/first-plugin.md,439,docs:check:refs,ohne Root-Registrierung,A23-P014@e5c1d90145d266d5e44c0318c834b5a264a5740c
+docs/extend/first-plugin.md,491,docs:extensions:minimal-plugin:check,ohne Root-Registrierung,A23-P014@e5c1d90145d266d5e44c0318c834b5a264a5740c
+docs/extend/lint.md,191,docs:lint-policy:check,ohne Root-Registrierung,A23-P014@15e0da69c516cf88d90589935ddd37ed894b2d98
+docs/extend/lint.md,209,docs:lint-policy:generate,ohne Root-Registrierung,A23-P014@15e0da69c516cf88d90589935ddd37ed894b2d98
+docs/extend/lint.md,1029,docs:lint-policy:generate,ohne Root-Registrierung,A23-P014@15e0da69c516cf88d90589935ddd37ed894b2d98
+docs/extend/lint.md,1030,docs:lint-policy:check,ohne Root-Registrierung,A23-P014@15e0da69c516cf88d90589935ddd37ed894b2d98
+docs/extend/lint.md,1215,docs:lint-policy:generate,ohne Root-Registrierung,A23-P014@15e0da69c516cf88d90589935ddd37ed894b2d98
+docs/extend/lint.md,1216,docs:lint-policy:check,ohne Root-Registrierung,A23-P014@15e0da69c516cf88d90589935ddd37ed894b2d98
+docs/extend/nova.md,387,docs:extensions:observers:check,ohne Root-Registrierung,A23-P015@678f196f7fd86ac79f9308266bde35cdcc9f00e5
+docs/extend/platform/README.md,677,docs:inventory:config:check,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,678,docs:inventory:local-helm:check,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,679,docs:generate:check,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,680,docs:governance:check,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,681,docs:check:refs,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,682,docs:publication:check,npm run docs:check,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,683,docs:publication:build,npm run docs:build,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,684,docs:site-boundary:check,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/platform/README.md,685,docs:core-guides:check,ohne Root-Registrierung,A23-P019@d5fe53fc747b9d48ac27c383498f87453d616052
+docs/extend/testing.md,689,docs:check,node scripts/docs-reader/build.mjs check,A23-P015@255c0e1c7d8fc8a7cec7f6f3651794a94e1b99d1
+docs/reference/cli.md,8577,docs:lint-policy:generate,ohne Root-Registrierung,A23-P029@dcd0068a44f985e7e715da915910944429f2ea81
+docs/reference/cli.md,8986,docs:status:generate,node scripts/docs-status.mjs,A23-P029@dcd0068a44f985e7e715da915910944429f2ea81
+docs/reference/cli.md,11915,docs:inventory:check,ohne Root-Registrierung,A23-P029@dcd0068a44f985e7e715da915910944429f2ea81
+docs/reference/cli.md,11916,docs:generate:check,ohne Root-Registrierung,A23-P029@dcd0068a44f985e7e715da915910944429f2ea81
+docs/reference/documentation-site.md,22,docs:build,node scripts/docs-reader/build.mjs build,A23-P035@f665667ce2ff93a2febf3404d065d8aba65fd3c9
+docs/reference/documentation-site.md,22,docs:serve,node scripts/docs-reader/serve.mjs .tmp/docs-publication,A23-P035@f665667ce2ff93a2febf3404d065d8aba65fd3c9
+docs/reference/endpoints.md,219,docs:drift:endpoint:check,ohne Root-Registrierung,A23-P036@76d80e32fb71a5f68fc1e9c26bfc86f28b3876f7
+docs/reference/environment-variables.md,543,docs:inventory:check,ohne Root-Registrierung,A23-P037@6b91cba3dfb94404fe1870d36a7807933a8aa8b7
+docs/reference/environment-variables.md,544,docs:inventory:config:check,ohne Root-Registrierung,A23-P037@6b91cba3dfb94404fe1870d36a7807933a8aa8b7
+docs/reference/environment-variables.md,545,docs:drift:config:mutations,ohne Root-Registrierung,A23-P037@6b91cba3dfb94404fe1870d36a7807933a8aa8b7
+docs/reference/environment-variables.md,546,docs:generate:check,ohne Root-Registrierung,A23-P037@6b91cba3dfb94404fe1870d36a7807933a8aa8b7
+docs/reference/plugin-configuration.md,1680,docs:drift:config:check,ohne Root-Registrierung,A23-P044@752f568318aa1707f1b479cbf7ae69c775f79059
+docs/reference/sdk.md,437,docs:sdk:check,ohne Root-Registrierung,A23-P047@241cb9457d4fc2530668fb2ba82dbaaba7162180
+docs/reference/verification-commands.md,14,docs:check,node scripts/docs-reader/build.mjs check,A23-P049@b4ff920bb0496bb47937d6ce6f1c8be3d6595cd7
+docs/reference/verification-commands.md,15,docs:test,node --test scripts/tests/docs-reader.test.mjs scripts/tests/docs-root-layout.test.mjs,A23-P049@b4ff920bb0496bb47937d6ce6f1c8be3d6595cd7
+docs/reference/verification-commands.md,16,docs:build,node scripts/docs-reader/build.mjs build,A23-P049@b4ff920bb0496bb47937d6ce6f1c8be3d6595cd7
+docs/reference/verification-commands.md,18,docs:serve,node scripts/docs-reader/serve.mjs .tmp/docs-publication,A23-P049@b4ff920bb0496bb47937d6ce6f1c8be3d6595cd7
+docs/reference/verification-commands.md,19,docs:status:check,node scripts/docs-status.mjs --check,A23-P049@b4ff920bb0496bb47937d6ce6f1c8be3d6595cd7
+docs/reference/workflows.md,399,docs:check:generated,ohne Root-Registrierung,A23-P050@4a9720a205de2e162e3aa077ef582f99788ccb30
+docs/reference/workflows.md,400,docs:check:refs,ohne Root-Registrierung,A23-P050@4a9720a205de2e162e3aa077ef582f99788ccb30
+docs/reference/workflows.md,401,docs:check:coverage,ohne Root-Registrierung,A23-P050@4a9720a205de2e162e3aa077ef582f99788ccb30
+docs/reference/workflows.md,406,docs:inventory,ohne Root-Registrierung,A23-P050@4a9720a205de2e162e3aa077ef582f99788ccb30
+docs/reference/workflows.md,406,docs:generate,ohne Root-Registrierung,A23-P050@4a9720a205de2e162e3aa077ef582f99788ccb30
+docs/status/current.md,17,docs:status:generate,node scripts/docs-status.mjs,A23-P052@2425f689afafd2e39717dc6434193f692792daa3
+docs/status/main-integration-20261109.md,40,docs:check,node scripts/docs-reader/build.mjs check,A23-P052@ea96b547f9d024240c87100ed69843c4269300c3
+docs/status/main-integration-20261109.md,40,docs:test,node --test scripts/tests/docs-reader.test.mjs scripts/tests/docs-root-layout.test.mjs,A23-P052@ea96b547f9d024240c87100ed69843c4269300c3
+docs/status/open-issues.md,10,docs:status:generate,node scripts/docs-status.mjs,A23-P052@a1f9f97e71ae48f6a8d5eeb59d3b798040d1eb5b
+docs/understand/forge.md,337,docs:extensions:effectful:check,ohne Root-Registrierung,A23-P065@abda430736b4a9ee023ca2d73389146d6f60f56f
+docs/understand/platform-and-operations.md,271,docs:cni-portability:check,ohne Root-Registrierung,A23-P067@bc47046292a01a6b497917f962d1e2cbb85e61a1
+docs/use/install.md,423,docs:check:generated,ohne Root-Registrierung,A23-P075@cba091ae5b6a78739c0ed93147ddba591f4daed6
+docs/use/quickstart.md,171,docs:check,node scripts/docs-reader/build.mjs check,A23-P081@71222453ff7fb978aaa043658ad6ee0903ea2d39
+docs/use/quickstart.md,172,docs:build,node scripts/docs-reader/build.mjs build,A23-P081@71222453ff7fb978aaa043658ad6ee0903ea2d39
+docs/use/workflows/quality-validation.md,126,docs:drift:capability:check,ohne Root-Registrierung,A23-P083@8737c2802096fc77d27abb91ccaaa7ba44934e40

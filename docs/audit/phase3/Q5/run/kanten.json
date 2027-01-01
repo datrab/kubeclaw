@@ -1,0 +1,3127 @@
+[
+  {
+    "id": "Q5-R01",
+    "AC": "AC-Q5-R01",
+    "lead": "Q5",
+    "vertrag": "Q1 → Nova · run-snapshot.v4 / Graph v3",
+    "vorwaerts": "CLI --run-id oder --recover → Registry und Grant-Auswahl → atomare Erstpublikation",
+    "rueckwaerts": "Runner braucht Profile, Graphdigest und Pakete. Projekt-Recovery rekonstruiert Modi aus dem gespeicherten Graph.",
+    "quellen": [
+      {
+        "package": "A06-P002",
+        "path": "skills/nova/core/cli.ts",
+        "oid": "08700f001afa73dadf523e1c48e6fdfd9e206cf5",
+        "lines": "56-68"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine.ts",
+        "oid": "b7d7fac92bb9241401a8b29d8d5779b54f2a7fd0",
+        "lines": "24-32"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-runtime.ts",
+        "oid": "c0422a3bfa1ded55cacf951ab4d9dc29c3cf0354",
+        "lines": "29-47"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "21-42"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "56-69"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "lines": "28-74"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "lines": "85-136"
+      },
+      {
+        "package": "A09-P012",
+        "path": "skills/nova/project/recovery.ts",
+        "oid": "da9fbbd04cf20dad8bd9a38b50689d57361a3354",
+        "lines": "37-51"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/README.md",
+        "oid": "87836091c04757405c97713caabe7409caf580d2",
+        "lines": "9-18"
+      }
+    ],
+    "pakete": [
+      "A06-P002",
+      "A08-P002",
+      "A09-P012",
+      "A08-P001"
+    ],
+    "findings": [
+      "Q010",
+      "Q011"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "S7": [
+      "J01",
+      "J13",
+      "J21"
+    ],
+    "modus": "R01 + statisch",
+    "soll": "Identische Definition zulassen, Parallelitätsänderung und zweiten Start sperren.",
+    "ist": "v4/v3 lesbar, 1→2 ergibt RECOVERY_GRAPH_DIGEST_MISMATCH, zweite Veröffentlichung RUN_ALREADY_EXISTS. Registry der Probe leer. Legacy ohne parent-invocation.v1 wird beim Paketvergleich abgewiesen.",
+    "vorschlag": "KEEP Graphpin",
+    "risiko": "Lauf würde unbemerkt eine andere Definition fortsetzen.",
+    "test": "Mit realem Provider nach Upgrade im selben Lauf alte und neue Profile trennen, nur genehmigte Änderungen akzeptieren.",
+    "urteil": "PASS",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Engine publiziert, Projekt liest"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Pin vor neuem Projektdefault"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Provider aus Plattform und Grant"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Legacy-Skelett liefert nur Modusauswahl"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Prüfung gemeinsam in verifyPinnedGraph"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Link ohne Überschreiben und Verzeichnis-fsync"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "Getrennte Digest- und Versionsfehler"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Unbekannte Upgrades abgewiesen"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Pro Run nur ein Snapshotname"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R01 geänderter Grenzwert"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Vergleich vor Runner"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Execution 9–18 entspricht Engine-Pfad"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R02",
+    "AC": "AC-Q5-R02",
+    "lead": "Q5",
+    "vertrag": "Runner → FileJournal → Replay · lifecycle-event.v2 / JSONL",
+    "vorwaerts": "appendSequenced unter flock, LF und fsync vor Rückgabe",
+    "rueckwaerts": "Replay verlangt fortlaufenden Vorgängerhash. Nur eine lebende Instanz kennt die frühere Mindestlänge.",
+    "quellen": [
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/runner.ts",
+        "oid": "36909821577ebbae3a8257c1d513f7066f2162d2",
+        "lines": "59-77"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/file-mutex.ts",
+        "oid": "fdb21bad9870a7aeca7791cd556dddd29bcaf003",
+        "lines": "8-24"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/journal.ts",
+        "oid": "7ada254d9be68d75068aef652c27b009facb183a",
+        "lines": "59-125"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/journal.ts",
+        "oid": "7ada254d9be68d75068aef652c27b009facb183a",
+        "lines": "126-197"
+      },
+      {
+        "package": "A04-P013",
+        "path": "skills/common/plugin-runtime/foundation/observability/hash-journal.ts",
+        "oid": "4e932a74145c830fe9e6122b89a0f8b7c5a0c090",
+        "lines": "15-30"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/recovery.ts",
+        "oid": "c02571c4b1e26a94e730d0d0b889c97d565b4b2e",
+        "lines": "18-34"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/README.md",
+        "oid": "3bbe7e0059c246164d675c314957d0cb9796e11c",
+        "lines": "18-41"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/README.md",
+        "oid": "77fbf4934f90d9a21c86b90d93926ce98249b306",
+        "lines": "7-13"
+      }
+    ],
+    "pakete": [
+      "A08-P003",
+      "A07-P006",
+      "A04-P013",
+      "A07-P005",
+      "A07-P004"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J04"
+    ],
+    "modus": "R02",
+    "soll": "Zwei lokale Prozesse ohne Lücken, Crash-Tail ohne Einfluss auf bestätigtes Präfix. Bei Restore alten Kopf vergleichen.",
+    "ist": "2×12 Appends ergeben 24, defekter Zusatz bleibt bei 24. Nach gezieltem Verlust des letzten LF erkennt refresh Divergenz und kürzt bereits. Kaltstart sieht 23. Kein Nachweis spontanen Verlusts.",
+    "vorschlag": "IMPROVE Kopf separat sichern",
+    "risiko": "Ein gültiges älteres Präfix kann die letzte Wirkung verschweigen.",
+    "test": "Unterbrochene Kopie zuerst schreibgeschützt mit gesichertem Kopf vergleichen. Bei 23 statt 24 keinerlei Dispatch.",
+    "urteil": "BLOCKED",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Eine Sequenz je Datei"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "LF entscheidet über Commit"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Kernel-flock auf stabilem Inode"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Kein Mischbetrieb mit alter PID-Sperre"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Eine Hashfunktion für Lesen und Schreiben"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Lokale Parallelität und Tail geprüft"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "JOURNAL_REWIND_OR_DIVERGENCE nur im Warmvergleich"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Sperrdatei 0600, keine Mandantenzusage"
+      },
+      "K09": {
+        "status": "BLOCKED",
+        "grund": "A07-P006/K09, 24 Zeilen ersetzen keine Lastmessung"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R02 drei definierte Dateistände, vollständige Berichtserstellung A07-P006/K10 offen"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Kalter Leser braucht externen Sollkopf für Restore"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "State 25–41 begrenzt Haltbarkeit und Callback"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R03",
+    "AC": "AC-Q5-R03",
+    "lead": "Q5",
+    "vertrag": "Run-Mutation → Ressourcenbesitzer · resource-lock.v2",
+    "vorwaerts": "Run-Pfad als Schlüssel, 60 s Lease mit 20 s Erneuerung. Effektlock aus storageRoot.",
+    "rueckwaerts": "Adapter verlangt aktuelle Lock-ID und Besitzer. Zweiter Schreiber prüft lebende PID vor Übernahme.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-mutation.ts",
+        "oid": "505a3a34266a83ff7d0c6ecf2e47ca41ee9ca585",
+        "lines": "7-21"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/locks.ts",
+        "oid": "7510861e0dd2cb1ce7aa53f38a004c29e1e124bd",
+        "lines": "83-140"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/locks.ts",
+        "oid": "7510861e0dd2cb1ce7aa53f38a004c29e1e124bd",
+        "lines": "155-234"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/durable-invocation.ts",
+        "oid": "2c8092ed17cf76cb00ca1949efb18042d0217577",
+        "lines": "119-146"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-runtime.ts",
+        "oid": "c0422a3bfa1ded55cacf951ab4d9dc29c3cf0354",
+        "lines": "75-83"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/README.md",
+        "oid": "77fbf4934f90d9a21c86b90d93926ce98249b306",
+        "lines": "30-39"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A07-P004"
+    ],
+    "findings": [
+      "S4-A07-P004-F01"
+    ],
+    "issues": [],
+    "S7": [
+      "D04",
+      "J02"
+    ],
+    "modus": "R03",
+    "soll": "Abgelaufene Nutzung ablehnen, nach Freigabe höheren Token durchsetzen.",
+    "ist": "Uhr 0→7 bei TTL 5 sperrt alten Fence. Lebende PID blockiert weitere Übernahme. Nach Release steigt Token 1→2, alte Freigabe entzieht neuen Besitz nicht.",
+    "vorschlag": "KEEP Besitzerprüfung",
+    "risiko": "Übernahme allein nach TTL könnte laufende Arbeit verdoppeln.",
+    "test": "Zwei Hosts auf demselben geplanten Volume, erster pausiert. Alte Mutation muss auch beim Empfänger abgelehnt werden.",
+    "urteil": "BLOCKED",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Run- und Ressourcenbesitz getrennt"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Lebende PID vor Übernahme trotz TTL"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Mutex plus Besitzerdatei"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Dateilock als massgeblicher Test, kein Memory-Ersatz"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Prüfung am mutierenden Adapter nötig"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "R03 monotone Übergabe"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "RESOURCE_LOCKED von abgelaufener Nutzung getrennt"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "grund": "D1 Hostgrenze nach lokaler Probe offen, kein verteilter Fencing-Beleg"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Erneuerung und Freigabe im finally"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Stale Release nach Übernahme"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Lokaler Fence bestätigt keine externe Durchsetzung"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Effects 30–39 nennt lokale Exklusivität"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R04",
+    "AC": "AC-Q5-R04",
+    "lead": "Q5",
+    "vertrag": "Stage → Attemptende → Replay · stage-result.v2",
+    "vorwaerts": "Aktivierte Stage liefert passed, append schreibt, dann fällt die Rückmeldung aus.",
+    "rueckwaerts": "Reducer und Replay lesen dasselbe Attemptende. Evidenzleser verlangt genau einen offenen Versuch.",
+    "quellen": [
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "35-52"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "128-141"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "lines": "69-84"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "lines": "42-70"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "118-129"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/read-run-evidence.ts",
+        "oid": "a8d2e34707856034fe172f5f1a6f8a75dd6af36f",
+        "lines": "177-193"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/README.md",
+        "oid": "72d6c3bf6012b7aef5e7716e5c65bc3701a0d677",
+        "lines": "10-15"
+      }
+    ],
+    "pakete": [
+      "A08-P003",
+      "A07-P005",
+      "A08-P002",
+      "A07-P006"
+    ],
+    "findings": [
+      "S3-A08-P003-F02"
+    ],
+    "issues": [],
+    "S7": [
+      "J03",
+      "J04"
+    ],
+    "modus": "R04 + leser.mjs",
+    "soll": "Ein bestätigtes Ergebnis bleibt eindeutig. Kein erneuter Aufruf nach verlorenem Append-ACK.",
+    "ist": "Kontrolle ein Aufruf. Fehlerfall succeeded nach zwei Aufrufen, passed/retry für dieselbe ID und passed für neue ID. Präfix bis zum zweiten Ende ergibt beim Replay succeeded. Der echte Evidenzleser bricht mit RUN_EVIDENCE_ATTEMPT_INVALID ab. Kontroll- und Fehlerlauf mit produktivem StageResult-Schema und synthetischer Registrierung.",
+    "vorschlag": "REFACTOR Buchungsfehler vom Pluginfehler trennen",
+    "risiko": "Wiederholung fachlicher Arbeit trotz bestätigtem Abschluss.",
+    "test": "Nach fsync vor ACK abbrechen. Gleicher Kopf, genau ein Ende und ein Aufruf sowohl live als auch nach Replay.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "StageExecutor schreibt, Reducer plant"
+      },
+      "K02": {
+        "status": "FINDING",
+        "grund": "Catch überstimmt schon gebuchtes passed"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Executor und Journal im Runner verbunden"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Replay und Live wählen verschieden"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Pluginaufruf und Commit teilen Retry-Grenze"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Zwei Enden derselben ID"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "core.plugin_runtime_failed statt Journalursache"
+      },
+      "K08": {
+        "status": "N/A",
+        "grund": "Lokaler eigener Writer, keine neue Grantentscheidung beim Rücklesen"
+      },
+      "K09": {
+        "status": "FINDING",
+        "grund": "Zweiter Aufruf trotz Erfolg"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R04 echter Runner mit synthetischer Stage"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Evidenzleser strenger als Runner"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Lifecycle 10 erklärt Folgeversuch bei retry"
+      }
+    },
+    "art": "Übergabe",
+    "kontext": [
+      "S3-A08-P003-F03",
+      "S5-A08-P002-F02"
+    ]
+  },
+  {
+    "id": "Q5-R05",
+    "AC": "AC-Q5-R05",
+    "lead": "Q5",
+    "vertrag": "Stage → State-Adapter · effect-request.v2 / plugin-state-value.v1 → plugin-state-record.v2",
+    "vorwaerts": "Registrierter state.append übernimmt Namespace, Payload und versuchsgebundenen Schlüssel.",
+    "rueckwaerts": "state.read projiziert Einträge. Idempotenz wird beim Vorlesen und beim gesperrten Commit entschieden.",
+    "quellen": [
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "82-94"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "52-67"
+      },
+      {
+        "package": "A07-P002",
+        "path": "skills/common/plugins/state-store/src/adapter.ts",
+        "oid": "1990f8fa83e544f7bde1fb9be604c28f55c61682",
+        "lines": "19-81"
+      },
+      {
+        "package": "A04-P013",
+        "path": "skills/common/plugin-runtime/foundation/observability/durable-records.ts",
+        "oid": "5d8f3781def731adbfa96c065d2db750b767f325",
+        "lines": "65-110"
+      },
+      {
+        "package": "A07-P002",
+        "path": "skills/common/plugins/state-store/tests/live-function.test.ts",
+        "oid": "932a0ffe3216ca331538e0b2eb3eb620a0eded2a",
+        "lines": "1-86"
+      },
+      {
+        "package": "A07-P002",
+        "path": "skills/common/plugins/state-store/README.md",
+        "oid": "6b25cce06eca72bc78b0f0af5544579ddd4e5a75",
+        "lines": "1-12"
+      }
+    ],
+    "pakete": [
+      "A08-P003",
+      "A08-P001",
+      "A07-P002",
+      "A04-P013"
+    ],
+    "findings": [
+      "S2-A07-P002-F01",
+      "S2-A07-P002-F02",
+      "S2-A07-P002-F03"
+    ],
+    "issues": [],
+    "S7": [
+      "D03"
+    ],
+    "modus": "R05 + Bestand",
+    "soll": "Eintrag nach identischem Replay genau einmal lesbar, abweichender Inhalt abgelehnt.",
+    "ist": "Nach Commit und provoziertem Fehler eine Zeile, identischer Schlüssel weiter eine. Geänderter Payload wird beim Coordinator abgelehnt. Expliziter neuer Versuch mit neuem Key schreibt zweite Zeile.",
+    "vorschlag": "IMPROVE Geschäftsidentität vor Retry klären",
+    "risiko": "Ein neuer Versuch kann denselben Auftrag nochmals buchen.",
+    "test": "Nach Antwortverlust neu starten und vor Folgeversuch gespeicherten Zustand lesen. Für denselben Geschäftsauftrag nur eine Zeile.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Store besitzt Stream, nicht den Lauf"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Gesperrter Append entscheidet bei Rennen"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Adapter über Grants ausgewählt"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Vorvergleich dupliziert Storelogik"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Separate Projektion der Streamhülle"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Nach await kein erneuter Abbruchcheck"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Fremdhülle ungeprüft auf value projiziert"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Fence und Namespaceprüfung am Eintritt"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Record- und Bytegrenze konfiguriert"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R05 liest Empfängerzustand"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Gleicher Schlüssel idempotent"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "README und Live-Test dem Adapter zugeordnet"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R06",
+    "AC": "AC-Q5-R06",
+    "lead": "Q5",
+    "vertrag": "Effekt → Quittung → Wiederanlauf · effect-receipt.v2",
+    "vorwaerts": "Adapter wirkt und wirft danach. Coordinator persistiert failed, separater Audit-Append folgt.",
+    "rueckwaerts": "Recovery sucht accepted ohne Quittung oder externe Quittung ohne Attemptende. AdapterRuntime stuft externen Fehler als ungeklärt ein.",
+    "quellen": [
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/identity.ts",
+        "oid": "63d55306b4c870f904cb6c8c6ce0cf95929e4666",
+        "lines": "22-48"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/durable-invocation.ts",
+        "oid": "2c8092ed17cf76cb00ca1949efb18042d0217577",
+        "lines": "39-76"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/durable-invocation.ts",
+        "oid": "2c8092ed17cf76cb00ca1949efb18042d0217577",
+        "lines": "89-159"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/journal.ts",
+        "oid": "c17cbe961426e5fd87facb492b20d867c2eb9473",
+        "lines": "118-168"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/effect-recovery.ts",
+        "oid": "17d7cacdc3c76653d97920d84fb15445b4fe16ad",
+        "lines": "8-29"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "60-66"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "128-135"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/README.md",
+        "oid": "77fbf4934f90d9a21c86b90d93926ce98249b306",
+        "lines": "24-39"
+      }
+    ],
+    "pakete": [
+      "A07-P004",
+      "A08-P001",
+      "A08-P003"
+    ],
+    "findings": [
+      "S4-A07-P004-F02"
+    ],
+    "issues": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "S7": [
+      "J03"
+    ],
+    "modus": "R06 + statisch",
+    "soll": "Bei unsicherer externer Wirkung erst abgleichen. Bereits akzeptiert ohne Receipt niemals automatisch erneut starten.",
+    "ist": "failed trotz einer Zeile. Ohne Attemptende RECOVERY_EXTERNAL_CONTINUATION_REQUIRED, nach synthetischem attempt.completed passiert dieselbe Quittung den Guard. Der reguläre externe Fehler führt über EFFECT_OUTCOME_UNRESOLVED zu blocked. Keine automatische Doppelwirkung in dieser Probe.",
+    "vorschlag": "IMPROVE Ungewissheit bis zum Empfänger erhalten",
+    "risiko": "Eine fehlgeschlagene Rückgabe kann einen erfolgreichen Schreibvorgang verdecken.",
+    "test": "D1 nach Antwortverlust mit altem Schlüssel Empfänger abfragen. Erst nach geprüfter Nichtwirkung erneut senden.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Effektjournal besitzt Quittung"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Vorhandene Quittung vor Aufruf"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Provider aus selectedProviders"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Guard vor Adapter-Recovery, unterschiedliche Einstiegspunkte"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Rückgabefehler und Wirkungsfehler teilen failed"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Gleiche Anfrage liefert dieselbe Quittung"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Status allein verschweigt sichtbare Zeile"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Geänderte Nutzlast mit gleichem Schlüssel verweigert"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Bekannte Quittung erspart zweiten Aufruf"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R06 Guard mit und ohne Endereignis"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Empfängerwirkung nicht in failed ausgedrückt"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "Effects 24–29 begrenzt Adapter-Recovery ohne Hinweis auf vorgelagerten Guard"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R07",
+    "AC": "AC-Q5-R07",
+    "lead": "Q5",
+    "vertrag": "Adapter put_json → geprüfter Checkpoint · artifact.created / lifecycle-event.v2",
+    "vorwaerts": "Bei checkpoint=true prüft Nova die zurückgegebene Referenz unmittelbar nach dem Write.",
+    "rueckwaerts": "Leser sucht ID, Namespace und Digest. Fehlende Blobs zählen nicht als abgeschlossener Inhalt.",
+    "quellen": [
+      {
+        "package": "A07-P001",
+        "path": "skills/common/plugins/artifact-store/src/adapter.ts",
+        "oid": "d04ece2de321114b7eb3d8f6f69e9e2377968730",
+        "lines": "53-70"
+      },
+      {
+        "package": "A07-P001",
+        "path": "skills/common/plugins/artifact-store/src/adapter.ts",
+        "oid": "d04ece2de321114b7eb3d8f6f69e9e2377968730",
+        "lines": "112-156"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "84-107"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/artifact-checkpoints.ts",
+        "oid": "2185e067c03789d7cb51a5411b5db74368d7ca82",
+        "lines": "37-59"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/artifact-checkpoints.ts",
+        "oid": "2185e067c03789d7cb51a5411b5db74368d7ca82",
+        "lines": "106-132"
+      },
+      {
+        "package": "A07-P001",
+        "path": "skills/common/plugins/artifact-store/tests/live-function.test.ts",
+        "oid": "cc104d0d05fc97be9016d0546c0e8ba0a7319215",
+        "lines": "1-235"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/README.md",
+        "oid": "87836091c04757405c97713caabe7409caf580d2",
+        "lines": "23-36"
+      }
+    ],
+    "pakete": [
+      "A07-P001",
+      "A08-P003",
+      "A08-P001"
+    ],
+    "findings": [
+      "S3-A07-P001-F01",
+      "S3-A07-P001-F03"
+    ],
+    "issues": [],
+    "S7": [
+      "P03"
+    ],
+    "modus": "R07 + Bestand",
+    "soll": "Empfänger liest identisches JSON. Falscher Versuch und widersprechende Grösse abgewiesen, identische Referenz einmal.",
+    "ist": "ok:true aus Store. Falscher Producer abgewiesen, zwei identische Checkpoints ergeben einen Callback, abweichende Grösse Konflikt. Metadaten werden vor Blob reserviert.",
+    "vorschlag": "IMPROVE Reservierungsgrenze",
+    "risiko": "Fehlgeschlagene grosse Blobs können spätere kleine Writes verdrängen.",
+    "test": "Mit kleinem Store zwischen Reservierung und Blob abbrechen, danach dieselbe ID vervollständigen und kleinen Auftrag zulassen.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Blob und Ereignis getrennt"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Explizites checkpoint=true"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Referenz mit Bytevergleich vor Projektion"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Mehrfachmeldung anhand voller Identität gefiltert"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Eine Funktion validiert Schreibantwort"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Widersprechende Referenz abgelehnt"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "Producer- und Inhaltskonflikt getrennt"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Run, Stage und beide Versuchsfelder geprüft"
+      },
+      "K09": {
+        "status": "FINDING",
+        "grund": "Reservierung auch bei nicht speicherbarem Blob"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R07 echtes Lesen, Callback als Ereignisgrenze"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Nachweis am Digest statt letzter Version"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "F03 dokumentierter negativer Test fehlt"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R08",
+    "AC": "AC-Q5-R08",
+    "lead": "Q5",
+    "vertrag": "Stage-Ergebnis → Artefaktindex → Evidenz · stage-result.v2",
+    "vorwaerts": "completedResult verarbeitet auch ungeprüft zurückgereichte Referenzen derselben Stage ohne checkpoint=true.",
+    "rueckwaerts": "readRunEvidence verlangt volle Produceridentität. Kontext indexiert nach artifactId, sichtbar sind eigene Stage und Vorgänger.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "lines": "29-54"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/artifact-checkpoints.ts",
+        "oid": "2185e067c03789d7cb51a5411b5db74368d7ca82",
+        "lines": "78-104"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "98-107"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/context.ts",
+        "oid": "c204e00de9c6dbd012259b7e551e6b7cb3be420d",
+        "lines": "39-43"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/read-run-evidence.ts",
+        "oid": "a8d2e34707856034fe172f5f1a6f8a75dd6af36f",
+        "lines": "177-193"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/README.md",
+        "oid": "87836091c04757405c97713caabe7409caf580d2",
+        "lines": "23-36"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A08-P001",
+      "A08-P003",
+      "A07-P006"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J03",
+      "J04"
+    ],
+    "modus": "R08 + statisch + leser.mjs",
+    "soll": "Jede publizierte Referenz muss zu einer nachweisbaren Produktion gehören. Zertifizierte Altversuche separat behandeln.",
+    "ist": "Runner meldet succeeded. artifact.created nennt a2 ohne attempt.created für a2. Die Eingabe ist nur eine typgerechte Referenz ohne Produktion durch a2. Beim abweichenden Producer scheitert der echte Evidenzleser mit RUN_EVIDENCE_ARTIFACT_OWNER_INVALID. Die Kontrollreferenz liest er ohne Abruf des Blobs. Kontroll- und Fehlerlauf mit produktivem StageResult-Schema und synthetischer Registrierung.",
+    "vorschlag": "VERIFY Q5-R08, keine pauschale Sperre alter Checkpoints",
+    "risiko": "Unbelegte Referenzen oder Verlust legitimer Wiederverwendung.",
+    "test": "Mit echter Registrierung aktuelle, belegte frühere und erfundene Referenz einspeisen. Nur die ersten beiden dürfen nach unabhängiger Prüfung lesbar sein.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Entscheidungsrekorder projiziert Ergebnis"
+      },
+      "K02": {
+        "status": "FINDING",
+        "grund": "Run und Stage genügen am Eingang, Leser fordert vollständige Identität"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Recorder beim Wiederöffnen erneut aktiv"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Uneinheitliche Bindung zwischen Projektion und Evidenz"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Gemeinsame Vergleichsregel an beiden Grenzen sinnvoll"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Fremder Versuch als Ursache persistiert"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Erfolg vor späterem Lesefehler"
+      },
+      "K08": {
+        "status": "FINDING",
+        "grund": "Producerzuordnung für nicht vorhandenen Versuch akzeptiert"
+      },
+      "K09": {
+        "status": "N/A",
+        "grund": "Identitätsvergleich ohne neue externe Arbeit"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R08 verwendet echten Runner und synthetische Registrierung"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Ereignis ohne Produktionsbeleg"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Execution 25–31 begrenzt stärkere Zusage auf explizite Checkpoints"
+      }
+    },
+    "art": "Übergabe",
+    "neu": "Q5-R08 · Reichweite der Producerprüfung"
+  },
+  {
+    "id": "Q5-R09",
+    "AC": "AC-Q5-R09",
+    "lead": "Q5",
+    "vertrag": "Effektergebnis → Sidecar → Replay · effect-result-reference.v1",
+    "vorwaerts": "FileEffectJournal trennt Resultate über 64 KiB aus. Audit fasst bereits über 16 KiB zusammen.",
+    "rueckwaerts": "Replay lädt bei completed-reference nach Länge und Digest. Ein Auditverweis allein benennt nicht zwingend eine Sidecar-Datei.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-runtime.ts",
+        "oid": "c0422a3bfa1ded55cacf951ab4d9dc29c3cf0354",
+        "lines": "53-82"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/journal.ts",
+        "oid": "c17cbe961426e5fd87facb492b20d867c2eb9473",
+        "lines": "95-114"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/journal.ts",
+        "oid": "c17cbe961426e5fd87facb492b20d867c2eb9473",
+        "lines": "146-210"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/README.md",
+        "oid": "77fbf4934f90d9a21c86b90d93926ce98249b306",
+        "lines": "7-22"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A07-P004"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J04"
+    ],
+    "modus": "R09",
+    "soll": "Vollständiger Bezug liefert ursprünglichen Wert, fehlendes Objekt verhindert Replay.",
+    "ist": "Isolierter completed-Aufruf mit 70000 Zeichen, identischer Wert nach Öffnen. Sidecar verschoben, ENOENT. Zwischen 16 und 64 KiB bleibt der Wert inline trotz Audit-Zusammenfassung.",
+    "vorschlag": "KEEP Digestprüfung",
+    "risiko": "Restore nur des Journals verliert ausgelagerte Nutzlast.",
+    "test": "16/64 KiB jeweils knapp unter und über Grenze sichern, in leerem Ziel referenzierten Inhalt und Kopf vergleichen.",
+    "urteil": "PASS",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Journal hält Referenz"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Serialisierte Bytes entscheiden"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Digestpfad nötig ab 64 KiB"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Auditprojektion dient anderer Grössengrenze"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Hydrate kapselt Objektprüfung"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Fehlendes Objekt verhindert Replay"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "ENOENT als Dateifehler, kein positiver Fachbeleg"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Neue temporäre Datei 0600"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Einmalige Ablage pro Digest"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R09 isoliert ohne vollständige Requestfolge"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Länge und Digest vor JSON-Ausgabe"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Effects 12–15 trennt Journal und Audit"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R10",
+    "AC": "AC-Q5-R10",
+    "lead": "Q5",
+    "vertrag": "signal.wait → Wait-Store · wait-value.v1 / wait-record.v2",
+    "vorwaerts": "Registrierter Adapter schreibt einen typisierten Warteauftrag unter waits/all.",
+    "rueckwaerts": "read projiziert alle gespeicherten Waits nach Hüllenprüfung. Die Core-Fortsetzung liest stattdessen den Lifecycle.",
+    "quellen": [
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "52-61"
+      },
+      {
+        "package": "A07-P003",
+        "path": "skills/common/plugins/wait-store/src/adapter.ts",
+        "oid": "df38667e64c2bba1578750a90cefb806a0e8a53e",
+        "lines": "140-168"
+      },
+      {
+        "package": "A07-P003",
+        "path": "skills/common/plugins/wait-store/src/adapter.ts",
+        "oid": "df38667e64c2bba1578750a90cefb806a0e8a53e",
+        "lines": "187-236"
+      },
+      {
+        "package": "A07-P003",
+        "path": "skills/common/plugins/wait-store/tests/live-function.test.ts",
+        "oid": "ca51f1cb72d1e9f695128ebcf31fb6d1dc64cd95",
+        "lines": "17-55"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "85-94"
+      },
+      {
+        "package": "A07-P003",
+        "path": "skills/common/plugins/wait-store/README.md",
+        "oid": "93b05d95f1b343d29bacea829174ee208b04bc6f",
+        "lines": "3-16"
+      }
+    ],
+    "pakete": [
+      "A08-P001",
+      "A07-P003",
+      "A08-P002"
+    ],
+    "findings": [
+      "S1-A07-P003-F01",
+      "S1-A07-P003-F02"
+    ],
+    "issues": [],
+    "S7": [
+      "J04"
+    ],
+    "modus": "Bestand + statisch",
+    "soll": "Gleicher Schlüssel erhält dieselbe waitId. Ungültige Datensätze vor Nutzung erkennen.",
+    "ist": "Live-function lokal grün. ready liest nur die Dauerhülle, invoke führt zusätzlich map(storedRecord) aus. Defekte wait-value.v1 führt erst dort zu WAIT_RECORD_INVALID.",
+    "vorschlag": "IMPROVE fachlichen Lesetest bei Bereitschaft",
+    "risiko": "Erstzugriff kann nach grünem Start ausfallen.",
+    "test": "Bestehenden Stream mit ungültiger Wait-Hülle öffnen, Bereitschaft verweigern und Sequenz ohne Nutzlast nennen.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Adapter besitzt Absicht, Core Freigabe"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Root aus Adapterconfig"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Gemeinsamer RecordStore"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Keine zweite Signalautorisierung"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Readiness und Nutzleser validieren verschieden"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Idempotente Wiederholung geprüft"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Keine Position beim Hüllenfehler"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Fence vor und nach Read"
+      },
+      "K09": {
+        "status": "BLOCKED",
+        "grund": "A07-P003/K09 Deckel unter Replaylast offen"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Bestand plus Hüllenvergleich"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Bereitschaft reicht nicht für Lesbarkeit"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "README 14–16 begrenzt Auftrag"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R11",
+    "AC": "AC-Q5-R11",
+    "lead": "Q5",
+    "vertrag": "Core-Resume → Signale und Ereignisse · wait-request.v2 / lifecycle-event.v2",
+    "vorwaerts": "--signal prüft aktiven Wait, Issuer und Zeit, schreibt signals.jsonl, dann wait.resolved.",
+    "rueckwaerts": "Replay leitet Erstellung aus dem ersten Übergang in den Wait ab. Nach Auflösung fliesst continuationGuidance vor resumeGuidance an den nächsten Versuch.",
+    "quellen": [
+      {
+        "package": "A06-P002",
+        "path": "skills/nova/core/cli.ts",
+        "oid": "08700f001afa73dadf523e1c48e6fdfd9e206cf5",
+        "lines": "56-68"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "82-122"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "lines": "137-144"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/recovery.ts",
+        "oid": "c02571c4b1e26a94e730d0d0b889c97d565b4b2e",
+        "lines": "39-58"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "lines": "133-170"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "118-129"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/README.md",
+        "oid": "3bbe7e0059c246164d675c314957d0cb9796e11c",
+        "lines": "43-45"
+      }
+    ],
+    "pakete": [
+      "A06-P002",
+      "A08-P002",
+      "A07-P005",
+      "A07-P006"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J04",
+      "J11"
+    ],
+    "modus": "statisch",
+    "soll": "Gleiche Freigabe einmal anwenden. Nach Abbruch vor Auflösung mit derselben Eingabe fortsetzen.",
+    "ist": "Zwischen Appends bleibt Wait aktiv. Identisches Signal darf vor Ablauf ergänzen, nach Ablauf scheitert die vorgelagerte Prüfung. Nach Auflösung liefert erneutes resume bei fehlendem Wait WAIT_UNKNOWN_OR_STALE bzw. Terminalfehler. Kein automatischer Ausgleich allein aus signals.jsonl.",
+    "vorschlag": "VERIFY offene D1-Autorisierung",
+    "risiko": "Persistierte Freigabe könnte nach Ablauf ungeklärt bleiben.",
+    "test": "Zwischen den Appends anhalten. Gleicher und anderer Issuer vor und nach Ablauf. Höchstens ein Folgeversuch, dokumentierte Entscheidung bei Ablauf.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Core autorisiert"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Persistierte Guidance geht vor"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Signal und Lifecycle getrennte Appends"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Erstellung aus Zustandswechsel"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Eine Recovery-Funktion für Zeitpunkt"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Konflikt bei anderer Nutzlast"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "WAIT_EXPIRED und WAIT_SIGNAL_CONFLICT getrennt"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "grund": "A07-P005/K08 D1 reale Neufreigabe nach Reparatur offen"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Budget vor Dispatch geprüft"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Beide Commitgrenzen statisch verglichen"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Quittung allein startet keine Arbeit"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "State 43–45 nennt wait.created, massgeblich ist der erste gefaltete Wait"
+      }
+    },
+    "art": "Übergabe",
+    "neu": "Q5-R11 · Abweichung im beschriebenen Zeitanker"
+  },
+  {
+    "id": "Q5-R12",
+    "AC": "AC-Q5-R12",
+    "lead": "Q5",
+    "vertrag": "Administrativer Neustart · administrative-reopen.v2",
+    "vorwaerts": "Host übergibt Entscheidung, authentifiziert beim ersten Commit. Entscheidungen werden getrennt von den Ereignissen geschrieben.",
+    "rueckwaerts": "decisionId bildet causationId. Bereits erzeugter Versuch verbraucht die Sonderfreigabe. Terminalereignis mit Bezug liefert Replay.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine.ts",
+        "oid": "b7d7fac92bb9241401a8b29d8d5779b54f2a7fd0",
+        "lines": "33-35"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/engine-admin.ts",
+        "oid": "b20a8fefdc8aafd33e7e751211a47f76b25dcb9a",
+        "lines": "26-79"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/engine-admin.ts",
+        "oid": "b20a8fefdc8aafd33e7e751211a47f76b25dcb9a",
+        "lines": "91-125"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/engine-admin.ts",
+        "oid": "b20a8fefdc8aafd33e7e751211a47f76b25dcb9a",
+        "lines": "138-147"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "118-129"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/README.md",
+        "oid": "72d6c3bf6012b7aef5e7716e5c65bc3701a0d677",
+        "lines": "28-42"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A08-P001",
+      "A07-P005"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J11"
+    ],
+    "modus": "statisch",
+    "soll": "Abbruch vor attempt.created erlaubt genau einen Zusatzversuch. Danach keine zweite Sonderfreigabe.",
+    "ist": "Unbekannter Aussteller wird bei neuer Entscheidung abgelehnt. Identisches Replay authentifiziert nicht erneut. Mit verbrauchter Freigabe ohne Ende wird administrative_attempt_interrupted gebucht, bei abweichender Entscheidung Konflikt.",
+    "vorschlag": "VERIFY Autorisierung bei Rollenentzug",
+    "risiko": "Rollensperre und historische Entscheidung könnten unterschiedliche Erwartungen wecken.",
+    "test": "Echten Hostaussteller entziehen und vor sowie nach attempt.created wiederholen. Keine neue nicht autorisierte Wirkung oder Doppelarbeit.",
+    "urteil": "BLOCKED",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Host autorisiert, Core protokolliert"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Aufgezeichnete Entscheidung vor neuer Anmeldung"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Paketupgrade nur bei retry"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Wiederholung über Ereignisbezug"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Override nur für Zielstage"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Verbrauch ab attempt.created"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "Expliziter Unterbrechungsgrund"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "grund": "D1 reale Rollenänderung mit Freigabe ungeprüft"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Override wird beim Lesen gelöscht"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Beide Abbruchpositionen verglichen"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Abschluss per causationId"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Lifecycle 32–39 beschreibt neue Entscheidung"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R13",
+    "AC": "AC-Q5-R13",
+    "lead": "Q5",
+    "vertrag": "Native Worker → Journal → Recovery · Worker v3 / native-attempt-journal.v1",
+    "vorwaerts": "withAttempt reserviert Identität und Kapazität, nach Prozessende Spool-Flush, Prozessbeleg und Ergebnisversiegelung.",
+    "rueckwaerts": "Neustart prüft zuerst versiegelte Antwort, sonst archivierten Prozess gegen disposed und finalObservation. Ohne Archiv kein blindes Neustarten.",
+    "quellen": [
+      {
+        "package": "A05-P004",
+        "path": "skills/worker/core/worker/native-journal-state.ts",
+        "oid": "45d07e09e28ec4540ddf9a87615ea71f5dbba2f1",
+        "lines": "32-39"
+      },
+      {
+        "package": "A05-P004",
+        "path": "skills/worker/core/worker/native-attempt-executor.ts",
+        "oid": "37e6953afea112cfea22a599941242cac4676b35",
+        "lines": "24-59"
+      },
+      {
+        "package": "A05-P004",
+        "path": "skills/worker/core/worker/native-attempt-journal.ts",
+        "oid": "31a10ce78a4494f75cd0847a96ef17bc6c2fb823",
+        "lines": "36-85"
+      },
+      {
+        "package": "A05-P004",
+        "path": "skills/worker/core/worker/native-attempt-journal.ts",
+        "oid": "31a10ce78a4494f75cd0847a96ef17bc6c2fb823",
+        "lines": "102-130"
+      },
+      {
+        "package": "A05-P004",
+        "path": "skills/worker/core/worker/native-attempt-journal.ts",
+        "oid": "31a10ce78a4494f75cd0847a96ef17bc6c2fb823",
+        "lines": "144-182"
+      },
+      {
+        "package": "A05-P004",
+        "path": "skills/worker/core/worker/native-attempt-recovery.ts",
+        "oid": "f0b303a8f3c85d8ae9f9fc28b9551e3cce829ef4",
+        "lines": "9-41"
+      },
+      {
+        "package": "A05-P006",
+        "path": "skills/worker/core/worker/native-worker-ownership.ts",
+        "oid": "ab59f09d8fc6bb6efd1c68a0f623ede1a8af0767",
+        "lines": "255-286"
+      },
+      {
+        "package": "A22-P146",
+        "path": "tests/verification/reliability/worker-native-journal.test.mts",
+        "oid": "cfa5d6850458b25aa3abeb9cc4017c3d323bc0fb",
+        "lines": "20-140"
+      }
+    ],
+    "pakete": [
+      "A05-P004",
+      "A05-P006",
+      "A22-P146"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J05"
+    ],
+    "modus": "Bestand worker-native-journal",
+    "soll": "Bei Prozessverlust Aufnahme und Ergebnis bewahren, belegte Wiederholung ohne neue Ausführung.",
+    "ist": "6/6 lokal inklusive SIGKILL accepted und sealed, abweichender Envelope, Reservierung, Archiv und aktiver Schreiber. Ohne passenden Ownership-Beleg blockiert der archivierte Pfad statisch. Keine cgroup- oder Hostfreigabe.",
+    "vorschlag": "KEEP Generation, Archiv und Empfangsbeleg",
+    "risiko": "Erneute Ausführung bei bloss verlorenem Prozessresultat.",
+    "test": "Mit echtem isoliertem Worker nach Spool-Flush und nach Prozessarchiv abbrechen. Höchstens ein Start, identischer Output oder explizit unbekannt, Restprozesse null.",
+    "urteil": "BLOCKED",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Journal vor Launch"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Cache vor Owner-Recovery"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Spool und Owner erforderlich"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Keine Rekonstruktion aus blossen Logs"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Recovery trennt Archiv und Unterbrechung"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "SIGKILL-Wiederöffnung belegt"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "OWNERSHIP_UNPROVEN bei Vergleichsfehler"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "grund": "A05-P004/K08 Hostidentität nicht durch Dateitest belegt"
+      },
+      "K09": {
+        "status": "BLOCKED",
+        "grund": "A05-P004/K09 Kapazitätsprobe ersetzt keine Lastspitzen"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Sechs lokale Fälle bestanden"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Abweichende Identität abgewiesen"
+      },
+      "K12": {
+        "status": "N/A",
+        "grund": "Interner Journalvertrag, Prüfweg über Worker-Test ohne Bedienbefehl"
+      }
+    },
+    "verweis": [
+      "Q5-W01"
+    ],
+    "art": "Zusatzbeleg, keine eigene Zählung",
+    "kontext": [
+      "S4-A05-P004-F01"
+    ]
+  },
+  {
+    "id": "Q5-R14",
+    "AC": "AC-Q5-R14",
+    "lead": "Q5",
+    "vertrag": "Parallelbatch → Run-Sperre · PipelineRunner / lifecycle-event.v2",
+    "vorwaerts": "Promise.all startet mehrere Stages. Ein Schreiberfehler kann aus der zweiten Endbuchung entweichen.",
+    "rueckwaerts": "Wiederaufnahme erwirbt Run-Lock nach finally. Promise.all wartet bei Ablehnung nicht auf die restlichen Promises.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "lines": "20-35"
+      },
+      {
+        "package": "A08-P003",
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "lines": "43-52"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "26-34"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-mutation.ts",
+        "oid": "505a3a34266a83ff7d0c6ecf2e47ca41ee9ca585",
+        "lines": "7-21"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "lines": "176-180"
+      },
+      {
+        "package": "A07-P005",
+        "path": "skills/nova/core/lifecycle/README.md",
+        "oid": "72d6c3bf6012b7aef5e7716e5c65bc3701a0d677",
+        "lines": "44-50"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A08-P003",
+      "A07-P005"
+    ],
+    "findings": [
+      "S5-A08-P002-F01",
+      "S5-A07-P005-F01"
+    ],
+    "issues": [],
+    "S7": [
+      "J02",
+      "J04"
+    ],
+    "modus": "statisch",
+    "soll": "Bei einem Fehler keine zweite Run-Mutation bis alle Geschwister beendet oder wirksam gesperrt sind.",
+    "ist": "Bei Erfolg wartet der Batch und ordnet Remediation zuletzt. Bei Ablehnung vor der Sortierung gibt es keinen Join aller Geschwister vor Flush, Shutdown und Release. Ein noch offener Versuch wird beim Replay pending. Überlappung möglich, kein beobachteter Clusterlauf.",
+    "vorschlag": "IMPROVE Ende pro gestartetem Versuch vor Übergabe feststellen",
+    "risiko": "Später Abschluss kann mit neuer Planung kollidieren.",
+    "test": "Langsames Geschwister und früher Fehler, zweiter Prozess versucht Recovery. Kein alter Schreibvorgang nach Besitzwechsel. Für Reparatur zusätzlich Präfix vor Projektion vergleichen.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Engine hält Runlock"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Erfolg sortiert Reparatur zuletzt"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Promise.all und finally"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Replaypräfix ohne Batchabschluss"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Freigabe kennt aktive Geschwister nicht"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Fehlender Join vor Freigabe"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Batchfehler beweist keinen Geschwisterstatus"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "grund": "D1 externe Sperrwirkung nicht belegt"
+      },
+      "K09": {
+        "status": "FINDING",
+        "grund": "Überlappende Restarbeit möglich"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Erfolg und Ablehnung verglichen"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Lock-Ende ist kein Arbeitsende"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "Lifecycle 49–50 weiter als Präfixbeleg"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R15",
+    "AC": "AC-Q5-R15",
+    "lead": "Q5",
+    "vertrag": "Adapter-Start → Rollback und Run-Lock · AdapterInstance",
+    "vorwaerts": "Vor Runnerstart aktiviert Nova die ausgewählten Adapter und wartet auf ready.",
+    "rueckwaerts": "Run-Freigabe hängt am Ende der Startoperation. Fehlerabbau wartet direkt auf shutdown, regulärer Shutdown nutzt eine separate Deadline.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "26-33"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapter-startup.ts",
+        "oid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+        "lines": "25-47"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapter-startup.ts",
+        "oid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+        "lines": "145-166"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "75-87"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-mutation.ts",
+        "oid": "505a3a34266a83ff7d0c6ecf2e47ca41ee9ca585",
+        "lines": "12-21"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/CAPABILITIES.md",
+        "oid": "34ee8c401f5e7ac629be234c473d8fe35928802c",
+        "lines": "54-65"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A08-P001"
+    ],
+    "findings": [
+      "S4-A08-P001-F01"
+    ],
+    "issues": [],
+    "S7": [
+      "J02"
+    ],
+    "modus": "statisch",
+    "soll": "Startfehler trotz hängender Bereinigung diagnostizierbar, unsichere Wirkung bleibt gesperrt.",
+    "ist": "Kooperatives shutdown beendet die Fehlerbehandlung. Bei ignoriertem AbortSignal läuft das await weiter. Die normale Promise.race-Frist im Shutdown wird auf diesem Pfad nicht erreicht.",
+    "vorschlag": "IMPROVE Abbauzeit und Restarbeit getrennt quittieren",
+    "risiko": "Startfehler bleibt hinter Abbau verborgen, Lease kann weiter erneuert werden.",
+    "test": "ready ablehnen und shutdown hängen lassen. Fehler nach Budget sichtbar, weiterer Start erst nach bestätigter Ruhe.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Starter baut Fehlstart ab"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Shutdownbudget liefert Signalfrist"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Lifecycle-Controller an Instanz"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Verschiedene Deadline-Wirkungen"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Abbruch und Warteende uneinheitlich"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Runlock kann belegt bleiben"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Startursache erst nach unbeschränktem await"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Lifecycle wird vor Abbau widerrufen"
+      },
+      "K09": {
+        "status": "FINDING",
+        "grund": "Timer begrenzt Wartezeit nicht"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Kontrast zu regulärem Shutdown"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Kein verlässliches Fehlerende"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Capabilities 54–65 spricht über Widerruf, keine harte Prozessbeendigung"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R16",
+    "AC": "AC-Q5-R16",
+    "lead": "Q5",
+    "vertrag": "Nova → Buster-Job · nova-remote-plan-dispatch.v1",
+    "vorwaerts": "test.plan.execute über Remote-Adapter speichert Job vor Statusabfrage. POST nach Abwesenheit.",
+    "rueckwaerts": "Buster prüft Jobautorität, Idempotenz und Digest. accepted kann Start auslösen. Vorhandener Aufbewahrungsbeleg kann Status liefern.",
+    "quellen": [
+      {
+        "package": "A12-P012",
+        "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+        "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+        "lines": "14-29"
+      },
+      {
+        "package": "A12-P014",
+        "path": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+        "oid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+        "lines": "85-102"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-dispatch-store.ts",
+        "oid": "aa1d7b9470a6a541cfb5254cb37fbf563b568dcb",
+        "lines": "29-48"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/dispatch-operation.ts",
+        "oid": "049ee22f09bddbed82e000694616e8707807d317",
+        "lines": "21-54"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/dispatch-operation.ts",
+        "oid": "049ee22f09bddbed82e000694616e8707807d317",
+        "lines": "62-84"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+        "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+        "lines": "132-144"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "146-186"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "600-618"
+      }
+    ],
+    "pakete": [
+      "A12-P012",
+      "A12-P014",
+      "A12-P010",
+      "A12-P007"
+    ],
+    "findings": [
+      "S3-A12-P010-F02",
+      "S2-A12-P007-F01",
+      "S4-A12-P014-F01"
+    ],
+    "issues": [],
+    "S7": [
+      "J18"
+    ],
+    "modus": "statisch",
+    "soll": "Gleicher Job erzeugt höchstens eine fachliche Ausführung. 404 nach unklarem Empfang löst Abgleich aus.",
+    "ist": "Normaler Status zuerst. Bei absent setzt der Catch auch nach POST submit=true, erneuter Schreibversuch bis Deadline möglich. Buster dedupliziert lokal nach Jobinhalt. Mehrfache HTTP-Requests beweisen keine zweite Ausführung.",
+    "vorschlag": "IMPROVE Abgleich vor erneutem Submit",
+    "risiko": "Verlust des gespeicherten Jobbezugs beim Rootwechsel.",
+    "test": "POST annehmen, Antwort verlieren, 404 einspeisen. Anzahl POST, Jobdatensätze und tatsächliche Providerstarts separat messen, genau ein Start.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Nova sendet, Buster nimmt an"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Status vor Erstversand"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Provideranbindung über test.plan.execute"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Unterschiedliche stateRoot-Auswahl beachten"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Polling und Annahme separat testbar"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Nach 404 erneutes Schreiben möglich"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Speicherfehler als Eingabefehler maskierbar"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Autorität vor submit"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Frist und Queuegrenze"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Zustandswechsel submit nachvollzogen"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Ack accepted noch kein Ergebnis"
+      },
+      "K12": {
+        "status": "N/A",
+        "grund": "Internes Polling ohne eigenen Bedienbefehl"
+      }
+    },
+    "verweis": [
+      "Q5-B01"
+    ],
+    "art": "Zusatzbeleg, keine eigene Zählung"
+  },
+  {
+    "id": "Q5-R17",
+    "AC": "AC-Q5-R17",
+    "lead": "Q5",
+    "vertrag": "Buster-Worker → Ergebnis und Abschlussabsicht · producer-record.v1",
+    "vorwaerts": "Runner speichert Workerresultat, Datensatz und Closure, erst dann resumeCompletion.",
+    "rueckwaerts": "DurableAttemptStore verlangt Generation, storedAt und Intent. Folgewirkung bei Admissionfehler kann ohne Provider wiederholt werden.",
+    "quellen": [
+      {
+        "package": "A12-P008",
+        "path": "skills/buster/engine/test-gates/runner.ts",
+        "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+        "lines": "1032-1053"
+      },
+      {
+        "package": "A12-P008",
+        "path": "skills/buster/engine/test-gates/runner.ts",
+        "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+        "lines": "1609-1623"
+      },
+      {
+        "package": "A12-P008",
+        "path": "skills/buster/engine/test-gates/runner.ts",
+        "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+        "lines": "1727-1739"
+      },
+      {
+        "package": "A12-P008",
+        "path": "skills/buster/engine/test-gates/runner.ts",
+        "oid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+        "lines": "1800-1864"
+      },
+      {
+        "package": "A04-P013",
+        "path": "skills/common/plugin-runtime/foundation/observability/durable-attempts.ts",
+        "oid": "5edc636396388da2adfd92e6918b67554505734d",
+        "lines": "492-527"
+      }
+    ],
+    "pakete": [
+      "A12-P008",
+      "A04-P013"
+    ],
+    "findings": [
+      "S2-A12-P008-F02",
+      "S2-A12-P008-F01"
+    ],
+    "issues": [],
+    "S7": [
+      "J18"
+    ],
+    "modus": "statisch",
+    "soll": "Abschlusszustellung separat wiederholen, unklaren Store-Commit vor Providerretry abgleichen.",
+    "ist": "Nach erfolgreichem storeResult kann Admission nachgeholt werden. Fehler des storeResult fällt dagegen in workerRuntimeFault, Folgeversuch bei Restbudget und fehlendem Cleanupfehler möglich. Fehler in paralleler Arbeit separat F01.",
+    "vorschlag": "IMPROVE Commitment vor Retry nachlesen",
+    "risiko": "Providerwirkung kann nochmals entstehen, während der alte Abschluss nicht sichtbar ist.",
+    "test": "Antwort direkt nach storeResult verlieren. Bei gespeichertem Ergebnis nur Abschluss nachliefern, Providerzähler bleibt eins.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Runner erstellt Abschlussabsicht"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Generation vor alter Abschlussanforderung"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Admission braucht gespeichertes Ergebnis"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Zustellung vom Provider getrennt"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Storefehler erreicht allgemeine Retryentscheidung"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Unklarer Ergebniscommit vor Retry"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Workerfehler und Speicherfehler zusammengeführt"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Veraltete Generation abgewiesen"
+      },
+      "K09": {
+        "status": "BLOCKED",
+        "grund": "A12-P008/K09 D1 Restarbeit ausserhalb Runner offen"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Fehler vor und nach persistierter Absicht verglichen"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Vorhandenes Ergebnis nicht zwingend vor nächstem Versuch geprüft"
+      },
+      "K12": {
+        "status": "N/A",
+        "grund": "Interne Übergabe ohne eigenen CLI-Schalter"
+      }
+    },
+    "art": "Übergabe",
+    "kontext": [
+      "Q5-B05"
+    ]
+  },
+  {
+    "id": "Q5-R18",
+    "AC": "AC-Q5-R18",
+    "lead": "Q5",
+    "vertrag": "Nova-Wiederanlauf → Reconciliation · nova-observability-reconciliation.v1",
+    "vorwaerts": "recoverPipeline ruft nach Pins und vor Zustandsfaltung reconcileNovaObservabilityOnRecovery auf.",
+    "rueckwaerts": "Aufruf liest reconciliation-plan.json. Reconciler prüft Vollständigkeit, das Rückgabearray wird am Aufruf nicht ausgewertet.",
+    "quellen": [
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "lines": "56-68"
+      },
+      {
+        "package": "A17-P013",
+        "path": "skills/nova/core/observability/reconciler.ts",
+        "oid": "bacfb9dd95716947bccf0a71d41110576712dc52",
+        "lines": "161-176"
+      },
+      {
+        "package": "A17-P013",
+        "path": "skills/nova/core/observability/reconciler.ts",
+        "oid": "bacfb9dd95716947bccf0a71d41110576712dc52",
+        "lines": "237-300"
+      },
+      {
+        "package": "A17-P013",
+        "path": "skills/nova/core/observability/reconciler.ts",
+        "oid": "bacfb9dd95716947bccf0a71d41110576712dc52",
+        "lines": "356-395"
+      },
+      {
+        "package": "A04-P013",
+        "path": "skills/common/plugin-runtime/foundation/observability/durable-attempts.ts",
+        "oid": "5edc636396388da2adfd92e6918b67554505734d",
+        "lines": "492-527"
+      }
+    ],
+    "pakete": [
+      "A08-P002",
+      "A17-P013",
+      "A04-P013"
+    ],
+    "findings": [
+      "S3-A17-P013-F01",
+      "S3-A17-P013-F02",
+      "S3-A17-P013-F03"
+    ],
+    "issues": [],
+    "S7": [
+      "J04"
+    ],
+    "modus": "statisch",
+    "soll": "Diagnose muss aktuelle Fehlmenge benennen. Eine dokumentierte Blockade darf nicht als durchgesetzte Sperre gelten.",
+    "ist": "Fehlender Plan liefert []. Ohne Abschluss kann blocked-incomplete zurückkehren. Frühere Entscheidung mit gleichem Schlüssel kann alte Fehlmenge liefern. Nur geworfener Fehler unterbricht diesen await unmittelbar. Andere Gates separat.",
+    "vorschlag": "VERIFY Diagnose gegen Freigabe",
+    "risiko": "ClawDeck könnte eine protokollierte Entscheidung mit einer wirksamen Sperre verwechseln.",
+    "test": "Mit Plan zwischen zwei Läufen fehlende Closure A durch B ersetzen. Diagnose muss B nennen. Weiterlauf oder Sperre anhand tatsächlicher Arbeit separat erfassen.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Reconciler besitzt Diagnose"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Plan vor gewünschter Menge"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Lokale Admission und Snapshot"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Legacy ohne Plan separat"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Rückgabevertrag ohne Auswertung"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Nachholung aus bestehendem Intent"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Alter Schlüssel kann alte Lücke melden"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Owner und Generation als Filter"
+      },
+      "K09": {
+        "status": "FINDING",
+        "grund": "Vollscan je Ziel"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Plan fehlt versus unvollständig"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Kein direkter Beleg für Durchsetzung"
+      },
+      "K12": {
+        "status": "N/A",
+        "grund": "Interne Reconciliation ohne eigenständige CLI-Zusage"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R19",
+    "AC": "AC-Q5-R19",
+    "lead": "Q5",
+    "vertrag": "Buster → Nova-Import · nova-test-gate-import.v2",
+    "vorwaerts": "Status completed verlangt Resultat, Zuordnung und Belegbytes. Nach pending und Blobs erfolgt CAS zu complete.",
+    "rueckwaerts": "Beim erneuten Import müssen Jobbezug, Entscheidung und alle lokalen Blobs noch passen. Vorher kein erneutes ACK.",
+    "quellen": [
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "293-320"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+        "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+        "lines": "35-91"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "105-112"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "168-205"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "225-261"
+      }
+    ],
+    "pakete": [
+      "A12-P007",
+      "A12-P010"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J08",
+      "J18"
+    ],
+    "modus": "statisch",
+    "soll": "Falsche Bytes verhindern Import. Bereits geprüfte Entscheidung kann nach ACK-Verlust ohne Provider rekonstruiert werden.",
+    "ist": "Fehlendes Resultat oder Digestabweichung wirft vor ACK. Beim vollständigen Import erneute Prüfung über completed. Diese prüft referenzierte Evidenz, keine Vollständigkeit der fachlich verlangten Tests.",
+    "vorschlag": "KEEP zweistufige Veröffentlichung",
+    "risiko": "Verlust lokaler Belege nach Quellenbereinigung verhindert Replay.",
+    "test": "Nach complete einen lokalen Blob entfernen, Wiederaufnahme muss vor erneuter Quittung scheitern. Mit vollständigem Bestand nur Quittung wiederholen.",
+    "urteil": "PASS",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Nova besitzt lokalen Import"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Complete vor neuem Download"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Job und RemoteResult gebunden"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Projektion aus verifizierter Quelle"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Prüfung vor Veröffentlichung"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "CAS nach Blobs"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "Spezifischer Evidenzfehler"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Fremder Digest abgewiesen"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Summenlimit vor Byteabruf"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Fehlender und vorhandener Blob verglichen"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Belegprüfung ist auf deklarierte Referenzen begrenzt"
+      },
+      "K12": {
+        "status": "N/A",
+        "grund": "Interne Importphase ohne Bedienoption"
+      }
+    },
+    "verweis": [
+      "Q5-B02"
+    ],
+    "art": "Zusatzbeleg, keine eigene Zählung"
+  },
+  {
+    "id": "Q5-R20",
+    "AC": "AC-Q5-R20",
+    "lead": "Q5",
+    "vertrag": "Nova → delivered → Aufbewahrung · buster-delivery-ack.v1 / buster-delivery-receipt.v1",
+    "vorwaerts": "Importer ruft vorhandene acknowledge-Implementierung nach Commit. HTTP sendet Job-, Request- und Ergebnisbezug.",
+    "rueckwaerts": "Buster prüft beide Digests und Terminalzustand, speichert Receipt, führt Retention aus. Ohne quiescent bleibt der Job gehalten.",
+    "quellen": [
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "225-230"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "lines": "257-261"
+      },
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-dispatch.ts",
+        "oid": "05ebcaaeb269fe0b0381199d34305829407c237c",
+        "lines": "178-185"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-http.ts",
+        "oid": "da1eeb9a0afce14bab2e0fd4263bb009d95f3c66",
+        "lines": "140-144"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "211-218"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/remote-plan-service.ts",
+        "oid": "59168adf090e64f43ce5e52a96ff14af3c02d08b",
+        "lines": "665-665"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/run-retention.ts",
+        "oid": "0d9f5809e24bcf81b4d035d23d9064fde76705d8",
+        "lines": "64-80"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/run-retention.ts",
+        "oid": "0d9f5809e24bcf81b4d035d23d9064fde76705d8",
+        "lines": "108-131"
+      },
+      {
+        "package": "A12-P007",
+        "path": "skills/buster/engine/test-gates/run-retention.ts",
+        "oid": "0d9f5809e24bcf81b4d035d23d9064fde76705d8",
+        "lines": "149-159"
+      }
+    ],
+    "pakete": [
+      "A12-P010",
+      "A12-P007"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J18"
+    ],
+    "modus": "statisch",
+    "soll": "Quittung nur für passendes Ergebnis. Vor Löschung Ruhe und Beleg prüfen.",
+    "ist": "Konflikt bei falschem Digest, vorhandener Beleg wird wiederverwendet. Maximalalter kann Löschung auch ohne deliveredAt auslösen. Receipt entsteht vor Entfernung. HTTP-Antwort bindet jobId und requestDigest. Bei fehlender optionaler Methode kein ACK.",
+    "vorschlag": "KEEP Ruheprüfung und Löschbeleg",
+    "risiko": "Verwechslung von Alter, ACK und vollständiger Löschung.",
+    "test": "ACK-Antwort nach Receipt verlieren. Vor und nach Löschung wiederholen, kein Neustart, keine Entfernung bei aktiver Arbeit. Zusätzlich Alter ohne ACK prüfen.",
+    "urteil": "BLOCKED",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Buster besitzt Retention"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Alter oder Zustellung, danach Ruhe"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Optionaler Transportcallback"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Kleine Quittung überlebt grossen Job"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Bestätigung und Entfernung getrennt"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Löschabsicht vor Entfernung"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "DELIVERY_CONFLICT bei unpassender Antwortbindung"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Request- und Ergebnisdigest abgeglichen"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Maximale Belegzahl"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Gegenprobe Alter ohne ACK"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "ACK ist kein Löschbeleg"
+      },
+      "K12": {
+        "status": "BLOCKED",
+        "grund": "A12-P007/K12 vollständige Abschlussprüfung ausstehend"
+      }
+    },
+    "verweis": [
+      "Q5-B02",
+      "Q5-B03"
+    ],
+    "art": "Zusatzbeleg, keine eigene Zählung"
+  },
+  {
+    "id": "Q5-R21",
+    "AC": "AC-Q5-R21",
+    "lead": "Q5",
+    "vertrag": "Q2-Grenze · test-gate-decision.v1 → Stage-Ergebnis",
+    "vorwaerts": "Nova bildet pro Plan-Node eine Entscheidung, Adapter gibt sie an die Stage zurück.",
+    "rueckwaerts": "Stage prüft Run-ID und optionale Coverage, speichert Entscheidung als Artefakt nach Attemptnummer. Q2 beurteilt die fachliche Zulässigkeit.",
+    "quellen": [
+      {
+        "package": "A12-P010",
+        "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+        "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+        "lines": "144-190"
+      },
+      {
+        "package": "A12-P014",
+        "path": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+        "oid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+        "lines": "92-102"
+      },
+      {
+        "package": "A12-P012",
+        "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+        "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+        "lines": "14-44"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "lines": "29-54"
+      }
+    ],
+    "pakete": [
+      "A12-P010",
+      "A12-P014",
+      "A12-P012",
+      "A08-P002"
+    ],
+    "findings": [
+      "S3-A12-P010-F01",
+      "S5-A12-P012-F01"
+    ],
+    "issues": [
+      "DOC-AP08-BOUNDARY-CHECK-001"
+    ],
+    "S7": [
+      "J08",
+      "J17",
+      "U12"
+    ],
+    "modus": "statisch",
+    "soll": "Speicher- und Übergabeerfolg nicht mit Ausführung eines Pflichttests gleichsetzen.",
+    "ist": "Ohne gesonderte Coverage-Pflicht setzt ein akzeptierter skipped Node keinen der drei negativen Zustände. Bei ausschliesslich skipped ergibt Aggregation passed. Stage kann diese Entscheidung speichern. Kein Nachweis eines aktiven Deployments.",
+    "vorschlag": "IMPROVE Ausführungsbeleg mitführen",
+    "risiko": "Grüne Projektion ohne Prüfversuch.",
+    "test": "Mit Q2 ungeplanten Skip und zulässigen bedingten Skip durchspeisen, Attemptanzahl und Begründung bis zur Anzeige erhalten.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Q2 entscheidet Pflicht, Q5 dokumentiert Persistenz"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Coverage nur bei gebundener Erwartung"
+      },
+      "K03": {
+        "status": "FINDING",
+        "grund": "Paketimport der Stage ungeklärt durch F01"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Zweite Prüfung am Empfänger"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Nodeeffekt und Aggregat getrennt"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Entscheidungsartefakt je Attemptnummer"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "passed verdeckt fehlende Ausführung auf Summenebene"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Fremde Run-ID führt zum Fehler"
+      },
+      "K09": {
+        "status": "N/A",
+        "grund": "Keine erneute Workerplanung im Aggregat"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Skip gegen Fehlerzustand verglichen"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Positive Entscheidung ohne Ausführungsbeleg möglich"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "Boundary-Prüfung bei Import beachten"
+      }
+    },
+    "verweis": [
+      "Q5-B06"
+    ],
+    "art": "Zusatzbeleg, keine eigene Zählung",
+    "fachentscheid": "Q2"
+  },
+  {
+    "id": "Q5-R22",
+    "AC": "AC-Q5-R22",
+    "lead": "Q5",
+    "vertrag": "Adapterabhängigkeit → Effektjournal · adapter-dependency-identity.utf16.v1",
+    "vorwaerts": "Aufrufphase erfasst Elternschlüssel und Attempt. Grants und Provider werden vor Kindaufruf geprüft.",
+    "rueckwaerts": "Journalindex sucht nach Scope und Inhalt. Nicht vertrauliche Eltern benötigen eine frühere Annahme. Kandidaten werden an der ursprünglichen Identität geprüft.",
+    "quellen": [
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapter-startup.ts",
+        "oid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+        "lines": "76-97"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapter-startup.ts",
+        "oid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+        "lines": "106-124"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapter-startup.ts",
+        "oid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+        "lines": "175-182"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/dependency-identity.ts",
+        "oid": "1fdff52e67be877d858745970ed80e46220c91af",
+        "lines": "14-47"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/dependency-journal.ts",
+        "oid": "56dd9e2832d8c5a8c980b1163ad8ef5c43433770",
+        "lines": "76-101"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/durable-invocation.ts",
+        "oid": "2c8092ed17cf76cb00ca1949efb18042d0217577",
+        "lines": "39-46"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "lines": "28-33"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/CAPABILITIES.md",
+        "oid": "34ee8c401f5e7ac629be234c473d8fe35928802c",
+        "lines": "70-74"
+      }
+    ],
+    "pakete": [
+      "A08-P001",
+      "A07-P004",
+      "A08-P002"
+    ],
+    "findings": [],
+    "issues": [],
+    "S7": [
+      "J04"
+    ],
+    "modus": "statisch",
+    "soll": "Nur eine eindeutig zuordenbare bestehende Anfrage darf wiederverwendet werden.",
+    "ist": "Bei keinem Treffer wird ein aktueller Key gebildet. Bei einem Treffer wird der historische Schlüssel erhalten, mehrdeutige Historie blockiert. Aktivierung hat eigene Identität. Fehlendes parent-invocation.v1 verhindert automatische Übernahme alter Registry.",
+    "vorschlag": "KEEP Bindung und Legacy-Lesepfad",
+    "risiko": "Neuer Schlüssel für dieselbe Altanfrage könnte eine Wirkung wiederholen.",
+    "test": "Altbestand mit 0, 1 und 2 Bindungen unter derselben Elternannahme wiederöffnen. Neue Anfrage, Replay, Sperre in dieser Reihenfolge prüfen.",
+    "urteil": "PASS",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Core vergibt Schlüssel"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Historische Übereinstimmung vor neuem Key"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Async-Kontext und Journalindex"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Legacy nur mit gültigem Original"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Eine Auflösungsfunktion vor Lock"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Mehrdeutige Historie gesperrt"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "HISTORY_AMBIGUOUS diagnostiziert Konflikt"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Grant vor abhängiger Aktivierung"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Phase im finally geschlossen"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Trefferzahlen und Parentfehler verglichen"
+      },
+      "K11": {
+        "status": "PASS",
+        "grund": "Originalschlüssel an DurableInvocation"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "Capabilities 70–74 erhält Grantprüfung"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R23",
+    "AC": "AC-Q5-R23",
+    "lead": "Q5",
+    "vertrag": "Vertraulicher Adapter → Auditmarker · effect-receipt.v2 / confidential",
+    "vorwaerts": "Confidential-Auswahl führt zu eigener zufälliger Effekt-ID, redigiertem Request und Abschlussmarker statt dauerhaftem Resultat.",
+    "rueckwaerts": "Evidenzleser prüft Reihenfolge und Provider, für normale Effekte genügen schwächere Kriterien. Observer-Versuche werden am Lifecycle-Appender ausgelassen.",
+    "quellen": [
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/adapters.ts",
+        "oid": "bff298de0453beb8fe5ffe2913940f4a9080bfc0",
+        "lines": "52-67"
+      },
+      {
+        "package": "A07-P004",
+        "path": "skills/nova/core/effects/coordinator.ts",
+        "oid": "687cca4537209dd1c0cbb5f9ed1b66e7d3f1b630",
+        "lines": "35-73"
+      },
+      {
+        "package": "A08-P002",
+        "path": "skills/nova/core/execution/engine-runtime.ts",
+        "oid": "c0422a3bfa1ded55cacf951ab4d9dc29c3cf0354",
+        "lines": "53-58"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/read-run-evidence.ts",
+        "oid": "a8d2e34707856034fe172f5f1a6f8a75dd6af36f",
+        "lines": "107-148"
+      },
+      {
+        "package": "A08-P001",
+        "path": "skills/nova/core/execution/CAPABILITIES.md",
+        "oid": "34ee8c401f5e7ac629be234c473d8fe35928802c",
+        "lines": "62-74"
+      }
+    ],
+    "pakete": [
+      "A08-P001",
+      "A07-P004",
+      "A08-P002",
+      "A07-P006"
+    ],
+    "findings": [
+      "S2-A07-P006-F02"
+    ],
+    "issues": [],
+    "S7": [
+      "L08"
+    ],
+    "modus": "statisch",
+    "soll": "Sensible Ergebnisse nicht in den Marker übernehmen. Empfang und Reihenfolge separat beurteilen.",
+    "ist": "Vertrauliches Tripel verlangt gleiche Identität und korrekte Reihenfolge. Beim normalen Effekt werden Existenz von Anforderung und Ende, aber nicht exakt drei geordnete Ereignisse verlangt. Observer-Präfix wird übersprungen. Marker belegt keine Empfängerquittung.",
+    "vorschlag": "IMPROVE Evidenzregeln pro Modus explizit halten",
+    "risiko": "Fehlende Quittung könnte als verifizierte Lieferung erscheinen.",
+    "test": "Normales und vertrauliches Tripel vertauschen, Observer separat prüfen. Keine vertrauliche Nutzlast in Projektion oder Diagnosen, unklare Lieferung sichtbar.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Core erzeugt Marker"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Confidential vor Durable"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Registry bindet Adapter"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Getrennte Speicherung fachlich begründet"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Explizite Modi statt generischem Log-Replay"
+      },
+      "K06": {
+        "status": "PASS",
+        "grund": "Kein Replayversprechen für vertrauliche Daten"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Unvollständige Reihenfolge im normalen Modus akzeptierbar"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Redigierte Ressource und Ergebnis am Audit-Sink"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Kein zusätzlicher Nutzlastspeicher für confidential"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Beide Zweige verglichen"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Schwächere Prüfung für gewöhnliche Tripel"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "Capabilities 64 sagt jede Operation, Observer ausgenommen"
+      }
+    },
+    "art": "Übergabe",
+    "neu": "Q5-R23 · Dokumentationsgrenze bei Observer-Effekten"
+  },
+  {
+    "id": "Q5-R24",
+    "AC": "AC-Q5-R24",
+    "lead": "Q5",
+    "vertrag": "Projektabgabe → Demo-Evidenz · delivery-manifest.v2",
+    "vorwaerts": "Registrierte Projektzusammenfassung ohne deliveryManifestEncoding liest jüngste Belege und schreibt JSON ohne Checkpoint.",
+    "rueckwaerts": "Demo-Adapter verlangt referenzierte Bytes, Run, Gate, Namespace und kanonischen v2-Digest.",
+    "quellen": [
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/plugin.json",
+        "oid": "15462967b41c8de7e2f269d95c54d7450341753f",
+        "lines": "2-13"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "lines": "95-115"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "lines": "155-157"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/stage.ts",
+        "oid": "c087c38c6e00a5936587e045ba0f3ca2baf3fbe7",
+        "lines": "4-19"
+      },
+      {
+        "package": "A12-P014",
+        "path": "skills/nova/plugins/remote-test-gate/src/evidence-adapter.ts",
+        "oid": "1b84fea555d057554168df8e39aa44070e8a71f5",
+        "lines": "35-50"
+      },
+      {
+        "package": "A03-P004",
+        "path": "contracts/delivery-manifest/v3/src/index.ts",
+        "oid": "b5e9b7f763fd009073cacaad270b349e46fde040",
+        "lines": "262-281"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/README.md",
+        "oid": "4f066f4b8549a4569b924f0b0b56a5d33bc7d8d0",
+        "lines": "3-9"
+      }
+    ],
+    "pakete": [
+      "A09-P011",
+      "A12-P014",
+      "A03-P004"
+    ],
+    "findings": [
+      "S4-A09-P011-F01",
+      "S4-A09-P011-F03"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "S7": [
+      "P07"
+    ],
+    "modus": "statisch",
+    "soll": "Ausgabebytes stimmen mit Schreibauftrag und Manifest überein.",
+    "ist": "Fehlende oder mehrdeutige Eingaben blockieren. Nach erfülltem put_json gibt Stage passed mit gecasteter Referenz zurück, ohne sie gegen den Auftrag zu prüfen. Demo-Leser prüft beim Abruf. Kein Nachweis falscher Bytes beim eingebauten Store.",
+    "vorschlag": "IMPROVE Schreibquittung prüfen",
+    "risiko": "Run kann vor dem ersten echten Manifestzugriff grün erscheinen.",
+    "test": "v2 mit gültiger und abweichender Quittung an Demo-Leser geben. Nachweis der erwarteten Bytes vor Erfolg verlangen.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Stage erstellt, Demo prüft"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Ohne Encoding v2"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Leser bindet Gate und Run"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Eigenständiger Altleser weiterhin relevant"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Ausgabevergleich fehlt am Ursprung"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Kein Byteabgleich der Quittung"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Fehlend und mehrdeutig teilen Fehler"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Manifestbezug gegen Stage geprüft"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "8 MiB Gesamteingabegrenze"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Gegenprobe falsche Quittung aus F01 nachvollzogen"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Passed vor Leseprüfung möglich"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "README 7 trennt Deployment"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R25",
+    "AC": "AC-Q5-R25",
+    "lead": "Q5",
+    "vertrag": "Projektabgabe → Demo-Evidenz · delivery-manifest.v3",
+    "vorwaerts": "deliveryManifestEncoding=delivery-manifest.utf16-v1 wählt v3. Äussere Artefaktkodierung separat kubeclaw-json.utf16.v1.",
+    "rueckwaerts": "Demo-Leser verlangt portable Bytes sowie exakte ID project-summary:<runId>.",
+    "quellen": [
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/stage.ts",
+        "oid": "c087c38c6e00a5936587e045ba0f3ca2baf3fbe7",
+        "lines": "5-18"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "lines": "155-163"
+      },
+      {
+        "package": "A03-P004",
+        "path": "contracts/delivery-manifest/v3/src/index.ts",
+        "oid": "b5e9b7f763fd009073cacaad270b349e46fde040",
+        "lines": "251-286"
+      },
+      {
+        "package": "A12-P014",
+        "path": "skills/nova/plugins/remote-test-gate/src/evidence-adapter.ts",
+        "oid": "1b84fea555d057554168df8e39aa44070e8a71f5",
+        "lines": "35-50"
+      },
+      {
+        "package": "A09-P011",
+        "path": "skills/nova/plugins/project-summary/README.md",
+        "oid": "4f066f4b8549a4569b924f0b0b56a5d33bc7d8d0",
+        "lines": "3-9"
+      }
+    ],
+    "pakete": [
+      "A09-P011",
+      "A03-P004",
+      "A12-P014"
+    ],
+    "findings": [
+      "S4-A09-P011-F01"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "S7": [
+      "P07"
+    ],
+    "modus": "statisch",
+    "soll": "Eine v3-Referenz mit fehlendem äusseren Encoding muss scheitern.",
+    "ist": "Erzeuger validiert das unsigned Manifest und dessen Digest. Stage reicht die Schreibantwort dennoch direkt durch. Spätestens der Demo-Leser verweigert fehlende Kodierung oder abweichende ID.",
+    "vorschlag": "IMPROVE Quittung gegen v3 prüfen",
+    "risiko": "Umkodierung beim Restore kann eine formal lesbare Datei fachlich unbrauchbar machen.",
+    "test": "Gleiches Objekt in abweichender Bytefolge und ohne Encoding vorlegen. Nur die ursprüngliche portable Darstellung darf passieren.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Manifestvertrag validiert v3"
+      },
+      "K02": {
+        "status": "PASS",
+        "grund": "Expliziter Schalter vor Default"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Demo benötigt portable Referenz"
+      },
+      "K04": {
+        "status": "PASS",
+        "grund": "Keine automatische Umschreibung von v2"
+      },
+      "K05": {
+        "status": "PASS",
+        "grund": "Unabhängige Prüfung beim Leser gerechtfertigt"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Persistierte Antwort nicht gegen Auftrag geprüft"
+      },
+      "K07": {
+        "status": "PASS",
+        "grund": "Ungültige Konfiguration vor Erstellung erkannt"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Run und verantwortliche Stage gebunden"
+      },
+      "K09": {
+        "status": "N/A",
+        "grund": "Zusatzvergleich im selben Lesevorgang ohne neue externe Arbeit"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "Version und Encoding getrennt verglichen"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Grünes StageResult vor tatsächlicher Annahme"
+      },
+      "K12": {
+        "status": "PASS",
+        "grund": "README 3 nennt beide Marker"
+      }
+    },
+    "art": "Übergabe"
+  },
+  {
+    "id": "Q5-R26",
+    "AC": "AC-Q5-R26",
+    "lead": "Q5",
+    "vertrag": "Öffentliche Journal-API → Projektion · plugin-state-entry.v2",
+    "vorwaerts": "Core exportiert PluginStateJournal. append bindet Namespace und vollständige Registrierungsherkunft.",
+    "rueckwaerts": "project liest neu, prüft Hülle und Sequenz und reduziert den Stream. Kein Beleg für obligatorische Verwendung durch state.append.",
+    "quellen": [
+      {
+        "package": "A06-P003",
+        "path": "skills/nova/core/src/index.ts",
+        "oid": "8b3c87c44e6f06a8ac9bedfbdca2133ffcca7016",
+        "lines": "52-53"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/plugins.ts",
+        "oid": "b41ebc0f1e3411c021a278a69293ac5b35added3",
+        "lines": "22-60"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/plugins.ts",
+        "oid": "b41ebc0f1e3411c021a278a69293ac5b35added3",
+        "lines": "64-140"
+      },
+      {
+        "package": "A04-P008",
+        "path": "skills/common/plugin-runtime/contracts/plugin-system/v2/plugin-system-v2.schema.json",
+        "oid": "edf1a4c58cf50de9eadf163181b65cc4a7ec4e52",
+        "lines": "1155-1177"
+      },
+      {
+        "package": "A07-P006",
+        "path": "skills/nova/core/state/README.md",
+        "oid": "3bbe7e0059c246164d675c314957d0cb9796e11c",
+        "lines": "3-12"
+      }
+    ],
+    "pakete": [
+      "A06-P003",
+      "A07-P006",
+      "A04-P008"
+    ],
+    "findings": [
+      "S2-A07-P006-F01"
+    ],
+    "issues": [],
+    "S7": [
+      "L08"
+    ],
+    "modus": "R26",
+    "soll": "Wiederholung derselben Eingabe stabil, ungültige Version vor Erstcommit verweigern.",
+    "ist": "Ohne Version Sequenz 1 erneut gelesen. Fremder Namespace verweigert. Leerstring zuerst ohne Feld persistiert, identische Wiederholung nach Neuöffnung ergibt PLUGIN_STATE_IDEMPOTENCY_CONFLICT. Summe 2.",
+    "vorschlag": "IMPROVE einmalige Eingabenormalisierung",
+    "risiko": "Erster erfolgreicher Commit erscheint nach Neustart irrtümlich als Konflikt.",
+    "test": "Version fehlt, ist leer oder gültig, danach Neuöffnung. Nur gültige Eingaben annehmen, alle angenommenen exakt einmal projizieren.",
+    "urteil": "FINDING",
+    "checks": {
+      "K01": {
+        "status": "PASS",
+        "grund": "Öffentliche API, separater Stream"
+      },
+      "K02": {
+        "status": "FINDING",
+        "grund": "Truthiness beim Anlegen gegen undefined beim Replay"
+      },
+      "K03": {
+        "status": "PASS",
+        "grund": "Schema nach Aufbau der Hülle"
+      },
+      "K04": {
+        "status": "FINDING",
+        "grund": "Doppelte Normalisierung"
+      },
+      "K05": {
+        "status": "FINDING",
+        "grund": "Vergleich und Persistenz benötigen dieselbe Regel"
+      },
+      "K06": {
+        "status": "FINDING",
+        "grund": "Identische Eingabe kollidiert"
+      },
+      "K07": {
+        "status": "FINDING",
+        "grund": "Konflikt verdeckt ursprüngliche ungültige Version"
+      },
+      "K08": {
+        "status": "PASS",
+        "grund": "Fremdnamespace abgewiesen"
+      },
+      "K09": {
+        "status": "PASS",
+        "grund": "Projektion liest vollständigen Bestand, keine Lastzusage"
+      },
+      "K10": {
+        "status": "PASS",
+        "grund": "R26 echte Datei mit Neuöffnung"
+      },
+      "K11": {
+        "status": "FINDING",
+        "grund": "Erfolg der Erstbuchung ist nicht reproduzierbar"
+      },
+      "K12": {
+        "status": "FINDING",
+        "grund": "State 3–6 idempotente Identität mit Versionsgrenze"
+      }
+    },
+    "art": "Übergabe"
+  }
+]

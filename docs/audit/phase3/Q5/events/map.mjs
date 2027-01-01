@@ -1,0 +1,2 @@
+import {registerHooks} from 'node:module';
+registerHooks({resolve(id,c,next){const m={'@kubeclaw/plugin-sdk':'skills/common/plugin-runtime/sdk/src/index.ts','@kubeclaw/pipeline-observability-contract':'contracts/pipeline-observability/v1/src/index.ts','@kubeclaw/pipeline-worker-core-contract':'contracts/pipeline-worker-core/v1/src/index.ts'};const file=m[id]??(id.startsWith('@kubeclaw/plugin-foundation/')?id.replace('@kubeclaw/plugin-foundation/','skills/common/plugin-runtime/foundation/')+'.ts':null);return next(file?new URL(file,import.meta.url).href:id,c)}});

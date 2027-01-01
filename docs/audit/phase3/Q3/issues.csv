@@ -1,0 +1,40 @@
+issue,first,explicit,packages,gate
+PCR-BUSTER-ENGINE-001,A12,Q3-R01 Q3-R02,A12-P004 A12-P006,Providerprozess und ausgelagerte Capability getrennt messen und gegen Gesamtlimit halten.
+PCR-BUSTER-ENGINE-004,A12,,A12-P004,"Restart nach Terminaleintrag ohne Stillstandsnachweis, verbliebene Arbeitskopie prüfen."
+PCR-OBS-002,A17,,A17-P004,Retirement nach Bestätigung über alle Stores samt Cursor nachweisen.
+IFR-21-001,A19,,A19-P018,Zwei saubere Builds mit gleichen Pins und SBOM vergleichen.
+IFR-29-001,A20,,A20-P004,Öffentliches Beispiel ohne lokale Overrides rendern und Herkunft aller Pflichtwerte vergleichen.
+IFR-04-001,A20,,,Zugriff und Wiederherstellung bei Ausfall des externen Kontrollwegs belegen.
+IFR-10-001,A12,,,Pro Job Ressourcenzuordnung und Ende nach Cancel nachweisen.
+IFR-01-001,A20,,,Leeren Host bis Restore mit vollständigen Voraussetzungen prüfen.
+IFR-02-001,A20,,,Einzelknoten-Migration und Rückkehr bei fehlender API-Verbindung im Labor prüfen.
+IFR-06-001,A20,,,"Persistenz, Zertifikatslaufzeit und Wiederaufnahme nach Serververlust belegen."
+IFR-16-001,A20,,,"Anforderungen inkl. Sidecars, PVC, Buildcache und temporären Disks unter Last addieren."
+IFR-26-001,A15,Q3-L02 Q3-L27,A15-P017 A15-P020 A20-P012,Saubere Wiederherstellung inklusive DB und Objektbezügen prüfen.
+IFR-28-001,A18,,,Unabhängigen Wiederaufbau ohne laufenden Ops-Pod belegen.
+GITHUB-7,A21,,A21-P003,Neueste Ergebnisse den ausgewählten Digests zuordnen. Offenstatus allein beweist keinen Fehler.
+DOC-AP03-GITOPS-001,A21,,A21-P019,"Branch, ausgewählten Commit und gesundes Ende derselben Synchronisation verbinden."
+DOC-AP04-PREFERENCE-001,A15,Q3-L03,A15-P004 A15-P014 A15-P018,Entscheidungsstatus klären und Score nach 0 und 180 Tagen vergleichen.
+DOC-AP08-BOUNDARY-CHECK-001,A12,Q3-R33,A12-P008 A12-P012 A12-P013,Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
+DOC-AP08-EFFECT-RECONCILIATION-002,A07,,A07-P004,Für jeden Adapter unterstützten Receipt-Import und sichere Fortsetzung nachweisen.
+DOC-AP08-RUNTIME-CHECKS-003,A12,,,"Runner, Reportadapter, Bundle-Isolation und Publisher getrennt auf unterstütztem Host prüfen."
+DOC-AP08-PRISM-TOOL-LIMITS-004,A15,Q3-L08 Q3-L09 Q3-L10,A15-P012 A15-P016,"Gesamtdeadline, Abbruch und maximale Antwortgrösse je Tool inklusive Gateway testen."
+PRISM-SPIKE-BROWSER-PATH-001,A24,Q3-L16 Q3-L17 Q3-L19,A24-P011,"D lokal bestätigt, 1228-Vorgabe überholt (T04-A23-P080-F02). A24-P012/K03 externe Inter-Schrift, Layout, Touch und visuelle Qualität separat abnehmen. S8 R5-T02 und R5-T03."
+NOVA-PLATFORM-TIMEOUT-RANGE-001,A06,Q3-R28,A06-P002 A06-P003,"Parser, wirksame Obergrenze und Timeout am Grenzwert prüfen."
+CILIUM-POLICY-EMPTY-001,A20,,,Realisierte Policy und erlaubte sowie verweigerte Flüsse im isolierten Setup nachweisen.
+PRISM-LEASE-PROFILE-001,A15,Q3-L23,A20-P006,"Gerendertes Schema, Admission, tatsächliches Volume und Cleanup prüfen."
+PRISM-NOVA-NOTIFICATION-001,A15,Q3-L01,,Vollständige Nachricht gegen Adapter und Wait-ID im Test prüfen.
+DELIVERY-PREP-001,A09,,,Zwei verschieden benannte Repos mit gestattetem und verweigertem Zugriff vergleichen.
+DELIVERY-E2E-001,A22,Q3-L20 Q3-P22,A09-P012 A22-P106 A22-P107 A22-P108 A22-P109 A22-P115 A22-P117 A22-P120 A22-P121 A22-P133,Freigabe-Digest bis zur extern beobachteten Funktion derselben Revision verfolgen. Offen. Lokale Spike-Proben und historische Releases ersetzen den durchgängigen Beleg nicht.
+DELIVERY-ESO-001,A20,,,Isolierte Rotation und Ablehnung fremder Secret-Referenzen belegen.
+DELIVERY-APP-001,A18,,,"Jede Rolle bis zum tatsächlich gewählten Broker prüfen, vor Umstellung Login entfernen."
+DELIVERY-OBS-001,A17,,A17-P009 A17-P011,"Retry, Pause und Resume gegen ursprünglichen Auftrag in ClawDeck abgleichen."
+DELIVERY-BLUEPRINT-001,A09,,,Eignung zweier Blueprint-Varianten aus denselben Kriterien reproduzierbar entscheiden.
+DELIVERY-COST-001,A20,,,Last und Leerlauf pro Dienst vor Konsolidierung vergleichen.
+DELIVERY-ROLES-001,A16,,A16-P005 A20-P034,Effektive Rechte je Rolle und getrennte Identitäten mit Negativtests vergleichen.
+DELIVERY-REFS-001,A09,,,Abruf exakt dieser Revision aus frischem Worker ohne lokales Repo nachweisen.
+DELIVERY-CACHE-001,A12,,,"Cachetreffer, unabhängige Worktrees, Abbruch und Bereinigung getrennt testen."
+DELIVERY-OUTPUTS-001,A11,,,"Produzent, Attempt, Digest und unabhängigen Abruf beider Ergebnisse belegen."
+DELIVERY-PARALLEL-001,A08,,,"10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast messen."
+DELIVERY-CUTOVER-001,A21,,,"Erst nach nachgewiesener Remote-Revision, Brokerbetrieb und Rückweg Altpfade ausmustern."
+REGISTRY-TLS-001,A12,,,Nach vertrauenswürdiger HTTPS-Verbindung und erfolgreichem Digest-Scan Ausnahme entfernen und Ablehnung unsicherer Konfiguration testen.

@@ -1,0 +1,891 @@
+[
+  {
+    "id": "F15",
+    "owner": "Q2",
+    "ac": "AC-Q2-F15",
+    "packages": [
+      "A01-P001",
+      "A09-P012",
+      "A22-P094"
+    ],
+    "contract": "--project --compile → Exitstatus, JSON und Datei → verify:test-gate:coverage",
+    "forward": "F01 definiert das erwartete Projekt. Der CLI-Test ändert nach gültiger Kompilierung nur review.agent auf leer.",
+    "backward": "Die negative Assertion liest Status und Existenz der Ausgabe. Bei Startfehler oder Timeout fehlt ein numerischer Status.",
+    "evidence": [
+      {
+        "path": "package.json",
+        "lines": "186-186",
+        "oid": "f3b613605f0fdb27bb12b3c0a655596f6d77d4e2",
+        "package": "A01-P001"
+      },
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "lines": "100-104",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "lines": "28-43",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "lines": "58-61",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012"
+      },
+      {
+        "path": "tests/verification/contracts/check-project-compiler.mts",
+        "lines": "172-198",
+        "oid": "73e75f654b09a1558b5844b43b7fcea135e06e20",
+        "package": "A22-P094"
+      }
+    ],
+    "findings": [
+      "T08-A22-P094-F02"
+    ],
+    "issues": [],
+    "probe": "node tests/verification/contracts/check-project-compiler.mts plus C1 Originalassertion Z.194 mit leerem Ziel und drei lokalen Prozessen",
+    "expected": "Nur erwarteter Fachfehler, Exit 1, JSON mit PROJECT_TEXT_REQUIRED:review.agent und keine Ausgabe.",
+    "actual": "Bestand Exit 0, zwei Module, null ausgeführte Stufen. C1 verwirft Exit 0. Exit 1 ohne Diagnose sowie ETIMEDOUT bei status null bestehen die negative Assertion.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Compiler meldet, Test entscheidet"
+      },
+      "K02": {
+        "status": "FINDING",
+        "evidence": "Fehlender Status erfüllt ungleich null"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Echter Launcher im Bestand"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Abgleich mit portablen Compilermodi"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Prüforakel nutzt Teilmenge des CLI-Vertrags"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Positive Datei vor Negativfall entfernt"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Fehlercode unberücksichtigt"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Prüft fehlenden Run im Speicherpfad, keine Aussage über Rollen"
+      },
+      "K09": {
+        "status": "FINDING",
+        "evidence": "30 s Prozessfrist wird als fachliches Ergebnis akzeptiert"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "C1 trennt Timeout von Exit"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Kein Spawnfehlercheck"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Kommentar fordert Ablehnung vor Ausgabe"
+      }
+    },
+    "reuse": "IMPROVE · Positive Definition und Isolation vom Run-Verzeichnis bewahren, sonst geht die Trennung von Kompilieren und Start verloren.",
+    "next": "Timeout und anderen Fehler separat gegen ungültigen Agenten setzen. Nur der erwartete Fachfehler erfüllt die Probe.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie.",
+    "replay": {
+      "C1": "node --input-type=module <<'JS'\nimport assert from 'node:assert/strict'\nimport fs from 'node:fs'\nimport {spawnSync} from 'node:child_process'\nimport {buildRequest as pipeline} from './skills/nova/plugins/pipeline-review/src/protocol.ts'\nimport {buildRequest as study} from './skills/nova/plugins/case-study/src/protocol.ts'\nconst src=p=>fs.readFileSync('tests/verification/'+p,'utf8').split('\\n')\nconst test=src('contracts/check-project-compiler.mts')[193].split('launch(); ')[1]\nconst output=fs.mkdtempSync('/tmp/f15-')+'/missing'\nfor(const [script,timeout] of [['process.exit(0)',2000],['process.exit(1)',2000],['setTimeout(()=>{},1000)',150]]){\nconst rejected=spawnSync(process.execPath,['-e',script],{timeout})\ntry{Function('assert','rejected','fs','output',test)(assert,rejected,fs,output);console.log('accepted',rejected.status,rejected.error?.code)}catch(e){console.log('rejected',rejected.status)}\n}\nfs.rmdirSync(output.slice(0,-8))\nfor(const builder of [pipeline,study])for(const extra of [[],[{runId:'probe',attemptNumber:1},{target:{},evidence:[]}]]){\ntry{console.log(builder('echo',{task:'test'},...extra).protocol)}catch(e){console.log(e.message)}}\nconst ac=src('reliability/nova-dispatch-retained-authority.test.mjs')\nfor(const src of [ac[82],ac[92],ac.slice(102,104).join('\\n')]){\nfor(const mode of ['callback','throw','ok']){\nlet count=0\nconst noop=async(...a)=>{if(mode==='callback'){count++;return a.at(-1)()} if(mode==='throw')throw Error('wrong error')}\ntry{await (new Function('assert','f','current','bounded','retained','return (async()=>{'+src+'})()'))(assert,{job:{},store:{withRetainedImport:noop}},{},{withRecords:noop},{});console.log('accepted',mode,count)}catch(e){console.log('rejected',mode,count)} }}\nJS\n"
+    },
+    "related": [
+      "F01"
+    ]
+  },
+  {
+    "id": "F16",
+    "owner": "Q2",
+    "ac": "AC-Q2-F16",
+    "packages": [
+      "A18-P013",
+      "A12-P010",
+      "A22-P139"
+    ],
+    "contract": "withRetainedImport → kontrollierter Callback → Negativtest",
+    "forward": "Retire-Skript fordert gebundenen Import vor Archivprojektion. Store ermittelt Ergebnis und Entscheidung erneut.",
+    "backward": "Test zu vier veränderten Datensätzen erwartet beliebige Ablehnung. Positivfall liest failed. Technischer CAS bleibt Q5.",
+    "evidence": [
+      {
+        "path": "scripts/retire-nova-dispatch.mjs",
+        "lines": "78-94",
+        "oid": "e6ccf3c9cd0a17bbfe5333e38900f728b781ed1c",
+        "package": "A18-P013"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "lines": "125-152",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "package": "A12-P010"
+      },
+      {
+        "path": "tests/verification/reliability/nova-dispatch-retained-authority.test.mjs",
+        "lines": "49-87",
+        "oid": "f8457d003fa1de3be2f760d11a3f4bbe2ca73210",
+        "package": "A22-P139"
+      },
+      {
+        "path": "tests/verification/reliability/nova-dispatch-retained-authority.test.mjs",
+        "lines": "99-105",
+        "oid": "f8457d003fa1de3be2f760d11a3f4bbe2ca73210",
+        "package": "A22-P139"
+      }
+    ],
+    "findings": [
+      "T03-A22-P139-F01"
+    ],
+    "issues": [],
+    "probe": "node --test tests/verification/reliability/nova-dispatch-retained-authority.test.mjs, C1 Z.83 und 103–104, C2 separater Zähler",
+    "expected": "Null Aufrufe bei pending, fehlendem Resultat, unvollständiger Entscheidung und fremdem Versuch. Ausgelöster Callback muss den Test scheitern lassen.",
+    "actual": "4/4 Bestandstests insgesamt. C2 bei den vier Varianten je null Aufrufe, zweimal NOVA_DISPATCH_RETENTION_IMPORT_REQUIRED, danach NOVA_DISPATCH_RETENTION_DECISION_INCOMPLETE und NOVA_REMOTE_RESULT_NODE_IDENTITY_MISMATCH:test. C1 Z.83 akzeptiert den absichtlich ausgelösten Callbackfehler und beliebigen Fehler, Z.103–104 weist beides zurück.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Store prüft vor Callback"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Gespeicherte Entscheidung allein genügt nicht"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Abhängigkeit zum Retire-Skript belegt"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Nachberechnung an Zustandsgrenze sinnvoll"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Callback dient zugleich als Prüforakel"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Wiederhergestellte gültige Daten erlauben Zugriff"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Vier Fehlerpfade ohne erwarteten Code"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "C2 kein Callback bei realer Ablehnung"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Vier einzelne Übergänge im isolierten Store"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "C1 zeigt falsch positive Kontrolle"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Eigene Assertion erfüllt erwartete Ablehnung"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Testname grenzt Zustandsvarianten ab"
+      }
+    },
+    "reuse": "IMPROVE · Echte Blobfehler und Originalentscheid behalten. Unbeabsichtigte Autorisierung darf nicht vom Callback selbst verdeckt werden.",
+    "next": "Zähler ausserhalb assert.rejects und exakten Fehler pro Variante prüfen. Bei gültigem Endzustand genau eine Übergabe.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie.",
+    "replay": {
+      "C2": "node --input-type=module <<'JS'\nimport fs from 'node:fs'\nimport {createHash} from 'node:crypto'\nimport {createObservedEvidenceDiscovery} from './tests/verification/helpers/observed-evidence-discovery.mjs'\nlet pins=JSON.parse(fs.readFileSync('tests/verification/helpers/observed-evidence-discovery.mjs','utf8').split('const pins = ')[1].split(';')[0])\nfor(const [p,digest] of Object.entries(pins))console.log(p,createHash('sha256').update(fs.readFileSync(p)).digest('hex')===digest)\ntry{createObservedEvidenceDiscovery(process.cwd())}catch(e){console.log(e.message)}\nJS\ncd tests/verification/reliability\nf=nova-dispatch-retained-authority.test.mjs\n(sed -n '1,82p' $f\necho 'let calls=0;try{await f.store.withRetainedImport(f.job,current.payloadDigest,async()=>{calls++})}catch(e){console.log(calls,e.message)}assert.equal(calls,0)'\nsed -n '84,92p' $f\necho 'let calls=0;try{await bounded.withRecords(\"contract\",async()=>{calls++})}catch(e){console.log(calls,e.message)}assert.equal(calls,0)'\nsed -n '94,$p' $f)>q2-counter.mjs\nnode q2-counter.mjs\n"
+    },
+    "related": [
+      "F17"
+    ]
+  },
+  {
+    "id": "F17",
+    "owner": "Q2",
+    "ac": "AC-Q2-F17",
+    "packages": [
+      "A04-P013",
+      "A12-P010",
+      "A22-P139"
+    ],
+    "contract": "withRecords → Grössenlimit → Negativtest für gesperrte Lektüre",
+    "forward": "F16 nutzt withRecords. Hier greift bereits die Grenze beim Lesen der gespeicherten Bytes.",
+    "backward": "Der isolierte Grenztest setzt maximumBytes auf Dateigrösse minus eins und erwartet eine beliebige Ablehnung vor Callback.",
+    "evidence": [
+      {
+        "path": "skills/common/plugin-runtime/foundation/observability/durable-records.ts",
+        "lines": "113-129",
+        "oid": "5d8f3781def731adbfa96c065d2db750b767f325",
+        "package": "A04-P013"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-result-import.ts",
+        "lines": "125-131",
+        "oid": "3856e24aa2626024c78c81528bdd54946ce6a341",
+        "package": "A12-P010"
+      },
+      {
+        "path": "tests/verification/reliability/nova-dispatch-retained-authority.test.mjs",
+        "lines": "89-97",
+        "oid": "f8457d003fa1de3be2f760d11a3f4bbe2ca73210",
+        "package": "A22-P139"
+      }
+    ],
+    "findings": [
+      "T03-A22-P139-F01"
+    ],
+    "issues": [],
+    "probe": "Gleicher Bestandslauf wie F16, keine weiteren Testfälle zählen. C1 Z.93 und C2 Zählung.",
+    "expected": "Grössenüberschreitung muss vor Aufruf abbrechen und anschliessendes Schreiben erlauben.",
+    "actual": "C2 null Aufrufe, OBSERVABILITY_REPLAY_INVALID:snapshot-size, anschliessend zwei Datensätze lesbar. C1 akzeptiert trotz einmaligem Aufruf die Assertion aus dem Callback als Ablehnung.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Leser setzt Limit"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Bytes vor Operation geprüft"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "F16 verwendet denselben Store"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Test wiederholt unpräzise Ablehnung"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Assertion gehört ausserhalb des Callbacks"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Append nach Ablehnung besteht"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Fehlerklasse fehlt in Assertion"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "C2 realer Zugriff verweigert"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Limit aus tatsächlicher Grösse abgeleitet"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Absichtlicher Aufruf bleibt grün"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Ausführung und Ablehnung verwechselt"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Testname verlangt Sperrenfreigabe"
+      }
+    },
+    "reuse": "IMPROVE · Weiteren Append nach Fehler erhalten. Sonst bleibt eine hängende Schreibsperre unsichtbar.",
+    "next": "Exakte Grenze und ein Byte darunter erneut mit separatem Zähler und gefordertem Code vergleichen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie."
+  },
+  {
+    "id": "F18",
+    "owner": "Q2",
+    "ac": "AC-Q2-F18",
+    "packages": [
+      "A22-P129",
+      "A22-P128",
+      "A12-P006",
+      "A04-P012"
+    ],
+    "contract": "Registrierter Provider → ausgewählte Daten → observed-evidence-discovery",
+    "forward": "Adapter will Original, ausgewählte Zwischenkopie und dauerhaft gelesene Bytes über selected und error vergleichen.",
+    "backward": "Der Leser prüft acht Quellpins bereits bei der Erzeugung und danach erneut vor Dateninterpretation.",
+    "evidence": [
+      {
+        "path": "tests/verification/integration/evidence-discovery-adapter.test.mts",
+        "lines": "18-25",
+        "oid": "d9d8f486dc1ebd13f1f6b2065148811b610750d0",
+        "package": "A22-P129"
+      },
+      {
+        "path": "tests/verification/integration/evidence-discovery-adapter.test.mts",
+        "lines": "55-95",
+        "oid": "d9d8f486dc1ebd13f1f6b2065148811b610750d0",
+        "package": "A22-P129"
+      },
+      {
+        "path": "tests/verification/integration/evidence-discovery-adapter.test.mts",
+        "lines": "115-129",
+        "oid": "d9d8f486dc1ebd13f1f6b2065148811b610750d0",
+        "package": "A22-P129"
+      },
+      {
+        "path": "tests/verification/helpers/observed-evidence-discovery.mjs",
+        "lines": "7-68",
+        "oid": "0bef6ccc83e0be0b0532283ababd8e0f8f937143",
+        "package": "A22-P128"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/provider-loader.ts",
+        "lines": "161-194",
+        "oid": "b8132d90106ae1ba4f614a582b1de09c9b4dcd2a",
+        "package": "A12-P006"
+      },
+      {
+        "path": "skills/common/plugin-runtime/foundation/isolation/sandbox.c",
+        "lines": "361-368",
+        "oid": "68d5092c25ad3e128e10897bec925e96ccaba164",
+        "package": "A04-P012"
+      }
+    ],
+    "findings": [
+      "T04-A22-P128-F01",
+      "T02-A22-P127-F01"
+    ],
+    "issues": [],
+    "probe": "node tests/verification/integration/evidence-discovery-adapter.test.mts, C2 acht Einzelhashes, C3 stderr beim Launcher",
+    "expected": "Unveränderte Quelle initialisierbar, veränderte kalt und warm zurückgewiesen. Vollständige Streams bestehen, Verlust am Verbraucher scheitert.",
+    "actual": "0/9. Separater Driftfall schon beim Aufbau abgelehnt. Sieben Hashes stimmen. provider-loader.ts hat SHA256 bfa566ace2d6279f88c6bc30877d13d97e242c3e5357f0894a13ab2de489d6da statt 8453535b799916c74d2f036ca09a5bc973f600eb402ade0da57f93ab24ab6c85. Acht Datenfälle erreichen diese Stelle hier nicht. Vier selected scheitern an errored, vier error an fehlenden Store-Aufrufen. Launcher meldet open task children: No such file or directory.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Hilfsadapter ist Beobachter"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Quellprüfung vor Byteprüfung"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Echter Loader und Child erforderlich"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Pin und aktiver Loader divergieren"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Testdaten und Lesebeweis getrennt"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Erneute Pinprüfung bei jedem Aufruf im Code"
+      },
+      "K07": {
+        "status": "PASS",
+        "evidence": "C3 isoliert Launcherfehler"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "evidence": "Launcher endet vor Provider. Diagnosewiederholung bestätigt fehlende Kindprozesssicht. Ziel wie next"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Acht gezielte Datenvarianten ohne Modell"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Unveränderte Basis verhindert aussagekräftige Driftprobe"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Zwei voneinander unabhängige Abbruchstellen"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Quellkommentar schliesst Betriebsfreigabe aus"
+      }
+    },
+    "reuse": "IMPROVE · Vollständigen Bytevergleich inklusive gekürzter Daten mit konsistenten Metadaten bewahren. Eine reine Digestprüfung verliert diese Aussage.",
+    "next": "Loaderänderung fachlich prüfen und Pin vom Eigentümer bestätigen lassen. Auf Linux mit lesbarer eigener /proc/PID/task/PID/children-Datei alle neun erneut ausführen. Bis dahin weder Datenerhalt noch Datenverlust ableiten.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie.",
+    "replay": {
+      "C3": "cat > ../fdiag.cjs <<'EOF'\nconst cp=require('node:child_process'), base=cp.spawn;\ncp.spawn=function(file,...argv){const child=base.call(this,file,...argv); if(String(file).includes('plugin-sandbox')) child.stderr.on('data',data=>console.error('child diagnostic',data.toString().slice(0,120)));return child}\nrequire('node:module').syncBuiltinESMExports()\nEOF\nnode -r ../fdiag.cjs tests/verification/integration/evidence-discovery-adapter.test.mts\nnode -r ../fdiag.cjs tests/verification/contracts/check-provider-semantics-remediation.mts"
+    },
+    "related": [
+      "F22"
+    ]
+  },
+  {
+    "id": "F19",
+    "owner": "Q2",
+    "ac": "AC-Q2-F19",
+    "packages": [
+      "A01-P001",
+      "A22-P092",
+      "A11-P007",
+      "A11-P011",
+      "A04-P019",
+      "A11-P014"
+    ],
+    "contract": "Echo-Auftragsfixture → buildReviewDispatchRequest → Vertragsprüfung",
+    "forward": "verify:plugin-system-v2 startet den Gesamtcheck sequenziell. Nach Forge-Eigenprüfungen wird ein loses task/requirements/evidence-Objekt übergeben.",
+    "backward": "buildReviewTask verlangt snapshot.bundle mit gebundener Policy. F06 nutzt den echten Snapshot, hier fehlt er vor Erreichen des Parsers.",
+    "evidence": [
+      {
+        "path": "package.json",
+        "lines": "161-162",
+        "oid": "f3b613605f0fdb27bb12b3c0a655596f6d77d4e2",
+        "package": "A01-P001"
+      },
+      {
+        "path": "tests/verification/contracts/check-plugin-agent-output-contracts.mts",
+        "lines": "107-141",
+        "oid": "a35bd97021d15b27cd9bf9465302984adf485531",
+        "package": "A22-P092"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/protocol.ts",
+        "lines": "22-29",
+        "oid": "5a937f4fb513041ac425b4aa1029574f4d760626",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/protocol.ts",
+        "lines": "62-73",
+        "oid": "5a937f4fb513041ac425b4aa1029574f4d760626",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-policy-resolver.ts",
+        "lines": "112-123",
+        "oid": "fd0697c7e001d06929b6b1ebf8172d3a8179f94a",
+        "package": "A11-P011"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/values.ts",
+        "lines": "60-75",
+        "oid": "8c929f75a7eb22830fffc39347f541ffc8d89eb6",
+        "package": "A04-P019"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/stage.ts",
+        "lines": "81-90",
+        "oid": "fc1fd4a3b12fa727523fa679fbcdf655c24037a1",
+        "package": "A11-P014"
+      }
+    ],
+    "findings": [
+      "T05-A22-P092-F01"
+    ],
+    "issues": [],
+    "probe": "node tests/verification/contracts/check-plugin-agent-output-contracts.mts gegen erfolgreiche Snapshot-Erzeugung in Forge.md E.",
+    "expected": "Positivprobe erreicht den Echo-Parser. Eine falsche Form ist als eigener Negativfall zu erkennen.",
+    "actual": "Q2-F19 · zusätzliche frühere Abbruchstelle. Exit 1 CANONICAL_JSON_VALUE_UNSUPPORTED an Testzeile 116 über protocol.ts:28 und review-policy-resolver.ts:114. F20 liegt später. Kein Beleg für einen Fehler des echten Dispatchs.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Prüfskript erzeugt Eingabe"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Bundleprüfung vor Parser"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Gebundene Policy nötig"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Fixture dupliziert frühere Form"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Veraltete direkte Konstruktion"
+      },
+      "K06": {
+        "status": "N/A",
+        "evidence": "Synchroner Builder vor Dispatch, kein Retry oder persistierter Zustand"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Generischer JSON-Fehler ohne fehlendes Feld"
+      },
+      "K08": {
+        "status": "N/A",
+        "evidence": "Kein externer Zugriff durch die reine Konvertierung"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Abbruch vor Modellaufruf"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Positivprobe scheitert an eigener Eingabe"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Kein Folgebeleg aus demselben Prozess"
+      },
+      "K12": {
+        "status": "FINDING",
+        "evidence": "Beispiel und aktive Signatur divergieren"
+      }
+    },
+    "reuse": "IMPROVE · Echte Snapshots aus der Vorbereitung verwenden. Der Negativfall lose Eingabe bleibt als explizite Ablehnungsprobe erhalten.",
+    "next": "Erst korrekten Snapshot im Test einsetzen, dann Report und Case-Study-Aufrufe prüfen. Alle Stufen müssen separat einen positiven Fall und einen semantischen Negativfall erreichen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie.",
+    "related": [
+      "F06",
+      "F20"
+    ]
+  },
+  {
+    "id": "F20",
+    "owner": "Q2",
+    "ac": "AC-Q2-F20",
+    "packages": [
+      "A22-P092",
+      "A11-P003",
+      "A09-P004",
+      "A03-P009"
+    ],
+    "contract": "Pipeline Review und Case Study v4 → Folgeproben im Vertragsaggregat",
+    "forward": "Nach F19 sollen getrennte Agentenberichte samt Output-Contract geprüft werden. Der Test ruft die beiden Builder und Parser mit zwei Argumenten auf.",
+    "backward": "Beide Builder lesen bundle.target, Parser binden Ausführungsidentität und historische Quelle. F12 untersucht den Bericht selbst, hier nur die Testverbraucher.",
+    "evidence": [
+      {
+        "path": "tests/verification/contracts/check-plugin-agent-output-contracts.mts",
+        "lines": "143-209",
+        "oid": "a35bd97021d15b27cd9bf9465302984adf485531",
+        "package": "A22-P092"
+      },
+      {
+        "path": "skills/nova/plugins/pipeline-review/src/protocol.ts",
+        "lines": "34-59",
+        "oid": "39b9f5de2545e05b5203f4797fc0b8c6237bf9a2",
+        "package": "A11-P003"
+      },
+      {
+        "path": "skills/nova/plugins/case-study/src/protocol.ts",
+        "lines": "32-49",
+        "oid": "5efd817d073c6d097352bd4c415ae6387002c845",
+        "package": "A09-P004"
+      },
+      {
+        "path": "skills/nova/plugins/pipeline-review/src/stage.ts",
+        "lines": "4-22",
+        "oid": "17288886cdc6fcbadc03236e67631fdbd8e22106",
+        "package": "A11-P003"
+      },
+      {
+        "path": "contracts/pipeline-test-gate/v1/src/gate-decision.ts",
+        "lines": "111-119",
+        "oid": "58be5ebba6b566ca0996afbfe3fee435aa222624",
+        "package": "A03-P009"
+      }
+    ],
+    "findings": [
+      "T05-A22-P092-F01",
+      "Q005"
+    ],
+    "issues": [],
+    "probe": "C1 Aufrufe mit zwei und vier Argumenten, nur Builder. Separater statischer Vergleich der Parser-Signaturen und des dazwischenstehenden Buster-Beispiels.",
+    "expected": "Protokollaufbau mit Ausführungsidentität und Bundle. Jede Observation zitiert echte Evidenz.",
+    "actual": "Beide isolierten Zweieraufrufe scheitern beim Zugriff auf target. Mit synthetischem Attempt und Bundle werden kubeclaw.pipeline-review.v4 und kubeclaw.case-study.v4 erzeugt. Die historische Quality-Fixture hat nur passed true, damit keine Gegenprobe zu Q005. Der Schlussmarker registrations 6 ist im Original nicht erreicht.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Builder und Parser besitzen v4"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Ziel aus Bundle erforderlich"
+      },
+      "K03": {
+        "status": "FINDING",
+        "evidence": "Eingaben der Folgeprüfungen unvollständig"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Test pflegt alte Form"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Kopplung versteckt weitere Abbrüche"
+      },
+      "K06": {
+        "status": "N/A",
+        "evidence": "Nur lokale Auftragskonstruktion, kein persistiertes Ergebnis"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "TypeError vor eigener Fachprüfung"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "evidence": "Keine Bestätigung der Rollen über ein synthetisches Bundle. S6 547 benötigt Zielumgebung"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Zwei isolierte Builder ohne Modell"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Quality-Beispiel trennt Skip nicht"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Fehlende Quellreferenzen und falsche Argumentzahl"
+      },
+      "K12": {
+        "status": "FINDING",
+        "evidence": "Statischer Marker ist kein Laufbeleg"
+      }
+    },
+    "reuse": "IMPROVE · Hüllenfehler als Regression behalten und pro Protokoll ausführen, sonst maskiert ein früher Ausfall alle späteren Prüfungen.",
+    "next": "A22-P092/K08 bleibt offen. Positiv- und Ablehnungsfälle mit gebundenem Bundle unabhängig je Agent ausführen. Für Buster skipped und advisory_failure gegen echte Wirkung stellen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie.",
+    "related": [
+      "F12",
+      "F19"
+    ]
+  },
+  {
+    "id": "F21",
+    "owner": "Q2",
+    "ac": "AC-Q2-F21",
+    "packages": [
+      "A01-P001",
+      "A04-P006",
+      "A22-P092",
+      "A11-P005"
+    ],
+    "contract": "verify:contracts → Inventarprüfung → Plugin-Registrierung und Zuordnungsnachweis",
+    "forward": "Der Aggregatpfad verlangt das Inventar vor der Plugin-Suite. Dort ist zusätzlich F19 vor dem separaten Zuordnungscheck registriert.",
+    "backward": "Der isolierte Prüfer vergleicht entdeckte Anbieter mit einer historischen Phase-5-Datei. Der aktive Review benötigt unter anderem runtime.dispatch und git.repository.read.",
+    "evidence": [
+      {
+        "path": "package.json",
+        "lines": "51-52",
+        "oid": "f3b613605f0fdb27bb12b3c0a655596f6d77d4e2",
+        "package": "A01-P001"
+      },
+      {
+        "path": "package.json",
+        "lines": "161-164",
+        "oid": "f3b613605f0fdb27bb12b3c0a655596f6d77d4e2",
+        "package": "A01-P001"
+      },
+      {
+        "path": "scripts/plugin-system-inventory.mjs",
+        "lines": "6-15",
+        "oid": "790d5eb177cb0c91e7fbfc06e94a32383d0bc004",
+        "package": "A04-P006"
+      },
+      {
+        "path": "scripts/plugin-system-inventory.mjs",
+        "lines": "170-190",
+        "oid": "790d5eb177cb0c91e7fbfc06e94a32383d0bc004",
+        "package": "A04-P006"
+      },
+      {
+        "path": "tests/verification/contracts/check-plugin-system-v2-capability-security.mjs",
+        "lines": "7-58",
+        "oid": "ed30defdeccc0c77a8da61349bf8c821df0ae7cf",
+        "package": "A22-P092"
+      },
+      {
+        "path": "skills/nova/plugins/review/plugin.json",
+        "lines": "5-20",
+        "oid": "fbd1a1eed4b32738563e194325325582994e5273",
+        "package": "A11-P005"
+      }
+    ],
+    "findings": [
+      "T05-A22-P092-F02",
+      "Q018"
+    ],
+    "issues": [],
+    "probe": "node scripts/plugin-system-inventory.mjs --check und node tests/verification/contracts/check-plugin-system-v2-capability-security.mjs je separat. D-Inventar auf geforderte Pfade prüfen.",
+    "expected": "Aktiver Vergleich erreicht Anbieter und Verbraucher. Fehlende Grundlage blockiert die Aussage über die Zuordnung.",
+    "actual": "Beide Exit 1. Inventar meldet stale für docs/generated/inventory/plugin-system.json. Direkter Test ENOENT für docs/architecture/plugin-system-phase5-capabilities.json vor Mappingvergleich. Beide fehlen im Inventar. Keine Aussage über die erste Fehlerstelle im gesamten npm-Lauf.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Check ist Testverbraucher"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Inventar vor Plugin-Suite"
+      },
+      "K03": {
+        "status": "FINDING",
+        "evidence": "Pfadabhängigkeiten fehlen"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Q018 Aggregatwiederholung"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Historische Datei hart gebunden"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Checkmodus lässt Produkt unverändert"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Stale trennt fehlend nicht von geändert"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "evidence": "S6 547 · Direkter Test scheitert vor Zuordnung, Inventar ersetzt keine Laufprobe"
+      },
+      "K09": {
+        "status": "FINDING",
+        "evidence": "Wiederholung im Skriptgraph, keine Kostenmessung"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Positive Gegenprobe nicht erreichbar"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Kein gemessener Vergleich mit dem Mapping"
+      },
+      "K12": {
+        "status": "FINDING",
+        "evidence": "Test verweist auf fehlenden Architekturstand"
+      }
+    },
+    "reuse": "IMPROVE · Vollständige Anbieterzuordnung unabhängig von generierten Mengen prüfen. Doppelstart des Aggregats erhöht keine Prüftiefe.",
+    "next": "S6 547 · Gültige Autorität und Registrierung gemeinsam bestimmen. Getrennte Grant- und konkurrierende Aktivierungsprüfungen mit Zielumgebung wiederholen. Kein Entfernen allein wegen ENOENT.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie."
+  },
+  {
+    "id": "F22",
+    "owner": "Q2",
+    "ac": "AC-Q2-F22",
+    "packages": [
+      "A22-P094",
+      "A12-P006",
+      "A04-P012"
+    ],
+    "contract": "Lokaler Provider-Vertrag → Runner → Unterscheidung Fachfehler und technischer Abbruch",
+    "forward": "Erster Fall verlangt fachliches failed ohne Kontakt. Erst danach prüft das Skript die Wirkung der Ablehnung durch den Provider.",
+    "backward": "Der Test verlangt explizite Zustände und Kontaktzähler. Der Launcher muss dafür zuvor die eigene Kindprozessdatei öffnen können.",
+    "evidence": [
+      {
+        "path": "tests/verification/contracts/check-provider-semantics-remediation.mts",
+        "lines": "11-14",
+        "oid": "fb8be9b03bf8f46c07f0a7965e08bce938df099f",
+        "package": "A22-P094"
+      },
+      {
+        "path": "tests/verification/contracts/check-provider-semantics-remediation.mts",
+        "lines": "34-65",
+        "oid": "fb8be9b03bf8f46c07f0a7965e08bce938df099f",
+        "package": "A22-P094"
+      },
+      {
+        "path": "skills/buster/engine/test-gates/provider-loader.ts",
+        "lines": "161-194",
+        "oid": "b8132d90106ae1ba4f614a582b1de09c9b4dcd2a",
+        "package": "A12-P006"
+      },
+      {
+        "path": "skills/common/plugin-runtime/foundation/isolation/sandbox.c",
+        "lines": "361-368",
+        "oid": "68d5092c25ad3e128e10897bec925e96ccaba164",
+        "package": "A04-P012"
+      }
+    ],
+    "findings": [],
+    "issues": [],
+    "probe": "node tests/verification/contracts/check-provider-semantics-remediation.mts direkt und C3 mit passiver stderr-Beobachtung.",
+    "expected": "Fachfehler im ersten Fall, spätere technische Ablehnungen separat. Keine Aussage zur Zielumgebung aus fehlendem Start.",
+    "actual": "A22-P094/K08 S6 583 P1 D2 bleibt BLOCKED. Exit 1 bei null statt failed in Z.53, TEST_PROVIDER_INITIALIZE_EXITED:70:null. Diagnose open task children: No such file or directory. Spätere Kontrollen wurden nicht erreicht.",
+    "judgement": "BLOCKED",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Test trennt Produkt und Runner"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Startfehler vor Fachprüfung"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Native Launcher-Abhängigkeit bestätigt"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Gemeinsame Ursache mit F18, kein neuer Registerbefund"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Explizite Fehlerzustände gefordert"
+      },
+      "K06": {
+        "status": "N/A",
+        "evidence": "Lokaler Einmaltest ohne Recovery, Tempdaten werden bereinigt"
+      },
+      "K07": {
+        "status": "PASS",
+        "evidence": "C3 belegt Startdiagnose"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "evidence": "S6 583 keine erreichte Kontaktkontrolle"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Lokale Instanz und kontrollierter Abbau"
+      },
+      "K10": {
+        "status": "BLOCKED",
+        "evidence": "Positiver Kontaktvergleich fehlt, Start scheitert"
+      },
+      "K11": {
+        "status": "BLOCKED",
+        "evidence": "Initialisierung verhindert Provider-Ergebnis"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Erfolgsmeldung erst nach Kontrollen"
+      }
+    },
+    "reuse": "VERIFY · Zustandsunterscheidung und Kontaktzähler behalten. Ein generisches nonzero würde die Ursache wie in F15 verbergen.",
+    "next": "Auf Linux mit lesbarer eigener Kindprozesssicht unverändert wiederholen und zugelassenen Loopback-Positivfall mit genau einem Kontakt ergänzen. Verweigerte Fälle müssen null zeigen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "environment": "Node 24.24.0, Linux, isolierte D-Kopie mit Projektabhängigkeiten. C1–C3 einmalige lokale Zusatzproben aus dem Projektstamm in separater Wegwerfkopie."
+  }
+]

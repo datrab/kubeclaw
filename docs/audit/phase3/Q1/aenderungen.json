@@ -1,0 +1,210 @@
+[
+  {
+    "id": "Q1-C01",
+    "change": "Unveränderter Auftrag, Review benötigt Nova",
+    "refs": [
+      "Q1-R03",
+      "Q1-R04",
+      "Q1-R27",
+      "Q1-R17"
+    ],
+    "D": "Aktiver Core-Wait bindet Signal. Kein neues Kompilieren durch die Guidance selbst.",
+    "proposal": {
+      "recheck": "Nur wartende Stufe mit neuem Versuch und noch offene Nachfolger.",
+      "reuse": "Abgeschlossene unabhängige Stufen, gültige Review-Einheiten.",
+      "models": "Nur echte fachliche Rückfrage oder geänderte Review-Einheit.",
+      "release": "Gleiche Pins, Restbudget, aktueller Wait, bestätigte Vorwirkung."
+    }
+  },
+  {
+    "id": "Q1-C02",
+    "change": "Anforderung oder Akzeptanzkriterium geändert",
+    "refs": [
+      "Q1-A04",
+      "Q1-A08",
+      "Q1-A11",
+      "Q1-A12",
+      "Q1-R01"
+    ],
+    "D": "Geänderter Task verändert Graph und Quelle. Alte Freigabe scheitert.",
+    "proposal": {
+      "recheck": "Neue Fachrevision, Quellenprüfung, Abdeckungszuordnung, betroffene Implementierung prüfen, Review und Tests der geänderten Kriterien sowie Integration und Summary.",
+      "reuse": "Unberührte Ergebnisse nur mit expliziter Zuordnung zur Folgeversion. Kein belegter automatischer Import in D.",
+      "models": "Bei bereits erfülltem Kriterium kein automatischer Forge-Auftrag.",
+      "release": "Keine Freigabe ohne passende neue Evidenz und erforderliche Zustimmung."
+    }
+  },
+  {
+    "id": "Q1-C03",
+    "change": "Nur Beschreibung geändert",
+    "refs": [
+      "Q1-A11",
+      "Q1-G08"
+    ],
+    "D": "Auch ein technisch gleicher Auftrag kann bei geändertem serialisiertem Input anders gehasht sein.",
+    "proposal": {
+      "recheck": "Abgleich von Bedeutungsänderung und konsumierten Bytes.",
+      "reuse": "Nur wenn kein konsumierter Input und keine Entscheidungsregel abweichen.",
+      "models": "Keine neue Bewertung bei nachgewiesener Gleichheit.",
+      "release": "Gleiche Laufversion fortsetzen oder neue Version kennzeichnen. Keine stille Mutation."
+    }
+  },
+  {
+    "id": "Q1-C04",
+    "change": "Implementierung A geändert, Suite gleich",
+    "refs": [
+      "Q1-A10",
+      "Q1-R06",
+      "Q1-R09",
+      "Q1-G12",
+      "Q1-R21"
+    ],
+    "D": "Repair entwertet Nachfolger. Summary vergleicht Quellrevision. v3 verlangt dieselbe Finalrevision.",
+    "proposal": {
+      "recheck": "Lint, Review, Testausführung von A auf neuem Stand, betroffene Nutzer und gemeinsame Integration.",
+      "reuse": "Unveränderte Testdefinition weiterverwenden. Voriges Testresultat ist kein Nachweis für neue Bytes.",
+      "models": "Bestehende Suite deterministisch ausführen. Generierung erst bei Abdeckungslücke.",
+      "release": "Q2 verifiziert Resultat, Revision und Coverage. V3-Grenze separat entscheiden."
+    }
+  },
+  {
+    "id": "Q1-C05",
+    "change": "Nur Tests, Fixture oder Prüforakel geändert",
+    "refs": [
+      "Q1-A12",
+      "Q1-R01",
+      "Q1-R09",
+      "Q1-R21"
+    ],
+    "D": "Geänderter Plan im Stage-Input ändert Digest. Externe Testbytes unter gleichem Namen nicht allein dadurch gebunden.",
+    "proposal": {
+      "recheck": "Geänderte Prüfungen und davon abhängige Summen, Coverage und Integrationsurteil neu bilden.",
+      "reuse": "Implementierung ohne Produktänderung und nachweislich unberührte unabhängige Tests.",
+      "models": "Kein Forge für Testfehler. Q2 klassifiziert widersprüchliches Soll.",
+      "release": "Alte Suite gegen neue Bindung ablehnen, auch bei unverändertem Commit des Produkts."
+    }
+  },
+  {
+    "id": "Q1-C06",
+    "change": "Harte Abhängigkeit hinzugefügt, entfernt oder ersetzt",
+    "refs": [
+      "Q1-G05",
+      "Q1-G08",
+      "Q1-G14",
+      "Q1-R06"
+    ],
+    "D": "Geänderte Kante ändert Digest. dependsOn ist zugleich Invalidierungspfad.",
+    "proposal": {
+      "recheck": "Vereinigung der alten und neuen betroffenen Verbraucher, Zyklus-, Eingabe- und Integrationstest.",
+      "reuse": "Lieferanten mit unverändertem Inhalt und unabhängige Geschwister.",
+      "models": "Bei identischer Vertragswirkung zuerst deterministischer Vergleich.",
+      "release": "Typ, Version, tatsächliches Ergebnis und Herkunft des konsumierten Outputs nachweisen."
+    }
+  },
+  {
+    "id": "Q1-C07",
+    "change": "Optionaler Beitrag entfällt",
+    "refs": [
+      "Q1-G07",
+      "Q1-A14",
+      "Q1-A15",
+      "Q1-R26"
+    ],
+    "D": "Fehlende Demo erzeugt keine Zusatzstufe. Prism ohne Design liefert passed. Activation kann skipped erzeugen.",
+    "proposal": {
+      "recheck": "Konsumierende Kombination mit und ohne Beitrag sowie dafür zuständige Abnahmeregel.",
+      "reuse": "Grundfunktion ohne Konsum des Beitrags.",
+      "models": "Kein Aufruf für deaktivierte Funktion.",
+      "release": "Kein Pflichtcheck darf durch Optionalität verschwinden."
+    }
+  },
+  {
+    "id": "Q1-C08",
+    "change": "Nur Reihenfolge, Laufzeitlimit oder Job-Platz geändert",
+    "refs": [
+      "Q1-G02",
+      "Q1-G08",
+      "Q1-G09",
+      "Q1-G10",
+      "Q1-G14"
+    ],
+    "D": "maxConcurrency ist Teil des Digests. Vorheriges Gate wirkt als harte Kante.",
+    "proposal": {
+      "recheck": "Neue Planung und Konfliktprüfung. Bei abweichender Reihenfolge gemeinsame Schreibziele und Integration nachprüfen.",
+      "reuse": "Ergebnisse isolierter unveränderter Inputs bei nachgewiesener Reihenfolgeunabhängigkeit.",
+      "models": "Kein Modell zur Platzvergabe.",
+      "release": "Deterministische Auswahl und gleiche veröffentlichte Revision nachweisen."
+    }
+  },
+  {
+    "id": "Q1-C09",
+    "change": "Neue Stufe während laufendem Job",
+    "refs": [
+      "Q1-G08",
+      "Q1-R01",
+      "Q1-R16",
+      "Q1-R20"
+    ],
+    "D": "Kein In-place-Erweiterungspfad im geprüften Core. Ein anderer Digest scheitert.",
+    "proposal": {
+      "recheck": "Folgegraph prüfen. Alte Generation auslaufen lassen oder abbrechen, Empfängerzustand klären, neu betroffene Nachfolger prüfen.",
+      "reuse": "Historie unverändert behalten. Übernahme nur mit unveränderter Abhängigkeitshülle.",
+      "models": "Keine konkurrierenden Agenten am gleichen Schreibziel.",
+      "release": "Spätes Ergebnis nur als Historie, nie als Erfolg der Folgeversion."
+    }
+  },
+  {
+    "id": "Q1-C10",
+    "change": "Plugin, Policy, Laufzeit oder Modell geändert",
+    "refs": [
+      "Q1-R01",
+      "Q1-R13",
+      "Q1-R17",
+      "Q1-R18",
+      "Q1-R30"
+    ],
+    "D": "Registry- und Konfigurationsbindung, geregelte Admin-Ausnahme. Cache berücksichtigt Modell und Policy.",
+    "proposal": {
+      "recheck": "Betroffene Regeln erneut auswerten, bei fehlender Gleichwertigkeit deren Produzenten und Konsumenten.",
+      "reuse": "Unveränderte Rohbelege nur wenn neue Regel eine Neubewertung aus ihnen erlaubt.",
+      "models": "Cache-Misses neu bewerten, unbekanntes Ist-Modell nicht bestätigen.",
+      "release": "Nachweis der konkreten Identität. Keine pauschale Upgrade-Freigabe."
+    }
+  },
+  {
+    "id": "Q1-C11",
+    "change": "Antwortverlust, Timeout oder Abbruch",
+    "refs": [
+      "Q1-R02",
+      "Q1-R05",
+      "Q1-R16",
+      "Q1-R19",
+      "Q1-R20",
+      "Q1-R37"
+    ],
+    "D": "Timeout kann failed ergeben. Prism blockiert dieselbe Sitzung. Quittung und Attempt-Ende getrennt.",
+    "proposal": {
+      "recheck": "Q5 klärt Besitz und Wirkung. Anschliessend importieren, stoppen oder genehmigt einmal wiederholen.",
+      "reuse": "Bestätigte externe Wirkung und passende Daten statt erneutem Schreiben.",
+      "models": "Kein erneutes Modell bei unbekanntem Status.",
+      "release": "Eine nachweisbare Wirkung. Keine Freigabe aus Job-Ende oder Exitcode."
+    }
+  },
+  {
+    "id": "Q1-C12",
+    "change": "Finalprüfung fordert Korrektur",
+    "refs": [
+      "Q1-G13",
+      "Q1-R10",
+      "Q1-R11",
+      "Q1-R12"
+    ],
+    "D": "Projekt ohne Ziel wirft, HTTP mit Ziel stoppt am Budget.",
+    "proposal": {
+      "recheck": "Betroffenes Kriterium bis Modul oder Integrationsverantwortlichen verfolgen. Nach Korrektur Integrationsabnahme erneuern.",
+      "reuse": "Unbeteiligte Module nur nach Gleichheitsprüfung.",
+      "models": "Unklare Zuordnung an Nova. Kein automatischer letzter Forge.",
+      "release": "Reihenfolge der Module darf Eigentümer nicht ändern."
+    }
+  }
+]

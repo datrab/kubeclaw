@@ -1,0 +1,461 @@
+[
+  {
+    "id": "Q5-W03",
+    "lead": "Q5",
+    "ac": "AC-Q5-A21-P118-W03",
+    "sources": [
+      {
+        "path": "scripts/render-native-worker-node.mjs",
+        "package": "A21-P118",
+        "oid": "c5997530a3d351afd85a57553384577572f92166",
+        "lines": "9-42"
+      },
+      {
+        "path": "tools/native-worker-nri/main.go",
+        "package": "A05-P007",
+        "oid": "3e8f506ebf93e34c56d66fed35690a6645d9a053",
+        "lines": "90-110"
+      },
+      {
+        "path": "tools/native-worker-nri/main.go",
+        "package": "A05-P007",
+        "oid": "3e8f506ebf93e34c56d66fed35690a6645d9a053",
+        "lines": "124-147"
+      }
+    ],
+    "links": [],
+    "operation": "NRI 0.10.0 → OCI Adjustment",
+    "forward": "Schema 1 wählt expliziten Pool und Container. CreateContainer erzeugt Adjustment.",
+    "backward": "Vom OCI-Namensraum zur geprüften Supervisoridentität. Keine Wirkung für fremde Nebencontainer aus dem Test ableiten ausserhalb der Matrix.",
+    "positive": "A05-P007 AC57-C nach Serialisierung nur cgroup-Namensraum entfernt.",
+    "negative": "Negativfälle im SDK abgelehnt oder unverändert, nach containerd-Neustart keine Beobachtung.",
+    "judgment": "BLOCKED",
+    "next": "D2 A05-P005/K08. Im isolierten Host prüfen, dass Neustart keine Aufnahme ohne korrekte Zuordnung erlaubt und Geschwister unverändert bleiben.",
+    "reuse": "VERIFY Hostwirkung vor Wiederverwendung des Launchers.",
+    "K": {
+      "K01": "PASS · NRI",
+      "K02": "PASS · Auswahlbindung",
+      "K03": "PASS · OCI SDK",
+      "K04": "PASS · keine zweite Zuweisung",
+      "K05": "PASS · Hook eng",
+      "K06": "BLOCKED · Neustart",
+      "K07": "PASS · Bindungsfehler",
+      "K08": "BLOCKED · Host D2",
+      "K09": "PASS · nur ausgewählte Container",
+      "K10": "PASS · AC57-C",
+      "K11": "BLOCKED · Host",
+      "K12": "N/A · interne OCI-Sicht"
+    }
+  },
+  {
+    "id": "Q5-P08",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P001-P08",
+    "sources": [
+      {
+        "path": "skills/nova/plugins/prism-design/src/stage.ts",
+        "package": "A15-P001",
+        "oid": "4ca4f6fcc98592bf0697b10d162911d7e674a7b6",
+        "lines": "18-32"
+      },
+      {
+        "path": "skills/common/plugins/wait-store/src/adapter.ts",
+        "package": "A07-P003",
+        "oid": "df38667e64c2bba1578750a90cefb806a0e8a53e",
+        "lines": "208-235"
+      },
+      {
+        "path": "skills/common/plugins/operator-messaging/src/payload.ts",
+        "package": "A16-P001",
+        "oid": "564362d8f3a17d11bc490cef7c259392db44688d",
+        "lines": "80-101"
+      }
+    ],
+    "links": [
+      "S6-R01",
+      "PRISM-NOVA-NOTIFICATION-001"
+    ],
+    "operation": "wait-request.v2 → prism.approval.requested",
+    "forward": "Erst signal.wait mit berechneter Frist, dann Operatornachricht mit echter waitId.",
+    "backward": "Vom Parser über Issuer, Projekt und expiresAt zum gespeicherten Wait. Vollständige Nachricht beweist keine Zustellung.",
+    "positive": "A15-P001 AC15-1-N gleicher Zeitpunkt und sieben Felder akzeptiert.",
+    "negative": "S6 Schlüssel 90 ersetzt früheres BLOCKED. Neue Uhrzeit mit gleichem Key ergibt WAIT_IDEMPOTENCY_CONFLICT nach Neustart.",
+    "judgment": "FINDING",
+    "next": "Vor und nach Publish abbrechen, gespeicherte Frist lesen, nur eine Nachricht und exakt ein auflösbarer Wait.",
+    "reuse": "IMPROVE ursprüngliche Frist beibehalten, Parser erhalten.",
+    "K": {
+      "K01": "PASS · Wait-Store",
+      "K02": "PASS · gespeicherte Zeit",
+      "K03": "PASS · Operator",
+      "K04": "FINDING · Neuberechnung",
+      "K05": "FINDING · Uhr am Retry",
+      "K06": "FINDING · Konflikt",
+      "K07": "PASS · expliziter Code",
+      "K08": "PASS · Issuer",
+      "K09": "PASS · Timeout",
+      "K10": "PASS · S6 90",
+      "K11": "FINDING · Wait ohne Nachricht",
+      "K12": "N/A · interne Wait-Bindung"
+    }
+  },
+  {
+    "id": "Q5-P09",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P017-P09",
+    "sources": [
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "844-905"
+      },
+      {
+        "path": "skills/prism/corpus/index.ts",
+        "package": "A15-P006",
+        "oid": "96340effa7a583d270237bc3a424af8ed9dd76bc",
+        "lines": "98-138"
+      },
+      {
+        "path": "skills/prism/corpus/index.ts",
+        "package": "A15-P006",
+        "oid": "96340effa7a583d270237bc3a424af8ed9dd76bc",
+        "lines": "153-184"
+      },
+      {
+        "path": "skills/prism/corpus/index.ts",
+        "package": "A15-P006",
+        "oid": "96340effa7a583d270237bc3a424af8ed9dd76bc",
+        "lines": "203-249"
+      }
+    ],
+    "links": [
+      "S4-A15-P006-F01",
+      "S1-A15-P017-F01"
+    ],
+    "operation": "Corpus v1 → aktive Revision → Treffer",
+    "forward": "Nach Aufnahme aktiviert Control per Revisions-ID, Worker liefert Embedding, nur aktive freigegebene Quellen.",
+    "backward": "Vom Treffer über current_revision_id, rights_policy und Modell. Text- und Hybridzweig filtern vor Auswahl.",
+    "positive": "A15-P006 gleiche Eingabe gleiche ID, abgelaufene Revision nicht sichtbar.",
+    "negative": "Gebrochenes Limit beendet Auswahl per === nicht. Deterministischer Testvektor keine semantische Messung.",
+    "judgment": "FINDING",
+    "next": "Zwei DB-Clients parallel aufnehmen, nur eine aktuelle Revision. Gebrochenes Limit ablehnen und Widerruf in beiden Lesern nachweisen.",
+    "reuse": "KEEP Rechtefilter, IMPROVE Grenzprüfung und Modellbeleg.",
+    "K": {
+      "K01": "PASS · Control",
+      "K02": "PASS · aktuell vor Version",
+      "K03": "PASS · DB Worker",
+      "K04": "PASS · geteilte Policy",
+      "K05": "FINDING · Limit doppelt",
+      "K06": "BLOCKED · Parallelität",
+      "K07": "PASS · Digestfehler",
+      "K08": "PASS · Filter",
+      "K09": "FINDING · Grenze",
+      "K10": "PASS · A15-P006",
+      "K11": "FINDING · Treffermenge",
+      "K12": "BLOCKED · A15-P006 K12"
+    }
+  },
+  {
+    "id": "Q5-P10",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P012-P10",
+    "sources": [
+      {
+        "path": "skills/prism/openclaw-plugin/index.mjs",
+        "package": "A15-P012",
+        "oid": "91ef015270ac3bb9c3e9dc9fd42f1c66c742c4d2",
+        "lines": "1-27"
+      },
+      {
+        "path": "skills/prism/server/control-server.ts",
+        "package": "A15-P017",
+        "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
+        "lines": "247-265"
+      },
+      {
+        "path": "skills/prism/openclaw-plugin/index.mjs",
+        "package": "A15-P012",
+        "oid": "91ef015270ac3bb9c3e9dc9fd42f1c66c742c4d2",
+        "lines": "61-84"
+      }
+    ],
+    "links": [
+      "S1-A15-P012-F01",
+      "S1-A15-P012-F02",
+      "S1-A15-P012-F03",
+      "DOC-AP08-PRISM-TOOL-LIMITS-004"
+    ],
+    "operation": "Prism Tool POST an D → content und details",
+    "forward": "Tool ruft Control auf, JSON-Lesefehler wird Ersatzobjekt.",
+    "backward": "Vom Toolresultat zurück zur HTTP-Antwort. 2xx beweist weder gebundene Job-ID noch Commit.",
+    "positive": "AC12-B A15-P012 gültige Rückgabe, HTTP 400 verworfen.",
+    "negative": "HTTP 200 mit ungültigem JSON wird als reguläres Toolergebnis zurückgegeben. Keine Aussage über tatsächliche Persistenz.",
+    "judgment": "FINDING",
+    "next": "Nach Commit Antwort verlieren. Vor Wiederholung Job und Fence lesen. Ungültiges 200 darf keine Abnahme ergeben.",
+    "reuse": "IMPROVE typisierte Antwortprüfung und Frist, Jobbindung behalten.",
+    "K": {
+      "K01": "PASS · Tool",
+      "K02": "PASS · Config vor Env",
+      "K03": "PASS · Control",
+      "K04": "FINDING · Status statt Vertrag",
+      "K05": "FINDING · eine post-Funktion",
+      "K06": "BLOCKED · Commit",
+      "K07": "FINDING · Ersatzobjekt",
+      "K08": "PASS · Job und Fence gefordert",
+      "K09": "FINDING · keine Toolfrist",
+      "K10": "PASS · AC12-B",
+      "K11": "FINDING · falsche Rückgabe",
+      "K12": "FINDING · Chat fehlt"
+    }
+  },
+  {
+    "id": "Q5-P11",
+    "lead": "Q5",
+    "ac": "AC-Q5-A15-P020-P11",
+    "sources": [
+      {
+        "path": "skills/prism/storage/index.ts",
+        "package": "A15-P020",
+        "oid": "fc2c62bbccebc13085a08bb8aed8cd1f5998434f",
+        "lines": "151-177"
+      },
+      {
+        "path": "skills/prism/studio/design-round-client.ts",
+        "package": "A15-P022",
+        "oid": "3263fe13a5f8304f085242e7999de6bb6da2abd9",
+        "lines": "17-47"
+      },
+      {
+        "path": "skills/prism/studio/app.tsx",
+        "package": "A15-P022",
+        "oid": "1a70cfa32fe32fd1091ec870359c649637f9e726",
+        "lines": "170-175"
+      }
+    ],
+    "links": [
+      "S5-A15-P022-F01",
+      "S5-A15-P022-F05"
+    ],
+    "operation": "Designrunde D → lokaler Abschluss",
+    "forward": "Control speichert drei Richtungen. Studio merkt generationId und zeigt nach completeRound Bereitschaft.",
+    "backward": "Vom entfernten Storage-Key zurück zu jeder passenden Richtung. Polling verlangt drei, Abschluss nur nichtleer.",
+    "positive": "A15-P022 AC02 drei passende quittiert, fremde ID abgelehnt.",
+    "negative": "Eine passende Richtung löscht Schlüssel trotz unvollständiger Menge. Keine reale Teilpersistenz bewiesen.",
+    "judgment": "FINDING",
+    "next": "0/1/2/3/4 und doppelte IDs bei Reload. Nur drei verschiedene derselben Generation schliessen ab.",
+    "reuse": "IMPROVE eine Abschlussregel, lokalen Retry-Key erhalten.",
+    "K": {
+      "K01": "PASS · Studio",
+      "K02": "PASS · Generation",
+      "K03": "PASS · SQL und UI",
+      "K04": "FINDING · zwei Regeln",
+      "K05": "FINDING · gemeinsames Prädikat",
+      "K06": "FINDING · Keyverlust",
+      "K07": "FINDING · ready",
+      "K08": "PASS · Projektbezug",
+      "K09": "PASS · begrenztes Polling",
+      "K10": "PASS · AC02",
+      "K11": "FINDING · vorzeitig",
+      "K12": "FINDING · F05"
+    }
+  },
+  {
+    "id": "Q5-O07",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P018-O07",
+    "sources": [
+      {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "598-612"
+      },
+      {
+        "path": "tools/ops-mcp/src/hubble.mjs",
+        "package": "A18-P017",
+        "oid": "9c5e41caf82f8ba70584be048db078937b02a79e",
+        "lines": "34-114"
+      },
+      {
+        "path": "tools/ops-mcp/hubble/main.go",
+        "package": "A18-P016",
+        "oid": "9a382c5b085ca38db6573a3d58cc69fb72a871ab",
+        "lines": "1-18"
+      }
+    ],
+    "links": [
+      "S1-A18-P016-F01",
+      "S1-A18-P016-F02"
+    ],
+    "operation": "Hubble 1.20.1 → MCP Flowfenster",
+    "forward": "observe JSON klassifizieren, Namespace und Pod berücksichtigen.",
+    "backward": "Von partial und unknown zurück zu Zeilen, Warnungen und verfügbarer Relay-Historie.",
+    "positive": "A18-P016 C synthetische Ereignisse erkannt.",
+    "negative": "Ungültiges JSON markiert Lücke. Kein Binary-zu-Relay-Lauf aus diesen Vektoren belegt.",
+    "judgment": "BLOCKED",
+    "next": "Isolierte Relay-Fixture mit Flow, Warnung und Fehler bis MCP. Keine leere vollständige Historie melden. A18-P016 B/C als Teilprobe.",
+    "reuse": "KEEP Fensterstatus, VERIFY echte Ausgabe.",
+    "K": {
+      "K01": "PASS · MCP",
+      "K02": "PASS · Filter",
+      "K03": "PASS · Binary",
+      "K04": "PASS · kein Cursor",
+      "K05": "PASS · separater Decoder",
+      "K06": "N/A · nur lesend",
+      "K07": "BLOCKED · Binaryfehler",
+      "K08": "PASS · Namespace",
+      "K09": "PASS · Limit",
+      "K10": "PASS · C",
+      "K11": "BLOCKED · Relay",
+      "K12": "FINDING · Builder"
+    }
+  },
+  {
+    "id": "Q5-O08",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P014-O08",
+    "sources": [
+      {
+        "path": "tools/familyclaw-paperless-binding.py",
+        "package": "A18-P014",
+        "oid": "6dffb7e6c2663976040f7df77d3d43b7f20b65e3",
+        "lines": "26-83"
+      },
+      {
+        "path": "gitops/platform/familyclaw-initialization/run.mjs",
+        "package": "A20-P023",
+        "oid": "924c61284591451aaa029aa2df1509655ede7dca",
+        "lines": "63-80"
+      }
+    ],
+    "links": [
+      "S5-A18-P014-F03",
+      "S5-A18-P014-F04"
+    ],
+    "operation": "Initialisierung D → Dokumentzähler",
+    "forward": "DB-Transaktion endet vor Ausgabe, Bestand als documentsGranted.",
+    "backward": "Empfänger prüft positive Sichtbarkeit, keine Gleichheit mit geänderten Berechtigungen.",
+    "positive": "AC-FAM 1 A18-P014 kompatible Felder.",
+    "negative": "Bestand grösser als Änderung kann Erfolg suggerieren, Ausgabe nach Commit kann fehlen. Kein Live-Test.",
+    "judgment": "FINDING",
+    "next": "Mit synthetisch vorab sichtbaren Daten Bestand, Änderung und Zielabdeckung getrennt prüfen.",
+    "reuse": "IMPROVE Benennung, Transaktion erhalten.",
+    "K": {
+      "K01": "PASS · Initializer",
+      "K02": "PASS · DB vor Ausgabe",
+      "K03": "PASS · Lesetest",
+      "K04": "FINDING · zwei Zahlen",
+      "K05": "FINDING · Begriffe",
+      "K06": "FINDING · Antwortlücke",
+      "K07": "FINDING · Zähler",
+      "K08": "PASS · nur aggregiert",
+      "K09": "PASS · Seite 1",
+      "K10": "PASS · AC-FAM",
+      "K11": "FINDING · Bestand",
+      "K12": "FINDING · Revision"
+    }
+  },
+  {
+    "id": "Q5-O09",
+    "lead": "Q5",
+    "ac": "AC-Q5-A18-P014-O09",
+    "sources": [
+      {
+        "path": "tools/familyclaw-telegram-token.py",
+        "package": "A18-P014",
+        "oid": "c28e60cf7b97516d721fe2ce13ccc35484cccc2d",
+        "lines": "49-58"
+      },
+      {
+        "path": "tools/familyclaw-telegram-token.py",
+        "package": "A18-P014",
+        "oid": "c28e60cf7b97516d721fe2ce13ccc35484cccc2d",
+        "lines": "83-102"
+      },
+      {
+        "path": "gitops/platform/familyclaw-initialization/telegram-enrollment.mjs",
+        "package": "A20-P023",
+        "oid": "3271eb2004c4fa23ca30fcd7320ea5fc52e2e54f",
+        "lines": "44-75"
+      }
+    ],
+    "links": [
+      "S5-A18-P014-F01",
+      "S5-A18-P014-F02"
+    ],
+    "operation": "Einrichtung D → vorhandene Ressource",
+    "forward": "Zwei auswählbare Bedienpfade bewerten vorhandenen Zustand unterschiedlich.",
+    "backward": "Vom Rückgabestatus zurück zur Präsenzprüfung, keine Wirkung aus Timeout ableiten.",
+    "positive": "AC-FAM 2 beide vermeiden Überschreiben.",
+    "negative": "Gleicher passender Bestand interaktiv Fehler, Job already_stored. Timeout ohne eindeutigen Abgleichhinweis.",
+    "judgment": "FINDING",
+    "next": "Nur lokales Statusdouble. Bei Antwortverlust an beiden Oberflächen dieselbe Kategorie liefern, keine erneute Mutation ohne Abgleich.",
+    "reuse": "IMPROVE gemeinsamer Statusvertrag, getrennte Eingabe erhalten.",
+    "K": {
+      "K01": "PASS · Operator",
+      "K02": "PASS · Bestand vor Mutation",
+      "K03": "PASS · Job und CLI",
+      "K04": "FINDING · unterschiedlich",
+      "K05": "FINDING · Doppelpflege",
+      "K06": "FINDING · unklar",
+      "K07": "FINDING · Timeout",
+      "K08": "PASS · kein Überschreiben",
+      "K09": "PASS · Frist",
+      "K10": "PASS · AC-FAM",
+      "K11": "FINDING · Status",
+      "K12": "N/A · nur Rückgabevergleich"
+    }
+  },
+  {
+    "id": "Q5-X05",
+    "lead": "Q5",
+    "ac": "AC-Q5-A10-P003-X05",
+    "sources": [
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/protocol.ts",
+        "package": "A10-P003",
+        "oid": "60973a5b07bb222557a9f1e9e95a7391c609a3ac",
+        "lines": "40-53"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/runtime-agent-task.ts",
+        "package": "A04-P019",
+        "oid": "80e483ac6c542a417e4719a3e84d18d1d7bc1582",
+        "lines": "14-27"
+      },
+      {
+        "path": "skills/common/plugins/prompt-contract/src/index.ts",
+        "package": "A16-P003",
+        "oid": "d2d3a30c401ff833ec4f8bbd5082d4846e73b97f",
+        "lines": "125-152"
+      }
+    ],
+    "links": [
+      "S2-A16-P003-F01",
+      "S2-A16-P003-F02",
+      "S2-A16-P003-F03"
+    ],
+    "operation": "Forge → SDK Task gegenüber optionaler Promptbibliothek an D",
+    "forward": "Aktiver SDK-Text führt outputContract. Bibliothek kennt responseContract.",
+    "backward": "Vom Agentenauftrag über Versuch und Repair zurück zum Forge-Request, keine automatische Bibliotheksnutzung.",
+    "positive": "AC5 A16-P003 Versuch 2 enthält Repair, Versuch 1 nicht.",
+    "negative": "Gleiche Nutzlast im alternativen Serializer UNKNOWN_FIELD. Kein produktiver Ausfall daraus ableiten.",
+    "judgment": "PASS",
+    "next": "D2 A16-P003/K09 Grössenlimit am real serialisierten Auftrag messen. L02 ohne externe Leserprüfung nicht löschen.",
+    "reuse": "VERIFY externe Verbraucher, Attemptbezug erhalten.",
+    "K": {
+      "K01": "PASS · Forge",
+      "K02": "PASS · SDK zuerst",
+      "K03": "PASS · Serializervergleich",
+      "K04": "FINDING · Parallelformat",
+      "K05": "FINDING · Doppelpflege",
+      "K06": "PASS · reine Funktion",
+      "K07": "FINDING · Fehler ohne Feld",
+      "K08": "PASS · lokale Ablehnung",
+      "K09": "BLOCKED · D2",
+      "K10": "PASS · AC5",
+      "K11": "PASS · SDK-Vertrag",
+      "K12": "FINDING · zu weite Zusage"
+    }
+  }
+]

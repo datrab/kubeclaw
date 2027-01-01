@@ -1,0 +1,1726 @@
+[
+  {
+    "path": "skills/buster/plugins/api-flow/plugin.json",
+    "package": "kubeclaw.api-flow",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "flow",
+    "type": "kubeclaw.api-flow@1",
+    "module": "skills/buster/plugins/api-flow/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "network.http"
+    ],
+    "offers": [],
+    "manifestOid": "0b1704e80ac98790ddc47d3e4e6ebf06ef368ffc",
+    "moduleOid": "928552783674cba37ce5732cb2d5919c9ee92f33",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 123,
+    "manifestLine": 7,
+    "manifestPackage": "A13-P002",
+    "modulePackage": "A13-P002"
+  },
+  {
+    "path": "skills/buster/plugins/axe/plugin.json",
+    "package": "kubeclaw.axe",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "axe",
+    "type": "kubeclaw.axe@1",
+    "module": "skills/buster/plugins/axe/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "browser.axe"
+    ],
+    "offers": [],
+    "manifestOid": "e56b9759e12b0be12b34328ab7a2c1b354e654e6",
+    "moduleOid": "07f6bceed3a5d18a0d4bc0ef889a67e9eb881c36",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 69,
+    "manifestLine": 5,
+    "manifestPackage": "A13-P003",
+    "modulePackage": "A13-P003"
+  },
+  {
+    "path": "skills/buster/plugins/container-build/plugin.json",
+    "package": "kubeclaw.container-build",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "buildkit",
+    "type": "kubeclaw.container-build@1",
+    "module": "skills/buster/plugins/container-build/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "container.build"
+    ],
+    "offers": [],
+    "manifestOid": "6c844be7e24deb73fa22deef2957d4e660a6a673",
+    "moduleOid": "9f794dd1664d2021ccc3ad88fd7ffeff2bf9ad08",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 96,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P004",
+    "modulePackage": "A13-P004"
+  },
+  {
+    "path": "skills/buster/plugins/container-build/plugin.json",
+    "package": "kubeclaw.container-build",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "image-manifest",
+    "type": "kubeclaw.image-manifest@1",
+    "module": "skills/buster/plugins/container-build/src/image-manifest.js",
+    "export": "manifestProvider",
+    "requires": [],
+    "offers": [],
+    "manifestOid": "6c844be7e24deb73fa22deef2957d4e660a6a673",
+    "moduleOid": "a75dfd082104e61e8e1f50d002293fad819d9b73",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 18,
+    "manifestLine": 32,
+    "manifestPackage": "A13-P004",
+    "modulePackage": "A13-P004"
+  },
+  {
+    "path": "skills/buster/plugins/coverage-budget/plugin.json",
+    "package": "kubeclaw.coverage-budget",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "lcov",
+    "type": "kubeclaw.coverage-budget@1",
+    "module": "skills/buster/plugins/coverage-budget/src/provider.js",
+    "export": "provider",
+    "requires": [],
+    "offers": [],
+    "manifestOid": "dada001e1c1517281c2b4cfe5e237524644ca846",
+    "moduleOid": "4bc82c6b056755527151c18671e4aa657ea9e3b0",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 49,
+    "manifestLine": 7,
+    "manifestPackage": "A13-P005",
+    "modulePackage": "A13-P005"
+  },
+  {
+    "path": "skills/buster/plugins/demo-auth-smoke/plugin.json",
+    "package": "kubeclaw.demo-auth-smoke",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "session",
+    "type": "kubeclaw.demo-auth-smoke@1",
+    "module": "skills/buster/plugins/demo-auth-smoke/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "network.http"
+    ],
+    "offers": [],
+    "manifestOid": "0a77955e1b02da10b599649d4ef3b74881f9b0e2",
+    "moduleOid": "ac77b3b806ed77dc45220fe7ee0ac2d5a6c60462",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 27,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P006",
+    "modulePackage": "A13-P006"
+  },
+  {
+    "path": "skills/buster/plugins/direct-command/plugin.json",
+    "package": "kubeclaw.direct-command",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "command",
+    "type": "kubeclaw.direct-command@1",
+    "module": "skills/buster/plugins/direct-command/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "command.execute"
+    ],
+    "offers": [],
+    "manifestOid": "f4dad31e2a3d8922d1aa99882bd6b649d98bfecd",
+    "moduleOid": "aa2a9a78930fec61fdf360be81c00a162082c848",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 132,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P007",
+    "modulePackage": "A13-P007"
+  },
+  {
+    "path": "skills/buster/plugins/http/plugin.json",
+    "package": "kubeclaw.http",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "request",
+    "type": "kubeclaw.http@1",
+    "module": "skills/buster/plugins/http/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "network.http"
+    ],
+    "offers": [],
+    "manifestOid": "160e9ee1c544c34516d4fbd4dfe8311e1ea51ced",
+    "moduleOid": "b9873c4dc5e6aedfd826e5c5bd2c31a6dad548d7",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 157,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P008",
+    "modulePackage": "A13-P008"
+  },
+  {
+    "path": "skills/buster/plugins/junit-report-adapter/plugin.json",
+    "package": "kubeclaw.junit-report",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "reportAdapters",
+    "id": "junit",
+    "type": "junit",
+    "module": "skills/buster/plugins/junit-report-adapter/src/adapter.js",
+    "export": "adapt",
+    "requires": [],
+    "offers": [],
+    "manifestOid": "a03d8d971188a987dc4107482c4dd0bc4563d8d2",
+    "moduleOid": "8002e521e0aed7c0c788c3d982fe55c0cb016d58",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 347,
+    "manifestLine": 11,
+    "manifestPackage": "A13-P009",
+    "modulePackage": "A13-P009"
+  },
+  {
+    "path": "skills/buster/plugins/kubernetes-fixture/plugin.json",
+    "package": "kubeclaw.kubernetes-fixture",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "deployment",
+    "type": "kubeclaw.kubernetes-fixture@1",
+    "module": "skills/buster/plugins/kubernetes-fixture/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "kubernetes.fixture"
+    ],
+    "offers": [],
+    "manifestOid": "6b174b4684d2ea724c076fb105d0cd1515fc5e89",
+    "moduleOid": "136adede145be04b3d4311a64af36d9741284f2a",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 151,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P010",
+    "modulePackage": "A13-P010"
+  },
+  {
+    "path": "skills/buster/plugins/lighthouse/plugin.json",
+    "package": "kubeclaw.lighthouse",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "lighthouse",
+    "type": "kubeclaw.lighthouse@1",
+    "module": "skills/buster/plugins/lighthouse/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "browser.lighthouse"
+    ],
+    "offers": [],
+    "manifestOid": "0f29387e2f9f1cbae5baa4de8a5fbb45c4f18e81",
+    "moduleOid": "c549bef0e5445a23251567c3cd4d540152bdbada",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 82,
+    "manifestLine": 5,
+    "manifestPackage": "A13-P011",
+    "modulePackage": "A13-P011"
+  },
+  {
+    "path": "skills/buster/plugins/openapi/plugin.json",
+    "package": "kubeclaw.openapi",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "operations",
+    "type": "kubeclaw.openapi@1",
+    "module": "skills/buster/plugins/openapi/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "network.http"
+    ],
+    "offers": [],
+    "manifestOid": "551c7255da953db54f0d6d6225a90c9300c74574",
+    "moduleOid": "a1a1a29a7b38275125a1ad6f87cc5ea4a9ae68dd",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 190,
+    "manifestLine": 5,
+    "manifestPackage": "A13-P012",
+    "modulePackage": "A13-P012"
+  },
+  {
+    "path": "skills/buster/plugins/playwright/plugin.json",
+    "package": "kubeclaw.playwright",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "playwright",
+    "type": "kubeclaw.playwright@1",
+    "module": "skills/buster/plugins/playwright/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "browser.playwright"
+    ],
+    "offers": [],
+    "manifestOid": "388393ca587bbc93aaadc0d9255194663dd9baaa",
+    "moduleOid": "64277be006950dd097e856df55f077d842520c9d",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 61,
+    "manifestLine": 5,
+    "manifestPackage": "A13-P013",
+    "modulePackage": "A13-P013"
+  },
+  {
+    "path": "skills/buster/plugins/security-providers/plugin.json",
+    "package": "kubeclaw.security-providers",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "headers",
+    "type": "kubeclaw.security-headers@1",
+    "module": "skills/buster/plugins/security-providers/src/headers.js",
+    "export": "provider",
+    "requires": [
+      "network.http"
+    ],
+    "offers": [],
+    "manifestOid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+    "moduleOid": "c397d42b9348d6fc958efb04b3258bfdc7c974e7",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 94,
+    "manifestLine": 8,
+    "manifestPackage": "A13-P014",
+    "modulePackage": "A13-P014"
+  },
+  {
+    "path": "skills/buster/plugins/security-providers/plugin.json",
+    "package": "kubeclaw.security-providers",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "dependency-trivy",
+    "type": "kubeclaw.dependency-scan-trivy@1",
+    "module": "skills/buster/plugins/security-providers/src/dependency.js",
+    "export": "provider",
+    "requires": [
+      "security.scan"
+    ],
+    "offers": [],
+    "manifestOid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+    "moduleOid": "72d2d43e97ef858fda568963e580e12beb4ec0c8",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 28,
+    "manifestLine": 16,
+    "manifestPackage": "A13-P014",
+    "modulePackage": "A13-P014"
+  },
+  {
+    "path": "skills/buster/plugins/security-providers/plugin.json",
+    "package": "kubeclaw.security-providers",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "image-trivy",
+    "type": "kubeclaw.image-scan-trivy@1",
+    "module": "skills/buster/plugins/security-providers/src/image.js",
+    "export": "provider",
+    "requires": [
+      "security.scan"
+    ],
+    "offers": [],
+    "manifestOid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+    "moduleOid": "2a8b07bf87326a8c86bd96c453170158ad931da9",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 31,
+    "manifestLine": 23,
+    "manifestPackage": "A13-P014",
+    "modulePackage": "A13-P015"
+  },
+  {
+    "path": "skills/buster/plugins/security-providers/plugin.json",
+    "package": "kubeclaw.security-providers",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "kubernetes-policy",
+    "type": "kubeclaw.kubernetes-policy-security@1",
+    "module": "skills/buster/plugins/security-providers/src/kubernetes-policy.js",
+    "export": "provider",
+    "requires": [
+      "security.scan"
+    ],
+    "offers": [],
+    "manifestOid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+    "moduleOid": "89779d802c80cd067b25e4de18e4250916de2bf5",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 34,
+    "manifestLine": 31,
+    "manifestPackage": "A13-P014",
+    "modulePackage": "A13-P015"
+  },
+  {
+    "path": "skills/buster/plugins/security-providers/plugin.json",
+    "package": "kubeclaw.security-providers",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "kubernetes-runtime",
+    "type": "kubeclaw.kubernetes-runtime-security@1",
+    "module": "skills/buster/plugins/security-providers/src/kubernetes-runtime.js",
+    "export": "provider",
+    "requires": [
+      "kubernetes.runtime-security"
+    ],
+    "offers": [],
+    "manifestOid": "090ebb66c06c0ebf9f1c17f210b57a3ff1f56831",
+    "moduleOid": "06a0ff600ce3f7647f15db2f1fbd7dccf8860832",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 40,
+    "manifestLine": 39,
+    "manifestPackage": "A13-P014",
+    "modulePackage": "A13-P015"
+  },
+  {
+    "path": "skills/buster/plugins/size-budget/plugin.json",
+    "package": "kubeclaw.size-budget",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "artifact",
+    "type": "kubeclaw.size-budget@1",
+    "module": "skills/buster/plugins/size-budget/src/provider.js",
+    "export": "provider",
+    "requires": [],
+    "offers": [],
+    "manifestOid": "b01c6220d55f555fbab3538a434402450652947e",
+    "moduleOid": "59a113ae4054b9661d2cb9293eacb2b7e2ed13f5",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 301,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P016",
+    "modulePackage": "A13-P016"
+  },
+  {
+    "path": "skills/buster/plugins/tailscale-exposure/plugin.json",
+    "package": "kubeclaw.tailscale-exposure",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "exposure",
+    "type": "kubeclaw.tailscale-exposure@1",
+    "module": "skills/buster/plugins/tailscale-exposure/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "kubernetes.exposure"
+    ],
+    "offers": [],
+    "manifestOid": "2e131871c0deb25e3734044ba673d4578d2fe38e",
+    "moduleOid": "3540cd8c41d7c19a63dd5f9b02b6d5cf33df4c0c",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 68,
+    "manifestLine": 10,
+    "manifestPackage": "A13-P017",
+    "modulePackage": "A13-P017"
+  },
+  {
+    "path": "skills/buster/plugins/visual/plugin.json",
+    "package": "kubeclaw.visual",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "testProviders",
+    "id": "visual",
+    "type": "kubeclaw.visual@1",
+    "module": "skills/buster/plugins/visual/src/provider.js",
+    "export": "provider",
+    "requires": [
+      "browser.visual"
+    ],
+    "offers": [],
+    "manifestOid": "5159ad09433e9e2c6f8c28cfd5b31938e4913eb0",
+    "moduleOid": "6d3be1ff58a5b36afe31bdf186bda7e579193e1b",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 128,
+    "manifestLine": 5,
+    "manifestPackage": "A13-P018",
+    "modulePackage": "A13-P018"
+  },
+  {
+    "path": "skills/common/plugins/agent-observability/plugin.json",
+    "package": "kubeclaw.agent-observability",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "observers",
+    "id": "ingester",
+    "type": "",
+    "module": "skills/common/plugins/agent-observability/src/observers.ts",
+    "export": "ingest",
+    "requires": [
+      "telemetry.emit"
+    ],
+    "offers": [],
+    "manifestOid": "341d40f4a337c1731fd3e3b0b00d82ff8862f165",
+    "moduleOid": "493f6b2aa0f2a609eb24c4e54ef89d08b76d98b3",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 18,
+    "manifestLine": 8,
+    "manifestPackage": "A17-P005",
+    "modulePackage": "A17-P005"
+  },
+  {
+    "path": "skills/common/plugins/agent-observability/plugin.json",
+    "package": "kubeclaw.agent-observability",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "observers",
+    "id": "evidence",
+    "type": "",
+    "module": "skills/common/plugins/agent-observability/src/observers.ts",
+    "export": "recordEvidence",
+    "requires": [
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "341d40f4a337c1731fd3e3b0b00d82ff8862f165",
+    "moduleOid": "493f6b2aa0f2a609eb24c4e54ef89d08b76d98b3",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 25,
+    "manifestLine": 40,
+    "manifestPackage": "A17-P005",
+    "modulePackage": "A17-P005"
+  },
+  {
+    "path": "skills/common/plugins/artifact-store/plugin.json",
+    "package": "kubeclaw.artifact-store",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "artifact-store",
+    "type": "",
+    "module": "skills/common/plugins/artifact-store/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "artifacts.read",
+      "artifacts.write"
+    ],
+    "manifestOid": "6713443db8f7bd720d6fde746ba90fdca92edb1b",
+    "moduleOid": "d04ece2de321114b7eb3d8f6f69e9e2377968730",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 159,
+    "manifestLine": 9,
+    "manifestPackage": "A07-P001",
+    "modulePackage": "A07-P001"
+  },
+  {
+    "path": "skills/common/plugins/command-runner/plugin.json",
+    "package": "kubeclaw.command-runner",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "command",
+    "type": "",
+    "module": "skills/common/plugins/command-runner/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "command.execute"
+    ],
+    "manifestOid": "5a4e3dacc54802617256963af62b4e76c56eaaec",
+    "moduleOid": "b7a2a8ad89b1919112107ee726e27ba2996142c0",
+    "roles": [
+      "buster"
+    ],
+    "exportLine": 62,
+    "manifestLine": 9,
+    "manifestPackage": "A04-P023",
+    "modulePackage": "A04-P023"
+  },
+  {
+    "path": "skills/common/plugins/git-workspace/plugin.json",
+    "package": "kubeclaw.git-workspace",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "git",
+    "type": "",
+    "module": "skills/common/plugins/git-workspace/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "git.workspace.create",
+      "git.workspace.remove",
+      "git.commit",
+      "git.merge",
+      "git.sync"
+    ],
+    "manifestOid": "4518b76dab6a9eeec88417df47592c2e95b222d2",
+    "moduleOid": "f9e743b4519c67fcd5ef85ae6cf6d96980ac8777",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 6,
+    "manifestLine": 9,
+    "manifestPackage": "A10-P001",
+    "modulePackage": "A10-P001"
+  },
+  {
+    "path": "skills/common/plugins/network-http/plugin.json",
+    "package": "kubeclaw.network-http",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "http",
+    "type": "",
+    "module": "skills/common/plugins/network-http/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "network.http"
+    ],
+    "manifestOid": "c354c118e690a8264a8a7b56f962d9aae6714d3e",
+    "moduleOid": "1bf50aa8c56786c2cc12c3eb929607dbce7a33c5",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 107,
+    "manifestLine": 9,
+    "manifestPackage": "A04-P025",
+    "modulePackage": "A04-P025"
+  },
+  {
+    "path": "skills/common/plugins/notification-observer/plugin.json",
+    "package": "kubeclaw.notification-observer",
+    "api": "pipeline-plugin-v2",
+    "version": "1.1.0",
+    "surface": "observers",
+    "id": "notifications",
+    "type": "",
+    "module": "skills/common/plugins/notification-observer/src/observer.ts",
+    "export": "observe",
+    "requires": [
+      "operator.request"
+    ],
+    "offers": [],
+    "manifestOid": "388560f27ab9c84956f9878840e017c692842b47",
+    "moduleOid": "fa1be22e1f4543f4c5b31b224fb5e64ca1a4ad85",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 174,
+    "manifestLine": 8,
+    "manifestPackage": "A17-P006",
+    "modulePackage": "A17-P006"
+  },
+  {
+    "path": "skills/common/plugins/notification-observer/plugin.json",
+    "package": "kubeclaw.notification-observer",
+    "api": "pipeline-plugin-v2",
+    "version": "1.1.0",
+    "surface": "observers",
+    "id": "preview-delivery",
+    "type": "",
+    "module": "skills/common/plugins/notification-observer/src/observer.ts",
+    "export": "deliverPreview",
+    "requires": [
+      "operator.request"
+    ],
+    "offers": [],
+    "manifestOid": "388560f27ab9c84956f9878840e017c692842b47",
+    "moduleOid": "fa1be22e1f4543f4c5b31b224fb5e64ca1a4ad85",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 197,
+    "manifestLine": 42,
+    "manifestPackage": "A17-P006",
+    "modulePackage": "A17-P006"
+  },
+  {
+    "path": "skills/common/plugins/openclaw-agent-events/plugin.json",
+    "package": "kubeclaw.openclaw-agent-events",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "source",
+    "type": "",
+    "module": "skills/common/plugins/openclaw-agent-events/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "agent.events.subscribe"
+    ],
+    "manifestOid": "ac6f90bccd0602dc3b33ec0e6799b99610b6d0dc",
+    "moduleOid": "106fcbf6cc5bebeda4462b5b623c1112d2d94b84",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 116,
+    "manifestLine": 9,
+    "manifestPackage": "A17-P007",
+    "modulePackage": "A17-P007"
+  },
+  {
+    "path": "skills/common/plugins/operator-messaging/plugin.json",
+    "package": "kubeclaw.operator-messaging",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "operator",
+    "type": "",
+    "module": "skills/common/plugins/operator-messaging/src/adapter.ts",
+    "export": "activate",
+    "requires": [
+      "network.http",
+      "secrets.read"
+    ],
+    "offers": [
+      "operator.request",
+      "operator.receipt"
+    ],
+    "manifestOid": "a932569e03574a5c1e85192a71f032cc2d837941",
+    "moduleOid": "d23551fcba09563de21fbeadb10f8ac090da531e",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 66,
+    "manifestLine": 9,
+    "manifestPackage": "A16-P001",
+    "modulePackage": "A16-P001"
+  },
+  {
+    "path": "skills/common/plugins/redis-transport/plugin.json",
+    "package": "kubeclaw.redis-transport",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "publisher",
+    "type": "",
+    "module": "skills/common/plugins/redis-transport/src/adapter.ts",
+    "export": "activatePublisher",
+    "requires": [
+      "secrets.read"
+    ],
+    "offers": [
+      "transport.publish"
+    ],
+    "manifestOid": "7f4795499af7c766713bae38071f4e0b4cb37bb2",
+    "moduleOid": "d062459c5143abe1cd347acbf9b5108deffd7ad9",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 90,
+    "manifestLine": 9,
+    "manifestPackage": "A04-P026",
+    "modulePackage": "A04-P026"
+  },
+  {
+    "path": "skills/common/plugins/redis-transport/plugin.json",
+    "package": "kubeclaw.redis-transport",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "telemetry",
+    "type": "",
+    "module": "skills/common/plugins/redis-transport/src/adapter.ts",
+    "export": "activateTelemetry",
+    "requires": [
+      "secrets.read"
+    ],
+    "offers": [
+      "telemetry.emit"
+    ],
+    "manifestOid": "7f4795499af7c766713bae38071f4e0b4cb37bb2",
+    "moduleOid": "d062459c5143abe1cd347acbf9b5108deffd7ad9",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 91,
+    "manifestLine": 21,
+    "manifestPackage": "A04-P026",
+    "modulePackage": "A04-P026"
+  },
+  {
+    "path": "skills/common/plugins/runtime-dispatch/plugin.json",
+    "package": "kubeclaw.runtime-dispatch",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "runtime",
+    "type": "",
+    "module": "skills/common/plugins/runtime-dispatch/src/adapter.ts",
+    "export": "activate",
+    "requires": [
+      "network.http",
+      "secrets.read"
+    ],
+    "offers": [
+      "runtime.dispatch"
+    ],
+    "manifestOid": "c2eaa833c95e24d49da28df4edbca12a2b08717b",
+    "moduleOid": "713f666ae36bf73823b63fb299db450386effb62",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 107,
+    "manifestLine": 9,
+    "manifestPackage": "A16-P004",
+    "modulePackage": "A16-P004"
+  },
+  {
+    "path": "skills/common/plugins/runtime-dispatch/plugin.json",
+    "package": "kubeclaw.runtime-dispatch",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "openclaw",
+    "type": "",
+    "module": "skills/common/plugins/runtime-dispatch/src/openclaw-adapter.ts",
+    "export": "activate",
+    "requires": [
+      "git.repository.read",
+      "network.http",
+      "secrets.read"
+    ],
+    "offers": [
+      "runtime.dispatch"
+    ],
+    "manifestOid": "c2eaa833c95e24d49da28df4edbca12a2b08717b",
+    "moduleOid": "9da2a2dab147b587f7a2ac2c380179b35bf665f5",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 18,
+    "manifestLine": 22,
+    "manifestPackage": "A16-P004",
+    "modulePackage": "A16-P004"
+  },
+  {
+    "path": "skills/common/plugins/secret-resolver/plugin.json",
+    "package": "kubeclaw.secret-resolver",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "secrets",
+    "type": "",
+    "module": "skills/common/plugins/secret-resolver/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "secrets.read"
+    ],
+    "manifestOid": "85cbb401cd879cd3965fa4d5302a8796b6f785ad",
+    "moduleOid": "6c583c7c4ece58a3ca34bd06ea7d429606c82895",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 3,
+    "manifestLine": 9,
+    "manifestPackage": "A04-P027",
+    "modulePackage": "A04-P027"
+  },
+  {
+    "path": "skills/common/plugins/state-store/plugin.json",
+    "package": "kubeclaw.state-store",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "state",
+    "type": "",
+    "module": "skills/common/plugins/state-store/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "state.read",
+      "state.append"
+    ],
+    "manifestOid": "3ca64ece3954adde0eae68e907749c982c1025f2",
+    "moduleOid": "1990f8fa83e544f7bde1fb9be604c28f55c61682",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 26,
+    "manifestLine": 9,
+    "manifestPackage": "A07-P002",
+    "modulePackage": "A07-P002"
+  },
+  {
+    "path": "skills/common/plugins/telemetry-observer/plugin.json",
+    "package": "kubeclaw.telemetry-observer",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "observers",
+    "id": "telemetry",
+    "type": "",
+    "module": "skills/common/plugins/telemetry-observer/src/observer.ts",
+    "export": "observe",
+    "requires": [
+      "telemetry.emit"
+    ],
+    "offers": [],
+    "manifestOid": "56b6da82ea25ad97febdd379983e1e458abbee46",
+    "moduleOid": "5fd3438ea43ced4ba3d2c04250bc3055c00f0d48",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 24,
+    "manifestLine": 8,
+    "manifestPackage": "A17-P010",
+    "modulePackage": "A17-P010"
+  },
+  {
+    "path": "skills/common/plugins/telemetry-store/plugin.json",
+    "package": "kubeclaw.telemetry-store",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "telemetry",
+    "type": "",
+    "module": "skills/common/plugins/telemetry-store/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "telemetry.emit"
+    ],
+    "manifestOid": "a3660f75ce48c31988926ce55e1ac869d3fb8397",
+    "moduleOid": "a906566c739f386e9c395967859420c1e212aa81",
+    "roles": [
+      "nova",
+      "buster",
+      "prism"
+    ],
+    "exportLine": 5,
+    "manifestLine": 9,
+    "manifestPackage": "A17-P011",
+    "modulePackage": "A17-P011"
+  },
+  {
+    "path": "skills/common/plugins/transport-publisher/plugin.json",
+    "package": "kubeclaw.transport-publisher",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "publisher",
+    "type": "",
+    "module": "skills/common/plugins/transport-publisher/src/adapter.ts",
+    "export": "activate",
+    "requires": [
+      "network.http",
+      "secrets.read"
+    ],
+    "offers": [
+      "transport.publish"
+    ],
+    "manifestOid": "ac241127ee8124277587eec02517d9d319ba8e10",
+    "moduleOid": "afc0656773f1286ac70160b267bd082513901b05",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 194,
+    "manifestLine": 9,
+    "manifestPackage": "A17-P012",
+    "modulePackage": "A17-P012"
+  },
+  {
+    "path": "skills/common/plugins/wait-store/plugin.json",
+    "package": "kubeclaw.wait-store",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "waits",
+    "type": "",
+    "module": "skills/common/plugins/wait-store/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "signal.wait"
+    ],
+    "manifestOid": "4e48241e949f8b8664098241a5037ffd9bf17370",
+    "moduleOid": "df38667e64c2bba1578750a90cefb806a0e8a53e",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 188,
+    "manifestLine": 9,
+    "manifestPackage": "A07-P003",
+    "modulePackage": "A07-P003"
+  },
+  {
+    "path": "skills/nova/plugins/architecture-validator/plugin.json",
+    "package": "kubeclaw.architecture-validator",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "architecture",
+    "type": "kubeclaw.validate.architecture",
+    "module": "skills/nova/plugins/architecture-validator/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "runtime.dispatch",
+      "artifacts.write",
+      "git.repository.read",
+      "artifacts.read"
+    ],
+    "offers": [],
+    "manifestOid": "5abf5a52c64d5e5b1a664e7bb9fba3909af7efed",
+    "moduleOid": "f6a9b7cdc09efaa4d05039af6e7c26edeefc4d2a",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 12,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P001",
+    "modulePackage": "A09-P001"
+  },
+  {
+    "path": "skills/nova/plugins/blueprint-sync/plugin.json",
+    "package": "kubeclaw.blueprint-sync",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "sync",
+    "type": "kubeclaw.generate.blueprint-sync",
+    "module": "skills/nova/plugins/blueprint-sync/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "git.sync",
+      "git.commit",
+      "state.append",
+      "artifacts.write",
+      "artifacts.read"
+    ],
+    "offers": [],
+    "manifestOid": "1d272a98161168bb68a52d81d0a5ea932d41d2c4",
+    "moduleOid": "389e72cb3ff28d7fb40ac943b6920d95e0533f59",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 18,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P003",
+    "modulePackage": "A09-P003"
+  },
+  {
+    "path": "skills/nova/plugins/buster-quality-gate/plugin.json",
+    "package": "kubeclaw.buster-quality-gate",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "quality",
+    "type": "kubeclaw.test.quality-evaluation",
+    "module": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "test.plan.execute",
+      "runtime.dispatch",
+      "artifacts.write",
+      "artifacts.read"
+    ],
+    "offers": [],
+    "manifestOid": "54d5e1da6ce98c09baf0743bd8c0bc9816422cf4",
+    "moduleOid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 14,
+    "manifestLine": 7,
+    "manifestPackage": "A12-P012",
+    "modulePackage": "A12-P012"
+  },
+  {
+    "path": "skills/nova/plugins/case-study/plugin.json",
+    "package": "kubeclaw.case-study",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "case-study",
+    "type": "kubeclaw.report.case-study",
+    "module": "skills/nova/plugins/case-study/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "runtime.dispatch",
+      "artifacts.write",
+      "report.evidence.read"
+    ],
+    "offers": [],
+    "manifestOid": "4391d7c9bbb43ad018fd1f7433e6fb94eb0b8765",
+    "moduleOid": "08328b76d187fe54dca4152501faf913dffa870f",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 4,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P004",
+    "modulePackage": "A09-P004"
+  },
+  {
+    "path": "skills/nova/plugins/delivery-lint/plugin.json",
+    "package": "kubeclaw.delivery-lint",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "delivery-lint",
+    "type": "kubeclaw.lint.delivery",
+    "module": "skills/nova/plugins/delivery-lint/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "git.repository.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "78c3fe87fc70ecaec231415fac29f7e504c90da7",
+    "moduleOid": "a25d37e8286c0da377573d37c2a9c00a8f3e7ae1",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 103,
+    "manifestLine": 7,
+    "manifestPackage": "A14-P003",
+    "modulePackage": "A14-P003"
+  },
+  {
+    "path": "skills/nova/plugins/demo-handoff/plugin.json",
+    "package": "kubeclaw.demo-handoff",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "candidate",
+    "type": "kubeclaw.demo.candidate",
+    "module": "skills/nova/plugins/demo-handoff/src/candidate.ts",
+    "export": "execute",
+    "requires": [
+      "test.plan.evidence",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "59e2fe5e65b0fb9a9a19ff8fd784a3d2504b96e8",
+    "moduleOid": "c9852136495ddda4acfd31c79f0206000204ddae",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 3,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P005",
+    "modulePackage": "A09-P005"
+  },
+  {
+    "path": "skills/nova/plugins/demo-handoff/plugin.json",
+    "package": "kubeclaw.demo-handoff",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "delivery",
+    "type": "kubeclaw.demo.delivery",
+    "module": "skills/nova/plugins/demo-handoff/src/delivery.ts",
+    "export": "execute",
+    "requires": [
+      "demo.handoff",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "59e2fe5e65b0fb9a9a19ff8fd784a3d2504b96e8",
+    "moduleOid": "796997ff5422197bec780bfb28644144c2251a50",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 3,
+    "manifestLine": 20,
+    "manifestPackage": "A09-P005",
+    "modulePackage": "A09-P006"
+  },
+  {
+    "path": "skills/nova/plugins/demo-handoff/plugin.json",
+    "package": "kubeclaw.demo-handoff",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "ready",
+    "type": "kubeclaw.demo.ready",
+    "module": "skills/nova/plugins/demo-handoff/src/ready.ts",
+    "export": "execute",
+    "requires": [
+      "demo.handoff",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "59e2fe5e65b0fb9a9a19ff8fd784a3d2504b96e8",
+    "moduleOid": "379d76612dab44137263514de4d2a22b595b89f2",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 3,
+    "manifestLine": 33,
+    "manifestPackage": "A09-P005",
+    "modulePackage": "A09-P006"
+  },
+  {
+    "path": "skills/nova/plugins/demo-handoff/plugin.json",
+    "package": "kubeclaw.demo-handoff",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "handoff",
+    "type": "",
+    "module": "skills/nova/plugins/demo-handoff/src/adapter.ts",
+    "export": "activate",
+    "requires": [
+      "artifacts.read",
+      "test.plan.evidence",
+      "operator.request",
+      "operator.receipt"
+    ],
+    "offers": [
+      "demo.handoff"
+    ],
+    "manifestOid": "59e2fe5e65b0fb9a9a19ff8fd784a3d2504b96e8",
+    "moduleOid": "2aad57f2f6256bdcd9bbded33bc8c870e07f208b",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 43,
+    "manifestLine": 49,
+    "manifestPackage": "A09-P005",
+    "modulePackage": "A09-P005"
+  },
+  {
+    "path": "skills/nova/plugins/human-approval/plugin.json",
+    "package": "kubeclaw.human-approval",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "approval",
+    "type": "kubeclaw.decision.human-approval",
+    "module": "skills/nova/plugins/human-approval/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "operator.request",
+      "signal.wait"
+    ],
+    "offers": [],
+    "manifestOid": "f21d937d95348e699be09b8eb69dd6ec52c21c87",
+    "moduleOid": "348c6a8addbda7db88fc1a892c6ed9884be7c6cb",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 13,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P007",
+    "modulePackage": "A09-P007"
+  },
+  {
+    "path": "skills/nova/plugins/human-approval/plugin.json",
+    "package": "kubeclaw.human-approval",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "architecture-approval",
+    "type": "kubeclaw.decision.architecture-approval",
+    "module": "skills/nova/plugins/human-approval/src/architecture-approval.ts",
+    "export": "execute",
+    "requires": [
+      "artifacts.read",
+      "operator.request",
+      "signal.wait",
+      "git.repository.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "f21d937d95348e699be09b8eb69dd6ec52c21c87",
+    "moduleOid": "f751a9043f1d03ff75caef8552ec98c5a6dd5dbb",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 117,
+    "manifestLine": 20,
+    "manifestPackage": "A09-P007",
+    "modulePackage": "A09-P007"
+  },
+  {
+    "path": "skills/nova/plugins/implementation-agent/plugin.json",
+    "package": "kubeclaw.implementation-agent",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "implementation",
+    "type": "kubeclaw.agent.implementation",
+    "module": "skills/nova/plugins/implementation-agent/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "runtime.dispatch",
+      "git.workspace.create",
+      "git.workspace.remove",
+      "git.commit",
+      "git.merge",
+      "artifacts.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "0a04c0f781065e9bdbb6d5b4bb10dc7174084c81",
+    "moduleOid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 81,
+    "manifestLine": 7,
+    "manifestPackage": "A10-P003",
+    "modulePackage": "A10-P003"
+  },
+  {
+    "path": "skills/nova/plugins/lint/plugin.json",
+    "package": "kubeclaw.lint",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "pre-check",
+    "type": "kubeclaw.lint.pre-check",
+    "module": "skills/nova/plugins/lint/src/stage.ts",
+    "export": "executePreCheck",
+    "requires": [
+      "lint.execute",
+      "artifacts.write",
+      "artifacts.read"
+    ],
+    "offers": [],
+    "manifestOid": "4dc9eafe4c5e540092a3cb31027c2482b1df9719",
+    "moduleOid": "f289382a58e7490a00f38557d764af77e8c74c0a",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 104,
+    "manifestLine": 7,
+    "manifestPackage": "A14-P005",
+    "modulePackage": "A14-P009"
+  },
+  {
+    "path": "skills/nova/plugins/lint/plugin.json",
+    "package": "kubeclaw.lint",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "full",
+    "type": "kubeclaw.lint.full",
+    "module": "skills/nova/plugins/lint/src/stage.ts",
+    "export": "executeFull",
+    "requires": [
+      "lint.execute",
+      "artifacts.write",
+      "artifacts.read"
+    ],
+    "offers": [],
+    "manifestOid": "4dc9eafe4c5e540092a3cb31027c2482b1df9719",
+    "moduleOid": "f289382a58e7490a00f38557d764af77e8c74c0a",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 108,
+    "manifestLine": 21,
+    "manifestPackage": "A14-P005",
+    "modulePackage": "A14-P009"
+  },
+  {
+    "path": "skills/nova/plugins/lint/plugin.json",
+    "package": "kubeclaw.lint",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "executor",
+    "type": "",
+    "module": "skills/nova/plugins/lint/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "lint.execute"
+    ],
+    "manifestOid": "4dc9eafe4c5e540092a3cb31027c2482b1df9719",
+    "moduleOid": "2c8d5a62b270d4200cd2632273d1423c2016a958",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 28,
+    "manifestLine": 38,
+    "manifestPackage": "A14-P005",
+    "modulePackage": "A14-P005"
+  },
+  {
+    "path": "skills/nova/plugins/pipeline-review/plugin.json",
+    "package": "kubeclaw.pipeline-review",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "review",
+    "type": "kubeclaw.report.pipeline-review",
+    "module": "skills/nova/plugins/pipeline-review/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "runtime.dispatch",
+      "artifacts.write",
+      "report.evidence.read"
+    ],
+    "offers": [],
+    "manifestOid": "cf57789c706e83b7f3c52d9ae84494a80108148b",
+    "moduleOid": "17288886cdc6fcbadc03236e67631fdbd8e22106",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 4,
+    "manifestLine": 7,
+    "manifestPackage": "A11-P003",
+    "modulePackage": "A11-P003"
+  },
+  {
+    "path": "skills/nova/plugins/pipeline-review/plugin.json",
+    "package": "kubeclaw.pipeline-review",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "evidence",
+    "type": "",
+    "module": "skills/nova/plugins/pipeline-review/src/evidence-adapter.ts",
+    "export": "activate",
+    "requires": [
+      "artifacts.read"
+    ],
+    "offers": [
+      "report.evidence.read"
+    ],
+    "manifestOid": "cf57789c706e83b7f3c52d9ae84494a80108148b",
+    "moduleOid": "827503b18ab792bfab93f4e90d6543029ac2d633",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 16,
+    "manifestLine": 24,
+    "manifestPackage": "A11-P003",
+    "modulePackage": "A11-P003"
+  },
+  {
+    "path": "skills/nova/plugins/preflight-contract/plugin.json",
+    "package": "kubeclaw.preflight-contract",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "validate",
+    "type": "kubeclaw.validate.preflight-contract",
+    "module": "skills/nova/plugins/preflight-contract/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "git.repository.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "9154f7532d40bfb7fd683bb9a9bac442979143fb",
+    "moduleOid": "8bceffeb4e73cf3e5d0a540049caa53cd04a6fb3",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 65,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P009",
+    "modulePackage": "A09-P009"
+  },
+  {
+    "path": "skills/nova/plugins/preflight-contract/plugin.json",
+    "package": "kubeclaw.preflight-contract",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "source",
+    "type": "kubeclaw.validate.source-preflight",
+    "module": "skills/nova/plugins/preflight-contract/src/source-stage.ts",
+    "export": "execute",
+    "requires": [
+      "git.repository.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "9154f7532d40bfb7fd683bb9a9bac442979143fb",
+    "moduleOid": "f31b6cb616502d6b6979cc22359ed273a4a5828e",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 20,
+    "manifestLine": 20,
+    "manifestPackage": "A09-P009",
+    "modulePackage": "A09-P009"
+  },
+  {
+    "path": "skills/nova/plugins/prism-design/plugin.json",
+    "package": "kubeclaw.prism-design",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "design",
+    "type": "kubeclaw.design.prism",
+    "module": "skills/nova/plugins/prism-design/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "runtime.dispatch",
+      "artifacts.read",
+      "artifacts.write",
+      "operator.request",
+      "signal.wait"
+    ],
+    "offers": [],
+    "manifestOid": "ba089bd65fee89d526a9775bff89bedaf863f72d",
+    "moduleOid": "4ca4f6fcc98592bf0697b10d162911d7e674a7b6",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 10,
+    "manifestLine": 3,
+    "manifestPackage": "A15-P001",
+    "modulePackage": "A15-P001"
+  },
+  {
+    "path": "skills/nova/plugins/project-summary/plugin.json",
+    "package": "kubeclaw.project-summary",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "summary",
+    "type": "kubeclaw.report.project-summary",
+    "module": "skills/nova/plugins/project-summary/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "artifacts.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "15462967b41c8de7e2f269d95c54d7450341753f",
+    "moduleOid": "c087c38c6e00a5936587e045ba0f3ca2baf3fbe7",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 4,
+    "manifestLine": 7,
+    "manifestPackage": "A09-P011",
+    "modulePackage": "A09-P011"
+  },
+  {
+    "path": "skills/nova/plugins/remote-test-gate/plugin.json",
+    "package": "kubeclaw.remote-test-gate",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "plan",
+    "type": "",
+    "module": "skills/nova/plugins/remote-test-gate/src/adapter.ts",
+    "export": "activate",
+    "requires": [
+      "secrets.read"
+    ],
+    "offers": [
+      "test.plan.execute"
+    ],
+    "manifestOid": "2e7cfe82b621c121adbb3b853983bb256d604297",
+    "moduleOid": "4980b15f07481bb4075c745aeb781f4b3bad2224",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 105,
+    "manifestLine": 9,
+    "manifestPackage": "A12-P014",
+    "modulePackage": "A12-P014"
+  },
+  {
+    "path": "skills/nova/plugins/remote-test-gate/plugin.json",
+    "package": "kubeclaw.remote-test-gate",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "evidence",
+    "type": "",
+    "module": "skills/nova/plugins/remote-test-gate/src/evidence-adapter.ts",
+    "export": "activate",
+    "requires": [
+      "artifacts.read"
+    ],
+    "offers": [
+      "test.plan.evidence"
+    ],
+    "manifestOid": "2e7cfe82b621c121adbb3b853983bb256d604297",
+    "moduleOid": "1b84fea555d057554168df8e39aa44070e8a71f5",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 53,
+    "manifestLine": 21,
+    "manifestPackage": "A12-P014",
+    "modulePackage": "A12-P014"
+  },
+  {
+    "path": "skills/nova/plugins/repository-adapter/plugin.json",
+    "package": "kubeclaw.repository-adapter",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "adapters",
+    "id": "repository",
+    "type": "",
+    "module": "skills/nova/plugins/repository-adapter/src/adapter.ts",
+    "export": "activate",
+    "requires": [],
+    "offers": [
+      "git.repository.read"
+    ],
+    "manifestOid": "796ce0cd1487291c879ecfb524a654c4b755ec09",
+    "moduleOid": "41604200cf2bf1840aba593bfa785decacb70af3",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 81,
+    "manifestLine": 9,
+    "manifestPackage": "A10-P005",
+    "modulePackage": "A10-P005"
+  },
+  {
+    "path": "skills/nova/plugins/review/plugin.json",
+    "package": "kubeclaw.review",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "review",
+    "type": "kubeclaw.decision.review",
+    "module": "skills/nova/plugins/review/src/stage.ts",
+    "export": "execute",
+    "requires": [
+      "runtime.dispatch",
+      "git.repository.read",
+      "artifacts.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "fbd1a1eed4b32738563e194325325582994e5273",
+    "moduleOid": "fc1fd4a3b12fa727523fa679fbcdf655c24037a1",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 273,
+    "manifestLine": 7,
+    "manifestPackage": "A11-P005",
+    "modulePackage": "A11-P014"
+  },
+  {
+    "path": "skills/nova/plugins/review/plugin.json",
+    "package": "kubeclaw.review",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "repository-audit",
+    "type": "kubeclaw.audit.repository-review",
+    "module": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+    "export": "executeRepositoryAudit",
+    "requires": [
+      "runtime.dispatch",
+      "git.repository.read",
+      "artifacts.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "fbd1a1eed4b32738563e194325325582994e5273",
+    "moduleOid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 762,
+    "manifestLine": 22,
+    "manifestPackage": "A11-P005",
+    "modulePackage": "A11-P007"
+  },
+  {
+    "path": "skills/nova/plugins/review/plugin.json",
+    "package": "kubeclaw.review",
+    "api": "pipeline-plugin-v2",
+    "version": "1.0.0",
+    "surface": "stages",
+    "id": "repository-revalidation",
+    "type": "kubeclaw.audit.repository-review-revalidation",
+    "module": "skills/nova/plugins/review/src/repository-revalidation-stage.ts",
+    "export": "executeRepositoryRevalidation",
+    "requires": [
+      "runtime.dispatch",
+      "git.repository.read",
+      "artifacts.read",
+      "artifacts.write"
+    ],
+    "offers": [],
+    "manifestOid": "fbd1a1eed4b32738563e194325325582994e5273",
+    "moduleOid": "d4aba3a77868cb56058f002523ef9793faccf365",
+    "roles": [
+      "nova"
+    ],
+    "exportLine": 350,
+    "manifestLine": 37,
+    "manifestPackage": "A11-P005",
+    "modulePackage": "A11-P007"
+  }
+]

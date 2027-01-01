@@ -1,0 +1,1214 @@
+[
+  {
+    "id": "Q1-A01",
+    "owner": "Q1",
+    "packages": [
+      "A06-P001",
+      "A19-P034",
+      "A09-P012",
+      "A06-P002",
+      "A08-P002"
+    ],
+    "findings": [
+      "S5-A06-P001-F01",
+      "S5-A06-P001-F02",
+      "S4-A06-P002-F01"
+    ],
+    "issues": [
+      "DELIVERY-PREP-001"
+    ],
+    "recommendations": [
+      "L01"
+    ],
+    "ac": "AC62-C",
+    "contract": "Start Nova aus Quellbaum oder Rollenpaket. Projekt-CLI wählt Import vor --project vor expliziter pipeline-definition.v2.",
+    "forward": "Direktstart lädt project/cli. Im Bundle benennt die Rolle ihren execute-Import separat.",
+    "reverse": "runPipelineV2 erhält im Core ohne erkanntes recover oder signal eine neue Ausführung. Das Projekt prüft Flags vor dem Einlesen.",
+    "evidence": [
+      {
+        "path": "skills/nova/pipeline.ts",
+        "oid": "91f429bfc44b0b8efe7fd5e95b258d049089b518",
+        "package": "A06-P001",
+        "lines": "5-14"
+      },
+      {
+        "path": "packaging/runtime/roles/nova.json",
+        "oid": "8db5476a9996d2c47fc2beab2d2df548bd5afc70",
+        "package": "A19-P034",
+        "lines": "2-10,42-57"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "13-32"
+      },
+      {
+        "path": "skills/nova/core/cli.ts",
+        "oid": "08700f001afa73dadf523e1c48e6fdfd9e206cf5",
+        "package": "A06-P002",
+        "lines": "16-60"
+      },
+      {
+        "path": "skills/nova/core/execution/engine.ts",
+        "oid": "b7d7fac92bb9241401a8b29d8d5779b54f2a7fd0",
+        "package": "A08-P002",
+        "lines": "12-31"
+      }
+    ],
+    "probe": "Statisch anhand Verzweigungen, unabhängig von installierten Providern. --platform p --pipeline g --recover r gegenüber --recvoer r und zweimal --recover r/s bei gültigem p,g. Symlink gegen Direktpfad vergleichen.",
+    "expect": "Eindeutiger Wiederanlauf r. Schreibfehler und Dopplung vor jeder Wirkung abweisen.",
+    "actual": "Korrekt führt zu recover(r), Schreibfehler zu run, Wiederholung zu recover(s). Beim Alias kann die URL-Prüfung das Laden unterdrücken. Kein ausgeführter Lauf gezählt.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Nova wählt vor Lesezugriff",
+      "K02": "FINDING · Letzter doppelter Wert gewinnt",
+      "K03": "PASS · Rollenimport und Direktimport getrennt",
+      "K04": "FINDING · Zwei Startentscheidungen",
+      "K05": "FINDING · Parser haben verschiedene Regeln",
+      "K06": "FINDING · Neustart statt Recovery",
+      "K07": "FINDING · Unbekanntes Flag still verworfen",
+      "K08": "N/A · Die reine Parserentscheidung erteilt keine Berechtigung. Wirksame Grants und Schreibziel separat A02.",
+      "K09": "FINDING · Fehlstart kann vollständige Wiederholung auslösen",
+      "K10": "FINDING · AC62-C unterscheidet Modus",
+      "K11": "FINDING · Alias ohne CLI-Wirkung",
+      "K12": "FINDING · Usage listet nur erlaubte Flags, Parser offen"
+    },
+    "next": "CLI und Rollenbundle mit Teststore und denselben drei Varianten starten. Einmal r wiederaufnehmen und bei ungültigen Optionen null Runs erzeugen.",
+    "reuse": "REFACTOR · Moduswahl gemeinsam prüfen, beide Einstiegspunkte erhalten. Sonst unbeabsichtigter neuer Modellauftrag oder stiller Ausfall.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A02",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "findings": [
+      "Q004"
+    ],
+    "issues": [
+      "DELIVERY-PREP-001",
+      "DELIVERY-E2E-001"
+    ],
+    "recommendations": [
+      "J10"
+    ],
+    "ac": "AC-Q1-A02-A09-P012",
+    "contract": "nova-project.v2 mit Plattform. Compile liefert nur pipeline-definition.v2, Normalstart bindet sauberes HEAD, --signal/--recover gehen über A11.",
+    "forward": "Werte und Pflichtstruktur vor Compiler prüfen. Neue CLI wählt portable Identität und explizite Review- und Manifestmodi.",
+    "reverse": "Vor Ausgabe und Run fordert validatePipelineRuntimeV2 registrierte Besitzer, zulässige Konfiguration und Grants. Zielrepository erst im Normalstart gegen baseRevision geprüft.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "29-56"
+      },
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012",
+        "lines": "156-193"
+      },
+      {
+        "path": "skills/nova/core/execution/engine.ts",
+        "oid": "b7d7fac92bb9241401a8b29d8d5779b54f2a7fd0",
+        "package": "A08-P002",
+        "lines": "18-25"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-runtime.ts",
+        "oid": "c0422a3bfa1ded55cacf951ab4d9dc29c3cf0354",
+        "package": "A08-P002",
+        "lines": "29-49"
+      },
+      {
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "package": "A23-P043",
+        "lines": "12-47"
+      }
+    ],
+    "probe": "Statischer Vergleich bei gültiger Plattform. Gleicher Auftrag mit sauberem und verändertem HEAD, jeweils --compile in freien Pfad bzw. Start. Gegenprobe existierender Zielpfad.",
+    "expect": "Compile ohne Ausführung. Start nur sauber und passend. Keine Überschreibung.",
+    "actual": "wx und compiled nur nach Prüfung. Geändertes HEAD führt beim Start zu PROJECT_BASELINE_CHANGED, schmutziger Baum zu PROJECT_REPOSITORY_DIRTY. Compile prüft beides nicht. Keine Zielrollenprobe.",
+    "verdict": "BLOCKED",
+    "criteria": {
+      "K01": "PASS · Projektadapter bindet Git",
+      "K02": "PASS · Modi gegenseitig exklusiv",
+      "K03": "PASS · Registry von installationRoots und Grants",
+      "K04": "PASS · Core unabhängig von Projektnamen",
+      "K05": "PASS · Projektfelder lokal begrenzt",
+      "K06": "PASS · Ausgabe exklusiv erzeugt, keine Crashgarantie",
+      "K07": "PASS · Unterschiedliche Git-Fehler",
+      "K08": "BLOCKED · D2 wirksames Schreibziel offen",
+      "K09": "PASS · Compile ruft keinen Stage-Agenten auf",
+      "K10": "PASS · Unterscheidbares Ergebnis compiled",
+      "K11": "PASS · Sichtbarer Status samt Geltungsbereich",
+      "K12": "PASS · Referenz trennt Compile und Start"
+    },
+    "next": "A09-P012/K08 D2. Statische Grants und HEAD ersetzen wirksame Schreibrechte nicht. Zwei isolierte Repos mit gestuften Rechten prüfen, nur erlaubtes Ziel darf sich ändern. Bis dahin keine Autorisierungsfreigabe.",
+    "reuse": "KEEP · Getrennte Vorabprüfung und Start mit Baseline erhalten, sonst verwechselt ein Aufrufer Graphdatei und erfolgte Arbeit.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A03",
+    "owner": "Q1",
+    "packages": [
+      "A09-P013",
+      "A09-P014",
+      "A09-P012"
+    ],
+    "findings": [
+      "Q011",
+      "S3-A09-P013-F01",
+      "S5-A09-P014-F01"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J13",
+      "L09"
+    ],
+    "ac": "A09-P014/AC3",
+    "contract": "Scaffold veröffentlicht progress.json und pipeline.json als Paar. Expliziter Import nimmt progress v1 plus nova-project-legacy-import.v1, keine alte Laufentscheidung.",
+    "forward": "Abhängigkeitsprüfung vor Veröffentlichung akzeptiert existierende eigene Modul-ID. Import übersetzt Modul-IDs und Unterpfade aus Altdaten, widersprechende Autorenwerte stoppen.",
+    "reverse": "Topologische Sortierung verlangt auflösbare Vorgänger. Importreport nennt discardedRuntimeState und authoring-only. Alte execution_order und PASS ersetzen diese Prüfung nicht.",
+    "evidence": [
+      {
+        "path": "skills/nova/project_setup/SKILL.md",
+        "oid": "922a7baf46006b40c3fd3eaa52893c13bb05153e",
+        "package": "A09-P013",
+        "lines": "230-242"
+      },
+      {
+        "path": "skills/nova/project_setup/progress-json.md",
+        "oid": "aded326c9712d86733a1f413b6127f21d9a30a63",
+        "package": "A09-P013",
+        "lines": "35-38,208"
+      },
+      {
+        "path": "skills/nova/project_setup/tools/progress-scaffold-validation.ts",
+        "oid": "23278d73e0a6c8fb0dcbbed75cf4f70880424b36",
+        "package": "A09-P014",
+        "lines": "71-86"
+      },
+      {
+        "path": "skills/nova/project_setup/tools/progress-scaffold.ts",
+        "oid": "12c06aa2d2f5744031cca945323024d5a41cf575",
+        "package": "A09-P014",
+        "lines": "132-144"
+      },
+      {
+        "path": "skills/nova/project/legacy-import-cli.ts",
+        "oid": "4364eb92c645a26e322bf82b6ff50b1361c8c60f",
+        "package": "A09-P012",
+        "lines": "8-27"
+      },
+      {
+        "path": "skills/nova/project/legacy-import.ts",
+        "oid": "547e6b2a4048b189a80cb38c6bc0e4881c59a3e5",
+        "package": "A09-P012",
+        "lines": "18-74"
+      },
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012",
+        "lines": "137-150"
+      }
+    ],
+    "probe": "Statischer Stufenvergleich für a mit depends_on [] bzw. [a] und übereinstimmender Zuordnung. Abweichendes dependsOn im Autorendokument und erneute alte run_id separat prüfen.",
+    "expect": "Gültige Struktur ohne alte Urteile übernehmen. Selbstkante vor Publikation stoppen.",
+    "actual": "Leere Abhängigkeit übertragbar. Selbstbezug passiert Existenzprüfung, Compiler meldet PROJECT_DEPENDENCY_CYCLE. Widerspruch bzw. alte Run-ID ergeben LEGACY_IMPORT_STRUCTURAL_CONFLICT bzw. LEGACY_IMPORT_NEW_RUN_REQUIRED.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Autor und Import getrennt",
+      "K02": "PASS · Altstruktur nur bei Übereinstimmung",
+      "K03": "PASS · Scaffold-Paar ist kein v2-Graph",
+      "K04": "FINDING · Legacy-Ablaufregel widerspricht neuem Run",
+      "K05": "FINDING · Graphregel erst nach Publikation",
+      "K06": "FINDING · Ungültige Struktur publizierbar",
+      "K07": "PASS · Importer benennt Konflikt",
+      "K08": "PASS · Realpfad und Repositorygrenze vor Import",
+      "K09": "PASS · Kein Agent beim Import",
+      "K10": "FINDING · AC3 bis zum Compiler verfolgt",
+      "K11": "FINDING · Selbstbezug zu spät erkannt",
+      "K12": "FINDING · Altanleitung verspricht PASS bei Resume"
+    },
+    "next": "Selbstbezug, unbekannte Gate-Kante und abweichende Reihenfolge vor --apply prüfen. Bei Fehler müssen beide Vorgängerdateien intakt bleiben. Externe Altleser und Rückweg vor Ablösung ermitteln.",
+    "reuse": "IMPROVE · Explizite Autorenmigration und Ablehnung konkurrierender Strukturen erhalten. Keine Entfernung wegen L09 ohne Verbraucherprüfung. Verlustgefahr bei stiller Übernahme alter Gates.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A04",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A04-P019",
+      "A23-P043"
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-BLUEPRINT-001"
+    ],
+    "recommendations": [
+      "J13"
+    ],
+    "ac": "AC-Q1-A04-A09-P012",
+    "contract": "nova-project.v2 → ReviewSource und sourceBinding. requiredFiles vereinigt mit FORGE.md je Modul oder Substep. Die Policy bindet Task, Abhängigkeiten, Anforderungen und Pflichtchecks, nicht die gesamte Suite.",
+    "forward": "sourceStages erzeugt eine sortierte Pfadmenge und den Digest des Vertrags.",
+    "reverse": "parseReviewSource erwartet höchstens 128 eindeutige Pfade. inputDigest allein belegt weder Inhalt des Git-Refs noch unveränderten Providerplan.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012",
+        "lines": "116-135,170-185"
+      },
+      {
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012",
+        "lines": "19-51,64-66"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/review-subject.ts",
+        "oid": "224908b3742c358b324acd00710bd09ddb554ed9",
+        "package": "A04-P019",
+        "lines": "21-34"
+      },
+      {
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "package": "A23-P043",
+        "lines": "101-125"
+      }
+    ],
+    "probe": "Lokaler Aufruf sourceStages mit Projekt p, /repo, ref arch, Baseline 40 a, Modul m, modulePath mod, serveDockerfile und apiSpecFile null. requiredFiles p0 bis p126 bzw. p127. Optionales Review weglassen.",
+    "expect": "Ohne Review bleiben Pflichtstufen. Das effektive Pfadbudget soll schon beim Autor erkennbar sein.",
+    "actual": "128 Gesamtpfade akzeptiert, 129 ergeben REVIEW_SOURCE_INVALID. Ohne Review genau source-preflight und blueprint-sync. Q1-A04 ergänzt eine Dokumentationsgrenze. Die 128 Module garantieren keine 128 zusätzlichen Dateien.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Compiler bildet Contract",
+      "K02": "PASS · Union entfernt doppelte Pfade",
+      "K03": "PASS · SDK prüft effektive Menge",
+      "K04": "PASS · Eindeutiger Projektpräfix",
+      "K05": "PASS · Pfaderzeugung in sourceStages",
+      "K06": "PASS · Wiederholbarer Pfadsatz ohne Schreibzugriff",
+      "K07": "FINDING · REVIEW_SOURCE_INVALID nennt Grenze nicht",
+      "K08": "PASS · Relative Segmente geprüft",
+      "K09": "PASS · 128-Pfadlimit getestet",
+      "K10": "PASS · 127 und 128 plus ein Blueprint",
+      "K11": "PASS · SDK stoppt Übergabe vor Dispatch",
+      "K12": "FINDING · Feldreferenz nennt Modulgrenze ohne Summenlimit"
+    },
+    "next": "Grenzfixture mit 128 Modulen und zusätzlicher Pflichtdatei am CLI prüfen. Autor erhält Gesamtzahl und Maximum vor Dispatch. Produktlimit fachlich bestätigen.",
+    "reuse": "IMPROVE · Sortierte einmalige Erfassung und reine Regelprüfung erhalten. Ohne gemeinsames Budget droht später Abbruch grosser Aufträge.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A05",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P009",
+      "A04-P019",
+      "A22-P141"
+    ],
+    "findings": [
+      "S5-A09-P009-F01",
+      "S5-A09-P009-F02"
+    ],
+    "issues": [],
+    "recommendations": [
+      "D07",
+      "U09"
+    ],
+    "ac": "A09-P009/AC2",
+    "contract": "source-preflight.v1 aus Stage kubeclaw.validate.source-preflight → sourcePreflight. Run, Produzent, jüngster sichtbarer Versuch, Quelle und Digest müssen stimmen.",
+    "forward": "HEAD und Architektur separat einfrieren. Deklarationen aus unveränderlichen Bytes prüfen, dann Bericht schreiben.",
+    "reverse": "SDK lädt genau einen passenden Beleg und vergleicht Kodierung, Eingangsdigest und Berichtspolicy vor jeder gebundenen Verwendung.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012",
+        "lines": "37-50"
+      },
+      {
+        "path": "skills/nova/plugins/preflight-contract/plugin.json",
+        "oid": "9154f7532d40bfb7fd683bb9a9bac442979143fb",
+        "package": "A09-P009",
+        "lines": "18-30"
+      },
+      {
+        "path": "skills/nova/plugins/preflight-contract/src/source-stage.ts",
+        "oid": "f31b6cb616502d6b6979cc22359ed273a4a5828e",
+        "package": "A09-P009",
+        "lines": "15-41"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/review-subject.ts",
+        "oid": "224908b3742c358b324acd00710bd09ddb554ed9",
+        "package": "A04-P019",
+        "lines": "51-83"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-preflight.ts",
+        "oid": "a76bb3848f27d786c8b762bbf76414a02fbc5eac",
+        "package": "A04-P019",
+        "lines": "25-39"
+      },
+      {
+        "path": "tests/verification/reliability/project-source.test.mjs",
+        "oid": "d443f862bbc3845d14ad676db088f3e4bd7fd493",
+        "package": "A22-P141",
+        "lines": "37-54"
+      }
+    ],
+    "probe": "D lokal mit simuliertem git.repository.read und Artifact-I/O. HEAD a×40, arch b×40, mod/FORGE.md mit einem kubeclaw-deliverables-Block forge-deliverables.v1 für m, substep null, deliverables []. put_json normal und mit Error(write_failed).",
+    "expect": "Zulässige Quelle besteht. Schreibfehler soll als Speicherproblem ohne Freigabe erkennbar bleiben.",
+    "actual": "passed gegen blocked source_preflight.invalid mit write_failed. Fehlerphase im Code ununterscheidbar. Keine echte Speicherquittung getestet.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Pflichtprüfung vor Bewertung",
+      "K02": "PASS · HEAD gegen Baseline, Architektur separat",
+      "K03": "PASS · Stage aus zweiter Registrierung",
+      "K04": "FINDING · Modulregeln mehrfach gepflegt",
+      "K05": "FINDING · Ein Catch über Aufnahme und Write",
+      "K06": "FINDING · Ablageproblem als fachliche Sperre",
+      "K07": "FINDING · Falsche Fehlerklasse",
+      "K08": "PASS · Run und Producer beschränkt",
+      "K09": "PASS · Kein Agent nötig, 120 s Budget",
+      "K10": "PASS · AC2 Fehler injiziert",
+      "K11": "FINDING · Empfänger kann Ablagefehler nicht klassifizieren",
+      "K12": "PASS · Test unterscheidet falschen Beleg und fehlenden Produzenten"
+    },
+    "next": "Q5 unterbricht zwischen Speicherung und Antwort. Nachlesen muss entweder genau einen nutzbaren Beleg bestätigen oder den Lauf mit separater Diagnose anhalten.",
+    "reuse": "IMPROVE · Immutable Bytes und exakte Pfadgleichheit erhalten. Sonst könnten geänderte Blueprints trotz altem Urteil starten.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A06",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P001",
+      "A04-P019",
+      "A22-P141"
+    ],
+    "findings": [
+      "S2-A09-P001-F01",
+      "S2-A09-P001-F02"
+    ],
+    "issues": [
+      "DELIVERY-ROLES-001"
+    ],
+    "recommendations": [
+      "D07",
+      "U09"
+    ],
+    "ac": "AC-S2-A09-P001-C/D",
+    "contract": "kubeclaw.architecture-validation.v2 → stage-result.v2. Review nur bei architecture.review, sourceBinding gewinnt vor direkter source.",
+    "forward": "Stage prüft Subject vor und nach Agentenaufruf. Alle Pfade müssen in checkedFiles vorkommen. passed mit Hinweisen erzeugt approval_required.",
+    "reverse": "Activation von architecture-approval fragt genau architecture.review ab. Ohne Befund clean. blocked führt zu keiner fachlichen Zustimmungsoption.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012",
+        "lines": "51-62"
+      },
+      {
+        "path": "skills/nova/plugins/architecture-validator/plugin.json",
+        "oid": "5abf5a52c64d5e5b1a664e7bb9fba3909af7efed",
+        "package": "A09-P001",
+        "lines": "6-15"
+      },
+      {
+        "path": "skills/nova/plugins/architecture-validator/src/stage.ts",
+        "oid": "f6a9b7cdc09efaa4d05039af6e7c26edeefc4d2a",
+        "package": "A09-P001",
+        "lines": "4-59"
+      },
+      {
+        "path": "skills/nova/plugins/architecture-validator/src/protocol.ts",
+        "oid": "a072f24bc126ae48af23c7fff64f0bc6095ffb60",
+        "package": "A09-P001",
+        "lines": "10-45"
+      },
+      {
+        "path": "skills/nova/plugins/architecture-validator/src/output.ts",
+        "oid": "d267f0a14f8c78149878450c58d151eb722d0554",
+        "package": "A09-P001",
+        "lines": "39-80"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/review-subject.ts",
+        "oid": "224908b3742c358b324acd00710bd09ddb554ed9",
+        "package": "A04-P019",
+        "lines": "78-83"
+      },
+      {
+        "path": "tests/verification/reliability/project-source.test.mjs",
+        "oid": "d443f862bbc3845d14ad676db088f3e4bd7fd493",
+        "package": "A22-P141",
+        "lines": "17-33"
+      }
+    ],
+    "probe": "D lokal wie A05 mit Review-Agent eco, simulierter Dispatch liefert passed, summary ok, checkedFiles [mod/FORGE.md], null oder ein warn-Finding domain_model. Leere Liste und vor Dispatch auf c×40 verschobener arch separat.",
+    "expect": "Clean ohne Rückfrage, Hinweis zur Freigabe, fehlende Abdeckung blockiert. Verschobener Ref als veraltete Basis erkennbar.",
+    "actual": "clean und approval_required wie erwartet. Leere checkedFiles und REVIEW_SUBJECT_STALE beide blocked architecture.invalid_output. Statisch prüft der Parser String(severity) statt der geforderten Zeichenkette.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Agent bewertet Architektur",
+      "K02": "PASS · Binding zuerst",
+      "K03": "PASS · Register und Fact gekoppelt",
+      "K04": "FINDING · Schema und Parser verschieden",
+      "K05": "FINDING · Konvertierung statt Typprüfung",
+      "K06": "PASS · Zweite Ref-Prüfung vor Ausgabe",
+      "K07": "FINDING · Stale gilt als Modellfehler",
+      "K08": "PASS · Gebundene Quelle statt freiem Input",
+      "K09": "PASS · Ohne Review kein Dispatch",
+      "K10": "PASS · Vier Ausgänge lokal",
+      "K11": "FINDING · Ursachen am Empfänger vermischt",
+      "K12": "FINDING · Prompt-Typ strenger als Parser"
+    },
+    "next": "Dispatch-Ausfall, Änderung während Review und falscher Feldtyp einzeln einspeisen. Drei eindeutige Ursachen, keine verwertbare Freigabe. Job-Identität separat nachweisen.",
+    "reuse": "REFACTOR · Deterministische Zulassung vor dem optionalen Modell und erneute Quellprüfung erhalten. Bei veralteter Quelle verhindert eine eigene Diagnose sinnlose erneute Modellaufrufe.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A07",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P007",
+      "A07-P003",
+      "A16-P001"
+    ],
+    "findings": [
+      "S3-A09-P007-F01",
+      "S1-A07-P003-F01",
+      "S3-A08-P003-F02"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J12"
+    ],
+    "ac": "A09-P007/AC-007-C",
+    "contract": "Pending → signal.wait create (wait-request.v2) → operator.request publish (approval.requested). Q1 besitzt den Entscheidungsvorbehalt, Q5 die Quittung.",
+    "forward": "approvalId wird aus Run und Stage gebaut. Ablaufzeit aus aktueller Uhr, dann Wait und Veröffentlichung.",
+    "reverse": "Adapter vergleicht bei gleichem Schlüssel die gesamte Wait-Nutzlast. Empfangsquittung nur für entsprechend konfiguriertes Ziel auslesbar.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012",
+        "lines": "58-62"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/plugin.json",
+        "oid": "f21d937d95348e699be09b8eb69dd6ec52c21c87",
+        "package": "A09-P007",
+        "lines": "6-30"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/src/stage.ts",
+        "oid": "348c6a8addbda7db88fc1a892c6ed9884be7c6cb",
+        "package": "A09-P007",
+        "lines": "13-55"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/src/approval.ts",
+        "oid": "4896f4e904d494a9768dee52627a279b061577a9",
+        "package": "A09-P007",
+        "lines": "160-205"
+      },
+      {
+        "path": "skills/common/plugins/wait-store/src/adapter.ts",
+        "oid": "df38667e64c2bba1578750a90cefb806a0e8a53e",
+        "package": "A07-P003",
+        "lines": "202-235"
+      },
+      {
+        "path": "skills/common/plugins/operator-messaging/src/adapter.ts",
+        "oid": "d23551fcba09563de21fbeadb10f8ac090da531e",
+        "package": "A16-P001",
+        "lines": "48-63,77-99"
+      }
+    ],
+    "probe": "Statischer Abgleich Uhr t und t+1s bei gleicher Frist und Schlüssel nach Zustellabbruch gegen exakt wiederholten Payload. Bestand AC-007-C.",
+    "expect": "Wiedereinstieg verwendet ursprünglichen Wait samt Ablauf, bevor erneut publiziert wird.",
+    "actual": "Identischer Payload gibt created:false. Neu berechneter Ablauf bewirkt WAIT_IDEMPOTENCY_CONFLICT, anderer Schlüssel kann zweite Wait-ID erzeugen. Das ist eine Adaptergrenze, kein gemessener doppelter Versand.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Stage erstellt, Operator entscheidet",
+      "K02": "PASS · Gespeicherter Payload massgeblich",
+      "K03": "PASS · Zwei externe Fähigkeiten",
+      "K04": "PASS · Generische Freigabe gemeinsam verwendet",
+      "K05": "FINDING · Zeit neu vor zwei Effekten bestimmt",
+      "K06": "FINDING · Konflikt nach Fehler",
+      "K07": "FINDING · Kein fachlicher Fortsetzungshinweis",
+      "K08": "PASS · Operator-ID und konfiguriertes Ziel",
+      "K09": "BLOCKED · Gleichzeitig offene Waits und RSS ungeprüft",
+      "K10": "PASS · AC-007-C am Leser abgeglichen",
+      "K11": "FINDING · Persistiert vor Publikation",
+      "K12": "PASS · Registrierungen getrennt beschrieben"
+    },
+    "next": "Q5 nach append und nach externer Annahme separat abbrechen. Gleiche Wait-ID, gleiche Frist, genau eine wirksame Anfrage. A09-P007/K09 ohne Lastprofil offen, statischer Vergleich belegt keine Kapazität.",
+    "reuse": "REFACTOR · Dauerhafte Entscheidung samt Issuer und Frist erhalten. Sonst kann Wiederholung die Entscheidungsfrist verschieben.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A08",
+    "owner": "Q1",
+    "packages": [
+      "A09-P001",
+      "A09-P007",
+      "A04-P019"
+    ],
+    "findings": [
+      "S3-A09-P007-F02",
+      "S3-A08-P003-F03"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J12"
+    ],
+    "ac": "A09-P007/AC-007-A",
+    "contract": "approval.resolved → architecture-approval → approvedSource. Der konfigurierte Operator entscheidet bei Hinweisen zum geprüften Report, keine Produktabnahme.",
+    "forward": "Jüngster eindeutiger Report desselben Runs, Digest, Länge, verdict und Subject. Bei findings Begründung erforderlich, selbst wenn generische Zustimmung ohne Grund akzeptiert wird.",
+    "reverse": "Konsument verlangt den ausgewählten Review-Produzenten, approved, passendes Subject, reportStageId und reportDigest. Geänderte Anforderung trifft zuvor den Eingangsdigest.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/architecture-validator/src/stage.ts",
+        "oid": "f6a9b7cdc09efaa4d05039af6e7c26edeefc4d2a",
+        "package": "A09-P001",
+        "lines": "36-49"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/src/architecture-approval.ts",
+        "oid": "f751a9043f1d03ff75caef8552ec98c5a6dd5dbb",
+        "package": "A09-P007",
+        "lines": "87-141"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/src/approval.ts",
+        "oid": "4896f4e904d494a9768dee52627a279b061577a9",
+        "package": "A09-P007",
+        "lines": "85-116,136-155"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/tests/approval.unit.test.mjs",
+        "oid": "25b7a2ba45456523605046e9fa97cf00beafa335",
+        "package": "A09-P007",
+        "lines": "36-74"
+      },
+      {
+        "path": "skills/nova/plugins/human-approval/README.md",
+        "oid": "2e5cea6fd399b95b1142454e4bf2c0440db86d7e",
+        "package": "A09-P007",
+        "lines": "23-49"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-approval.ts",
+        "oid": "6ee25ecdd54f3c41490cbead83048ec30bfc51c3",
+        "package": "A04-P019",
+        "lines": "46-63"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-preflight.ts",
+        "oid": "a76bb3848f27d786c8b762bbf76414a02fbc5eac",
+        "package": "A04-P019",
+        "lines": "25-39"
+      }
+    ],
+    "probe": "Node 24.24.0, node skills/nova/plugins/human-approval/tests/approval.unit.test.mjs. Zusätzlich A05/A06 mit run r, target ops, issuerId u, timeoutMinutes 10, Entscheidung approved durch operator u ohne und mit Grund checked. Ref verschieben, dann wiederherstellen und statement old→new bei gleicher ID ac.",
+    "expect": "Ohne Entscheidung, ohne Grund, mit anderem Ref oder geänderter Anforderung sperren. Nur explizit begründete Zustimmung zum aktuellen Stand darf weiter.",
+    "actual": "Unit ok. SDK vor Zustimmung SOURCE_APPROVAL_REQUIRED. Stage ohne Grund ARCHITECTURE_APPROVAL_REASON_REQUIRED, anderer Ref REVIEW_SUBJECT_STALE. Mit Grund passed, approvedSource liefert a×40. Nach Änderung SOURCE_PREFLIGHT_INPUT_MISMATCH. Direkter Aufruf mit synthetischer Guidance, keine externe Authentisierung.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Operator statt Modell",
+      "K02": "PASS · Berichtsregel strenger als generische",
+      "K03": "PASS · Approval-Artefakt und Preflight",
+      "K04": "PASS · Berichtsprüfung ergänzt generischen Pfad",
+      "K05": "FINDING · Generisches Beispiel reicht nicht",
+      "K06": "PASS · Aktualität zweimal geprüft",
+      "K07": "PASS · Eindeutiger Fehler bei fehlender Begründung",
+      "K08": "PASS · Issuerprüfung im Plugin, Transport separat",
+      "K09": "PASS · 256 KiB Berichtslimit",
+      "K10": "PASS · Unit und direkte Gegenprobe",
+      "K11": "PASS · Alte Policy zurückgewiesen",
+      "K12": "FINDING · README nennt Pflichtgrund unvollständig"
+    },
+    "next": "Auf Zielruntime signalisieren. Fremder Aussteller und veralteter Report dürfen keinen Sync starten. Korrekte Entscheidung genau einmal übernehmen. Node-26-Integrationsbeleg separat offen.",
+    "reuse": "KEEP · Vor und nach Entscheidung erneut prüfen, Erklärung im Freigabedialog verlangen. Sonst droht Übernahme veralteter Zustimmungen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A09",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P003",
+      "A10-P001",
+      "A04-P019"
+    ],
+    "findings": [
+      "S3-A09-P003-F01",
+      "Q014"
+    ],
+    "issues": [
+      "DELIVERY-BLUEPRINT-001"
+    ],
+    "recommendations": [
+      "J11"
+    ],
+    "ac": "A09-P003/AC-003-B/C",
+    "contract": "blueprint-sync → git.sync/sync_paths → state.append und Blueprint-Artefakt. Gebunden gilt architectureRevision, sonst branchRef.",
+    "forward": "Aktiver Adapter liefert synced und missing. Bei Änderungen Commit vor Auswertung fehlender Pfade.",
+    "reverse": "SDK führt die Revision bei gleichem Subject und Vorzustand fort. Projektstufe hat kein on.request_fix.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012",
+        "lines": "64-66"
+      },
+      {
+        "path": "skills/nova/plugins/blueprint-sync/plugin.json",
+        "oid": "1d272a98161168bb68a52d81d0a5ea932d41d2c4",
+        "package": "A09-P003",
+        "lines": "6-14"
+      },
+      {
+        "path": "skills/nova/plugins/blueprint-sync/src/stage.ts",
+        "oid": "389e72cb3ff28d7fb40ac943b6920d95e0533f59",
+        "package": "A09-P003",
+        "lines": "9-64"
+      },
+      {
+        "path": "skills/common/plugins/git-workspace/src/operations.ts",
+        "oid": "4e5211273e4631ce1256a37c7a45051adfe8a12a",
+        "package": "A10-P001",
+        "lines": "49-72,110-111"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-approval.ts",
+        "oid": "6ee25ecdd54f3c41490cbead83048ec30bfc51c3",
+        "package": "A04-P019",
+        "lines": "66-78"
+      }
+    ],
+    "probe": "A08 gültig. D-Stage mit simuliertem git.sync {synced:[],missing:[]} gegenüber missing:[mod/FORGE.md] und {}. Keine echten Git-Schreibvorgänge.",
+    "expect": "Unverändert bestanden. Fehlende Pflichtdatei und ungültige Antwort verhindern Fortschritt mit definiertem Folgeentscheid.",
+    "actual": "passed, request_fix mit blueprint.control_files_missing, passed. {} nur simuliert, normaler Git-Adapter liefert Arrays. request_fix ohne Projektziel, kein nachgewiesener Repair.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Synchronisierung im Plugin",
+      "K02": "PASS · Revision vor Ref",
+      "K03": "PASS · Adapter über git.sync",
+      "K04": "PASS · Normaler Adapter produziert beide Listen",
+      "K05": "FINDING · Fallback verschleiert Vertragsbruch",
+      "K06": "FINDING · Commit vor Missing und kein Repairziel",
+      "K07": "FINDING · Leere Struktur ohne Diagnose",
+      "K08": "PASS · Gebundene Pfade auf Subject beschränkt",
+      "K09": "BLOCKED · Zielvolume und Budget fehlen",
+      "K10": "PASS · Drei direkte Rückgaben verglichen",
+      "K11": "FINDING · Ungültige Antwort als passed",
+      "K12": "FINDING · Projektreaktion auf request_fix ungeklärt"
+    },
+    "next": "Q5 gemischte Antwort mit geänderten und fehlenden Pfaden, Abbruch nach Commit. Nur vollständiger Satz darf weiter, kein Doppelcommit. A09-P003/K09 am Zielvolume mit 1 und 128 Pfaden messen.",
+    "reuse": "IMPROVE · Ref und Revision getrennt erhalten, Antwortform und Reparaturziel vor Freigabe klären. Sonst Fortschritt ohne vollständige Steuerdateien.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A10",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A10-P003",
+      "A04-P019",
+      "A10-P001"
+    ],
+    "findings": [
+      "S2-A04-P019-F01",
+      "S2-A04-P019-F02",
+      "S4-A10-P003-F02"
+    ],
+    "issues": [
+      "DELIVERY-REFS-001"
+    ],
+    "recommendations": [
+      "P01"
+    ],
+    "ac": "AC19-A",
+    "contract": "approvedSource → Forge-Workspace → implementation-Artefakt → nächste Quellauflösung. Nur eindeutige integrierte Revisionen dürfen die Basis fortschreiben.",
+    "forward": "Compiler nennt Baseline. Workspace liefert aktuelles headBefore. Blockierter Abschluss kann bei gleichbleibendem Subject mit sourceRevision null gespeichert sein.",
+    "reverse": "SDK iteriert alle sichtbaren implementation:-Belege zum Subject, verlangt bei jedem ready_for_testing und je Elternrevision genau einen Nachfolger.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012",
+        "lines": "66-72"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/plugin.json",
+        "oid": "0a04c0f781065e9bdbb6d5b4bb10dc7174084c81",
+        "package": "A10-P003",
+        "lines": "6-14"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003",
+        "lines": "13-30,93-115,123-150"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-approval.ts",
+        "oid": "6ee25ecdd54f3c41490cbead83048ec30bfc51c3",
+        "package": "A04-P019",
+        "lines": "66-96"
+      },
+      {
+        "path": "skills/common/plugins/git-workspace/src/operations.ts",
+        "oid": "4e5211273e4631ce1256a37c7a45051adfe8a12a",
+        "package": "A10-P001",
+        "lines": "12-26"
+      },
+      {
+        "path": "skills/common/plugins/git-workspace/src/review-source.ts",
+        "oid": "6e309bf71fef02113d9dd8add224e5787542c057",
+        "package": "A10-P001",
+        "lines": "26-51"
+      }
+    ],
+    "probe": "Zusatz zu AC19-A. In A08 jeweils einen portablen Beleg implementation:m:1 vom Produzenten implement-m, Versuch 1 mit gleichem subjectDigest, headBefore a×40 hinzufügen. ready_for_testing mit c×40 gegen blocked mit null.",
+    "expect": "Erfolg führt zu c. Ein nicht integrierter Versuch muss diagnostizierbar bleiben, darf nach geklärtem Workspace eine erneute Auflösung nicht dauerhaft verhindern.",
+    "actual": "Erfolg c×40, blocked ergibt SOURCE_APPROVAL_IMPLEMENTATION_INVALID vor neuem Dispatch bei sichtbarem Beleg. Kein Beweis, dass jede Wiederaufnahme denselben Beleg sieht. Zusätzlich statisch akzeptiert SDK längere Revisionen als Forge.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Nova disponiert, Git kontrolliert Parent",
+      "K02": "PASS · Workspace ersetzt Kopfannahme",
+      "K03": "PASS · Artefakthistorie bestimmt neue Basis",
+      "K04": "FINDING · Unterschiedliche Revisionslängen",
+      "K05": "FINDING · Historie zugleich Fortschrittsregel",
+      "K06": "FINDING · Blockade verhindert Auflösung",
+      "K07": "FINDING · Fehler vor Dispatch als Completionproblem",
+      "K08": "PASS · Workspacebindung geprüft",
+      "K09": "PASS · Abbruch vor Modellaufruf",
+      "K10": "PASS · AC19-A am SDK nachgestellt",
+      "K11": "FINDING · Nicht integrierter Beleg stoppt Kette",
+      "K12": "PASS · Compiler fordert gebundene Blueprints"
+    },
+    "next": "Mit Q5 historischen Blockadebeleg erhalten, Workspace klären, neu disponieren. Q2 darf nur integrierten Nachfolger abnehmen. Zweiter konkurrierender Nachfolger muss sperren.",
+    "reuse": "REFACTOR · Historie und integrierte Elternkette unterscheiden. Eindeutigkeit, Parent- und Byteprüfung erhalten, sonst baut Forge auf falscher Quelle auf.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A11",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A08-P002",
+      "A23-P043"
+    ],
+    "findings": [
+      "Q010"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J13"
+    ],
+    "ac": "AC-Q1-A11-A09-P012",
+    "contract": "Projekt-Recovery oder Signal → rekonstruierte pipeline-definition.v2 → execution-graph-snapshot.v2/v3. Der gespeicherte Modus besitzt Vorrang vor heutigen Defaults.",
+    "forward": "Legacy-Skelett bestimmt Run und erwartete Review-IDs. Source-, Report-, Review- und Manifestkodierung separat aus Snapshot lesen, dann vollständig neu kompilieren.",
+    "reverse": "verifyPinnedGraph vergleicht Pipeline-ID und Digest. Vor Signal unter Lock zusätzlich Pakete und Konfiguration prüfen.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "33-54"
+      },
+      {
+        "path": "skills/nova/project/recovery.ts",
+        "oid": "da9fbbd04cf20dad8bd9a38b50689d57361a3354",
+        "package": "A09-P012",
+        "lines": "8-52"
+      },
+      {
+        "path": "skills/nova/project/delivery-manifest.ts",
+        "oid": "faf84b770ad58e9761b8ab3ba523ebae6c86b9f2",
+        "package": "A09-P012",
+        "lines": "13-33"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "package": "A08-P002",
+        "lines": "28-41,68-73"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "82-96"
+      },
+      {
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "package": "A23-P043",
+        "lines": "306-317"
+      }
+    ],
+    "probe": "Statisch gleiche Projektdatei gegen nur geänderten Task bei gleichem Run. Separat alte Reportkodierung neben neuer im selben Review-Satz. A04/A08 decken die darunter liegende Policyänderung lokal ab.",
+    "expect": "Gleiches Projekt darf bei passenden Pins weiter. Anderes fachliches Ziel oder gemischte Kodierung sperrt vor Signalwirkung.",
+    "actual": "Gleiche Definition passiert den Digestvergleich. Geänderter Task verändert Quellenvertrag und Stage-Input, anderer Digest führt zu RECOVERY_GRAPH_DIGEST_MISMATCH. Gemischte Reports zu PROJECT_RECOVERY_REPORT_ENCODING_MIXED. Ein bewegter Ref bei unverändertem Namen ist gesondert am Subject zu prüfen.",
+    "verdict": "PASS",
+    "criteria": {
+      "K01": "PASS · Compiler rekonstruiert, Core prüft",
+      "K02": "PASS · Gespeicherte Modi zuerst",
+      "K03": "PASS · Snapshot plus Runtime",
+      "K04": "PASS · Skelett autorisiert keinen Run",
+      "K05": "PASS · Modi einzeln prüfbar",
+      "K06": "PASS · Vergleich vor Signal",
+      "K07": "PASS · Eigene Fehler für gemischte Modi",
+      "K08": "PASS · Paketpin und Lock am Signal",
+      "K09": "PASS · Keine Modellabfrage beim Vergleich",
+      "K10": "PASS · Gezielte Mutationen statisch verfolgt",
+      "K11": "PASS · Signal nur nach Gleichheit",
+      "K12": "PASS · Projektbefehl zum Fortsetzen dokumentiert"
+    },
+    "next": "Q5 eingefrorenes Altsnapshot und neue Version nebeneinander einspielen. Nur ursprüngliche Version darf alten Wait fortsetzen. Änderungen als Folgeauftrag mit eigener Gültigkeitsbewertung testen.",
+    "reuse": "KEEP · Getrennte historische Selektoren und vollständige Graphbindung bewahren. Ohne sie kann Resume still neue Regeln einschleusen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A12",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P011"
+    ],
+    "findings": [
+      "Q004",
+      "Q014"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001",
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "recommendations": [
+      "J10",
+      "J11"
+    ],
+    "ac": "AC-Q1-A12-A09-P012",
+    "contract": "gate-coverage.v1 → Review und Modul-/Finaltest → Summary. Q1 besitzt Auswahl und erneute Beauftragung. Q2 besitzt die fachliche Bewertung.",
+    "forward": "Compiler bindet sortierte Anforderungen und Owned Paths, requiredChecks und Baseline über policyDigest. testAgentEnabled ist standardmässig true. final-lint wartet auf alle Modultests.",
+    "reverse": "Summary fordert je Bindung dieselbe Source, passende Coverage, bestandene Entscheidung und Qualitätsbericht. Native Bewertung bleibt bei deaktiviertem Agenten erforderlich.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012",
+        "lines": "56-85,89-114,179-191"
+      },
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012",
+        "lines": "11-30,41-66"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "package": "A09-P011",
+        "lines": "126-154"
+      }
+    ],
+    "probe": "Statischer Vergleich bei nur geändertem requirement.statement und altem Plan bzw. gültig neu aufgelöstem Plan. Gegenprobe testAgentEnabled=false und nativeOutcome ungleich passed.",
+    "expect": "Alte Coverage darf neue Erwartung nicht erfüllen. Ein deaktiviertes Modell darf den Pflichtcheck nicht entfernen.",
+    "actual": "Neue Policy durchläuft assertCoveragePlan und assertCoverageDecision. Anderer Qualitätsstand scheitert mit DELIVERY_CANDIDATE_MISMATCH, negatives natives Resultat mit DELIVERY_GATE_NOT_PASSED. Finalstufen haben kein request_fix-Ziel.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Q1 setzt Soll, Q2 urteilt",
+      "K02": "PASS · Nur false deaktiviert Agent",
+      "K03": "PASS · Coverage auch bei optionalem Review",
+      "K04": "PASS · Gemeinsame Ableitung pro Gate",
+      "K05": "PASS · Regel zentral in projectCoverage",
+      "K06": "FINDING · Finale Reparatur unadressiert",
+      "K07": "FINDING · Kein definierter Final-Fixpfad",
+      "K08": "PASS · Run-/Sourcebindung im Leser",
+      "K09": "PASS · Native Bewertung separat möglich",
+      "K10": "PASS · Negativer nativer Status abgewiesen",
+      "K11": "PASS · Quellabgleich vor Summary",
+      "K12": "PASS · Compiler deklariert optionales Review"
+    },
+    "next": "Q2 mit unverändertem Code und geänderter Anforderung Testabdeckung neu zuordnen. Alten Beleg anbieten, dann aktuellen. Nur aktueller inhaltlich gedeckter Kandidat darf passieren. Für Finalfehler eindeutige Rückgabe an Nova verlangen.",
+    "reuse": "IMPROVE · Modul- und Integrationspflichten getrennt bewahren, keine zusätzliche Modellprüfung für unveränderte rein native Checks ohne fachlichen Grund. Sonst kann Integration trotz grüner Module ausfallen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A13",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P011",
+      "A23-P043"
+    ],
+    "findings": [
+      "S4-A09-P011-F01",
+      "S4-A09-P011-F02",
+      "S4-A09-P011-F03"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "recommendations": [
+      "P07"
+    ],
+    "ac": "AC-Q1-A13-A09-P012",
+    "contract": "project-summary → delivery-manifest.v2 oder v3 → technischer Abschluss. Expliziter deliveryManifestEncoding selektiert v3.",
+    "forward": "Jüngste sichtbare Belege pro Run, Stage und Namespace prüfen. Finales Lint und optionaler Review gehören zum selben Kandidaten.",
+    "reverse": "CLI ohne Demo meldet selbst bei succeeded technical-only und not-established. Der Produzent reicht stored.artifact ohne eigenen Vergleich mit den geschriebenen Bytes weiter.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012",
+        "lines": "54-66"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "package": "A09-P011",
+        "lines": "98-164"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/stage.ts",
+        "oid": "c087c38c6e00a5936587e045ba0f3ca2baf3fbe7",
+        "package": "A09-P011",
+        "lines": "4-19"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "51-56"
+      },
+      {
+        "path": "docs/reference/nova-project.md",
+        "oid": "c9a43850b91465217e0ac531e613802eecde093b",
+        "package": "A23-P043",
+        "lines": "475-482"
+      }
+    ],
+    "probe": "Statisch je ein passender Nachweis gegenüber leerer und doppelter Auswahl. Gültiges Manifest mit abweichender Schreibquittung am Stage-Rückgabepunkt vergleichen.",
+    "expect": "Keine mehrdeutigen Eingänge oder falsche Quittung als erfolgreicher Abschluss.",
+    "actual": "Fehlend und mehrfach beide DELIVERY_EVIDENCE_MISSING_OR_AMBIGUOUS. Schreibquittung ohne inhaltlichen Vergleich in passed. Gefahr am Plugin, kein Nachweis einer falschen Endfreigabe durch Core.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Summary sammelt, CLI benennt Umfang",
+      "K02": "PASS · Selektor bestimmt Manifestformat",
+      "K03": "PASS · Implementation, Gates und Lint",
+      "K04": "PASS · Zentrale Reduktion der Nachweise",
+      "K05": "FINDING · Quellbeleg mehrfach gelesen",
+      "K06": "FINDING · Quittung nicht abgeglichen",
+      "K07": "FINDING · Keine Unterscheidung fehlt/mehrfach",
+      "K08": "PASS · Laufgebundene Belege",
+      "K09": "FINDING · 8 MiB nicht für alle Lesewege",
+      "K10": "FINDING · Abweichende Quittung akzeptierbar",
+      "K11": "FINDING · Manifestbytes nicht am Ausgang bestätigt",
+      "K12": "FINDING · Lesebudget laut Paketbefund enger als beschrieben"
+    },
+    "next": "Q5 Quittung durch anders gebundene gültige Referenz ersetzen. Stage und Endverbraucher müssen Abweichung vor Abschluss erkennen. Vollständiges Lesebudget inklusive resolveSourceRevision messen.",
+    "reuse": "IMPROVE · Getrennte technische Zusammenfassung und Abnahmebereitschaft behalten. Sonst genügt eine positive Statuszeile ohne lesbaren Beleg.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A14",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P005",
+      "A09-P006"
+    ],
+    "findings": [
+      "S2-A09-P005-F01",
+      "S1-A09-P006-F01"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "recommendations": [
+      "P07",
+      "U09"
+    ],
+    "ac": "AC-Q1-A14-A09-P012",
+    "contract": "Optionale Übergabe demo-candidate.v1 → demo.handoff deliver → demo-delivery.v1. json-session.v1, fixiertes Operatorziel.",
+    "forward": "Nur mit demo und gebundener Pflichtprüfung nach Summary. Kandidat enthält Manifest, Abnahmeziel und Evidenz.",
+    "reverse": "Adapter prüft Erzeuger, Run, Manifest, Ziel und Evidenz erneut. Vergleich mit operator.receipt vor Lieferung des Resultats.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/demo.ts",
+        "oid": "19e8c3c47382a2e416634ce901839f3bf01b75bb",
+        "package": "A09-P012",
+        "lines": "29-55"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/candidate.ts",
+        "oid": "c9852136495ddda4acfd31c79f0206000204ddae",
+        "package": "A09-P005",
+        "lines": "3-14"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/binding.ts",
+        "oid": "7fa0b710d2220526f562b115d3b7f8c65ec1bc9f",
+        "package": "A09-P005",
+        "lines": "5-20"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/delivery.ts",
+        "oid": "796997ff5422197bec780bfb28644144c2251a50",
+        "package": "A09-P006",
+        "lines": "3-9"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/adapter.ts",
+        "oid": "2aad57f2f6256bdcd9bbded33bc8c870e07f208b",
+        "package": "A09-P005",
+        "lines": "17-25,46-55"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "51-56"
+      }
+    ],
+    "probe": "Statisch ohne demo, mit gültigem Kandidaten und abweichender Quittung sowie falschem Ziel.",
+    "expect": "Ohne Demo kein Versand. Mit Demo nur gültige, bestätigte Übergabe an das konfigurierte Ziel.",
+    "actual": "Keine Zusatzstufe bei fehlender Demo. Sonst bestätigte Lieferung oder Abbruch DEMO_DELIVERY_RECEIPT_CHANGED bzw. DEMO_CANDIDATE_BINDING_INVALID. Stage reicht fremde Fehlermeldung durch.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Demo ist ausdrücklicher Zusatz",
+      "K02": "PASS · Konfiguriertes Ziel bindet Kandidat",
+      "K03": "PASS · Manifest und Empfangsbeleg",
+      "K04": "PASS · Erneute Prüfung an Adaptergrenze begründet",
+      "K05": "FINDING · Fremdfehler ohne eigene sichere Darstellung",
+      "K06": "PASS · Recovery-Pfad fragt Quittung ab",
+      "K07": "FINDING · Fehlertext direkt weitergereicht",
+      "K08": "PASS · Ziel und Stage geprüft, keine reale Rollenprobe",
+      "K09": "PASS · Zwei Versuche und 120 s je Stage",
+      "K10": "PASS · Statische Negativkontrolle am Adapter",
+      "K11": "PASS · Abweichende Quittung verhindert Bestätigung",
+      "K12": "PASS · CLI differenziert technische und Demo-Abgabe"
+    },
+    "next": "Mit Testempfänger nach Annahme Antwort verlieren. Status lesen und genau eine wirkliche Lieferung mit passender Quittung und bereinigter Diagnose bestätigen.",
+    "reuse": "IMPROVE · Optionale Abgabe und separate Quittung erhalten. Ohne sie kann ein erfolgreiches Projekt mit erfolgter Zustellung verwechselt werden.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  },
+  {
+    "id": "Q1-A15",
+    "owner": "Q1",
+    "packages": [
+      "A09-P012",
+      "A09-P006",
+      "A09-P005"
+    ],
+    "findings": [
+      "S1-A09-P006-F01",
+      "S1-A09-P006-F02"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "recommendations": [
+      "P07"
+    ],
+    "ac": "AC-Q1-A15-A09-P012",
+    "contract": "demo-ready-request.v1 → Controller → demo-ready-response.v1 → CLI. Nur Bereitschaft für Abnahme.",
+    "forward": "commit bindet Kandidat, Belege und Lease. Intent vor POST, nach Fehler Statusabfrage.",
+    "reverse": "Antwort verlangt passenden Digest, Lease, Request-ID, Dauer und Ablauf. CLI meldet ready-for-acceptance nur mit Demo und succeeded.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/demo.ts",
+        "oid": "19e8c3c47382a2e416634ce901839f3bf01b75bb",
+        "package": "A09-P012",
+        "lines": "33-39"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/ready.ts",
+        "oid": "379d76612dab44137263514de4d2a22b595b89f2",
+        "package": "A09-P006",
+        "lines": "3-10"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/binding.ts",
+        "oid": "7fa0b710d2220526f562b115d3b7f8c65ec1bc9f",
+        "package": "A09-P005",
+        "lines": "26-43"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/adapter.ts",
+        "oid": "2aad57f2f6256bdcd9bbded33bc8c870e07f208b",
+        "package": "A09-P005",
+        "lines": "27-41,56-66"
+      },
+      {
+        "path": "skills/nova/plugins/demo-handoff/src/controller-client.ts",
+        "oid": "b711c8631eba989b53c553a4ff3bcb85499b12f3",
+        "package": "A09-P006",
+        "lines": "35-41"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "51-56"
+      }
+    ],
+    "probe": "Statisch bei sonst passender Antwort mit observedAt vor jetzt. readyAt jetzt bzw. morgen, expiresAt jeweils readyAt plus gültiger Dauer. Abgelaufene Antwort als Kontrolle.",
+    "expect": "Nur aktuell gültiges Fenster akzeptieren. Unbekannte Zustellung bleibt offen.",
+    "actual": "Abgelaufen wird verworfen. Auch zukünftiger Beginn erfüllt den Vergleich. Vor POST persistierter Intent führt beim Wiedereinstieg zur Statusfrage, ohne Beweis über ursprünglichen Empfang.",
+    "verdict": "FINDING",
+    "criteria": {
+      "K01": "PASS · Controller bestätigt, CLI berichtet",
+      "K02": "PASS · Bestätigter Status vor Neustart",
+      "K03": "PASS · Lease und Quittung gekoppelt",
+      "K04": "FINDING · Fehlertext an mehreren Stufen direkt",
+      "K05": "FINDING · Fehlerbehandlung mehrfach",
+      "K06": "BLOCKED · Intent ohne Antwort offen",
+      "K07": "FINDING · Fremde Diagnose direkt",
+      "K08": "BLOCKED · Wirksame Lease-Rechte ungeprüft",
+      "K09": "PASS · Adapter begrenzt Frist",
+      "K10": "PASS · Zukunft und Ablauf getrennt verglichen",
+      "K11": "FINDING · Beginn in Zukunft akzeptierbar",
+      "K12": "PASS · CLI behauptet keine Abnahme"
+    },
+    "next": "A09-P006/K06 D1 und K08 D2. Statischer Ablauf ersetzt keinen autorisierten Testcontroller. Vor POST und nach Annahme abbrechen, fremde Lease abweisen, null Doppelwirkung und nur gegenwärtig bestätigte Bereitschaft.",
+    "reuse": "IMPROVE · Statusabgleich statt blindem Wiederholen und Trennung von Bereitschaft und menschlicher Abnahme erhalten. Sonst verfrühte Freigabe.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Vorwärts- und Rückwärtsabgleich an D, GitHub fetch_file. Lokale Zusatzproben nur wo angegeben unter Node 24.24.0 mit D-Quellmodulen und simulierten Adaptern. Keine Aussage über Live-Betrieb."
+  }
+]
