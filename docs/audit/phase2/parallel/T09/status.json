@@ -107,13 +107,31 @@
     },
     {
       "id": "A23-P030",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P030.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
+        "result": "CROSS_CHECKED",
+        "scope": "3 OIDs, 24 Kriterien, 2 Befunde und Q021. 93/121 Aktionen, Schnitt 51 bzw. 91, Kontrollgruppen 72/38/90/2. SPIRE 7/7 und ENOENT reproduziert. Link statisch, synthetische Mutation nicht wiederholt."
+      }
     },
     {
       "id": "A23-P037",
@@ -145,13 +163,31 @@
     },
     {
       "id": "A23-P042",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P042.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle fünf GitHub-Patches bytegleich. 7 OIDs, 24 Kriterien und vier Befunde. 818 Schlüssel, Identitätskonflikt, 26/26 Lint-Diff, Stale-Check, drei Control-Tests, Override, Port/Limit sowie beide Knip-Blobs reproduziert. Keine Live- oder vollständige Release-Prüfung."
+      }
     },
     {
       "id": "A23-P053",
@@ -233,23 +269,59 @@
     },
     {
       "id": "A23-P108",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P108.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
+        "result": "CROSS_CHECKED",
+        "scope": "3 OIDs, 24 Kriterien, 2 Befunde und Q021. 93/121 Aktionen, Schnitt 51 bzw. 91, Kontrollgruppen 72/38/90/2. SPIRE 7/7 und ENOENT reproduziert. Link statisch, synthetische Mutation nicht wiederholt."
+      }
     },
     {
       "id": "A23-P119",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P119.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle fünf GitHub-Patches bytegleich. 7 OIDs, 24 Kriterien und vier Befunde. 818 Schlüssel, Identitätskonflikt, 26/26 Lint-Diff, Stale-Check, drei Control-Tests, Override, Port/Limit sowie beide Knip-Blobs reproduziert. Keine Live- oder vollständige Release-Prüfung."
+      }
     },
     {
       "id": "A23-P123",
@@ -272,5 +344,5 @@
       "review": null
     }
   ],
-  "next_step": "A23-P020: OPEN, A23-P030: OPEN, A23-P042: OPEN, A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN, A23-P108: OPEN, A23-P119: OPEN, A23-P123: OPEN, A23-P133: OPEN"
+  "next_step": "A23-P020: OPEN, A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN, A23-P123: OPEN, A23-P133: OPEN"
 }
