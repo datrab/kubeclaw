@@ -141,7 +141,7 @@
     "operation": "Prism SQL 018 → needs_nova → accepted",
     "forward": "Vertrauenswürdiger Actor, gelesene Evidenz und explizite Entscheidung vor Transaktion. Sperre mit Admission geteilt.",
     "backward": "Von attempt_number zurück zum archivierten früheren Job, fence und outcomeDigest. Entscheidungs-ID plus Akteur und Inhalt bestimmen Replay.",
-    "positive": "Gleiche Entscheidung kehrt vor UPDATE zurück. Quelle und konkurrierende Session vorher geprüft bei Neuanlage.",
+    "positive": "Bei weiterhin lesbaren Belegobjekten kehrt die gleiche Entscheidung vor UPDATE zurück. Quelle und konkurrierende Session vorher geprüft bei Neuanlage.",
     "negative": "Fremde Entscheidung, geänderte Quelle oder vorhandenes Resultat sperren. Existenz einer Datei belegt externen Stillstand nicht.",
     "judgment": "PASS",
     "next": "Q1 vor Retry Prozessende und Zielzustand nachweisen. Zwei parallele Entscheidungen dürfen nur eine neue Versuchsnummer erzeugen.",
@@ -290,6 +290,12 @@
         "lines": "147-189"
       },
       {
+        "path": "docs/understand/prism-data.md",
+        "package": "A23-P068",
+        "oid": "a523785594b16a8154a4c2eb3b8a80c49a617b08",
+        "lines": "678"
+      },
+      {
         "path": "skills/prism/server/control-server.ts",
         "package": "A15-P017",
         "oid": "6b95783049bdd0855f972fff338b946a91e59a2f",
@@ -348,6 +354,18 @@
         "lines": "276-339"
       },
       {
+        "path": "cmd/buster-namespace-controller/demo-product.go",
+        "package": "A20-P015",
+        "oid": "9f5d68c2a5d1415670a02c992d3a4d9e134b7641",
+        "lines": "429-434"
+      },
+      {
+        "path": "skills/prism/server/product-decisions.ts",
+        "package": "A15-P018",
+        "oid": "1d55a6141909ca161bb447ff6f62169f001efdaa",
+        "lines": "56-86"
+      },
+      {
         "path": "skills/prism/storage/migrations/015_product_decisions.sql",
         "package": "A15-P021",
         "oid": "1cb0c9bf6a89c692f270665cd832f6028c25f5cd",
@@ -369,7 +387,7 @@
     "forward": "Prism speichert Intent vor Versand, Status vor Wiederholung desselben Umschlags. Controller prüft UID und bestehende Entscheidung vor neuer Frist.",
     "backward": "Von gespeicherter Quittung über exakten Vergleich zu Lease und Entscheidung, PATCH mit Version und Readback. Keine Ready-Quittung.",
     "positive": "AC15-B A20-P015 nach Antwortverlust eine Verlängerung im Modell. Bei gleichem Digest Replay.",
-    "negative": "Andere Actor- oder Intentbindung verweigert, 409 Konflikt, unsicherer Ausgang pending. Bootstrap gewährt breitere Rechte als Journalablauf verlangt.",
+    "negative": "Andere Actor- oder Intentbindung verweigert, Controllerfehler 409. Bei jedem Statusfehler erneuter Versand desselben Umschlags, ungeklärt bei Prism 202 pending, lokale Autorisierungsablehnung 403. Bootstrap gewährt breitere Rechte als Journalablauf verlangt.",
     "judgment": "FINDING",
     "next": "Q4 Rollen nach Bootstrap und Migration gegen reale Schreibmatrix prüfen. Kein Ändern alter Receipts, nach Antwortverlust exakt eine Verlängerung.",
     "reuse": "KEEP Statusabgleich, IMPROVE Rollenkonsistenz. Ohne Historie droht Mehrfachverlängerung.",
