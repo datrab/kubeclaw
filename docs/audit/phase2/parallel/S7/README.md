@@ -1,28 +1,32 @@
 # S7 · Architektur und Konsistenz auf D
 
-**Entscheidungsbedarf vor dem Umbau.** Nova benötigt eine belastbare Zuordnung zwischen Modulstand, Integrationsstand und Prüfergebnis (J10–J13). Beim Rückweg fehlt runtime-code.json in der Stagingliste (U10, AC11). Die 306 gespeicherten Rollenmanifeste sind bytegenau ihren Quittungen zugeordnet. Ältere Pfade bleiben teils aktive Quellen. Vor jeder Bereinigung sind Rückkehrziele und Abhängigkeiten je Rolle zu klären (L10–L12, AC10).
+**Runde 3 · Welche Funktion darf ein neuer Core nicht verlieren?** Bei einer Wiederaufnahme muss sich feststellen lassen, für welchen Arbeitsstand eine Freigabe erteilt wurde. In den lokalen Tests blieb ein Beschluss an seine Wait-ID gebunden (P14). Dagegen kann ein in sich stimmiger Bericht eines anderen Laufs eine lokale Prüfung bestehen (U17). Die unabhängige Abnahme braucht daher neben dem Bericht ein vorab festgelegtes Soll. Die dynamische Änderung eines laufenden Graphen bleibt offen (P15).
+
+**Entscheidungsbedarf aus Runde 2.** Nova benötigt eine belastbare Zuordnung zwischen Modulstand, Integrationsstand und Prüfergebnis (J10–J13). Beim Rückweg fehlt runtime-code.json in der Stagingliste (U10, AC11). Die 306 gespeicherten Rollenmanifeste sind bytegenau ihren Quittungen zugeordnet. Ältere Pfade bleiben teils aktive Quellen. Vor jeder Bereinigung sind Rückkehrziele und Abhängigkeiten je Rolle zu klären (L10–L12, AC10).
 
 | Umfang | Pakete | Pfade | Befund-IDs | davon P1 | BLOCKED | betroffene Pakete |
 |---|---:|---:|---:|---:|---:|---:|
 | A03–A08 und A15–A20 | 215 | 1 237 | 327 | 25 | 355 | 145 |
 | A09 | 15 | 117 | 27 | 0 | 6 | 4 |
 | A21 | 123 | 553 | 62 | 6 | 107 | 53 |
-| Gesamt | 353 | 1 907 | 416 | 31 | 468 | 202 |
+| A10–A14 | 67 | 573 | 167 | 26 | 38 | 24 |
+| A22 | 157 | 848 | 255 | 19 | 99 | 74 |
+| Gesamt | 577 | 3 328 | 838 | 76 | 605 | 300 |
 
-Die Zahlen stammen aus den drei nachstehenden CSV-Registern an den jeweiligen Fixständen. Das sind Paketkriterien und Befund-IDs, keine Zahl unabhängiger Defekte. 85 der 113 zusätzlichen BLOCKED entfallen auf 42 der 102 Bundle-Pakete. Die Unterschiede zwischen Restore, lokalem Render und Kapazitätsmessung sind in [ursachen.md](ursachen.md) vor AC8 erklärt. S7 rechnet keine späteren technischen Nachprüfungen anderer Stränge ein.
+Die Zahlen stammen aus den drei nachstehenden CSV-Registern an den jeweiligen Fixständen. Das sind Paketkriterien und Befund-IDs, keine Zahl unabhängiger Defekte. In Runde 2 entfallen 85 der 113 zusätzlichen BLOCKED auf 42 der 102 Bundle-Pakete. Die Unterschiede zwischen Restore, lokalem Render und Kapazitätsmessung sind in [ursachen.md](ursachen.md) vor AC8 erklärt. S7 rechnet keine späteren technischen Nachprüfungen anderer Stränge ein.
 
 ## Register und Geltung
 
 | Register | Aussage |
 |---|---|
 | [Revisionen](revisionen.csv) und [Abdeckung](abdeckung.csv) | BASIS = Auditbasis, D = Produkt, S1–S5 = Runde 1, R2S1–R2S5 = Runde 2. Bericht, Zeilen, Reviewcommit und Beleg-IDs je Paket |
-| [Zuordnung](zuordnung.csv) | 416 eindeutige Register-IDs, darunter Q003 und Q005 aus S2. 189 mit vertiefter Zuordnung einschliesslich aller 31 P1. Einzelbeleg bedeutet keine Zusammenführung in S7, keine Aussage über Einzigartigkeit |
-| [U01–U13 und D01–D10](ursachen.md) | Gemeinsame Ursachen, ähnliche Symptome mit anderen Besitzern und echte Doppelungen |
-| [L01–L13](legacy.md) | Migration, verbliebene Leser, inaktive Hinweise und konkurrierende Betriebswege |
-| [J01–J13](architektur.md) und [P01–P13](uebergaben.md) | Abweichende Urteile, Zuständigkeit, Wiederverwendung, Abnahmekriterien und Rückweg |
+| [Zuordnung](zuordnung.csv) | 838 eindeutige Register-IDs, darunter Q003 und Q005 aus S2. 291 mit vertiefter Zuordnung einschliesslich aller 76 P1. Einzelbeleg bedeutet keine Zusammenführung in S7, keine Aussage über Einzigartigkeit |
+| [U01–U18 und D01–D12](ursachen.md) | Gemeinsame Ursachen, ähnliche Symptome mit anderen Besitzern und echte Doppelungen |
+| [L01–L18](legacy.md) | Migration, verbliebene Leser, inaktive Hinweise und konkurrierende Betriebswege |
+| [J01–J20](architektur.md) und [P01–P17](uebergaben.md) | Abweichende Urteile, Zuständigkeit, Wiederverwendung, Abnahmekriterien und Rückweg |
 | [Offene Nachweise](nachweise.csv) und [Importkanten](importe.csv) | Kriteriumsgrenzen je Paket und begrenzte statische Strukturprüfung |
 
-Pfade Sx/ stehen für docs/audit/phase2/parallel/Sx/ auf dem betreffenden Stand. Status- und Befundregister liegen jeweils direkt dort. Produktpfade verweisen auf D. Mehrere Bereiche hinter einem Pfad gehören zur selben Datei, vorhandene Links springen zum ersten. Die ID ist der Schlüssel zwischen den Listen. Die Einträge enthalten zuerst den Quell- und Berichtsbefund, nach dem Entscheidungswort den Vorschlag samt noch zu erbringender Gegenprobe. Keine Fremd-ID wurde umnummeriert. Q006 und Q017 sind ausschliesslich historische Hinweise aus BASIS findings.csv:7,18. Deren Abgleich steht in L03. R2Sx/ bezeichnet dasselbe Strangverzeichnis am zweiten Fixstand. A09 und A21 sind dort zu lesen. Die Spalte R2_Berichtszeile_FremdID nennt explizite andere Paket-IDs mit Fundzeile in 106 Berichten. Alle 17 verschiedenen Verweise sind in zuordnung.csv aufgelöst. Die bisherigen Quellstände bleiben erhalten. Weitere BASIS-Hinweise Q004, Q010, Q011 und Q014 stehen in docs/audit/findings.csv:5,11–12,15 und wurden über R2S1/A09-P012.md:24–32,44–58 eingeordnet, ohne sie als neue Strangbefunde zu zählen.
+Pfade Sx/ stehen für docs/audit/phase2/parallel/Sx/ auf dem betreffenden Stand. Status- und Befundregister liegen jeweils direkt dort. Produktpfade verweisen auf D. Mehrere Bereiche hinter einem Pfad gehören zur selben Datei, vorhandene Links springen zum ersten. Die ID ist der Schlüssel zwischen den Listen. Die Einträge enthalten zuerst den Quell- und Berichtsbefund, nach dem Entscheidungswort den Vorschlag samt noch zu erbringender Gegenprobe. Keine Fremd-ID wurde umnummeriert. Q006 und Q017 sind ausschliesslich historische Hinweise aus BASIS findings.csv:7,18. Deren Abgleich steht in L03. R2Sx/ bezeichnet dasselbe Strangverzeichnis am zweiten Fixstand. A09 und A21 sind dort zu lesen. Die Spalte R2_R3_Berichtszeile_FremdID nennt explizite andere Paket-IDs mit Fundzeile in 106 Berichten. Alle 17 verschiedenen Verweise sind in zuordnung.csv aufgelöst. Die bisherigen Quellstände bleiben erhalten. Weitere BASIS-Hinweise Q004, Q010, Q011 und Q014 stehen in docs/audit/findings.csv:5,11–12,15 und wurden über R2S1/A09-P012.md:24–32,44–58 eingeordnet, ohne sie als neue Strangbefunde zu zählen.
 
 ## Prüfbasis und Gegenproben der ersten Runde
 
@@ -48,7 +52,7 @@ Für 110 neue Pakete wurde criteria ausgewertet, für 28 Berichte von R2S1 die K
 
 **Abschlussabgleich.** R2S3–R2S5 unverändert. S1 wechselte bis zum Kontrollabruf auf bf0c5d9805c8a8396517de6a4fb358690e7f08a7, S2 auf 20d28839ef64f9cb3b343143be6f2a8280f3d5be. Die 72 bzw. 74 berücksichtigten Paketobjekte und 74 bzw. 81 Befundzeilen blieben in diesen beiden Strängen identisch. Keine späteren Gebiete übernommen. Die unabhängigen Urteile stehen in [schlussurteil.md](schlussurteil.md).
 
-## Wiederverwendung und offene Entscheidungen
+## Wiederverwendung und offene Entscheidungen bis Runde 2
 
 62 nummerierte Empfehlungen (37 bisherige und 25 zusätzliche). 6 KEEP, 22 IMPROVE, 24 REFACTOR, 8 VERIFY und 2 bedingte REMOVE. AC7 und AC9 enthalten untergeordnete Massnahmen zu J10 und L10. Kein REWRITE empfohlen. Bei den untersuchten Problemen lassen sich die unzureichenden Übergaben einzeln abgrenzen, während Graphpin, Leser für Altstände und Quittungen weiterhin gebraucht werden. Der Nachweis, dass ein Gesamtneubau diese Garantien einfacher erhält, fehlt. Keine dieser Empfehlungen ist eine Freigabe. Die folgenden Hypothesen bleiben offen.
 
@@ -68,3 +72,35 @@ Beim zweiten Abruf unterschieden sich die Köpfe, aber kein einziges der 215 aus
 - S5 d070ce5c545132cce1389ec5075bdfb86d0b27ba
 
 S7 verändert weder die Paketstände noch die Phase. Die unabhängige Prüfung bezieht sich auf den abschliessend gemeldeten Liefercommit.
+
+## Runde 3 · Prüfumfang und Wiedereinstieg
+
+R3Basis ist der Auftrag. R3S1–R3S8 und R3T01–R3T10 in revisionen.csv:14–32 fixieren die Eingangsdaten. R3Txx/ verweist auf docs/audit/phase2/parallel/Txx/ der A22-Branches, R3Sx/ entsprechend auf Sx/. Alle Produktpfade beziehen sich auf D in Zeile 3. R3S7 ist die übernommene Lieferung. Die Aussagen in den älteren Abschnitten gelten weiter für ihren jeweiligen Umfang. Die Importstichprobe in importe.csv wurde nicht auf den neuen Bestand hochgerechnet.
+
+**S7-AC13 · Zuordnung.** abdeckung.csv und nachweise.csv:2–354 gegen die bisherigen Berichtspfade und evidence_commit der Eingangsstände abgleichen. Alle 353 Zuordnungen erhalten. Zeilen 355–421 ergänzen A10–A14, 422–578 A22. Je Paket status und review.result CROSS_CHECKED, review.commit gleich evidence_commit, Text am Belegcommit identisch zum fixierten Bericht. 1 421 Inventarzuordnungen mit OID im jeweiligen Text. Das ist eine Kontrolle der bestehenden Prüfungen, keine erneute Zeilenprüfung sämtlicher Produktdateien. In nachweise.csv beginnt der neue Bereich beim id-Feld. Für 210 Pakete liegt criteria vor, für 14 S3-Pakete wurden K01–K12 aus der Berichtstabelle gelesen. Im neuen Umfang 1 486 PASS, 964 FINDING, 137 BLOCKED und 101 N/A. Insgesamt 6 924 Originalkriterien. Für die Blockaden führen die angegebenen Berichtsstellen zu Voraussetzungen, Teilversuchen und Wiedereinstieg. Kein Umschreiben der Ursprungseinstufung.
+
+- Teilprüfung A übernahm 67 Pakete. B übernahm T01–T05 mit 79 Paketen, 427 Pfaden und 123 Befund-IDs. Die Hauptprüfung übernahm T06–T10 mit 78 Paketen, 421 Pfaden und 132 IDs, die Querverbindungen, lokale S7-AC12 und alle Schreibvorgänge. Der dritte Prüfer kontrollierte Gruppen und Korrekturen unabhängig.
+- zuordnung.csv:2–417 bleibt erhalten. Zeilen 418–839 enthalten 422 neue IDs, davon 102 vertieft. Die Spalte R2_R3_Berichtszeile_FremdID enthält für die Erweiterung 55 Paare aus Fundzeile und Fremd-ID in 29 Paketen für 29 auflösbare IDs. In den Empfehlungen bedeutet eine gemeinsame Nennung auch Gegenbeispiel oder Testlücke. Nur ausdrücklich gleichgesetzte Ursachen zusammenführen. Q001 und Q002 sind zentrale Hinweise aus R3Basis docs/audit/findings.csv:2–3 zu D12 und L16. Den Befund zur fehlenden Projektion vom Ablauf der Ausnahme unterscheiden.
+- R3Basis docs/audit/issue-links.csv:28 und R3T01–T10 jeweils issue-links.csv:2 beschreiben einen offenen Vorgang DELIVERY-E2E-001. Für dieselbe Run-ID den genehmigten Digest über die tatsächlich eingesetzte Revision bis zu zwei externen Antworten mit verschiedenen Request-IDs verfolgen. U17 und P16 liefern Teilprüfungen. Weder ein Render noch ein positives Flag schliesst diese Kette. Kein Live-Versuch.
+
+### Wirkung auf die 62 bisherigen Empfehlungen
+
+Die bestehenden Entscheidungen bleiben als Vorschläge erhalten. 23 zusätzliche ergeben **85 nummerierte Empfehlungen** mit 13 KEEP, 26 IMPROVE, 30 REFACTOR, 12 VERIFY, 3 bedingten REMOVE und 1 REWRITE. L16 begrenzt REWRITE auf den Paritätsentscheid. Die positiven Vektoren bleiben erforderlich. Jede neue Empfehlung trennt D-Beobachtung, Vorschlag und noch ausstehende Abnahme. Eine vorgeschlagene Probe ist kein bereits erzieltes PASS.
+
+| Bisherige Gruppe | Auswirkung der neuen Belege und Aufwand |
+|---|---|
+| J01–J09, P01–P08 | J14–J19 und P14–P15 konkretisieren Besitz, Dispatch und Bestätigung. Höchster Integrationsaufwand beim Versuch über mehrere Speichergrenzen. Zuerst lesend mit festem Journal prüfen, keine zweite schreibende Instanz. |
+| J10–J13, U09–U13, P09–P13 | U14–U18 und P15–P17 trennen Graphrevision, Transport, fachliche Ablehnung und Abbau. Eine Korrektur des Runners ersetzt keine unabhängige Abnahme. Release-Rückweg U10 und P10 bleibt offen. |
+| U01–U08, D01–D10 | D11–D12, J20 und L18 begrenzen Doppelpflege. Geringer Aufwand für feste Gegenvektoren, höherer Aufwand für gemeinsame SDK- und Policy-Versionen. Eigene Implementierung und unabhängiges Soll dürfen keine gemeinsame fehlerhafte Berechnung übernehmen. |
+| L01–L09, L10–L13 | L14–L17 trennen konkurrierende Leser, historische Regression und überholte Prüfprogramme. Eine kleine Resolveränderung erfordert dennoch Bestandsinventar und Restore. Die Manifestbewertung AC10 und die alten Rückkehrziele bleiben unverändert. |
+
+### Offene Entscheidungen gegen S6
+
+R3S6/README.md:13–14,31–47 und results.csv:371,373,381,385,387 sind der Bezug für D1–D6. Die 38 PASS- und 11 FINDING-Vorschläge zu den damaligen 506 Blockaden sowie R3S8/Abweichungen.csv:2–16 bleiben separat. Die 605 in der Tabelle sind der ursprüngliche Bestand. Keine Übernahme gleichzeitiger Nachprüfungen.
+
+- **D1 und D3.** J18, P14 und U18 benötigen einen überlebenden Versuch, Empfängerbeleg und Abbauzustand. A13-P004/K06 bleibt für den unbekannten Image-Push offen. Vor neuem Tag erst den bisherigen Digest am Ziel abgleichen. Lokale Dateiproben klären keine Speicherdauer.
+- **D2.** J05, J19 und P17 beginnen bei der vorhandenen authentifizierten Laufzeit. A12-P004/K08, A12-P005/K08 und A13-P014/K08 lassen Kerneltrennung, Lease-Rechte und Zielbindung offen. Reine Parser benötigen keinen zusätzlichen Dienst. Getrennte kurzlebige Ausführung nur bei nachgewiesenem Ressourcen-, Lebensdauer- oder Isolationsbedarf vergleichen. Auch dann bleiben Identität, fachlicher Retry und Freigabe beim Auftraggeber zu klären. Messgrössen stehen unter Ausführungskosten.
+- **D4 und D6.** P16–P17 und J16–J17 verlangen einen beobachteten Versuch, autorisierte Testdaten und getrennte Freigabe. Die Implementierung darf weder das Soll ersetzen noch unklare Ergebnisse in Erfolge umwandeln. A21-P002/K08 bleibt für die effektive Freigaberolle offen.
+- **D5.** J15 und P15 unterscheiden erneute Auswertung gleicher Bytes und neue Beobachtung. A13-P015/K06 erfordert eine Entscheidung zur geänderten Laufzeitbeobachtung. Ein abweichender Digest muss nachvollziehbar bleiben.
+
+**Änderungsprobe für Agenten.** Als offene Hypothese zu D11, J16, J20 und P16 eine neue Prüfrolle in der isolierten Vertragsmatrix ergänzen. SOLID verlangt hier einen austauschbaren Adapter mit unverändertem Aufrufer. DRY auf das Einlesen des Versionsstands anwenden. KISS und YAGNI durch null neue Dienste, null Änderungen an fremden Adaptern und keine zusätzliche Retry-Schleife prüfen. Geänderte Dateien, berührte Module und fehlende Diagnosen zählen. Bestehende Positivfälle müssen unverändert bestehen, unbekannte Rolle und fehlender Pflichtbeleg müssen eindeutig scheitern. Bei Abweichung die Erweiterung verwerfen und den bisherigen Stand erhalten.
