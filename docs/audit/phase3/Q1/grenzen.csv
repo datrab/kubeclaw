@@ -1,0 +1,126 @@
+source,key,relation,transfer,restriction
+P0,Q001,Ursache,Q1-R30,Prüfprofil kann beim Laden abbrechen
+P1,Q002,Kontext,Q1-R25,Fehlende Eingabe in alten Deployment- und Testpfaden möglich
+P1,Q003,Ursache,Q1-R09,Unnötige Produktänderung möglich
+P1,Q004,Ursache,Q1-G02,Referenzlauf deckt nicht jeden Projektpfad ab
+P1,Q005,Ursache,Q1-R09,Verwechslung mit bestandenem Test möglich
+P1,Q006,Ursache,Q1-R03,Bei manueller Übernahme falsches Restbudget denkbar
+P1,Q007,Ursache,Q1-G13,Falscher Eigentümer bei Fehler im ersten Modul möglich
+P1,Q014,Ursache,Q1-G13,Ausnahme vor Entscheidung und beim Replay möglich
+P1,Q015,Kontext,Q1-G03,Preflight kann anderes Manifest prüfen
+P1,S1-A17-P014-F01,Kontext,Q1-R25,Checkpoint unterbindet Wiederholung
+P1,S1-A20-P027-F01,Kontext,Q1-A14,Imageverfügbarkeit nach Ersatz offen
+P1,S1-A10-P001-F01,Ursache,Q1-G11,Ungefangene Ausnahme statt begrenztem Git-Fehler im Testprozess
+P1,S1-A14-P001-F01,Ursache,Q1-R30,Policy auch ohne Ablauf nicht ladbar
+P1,S1-A12-P005-F01,Kontext,Q1-G17,Fixture meldet das angeforderte Image auch bei abweichendem einzigem Ready-Pod
+P1,S1-A13-P005-F01,Kontext,Q1-R09,Eine von zwei gemeldeten Zeilen genügt bei nur einem DA-Eintrag
+P1,S1-A13-P007-F01,Kontext,Q1-R09,JUnit zählt einen alten Test im neuen Versuch
+P1,S2-A03-P004-F01,Ursache,Q1-G12,Gestaffelte Commits blockieren v3-Summary
+P1,S2-A03-P009-F01,Kontext,Q1-R09,Positives Ledger ohne ausgeführten Pflichtfall möglich
+P1,S2-A04-P019-F01,Ursache,Q1-A10,Kein erneuter Dispatch bei erhaltener Historie
+P1,S2-A15-P014-F01,Kontext,Q1-R19,Effektive Gewichtung ändert sich ohne neue Evidenz
+P1,S2-A20-P013-F01,Kontext,Q1-G15,Prism-E2E kann bei ausschliesslicher Geltung der geprüften Regeln vor dem ersten Dispatch stoppen
+P1,S2-A21-P110-F01,Kontext,Q1-R01,Rollback auf previous stoppt beim Lesen der committed Auswahl
+P1,S2-A10-P004-F01,Kontext,Q1-A10,Ursache geht bei invalid_completion verloren
+P1,S2-A12-P015-F01,Kontext,Q1-G17,Artefaktbau scheitert trotz vorhandener JS-Dateien
+P1,S2-A14-P005-F01,Kontext,Q1-R34,Unbekanntes Ergebnis wirkt sauber
+P1,S2-A14-P007-F01,Kontext,Q1-R34,Pflichtfehler fehlt im Toolbericht
+P1,S2-A11-P013-F01,Kontext,Q1-R27,Abschluss ohne fachliche Klärung möglich
+P1,S2-A11-P013-F02,Kontext,Q1-R27,Bestätigung kann verloren gehen
+P1,S2-A12-P007-F02,Kontext,Q1-R09,Zusammenfassung ohne getrennte Ursache
+P1,S2-A12-P008-F01,Kontext,Q1-R16,Späte Ergebnisse und Aufräumen ungesichert
+P1,S2-A12-P008-F02,Kontext,Q1-R05,Neuer Versuch bei ungeklärter Vorwirkung möglich
+P1,S2-A13-P002-F01,Kontext,Q1-R09,Kein AC-Nachweis
+P1,S2-A13-P003-F01,Kontext,Q1-R09,Fehlende Abdeckung bleibt grün
+P1,S2-A13-P010-F01,Kontext,Q1-R09,Ursachenzuordnung unklar
+P1,S3-A04-P005-F01,Kontext,Q1-A14,JS-Ausgabe für dieses Plugin scheitert
+P1,S3-A04-P006-F01,Kontext,Q1-G04,verify:contracts scheitert beim Erreichen des Checks ohne Vorlauf
+P1,S3-A07-P001-F01,Kontext,Q1-R05,Kleine Folgeaufträge blockiert
+P1,S3-A08-P003-F02,Ursache,Q1-R02,Zwei Endergebnisse und erneuter Aufruf
+P1,S3-A08-P003-F03,Ursache,Q1-A08,Zielruntime ohne positive Abnahme
+P1,S3-A20-P018-F01,Kontext,Q1-A14,Direkte Clusterregeln und automatische Prune-Entscheidungen bei Planung übersehen
+P1,S3-A20-P036-F02,Kontext,Q1-R05,Artefakte bei Podersatz nicht gesichert
+P1,S3-A21-P003-F01,Kontext,Q1-R01,Lokaler Plan und vorgeschlagene Git-Auswahl divergieren
+P1,S3-A21-P116-F01,Kontext,Q1-G04,Der deklarierte Typabgleich erreicht keinen fachlichen Vergleich
+P1,S3-A10-P002-F03,Kontext,Q1-G11,Keine kontrollierte Ablehnung bei Bytegrenze
+P1,S3-A14-P009-F01,Kontext,Q1-R34,Fehlende Pflichtprüfungen bleiben unbemerkt
+P1,S3-A12-P010-F01,Ursache,Q1-G17,Grüne Entscheidung ohne Ausführung
+P1,S3-A13-P009-F01,Kontext,Q1-R09,Fehler wird nicht gemeldet
+P1,S3-A13-P012-F01,Kontext,Q1-R09,Falscherfolge und Fehlalarme
+P1,S4-A04-P013-F01,Kontext,Q1-R25,Verlust bei Kompaktierung nach lokaler Zustandsbeschädigung
+P1,S4-A04-P002-F02,Kontext,Q1-G04,SDK-Byteprüfung bricht beim Laden ab
+P1,S4-A16-P005-F01,Ursache,Q1-G16,Gleichzeitige Starts
+P1,S4-A16-P005-F02,Ursache,Q1-R18,Bestätigung trotz abweichendem Collector
+P1,S4-A08-P001-F01,Ursache,Q1-R16,Startfehler bleibt aus
+P1,S4-A20-P005-F02,Kontext,Q1-A15,Falsche Zuordnung möglich
+P1,S4-A21-P111-F01,Kontext,Q1-R21,Kapazitätsbericht kann ohne eigenes Ergebnis grün werden
+P1,S4-A21-P010-F01,Kontext,Q1-R01,Historische Values und aktueller Code können gemischt werden
+P1,S4-A12-P006-F01,Kontext,Q1-G17,Widersprüchliche Bereitschaft quittiert
+P1,S4-A12-P013-F01,Kontext,Q1-G17,Boundary-Abnahme scheitert trotz grüner lokaler Tests
+P1,S4-A14-P002-F01,Kontext,Q1-R30,Dokumentierter Prune-Weg unterbrochen
+P1,S5-A08-P002-F01,Ursache,Q1-G10,Wiederaufnahme überlappt ausstehende Wirkung
+P1,S5-A20-P004-F01,Kontext,Q1-R16,Mehrere Repliken referenzieren denselben Zustand
+P1,S5-A20-P016-F01,Kontext,Q1-G15,Wiederaufnahme vor und nach simulierter Anlage je zweimal gesperrt
+P1,S5-A21-P108-F01,Kontext,Q1-R05,Fremde Daten im selben Namespace könnten verloren gehen.
+P1,S5-A12-P004-F01,Kontext,Q1-R09,Beschädigte Historie kann als leer gelten
+P1,T01-A22-P085-F01,Kontext,Q1-G03,Beide npm-Implementierungsketten stoppen vor der Providerprüfung
+P1,T01-A22-P107-F01,Kontext,Q1-A05,Voraussetzungen können ohne positive Einzelbelege gelten
+P1,T01-A22-P107-F02,Kontext,Q1-A05,Unpassender Zustand für Wiederanlauf möglich
+P1,T02-A22-P112-F01,Kontext,Q1-G03,Fehlende Bindung an den angeforderten Fall
+P1,T03-A22-P086-F04,Kontext,Q1-R05,Löschung kann zu Unrecht bestätigt werden
+P1,T03-A22-P111-F01,Kontext,Q1-R16,Grünes Endurteil trotz gescheitertem Abbau
+P1,T03-A22-P139-F01,Kontext,Q1-R16,Unerwünschte Callbackausführung in fünf Negativfällen bleibt grün
+P1,T04-A22-P128-F01,Kontext,Q1-G04,Die kalte Erfassung scheitert bereits vor der Driftprobe.
+P1,T05-A22-P092-F01,Kontext,Q1-R28,Der erste erreichbare v4-Builder bricht vor der Prüfung der Berichte und dem Schlussmarker ab
+P1,T05-A22-P092-F02,Kontext,Q1-G04,verify:contracts kann das Inventar nicht bestätigen und der direkte Capability-Check hat keine vollständigen Eingaben
+P1,T05-A22-P133-F01,Kontext,Q1-R09,Ausfallprobe meldet trotz verbleibender FAIL-Werte Erfolg
+P1,T05-A22-P098-F01,Kontext,Q1-R21,Fehlendes Rendering oder fehlende Schemaauswertung bleiben unsichtbar
+P1,T05-A22-P090-F01,Kontext,Q1-A06,Traceability und Baselines brechen vor den Assertions ab
+P1,T06-A22-P091-F01,Kontext,Q1-R09,npm-Ketten brechen im frischen D-Baum ab
+P1,T06-A22-P091-F02,Kontext,Q1-R09,Bei synthetisch ergänzten Dateien unbegründetes ok
+P1,T07-A22-P106-F02,Kontext,Q1-R09,Aufrufer kann null Prüfungen als Erfolg übernehmen
+P1,T07-A22-P110-F02,Kontext,Q1-R01,In sich stimmiger fremder Fehlerbericht genügt dem Leser
+P1,T08-A22-P093-F01,Kontext,Q1-A08,Vollständiger Bestand kann das Freigabegate nicht bestehen
+P1,T08-A22-P094-F02,Kontext,Q1-R16,Timeout kann die negative Compilerprobe bestehen
+P1,T05-A23-P029-F03,Kontext,Q1-R16,Automation kann Erfolg annehmen oder fremde Daten im Namespace übersehen
+P1,T05-A23-P051-F01,Kontext,Q1-R05,Verspäteter Erstimport kann Nutzdaten verlieren
+P1,T05-A23-P064-F01,Kontext,Q1-R05,Sicherung kann unvollständig sein oder während der Aufnahme verändert werden
+P1,S6-R6-F01,Kontext,Q1-R05,Schon vor Backup fehlendes Objekt bleibt trotz grüner SQL-Probe unerkannt
+D4,A03-P003/K08,Nachweis,Q1-R25,Rohdaten nicht in einen gemeinsam lesbaren Ereignisvertrag aufnehmen
+D2,A04-P012/K08,Nachweis,Q1-G15,Kein fremder Code im Prozess des Controllers
+D1,A05-P005/K06,Nachweis,Q1-R16,Ungeklärte Versuche sperren und vor Retry abgleichen
+D2,A05-P005/K08,Nachweis,Q1-G15,Den nativen Launcher nicht als Isolation voraussetzen
+D1,A07-P005/K08,Nachweis,Q1-R08,Automatische Wiederfreigabe bis zur eindeutigen Bindung aussetzen
+D2,A08-P003/K08,Nachweis,Q1-A07,Betroffenen Registrierungspfad nicht als wirksame Rollengrenze übernehmen
+D1,A09-P006/K06,Nachweis,Q1-A14,Wiederaufnahme und Zuständigkeit vor Protokollwahl festlegen
+D2,A09-P012/K08,Nachweis,Q1-A02,Autoritätsgrenze vor Wahl des Importmodells bestimmen
+D5,A09-P012/K09,Nachweis,Q1-G11,Parallelitätsgrenze nach Konflikt- und Kostennachweis festlegen
+D2,A12-P004/K08,Nachweis,Q1-G17,Delegation und Workerrechte verbindlich zuordnen.
+D2,A12-P005/K08,Nachweis,Q1-G17,Durchsetzung beim Broker oder Job verbindlich zuordnen.
+D1,A13-P004/K06,Nachweis,Q1-R05,Abgleich vor neuem Versuch verlangen.
+D2,A13-P014/K08,Nachweis,Q1-R09,Brokervertrag vor Architekturfreigabe festlegen.
+D5,A13-P015/K06,Nachweis,Q1-R09,Neubewertung von Wiederholung trennen.
+D2,A16-P001/K08,Nachweis,Q1-A07,Zielauswahl zentral prüfen und keine freie Weiterleitung zulassen
+D1,A16-P002/K06,Nachweis,Q1-A07,Unklare Wirkung als eigenen Zustand persistieren
+D2,A16-P003/K09,Nachweis,Q1-G15,"Keine unbeschränkten Agenteneingaben, Bytelimit allein reicht nicht"
+D2,A16-P004/K08,Nachweis,Q1-G16,Dispatcher nur für explizite Rollen und Ziele vorsehen
+D4,A17-P008/K08,Nachweis,Q1-R25,Rohdaten standardmässig aus dem Betriebsstrom heraushalten
+D1,A20-P004/K08,Nachweis,Q1-R16,Gemeinsame Volumes nicht als Schreibsperre behandeln
+D3,A20-P015/K11,Nachweis,Q1-A14,Keine automatische erneute Mutation ohne Rücklesung
+D6,A21-P002/K08,Nachweis,Q1-A14,Freigabeinstanz und Zielrechte vor Workflowwahl klären
+D3,A21-P118/K06,Nachweis,Q1-R05,Speicher- und Wiederherstellungsvertrag vor Rendererwahl festlegen
+D5,A22-P069/K08,Nachweis,Q1-G03,Kein Import ohne verifizierte Herkunft und Inhalt
+D2,A22-P085/K08,Nachweis,Q1-R16,Fremdausführung bis zur Klärung isoliert halten.
+D2,A22-P086/K08,Nachweis,Q1-G17,Keine gemeinsame Schreibrolle voraussetzen.
+D2,A22-P090/K08,Nachweis,Q1-A08,Externe Freigabe bis zur Klärung sperren.
+D2,A22-P093/K08,Nachweis,Q1-G04,Keine gemeinsame Ausführung ungeklärter Rollen.
+D2,A22-P094/K08,Nachweis,Q1-G15,Manifestprüfung nicht als Laufzeitfreigabe werten.
+D2,A22-P109/K08,Nachweis,Q1-A02,Keine Freigabe aus lokaler Vorbereitung.
+D2,A22-P133/K08,Nachweis,Q1-R09,Manifest nicht als unabhängige Freigabe verwenden.
+D2,A22-P147/K08,Nachweis,Q1-G17,Keine Zusage zur gemeinsamen Hostnutzung.
+REMOVE,J27,bedingt,Q1-G04,Pflichtrezepte erst nach unabhängiger Vergleichsmatrix für alte und neue Registrierung ersetzen.
+REMOVE,L02,bedingt,Q1-G15,Bei gleicher Aufgabe alte und neue Dispatch-Payloads gegen alle Rollen und externe Aufrufer testen.
+REMOVE,L09,bedingt,Q1-A03,"Alte Projekte und Gerüst in beide Richtungen importieren, lokale Typverbraucher und Rollback sichern."
+REMOVE,L14,bedingt,Q1-R35,Beide Review-Auflösungen auf identischen Pfaden und fehlenden Verzeichnissen vergleichen.
+REMOVE,L20,bedingt,Q1-A01,Generator und Suchindex aus derselben Quelle reproduzieren. Alle CLI-Verweise lesbar halten.
+REMOVE,L27,bedingt,Q1-A03,Historische Einstiegskette von PR13 bis zum aktiven Verbraucher oder prüfbaren Archiv verfolgen.

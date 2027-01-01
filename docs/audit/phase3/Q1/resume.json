@@ -2182,5 +2182,617 @@
     "reverse": "Standardprüfung erreicht kein verwertbares Gate ← Policy-Validierung vor Bericht, kein fachlicher Lintbefund",
     "probe": "probe.mjs und AC01 A14-P001. Vollständiges Standardprofil am Stichtag, Folgetag und Auditdatum.",
     "expect": "Q2/Q4 nach fachlicher Entscheidung aktuelle Projektionsdateien inklusive Pack prüfen, vollständiger erfolgreicher Profilladevorgang vor Dispatch."
+  },
+  {
+    "id": "Q1-R31",
+    "owner": "Q1",
+    "ac": "AC-Q1-R31-A09-P009",
+    "packages": [
+      "A09-P009",
+      "A08-P003",
+      "A07-P005"
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-BLUEPRINT-001"
+    ],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/preflight-contract/src/stage.ts",
+        "oid": "8bceffeb4e73cf3e5d0a540049caa53cd04a6fb3",
+        "package": "A09-P009",
+        "lines": "65-92"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "75-94,104-109"
+      },
+      {
+        "path": "skills/nova/plugins/preflight-contract/plugin.json",
+        "oid": "9154f7532d40bfb7fd683bb9a9bac442979143fb",
+        "package": "A09-P009",
+        "lines": "1-35"
+      }
+    ],
+    "operation": "Deklarationsprüfung → Core",
+    "contract": "pipeline-plugin-v2 → stage-result.v2. validate.preflight-contract liest FORGE.md für angeforderte Pfade",
+    "actual": "blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+    "verdict": "PASS",
+    "reuse": "KEEP gesonderte Auswertung | Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
+    "next": "Q2 Lesefehler gegen lesbare Deklaration mit fehlender Pfadfreigabe. blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+    "criteria": {
+      "K01": "PASS · Deklarationsprüfung → Core",
+      "K02": "PASS · pipeline-plugin-v2 → stage-result.v2. validate.preflight-contract liest FORGE.md für angeforderte Pfade",
+      "K03": "PASS · preflight-contract/src/stage:65-92 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
+      "K04": "PASS · validate.preflight-contract liest FORGE.md für angeforderte Pfade",
+      "K05": "PASS ·  Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
+      "K06": "PASS · blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+      "K07": "PASS · blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K09": "PASS · Kein automatisches Wiederholen nach blocked. Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
+      "K10": "PASS · Statisch Lesefehler gegen lesbare Deklaration mit fehlender Pfadfreigabe",
+      "K11": "PASS · Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
+      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "validate.preflight-contract liest FORGE.md für angeforderte Pfade",
+    "reverse": "blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+    "expect": "Q2 Lesefehler gegen lesbare Deklaration mit fehlender Pfadfreigabe. blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+    "probe": "Statisch Lesefehler gegen lesbare Deklaration mit fehlender Pfadfreigabe",
+    "method": "Statisch an registriertem Export bis zum Reducer, kein Pluginstart."
+  },
+  {
+    "id": "Q1-R32",
+    "owner": "Q1",
+    "ac": "AC-Q1-R32-A14-P003",
+    "packages": [
+      "A14-P003",
+      "A08-P003",
+      "A07-P005"
+    ],
+    "findings": [
+      "S3-A14-P003-F02",
+      "S3-A14-P003-F03"
+    ],
+    "issues": [],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/delivery-lint/src/stage.ts",
+        "oid": "a25d37e8286c0da377573d37c2a9c00a8f3e7ae1",
+        "package": "A14-P003",
+        "lines": "103-145"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "75-94,104-109"
+      },
+      {
+        "path": "skills/nova/plugins/delivery-lint/plugin.json",
+        "oid": "78c3fe87fc70ecaec231415fac29f7e504c90da7",
+        "package": "A14-P003",
+        "lines": "1-22"
+      }
+    ],
+    "operation": "Liefer-Lint → Core",
+    "contract": "pipeline-plugin-v2 → stage-result.v2. lint.delivery erhält optionalen Dockerfile-Pfad",
+    "actual": "null und Treffer liefern passed. Auch Lesefehler liefert request_fix mit dockerfile_unavailable.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE gesonderte Auswertung | Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
+    "next": "Q2 null, lesbare passende Datei und temporärer Lesefehler. Unklaren Lesezustand blockieren, null als Auslassung ausweisen.",
+    "criteria": {
+      "K01": "PASS · Liefer-Lint → Core",
+      "K02": "FINDING · pipeline-plugin-v2 → stage-result.v2. lint.delivery erhält optionalen Dockerfile-Pfad",
+      "K03": "PASS · delivery-lint/src/stage:103-145 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
+      "K04": "PASS · lint.delivery erhält optionalen Dockerfile-Pfad",
+      "K05": "PASS ·  Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
+      "K06": "FINDING · null und Treffer liefern passed. Auch Lesefehler liefert request_fix mit dockerfile_unavailable.",
+      "K07": "FINDING · null und Treffer liefern passed. Auch Lesefehler liefert request_fix mit dockerfile_unavailable.",
+      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K09": "PASS · Kein automatisches Wiederholen nach blocked. Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
+      "K10": "PASS · Statisch null, lesbare passende Datei und temporärer Lesefehler",
+      "K11": "FINDING · Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
+      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "lint.delivery erhält optionalen Dockerfile-Pfad",
+    "reverse": "null und Treffer liefern passed. Auch Lesefehler liefert request_fix mit dockerfile_unavailable.",
+    "expect": "Q2 null, lesbare passende Datei und temporärer Lesefehler. Unklaren Lesezustand blockieren, null als Auslassung ausweisen.",
+    "probe": "Statisch null, lesbare passende Datei und temporärer Lesefehler",
+    "method": "Statisch an registriertem Export bis zum Reducer, kein Pluginstart."
+  },
+  {
+    "id": "Q1-R33",
+    "owner": "Q1",
+    "ac": "AC-Q1-R33-A14-P009",
+    "packages": [
+      "A14-P009",
+      "A08-P003",
+      "A07-P005",
+      "A14-P005"
+    ],
+    "findings": [
+      "Q001"
+    ],
+    "issues": [],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/lint/src/stage.ts",
+        "oid": "f289382a58e7490a00f38557d764af77e8c74c0a",
+        "package": "A14-P009",
+        "lines": "25-56,60-74,94-110"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "75-94,104-109"
+      },
+      {
+        "path": "skills/nova/plugins/lint/plugin.json",
+        "oid": "4dc9eafe4c5e540092a3cb31027c2482b1df9719",
+        "package": "A14-P005",
+        "lines": "1-48"
+      }
+    ],
+    "operation": "Lint-Vorprüfung → Core",
+    "contract": "pipeline-plugin-v2 → stage-result.v2. lint.pre-check wählt pre-check",
+    "actual": "tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+    "verdict": "PASS",
+    "reuse": "KEEP gesonderte Auswertung | Vorprüfung ersetzt keinen Volltest.",
+    "next": "Q2 Werkzeugfehler und gleichzeitig blockierende Treffer gegen reine Treffer. tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+    "criteria": {
+      "K01": "PASS · Lint-Vorprüfung → Core",
+      "K02": "PASS · pipeline-plugin-v2 → stage-result.v2. lint.pre-check wählt pre-check",
+      "K03": "PASS · lint/src/stage:25-56,60-74,94-110 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
+      "K04": "PASS · lint.pre-check wählt pre-check",
+      "K05": "PASS ·  Vorprüfung ersetzt keinen Volltest.",
+      "K06": "PASS · tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+      "K07": "PASS · tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K09": "PASS · Kein automatisches Wiederholen nach blocked. Vorprüfung ersetzt keinen Volltest.",
+      "K10": "PASS · Statisch Werkzeugfehler und gleichzeitig blockierende Treffer gegen reine Treffer",
+      "K11": "PASS · Vorprüfung ersetzt keinen Volltest.",
+      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "lint.pre-check wählt pre-check",
+    "reverse": "tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+    "expect": "Q2 Werkzeugfehler und gleichzeitig blockierende Treffer gegen reine Treffer. tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+    "probe": "Statisch Werkzeugfehler und gleichzeitig blockierende Treffer gegen reine Treffer",
+    "method": "Statisch an registriertem Export bis zum Reducer, kein Pluginstart."
+  },
+  {
+    "id": "Q1-R34",
+    "owner": "Q1",
+    "ac": "AC-Q1-R34-A14-P009",
+    "packages": [
+      "A14-P009",
+      "A08-P003",
+      "A07-P005",
+      "A14-P005"
+    ],
+    "findings": [
+      "Q001"
+    ],
+    "issues": [],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/lint/src/stage.ts",
+        "oid": "f289382a58e7490a00f38557d764af77e8c74c0a",
+        "package": "A14-P009",
+        "lines": "25-56,60-74,94-110"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "75-94,104-109"
+      },
+      {
+        "path": "skills/nova/plugins/lint/plugin.json",
+        "oid": "4dc9eafe4c5e540092a3cb31027c2482b1df9719",
+        "package": "A14-P005",
+        "lines": "1-48"
+      }
+    ],
+    "operation": "Vollständiger Lint → Core",
+    "contract": "pipeline-plugin-v2 → stage-result.v2. lint.full wählt full",
+    "actual": "lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+    "verdict": "PASS",
+    "reuse": "KEEP gesonderte Auswertung | Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
+    "next": "Q2 Blockierende Treffer bei erfolgreichem Werkzeug gegen fehlerfreien Report. lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+    "criteria": {
+      "K01": "PASS · Vollständiger Lint → Core",
+      "K02": "PASS · pipeline-plugin-v2 → stage-result.v2. lint.full wählt full",
+      "K03": "PASS · lint/src/stage:25-56,60-74,94-110 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
+      "K04": "PASS · lint.full wählt full",
+      "K05": "PASS ·  Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
+      "K06": "PASS · lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+      "K07": "PASS · lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K09": "PASS · Kein automatisches Wiederholen nach blocked. Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
+      "K10": "PASS · Statisch Blockierende Treffer bei erfolgreichem Werkzeug gegen fehlerfreien Report",
+      "K11": "PASS · Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
+      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "lint.full wählt full",
+    "reverse": "lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+    "expect": "Q2 Blockierende Treffer bei erfolgreichem Werkzeug gegen fehlerfreien Report. lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+    "probe": "Statisch Blockierende Treffer bei erfolgreichem Werkzeug gegen fehlerfreien Report",
+    "method": "Statisch an registriertem Export bis zum Reducer, kein Pluginstart."
+  },
+  {
+    "id": "Q1-R35",
+    "owner": "Q1",
+    "ac": "AC-Q1-R35-A11-P007",
+    "packages": [
+      "A11-P007",
+      "A08-P003",
+      "A07-P005",
+      "A11-P005"
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-COST-001"
+    ],
+    "recommendations": [
+      "J15"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+        "oid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+        "package": "A11-P007",
+        "lines": "725-770"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "75-94,104-109"
+      },
+      {
+        "path": "skills/nova/plugins/review/plugin.json",
+        "oid": "fbd1a1eed4b32738563e194325325582994e5273",
+        "package": "A11-P005",
+        "lines": "1-54"
+      }
+    ],
+    "operation": "Repository-Review → Core",
+    "contract": "pipeline-plugin-v2 → stage-result.v2. audit.repository-review liefert Bericht und Ausführungsfakten",
+    "actual": "Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+    "verdict": "PASS",
+    "reuse": "KEEP gesonderte Auswertung | Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
+    "next": "Q2 Bestätigte Befunde mit abgeschlossenem Bericht gegen Cache-Integritätsfehler. Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+    "criteria": {
+      "K01": "PASS · Repository-Review → Core",
+      "K02": "PASS · pipeline-plugin-v2 → stage-result.v2. audit.repository-review liefert Bericht und Ausführungsfakten",
+      "K03": "PASS · review/src/repository-audit-stage:725-770 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
+      "K04": "PASS · audit.repository-review liefert Bericht und Ausführungsfakten",
+      "K05": "PASS ·  Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
+      "K06": "PASS · Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+      "K07": "PASS · Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K09": "PASS · Kein automatisches Wiederholen nach blocked. Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
+      "K10": "PASS · Statisch Bestätigte Befunde mit abgeschlossenem Bericht gegen Cache-Integritätsfehler",
+      "K11": "PASS · Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
+      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "audit.repository-review liefert Bericht und Ausführungsfakten",
+    "reverse": "Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+    "expect": "Q2 Bestätigte Befunde mit abgeschlossenem Bericht gegen Cache-Integritätsfehler. Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+    "probe": "Statisch Bestätigte Befunde mit abgeschlossenem Bericht gegen Cache-Integritätsfehler",
+    "method": "Statisch an registriertem Export bis zum Reducer, kein Pluginstart."
+  },
+  {
+    "id": "Q1-R36",
+    "owner": "Q1",
+    "ac": "AC-Q1-R36-A11-P007",
+    "packages": [
+      "A11-P007",
+      "A08-P003",
+      "A07-P005",
+      "A11-P005"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J15"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/src/repository-revalidation-stage.ts",
+        "oid": "d4aba3a77868cb56058f002523ef9793faccf365",
+        "package": "A11-P007",
+        "lines": "290-315,343-355"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "75-94,104-109"
+      },
+      {
+        "path": "skills/nova/plugins/review/plugin.json",
+        "oid": "fbd1a1eed4b32738563e194325325582994e5273",
+        "package": "A11-P005",
+        "lines": "1-54"
+      }
+    ],
+    "operation": "Repository-Nachprüfung → Core",
+    "contract": "pipeline-plugin-v2 → stage-result.v2. audit.repository-review-revalidation bindet Basis und Zielkopf",
+    "actual": "Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+    "verdict": "PASS",
+    "reuse": "KEEP gesonderte Auswertung | Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
+    "next": "Q2 Gültige Abstammung gegen inkonsistenten Herkunftsnachweis. Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+    "criteria": {
+      "K01": "PASS · Repository-Nachprüfung → Core",
+      "K02": "PASS · pipeline-plugin-v2 → stage-result.v2. audit.repository-review-revalidation bindet Basis und Zielkopf",
+      "K03": "PASS · review/src/repository-revalidation-stage:290-315,343-355 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
+      "K04": "PASS · audit.repository-review-revalidation bindet Basis und Zielkopf",
+      "K05": "PASS ·  Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
+      "K06": "PASS · Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+      "K07": "PASS · Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K09": "PASS · Kein automatisches Wiederholen nach blocked. Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
+      "K10": "PASS · Statisch Gültige Abstammung gegen inkonsistenten Herkunftsnachweis",
+      "K11": "PASS · Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
+      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "audit.repository-review-revalidation bindet Basis und Zielkopf",
+    "reverse": "Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+    "expect": "Q2 Gültige Abstammung gegen inkonsistenten Herkunftsnachweis. Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+    "probe": "Statisch Gültige Abstammung gegen inkonsistenten Herkunftsnachweis",
+    "method": "Statisch an registriertem Export bis zum Reducer, kein Pluginstart."
+  },
+  {
+    "id": "Q1-R37",
+    "owner": "Q1",
+    "ac": "AC-Q1-R37-A07-P004",
+    "packages": [
+      "A07-P004",
+      "A08-P001",
+      "A08-P002"
+    ],
+    "findings": [],
+    "issues": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "recommendations": [
+      "J03",
+      "L24"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/effects/journal.ts",
+        "oid": "c17cbe961426e5fd87facb492b20d867c2eb9473",
+        "package": "A07-P004",
+        "lines": "104-107,134-141,210-217"
+      },
+      {
+        "path": "skills/nova/core/execution/effect-recovery.ts",
+        "oid": "17d7cacdc3c76653d97920d84fb15445b4fe16ad",
+        "package": "A08-P001",
+        "lines": "14-28"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "21-29"
+      }
+    ],
+    "operation": "Effektjournal → fachlicher Neustart",
+    "contract": "EffectRequest an D mit Annahme und optionalem Receipt. Q5 projiziert, Q1 entscheidet über erneute Planung.",
+    "actual": "Annahme ohne Receipt stoppt zuerst. Beim quittierten externen Schreiben ist zusätzlich der Attempt-Abschluss erforderlich. Ein Abschluss belegt noch keine fachlich aktuelle Revision.",
+    "verdict": "PASS",
+    "reuse": "KEEP zweistufige Schranke | Keine Wiederholung bei unbekannter Wirkung.",
+    "next": "Verlorene Antwort nach externem Schreiben. Genau ein Empfängerbeleg, keine automatische zweite Wirkung.",
+    "criteria": {
+      "K01": "PASS · Effektjournal → fachlicher Neustart",
+      "K02": "PASS · EffectRequest an D mit Annahme und optionalem Receipt. Q5 projiziert, Q1 entscheidet über erneute Planung.",
+      "K03": "PASS · effects/journal:104-107,134-141,210-217 execution/effect-recovery:14-28 execution/engine-run:21-29",
+      "K04": "PASS · EffectRequest an D mit Annahme und optionalem Receipt. Q5 projiziert, Q1 entscheidet über erneute Planung.",
+      "K05": "PASS ·  Keine Wiederholung bei unbekannter Wirkung.",
+      "K06": "PASS · Annahme ohne Receipt stoppt zuerst. Beim quittierten externen Schreiben ist zusätzlich der Attempt-Abschluss erforderlich. Ein Abschluss belegt noch keine fachlich aktuelle Revision.",
+      "K07": "PASS · RECOVERY_EFFECT_OUTCOME_UNRESOLVED bzw. RECOVERY_EXTERNAL_CONTINUATION_REQUIRED mit Effekt-ID.",
+      "K08": "PASS · Run und Stufenmenge begrenzen die Projektion.",
+      "K09": "PASS · Abgleich vor erneutem Modellstart.",
+      "K10": "PASS · Akzeptiert ohne Antwort, quittiert ohne Attempt-Ende und quittiert mit Ende vergleichen.",
+      "K11": "PASS · Annahme ohne Receipt stoppt zuerst. Beim quittierten externen Schreiben ist zusätzlich der Attempt-Abschluss erforderlich. Ein Abschluss belegt noch keine fachlich aktuelle Revision.",
+      "K12": "PASS · request-state-recovery.md 538–558 nennt nur einen Teil, siehe R05."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "EffectRequest an D mit Annahme und optionalem Receipt. Q5 projiziert, Q1 entscheidet über erneute Planung.",
+    "reverse": "Annahme ohne Receipt stoppt zuerst. Beim quittierten externen Schreiben ist zusätzlich der Attempt-Abschluss erforderlich. Ein Abschluss belegt noch keine fachlich aktuelle Revision.",
+    "expect": "Verlorene Antwort nach externem Schreiben. Genau ein Empfängerbeleg, keine automatische zweite Wirkung.",
+    "probe": "Akzeptiert ohne Antwort, quittiert ohne Attempt-Ende und quittiert mit Ende vergleichen.",
+    "method": "Statischer Vergleich zwischen Schreiber und entscheidendem Leser an D."
+  },
+  {
+    "id": "Q1-R38",
+    "owner": "Q1",
+    "ac": "AC-Q1-R38-A06-P003",
+    "packages": [
+      "A06-P003",
+      "A17-P013",
+      "A08-P002"
+    ],
+    "findings": [
+      "S3-A17-P013-F03"
+    ],
+    "issues": [
+      "DELIVERY-OBS-001"
+    ],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/core/src/index.ts",
+        "oid": "8b3c87c44e6f06a8ac9bedfbdca2133ffcca7016",
+        "package": "A06-P003",
+        "lines": "78-79"
+      },
+      {
+        "path": "skills/nova/core/observability/reconciler.ts",
+        "oid": "bacfb9dd95716947bccf0a71d41110576712dc52",
+        "package": "A17-P013",
+        "lines": "235-242,260-304,356-395"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "63-68"
+      }
+    ],
+    "operation": "Beobachtungsplan → Zulassung nach Crash",
+    "contract": "D Observability-Recovery, optionaler Plan vor Zustandsermittlung.",
+    "actual": "Bei fehlendem Plan leere Liste. Geworfener Fehler stoppt. Rückgabewert blocked-incomplete wird abgewartet, aber nicht für initialStates ausgewertet. Aktive Erzeugung eines Plans im Standardlauf offen.",
+    "verdict": "FINDING",
+    "reuse": "VERIFY Autorität | Fehlenden Pflichtbeleg nicht über Diagnoseprojektion freigeben.",
+    "next": "Q2/Q5 Plan anlegen, Ergebnis entfernen und Recover versuchen. Bei verbindlicher Vollständigkeit muss Gate geschlossen bleiben.",
+    "criteria": {
+      "K01": "PASS · Beobachtungsplan → Zulassung nach Crash",
+      "K02": "PASS · D Observability-Recovery, optionaler Plan vor Zustandsermittlung.",
+      "K03": "PASS · core/src/index:78-79 observability/reconciler:235-242,260-304,356-395 execution/engine-run:63-68",
+      "K04": "PASS · D Observability-Recovery, optionaler Plan vor Zustandsermittlung.",
+      "K05": "PASS ·  Fehlenden Pflichtbeleg nicht über Diagnoseprojektion freigeben.",
+      "K06": "FINDING · Bei fehlendem Plan leere Liste. Geworfener Fehler stoppt. Rückgabewert blocked-incomplete wird abgewartet, aber nicht für initialStates ausgewertet. Aktive Erzeugung eines Plans im Standardlauf offen.",
+      "K07": "FINDING · NOVA_OBSERVABILITY_PLAN_INVALID unterscheidet Formatfehler, kein Veto aus Rückgabe.",
+      "K08": "PASS · Plan ist an Run gebunden.",
+      "K09": "PASS · Wiederholung des Abgleichs nicht als Modellversuch zählen.",
+      "K10": "PASS · Kein Plan gegen blocked-incomplete und geworfenen Planfehler.",
+      "K11": "FINDING · Bei fehlendem Plan leere Liste. Geworfener Fehler stoppt. Rückgabewert blocked-incomplete wird abgewartet, aber nicht für initialStates ausgewertet. Aktive Erzeugung eines Plans im Standardlauf offen.",
+      "K12": "PASS · engine-run.ts 63–65 kündigt Plan an, Export allein kein Schreibnachweis."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "D Observability-Recovery, optionaler Plan vor Zustandsermittlung.",
+    "reverse": "Bei fehlendem Plan leere Liste. Geworfener Fehler stoppt. Rückgabewert blocked-incomplete wird abgewartet, aber nicht für initialStates ausgewertet. Aktive Erzeugung eines Plans im Standardlauf offen.",
+    "expect": "Q2/Q5 Plan anlegen, Ergebnis entfernen und Recover versuchen. Bei verbindlicher Vollständigkeit muss Gate geschlossen bleiben.",
+    "probe": "Kein Plan gegen blocked-incomplete und geworfenen Planfehler.",
+    "method": "Statischer Vergleich zwischen Schreiber und entscheidendem Leser an D."
+  },
+  {
+    "id": "Q1-R39",
+    "owner": "Q1",
+    "ac": "AC-Q1-R39-A11-P001",
+    "packages": [
+      "A11-P001",
+      "A06-P002",
+      "A08-P002",
+      "A23-P066"
+    ],
+    "findings": [
+      "S2-A11-P001-F02"
+    ],
+    "issues": [],
+    "recommendations": [
+      "L14"
+    ],
+    "evidence": [
+      {
+        "path": "scripts/repository-review-status.mjs",
+        "oid": "1fba616e306fa421fd552708368694d27c99b626",
+        "package": "A11-P001",
+        "lines": "149-175"
+      },
+      {
+        "path": "scripts/supervise-repository-review.mjs",
+        "oid": "e663316cfb585019754e9f931e112f6bd05ac700",
+        "package": "A11-P001",
+        "lines": "53-78,196-216,230-250"
+      },
+      {
+        "path": "skills/nova/core/cli.ts",
+        "oid": "08700f001afa73dadf523e1c48e6fdfd9e206cf5",
+        "package": "A06-P002",
+        "lines": "56-68"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "63-68"
+      },
+      {
+        "path": "docs/understand/nova-core.md",
+        "oid": "50b7fbc376ee8bc2978104ea46cf5f0e7e399f21",
+        "package": "A23-P066",
+        "lines": "1238"
+      }
+    ],
+    "operation": "Repository-Supervisor → Core-Recovery",
+    "contract": "repository-review-status.v1. Status des Runs vor neuer npm-Pipeline. auto verwendet vorhandenes Journal zur Moduswahl.",
+    "actual": "Terminal beendet. Bei weiterhin running erneutes recover bis zur Grenze, kein Signalzweig in pipelineArguments. Core verlangt bei Wait ein Signal. Heartbeat kann fremde Aktivität widerspiegeln, ist kein Beweis für Eigentum.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE explizite Warteanzeige | Vermeidet erfolglose Recovery-Versuche.",
+    "next": "Aktiver Wait und fremder Heartbeat. Auf autorisiertes Signal warten, keine erneute Startwirkung.",
+    "criteria": {
+      "K01": "PASS · Repository-Supervisor → Core-Recovery",
+      "K02": "PASS · repository-review-status.v1. Status des Runs vor neuer npm-Pipeline. auto verwendet vorhandenes Journal zur Moduswahl.",
+      "K03": "PASS · scripts/repository-review-status.mjs:149-175 scripts/supervise-repository-review.mjs:53-78,196-216,230-250 nova/core/cli:56-68 execution/engine-run:63-68",
+      "K04": "PASS · repository-review-status.v1. Status des Runs vor neuer npm-Pipeline. auto verwendet vorhandenes Journal zur Moduswahl.",
+      "K05": "PASS ·  Vermeidet erfolglose Recovery-Versuche.",
+      "K06": "FINDING · Terminal beendet. Bei weiterhin running erneutes recover bis zur Grenze, kein Signalzweig in pipelineArguments. Core verlangt bei Wait ein Signal. Heartbeat kann fremde Aktivität widerspiegeln, ist kein Beweis für Eigentum.",
+      "K07": "FINDING · RECOVERY_SIGNAL_REQUIRED gegen Supervisor-Exit 75 bei ausgeschöpfter Wiederaufnahme.",
+      "K08": "PASS · Supervisor prüft Statusschema und Run-ID.",
+      "K09": "PASS · Fünf Recoveries voreingestellt, maximal 100.",
+      "K10": "PASS · Terminal gegen running mit ausstehendem Wait. Überholten Heartbeat vom Status unterscheiden.",
+      "K11": "FINDING · Terminal beendet. Bei weiterhin running erneutes recover bis zur Grenze, kein Signalzweig in pipelineArguments. Core verlangt bei Wait ein Signal. Heartbeat kann fremde Aktivität widerspiegeln, ist kein Beweis für Eigentum.",
+      "K12": "PASS · nova-core.md 1238 verlangt Signal bei aktivem Wait."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "forward": "repository-review-status.v1. Status des Runs vor neuer npm-Pipeline. auto verwendet vorhandenes Journal zur Moduswahl.",
+    "reverse": "Terminal beendet. Bei weiterhin running erneutes recover bis zur Grenze, kein Signalzweig in pipelineArguments. Core verlangt bei Wait ein Signal. Heartbeat kann fremde Aktivität widerspiegeln, ist kein Beweis für Eigentum.",
+    "expect": "Aktiver Wait und fremder Heartbeat. Auf autorisiertes Signal warten, keine erneute Startwirkung.",
+    "probe": "Terminal gegen running mit ausstehendem Wait. Überholten Heartbeat vom Status unterscheiden.",
+    "method": "Statischer Vergleich zwischen Schreiber und entscheidendem Leser an D."
   }
 ]
