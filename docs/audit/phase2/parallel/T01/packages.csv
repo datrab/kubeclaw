@@ -1,0 +1,5 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A24-P001,A24,.codex/handoffs/documentation-cloud,3,89,14257,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,phase2/parallel/T01/A24-P001.md,
+A24-P002,A24,.codex/handoffs/documentation-cloud,1,5974,254391,SLICE,2,REVIEWED,A01 A22 A23,K01-K12,phase2/parallel/T01/A24-P002.md,
+A24-P003,A24,.codex/handoffs/documentation-cloud,5,718,30541,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,phase2/parallel/T01/A24-P003.md,
+A24-P004,A24,Artefakte · .codex/handoffs/documentation-cloud,2,0,6900225,ARTIFACT,1,REVIEWED,A01 A22 A23,K01-K12,phase2/parallel/T01/A24-P004.md,
