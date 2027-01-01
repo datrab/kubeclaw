@@ -1,0 +1,40 @@
+delta,path,package_D,handoffs,observation
+1,charts/kubeclaw/files/config/knip.json,A20-P005,G34,Knip listet den Worker explizit
+2,charts/kubeclaw/templates/_registry-clients.tpl,A20-P006,R08,Job-Image aus Runtime-Sidecar
+3,charts/kubeclaw/templates/buster-namespace-controller.yaml,A20-P006,R08 R10,Bedingte Job- und Preview-Übergabe
+4,charts/kubeclaw/templates/buster-preview-egress.yaml,,G25 R10,"ProxyGroup, Berechtigungen und Wege bei aktivem Profil"
+5,charts/kubeclaw/values.yaml,A20-P004,R08 R10,Beide Funktionen standardmässig aus
+6,cmd/buster-namespace-controller/main.go,A20-P016,R10,Controller übernimmt Preview-Konfiguration
+7,cmd/buster-namespace-controller/preview-egress.go,,R10 R11,Lease-spezifische Projektion
+8,cmd/buster-namespace-controller/preview-egress_test.go,,R10,"Lebenszyklusprobe, kein DNS-Betriebsbeleg"
+9,docker/buster-runtime-entrypoint.sh,A19-P014,R08 R12,Job-Image statt Host-Cgroup bei Auswahl
+10,docs/use/native-worker-hosts.md,A23-P076,R08 R12,"Betriebsanleitung, Hostabbau unbewiesen"
+11,docs/use/workflows/tailnet-exposure.md,A23-P084,R10 R11,"Anleitung für Preview, keine TLS-Bestätigung"
+12,gitops/production/apps/applications.yaml,A20-P030,G06 G25,Neue Gruppenzulassung und drei neue Zielpfade
+13,gitops/production/overlays/buster-ax41.yaml,A20-P032,R08 R10,Beide Funktionen für AX41 eingeschaltet
+14,gitops/production/selection.json,A20-P029,G06,Globales Verzeichnis 52406064124-1
+15,ops/pod/test/agent-authority.test.mjs,A18-P012,R08 R01,Buster-Testbasis auf Release-Values
+16,ops/pod/test/native-mcp.test.mjs,A18-P012,R08 R01,Native-Testbasis Buster auf Release-Values
+17,releases/gitops/runtime-52406064124-1/bundle.receipt,,G04 B14,"Drei Gruppen, unveränderliche Inhaltsbindung"
+18,releases/gitops/runtime-52406064124-1/buster/resources.yaml,,R08 R10 R12,"Buster-Runtime in zwei Textvorkommen, Jobauswahl R08"
+19,releases/gitops/runtime-52406064124-1/nova/resources.yaml,,B14 G34,"Neues Manifest, beibehaltenes Nova-Image"
+20,releases/gitops/runtime-52406064124-1/prism/resources.yaml,,B14 G34,Neues Manifest trotz altem Prism-Code
+21,releases/runtime-code.json,A21-P007,B14 G07,"Nova und Buster neu, Prism behält Quelle"
+22,releases/runtime-images.json,A21-P007,B14 G01,"Runtime und Controller neu, übrige acht behalten"
+23,releases/values/buster.yaml,A21-P004,R08 G03,Neue Auswahl für Buster
+24,releases/values/nova.yaml,A21-P004,G03 B14,Neues Nova-Archiv
+25,releases/values/prism-agent.yaml,A21-P004,G03 G07,Prism-Agent Herkunftskommentar gewechselt
+26,releases/values/prism.yaml,A21-P005,G03 G10,Prism Herkunftskommentar gewechselt
+27,scripts/generate-knip-config.mjs,A21-P116,G34,Worker-Entry in generierter Analyse
+28,scripts/gitops-bundle.mjs,A21-P110,G25,Clusterart und Rollenprüfung
+29,scripts/gitops.mjs,A21-P110,G25,Reader übergibt group.role
+30,skills/buster/engine/test-gates/browser-playwright-runtime.ts,A12-P004,R08 R09,Job-Zweig vor Host-Ausführung
+31,skills/buster/engine/test-gates/network-http-runtime.ts,A12-P006,R11,Preview-Ziel und öffentliche Identität
+32,skills/buster/engine/test-gates/playwright-job-worker.ts,,R09 R12,Separater Worker mit Budget
+33,skills/buster/engine/test-gates/playwright-job.ts,,R09 R12,"Erstellung, Beobachtung und Löschung"
+34,skills/buster/engine/test-gates/production.ts,A12-P006,R08,"Digest und Fixture nötig, Cgroup gleichzeitig verboten"
+35,skills/buster/engine/test-gates/remote-plan-service.ts,A12-P007,R08,Hostbedingung schliesst Job aus
+36,tests/verification/deployment/ax41-buster-overlay.test.mjs,A22-P098,G25 R08,Overlay und Rollenprüfung in Test
+37,tests/verification/deployment/buster-cgroup-ownership.mjs,A22-P098,R12 B02,Cgroup-Quellbereich neu abgegrenzt
+38,tests/verification/reliability/http-authority.test.mts,A22-P138,R11,HTTP-Authority-Fälle
+39,tests/verification/reliability/playwright-job.test.mts,,R09 R12,"Job-Test, Antwortverlust zusätzlich in QA"
