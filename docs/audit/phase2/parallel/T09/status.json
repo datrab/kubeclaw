@@ -69,13 +69,31 @@
     },
     {
       "id": "A23-P020",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P020.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "b0440587d2f77583f44da0e43e874650b6325709",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "b0440587d2f77583f44da0e43e874650b6325709",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle GitHub-Patches bytegleich. Katalog, Helm-Render und Kontexte sowie Provider- und Fehlergenerator geprüft. Keine Ausführung im Cluster, keine Qualifikation für Chart 91.9.0."
+      }
     },
     {
       "id": "A23-P024",
@@ -325,24 +343,60 @@
     },
     {
       "id": "A23-P123",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P123.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "b0440587d2f77583f44da0e43e874650b6325709",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "b0440587d2f77583f44da0e43e874650b6325709",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle GitHub-Patches bytegleich. Katalog, Helm-Render und Kontexte sowie Provider- und Fehlergenerator geprüft. Keine Ausführung im Cluster, keine Qualifikation für Chart 91.9.0."
+      }
     },
     {
       "id": "A23-P133",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P133.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "b0440587d2f77583f44da0e43e874650b6325709",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "b0440587d2f77583f44da0e43e874650b6325709",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle GitHub-Patches bytegleich. Katalog, Helm-Render und Kontexte sowie Provider- und Fehlergenerator geprüft. Keine Ausführung im Cluster, keine Qualifikation für Chart 91.9.0."
+      }
     }
   ],
-  "next_step": "A23-P020: OPEN, A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN, A23-P123: OPEN, A23-P133: OPEN"
+  "next_step": "A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN"
 }
