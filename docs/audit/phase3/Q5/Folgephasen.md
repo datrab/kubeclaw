@@ -19,7 +19,7 @@ D1 umfasst sechs, D2 achtzehn, D3 zwei, D4 zwei, D5 drei und D6 eine offene P1-F
 
 - R08 gegen nachweislich legitime Wiederverwendung desselben zertifizierten Belegs prüfen. Bei P04 den absichtlichen zweiten Restore von einer verlorenen Antwort unterscheiden. P07 benötigt eine fachliche Entscheidung über den Verfall vor einer Neuprojektion. Bei B04 sind reine Setup-Fixtures von Pflichtfällen zu unterscheiden.
 - Die Quell- und Empfängerbelege zu R04/R08 sowie E17/E20 zusammen lesen. Ein positiv wiederholter Store-Test belegt weder vollständige Zustellung noch die korrekte Auswahl des Pflichtumfangs. Ein abgelehnter Fremdversuch ist getrennt von einem fehlgeschlagenen Testprozess zu werten.
-- Die 308 Abgrenzungen und die einseitigen Texttreffer bleiben im Paketabgleich sichtbar. Bei einem neuen aktiven Leser die konkrete Quelle, Version und Wirkung in beide Richtungen prüfen. Insbesondere historische Receipts, alte Journalwurzeln, aktive Testfixtures und optionale Observer weder nach Imports noch nach Namen entfernen.
+- Die 306 Abgrenzungen und die einseitigen Texttreffer bleiben im Paketabgleich sichtbar. Bei einem neuen aktiven Leser die konkrete Quelle, Version und Wirkung in beide Richtungen prüfen. Insbesondere historische Receipts, alte Journalwurzeln, aktive Testfixtures und optionale Observer weder nach Imports noch nach Namen entfernen.
 
 | Bedingtes REMOVE | Vor einer Entscheidung nachweisen |
 |---|---|
