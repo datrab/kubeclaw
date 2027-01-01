@@ -9,23 +9,63 @@
   "packages": [
     {
       "id": "A23-P001",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P001.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "questions": [
+        "Grenze und Restfrage. Welche Kontaktstelle und welche reale Verifikationsstufe werden verbindlich vereinbart? Keine Live-, Zeit- oder Versionsfreigabe. Beispiele für Chartentwicklung und die explizite Warnung zum Clean-Cluster erhalten."
+      ],
+      "evidence_commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
+        "result": "CROSS_CHECKED",
+        "scope": "5 OIDs, 24 Kriterien und 5 Befundverweise. Ausgabeschema, 39 Vorgänge und vier Lint-ENV-Fälle reproduziert. Helm, Deployment und Wiederherstellung statisch."
+      }
     },
     {
       "id": "A23-P011",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T09/A23-P011.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "N/A",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "questions": [
+        "IMPROVE. Eine ID-Tabelle aus dem heutigen Markdown prüfen, die alte Importliste nach Vertragsabgleich ablösen. Bestehende negative Retirement-Probe behalten. Kosten sind die Zuordnung der bisherigen Ledger-Zusagen, die blosse Änderung des Dateinamens deckt diese nicht ab. Restfrage ist der Besitzer der noch ungeklärten D-110–113-Entscheidungen."
+      ],
+      "evidence_commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
+        "result": "PENDING_REVIEW",
+        "scope": "Gegenprüfung ausstehend"
+      }
     },
     {
       "id": "A23-P020",
@@ -39,13 +79,31 @@
     },
     {
       "id": "A23-P024",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T09/A23-P024.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
+        "result": "PENDING_REVIEW",
+        "scope": "Gegenprüfung ausstehend"
+      }
     },
     {
       "id": "A23-P030",
@@ -59,13 +117,31 @@
     },
     {
       "id": "A23-P037",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T09/A23-P037.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
+        "result": "PENDING_REVIEW",
+        "scope": "Gegenprüfung ausstehend"
+      }
     },
     {
       "id": "A23-P042",
@@ -79,13 +155,31 @@
     },
     {
       "id": "A23-P053",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P053.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
       "questions": [],
-      "evidence_commit": null,
-      "review": null
+      "evidence_commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
+      "review": {
+        "reviewer": "T09 /root/review",
+        "commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
+        "result": "CROSS_CHECKED",
+        "scope": "5 OIDs, 24 Kriterien und 5 Befundverweise. Ausgabeschema, 39 Vorgänge und vier Lint-ENV-Fälle reproduziert. Helm, Deployment und Wiederherstellung statisch."
+      }
     },
     {
       "id": "A23-P075",
@@ -178,5 +272,5 @@
       "review": null
     }
   ],
-  "next_step": "P037 Quellabgleich abschliessen"
+  "next_step": "A23-P011: PENDING_REVIEW, A23-P020: OPEN, A23-P024: PENDING_REVIEW, A23-P030: OPEN, A23-P037: PENDING_REVIEW, A23-P042: OPEN, A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN, A23-P108: OPEN, A23-P119: OPEN, A23-P123: OPEN, A23-P133: OPEN"
 }
