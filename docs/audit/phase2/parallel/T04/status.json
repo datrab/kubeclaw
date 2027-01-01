@@ -42,47 +42,92 @@
     },
     {
       "id": "A23-P010",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P010.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P010.md"
+      ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
       }
     },
     {
       "id": "A23-P019",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P019.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P019.md"
+      ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
       }
     },
     {
       "id": "A23-P021",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P021.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+      "criteria": [
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P021.md"
+      ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
       }
     },
     {
@@ -117,7 +162,7 @@
     },
     {
       "id": "A23-P039",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P039.md",
       "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
       "criteria": [
@@ -140,9 +185,9 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
       }
     },
     {
@@ -267,7 +312,7 @@
     },
     {
       "id": "A23-P068",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P068.md",
       "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
       "criteria": [
@@ -290,14 +335,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
       }
     },
     {
       "id": "A23-P080",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P080.md",
       "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
       "criteria": [
@@ -320,29 +365,44 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
       }
     },
     {
       "id": "A23-P081",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P081.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P081.md"
+      ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
       }
     },
     {
       "id": "A23-P082",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P082.md",
       "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
       "criteria": [
@@ -365,9 +425,9 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
       }
     },
     {
