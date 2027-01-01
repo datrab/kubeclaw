@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "Q1-R01",
+    "owner": "Q1",
+    "ac": "AC-Q1-R01-A08-P002",
+    "packages": [
+      "A08-P002"
+    ],
+    "findings": [
+      "Q010"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J21",
+      "J31"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "36-42,56-68"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "package": "A08-P002",
+        "lines": "28-40,68-72,83-109"
+      },
+      {
+        "path": "skills/nova/core/execution/graph.ts",
+        "oid": "002aeaaa928380736d8e10d3c816e2d2222d3cc1",
+        "package": "A08-P002",
+        "lines": "40-51"
+      }
+    ],
+    "operation": "Registry und Definition → Zulassung zum Core-Replay",
+    "contract": "pipeline-definition.v2 → run-snapshot.v4. Registrierte Pakete und Konfiguration vor Graphvergleich. Gespeicherte Graphversion v2/v3 bestimmt Kodierung. Nur gleiche ID und Digest zulassen.",
+    "actual": "Alle vier Änderungen unterscheiden sich. Reine Stufenumordnung gleich. Bei Drift RECOVERY_GRAPH_DIGEST_MISMATCH vor Replay. Externe unter gleichem Pfad veränderte Bytes sind kein Eingabefeld dieser Probe.",
+    "verdict": "PASS",
+    "reuse": "KEEP Versionsleser | Ohne sie wären laufende Altaufträge verloren. Neue Spezifikation separat binden.",
+    "next": "Unter alter und neuer Kodierung öffnen. Identische Eingabe muss gleich bleiben, anderes Paket ohne Freigabe vor erstem Dispatch stoppen.",
+    "criteria": {
+      "K01": "PASS · Runstart → Snapshot → Recover",
+      "K02": "PASS · pipeline-definition.v2 → run-snapshot.v4. Registrierte Pakete und Konfiguration vor Graphvergleich. Gespeicherte Graphversion v2/v3 bestimmt Kodierung. Nur gleiche ID und Digest zulassen.",
+      "K03": "PASS · execution/engine-run:36-42,56-68 execution/engine-snapshots:28-40,68-72,83-109 execution/graph:40-51",
+      "K04": "PASS · KEEP Versionsleser ",
+      "K05": "PASS ·  Ohne sie wären laufende Altaufträge verloren. Neue Spezifikation separat binden.",
+      "K06": "PASS · Alle vier Änderungen unterscheiden sich. Reine Stufenumordnung gleich. Bei Drift RECOVERY_GRAPH_DIGEST_MISMATCH vor Replay. Externe unter gleichem Pfad veränderte Bytes sind kein Eingabefeld dieser Probe.",
+      "K07": "PASS · Alle vier Änderungen unterscheiden sich. Reine Stufenumordnung gleich. Bei Drift RECOVERY_GRAPH_DIGEST_MISMATCH vor Replay. Externe unter gleichem Pfad veränderte Bytes sind kein Eingabefeld dieser Probe. Prüffall: Unter alter und neuer Kodierung öffnen. Identische Eingabe muss gleich bleiben, anderes Paket ohne Freigabe vor erstem Dispatch stoppen.",
+      "K08": "PASS · Nur Run-Besitzer unter Mutation Lock, Dateizugriff Q5.",
+      "K09": "PASS · Abbruch vor neuem Agenten bei Drift.",
+      "K10": "PASS · probe.mjs · Umordnung ohne Effekt erwartet, Spec im Input, Suite, Kante und neuer Knoten müssen Digest ändern.",
+      "K11": "PASS · Alle vier Änderungen unterscheiden sich. Reine Stufenumordnung gleich. Bei Drift RECOVERY_GRAPH_DIGEST_MISMATCH vor Replay. Externe unter gleichem Pfad veränderte Bytes sind kein Eingabefeld dieser Probe.",
+      "K12": "PASS · Q010 und lifecycle/README.md 45–50 zusammen lesen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Runstart · pipeline-definition.v2 → run-snapshot.v4. Registrierte Pakete und Konfiguration vor Graphvergleich. Gespeicherte Graphversion v2/v3 bestimmt Kodierung. Nur gleiche ID und Digest zulassen.",
+    "reverse": "Snapshot · Alle vier Änderungen unterscheiden sich. Reine Stufenumordnung gleich. Bei Drift RECOVERY_GRAPH_DIGEST_MISMATCH vor Replay. Externe unter gleichem Pfad veränderte Bytes sind kein Eingabefeld dieser Probe.",
+    "probe": "probe.mjs · Umordnung ohne Effekt erwartet, Spec im Input, Suite, Kante und neuer Knoten müssen Digest ändern.",
+    "expect": "Unter alter und neuer Kodierung öffnen. Identische Eingabe muss gleich bleiben, anderes Paket ohne Freigabe vor erstem Dispatch stoppen."
+  },
+  {
+    "id": "Q1-R02",
+    "owner": "Q1",
+    "ac": "AC-Q1-R02-A08-P003",
+    "packages": [
+      "A08-P003",
+      "A07-P005",
+      "A08-P002"
+    ],
+    "findings": [
+      "S3-A08-P003-F02"
+    ],
+    "issues": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "recommendations": [
+      "J03"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "35-52,119-144"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "69-84,104-135"
+      },
+      {
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "package": "A08-P002",
+        "lines": "41-49,63-65"
+      }
+    ],
+    "operation": "Pluginergebnis → Retry oder Stopp",
+    "contract": "stage-result.v2. Schema und Aufzeichnung vor Reducer. Technisches Limit vor Versuchslimit und Orchestratorschwelle.",
+    "actual": "Reihenfolge bestätigt. Timeout failed, Abbruch cancelled. Derselbe catch umfasst Ergebnisjournal und Plugin. Erster Schreibfehler wird bei erfolgreichem zweiten Append zu retry.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR Fehlerursprung | Pluginresultat bei Journalfehler bewahren, sonst doppelte Arbeit.",
+    "next": "Q5 unterbricht nach Wirkung vor Append. Effekt-ID mit Empfänger abgleichen, genau eine Wirkung, kein zweiter Agent ohne Nachweis.",
+    "criteria": {
+      "K01": "PASS · Pluginergebnis → Retry oder Stopp",
+      "K02": "PASS · stage-result.v2. Schema und Aufzeichnung vor Reducer. Technisches Limit vor Versuchslimit und Orchestratorschwelle.",
+      "K03": "PASS · execution/stage-executor:35-52,119-144 lifecycle/reducer:69-84,104-135 execution/run-decisions:41-49,63-65",
+      "K04": "FINDING · REFACTOR Fehlerursprung ",
+      "K05": "FINDING ·  Pluginresultat bei Journalfehler bewahren, sonst doppelte Arbeit.",
+      "K06": "FINDING · Reihenfolge bestätigt. Timeout failed, Abbruch cancelled. Derselbe catch umfasst Ergebnisjournal und Plugin. Erster Schreibfehler wird bei erfolgreichem zweiten Append zu retry.",
+      "K07": "FINDING · Reihenfolge bestätigt. Timeout failed, Abbruch cancelled. Derselbe catch umfasst Ergebnisjournal und Plugin. Erster Schreibfehler wird bei erfolgreichem zweiten Append zu retry. Prüffall: Q5 unterbricht nach Wirkung vor Append. Effekt-ID mit Empfänger abgleichen, genau eine Wirkung, kein zweiter Agent ohne Nachweis.",
+      "K08": "PASS · Nur aktivierte Registrierung mit Ergebnis-Schema, Journal separat.",
+      "K09": "FINDING · Timeout beendet Warten, kein Beleg für externes Ende.",
+      "K10": "PASS · probe.mjs · Retry bei vier Versuchen und Schwelle zwei soll Versuch, Pause, Versuch, Stop ergeben. Statisch nach erfolgreichem Plugin ersten Resultat-Append fehlschlagen lassen. Erwartet ungeklärte Wirkung.",
+      "K11": "FINDING · Reihenfolge bestätigt. Timeout failed, Abbruch cancelled. Derselbe catch umfasst Ergebnisjournal und Plugin. Erster Schreibfehler wird bei erfolgreichem zweiten Append zu retry.",
+      "K12": "PASS · Core lifecycle README 10–18 um unklare Wirkung ergänzen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Pluginergebnis · stage-result.v2. Schema und Aufzeichnung vor Reducer. Technisches Limit vor Versuchslimit und Orchestratorschwelle.",
+    "reverse": "Retry oder Stopp · Reihenfolge bestätigt. Timeout failed, Abbruch cancelled. Derselbe catch umfasst Ergebnisjournal und Plugin. Erster Schreibfehler wird bei erfolgreichem zweiten Append zu retry.",
+    "probe": "probe.mjs · Retry bei vier Versuchen und Schwelle zwei soll Versuch, Pause, Versuch, Stop ergeben. Statisch nach erfolgreichem Plugin ersten Resultat-Append fehlschlagen lassen. Erwartet ungeklärte Wirkung.",
+    "expect": "Q5 unterbricht nach Wirkung vor Append. Effekt-ID mit Empfänger abgleichen, genau eine Wirkung, kein zweiter Agent ohne Nachweis."
+  },
+  {
+    "id": "Q1-R03",
+    "owner": "Q1",
+    "ac": "AC-Q1-R03-A07-P005",
+    "packages": [
+      "A07-P005",
+      "A08-P002",
+      "A09-P012",
+      "A23-P087",
+      "A20-P034"
+    ],
+    "findings": [
+      "Q006"
+    ],
+    "issues": [],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "80-83,96-102"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/wait-request.ts",
+        "oid": "56c61640805ac9714c53c14638049f7d1e285650",
+        "package": "A07-P005",
+        "lines": "4-19"
+      },
+      {
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "package": "A08-P002",
+        "lines": "88-101"
+      },
+      {
+        "path": "skills/nova/project/cli.ts",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012",
+        "lines": "45-60"
+      },
+      {
+        "path": "examples/nova-values.yaml",
+        "oid": "32c57474e4c5034b88503e6a4562159d3cd4a077",
+        "package": "A23-P087",
+        "lines": "90-94"
+      },
+      {
+        "path": "my-values/nova-values.yaml",
+        "oid": "f6b48e85f266846d032b03347529bda1a3b646ef",
+        "package": "A20-P034",
+        "lines": "245-263"
+      }
+    ],
+    "operation": "Retry-Schwelle → Nova-Warteauftrag",
+    "contract": "stage-result.v2 → wait-request.v2. retry an Schwelle oder orchestrator_required. Core setzt Signaltyp, Run, Stage, Versuch und Issuer.",
+    "actual": "Getrennte IDs. Beispiel NEEDS_NOVA 10 ist kein aktueller CLI-Vertrag. Projekt liefert 0 bei succeeded, sonst 1. Massgeblich ist der strukturierte Wait. Kein universelles Drei-Fehler-Budget.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE explizite Warteursache | Sonst veranlasst ein Exitcode einen unnötigen Neustart.",
+    "next": "Q6 führt Wartefall und echten Fehler aus. Bei gleichem Exit nur für passenden Wait eine Fortsetzung anbieten.",
+    "criteria": {
+      "K01": "PASS · Retry-Schwelle → Nova-Warteauftrag",
+      "K02": "FINDING · stage-result.v2 → wait-request.v2. retry an Schwelle oder orchestrator_required. Core setzt Signaltyp, Run, Stage, Versuch und Issuer.",
+      "K03": "PASS · lifecycle/reducer:80-83,96-102 lifecycle/wait-request:4-19 execution/run-decisions:88-101 nova/project/cli:45-60 examples/nova-values.yaml:90-94 my-values/nova-values.yaml:245-263",
+      "K04": "PASS · IMPROVE explizite Warteursache ",
+      "K05": "PASS ·  Sonst veranlasst ein Exitcode einen unnötigen Neustart.",
+      "K06": "PASS · Getrennte IDs. Beispiel NEEDS_NOVA 10 ist kein aktueller CLI-Vertrag. Projekt liefert 0 bei succeeded, sonst 1. Massgeblich ist der strukturierte Wait. Kein universelles Drei-Fehler-Budget.",
+      "K07": "PASS · Getrennte IDs. Beispiel NEEDS_NOVA 10 ist kein aktueller CLI-Vertrag. Projekt liefert 0 bei succeeded, sonst 1. Massgeblich ist der strukturierte Wait. Kein universelles Drei-Fehler-Budget. Prüffall: Q6 führt Wartefall und echten Fehler aus. Bei gleichem Exit nur für passenden Wait eine Fortsetzung anbieten.",
+      "K08": "PASS · Orchestrator aus Plattform, kein beliebiger Plugin-Issuer für diesen Core-Wait.",
+      "K09": "PASS · Nach Pause kein Polling durch Modell erforderlich.",
+      "K10": "PASS · probe.mjs · Run wechseln muss Wait-ID ändern. Beispiel Exit 10 mit Projekt-CLI und aktivem Signalhinweis vergleichen.",
+      "K11": "PASS · Getrennte IDs. Beispiel NEEDS_NOVA 10 ist kein aktueller CLI-Vertrag. Projekt liefert 0 bei succeeded, sonst 1. Massgeblich ist der strukturierte Wait. Kein universelles Drei-Fehler-Budget.",
+      "K12": "FINDING · examples/nova-values.yaml 92 durch Status und Signal ersetzen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Retry-Schwelle · stage-result.v2 → wait-request.v2. retry an Schwelle oder orchestrator_required. Core setzt Signaltyp, Run, Stage, Versuch und Issuer.",
+    "reverse": "Nova-Warteauftrag · Getrennte IDs. Beispiel NEEDS_NOVA 10 ist kein aktueller CLI-Vertrag. Projekt liefert 0 bei succeeded, sonst 1. Massgeblich ist der strukturierte Wait. Kein universelles Drei-Fehler-Budget.",
+    "probe": "probe.mjs · Run wechseln muss Wait-ID ändern. Beispiel Exit 10 mit Projekt-CLI und aktivem Signalhinweis vergleichen.",
+    "expect": "Q6 führt Wartefall und echten Fehler aus. Bei gleichem Exit nur für passenden Wait eine Fortsetzung anbieten."
+  },
+  {
+    "id": "Q1-R04",
+    "owner": "Q1",
+    "ac": "AC-Q1-R04-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A07-P005"
+    ],
+    "findings": [],
+    "issues": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "82-121"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "package": "A08-P002",
+        "lines": "137-143"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "package": "A07-P005",
+        "lines": "135-139,163-167"
+      }
+    ],
+    "operation": "Nova-Signal → fortgesetzte Stufe",
+    "contract": "resume-signal.v2 gegen aktuellen Wait und Erzeugungszeit prüfen. Signaljournal vor wait.resolved, danach Rekonstruktion.",
+    "actual": "Bei weiterhin bestehendem Wait gleicher Schlüssel und Inhalt toleriert, sonst WAIT_SIGNAL_CONFLICT. Bereits aufgelöster Wait kann schon am Lookup scheitern. Normale Guidance setzt nur wartende Stufe pending, keine neue Spec.",
+    "verdict": "PASS",
+    "reuse": "KEEP idempotente Auflösung | Ohne Wait-Historie könnte alte Guidance auf neuen Versuch wirken.",
+    "next": "Q5 nach Signal-Append stoppen, identisch fortsetzen, genau ein wait.resolved und ein Folgeversuch. Fremde Kennung WAIT_ISSUER_DENIED.",
+    "criteria": {
+      "K01": "PASS · Nova-Signal → fortgesetzte Stufe",
+      "K02": "PASS · resume-signal.v2 gegen aktuellen Wait und Erzeugungszeit prüfen. Signaljournal vor wait.resolved, danach Rekonstruktion.",
+      "K03": "PASS · execution/engine-run:82-121 execution/engine-snapshots:137-143 lifecycle/recovery-state:135-139,163-167",
+      "K04": "PASS · KEEP idempotente Auflösung ",
+      "K05": "PASS ·  Ohne Wait-Historie könnte alte Guidance auf neuen Versuch wirken.",
+      "K06": "PASS · Bei weiterhin bestehendem Wait gleicher Schlüssel und Inhalt toleriert, sonst WAIT_SIGNAL_CONFLICT. Bereits aufgelöster Wait kann schon am Lookup scheitern. Normale Guidance setzt nur wartende Stufe pending, keine neue Spec.",
+      "K07": "PASS · Bei weiterhin bestehendem Wait gleicher Schlüssel und Inhalt toleriert, sonst WAIT_SIGNAL_CONFLICT. Bereits aufgelöster Wait kann schon am Lookup scheitern. Normale Guidance setzt nur wartende Stufe pending, keine neue Spec. Prüffall: Q5 nach Signal-Append stoppen, identisch fortsetzen, genau ein wait.resolved und ein Folgeversuch. Fremde Kennung WAIT_ISSUER_DENIED.",
+      "K08": "BLOCKED · Typ und ID geprüft, Echtheit der einliefernden Identität separat D2 prüfen. Lokale Zweigprüfung belegt keine Zielidentität. Vor Übernahme D2 am ausgewählten Ziel mit erlaubter und abgelehnter Rolle prüfen. Keine Live-Freigabe.",
+      "K09": "PASS · Keine Rücksetzung verbrauchter Versuche.",
+      "K10": "PASS · Statisch zwei getrennte Journale. Gleiches Signal nach erstem Append soll fehlende Auflösung ergänzen, andere Nutzlast mit gleichem Schlüssel ablehnen.",
+      "K11": "PASS · Bei weiterhin bestehendem Wait gleicher Schlüssel und Inhalt toleriert, sonst WAIT_SIGNAL_CONFLICT. Bereits aufgelöster Wait kann schon am Lookup scheitern. Normale Guidance setzt nur wartende Stufe pending, keine neue Spec.",
+      "K12": "PASS · my-values/nova-values.yaml 248 verlangt authentisierte Fortsetzung."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Nova-Signal · resume-signal.v2 gegen aktuellen Wait und Erzeugungszeit prüfen. Signaljournal vor wait.resolved, danach Rekonstruktion.",
+    "reverse": "fortgesetzte Stufe · Bei weiterhin bestehendem Wait gleicher Schlüssel und Inhalt toleriert, sonst WAIT_SIGNAL_CONFLICT. Bereits aufgelöster Wait kann schon am Lookup scheitern. Normale Guidance setzt nur wartende Stufe pending, keine neue Spec.",
+    "probe": "Statisch zwei getrennte Journale. Gleiches Signal nach erstem Append soll fehlende Auflösung ergänzen, andere Nutzlast mit gleichem Schlüssel ablehnen.",
+    "expect": "Q5 nach Signal-Append stoppen, identisch fortsetzen, genau ein wait.resolved und ein Folgeversuch. Fremde Kennung WAIT_ISSUER_DENIED."
+  },
+  {
+    "id": "Q1-R05",
+    "owner": "Q1",
+    "ac": "AC-Q1-R05-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A07-P005",
+      "A08-P001"
+    ],
+    "findings": [],
+    "issues": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "recommendations": [
+      "L24"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "46-79"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery.ts",
+        "oid": "c02571c4b1e26a94e730d0d0b889c97d565b4b2e",
+        "package": "A07-P005",
+        "lines": "19-35"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "package": "A07-P005",
+        "lines": "158-179"
+      },
+      {
+        "path": "skills/nova/core/execution/effect-recovery.ts",
+        "oid": "17d7cacdc3c76653d97920d84fb15445b4fe16ad",
+        "package": "A08-P001",
+        "lines": "6-29"
+      }
+    ],
+    "operation": "Cooldown oder Unterbruch → Recovery",
+    "contract": "lifecycle-event.v2. Terminalgrenze vor Replay. Recover ohne Signal nur bei fälliger Frist und geklärten Effekten.",
+    "actual": "Vor Frist RECOVERY_COOLDOWN_NOT_DUE, danach pending. Wait verlangt Signal. Ungeklärte Annahme blockiert, externer Receipt ohne Attempt-Ende verlangt Fortsetzungsentscheid. Lokaler Read mit Receipt von letzter Prüfung ausgenommen.",
+    "verdict": "PASS",
+    "reuse": "KEEP getrennte Wiederaufnahme | Ohne Abgleich droht doppelte Mutation.",
+    "next": "Q5 Empfänger vor/nach Quittung stoppen. Nur bestätigte Fortsetzung, keine doppelte Mutation nach Neustart.",
+    "criteria": {
+      "K01": "PASS · Cooldown oder Unterbruch → Recovery",
+      "K02": "PASS · lifecycle-event.v2. Terminalgrenze vor Replay. Recover ohne Signal nur bei fälliger Frist und geklärten Effekten.",
+      "K03": "PASS · execution/engine-run:46-79 lifecycle/recovery:19-35 lifecycle/recovery-state:158-179 execution/effect-recovery:6-29",
+      "K04": "PASS · KEEP getrennte Wiederaufnahme ",
+      "K05": "PASS ·  Ohne Abgleich droht doppelte Mutation.",
+      "K06": "PASS · Vor Frist RECOVERY_COOLDOWN_NOT_DUE, danach pending. Wait verlangt Signal. Ungeklärte Annahme blockiert, externer Receipt ohne Attempt-Ende verlangt Fortsetzungsentscheid. Lokaler Read mit Receipt von letzter Prüfung ausgenommen.",
+      "K07": "PASS · Vor Frist RECOVERY_COOLDOWN_NOT_DUE, danach pending. Wait verlangt Signal. Ungeklärte Annahme blockiert, externer Receipt ohne Attempt-Ende verlangt Fortsetzungsentscheid. Lokaler Read mit Receipt von letzter Prüfung ausgenommen. Prüffall: Q5 Empfänger vor/nach Quittung stoppen. Nur bestätigte Fortsetzung, keine doppelte Mutation nach Neustart.",
+      "K08": "PASS · Abgleich nur für Run und enthaltene Stufen.",
+      "K09": "PASS · Fälligkeit statt blindem Retry, unterbrochene Versuche zählen.",
+      "K10": "PASS · Statisch Frist davor/danach, offener Wait und akzeptierter Effekt ohne Quittung gegen lokalen Read mit Quittung.",
+      "K11": "PASS · Vor Frist RECOVERY_COOLDOWN_NOT_DUE, danach pending. Wait verlangt Signal. Ungeklärte Annahme blockiert, externer Receipt ohne Attempt-Ende verlangt Fortsetzungsentscheid. Lokaler Read mit Receipt von letzter Prüfung ausgenommen.",
+      "K12": "PASS · Core lifecycle README 45–50 mit externem Abgleich anwenden."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Cooldown oder Unterbruch · lifecycle-event.v2. Terminalgrenze vor Replay. Recover ohne Signal nur bei fälliger Frist und geklärten Effekten.",
+    "reverse": "Recovery · Vor Frist RECOVERY_COOLDOWN_NOT_DUE, danach pending. Wait verlangt Signal. Ungeklärte Annahme blockiert, externer Receipt ohne Attempt-Ende verlangt Fortsetzungsentscheid. Lokaler Read mit Receipt von letzter Prüfung ausgenommen.",
+    "probe": "Statisch Frist davor/danach, offener Wait und akzeptierter Effekt ohne Quittung gegen lokalen Read mit Quittung.",
+    "expect": "Q5 Empfänger vor/nach Quittung stoppen. Nur bestätigte Fortsetzung, keine doppelte Mutation nach Neustart."
+  },
+  {
+    "id": "Q1-R06",
+    "owner": "Q1",
+    "ac": "AC-Q1-R06-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A07-P005"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J04",
+      "J11"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "package": "A08-P002",
+        "lines": "69-85,113-126"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/remediation.ts",
+        "oid": "a9797eed624d10b8eb3f675d6108932d3bb78090",
+        "package": "A07-P005",
+        "lines": "15-58"
+      },
+      {
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "package": "A08-P002",
+        "lines": "20-36,86-102,118-126"
+      }
+    ],
+    "operation": "Persistierte Repair-Anforderung → Status und Fakten nach Invalidierung",
+    "contract": "repair-request.v1. Ziel separat neu einplanen, Anforderer und transitive dependsOn-Nachfolger beider Wurzeln entwerten.",
+    "actual": "join, review, test sortiert erfasst. forge pending, review waiting, other unverändert. Zielerfolg stellt Anforderer wieder an. Alte Artefakte sind damit nicht gelöscht.",
+    "verdict": "PASS",
+    "reuse": "KEEP transitive Hülle | Ohne getrennte Zielbehandlung könnten alte Fakten wieder gelten. Nur tatsächlich konsumierte Abhängigkeiten als harte Kanten.",
+    "next": "Zwei gleichzeitige Anforderer desselben Ziels und erschöpftes Nachprüfbudget testen. Kein konkurrierender Auftrag oder unverifizierter Erfolg.",
+    "criteria": {
+      "K01": "PASS · request_fix → selektive Neuberechnung",
+      "K02": "PASS · repair-request.v1. Ziel separat neu einplanen, Anforderer und transitive dependsOn-Nachfolger beider Wurzeln entwerten.",
+      "K03": "PASS · execution/run-decisions:69-85,113-126 lifecycle/remediation:15-58 execution/pipeline-loop:20-36,86-102,118-126",
+      "K04": "PASS · KEEP transitive Hülle ",
+      "K05": "PASS ·  Ohne getrennte Zielbehandlung könnten alte Fakten wieder gelten. Nur tatsächlich konsumierte Abhängigkeiten als harte Kanten.",
+      "K06": "PASS · join, review, test sortiert erfasst. forge pending, review waiting, other unverändert. Zielerfolg stellt Anforderer wieder an. Alte Artefakte sind damit nicht gelöscht.",
+      "K07": "PASS · join, review, test sortiert erfasst. forge pending, review waiting, other unverändert. Zielerfolg stellt Anforderer wieder an. Alte Artefakte sind damit nicht gelöscht. Prüffall: Zwei gleichzeitige Anforderer desselben Ziels und erschöpftes Nachprüfbudget testen. Kein konkurrierender Auftrag oder unverifizierter Erfolg.",
+      "K08": "PASS · Target-Besitz REPAIR_TARGET_BUSY, keine Änderung fremder Stufen ausserhalb der Hülle.",
+      "K09": "PASS · Versuche bleiben verbraucht. Serielle Kette vergrössert Hülle.",
+      "K10": "PASS · probe.mjs · forge vor review und test, join verbraucht beide, other unabhängig. Erwartet Verlust aller betroffenen facts bei erhaltenem Budget.",
+      "K11": "PASS · join, review, test sortiert erfasst. forge pending, review waiting, other unverändert. Zielerfolg stellt Anforderer wieder an. Alte Artefakte sind damit nicht gelöscht.",
+      "K12": "PASS · repair-retry.md 1–26 ist eine lokale Probe."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "request_fix · repair-request.v1. Ziel separat neu einplanen, Anforderer und transitive dependsOn-Nachfolger beider Wurzeln entwerten.",
+    "reverse": "selektive Neuberechnung · join, review, test sortiert erfasst. forge pending, review waiting, other unverändert. Zielerfolg stellt Anforderer wieder an. Alte Artefakte sind damit nicht gelöscht.",
+    "probe": "probe.mjs · forge vor review und test, join verbraucht beide, other unabhängig. Erwartet Verlust aller betroffenen facts bei erhaltenem Budget.",
+    "expect": "Zwei gleichzeitige Anforderer desselben Ziels und erschöpftes Nachprüfbudget testen. Kein konkurrierender Auftrag oder unverifizierter Erfolg."
+  },
+  {
+    "id": "Q1-R07",
+    "owner": "Q1",
+    "ac": "AC-Q1-R07-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A07-P005"
+    ],
+    "findings": [
+      "S5-A07-P005-F01"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J04"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "package": "A08-P002",
+        "lines": "26-34"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "package": "A07-P005",
+        "lines": "49-70,103-111,146-171"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/remediation.ts",
+        "oid": "a9797eed624d10b8eb3f675d6108932d3bb78090",
+        "package": "A07-P005",
+        "lines": "40-57"
+      }
+    ],
+    "operation": "Abschlussfolge → Replaypräfix",
+    "contract": "lifecycle-event.v2. Live und Replay sollen ab Reparatur dieselbe Gültigkeit sehen.",
+    "actual": "Alte facts erscheinen vorübergehend wieder und verschwinden bei erneuter Projektion. Live zeichnet Geschwister vor Repair auf. Kein Nachweis einer externen Fehlfreigabe.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR Projektionszeitpunkt | Gültigkeit gegen Generation prüfen, damit verspätete Ergebnisse keinen Erfolg vortäuschen.",
+    "next": "Q5 jedes Journalpräfix beider Reihenfolgen neu öffnen. Kein abhängiger Dispatch mit alten Fakten.",
+    "criteria": {
+      "K01": "PASS · Abschlussfolge → Replaypräfix",
+      "K02": "PASS · lifecycle-event.v2. Live und Replay sollen ab Reparatur dieselbe Gültigkeit sehen.",
+      "K03": "PASS · execution/pipeline-loop:26-34 lifecycle/recovery-state:49-70,103-111,146-171 lifecycle/remediation:40-57",
+      "K04": "FINDING · REFACTOR Projektionszeitpunkt ",
+      "K05": "FINDING ·  Gültigkeit gegen Generation prüfen, damit verspätete Ergebnisse keinen Erfolg vortäuschen.",
+      "K06": "FINDING · Alte facts erscheinen vorübergehend wieder und verschwinden bei erneuter Projektion. Live zeichnet Geschwister vor Repair auf. Kein Nachweis einer externen Fehlfreigabe.",
+      "K07": "FINDING · Alte facts erscheinen vorübergehend wieder und verschwinden bei erneuter Projektion. Live zeichnet Geschwister vor Repair auf. Kein Nachweis einer externen Fehlfreigabe. Prüffall: Q5 jedes Journalpräfix beider Reihenfolgen neu öffnen. Kein abhängiger Dispatch mit alten Fakten.",
+      "K08": "PASS · Nur aktuelle Generation entscheidungswirksam zulassen.",
+      "K09": "PASS · Keine Doppelarbeit auf halbfertiger Projektion.",
+      "K10": "PASS · probe.mjs · nach applyRepair altes stage.succeeded des Geschwisters einspielen, anschliessend Repair erneut projizieren. Vollfolge R in A07-P005.",
+      "K11": "FINDING · Alte facts erscheinen vorübergehend wieder und verschwinden bei erneuter Projektion. Live zeichnet Geschwister vor Repair auf. Kein Nachweis einer externen Fehlfreigabe.",
+      "K12": "FINDING · lifecycle/README.md 45–50 um Präfixgrenze ergänzen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Abschlussfolge · lifecycle-event.v2. Live und Replay sollen ab Reparatur dieselbe Gültigkeit sehen.",
+    "reverse": "Replaypräfix · Alte facts erscheinen vorübergehend wieder und verschwinden bei erneuter Projektion. Live zeichnet Geschwister vor Repair auf. Kein Nachweis einer externen Fehlfreigabe.",
+    "probe": "probe.mjs · nach applyRepair altes stage.succeeded des Geschwisters einspielen, anschliessend Repair erneut projizieren. Vollfolge R in A07-P005.",
+    "expect": "Q5 jedes Journalpräfix beider Reihenfolgen neu öffnen. Kein abhängiger Dispatch mit alten Fakten."
+  },
+  {
+    "id": "Q1-R08",
+    "owner": "Q1",
+    "ac": "AC-Q1-R08-A07-P005",
+    "packages": [
+      "A07-P005"
+    ],
+    "findings": [
+      "S5-A07-P005-F02"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J11"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/lifecycle/repair-budget.ts",
+        "oid": "70b69cb0fa657f280741395bb01a5f948f407da8",
+        "package": "A07-P005",
+        "lines": "48-98"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/repair-authorization.ts",
+        "oid": "4260eecf3b0fbeb5c25e4a27fafb48f3d500f77b",
+        "package": "A07-P005",
+        "lines": "6-30"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "package": "A07-P005",
+        "lines": "163-166"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/README.md",
+        "oid": "72d6c3bf6012b7aef5e7716e5c65bc3701a0d677",
+        "package": "A07-P005",
+        "lines": "14-23"
+      }
+    ],
+    "operation": "Reparaturledger → Zusatzfreigabe",
+    "contract": "repair-request.v1 und core.orchestrator.resume. Kategorie vor Zusatzauftrag, Historie und pendingDigest vor Ausführung.",
+    "actual": "allowed, authorize, blocked. Nur passende Orchestrator-ID, Grund, Digest und Historie. failed kann nach Zusatzauftrag blocked werden, anders als README.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Beschreibung | Getrennte Freigabe erhalten, sonst verdeckte Budgeterweiterung.",
+    "next": "Veraltete History muss REPAIR_AUTHORIZATION_STALE liefern. Neue Zustimmung höchstens einmal buchen und nach Replay erneut sperren.",
+    "criteria": {
+      "K01": "PASS · Reparaturledger → Zusatzfreigabe",
+      "K02": "PASS · repair-request.v1 und core.orchestrator.resume. Kategorie vor Zusatzauftrag, Historie und pendingDigest vor Ausführung.",
+      "K03": "PASS · lifecycle/repair-budget:48-98 lifecycle/repair-authorization:6-30 lifecycle/recovery-state:163-166 lifecycle/README.md:14-23",
+      "K04": "PASS · IMPROVE Beschreibung ",
+      "K05": "PASS ·  Getrennte Freigabe erhalten, sonst verdeckte Budgeterweiterung.",
+      "K06": "PASS · allowed, authorize, blocked. Nur passende Orchestrator-ID, Grund, Digest und Historie. failed kann nach Zusatzauftrag blocked werden, anders als README.",
+      "K07": "PASS · allowed, authorize, blocked. Nur passende Orchestrator-ID, Grund, Digest und Historie. failed kann nach Zusatzauftrag blocked werden, anders als README. Prüffall: Veraltete History muss REPAIR_AUTHORIZATION_STALE liefern. Neue Zustimmung höchstens einmal buchen und nach Replay erneut sperren.",
+      "K08": "BLOCKED · Aussteller und Signaltyp gebunden, Identitätsnachweis extern. Lokale Zweigprüfung belegt keine Zielidentität. Vor Übernahme D2 am ausgewählten Ziel mit erlaubter und abgelehnter Rolle prüfen. Keine Live-Freigabe.",
+      "K09": "PASS · Keine unbeschränkte Korrekturschleife.",
+      "K10": "PASS · probe.mjs · Kontingent eins, leeres Ledger, verbraucht, bereits autorisiert. Nach zusätzlichem Auftrag failed am zweiten Entscheider verfolgen.",
+      "K11": "PASS · allowed, authorize, blocked. Nur passende Orchestrator-ID, Grund, Digest und Historie. failed kann nach Zusatzauftrag blocked werden, anders als README.",
+      "K12": "FINDING · README 18 um budgetedRepairDecision ergänzen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Reparaturledger · repair-request.v1 und core.orchestrator.resume. Kategorie vor Zusatzauftrag, Historie und pendingDigest vor Ausführung.",
+    "reverse": "Zusatzfreigabe · allowed, authorize, blocked. Nur passende Orchestrator-ID, Grund, Digest und Historie. failed kann nach Zusatzauftrag blocked werden, anders als README.",
+    "probe": "probe.mjs · Kontingent eins, leeres Ledger, verbraucht, bereits autorisiert. Nach zusätzlichem Auftrag failed am zweiten Entscheider verfolgen.",
+    "expect": "Veraltete History muss REPAIR_AUTHORIZATION_STALE liefern. Neue Zustimmung höchstens einmal buchen und nach Replay erneut sperren."
+  },
+  {
+    "id": "Q1-R09",
+    "owner": "Q1",
+    "ac": "AC-Q1-R09-A09-P012",
+    "packages": [
+      "A09-P012",
+      "A04-P019",
+      "A12-P012",
+      "A03-P009",
+      "A07-P005"
+    ],
+    "findings": [
+      "Q003",
+      "Q005"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "recommendations": [
+      "J11"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012",
+        "lines": "55-85"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-revision.ts",
+        "oid": "84e486fa74ad659648a96ce097d8ff6498078d15",
+        "package": "A04-P019",
+        "lines": "31-39"
+      },
+      {
+        "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+        "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+        "package": "A12-P012",
+        "lines": "14-39,59-69"
+      },
+      {
+        "path": "contracts/pipeline-test-gate/v1/src/gate-decision.ts",
+        "oid": "58be5ebba6b566ca0996afbfe3fee435aa222624",
+        "package": "A03-P009",
+        "lines": "40-50,87-97,115-119"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "86-94"
+      }
+    ],
+    "operation": "Modultest → Korrekturentscheidung",
+    "contract": "test-gate-decision.v2 → stage-result.v2. Q2 entscheidet Evidenz. Q1 routet Ergebnis nur an das deklarierte Modul.",
+    "actual": "Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR Fehlerklasse vor Routing | Fehlende Tests dürfen keine fachfremde Quelländerung auslösen.",
+    "next": "Q2 gleiche Suite gegen geänderte Revision neu ausführen, Altbeleg am Summary ablehnen. Bei Coverage-Lücke Testverantwortlichen statt Forge adressieren.",
+    "criteria": {
+      "K01": "PASS · Modultest → Korrekturentscheidung",
+      "K02": "PASS · test-gate-decision.v2 → stage-result.v2. Q2 entscheidet Evidenz. Q1 routet Ergebnis nur an das deklarierte Modul.",
+      "K03": "PASS · nova/project/compiler:55-85 sdk/src/source-revision:31-39 buster-quality-gate/src/stage:14-39,59-69 v1/src/gate-decision:40-50,87-97,115-119 lifecycle/reducer:86-94",
+      "K04": "FINDING · REFACTOR Fehlerklasse vor Routing ",
+      "K05": "FINDING ·  Fehlende Tests dürfen keine fachfremde Quelländerung auslösen.",
+      "K06": "PASS · Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung.",
+      "K07": "FINDING · Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung. Prüffall: Q2 gleiche Suite gegen geänderte Revision neu ausführen, Altbeleg am Summary ablehnen. Bei Coverage-Lücke Testverantwortlichen statt Forge adressieren.",
+      "K08": "PASS · Run, Revision und erwartete Coverage am Import prüfen.",
+      "K09": "FINDING · Agent standardmässig nach nativem Erfolg, explizit false spart diesen Schritt.",
+      "K10": "PASS · Statisch gleiche Entscheidung failed einmal mit fehlender Pflichtabdeckung und einmal mit Produktfehler. Erwartet unterschiedliche Verantwortliche. Gegenfall execution_error.",
+      "K11": "FINDING · Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung.",
+      "K12": "PASS · Probe gegen Q003/Q005, kein Schluss aus Exitcode."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Modultest · test-gate-decision.v2 → stage-result.v2. Q2 entscheidet Evidenz. Q1 routet Ergebnis nur an das deklarierte Modul.",
+    "reverse": "Korrekturentscheidung · Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung.",
+    "probe": "Statisch gleiche Entscheidung failed einmal mit fehlender Pflichtabdeckung und einmal mit Produktfehler. Erwartet unterschiedliche Verantwortliche. Gegenfall execution_error.",
+    "expect": "Q2 gleiche Suite gegen geänderte Revision neu ausführen, Altbeleg am Summary ablehnen. Bei Coverage-Lücke Testverantwortlichen statt Forge adressieren."
+  },
+  {
+    "id": "Q1-R10",
+    "owner": "Q1",
+    "ac": "AC-Q1-R10-A09-P012",
+    "packages": [
+      "A09-P012",
+      "A12-P012",
+      "A03-P009",
+      "A07-P005"
+    ],
+    "findings": [
+      "Q014",
+      "Q003"
+    ],
+    "issues": [],
+    "recommendations": [
+      "J11"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012",
+        "lines": "44-57"
+      },
+      {
+        "path": "skills/nova/plugins/buster-quality-gate/src/stage.ts",
+        "oid": "18d523c5b080d4ce0aeb2f604ef9d7fbb7753486",
+        "package": "A12-P012",
+        "lines": "27-36"
+      },
+      {
+        "path": "contracts/pipeline-test-gate/v1/src/gate-decision.ts",
+        "oid": "58be5ebba6b566ca0996afbfe3fee435aa222624",
+        "package": "A03-P009",
+        "lines": "44-50"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "86-94"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "package": "A07-P005",
+        "lines": "49-61"
+      }
+    ],
+    "operation": "Finaltest → fehlendes Reparaturziel",
+    "contract": "Projektpipeline v2, final-test ohne on.request_fix. Erwartet stabiler Übergang in Klärung bei unbekanntem Eigentümer.",
+    "actual": "STAGE_REMEDIATION_UNDECLARED vor Zyklusprüfung auch bei null erlaubten Korrekturen. Replay nutzt denselben Reducer. Kein Beleg eines vollendeten Endlaufs.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE explizite Finalentscheidung | Unbekannten Besitzer eskalieren statt Journal unlesbar zu machen.",
+    "next": "Zwei Module, Fehler in erstem. Replay muss dieselbe begründete Zuordnung oder einen lesbaren Wait liefern.",
+    "criteria": {
+      "K01": "PASS · Finaltest → fehlendes Reparaturziel",
+      "K02": "PASS · Projektpipeline v2, final-test ohne on.request_fix. Erwartet stabiler Übergang in Klärung bei unbekanntem Eigentümer.",
+      "K03": "FINDING · project/coverage:44-57 buster-quality-gate/src/stage:27-36 v1/src/gate-decision:44-50 lifecycle/reducer:86-94 lifecycle/recovery-state:49-61",
+      "K04": "PASS · IMPROVE explizite Finalentscheidung ",
+      "K05": "PASS ·  Unbekannten Besitzer eskalieren statt Journal unlesbar zu machen.",
+      "K06": "FINDING · STAGE_REMEDIATION_UNDECLARED vor Zyklusprüfung auch bei null erlaubten Korrekturen. Replay nutzt denselben Reducer. Kein Beleg eines vollendeten Endlaufs.",
+      "K07": "FINDING · STAGE_REMEDIATION_UNDECLARED vor Zyklusprüfung auch bei null erlaubten Korrekturen. Replay nutzt denselben Reducer. Kein Beleg eines vollendeten Endlaufs. Prüffall: Zwei Module, Fehler in erstem. Replay muss dieselbe begründete Zuordnung oder einen lesbaren Wait liefern.",
+      "K08": "PASS · Nur deklarierte Ziele.",
+      "K09": "PASS · Kein Agent vor Besitzerklärung.",
+      "K10": "PASS · probe.mjs · fehlende Zielkante bei request_fix, analog final-test. Statisch gegen Modul mit Ziel und Wiederholung beim Replay.",
+      "K11": "FINDING · STAGE_REMEDIATION_UNDECLARED vor Zyklusprüfung auch bei null erlaubten Korrekturen. Replay nutzt denselben Reducer. Kein Beleg eines vollendeten Endlaufs.",
+      "K12": "PASS · Finalgrenze separat von repair-retry.md behandeln."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Finaltest · Projektpipeline v2, final-test ohne on.request_fix. Erwartet stabiler Übergang in Klärung bei unbekanntem Eigentümer.",
+    "reverse": "fehlendes Reparaturziel · STAGE_REMEDIATION_UNDECLARED vor Zyklusprüfung auch bei null erlaubten Korrekturen. Replay nutzt denselben Reducer. Kein Beleg eines vollendeten Endlaufs.",
+    "probe": "probe.mjs · fehlende Zielkante bei request_fix, analog final-test. Statisch gegen Modul mit Ziel und Wiederholung beim Replay.",
+    "expect": "Zwei Module, Fehler in erstem. Replay muss dieselbe begründete Zuordnung oder einen lesbaren Wait liefern.",
+    "partOf": "Q1-G13"
+  },
+  {
+    "id": "Q1-R11",
+    "owner": "Q1",
+    "ac": "AC-Q1-R11-A22-P112",
+    "packages": [
+      "A22-P112",
+      "A07-P005"
+    ],
+    "findings": [
+      "Q007",
+      "Q004"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "recommendations": [
+      "J11"
+    ],
+    "evidence": [
+      {
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "package": "A22-P112",
+        "lines": "620-639,650-685,695-722"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "86-94"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/remediation.ts",
+        "oid": "a9797eed624d10b8eb3f675d6108932d3bb78090",
+        "package": "A07-P005",
+        "lines": "15-36"
+      }
+    ],
+    "operation": "HTTP-Finalprüfung → letzter Forge",
+    "contract": "HTTP-Definition v2 mit finalen on.request_fix-Werten. Verantwortlicher muss vom betroffenen Modul abhängen.",
+    "actual": "Deklaration für beide forge-b. Tatsächlich stoppen alle vier Finals an maxAttempts 1 und maxRemediationCycles 0 vor Dispatch. Gefahr falscher Zuständigkeit bei blosser Budgeterhöhung.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR gemeinsame Zielbestimmung | Nachweis je Anforderung, Integrationsfehler getrennt.",
+    "next": "A und B vertauschen. Gleiche fachliche Ursache muss denselben Besitzer ergeben.",
+    "criteria": {
+      "K01": "FINDING · HTTP-Finalprüfung → letzter Forge",
+      "K02": "PASS · HTTP-Definition v2 mit finalen on.request_fix-Werten. Verantwortlicher muss vom betroffenen Modul abhängen.",
+      "K03": "FINDING · e2e/run-v2-production-pipeline.mts:620-631,650-672,695-717 lifecycle/reducer:86-94 lifecycle/remediation:15-36",
+      "K04": "PASS · REFACTOR gemeinsame Zielbestimmung ",
+      "K05": "PASS ·  Nachweis je Anforderung, Integrationsfehler getrennt.",
+      "K06": "PASS · Deklaration für beide forge-b. Tatsächlich stoppen alle vier Finals an maxAttempts 1 und maxRemediationCycles 0 vor Dispatch. Gefahr falscher Zuständigkeit bei blosser Budgeterhöhung.",
+      "K07": "PASS · Deklaration für beide forge-b. Tatsächlich stoppen alle vier Finals an maxAttempts 1 und maxRemediationCycles 0 vor Dispatch. Gefahr falscher Zuständigkeit bei blosser Budgeterhöhung. Prüffall: A und B vertauschen. Gleiche fachliche Ursache muss denselben Besitzer ergeben.",
+      "K08": "PASS · Schreibbereich gegen Modul prüfen.",
+      "K09": "PASS · Fehlrouting kostet mindestens einen Planungsentscheid, Laufkosten unbekannt.",
+      "K10": "PASS · Statisch moduleIds=[a,b], Fehler in a oder b. Ziel müsste jeweils Eigentümer sein.",
+      "K11": "FINDING · Deklaration für beide forge-b. Tatsächlich stoppen alle vier Finals an maxAttempts 1 und maxRemediationCycles 0 vor Dispatch. Gefahr falscher Zuständigkeit bei blosser Budgeterhöhung.",
+      "K12": "PASS · Q007 getrennt von Q014 belassen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "HTTP-Finalprüfung · HTTP-Definition v2 mit finalen on.request_fix-Werten. Verantwortlicher muss vom betroffenen Modul abhängen.",
+    "reverse": "Deklaration für beide forge-b. Tatsächlich stoppen alle vier Finals an maxAttempts 1 und maxRemediationCycles 0 vor Dispatch. Gefahr falscher Zuständigkeit bei blosser Budgeterhöhung.",
+    "probe": "Statisch moduleIds=[a,b], Fehler in a oder b. Ziel müsste jeweils Eigentümer sein.",
+    "expect": "A und B vertauschen. Gleiche fachliche Ursache muss denselben Besitzer ergeben.",
+    "partOf": "Q1-G13"
+  },
+  {
+    "id": "Q1-R12",
+    "owner": "Q1",
+    "ac": "AC-Q1-R12-A09-P012",
+    "packages": [
+      "A09-P012",
+      "A09-P003",
+      "A08-P003",
+      "A07-P005"
+    ],
+    "findings": [
+      "Q014"
+    ],
+    "issues": [
+      "DELIVERY-BLUEPRINT-001"
+    ],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/project/source.ts",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012",
+        "lines": "64-66"
+      },
+      {
+        "path": "skills/nova/plugins/blueprint-sync/src/stage.ts",
+        "oid": "389e72cb3ff28d7fb40ac943b6920d95e0533f59",
+        "package": "A09-P003",
+        "lines": "44-63"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "44-52"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005",
+        "lines": "86-94"
+      }
+    ],
+    "operation": "Blueprint-Fehlbestand → Reducer",
+    "contract": "stage-result.v2. Fehlende Steuerdatei muss eine explizite Vorbedingung sperren.",
+    "actual": "Leere Liste passed, echter Fehlbestand request_fix nach Artefakt. Ohne Ziel folgt bei akzeptiertem Resultat dieselbe Ausnahme wie R10.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Vorbedingung | Rückgabe an Spezifikationsbesitzer erhält Diagnose und verhindert voreiligen Forge-Start.",
+    "next": "Fehlende Datei vor und nach Sync simulieren. Kein Forge, stabiler Fehler mit Pfad und eindeutigem Wiederanlauf.",
+    "criteria": {
+      "K01": "PASS · Blueprint-Fehlbestand → Reducer",
+      "K02": "PASS · stage-result.v2. Fehlende Steuerdatei muss eine explizite Vorbedingung sperren.",
+      "K03": "FINDING · project/source:64-66 blueprint-sync/src/stage:44-63 execution/stage-executor:44-52 lifecycle/reducer:86-94",
+      "K04": "PASS · IMPROVE Vorbedingung ",
+      "K05": "PASS ·  Rückgabe an Spezifikationsbesitzer erhält Diagnose und verhindert voreiligen Forge-Start.",
+      "K06": "FINDING · Leere Liste passed, echter Fehlbestand request_fix nach Artefakt. Ohne Ziel folgt bei akzeptiertem Resultat dieselbe Ausnahme wie R10.",
+      "K07": "FINDING · Leere Liste passed, echter Fehlbestand request_fix nach Artefakt. Ohne Ziel folgt bei akzeptiertem Resultat dieselbe Ausnahme wie R10. Prüffall: Fehlende Datei vor und nach Sync simulieren. Kein Forge, stabiler Fehler mit Pfad und eindeutigem Wiederanlauf.",
+      "K08": "PASS · Keine implizite Schreiberweiterung.",
+      "K09": "PASS · Keine automatische Modellkorrektur bei fehlender Eingabe.",
+      "K10": "PASS · Statisch missing=[] gegen einen fehlenden Pfad. Unterscheide defekte Adapterantwort A09 und korrekt gemeldeten Fehlbestand.",
+      "K11": "FINDING · Leere Liste passed, echter Fehlbestand request_fix nach Artefakt. Ohne Ziel folgt bei akzeptiertem Resultat dieselbe Ausnahme wie R10.",
+      "K12": "PASS · Q014 am Blueprint konkretisiert."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Blueprint-Fehlbestand · stage-result.v2. Fehlende Steuerdatei muss eine explizite Vorbedingung sperren.",
+    "reverse": "Reducer · Leere Liste passed, echter Fehlbestand request_fix nach Artefakt. Ohne Ziel folgt bei akzeptiertem Resultat dieselbe Ausnahme wie R10.",
+    "probe": "Statisch missing=[] gegen einen fehlenden Pfad. Unterscheide defekte Adapterantwort A09 und korrekt gemeldeten Fehlbestand.",
+    "expect": "Fehlende Datei vor und nach Sync simulieren. Kein Forge, stabiler Fehler mit Pfad und eindeutigem Wiederanlauf."
+  },
+  {
+    "id": "Q1-R13",
+    "owner": "Q1",
+    "ac": "AC-Q1-R13-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A08-P001"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J12"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine.ts",
+        "oid": "b7d7fac92bb9241401a8b29d8d5779b54f2a7fd0",
+        "package": "A08-P002",
+        "lines": "30-35"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-admin.ts",
+        "oid": "b20a8fefdc8aafd33e7e751211a47f76b25dcb9a",
+        "package": "A08-P001",
+        "lines": "40-79,91-98,118-126"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-snapshots.ts",
+        "oid": "1a1344a8b178f6ce14d6810ed97b9ff0444fee69",
+        "package": "A08-P002",
+        "lines": "49-64"
+      },
+      {
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "package": "A08-P002",
+        "lines": "34-36,57-60"
+      }
+    ],
+    "operation": "Blockade → administrativer Neuversuch",
+    "contract": "reopenBlockedPipelineV2 retry. Für neue Entscheidung authentisierter Principal und Liste, blockierte Stufe, gleiches Graph-Pin, genehmigte Paketkette.",
+    "actual": "Replay prüft vorhandenen Inhalt, Konflikt ADMIN_REOPEN_IDEMPOTENCY_CONFLICT. Bereits verbrauchter Sonderversuch bleibt blocked. Ziel allein wird erneut geöffnet. Upgrade ist kein fachlicher Beleg für erfolgreiche Geschwister.",
+    "verdict": "PASS",
+    "reuse": "KEEP Einmalentscheidung | Bei geändertem Plugin alle von dessen Semantik abhängigen Ergebnisse vor Freigabe prüfen.",
+    "next": "Unterbruch nach neuem Versuch. Kein zweiter Override, administrative_attempt_interrupted im Journal.",
+    "criteria": {
+      "K01": "PASS · Blockade → administrativer Neuversuch",
+      "K02": "PASS · reopenBlockedPipelineV2 retry. Für neue Entscheidung authentisierter Principal und Liste, blockierte Stufe, gleiches Graph-Pin, genehmigte Paketkette.",
+      "K03": "PASS · execution/engine:30-35 execution/engine-admin:40-79,91-98,118-126 execution/engine-snapshots:49-64 execution/run-decisions:34-36,57-60",
+      "K04": "PASS · KEEP Einmalentscheidung ",
+      "K05": "PASS ·  Bei geändertem Plugin alle von dessen Semantik abhängigen Ergebnisse vor Freigabe prüfen.",
+      "K06": "PASS · Replay prüft vorhandenen Inhalt, Konflikt ADMIN_REOPEN_IDEMPOTENCY_CONFLICT. Bereits verbrauchter Sonderversuch bleibt blocked. Ziel allein wird erneut geöffnet. Upgrade ist kein fachlicher Beleg für erfolgreiche Geschwister.",
+      "K07": "PASS · Replay prüft vorhandenen Inhalt, Konflikt ADMIN_REOPEN_IDEMPOTENCY_CONFLICT. Bereits verbrauchter Sonderversuch bleibt blocked. Ziel allein wird erneut geöffnet. Upgrade ist kein fachlicher Beleg für erfolgreiche Geschwister. Prüffall: Unterbruch nach neuem Versuch. Kein zweiter Override, administrative_attempt_interrupted im Journal.",
+      "K08": "PASS · Neuer Akteur muss Issuer sein. Gültige Wiederholung nutzt gespeicherten Beschluss.",
+      "K09": "PASS · Ein Override, weitere nichtterminale Aktion gesperrt.",
+      "K10": "PASS · Statisch gleicher Entscheid erneut, geänderter Inhalt bei gleichem Schlüssel, Unterbruch nach attempt.created.",
+      "K11": "PASS · Replay prüft vorhandenen Inhalt, Konflikt ADMIN_REOPEN_IDEMPOTENCY_CONFLICT. Bereits verbrauchter Sonderversuch bleibt blocked. Ziel allein wird erneut geöffnet. Upgrade ist kein fachlicher Beleg für erfolgreiche Geschwister.",
+      "K12": "PASS · lifecycle README 27 ff., API getrennt von normalem CLI-Signal."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Blockade · reopenBlockedPipelineV2 retry. Für neue Entscheidung authentisierter Principal und Liste, blockierte Stufe, gleiches Graph-Pin, genehmigte Paketkette.",
+    "reverse": "administrativer Neuversuch · Replay prüft vorhandenen Inhalt, Konflikt ADMIN_REOPEN_IDEMPOTENCY_CONFLICT. Bereits verbrauchter Sonderversuch bleibt blocked. Ziel allein wird erneut geöffnet. Upgrade ist kein fachlicher Beleg für erfolgreiche Geschwister.",
+    "probe": "Statisch gleicher Entscheid erneut, geänderter Inhalt bei gleichem Schlüssel, Unterbruch nach attempt.created.",
+    "expect": "Unterbruch nach neuem Versuch. Kein zweiter Override, administrative_attempt_interrupted im Journal."
+  },
+  {
+    "id": "Q1-R14",
+    "owner": "Q1",
+    "ac": "AC-Q1-R14-A08-P001",
+    "packages": [
+      "A08-P001",
+      "A07-P005"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J04"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine-admin.ts",
+        "oid": "b20a8fefdc8aafd33e7e751211a47f76b25dcb9a",
+        "package": "A08-P001",
+        "lines": "69-87,128-136"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/recovery-state.ts",
+        "oid": "aa4e57283bb70622f01385d1654938e9deb08d88",
+        "package": "A07-P005",
+        "lines": "153-156"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/remediation.ts",
+        "oid": "a9797eed624d10b8eb3f675d6108932d3bb78090",
+        "package": "A07-P005",
+        "lines": "40-57"
+      }
+    ],
+    "operation": "Blockade → administrative Reparatur",
+    "contract": "AdministrativeReopenDecision an D, continuation remediation. Deklaration, Restbudget und nichtterminales Ziel erforderlich.",
+    "actual": "ADMIN_REMEDIATION_UNDECLARED bzw. ADMIN_REMEDIATION_BUDGET_EXHAUSTED vor Ausführung. Gültiger Weg schreibt stage.waiting samt repairRequest.",
+    "verdict": "PASS",
+    "reuse": "KEEP gleiche Invalidierung | Keine zweite Admin-Reparaturlogik für Nachfolger.",
+    "next": "Nach stage.waiting neu starten. Ziel einmal pending, betroffene facts entfernt.",
+    "criteria": {
+      "K01": "PASS · Blockade → administrative Reparatur",
+      "K02": "PASS · AdministrativeReopenDecision an D, continuation remediation. Deklaration, Restbudget und nichtterminales Ziel erforderlich.",
+      "K03": "PASS · execution/engine-admin:69-87,128-136 lifecycle/recovery-state:153-156 lifecycle/remediation:40-57",
+      "K04": "PASS · KEEP gleiche Invalidierung ",
+      "K05": "PASS ·  Keine zweite Admin-Reparaturlogik für Nachfolger.",
+      "K06": "PASS · ADMIN_REMEDIATION_UNDECLARED bzw. ADMIN_REMEDIATION_BUDGET_EXHAUSTED vor Ausführung. Gültiger Weg schreibt stage.waiting samt repairRequest.",
+      "K07": "PASS · ADMIN_REMEDIATION_UNDECLARED bzw. ADMIN_REMEDIATION_BUDGET_EXHAUSTED vor Ausführung. Gültiger Weg schreibt stage.waiting samt repairRequest. Prüffall: Nach stage.waiting neu starten. Ziel einmal pending, betroffene facts entfernt.",
+      "K08": "PASS · Nur administrative Entscheidung wie R13.",
+      "K09": "PASS · Verbraucht Reparaturzyklus.",
+      "K10": "PASS · Statisch passendes Ziel gegen fremde ID und erschöpftes Budget.",
+      "K11": "PASS · ADMIN_REMEDIATION_UNDECLARED bzw. ADMIN_REMEDIATION_BUDGET_EXHAUSTED vor Ausführung. Gültiger Weg schreibt stage.waiting samt repairRequest.",
+      "K12": "PASS · lifecycle README 27 ff. und R07 beachten."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Blockade · AdministrativeReopenDecision an D, continuation remediation. Deklaration, Restbudget und nichtterminales Ziel erforderlich.",
+    "reverse": "administrative Reparatur · ADMIN_REMEDIATION_UNDECLARED bzw. ADMIN_REMEDIATION_BUDGET_EXHAUSTED vor Ausführung. Gültiger Weg schreibt stage.waiting samt repairRequest.",
+    "probe": "Statisch passendes Ziel gegen fremde ID und erschöpftes Budget.",
+    "expect": "Nach stage.waiting neu starten. Ziel einmal pending, betroffene facts entfernt."
+  },
+  {
+    "id": "Q1-R15",
+    "owner": "Q1",
+    "ac": "AC-Q1-R15-A08-P001",
+    "packages": [
+      "A08-P001",
+      "A08-P002"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J02"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine-admin.ts",
+        "oid": "b20a8fefdc8aafd33e7e751211a47f76b25dcb9a",
+        "package": "A08-P001",
+        "lines": "41-46,91-95,106-116"
+      },
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "46-50"
+      }
+    ],
+    "operation": "Blockade → administrativer Abbruch",
+    "contract": "AdministrativeReopenDecision an D, continuation cancel. Kein Paketwechsel.",
+    "actual": "stage.cancelled und run.cancelled per appendOnce. Upgrade abgewiesen. Normales Recover stoppt an Terminalgrenze.",
+    "verdict": "PASS",
+    "reuse": "KEEP expliziter Abbruch | Prozessbereinigung zusätzlich quittieren.",
+    "next": "Nach erstem Append unterbrechen, Beschluss erneut liefern. Genau ein terminaler Run und kein neuer Auftrag.",
+    "criteria": {
+      "K01": "PASS · Blockade → administrativer Abbruch",
+      "K02": "PASS · AdministrativeReopenDecision an D, continuation cancel. Kein Paketwechsel.",
+      "K03": "PASS · execution/engine-admin:41-46,91-95,106-116 execution/engine-run:46-50",
+      "K04": "PASS · KEEP expliziter Abbruch ",
+      "K05": "PASS ·  Prozessbereinigung zusätzlich quittieren.",
+      "K06": "PASS · stage.cancelled und run.cancelled per appendOnce. Upgrade abgewiesen. Normales Recover stoppt an Terminalgrenze.",
+      "K07": "PASS · stage.cancelled und run.cancelled per appendOnce. Upgrade abgewiesen. Normales Recover stoppt an Terminalgrenze. Prüffall: Nach erstem Append unterbrechen, Beschluss erneut liefern. Genau ein terminaler Run und kein neuer Auftrag.",
+      "K08": "PASS · Wie R13, nur blockierte Stufe.",
+      "K09": "PASS · Kein neuer Versuch.",
+      "K10": "PASS · Statisch cancel ohne und mit Upgrade. Erwartet terminale Entscheidung ohne neuen Worker.",
+      "K11": "PASS · stage.cancelled und run.cancelled per appendOnce. Upgrade abgewiesen. Normales Recover stoppt an Terminalgrenze.",
+      "K12": "PASS · Nicht mit extern bestätigtem Job-Ende gleichsetzen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Blockade · AdministrativeReopenDecision an D, continuation cancel. Kein Paketwechsel.",
+    "reverse": "administrativer Abbruch · stage.cancelled und run.cancelled per appendOnce. Upgrade abgewiesen. Normales Recover stoppt an Terminalgrenze.",
+    "probe": "Statisch cancel ohne und mit Upgrade. Erwartet terminale Entscheidung ohne neuen Worker.",
+    "expect": "Nach erstem Append unterbrechen, Beschluss erneut liefern. Genau ein terminaler Run und kein neuer Auftrag."
+  },
+  {
+    "id": "Q1-R16",
+    "owner": "Q1",
+    "ac": "AC-Q1-R16-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A08-P003"
+    ],
+    "findings": [
+      "S5-A08-P002-F01",
+      "S4-A08-P001-F01",
+      "S6-R5-B02"
+    ],
+    "issues": [
+      "DOC-AP08-EFFECT-RECONCILIATION-002"
+    ],
+    "recommendations": [
+      "J02"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/engine-run.ts",
+        "oid": "8cbeab01a0e9df8ad70eaeea2c363239f62df5a4",
+        "package": "A08-P002",
+        "lines": "36-43"
+      },
+      {
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "package": "A08-P002",
+        "lines": "20-35,76-84"
+      },
+      {
+        "path": "skills/nova/core/execution/stage-executor.ts",
+        "oid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+        "package": "A08-P003",
+        "lines": "119-144"
+      },
+      {
+        "path": "skills/nova/core/execution/run-mutation.ts",
+        "oid": "505a3a34266a83ff7d0c6ecf2e47ca41ee9ca585",
+        "package": "A08-P002",
+        "lines": "7-20"
+      }
+    ],
+    "operation": "Laufender Versuch → Abbruch und Sperrende",
+    "contract": "AbortSignal und lifecycle-event.v2. Vor erneuter Entscheidung müssen alte Wirkungen geklärt sein.",
+    "actual": "Abort fordert Ende an. Promise.race bestätigt es nicht. Bei Ablehnung kann finally die Sperre vor Ende des Geschwisters freigeben. Zwei Commits im separaten Repair-Test, keine Live-Hochrechnung.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR Abbruchquittung | Generation sperren und Empfänger abgleichen, sonst doppelte Wirkung.",
+    "next": "Q5 verzögert zweite Wirkung über Lockende. Kein neuer Dispatch bis Ergebnis oder bestätigter Beendigung, genau ein Commit.",
+    "criteria": {
+      "K01": "PASS · Laufender Versuch → Abbruch und Sperrende",
+      "K02": "PASS · AbortSignal und lifecycle-event.v2. Vor erneuter Entscheidung müssen alte Wirkungen geklärt sein.",
+      "K03": "PASS · execution/engine-run:36-43 execution/pipeline-loop:20-35,76-84 execution/stage-executor:119-144 execution/run-mutation:7-20",
+      "K04": "PASS · REFACTOR Abbruchquittung ",
+      "K05": "PASS ·  Generation sperren und Empfänger abgleichen, sonst doppelte Wirkung.",
+      "K06": "FINDING · Abort fordert Ende an. Promise.race bestätigt es nicht. Bei Ablehnung kann finally die Sperre vor Ende des Geschwisters freigeben. Zwei Commits im separaten Repair-Test, keine Live-Hochrechnung.",
+      "K07": "PASS · Abort fordert Ende an. Promise.race bestätigt es nicht. Bei Ablehnung kann finally die Sperre vor Ende des Geschwisters freigeben. Zwei Commits im separaten Repair-Test, keine Live-Hochrechnung. Prüffall: Q5 verzögert zweite Wirkung über Lockende. Kein neuer Dispatch bis Ergebnis oder bestätigter Beendigung, genau ein Commit.",
+      "K08": "BLOCKED · Ausstehende Schreiber vor Besitzerwechsel abgrenzen. Lokale Zweigprüfung belegt keine Zielidentität. Vor Übernahme D2 am ausgewählten Ziel mit erlaubter und abgelehnter Rolle prüfen. Keine Live-Freigabe.",
+      "K09": "FINDING · 60 s Lock mit 20 s Erneuerung ersetzt keine Ausführungsfrist.",
+      "K10": "PASS · Statisch geordneter Abbruch gegen frühe Promise.all-Ablehnung mit langsamem Geschwister. AC1 A08-P002 und getrennt S6-R5-B02 als Laufbelege.",
+      "K11": "FINDING · Abort fordert Ende an. Promise.race bestätigt es nicht. Bei Ablehnung kann finally die Sperre vor Ende des Geschwisters freigeben. Zwei Commits im separaten Repair-Test, keine Live-Hochrechnung.",
+      "K12": "PASS · my-values/nova-values.yaml 250,260 beachten."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Laufender Versuch · AbortSignal und lifecycle-event.v2. Vor erneuter Entscheidung müssen alte Wirkungen geklärt sein.",
+    "reverse": "Abbruch und Sperrende · Abort fordert Ende an. Promise.race bestätigt es nicht. Bei Ablehnung kann finally die Sperre vor Ende des Geschwisters freigeben. Zwei Commits im separaten Repair-Test, keine Live-Hochrechnung.",
+    "probe": "Statisch geordneter Abbruch gegen frühe Promise.all-Ablehnung mit langsamem Geschwister. AC1 A08-P002 und getrennt S6-R5-B02 als Laufbelege.",
+    "expect": "Q5 verzögert zweite Wirkung über Lockende. Kein neuer Dispatch bis Ergebnis oder bestätigter Beendigung, genau ein Commit."
+  },
+  {
+    "id": "Q1-R17",
+    "owner": "Q1",
+    "ac": "AC-Q1-R17-A11-P007",
+    "packages": [
+      "A11-P007",
+      "A11-P008"
+    ],
+    "findings": [
+      "S4-A11-P008-F01",
+      "S5-A11-P016-F03"
+    ],
+    "issues": [
+      "DELIVERY-CACHE-001"
+    ],
+    "recommendations": [
+      "J15"
+    ],
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+        "oid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+        "package": "A11-P007",
+        "lines": "580-614"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-content-cache.ts",
+        "oid": "8c871bace24f143379b5c5783d0e2a836fee9787",
+        "package": "A11-P008",
+        "lines": "4-12,80-99,141-190"
+      }
+    ],
+    "operation": "Review-Einheit → Cache oder Modell",
+    "contract": "review-content-cache.v1/v2. Einheit, Policy, Protokoll, Modell, Laufzeitidentität und Evidenzversion müssen passen.",
+    "actual": "Miss-Anzahlen 2/0/1/2. Echter Aufrufer prüft zusätzlich Wiederverwendbarkeit und Runtime. Checkpoint und Endwert können auseinanderfallen, siehe Probe. Zusatzprobe lieferte live 2, beim erneuten Lesen 1.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE selektiver Cache | Identische Einheit nicht erneut beauftragen, Abweichung vor Freigabe sperren.",
+    "next": "Q2 wiederholt mit echtem Reviewer und widersprechender Antwort. Gleicher Endwert oder expliziter Konflikt, nie zwei gültige Werte.",
+    "criteria": {
+      "K01": "PASS · Review-Einheit → Cache oder Modell",
+      "K02": "PASS · review-content-cache.v1/v2. Einheit, Policy, Protokoll, Modell, Laufzeitidentität und Evidenzversion müssen passen.",
+      "K03": "PASS · review/src/repository-audit-stage:580-614 review/src/review-content-cache:4-12,80-99,141-190",
+      "K04": "PASS · IMPROVE selektiver Cache ",
+      "K05": "PASS ·  Identische Einheit nicht erneut beauftragen, Abweichung vor Freigabe sperren.",
+      "K06": "FINDING · Miss-Anzahlen 2/0/1/2. Echter Aufrufer prüft zusätzlich Wiederverwendbarkeit und Runtime. Checkpoint und Endwert können auseinanderfallen, siehe Probe.",
+      "K07": "PASS · Miss-Anzahlen 2/0/1/2. Echter Aufrufer prüft zusätzlich Wiederverwendbarkeit und Runtime. Checkpoint und Endwert können auseinanderfallen, siehe Probe. Zusatzprobe lieferte live 2, beim erneuten Lesen 1. Prüffall: Q2 wiederholt mit echtem Reviewer und widersprechender Antwort. Gleicher Endwert oder expliziter Konflikt, nie zwei gültige Werte.",
+      "K08": "PASS · Keine Übernahme eines fremden Profils.",
+      "K09": "PASS · Miss-Auswahl gemessen, Modellanzahl offen.",
+      "K10": "PASS · probe.mjs · zwei Einheiten, identisch, eine geändert, Modell geändert. Zusatzprobe widersprüchlicher Checkpoint und Endwert, erwartet Ablehnung.",
+      "K11": "FINDING · Miss-Anzahlen 2/0/1/2. Echter Aufrufer prüft zusätzlich Wiederverwendbarkeit und Runtime. Checkpoint und Endwert können auseinanderfallen, siehe Probe.",
+      "K12": "PASS · J15 nur für wiederverwendbare Einheiten."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Node 24.24.0, isolierte Funktionen und statischer Vergleich",
+    "forward": "Review-Einheit · review-content-cache.v1/v2. Einheit, Policy, Protokoll, Modell, Laufzeitidentität und Evidenzversion müssen passen.",
+    "reverse": "Cache oder Modell · Miss-Anzahlen 2/0/1/2. Echter Aufrufer prüft zusätzlich Wiederverwendbarkeit und Runtime. Checkpoint und Endwert können auseinanderfallen, siehe Probe.",
+    "probe": "probe.mjs · zwei Einheiten, identisch, eine geändert, Modell geändert. Zusatzprobe widersprüchlicher Checkpoint und Endwert, erwartet Ablehnung.",
+    "expect": "Q2 wiederholt mit echtem Reviewer und widersprechender Antwort. Gleicher Endwert oder expliziter Konflikt, nie zwei gültige Werte."
+  },
+  {
+    "id": "Q1-R18",
+    "owner": "Q1",
+    "ac": "AC-Q1-R18-A16-P005",
+    "packages": [
+      "A16-P005"
+    ],
+    "findings": [
+      "S4-A16-P005-F02"
+    ],
+    "issues": [
+      "DELIVERY-COST-001"
+    ],
+    "recommendations": [
+      "J09"
+    ],
+    "evidence": [
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw.ts",
+        "oid": "853ad143f2bac3de014476245e3c2b8a87b30b9b",
+        "package": "A16-P005",
+        "lines": "276-307"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-session.ts",
+        "oid": "34ab90ad2ee0daff9e9dbc22d747834b09a08f04",
+        "package": "A16-P005",
+        "lines": "84-93,124-131"
+      }
+    ],
+    "operation": "Sitzungshistorie → Modellnachweis bei Wiederanschluss",
+    "contract": "OpenClaw an D. Transportgeneration und Modellinhalt getrennt. Tatsächliches Modell für erneute Nutzung nachweisen.",
+    "actual": "Abweichung abgelehnt. Leere Modellmenge lässt Sollmodell in Identität einfliessen. Übereinstimmung im Anschluss beweist keine beobachtete Ausführung.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Herkunft | Bei fehlendem Ist-Modell Evidenz offen halten, Transportrotation separat.",
+    "next": "Q5 verlorene Antwort und Anschluss ohne Modell. Kein doppelter Start und keine fingierte Modellbestätigung.",
+    "criteria": {
+      "K01": "PASS · Dispatch → wiederangeschlossene Sitzung",
+      "K02": "FINDING · OpenClaw an D. Transportgeneration und Modellinhalt getrennt. Tatsächliches Modell für erneute Nutzung nachweisen.",
+      "K03": "PASS · runtime-dispatch/src/openclaw:276-307 runtime-dispatch/src/openclaw-session:84-93,124-131",
+      "K04": "PASS · IMPROVE Herkunft ",
+      "K05": "PASS ·  Bei fehlendem Ist-Modell Evidenz offen halten, Transportrotation separat.",
+      "K06": "PASS · Abweichung abgelehnt. Leere Modellmenge lässt Sollmodell in Identität einfliessen. Übereinstimmung im Anschluss beweist keine beobachtete Ausführung.",
+      "K07": "FINDING · Abweichung abgelehnt. Leere Modellmenge lässt Sollmodell in Identität einfliessen. Übereinstimmung im Anschluss beweist keine beobachtete Ausführung. Prüffall: Q5 verlorene Antwort und Anschluss ohne Modell. Kein doppelter Start und keine fingierte Modellbestätigung.",
+      "K08": "PASS · Verifizierte Session und Run-ID erforderlich.",
+      "K09": "PASS · Transportversuch getrennt von Modellaufrufen zählen.",
+      "K10": "PASS · Statisch abweichendes gemeldetes Modell gegen fehlendes Modell beim Anschluss.",
+      "K11": "FINDING · Abweichung abgelehnt. Leere Modellmenge lässt Sollmodell in Identität einfliessen. Übereinstimmung im Anschluss beweist keine beobachtete Ausführung.",
+      "K12": "PASS · S4-A16-P005-F02 beim Jobwechsel mitführen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Dispatch · OpenClaw an D. Transportgeneration und Modellinhalt getrennt. Tatsächliches Modell für erneute Nutzung nachweisen.",
+    "reverse": "wiederangeschlossene Sitzung · Abweichung abgelehnt. Leere Modellmenge lässt Sollmodell in Identität einfliessen. Übereinstimmung im Anschluss beweist keine beobachtete Ausführung.",
+    "probe": "Statisch abweichendes gemeldetes Modell gegen fehlendes Modell beim Anschluss.",
+    "expect": "Q5 verlorene Antwort und Anschluss ohne Modell. Kein doppelter Start und keine fingierte Modellbestätigung."
+  },
+  {
+    "id": "Q1-R19",
+    "owner": "Q1",
+    "ac": "AC-Q1-R19-A15-P016",
+    "packages": [
+      "A15-P016",
+      "A15-P004",
+      "A15-P005"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J07"
+    ],
+    "evidence": [
+      {
+        "path": "skills/prism/server/agent-job-runner.mjs",
+        "oid": "dc0a18303475ab3ea30295446143f5db61e403cf",
+        "package": "A15-P016",
+        "lines": "29-50"
+      },
+      {
+        "path": "skills/prism/control/agent-jobs.ts",
+        "oid": "16b4ae902913d38fb6671d36e9e816c383f167fa",
+        "package": "A15-P004",
+        "lines": "32-53,57-69"
+      },
+      {
+        "path": "skills/prism/control/project-status.ts",
+        "oid": "4568edde3ab1425b94ddd320b9e40cd2c3c2996c",
+        "package": "A15-P005",
+        "lines": "5-12"
+      }
+    ],
+    "operation": "Prism-Claim → needs_nova und Status",
+    "contract": "Prism agent_job an D, worker-attempt-result.v2. Ergebnisbindung oder ungeklärte Wirkung.",
+    "actual": "Claim 16 Minuten. Ablauf beim Abgleich oder nicht ausreichendes Ergebnis führt zu needs_nova und sperrt dieselbe Session. Status projiziert aktuelle Designrunde. Kein Nova-Core-Wait.",
+    "verdict": "PASS",
+    "reuse": "KEEP explizit ungeklärt | Sonst Doppelstart bei Antwortverlust.",
+    "next": "Q5 Claim verstreichen lassen, Status lesen und gleichzeitigen Claim prüfen. Kein neuer Auftrag derselben Session.",
+    "criteria": {
+      "K01": "PASS · Prism-Claim → needs_nova und Status",
+      "K02": "PASS · Prism agent_job an D, worker-attempt-result.v2. Ergebnisbindung oder ungeklärte Wirkung.",
+      "K03": "PASS · server/agent-job-runner.mjs:29-50 control/agent-jobs:32-53,57-69 control/project-status:5-12",
+      "K04": "PASS · KEEP explizit ungeklärt ",
+      "K05": "PASS ·  Sonst Doppelstart bei Antwortverlust.",
+      "K06": "PASS · Claim 16 Minuten. Ablauf beim Abgleich oder nicht ausreichendes Ergebnis führt zu needs_nova und sperrt dieselbe Session. Status projiziert aktuelle Designrunde. Kein Nova-Core-Wait.",
+      "K07": "PASS · Claim 16 Minuten. Ablauf beim Abgleich oder nicht ausreichendes Ergebnis führt zu needs_nova und sperrt dieselbe Session. Status projiziert aktuelle Designrunde. Kein Nova-Core-Wait. Prüffall: Q5 Claim verstreichen lassen, Status lesen und gleichzeitigen Claim prüfen. Kein neuer Auftrag derselben Session.",
+      "K08": "BLOCKED · Fence und Ergebnisbindung prüfen. Lokale Zweigprüfung belegt keine Zielidentität. Vor Übernahme D2 am ausgewählten Ziel mit erlaubter und abgelehnter Rolle prüfen. Keine Live-Freigabe.",
+      "K09": "PASS · Keine blinde Wiederholung nach Zeitablauf.",
+      "K10": "PASS · Statisch gültiges Ergebnis mit Beleg gegen Ablauf ohne Antwort und fehlendes Ergebnis.",
+      "K11": "PASS · Claim 16 Minuten. Ablauf beim Abgleich oder nicht ausreichendes Ergebnis führt zu needs_nova und sperrt dieselbe Session. Status projiziert aktuelle Designrunde. Kein Nova-Core-Wait.",
+      "K12": "PASS · Statusmeldung project-status.ts 5 fordert Abgleich."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Prism-Claim · Prism agent_job an D, worker-attempt-result.v2. Ergebnisbindung oder ungeklärte Wirkung.",
+    "reverse": "needs_nova und Status · Claim 16 Minuten. Ablauf beim Abgleich oder nicht ausreichendes Ergebnis führt zu needs_nova und sperrt dieselbe Session. Status projiziert aktuelle Designrunde. Kein Nova-Core-Wait.",
+    "probe": "Statisch gültiges Ergebnis mit Beleg gegen Ablauf ohne Antwort und fehlendes Ergebnis.",
+    "expect": "Q5 Claim verstreichen lassen, Status lesen und gleichzeitigen Claim prüfen. Kein neuer Auftrag derselben Session."
+  },
+  {
+    "id": "Q1-R20",
+    "owner": "Q1",
+    "ac": "AC-Q1-R20-A15-P016",
+    "packages": [
+      "A15-P016",
+      "A15-P004"
+    ],
+    "findings": [],
+    "issues": [],
+    "recommendations": [
+      "J07"
+    ],
+    "evidence": [
+      {
+        "path": "skills/prism/server/agent-reconciliation-routes.ts",
+        "oid": "35834cc0da04ac6cd8685b17b3576b7968a611fa",
+        "package": "A15-P016",
+        "lines": "7-33"
+      },
+      {
+        "path": "skills/prism/control/agent-reconciliation.ts",
+        "oid": "e315c7a0e97c701a217ba7320ecea0e9dea0b273",
+        "package": "A15-P004",
+        "lines": "19-65"
+      },
+      {
+        "path": "skills/prism/control/agent-jobs.ts",
+        "oid": "16b4ae902913d38fb6671d36e9e816c383f167fa",
+        "package": "A15-P004",
+        "lines": "43-53"
+      }
+    ],
+    "operation": "Prism-Entscheidung → erneute Zulassung",
+    "contract": "retry-confirmed-no-effect an D. Nova bestätigt beendete wirkungslose Ausführung, gleiche Quelle, Fence, Digest und Evidenz.",
+    "actual": "Bei Freigabe prior_attempt archiviert, accepted und Versuch +1. Replay bei gleicher Entscheidung. SOURCE_CHANGED, SESSION_BUSY oder COMMITTED_RESULT sperren. Lesbare Evidenz ist keine automatische fachliche Bestätigung.",
+    "verdict": "PASS",
+    "reuse": "KEEP ausdrücklicher Entscheid | Neue Quelle braucht eigenen Auftrag.",
+    "next": "D2 und Q5 prüfen echte Identität, Antwortverlust nach Commit und konkurrierende Session. Genau ein zusätzlicher Versuch, alter Fence ungültig.",
+    "criteria": {
+      "K01": "PASS · Prism-Entscheidung → erneute Zulassung",
+      "K02": "PASS · retry-confirmed-no-effect an D. Nova bestätigt beendete wirkungslose Ausführung, gleiche Quelle, Fence, Digest und Evidenz.",
+      "K03": "PASS · server/agent-reconciliation-routes:7-33 control/agent-reconciliation:19-65 control/agent-jobs:43-53",
+      "K04": "PASS · KEEP ausdrücklicher Entscheid ",
+      "K05": "PASS ·  Neue Quelle braucht eigenen Auftrag.",
+      "K06": "PASS · Bei Freigabe prior_attempt archiviert, accepted und Versuch +1. Replay bei gleicher Entscheidung. SOURCE_CHANGED, SESSION_BUSY oder COMMITTED_RESULT sperren. Lesbare Evidenz ist keine automatische fachliche Bestätigung.",
+      "K07": "PASS · Bei Freigabe prior_attempt archiviert, accepted und Versuch +1. Replay bei gleicher Entscheidung. SOURCE_CHANGED, SESSION_BUSY oder COMMITTED_RESULT sperren. Lesbare Evidenz ist keine automatische fachliche Bestätigung. Prüffall: D2 und Q5 prüfen echte Identität, Antwortverlust nach Commit und konkurrierende Session. Genau ein zusätzlicher Versuch, alter Fence ungültig.",
+      "K08": "BLOCKED · Dedizierter Nova-Peer. Keine Selbstfreigabe durch Agent. Lokale Zweigprüfung belegt keine Zielidentität. Vor Übernahme D2 am ausgewählten Ziel mit erlaubter und abgelehnter Rolle prüfen. Keine Live-Freigabe.",
+      "K09": "PASS · Erneuter Claim erst nach Abgleich.",
+      "K10": "PASS · Statisch gleiche Entscheidung zweimal gegen geänderte Revision, Konkurrenz und bereits gespeichertes Ergebnis.",
+      "K11": "PASS · Bei Freigabe prior_attempt archiviert, accepted und Versuch +1. Replay bei gleicher Entscheidung. SOURCE_CHANGED, SESSION_BUSY oder COMMITTED_RESULT sperren. Lesbare Evidenz ist keine automatische fachliche Bestätigung.",
+      "K12": "PASS · AC15-4-R ergänzend, keine Übertragung auf allgemeine Pipeline."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Prism-Entscheidung · retry-confirmed-no-effect an D. Nova bestätigt beendete wirkungslose Ausführung, gleiche Quelle, Fence, Digest und Evidenz.",
+    "reverse": "erneute Zulassung · Bei Freigabe prior_attempt archiviert, accepted und Versuch +1. Replay bei gleicher Entscheidung. SOURCE_CHANGED, SESSION_BUSY oder COMMITTED_RESULT sperren. Lesbare Evidenz ist keine automatische fachliche Bestätigung.",
+    "probe": "Statisch gleiche Entscheidung zweimal gegen geänderte Revision, Konkurrenz und bereits gespeichertes Ergebnis.",
+    "expect": "D2 und Q5 prüfen echte Identität, Antwortverlust nach Commit und konkurrierende Session. Genau ein zusätzlicher Versuch, alter Fence ungültig."
+  },
+  {
+    "id": "Q1-R21",
+    "owner": "Q1",
+    "ac": "AC-Q1-R21-A08-P002",
+    "packages": [
+      "A08-P002",
+      "A06-P002",
+      "A09-P011"
+    ],
+    "findings": [
+      "Q005"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "recommendations": [],
+    "evidence": [
+      {
+        "path": "skills/nova/core/execution/run-decisions.ts",
+        "oid": "2d6c86ddf09fc04957b6e37a3576e9fe4e06e3b4",
+        "package": "A08-P002",
+        "lines": "105-118"
+      },
+      {
+        "path": "skills/nova/core/execution/pipeline-loop.ts",
+        "oid": "5a6dc9e642a4e38f305ce14921b4a10c14482aba",
+        "package": "A08-P002",
+        "lines": "86-94,132-144"
+      },
+      {
+        "path": "skills/nova/core/cli.ts",
+        "oid": "08700f001afa73dadf523e1c48e6fdfd9e206cf5",
+        "package": "A06-P002",
+        "lines": "69-80"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "package": "A09-P011",
+        "lines": "120-156"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/stage.ts",
+        "oid": "c087c38c6e00a5936587e045ba0f3ca2baf3fbe7",
+        "package": "A09-P011",
+        "lines": "11-18"
+      }
+    ],
+    "operation": "Stufenstatus → Laufabschluss",
+    "contract": "pipeline-definition.v2 und optional delivery-manifest.v3. Q1 schliesst Laufstatus, Q2 fachliche Abnahme, Q5 Belegaufbewahrung.",
+    "actual": "Core akzeptiert skipped und unbenutztes Ziel, normale Lücke genügt nicht. Projekt-Summary prüft separat Revision, Run, Coverage und Decision-Digest. Abweichung blockiert. Exit 0 belegt keine externe Lieferung.",
+    "verdict": "PASS",
+    "reuse": "KEEP getrennte Abschlussprüfung | Pflichtstufe nur bei nachgewiesener Anwendbarkeit auslassen.",
+    "next": "Q2 alte Suite bei neuer Revision einspeisen. Keine Freigabe, project_summary.invalid_evidence, neuer Nachweis erforderlich.",
+    "criteria": {
+      "K01": "PASS · Stufenstatus → Laufabschluss",
+      "K02": "PASS · pipeline-definition.v2 und optional delivery-manifest.v3. Q1 schliesst Laufstatus, Q2 fachliche Abnahme, Q5 Belegaufbewahrung.",
+      "K03": "PASS · execution/run-decisions:105-118 execution/pipeline-loop:86-94,132-144 nova/core/cli:69-80 project-summary/src/summary:120-156 project-summary/src/stage:11-18",
+      "K04": "PASS · KEEP getrennte Abschlussprüfung ",
+      "K05": "PASS ·  Pflichtstufe nur bei nachgewiesener Anwendbarkeit auslassen.",
+      "K06": "PASS · Core akzeptiert skipped und unbenutztes Ziel, normale Lücke genügt nicht. Projekt-Summary prüft separat Revision, Run, Coverage und Decision-Digest. Abweichung blockiert. Exit 0 belegt keine externe Lieferung.",
+      "K07": "PASS · Core akzeptiert skipped und unbenutztes Ziel, normale Lücke genügt nicht. Projekt-Summary prüft separat Revision, Run, Coverage und Decision-Digest. Abweichung blockiert. Exit 0 belegt keine externe Lieferung. Prüffall: Q2 alte Suite bei neuer Revision einspeisen. Keine Freigabe, project_summary.invalid_evidence, neuer Nachweis erforderlich.",
+      "K08": "PASS · Run-gebundene Belege, keine selbstgemeldeten Zähler.",
+      "K09": "PASS · Kein erneutes Modell für deterministische Prüfung.",
+      "K10": "PASS · Statisch skipped und ungenutztes reines Reparaturziel gegen offene normale Stufe. Im Projekt alte quality.sourceRevision gegen aktuelle.",
+      "K11": "PASS · Core akzeptiert skipped und unbenutztes Ziel, normale Lücke genügt nicht. Projekt-Summary prüft separat Revision, Run, Coverage und Decision-Digest. Abweichung blockiert. Exit 0 belegt keine externe Lieferung.",
+      "K12": "PASS · CLI 69–80 und A13 getrennt lesen."
+    },
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
+    "forward": "Stufenstatus · pipeline-definition.v2 und optional delivery-manifest.v3. Q1 schliesst Laufstatus, Q2 fachliche Abnahme, Q5 Belegaufbewahrung.",
+    "reverse": "Laufabschluss · Core akzeptiert skipped und unbenutztes Ziel, normale Lücke genügt nicht. Projekt-Summary prüft separat Revision, Run, Coverage und Decision-Digest. Abweichung blockiert. Exit 0 belegt keine externe Lieferung.",
+    "probe": "Statisch skipped und ungenutztes reines Reparaturziel gegen offene normale Stufe. Im Projekt alte quality.sourceRevision gegen aktuelle.",
+    "expect": "Q2 alte Suite bei neuer Revision einspeisen. Keine Freigabe, project_summary.invalid_evidence, neuer Nachweis erforderlich."
+  }
+]

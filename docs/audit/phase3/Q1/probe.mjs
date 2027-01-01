@@ -62,3 +62,11 @@ async function run(b,model='m'){
 for(const [b,m,n] of [['b','m',2],['b','m',0],['b2','m',1],['b2','m2',2]])assert.equal((await run(b,m)).misses,n)
 assert.deepEqual(calls,[['a','b'],['b'],['a','b']])
 console.log(JSON.stringify({graph:digest(stages),wait:wait.waitId,invalidated:req.invalidatedStageIds,calls}))
+const unit={id:'c',digest:h('c')}
+const divergent=await runWithReviewCache([unit],identity,store,async (_,checkpoint)=>{
+ await checkpoint('c',{value:1})
+ return new Map([['c',{value:2}]])
+},()=>true,profile)
+const again=await runWithReviewCache([unit],identity,store,async()=>assert.fail(),()=>true,profile)
+assert.deepEqual([divergent.values.get('c').value,again.values.get('c').value],[2,1])
+console.log('Checkpoint: live 2, cache 1')
