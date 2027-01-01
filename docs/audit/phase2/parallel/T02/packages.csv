@@ -1,0 +1,9 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A24-P005,A24,Artefakte · spikes/prism/mobile-editor,1,2840,100659,ARTIFACT,1,REVIEWED,A01 A22 A23,K01-K12,A24-P005.md,T02 status.json
+A24-P008,A24,Artefakte · spikes/prism/puck-adapter,1,3125,109825,ARTIFACT,1,REVIEWED,A01 A22 A23,K01-K12,A24-P008.md,T02 status.json
+A24-P011,A24,spikes/prism/mobile-editor,5,59,1872,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,A24-P011.md,T02 status.json
+A24-P012,A24,spikes/prism/mobile-editor/src,2,123,5823,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,A24-P012.md,T02 status.json
+A24-P013,A24,spikes/prism/mobile-editor/tests,1,53,2800,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,A24-P013.md,T02 status.json
+A24-P017,A24,spikes/prism/puck-adapter,2,38,779,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,A24-P017.md,T02 status.json
+A24-P018,A24,spikes/prism/puck-adapter/src,2,196,7919,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,A24-P018.md,T02 status.json
+A24-P019,A24,spikes/prism/puck-adapter/tests,1,95,3676,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,A24-P019.md,T02 status.json

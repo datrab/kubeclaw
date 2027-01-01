@@ -1,0 +1,2 @@
+issue_id,source_status,first_area,audit_link,architecture_B,remaining_check
+PRISM-SPIKE-BROWSER-PATH-001,open,A24,A24-P005.md K12 / A24-P011.md K11–12 / A24-P013.md,D Mobile wählt über Playwright 1.66.0 Build 1259. T04-A23-P080-F02 bleibt Referenz für die alte Vorgabe.,Originalshell 1259 bereitstellen und alle zwölf Fälle mit verify bestätigen. Preview-Isolation separat durch T03 prüfen.
