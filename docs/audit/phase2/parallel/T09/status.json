@@ -27,7 +27,7 @@
       ],
       "blocked": [],
       "questions": [
-        "Grenze und Restfrage. Welche Kontaktstelle und welche reale Verifikationsstufe werden verbindlich vereinbart? Keine Live-, Zeit- oder Versionsfreigabe. Beispiele für Chartentwicklung und die explizite Warnung zum Clean-Cluster erhalten."
+        "Welcher Einstieg und welche Kontaktwege werden aktuell betrieben?"
       ],
       "evidence_commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
       "review": {
@@ -35,7 +35,13 @@
         "commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
         "result": "CROSS_CHECKED",
         "scope": "5 OIDs, 24 Kriterien und 5 Befundverweise. Ausgabeschema, 39 Vorgänge und vier Lint-ENV-Fälle reproduziert. Helm, Deployment und Wiederherstellung statisch."
-      }
+      },
+      "findings": [
+        "T09-A23-P001-F01",
+        "T09-A23-P001-F02",
+        "T09-A23-P001-F03",
+        "T09-A23-P001-F04"
+      ]
     },
     {
       "id": "A23-P011",
@@ -57,7 +63,7 @@
       ],
       "blocked": [],
       "questions": [
-        "IMPROVE. Eine ID-Tabelle aus dem heutigen Markdown prüfen, die alte Importliste nach Vertragsabgleich ablösen. Bestehende negative Retirement-Probe behalten. Kosten sind die Zuordnung der bisherigen Ledger-Zusagen, die blosse Änderung des Dateinamens deckt diese nicht ab. Restfrage ist der Besitzer der noch ungeklärten D-110–113-Entscheidungen."
+        "Welche Entscheidungen werden nach dem Rückbau weiter maschinell geprüft?"
       ],
       "evidence_commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
       "review": {
@@ -65,7 +71,11 @@
         "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
         "result": "CROSS_CHECKED",
         "scope": "6 OIDs, 36 Kriterien, 5 Befunde. P037 457 Namen, 894 Zuordnungen, 651 Literaltreffer und 16 verschobene Referenzen reproduziert. Timeout, Retention, Legacy-Rückbau, fehlende Traceability-Datei, Transport- und Browseridentität bestätigt. Keine historische Neugenerierung oder Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P011-F01",
+        "T09-A23-P011-F02"
+      ]
     },
     {
       "id": "A23-P020",
@@ -86,14 +96,20 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Referenz soll aus den Pluginmanifesten gepflegt werden?"
+      ],
       "evidence_commit": "b0440587d2f77583f44da0e43e874650b6325709",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "b0440587d2f77583f44da0e43e874650b6325709",
         "result": "CROSS_CHECKED",
         "scope": "Alle GitHub-Patches bytegleich. Katalog, Helm-Render und Kontexte sowie Provider- und Fehlergenerator geprüft. Keine Ausführung im Cluster, keine Qualifikation für Chart 91.9.0."
-      }
+      },
+      "findings": [
+        "T09-A23-P020-F01",
+        "T09-A23-P020-F02"
+      ]
     },
     {
       "id": "A23-P024",
@@ -114,14 +130,19 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Soll der Transport-Default Teil der Katalogdarstellung sein?"
+      ],
       "evidence_commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
         "result": "CROSS_CHECKED",
         "scope": "6 OIDs, 36 Kriterien, 5 Befunde. P037 457 Namen, 894 Zuordnungen, 651 Literaltreffer und 16 verschobene Referenzen reproduziert. Timeout, Retention, Legacy-Rückbau, fehlende Traceability-Datei, Transport- und Browseridentität bestätigt. Keine historische Neugenerierung oder Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P024-F01"
+      ]
     },
     {
       "id": "A23-P030",
@@ -142,14 +163,19 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Fehlermeldungen gehören in den aktuellen Reader?"
+      ],
       "evidence_commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
         "result": "CROSS_CHECKED",
         "scope": "3 OIDs, 24 Kriterien, 2 Befunde und Q021. 93/121 Aktionen, Schnitt 51 bzw. 91, Kontrollgruppen 72/38/90/2. SPIRE 7/7 und ENOENT reproduziert. Link statisch, synthetische Mutation nicht wiederholt."
-      }
+      },
+      "findings": [
+        "T09-A23-P030-F01"
+      ]
     },
     {
       "id": "A23-P037",
@@ -170,14 +196,20 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Stelle pflegt die Prozessverträge für Retention und Release-Scope?"
+      ],
       "evidence_commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
         "result": "CROSS_CHECKED",
         "scope": "6 OIDs, 36 Kriterien, 5 Befunde. P037 457 Namen, 894 Zuordnungen, 651 Literaltreffer und 16 verschobene Referenzen reproduziert. Timeout, Retention, Legacy-Rückbau, fehlende Traceability-Datei, Transport- und Browseridentität bestätigt. Keine historische Neugenerierung oder Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P037-F01",
+        "T09-A23-P037-F02"
+      ]
     },
     {
       "id": "A23-P042",
@@ -198,14 +230,20 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Nachweise sollen die historischen Imageprüfungen ersetzen?"
+      ],
       "evidence_commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
         "result": "CROSS_CHECKED",
         "scope": "Alle fünf GitHub-Patches bytegleich. 7 OIDs, 24 Kriterien und vier Befunde. 818 Schlüssel, Identitätskonflikt, 26/26 Lint-Diff, Stale-Check, drei Control-Tests, Override, Port/Limit sowie beide Knip-Blobs reproduziert. Keine Live- oder vollständige Release-Prüfung."
-      }
+      },
+      "findings": [
+        "T09-A23-P042-F01",
+        "T09-A23-P042-F02"
+      ]
     },
     {
       "id": "A23-P053",
@@ -226,14 +264,19 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Betriebsprobe ist für die Freigabe je Szenario verbindlich?"
+      ],
       "evidence_commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "2f118d00df8ed6ccb62da61420c71bfc0d2396d6",
         "result": "CROSS_CHECKED",
         "scope": "5 OIDs, 24 Kriterien und 5 Befundverweise. Ausgabeschema, 39 Vorgänge und vier Lint-ENV-Fälle reproduziert. Helm, Deployment und Wiederherstellung statisch."
-      }
+      },
+      "findings": [
+        "T09-A23-P053-F01"
+      ]
     },
     {
       "id": "A23-P075",
@@ -254,14 +297,21 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welcher Installationscheck und Initialisierungsweg gelten heute?"
+      ],
       "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
         "result": "CROSS_CHECKED",
         "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P075-F01",
+        "T09-A23-P075-F02",
+        "T09-A23-P075-F03"
+      ]
     },
     {
       "id": "A23-P084",
@@ -282,14 +332,21 @@
         "PASS"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Pflichtknoten und Lint-Belege verlangt die Workflow-Abnahme?"
+      ],
       "evidence_commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
         "result": "CROSS_CHECKED",
         "scope": "An ead285e8 Workflow-Syntax, Matrix und Verifikationsgrenzen geprüft. L91 am Folgecommit berichtigt und gegen D nachgeprüft. Keine Wiederholung der Worker-Tests."
-      }
+      },
+      "findings": [
+        "T09-A23-P084-F01",
+        "T09-A23-P084-F02",
+        "T09-A23-P084-F03"
+      ]
     },
     {
       "id": "A23-P094",
@@ -310,14 +367,22 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Go-Version und welche Eingaben gelten bei Wiederverwendung?"
+      ],
       "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
         "result": "CROSS_CHECKED",
         "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P094-F01",
+        "T09-A23-P094-F02",
+        "T09-A23-P094-F03",
+        "T09-A23-P094-F04"
+      ]
     },
     {
       "id": "A23-P095",
@@ -338,14 +403,21 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche der historischen Discovery-Verbraucher werden noch benötigt?"
+      ],
       "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
         "result": "CROSS_CHECKED",
         "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P095-F01",
+        "T09-A23-P095-F02",
+        "T09-A23-P095-F03"
+      ]
     },
     {
       "id": "A23-P096",
@@ -366,14 +438,19 @@
         "PASS"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Beobachtungen bleiben historische Fixtures?"
+      ],
       "evidence_commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "ead285e8cf1bb668df0569b8b11f0c92414dbd4e",
         "result": "CROSS_CHECKED",
         "scope": "Acht Patches geprüft. P094 alle 24 Eingaben, P095 alle 554 Zuordnungen, FamilyClaw, Installationsbeispiele, Prism und Probe39 nachgeprüft. Keine Live-Ausführung."
-      }
+      },
+      "findings": [
+        "T09-A23-P096-F01"
+      ]
     },
     {
       "id": "A23-P108",
@@ -394,14 +471,19 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Katalogeingaben werden weitergeführt?"
+      ],
       "evidence_commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "2be13e5c002f1ac6409d7cfb1a6feb6d421b9a68",
         "result": "CROSS_CHECKED",
         "scope": "3 OIDs, 24 Kriterien, 2 Befunde und Q021. 93/121 Aktionen, Schnitt 51 bzw. 91, Kontrollgruppen 72/38/90/2. SPIRE 7/7 und ENOENT reproduziert. Link statisch, synthetische Mutation nicht wiederholt."
-      }
+      },
+      "findings": [
+        "T09-A23-P108-F01"
+      ]
     },
     {
       "id": "A23-P119",
@@ -422,14 +504,20 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Welche Lint-Projektion ist für den Reader verbindlich?"
+      ],
       "evidence_commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c550ea3af664f865b27084b20a83ebfa19ae9691",
         "result": "CROSS_CHECKED",
         "scope": "Alle fünf GitHub-Patches bytegleich. 7 OIDs, 24 Kriterien und vier Befunde. 818 Schlüssel, Identitätskonflikt, 26/26 Lint-Diff, Stale-Check, drei Control-Tests, Override, Port/Limit sowie beide Knip-Blobs reproduziert. Keine Live- oder vollständige Release-Prüfung."
-      }
+      },
+      "findings": [
+        "T09-A23-P119-F01",
+        "T09-A23-P119-F02"
+      ]
     },
     {
       "id": "A23-P123",
@@ -450,14 +538,20 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Wie unterscheidet der Leser Archivchart 91.4.0 und GitOps 91.9.0?"
+      ],
       "evidence_commit": "b0440587d2f77583f44da0e43e874650b6325709",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "b0440587d2f77583f44da0e43e874650b6325709",
         "result": "CROSS_CHECKED",
         "scope": "Alle GitHub-Patches bytegleich. Katalog, Helm-Render und Kontexte sowie Provider- und Fehlergenerator geprüft. Keine Ausführung im Cluster, keine Qualifikation für Chart 91.9.0."
-      }
+      },
+      "findings": [
+        "T09-A23-P123-F01",
+        "T09-A23-P123-F02"
+      ]
     },
     {
       "id": "A23-P133",
@@ -478,15 +572,65 @@
         "FINDING"
       ],
       "blocked": [],
-      "questions": [],
+      "questions": [
+        "Wer prüft neue Provider und Fehlerklassen vor der Publikation?"
+      ],
       "evidence_commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "6b790c0e1095039c209239686532c704ea5fc2f3",
         "result": "CROSS_CHECKED",
         "scope": "Generatoren an b0440587 geprüft. Korrektur L307 am Folgecommit erneut gegen D geprüft. Keine Veröffentlichung."
-      }
+      },
+      "findings": [
+        "T09-A23-P133-F01",
+        "T09-A23-P133-F02",
+        "T09-A23-P133-F03",
+        "T09-A23-P133-F04"
+      ]
     }
   ],
-  "next_step": "Unabhängige Schlussprüfung"
+  "next_step": "Unabhängige Schlussprüfung",
+  "summary": {
+    "files": 59,
+    "packages": 17,
+    "units": 38,
+    "lines": 28856,
+    "criteria": {
+      "PASS": 100,
+      "FINDING": 103,
+      "N/A": 1
+    },
+    "findings": {
+      "P2": 21,
+      "P3": 17
+    }
+  },
+  "authors": {
+    "alpha": [
+      "001",
+      "020",
+      "030",
+      "053",
+      "094",
+      "108"
+    ],
+    "beta": [
+      "011",
+      "024",
+      "042",
+      "075",
+      "095",
+      "119"
+    ],
+    "root": [
+      "037",
+      "084",
+      "096",
+      "123",
+      "133"
+    ],
+    "supplement": "Hauptagent vervollständigte P094 und P095 nach OID-Abgleich. Drei Subagenten gestartet, unabhängiger Prüfer /root/review ohne Autorenrolle."
+  },
+  "limits": "Fachlicher Audit an D, keine Live- oder Betriebsfreigabe. Keine Produktänderung, Nova-Ausführung oder Infrastruktur. S6–S8 separat, keine neue Bewertung von Vorgängern. Fragen sind Folgeentscheidungen, keine Aufträge."
 }
