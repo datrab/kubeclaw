@@ -368,7 +368,7 @@
       }
     }
   ],
-  "next": "Unabhängige Gesamtprüfung am vollständigen Stand.",
+  "next": "T03 abgeschlossen. Anhalten. Keine Konsolidierung oder Folgephase.",
   "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
   "coverage": {
     "packages": 12,
@@ -410,5 +410,14 @@
     "review": "Unabhängige Paket- und Gesamtprüfung. Keine Autorenschaft."
   },
   "limits": "Keine Produktänderungen, Nova-Ausführungen, Live-Pipeline oder Betriebsabnahme. Altes API-Inventar an D nicht vollständig erzeugbar. Go-Operationen textuell gegengeprüft, kein erfolgreicher Go-Parserlauf. Drei N/A siehe P040 K09 und P088 K06/K09.",
-  "registers": "REVIEWED in CSV bezeichnet die abgeschlossene Inhaltsprüfung. CROSS_CHECKED und Zuordnung zum unveränderten Belegcommit in packages dieses Status."
+  "registers": "REVIEWED in CSV bezeichnet die abgeschlossene Inhaltsprüfung. CROSS_CHECKED und Zuordnung zum unveränderten Belegcommit in packages dieses Status.",
+  "final_review": {
+    "reviewer": "/root/review",
+    "commit": "4917000bdef82360b482ab695c40b6ff768a9a99",
+    "result": "CROSS_CHECKED",
+    "scope": "17 GitHub-Dateien, 12 Berichte und Registerzeilen unverändert gegenüber fünf Belegcommits. 29 D-OIDs, 43 Einheiten, 119755 Zeilen, 6790448 Bytes. 144 K, 79 PASS, 62 FINDING, 3 begründete N/A, 0 BLOCKED. 18 Befunde, 9 P2, 8 P3, 1 P4. P040 K09 und P088 K06/K09 bestätigt. P130 referenziert P098-F02.",
+    "repeated": "P098 32 Abschnitte, 391 D-Pfade, 19/27 Adapter, 194 Observer-Stopps, 892/915 Shell-Sinks, 0/95 npm. P102 3/21, P106 20/26, P130 22/22. P066 15 gleiche und 11 geänderte OpenClaw-Paare korrigiert und erneut bestätigt.",
+    "limits": "Keine vollständige Wiederholung aller Unterrezepte oder 313 Upstream-Spannen, keine Last- oder Live-Prüfung, kein Go-AST-Gesamtlauf. Keine Betriebsfreigabe.",
+    "objections": []
+  }
 }
