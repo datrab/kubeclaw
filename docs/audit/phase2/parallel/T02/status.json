@@ -245,7 +245,7 @@
       }
     }
   ],
-  "next_step": "Unabhängige Gesamtabschlussprüfung des T02-Standes.",
+  "next_step": "T02 abgeschlossen. Anhalten. Keine zentrale Freigabe.",
   "counts": {
     "packages": 8,
     "files": 15,
@@ -263,11 +263,18 @@
   },
   "limits": "P011 K11 offen. Shell 1259 nicht lokal, CDN 403. Zwölf Fälle auf Ersatz-Chromium 158 über zwei Läufe, Stylesheet-Hinweis offen. Puck 6/6 in Vitest, kein Nachweis realer Ereignisfolgen. Keine Live-, CI-, Deployment- oder zentrale Übernahmefreigabe.",
   "continuity": "Temporäre Umgebung nach acht alternativen Browserfällen ausgefallen. Arbeitskopien aus D wiederhergestellt, Tablet separat 4/4. AC017-C neu ausgeführt. Kein Prüfer ausgefallen.",
-  "next": "Unabhängige Gesamtabschlussprüfung des T02-Standes.",
+  "next": "T02 abgeschlossen. Anhalten. Keine zentrale Freigabe.",
   "register_review": {
     "reviewer": "/root/review",
     "commit": "52565d484a028fa922c81635fdd1e66e14e8ed55",
     "result": "CROSS_CHECKED",
     "scope": "15 Inventarzeilen, 8 Pakete, 10 neue Befunde und ein Vorgang. Korrektur von T02-A24-P013-F02 auf AC-T02-013-B und Querformatprofil bestätigt. Übrige Belege unverändert."
+  },
+  "final_review": {
+    "reviewer": "/root/review",
+    "commit": "9df0f198f800c7367e35e5ed711b0eb6b31eb921",
+    "result": "CROSS_CHECKED",
+    "scope": "Alle acht Berichte und vier Register unverändert zu den geprüften Ständen. Nur 13 Dateien unter T02 geändert. 8 Pakete, 15 Dateien, 8 Einheiten, 6529 Zeilen, 233353 Bytes. 96 Urteile mit Status abgeglichen, 65 PASS, 30 FINDING, 1 BLOCKED, 0 N/A. Zehn neue Befunde, sieben P2 und drei P3.",
+    "limits": "P011 K11 offen. Shell 1259 nicht lokal, CDN 403. Zwölf Fälle auf Ersatz-Chromium 158 über zwei Läufe, Stylesheet-Hinweis offen. Puck 6/6 in Vitest, kein Nachweis realer Ereignisfolgen. Keine Live-, CI-, Deployment- oder zentrale Übernahmefreigabe."
   }
 }
