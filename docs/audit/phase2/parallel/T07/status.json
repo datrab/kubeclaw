@@ -39,7 +39,13 @@
         "scope": "8 OIDs, 3 Einheiten, 36 K und 6 Findings. Gzip, 597 Mitglieder, Digest/Kürzung, 305 GVK, ENOENT→0, 4 Vendor-Tests, Helm show chart 5/5, GitOps und S5/T06. Keine neue externe Beschaffung, kein Rollout, nicht alle Snapshot-Feldableitungen erneut."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P004.md"
+        "Wie wird der CRD-Cache nach einer fehlgeschlagenen Registrierung erneut aufgebaut?"
+      ],
+      "report_sha256": "facf5df95b1d71423b8c34613d785f4278b1bba17445a823aa58a96ce2e8136d",
+      "findings": [
+        "T07-A23-P004-F01",
+        "T07-A23-P004-F02",
+        "T07-A23-P004-F03"
       ]
     },
     {
@@ -69,7 +75,11 @@
         "scope": "8 OIDs, 3 Einheiten, 36 K und 6 Findings. Gzip, 597 Mitglieder, Digest/Kürzung, 305 GVK, ENOENT→0, 4 Vendor-Tests, Helm show chart 5/5, GitOps und S5/T06. Keine neue externe Beschaffung, kein Rollout, nicht alle Snapshot-Feldableitungen erneut."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P005.md"
+        "Welche Frist erhält die lokale Chartprüfung einschliesslich Abbruch des Kindprozesses?"
+      ],
+      "report_sha256": "aa68d1b4ef0b3ab786e8e491a33856dd8ca64d7ebb4d9826caa2d8db5f48b06e",
+      "findings": [
+        "T07-A23-P005-F01"
       ]
     },
     {
@@ -99,7 +109,12 @@
         "scope": "8 OIDs, 3 Einheiten, 36 K und 6 Findings. Gzip, 597 Mitglieder, Digest/Kürzung, 305 GVK, ENOENT→0, 4 Vendor-Tests, Helm show chart 5/5, GitOps und S5/T06. Keine neue externe Beschaffung, kein Rollout, nicht alle Snapshot-Feldableitungen erneut."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P008.md"
+        "Welche getrennten SPIRE-CRD-Stände braucht die Offline-Dokumentation für Shell und GitOps?"
+      ],
+      "report_sha256": "ec11c4bd96a072e67cbd01fe089b744ca2e9dd7ef5aa1b51d40d427be99ef49f",
+      "findings": [
+        "T07-A23-P008-F01",
+        "T07-A23-P008-F02"
       ]
     },
     {
@@ -129,7 +144,12 @@
         "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P022.md"
+        "Wie wird der Katalog nach Schema- und Teständerungen im selben Änderungsschritt geprüft?"
+      ],
+      "report_sha256": "23c24e75d4a9df32990fdab026c6ddd90993927c90b1caca229b9f3f5a143e44",
+      "findings": [
+        "T07-A23-P022-F01",
+        "T07-A23-P022-F02"
       ]
     },
     {
@@ -159,7 +179,12 @@
         "scope": "36 K, 3 OIDs, 7 Einheiten, drei Findings. 1045→1115, 265 Änderungen und sechs INVALID, ZIP gegen SHA und 542 Sätze, Serviceauswahl und Browserdiagnose bestätigt. Kein neuer Download, Scan, HTTP-Gesamtlauf oder Livepfad."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P026.md"
+        "Wie werden die sechs INVALID-Fälle vor Regeneration fachlich eingeordnet?"
+      ],
+      "report_sha256": "1358a3d84ec479f9b998becf992ce09c85530e3571777e3780ca0f9666997207",
+      "findings": [
+        "T07-A23-P026-F01",
+        "T07-A23-P026-F02"
       ]
     },
     {
@@ -189,7 +214,11 @@
         "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P034.md"
+        "Welche Application-Version wird bei der nächsten SMB-Aktualisierung als Quelle verwendet?"
+      ],
+      "report_sha256": "b51ec8ca061a1473a7d08861a844ba2ca9ae18a69310a5a41239fbb4d2d82eb0",
+      "findings": [
+        "T07-A23-P034-F01"
       ]
     },
     {
@@ -219,7 +248,11 @@
         "scope": "5 OIDs, 2 Einheiten, 24 K. Renderer Defaults und Ablehnung, 159 Zeilen und 141 Anker, 39 Status-IDs, Regeneration, ENOENT 15/15 und korrigiert grün 15/15. Kein historischer Fullbuild oder Live/CI, keine Wiederholung aller historischen Einzelverweise."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P036.md"
+        "Wird der historische Endpunktvergleich weiter benötigt oder nur sein Datenbestand?"
+      ],
+      "report_sha256": "d5fd986366ab9ff41738eb89d14b50ec3e90e094d3d7ea66fe893bb0c6a92d73",
+      "findings": [
+        "T07-A23-P036-F01"
       ]
     },
     {
@@ -249,7 +282,12 @@
         "scope": "16 Dateien und 24 K. P052 Nachtrag zu API-Schema, Pfad und gemeinsamem Validator. P058 beide Receipts, vier Retentionszuordnungen, Versionen, Override und Ablehnungen bestätigt. Nicht alle 120 historischen Hashvergleiche und Schlüsselnachweise erneut."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P052.md"
+        "Wie werden API-Receipt und erlaubte Signierschemata sowie die verschobenen Statusdaten abgeglichen?"
+      ],
+      "report_sha256": "94e6564885dc2e4956fc1b5d494d51d2eb7f047034e9470185d29b195b0cb5fa",
+      "findings": [
+        "T07-A23-P052-F01",
+        "T07-A23-P052-F02"
       ]
     },
     {
@@ -279,8 +317,10 @@
         "scope": "36 K, 3 OIDs, 7 Einheiten, drei Findings. 1045→1115, 265 Änderungen und sechs INVALID, ZIP gegen SHA und 542 Sätze, Serviceauswahl und Browserdiagnose bestätigt. Kein neuer Download, Scan, HTTP-Gesamtlauf oder Livepfad."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P055.md"
-      ]
+        "Kein offener Übertragungsfehler. Eine heutige Imagebewertung braucht eigene aktuelle Belege."
+      ],
+      "report_sha256": "a7bb681b1dc25a8dff2e0c8f3c4b56f1e728d5a4dbff2284a754f616d90eac00",
+      "findings": []
     },
     {
       "id": "A23-P057",
@@ -309,7 +349,11 @@
         "scope": "36 K, 3 OIDs, 7 Einheiten, drei Findings. 1045→1115, 265 Änderungen und sechs INVALID, ZIP gegen SHA und 542 Sätze, Serviceauswahl und Browserdiagnose bestätigt. Kein neuer Download, Scan, HTTP-Gesamtlauf oder Livepfad."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P057.md"
+        "Sollen beide beschriebenen Fälle auch über den HTTP-Listener qualifiziert werden?"
+      ],
+      "report_sha256": "d144453d0c606bb48308eec6fb728ac045d1fed95343b33b7b4c68643bd65177",
+      "findings": [
+        "T07-A23-P057-F01"
       ]
     },
     {
@@ -339,7 +383,11 @@
         "scope": "16 Dateien und 24 K. P052 Nachtrag zu API-Schema, Pfad und gemeinsamem Validator. P058 beide Receipts, vier Retentionszuordnungen, Versionen, Override und Ablehnungen bestätigt. Nicht alle 120 historischen Hashvergleiche und Schlüsselnachweise erneut."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P058.md"
+        "Wo liegen die signierten Originale und der zeitlich zugehörige Prüfbeleg?"
+      ],
+      "report_sha256": "48507207a89e0954c39d45eb057339ce4c89dd846668ccf42ee00f5a1aee69bb",
+      "findings": [
+        "T07-A23-P058-F01"
       ]
     },
     {
@@ -369,7 +417,12 @@
         "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Grenzen und Folgefragen siehe A23-P073.md"
+        "Wie bleiben getrennte Runtime- und Ops-Versionen im Operatorindex aktuell?"
+      ],
+      "report_sha256": "512673b5e4c294fba6f4be6d28ae74ac0d82825f4d82ce0506c3b76cc8ab238e",
+      "findings": [
+        "T07-A23-P073-F01",
+        "T07-A23-P073-F02"
       ]
     },
     {
@@ -399,24 +452,45 @@
         "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Restfrage ist die tatsächlich freigegebene Engine samt Dump- und Restore-Clients. Nur im passenden isolierten Wiederherstellungstest qualifizieren."
+        "Welche Engine und welche Clients sind gemeinsam für den nächsten Restore qualifiziert?"
+      ],
+      "report_sha256": "e61a07105bd8b18679b7ce9db5742e6c09324ee63e8e092d594bbf465e7fd67d",
+      "findings": [
+        "T07-A23-P079-F01"
       ]
     },
     {
       "id": "A23-P105",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P105.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "cbcb02059136fd2496e4bf5e3e7950e9cf84ee4f",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "cbcb02059136fd2496e4bf5e3e7950e9cf84ee4f",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs, 8 Einheiten, 36 K und zwei Findings. Beide Helm-Versionen, RECIPE_DRIFT und Teilcache, neun Typverteilungen und Joins, alle 3271 eigenen Pfade, doppelte und fehlende Identitäten, 245 Duplikate in 28 Deployment-Feldern und 86 Selektoren bestätigt. Keine externe Upstream-Semantikprüfung, kein Cluster oder vollständiger CLI-Erfolg."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Wie wird die vollständige kalte Registrierung nach Anpassung des Adapterrezepts belegt?"
+      ],
+      "report_sha256": "ec1d8d153324fd7e57fefe56566d78e62632788aee002c651d8882e4bb745961",
+      "findings": [
+        "T07-A23-P105-F01"
       ]
     },
     {
@@ -446,42 +520,80 @@
         "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Restfrage ist die künftige Pflege des manuellen Generators. Erst nach fachlicher Neuzuordnung der Hashes und Chartstände beide Läufe wiederholen. Keine Live-, Rollout- oder API-Abnahme."
+        "Welche manuell aufgerufenen Modi bleiben unterstützt und wie werden die 91 betroffenen Felder neu gebunden?"
+      ],
+      "report_sha256": "353a83845ba81a0aa16250502aa1914d68fb87e54d7de5b2f52f47f91ab841c1",
+      "findings": [
+        "T07-A23-P109-F01",
+        "T07-A23-P109-F02",
+        "T07-A23-P109-F03"
       ]
     },
     {
       "id": "A23-P113",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P113.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "cbcb02059136fd2496e4bf5e3e7950e9cf84ee4f",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "cbcb02059136fd2496e4bf5e3e7950e9cf84ee4f",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs, 8 Einheiten, 36 K und zwei Findings. Beide Helm-Versionen, RECIPE_DRIFT und Teilcache, neun Typverteilungen und Joins, alle 3271 eigenen Pfade, doppelte und fehlende Identitäten, 245 Duplikate in 28 Deployment-Feldern und 86 Selektoren bestätigt. Keine externe Upstream-Semantikprüfung, kein Cluster oder vollständiger CLI-Erfolg."
       },
       "open_questions": [
-        "Prüfung ausstehend"
+        "Bleiben Fallidentitäten und unterschiedliche Claims nach einer Belegbereinigung erhalten?"
+      ],
+      "report_sha256": "aac6a65fd34fe50b3c52d16a7437be19eae121836875103a59c1e6a08fd1ca37",
+      "findings": [
+        "T07-A23-P113-F01"
       ]
     },
     {
       "id": "A23-P114",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "A23-P114.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "evidence_commit": null,
+      "evidence_commit": "cbcb02059136fd2496e4bf5e3e7950e9cf84ee4f",
       "review": {
         "reviewer": "qa",
-        "commit": null,
-        "result": null,
-        "scope": null
+        "commit": "cbcb02059136fd2496e4bf5e3e7950e9cf84ee4f",
+        "result": "CROSS_CHECKED",
+        "scope": "4 OIDs, 8 Einheiten, 36 K und zwei Findings. Beide Helm-Versionen, RECIPE_DRIFT und Teilcache, neun Typverteilungen und Joins, alle 3271 eigenen Pfade, doppelte und fehlende Identitäten, 245 Duplikate in 28 Deployment-Feldern und 86 Selektoren bestätigt. Keine externe Upstream-Semantikprüfung, kein Cluster oder vollständiger CLI-Erfolg."
       },
       "open_questions": [
-        "Prüfung ausstehend"
-      ]
+        "Welche Pfade selektiert der Gesamtgenerator nach Korrektur der vorgelagerten Fehler?"
+      ],
+      "report_sha256": "8e868e2970714745b3504f6479c90fa4c584a3f9b1a8f5b206b8093848c6b4e9",
+      "findings": []
     },
     {
       "id": "A23-P128",
@@ -510,9 +622,33 @@
         "scope": "29 OIDs und 72 K, SPIRE-Korrektur bestätigt. 12 Plugin-Identitäten, vier fehlende Felder, SMB 1.20.4, Katalog, AX41, Cache-Duplikat, Serverversion und Prism 3/3, AC109 A–E, 49 YAML/2569 Knoten/435 Vorkommen, 22 Hashdifferenzen und Kommentarprobe. Nicht alle Provider-Läufe, historische Links, 13 Kurzindex-Dateien oder Livepfade wiederholt."
       },
       "open_questions": [
-        "Restfrage ist die fachliche Gültigkeit der 187 Zuordnungen nach Änderung ihrer Quelldateien. Kein automatischer Austausch der Prüfsummen."
+        "Welche der 187 Zuordnungen erfordern über den Hashwechsel hinaus eine inhaltliche Korrektur?"
+      ],
+      "report_sha256": "b677b2f0b59d16c7b12c2b2e388efa8644382ca0aecd7868dab6fc2c80911c74",
+      "findings": [
+        "T07-A23-P128-F01",
+        "T07-A23-P128-F02",
+        "T07-A23-P128-F03"
       ]
     }
   ],
-  "next_step": "A23-P105 A23-P113 A23-P114"
+  "next_step": "Unabhängige Gesamtprüfung",
+  "totals": {
+    "PASS": 134,
+    "FINDING": 82,
+    "N/A": 0,
+    "BLOCKED": 0,
+    "findings": 27,
+    "priorities": {
+      "P2": 10,
+      "P3": 17
+    }
+  },
+  "participants": {
+    "T07": "Integration, 079 105 109 113 114 128",
+    "alpha": "004 005 008 022 026 034",
+    "beta": "036 052 055 057 058 073",
+    "qa": "Unabhängiger Sollabgleich, Gruppen und Schlussprüfung"
+  },
+  "open_scope": "Nur A23 T07. Findings sind Verbesserungsvorschläge zu D, keine Freigabe und keine Produktänderungen. Keine Nova-, CI- oder Clusterläufe. Bei Abweichung ist die fachliche Feststellung der Abweichung geprüft. Nicht die Betriebswirkung."
 }
