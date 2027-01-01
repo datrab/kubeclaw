@@ -1,0 +1,139 @@
+[
+  {
+    "id": "Q3-R18",
+    "owner": "Q3",
+    "ac": "Q3-A02-P002-Q022",
+    "source": "scripts/lib/docs-event-reference-collector.mjs:62-70",
+    "target": "scripts/lib/docs-event-reference.mjs:47-68",
+    "forward": "Collector füllt observers und adapters getrennt aus dem gelieferten Manifest.",
+    "reverse": "Beide Tabellen hängen von observers.length ab.",
+    "contract": "event-contract-reference.v1. Ein deklarierter Adapter muss unabhängig vom Observer sichtbar bleiben.",
+    "actual": "Identischer Adapter verschwindet ohne Observer. Kein Beleg einer fehlenden Laufzeitaktivierung.",
+    "probe": "projection.mjs mit sample/a und 0 bzw. 1 Observer → false/true statt true/true.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE je Liste unabhängig rendern, Herkunft und Trennung von Aktivierung erhalten.",
+    "risk": "Ein Agent kann den aktiven Adapter im Inventar übersehen.",
+    "next": "Q6 vier Kombinationen leer/belegt mit gleicher Ziel-ID prüfen. Nur die jeweils leere Tabelle entfällt.",
+    "findings": [
+      "Q022"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Collector deklariert, Renderer zeigt",
+      "FINDING Fremdes Listen-Gate",
+      "PASS Manifestquelle nachvollzogen",
+      "PASS Getrennte Datenlisten",
+      "FINDING Unabhängiger Beitrag verborgen",
+      "N/A Reine Projektion im Speicher",
+      "FINDING Keine Diagnose bei Auslassung",
+      "N/A Öffentliche Deklaration ohne Rechteentscheidung",
+      "N/A Kein externer Lauf im Renderer",
+      "PASS 0/1 Observer",
+      "FINDING Adapter fehlt",
+      "FINDING Tabelle unvollständig"
+    ]
+  },
+  {
+    "id": "Q3-R19",
+    "owner": "Q3",
+    "ac": "AC-S5-R · AC-019-REF · Q3-A03-P019",
+    "source": "contracts/telemetry/v1/payloads/agent.delivery.target.schema.json:6-28",
+    "target": "contracts/telemetry/v1/tests/contracts.test.mjs:14-17",
+    "forward": "Relative Referenz verlangt ../envelope.schema.json.",
+    "reverse": "Ajv kompiliert Z63–67 vor resolveSchema. Der Generator scripts/lib/telemetry-type-generation.mjs:2–10 entfernt ../ selbst.",
+    "contract": "Telemetry v1, JSON Schema 2020. Gleiche Quellen für Typauflösung und Test.",
+    "actual": "Quellpayload statt gleichnamiger events-Datei im Befundpfad heranziehen. Ajv vermisst Aliasse, Generator löst auf.",
+    "probe": "projection.mjs je 122 Dateien. Ohne Alias 53/53 Payloads und 2/16 Bundles fehlerhaft, 53 Events erfolgreich. Mit Alias 122 kompiliert. resolveSchema beide Male 122. Keine Payload-Laufprüfung.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE einmalige Referenzregistrierung je Loader. Schema als Autorität erhalten.",
+    "risk": "Entfernen einer der Prüfungen verwechselt Typgenerierung mit Laufzeitvalidierung.",
+    "next": "Q5/Q6 Originaltest mit absichtlich unbekanntem Ref und Golden-Daten. Alle gültigen Quellen müssen kompilieren, unbekannte weiter ablehnen.",
+    "findings": [
+      "S3-A03-P019-F01",
+      "S5-A03-P028-F03"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Loader besitzt Auflösung",
+      "PASS Compile vor Normalisierung",
+      "FINDING Alias fehlt",
+      "FINDING Abweichende Pfadauflösung",
+      "FINDING Erweiterung verlangt Loaderabgleich",
+      "N/A Lesen unveränderter Schemata",
+      "PASS Fehlende Referenz identifizierbar",
+      "N/A Kein Ereignistransport im Test",
+      "BLOCKED Laufzeit externer Folgeprozesse S5-A03-P028-F02",
+      "PASS Zwei vollständige Matrizen",
+      "FINDING Abbruch vor Typvergleich",
+      "FINDING Events und Payloads im Beleg unterscheiden"
+    ]
+  },
+  {
+    "id": "Q3-R20",
+    "owner": "Q3",
+    "ac": "Q3-A02-P006-Q027",
+    "source": "scripts/lib/cli/cli-semantic-composition.mjs:153-167",
+    "target": "scripts/lib/cli/cli-semantic-composition.mjs:172-175",
+    "forward": "Manifest und Pointer binden Zielpfad an Skriptnamen.",
+    "reverse": "Invocation-Tabelle verlangt nur bound.length bei aktiver Ownership.",
+    "contract": "cli-documentation-facts.v1. Syntaxreferenz soll nicht als Aufruf gelten.",
+    "actual": "launchesScript und targetRole beeinflussen die Routenaufnahme hier nicht.",
+    "probe": "projection.mjs ändert nur Zielrolle und Startflag bei x.mjs. Beide Male declaration /scripts/lint. package.json:169 nutzt bash -n, docs/reference/cli.md:4878–4885 listet die Route.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE Rollen vor Darstellung filtern. Historischen Renderer nicht als aktuelle Buildpflicht einstufen.",
+    "risk": "Aus einem Syntaxcheck wird eine falsche Betriebsanweisung.",
+    "next": "Q6 echte Aufrufe und reine Referenzen getrennt zeigen. Aktiven Publikationsweg vor Reaktivierung feststellen.",
+    "findings": [
+      "Q027"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Komposition ohne Ausführung",
+      "FINDING Rolle wirkt nicht",
+      "PASS Pointer und Manifest",
+      "N/A Kein zweiter Renderer als gleichwertig belegt",
+      "FINDING Feature braucht Korrektur im gemeinsamen Renderer",
+      "N/A Reiner Stringaufbau",
+      "FINDING Stille Fehlklassifikation",
+      "N/A Keine Ausführung im Renderer",
+      "N/A Keine Prozessressource hier",
+      "PASS Flags variiert",
+      "FINDING Falsche Aufrufroute",
+      "FINDING Beispiel CLI-Referenz"
+    ]
+  },
+  {
+    "id": "Q3-R21",
+    "owner": "Q3",
+    "ac": "AC10-A · Q3-A03-P010",
+    "source": "contracts/pipeline-test-gate/v1/src/validation.ts:159-182",
+    "target": "contracts/pipeline-test-gate/v1/src/validation.ts:149-157",
+    "forward": "Remote-Job ruft resolvedTestPlanErrors am Anfang und erneut mit Präfix auf.",
+    "reverse": "Stabile Identität je Knoten wird auch direkt über resolvedTestPlan Z258–259 verlangt.",
+    "contract": "Test Gate v1. Gleicher Plan, einmal im Job und einmal eigenständig.",
+    "actual": "Ein falsches testIdentity erzeugt im Job dieselbe Diagnose ohne und mit /plan.",
+    "probe": "Statisch beide Aufrufe mit identischem value.plan verfolgen. AC10-A bestätigt doppelte Fehler. Gültige Identität fügt in beiden Fällen nichts hinzu.",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR einmal pro Eingang, /plan nur im Job, Digest separat behalten.",
+    "risk": "Entfernen des eigenständigen Validators verliert Schutz direkter Leser.",
+    "next": "Q2 dieselbe Abweichung direkt und eingebettet testen. Je eine Meldung mit korrektem Pfad und unveränderte Digestablehnung.",
+    "findings": [
+      "S2-A03-P010-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Vertrag besitzt Identität",
+      "PASS Schema vor Semantik",
+      "PASS Zwei öffentliche Eingänge",
+      "FINDING Doppelaufruf intern",
+      "PASS Ein Helfer genügt",
+      "N/A Zustandsfreie Validierung",
+      "FINDING Fehler doppelt",
+      "N/A Keine eigene Rollenwahl im Prüfer",
+      "FINDING Wiederholte Knotenschleife",
+      "PASS AC10-A",
+      "FINDING Uneindeutiger Pfad",
+      "N/A Keine externe Bedienoption im Helfer"
+    ]
+  }
+]

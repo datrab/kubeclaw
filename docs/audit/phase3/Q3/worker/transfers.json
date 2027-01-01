@@ -196,7 +196,7 @@
       "PASS Senke austauschbar",
       "BLOCKED Neustart nach IO ungeklärt D1",
       "FINDING Codeverlust beim Flush",
-      "N/A Test nur synthetische Bytes im Prozess",
+      "PASS Konkrete Spooldateien exklusiv mit 0600 und O_NOFOLLOW angelegt (native-output-spool.ts:32–34). Kein Beleg für Hostrechte.",
       "PASS Pause bis append",
       "PASS Drei lokale Varianten",
       "FINDING Vorzeitiger Wurf vor fault",

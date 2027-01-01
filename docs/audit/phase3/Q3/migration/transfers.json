@@ -27,11 +27,11 @@
       "FINDING Budget nur im Core",
       "FINDING Defekt wirkt wie fremd",
       "FINDING Kein Fehler bei defekter Zeile",
-      "N/A Synthetische lokale Testdaten",
+      "PASS Beide Resolver prüfen RUN_ID vor Pfadwahl Z5,55 bzw. Z5,65. Nur Core mit Limit setzt O_NOFOLLOW. Keine Aussage über externe ACL.",
       "FINDING Skript ohne Gesamtlimit",
       "PASS Resolver-Matrix",
       "FINDING Unklar kann start bedeuten",
-      "N/A Kein Nachweis einer geänderten CLI verlangt"
+      "PASS package.json review:supervise ruft Supervisor auf. Z210–216 akzeptiert auto, start, recover. Nur auto liest Journalpfad."
     ]
   },
   {
@@ -62,7 +62,7 @@
       "PASS Kein neuer Adapter nötig",
       "BLOCKED Dateiübernahme nach Abbruch Q5",
       "PASS Unbekanntes Feld explizit",
-      "N/A Vergleich ohne Agentenstart",
+      "BLOCKED Rollenwahl leer in package-ownership.json:64. Übermittlung an externen Agenten vor D2 nicht belegt.",
       "PASS Frühe Bytegrenze im Altserializer",
       "PASS Widerspruch am Feld protocol",
       "FINDING Altformat kein Ersatz",
@@ -204,11 +204,11 @@
       "PASS Entscheid isolierbar",
       "N/A Reiner Leser",
       "FINDING ok bei null",
-      "N/A Nur lokale synthetische Dateien",
+      "N/A Ledger vergleicht lokale Prüfeingaben im selben Prozess ohne eigene Rollenwahl. Wer Proof bereitstellen darf bleibt beim aufrufenden Gate.",
       "PASS Test mit 5s Limit",
       "PASS Drei Prozessläufe",
       "FINDING Falsche Parität",
-      "N/A Keine Aussage über externe Anleitung"
+      "PASS CLI verlangt Baseline und Ledger in dieser Reihenfolge Z4–9 und benennt fehlende Pfade. Kein Urteil über externe Anleitung."
     ]
   },
   {

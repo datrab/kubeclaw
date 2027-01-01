@@ -1,0 +1,1242 @@
+{
+ "cycles": [],
+ "unknown": [],
+ "manifests": [
+  {
+   "path": "contracts/agent-observability/v1/package.json",
+   "oid": "4062cf5366890f0fde382c048342464ac3d01ad0",
+   "package": "A03-P003",
+   "name": "@kubeclaw/agent-observability-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "contracts/delivery-manifest/v3/package.json",
+   "oid": "bb3d252bd2354fef92332c630a4c916eb5b50b20",
+   "package": "A03-P004",
+   "name": "@kubeclaw/delivery-manifest-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-test-gate-contract",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "contracts/pipeline-observability/v1/package.json",
+   "oid": "877c24fbb6d1505267aad4559e9de92fdda4554f",
+   "package": "A03-P005",
+   "name": "@kubeclaw/pipeline-observability-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "contracts/pipeline-test-gate/v1/package.json",
+   "oid": "4374bc8dd26330f83b713680b3fd198613703238",
+   "package": "A03-P007",
+   "name": "@kubeclaw/pipeline-test-gate-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-observability-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "contracts/pipeline-worker-core/v1/package.json",
+   "oid": "712a2fcfeb9aa466b6ee78c622b1ab2ae1ba7c6d",
+   "package": "A03-P012",
+   "name": "@kubeclaw/pipeline-worker-core-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "contracts/prism/v1/package.json",
+   "oid": "47914e3c66ce7da5f08aaca31f37dc83c279b23e",
+   "package": "A03-P014",
+   "name": "@kubeclaw/prism-contracts-v1",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "docker/nova-tools/package.json",
+   "oid": "7f36607de8cb102d276a2b234eb615ac128d8a0f",
+   "package": "A19-P017",
+   "name": "kubeclaw-nova-tools",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "docker/npm-tools/package.json",
+   "oid": "5186d25bc767f25ef8ee685c639b2d9832f78089",
+   "package": "A19-P019",
+   "name": "kubeclaw-runtime-npm",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "docker/openclaw-tools/package.json",
+   "oid": "13fd0202a2deb6584d2128f6cc5a84a199413763",
+   "package": "A19-P020",
+   "name": "kubeclaw-openclaw-tools",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "docs/extend/examples/minimal-stage/package.json",
+   "oid": "f2a9b411a1c521084f1e7b14535fb023a422f2fe",
+   "package": "A23-P017",
+   "name": "@example/kubeclaw-greeting-stage",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "docs/extend/examples/observer-lifecycle/plugin/package.json",
+   "oid": "93677b5159aa6d1ddbd050e9a60328afe3ea268b",
+   "package": "A23-P017",
+   "name": "@example/observer-lifecycle",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "docs/use/workflows/examples/uncertain-effect/plugin/package.json",
+   "oid": "1c284ce317b103d75c0f8f9e7897f6fda64b61a7",
+   "package": "A23-P086",
+   "name": "@example/uncertain-effect",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "ops/pod/package.json",
+   "oid": "a1d0a1e10596c6c90ebfb64c5498131cf490a380",
+   "package": "A18-P008",
+   "name": "@kubeclaw/codex-ops-pod",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "package.json",
+   "oid": "f3b613605f0fdb27bb12b3c0a655596f6d77d4e2",
+   "package": "A01-P001",
+   "name": "kubeclaw",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "scripts/docs-reader/package.json",
+   "oid": "d84add983607b1b4c3a331c8400d3e3016976050",
+   "package": "A23-P129",
+   "name": "@kubeclaw/docs-reader",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/engine/package.json",
+   "oid": "c9d37f60552161b196ae8a61e858e2d51a19f38a",
+   "package": "A12-P002",
+   "name": "@kubeclaw/buster-engine",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-observability-contract",
+     "@kubeclaw/pipeline-test-gate-contract",
+     "@kubeclaw/pipeline-worker-core-contract",
+     "@kubeclaw/plugin-command-runner",
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/worker-core",
+     "@kubeclaw/plugin-runtime-dispatch"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/package.json",
+   "oid": "da113b3f6e9755de3f9b356c9e2c2b34ffa6a696",
+   "package": "A12-P001",
+   "name": "kubeclaw-buster-runtime",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/api-flow/package.json",
+   "oid": "a750153590bad902c0b9e9f78541cd5ce61b5fba",
+   "package": "A13-P002",
+   "name": "@kubeclaw/plugin-api-flow-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/axe/package.json",
+   "oid": "e53692558bd41d2a8895e645960f6c41d930fb27",
+   "package": "A13-P003",
+   "name": "@kubeclaw/plugin-axe",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/container-build/package.json",
+   "oid": "507b8566f26668490e494663bf1e90fea21edf6f",
+   "package": "A13-P004",
+   "name": "@kubeclaw/plugin-container-build-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/coverage-budget/package.json",
+   "oid": "c28d77a6806c25a006d35253da11dd5363447cad",
+   "package": "A13-P005",
+   "name": "@kubeclaw/plugin-coverage-budget-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/demo-auth-smoke/package.json",
+   "oid": "c787895bebcdc9c99a2e30f03a9b13b1b2af8db1",
+   "package": "A13-P006",
+   "name": "@kubeclaw/plugin-demo-auth-smoke",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/direct-command/package.json",
+   "oid": "22953eb9c3d9457bfdc3d4b4fdf0241aaa91e7fa",
+   "package": "A13-P007",
+   "name": "@kubeclaw/plugin-direct-command-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/http/package.json",
+   "oid": "e50b0bc19f47cb489ac19b3bf62d9f576727ad70",
+   "package": "A13-P008",
+   "name": "@kubeclaw/plugin-http-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/junit-report-adapter/package.json",
+   "oid": "8c6378ff82e3711abda6b3bd4d119f19d0462bad",
+   "package": "A13-P009",
+   "name": "@kubeclaw/plugin-junit-report-adapter",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/kubernetes-fixture/package.json",
+   "oid": "cb6cef8a26bd84ffa64695ce944d0923f0ff75f9",
+   "package": "A13-P010",
+   "name": "@kubeclaw/plugin-kubernetes-fixture-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/lighthouse/package.json",
+   "oid": "51e30f91dd4e69c519801d8eaff60b982ca63c12",
+   "package": "A13-P011",
+   "name": "@kubeclaw/plugin-lighthouse",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/buster-engine"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/openapi/package.json",
+   "oid": "e2b0b1c7785850d6d13ef1f3d0b1c20837d76dc9",
+   "package": "A13-P012",
+   "name": "@kubeclaw/plugin-openapi-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/playwright/package.json",
+   "oid": "e3fe0ed4c7d21004f25a7f1a426a7213d05a838f",
+   "package": "A13-P013",
+   "name": "@kubeclaw/plugin-playwright",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/buster-engine"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/security-providers/package.json",
+   "oid": "ed95f223c4074899a2cc42aedbd50183d3e8c3fc",
+   "package": "A13-P014",
+   "name": "@kubeclaw/plugin-security-providers",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/size-budget/package.json",
+   "oid": "3e4882b5279a9393ded8802ac9116cf24f353b03",
+   "package": "A13-P016",
+   "name": "@kubeclaw/plugin-size-budget-test-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/tailscale-exposure/package.json",
+   "oid": "85e270401698b0ef54b345af4d11fc42a67ac0e3",
+   "package": "A13-P017",
+   "name": "@kubeclaw/plugin-tailscale-exposure-provider",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/buster/plugins/visual/package.json",
+   "oid": "c60939c1078e617648e9034a69fa19e3b44dbfe4",
+   "package": "A13-P018",
+   "name": "@kubeclaw/plugin-visual",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/buster-engine"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugin-runtime/foundation/package.json",
+   "oid": "8ff3b650657b58e900b96f2b59f988ba2d7bba97",
+   "package": "A04-P009",
+   "name": "@kubeclaw/plugin-foundation",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-test-gate-contract",
+     "@kubeclaw/pipeline-observability-contract",
+     "@kubeclaw/pipeline-worker-core-contract",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugin-runtime/package.json",
+   "oid": "5549506e36f4b00d64dc7538bfed71a51454bb13",
+   "package": "A04-P007",
+   "name": "@kubeclaw/plugin-runtime",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugin-runtime/sdk/package.json",
+   "oid": "5479e15c52973321cb38a01ada2865d1405bdd93",
+   "package": "A04-P018",
+   "name": "@kubeclaw/plugin-sdk",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-test-gate-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/agent-observability/package.json",
+   "oid": "d905b0805c265da35a4e2a52f39bfc005dbc146b",
+   "package": "A17-P005",
+   "name": "@kubeclaw/plugin-agent-observability",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/artifact-store/package.json",
+   "oid": "c769d0bd2e34c9741e96cd406d3b5365d38bd2fd",
+   "package": "A07-P001",
+   "name": "@kubeclaw/plugin-artifact-store",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/command-runner/package.json",
+   "oid": "ef94663300eb4d66763aad2e63a8f88621afef23",
+   "package": "A04-P023",
+   "name": "@kubeclaw/plugin-command-runner",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/plugin-foundation"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/git-workspace/package.json",
+   "oid": "bad52f3e82397f9fc23238e34725de2cdc3ad85a",
+   "package": "A10-P001",
+   "name": "@kubeclaw/plugin-git-workspace",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/network-http/package.json",
+   "oid": "6434b784593143706e9444e8ec5c155e41c53259",
+   "package": "A04-P025",
+   "name": "@kubeclaw/plugin-network-http",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/notification-observer/package.json",
+   "oid": "034a14e73b16b3a3a603ae180579879780e9d1e6",
+   "package": "A17-P006",
+   "name": "@kubeclaw/plugin-notification-observer",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/openclaw-agent-events/package.json",
+   "oid": "777d885dba355be98108ab9123dff82b2bd2a2bd",
+   "package": "A17-P007",
+   "name": "@kubeclaw/plugin-openclaw-agent-events",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/openclaw-agent-observer/package.json",
+   "oid": "1a668a87029eb136e2b2c1d14a5acd3c93794e11",
+   "package": "A17-P008",
+   "name": "@kubeclaw/openclaw-agent-observer",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/operator-messaging/package.json",
+   "oid": "ccb6d9e73d21feedd8557bf8cb186b74eb5dfe27",
+   "package": "A16-P001",
+   "name": "@kubeclaw/plugin-operator-messaging",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/prompt-contract/package.json",
+   "oid": "61d5c0ca4c3db0a0c34f4de4487e7b2aecf807e3",
+   "package": "A16-P003",
+   "name": "@kubeclaw/prompt-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/redis-transport/package.json",
+   "oid": "7bfb4e5c69f916b8942bf150ae390aa494b52a94",
+   "package": "A04-P026",
+   "name": "@kubeclaw/plugin-redis-transport",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/runtime-dispatch/package.json",
+   "oid": "81d251432596d0b1d4fa88a126e6a574de48df8e",
+   "package": "A16-P004",
+   "name": "@kubeclaw/plugin-runtime-dispatch",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/secret-resolver/package.json",
+   "oid": "6fa7e24d3097f850fbb93d8326b625c1ecc80d1b",
+   "package": "A04-P027",
+   "name": "@kubeclaw/plugin-secret-resolver",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/state-store/package.json",
+   "oid": "23b196c59a9d53cd97b90fe1fabea21169de5c72",
+   "package": "A07-P002",
+   "name": "@kubeclaw/plugin-state-store",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/telemetry-observer/package.json",
+   "oid": "53bc51dc60525c8ff3e1ceabfae47051992c9f85",
+   "package": "A17-P010",
+   "name": "@kubeclaw/plugin-telemetry-observer",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/telemetry-store/package.json",
+   "oid": "50ec3c351090d54f6b508aa30871938f5db60acd",
+   "package": "A17-P011",
+   "name": "@kubeclaw/plugin-telemetry-store",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/transport-publisher/package.json",
+   "oid": "cdca428be0e5a0a17ccbf99b581ac70d5b9de4a4",
+   "package": "A17-P012",
+   "name": "@kubeclaw/plugin-transport-publisher",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/common/plugins/wait-store/package.json",
+   "oid": "74ef0c02dc93e08d2ff8cb0df626695f22d7bb36",
+   "package": "A07-P003",
+   "name": "@kubeclaw/plugin-wait-store",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/core/package.json",
+   "oid": "0c8801ce1c2fa83491e58e9f17946669b92b10aa",
+   "package": "A06-P002",
+   "name": "@kubeclaw/nova-core",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-observability-contract",
+     "@kubeclaw/pipeline-test-gate-contract",
+     "@kubeclaw/pipeline-worker-core-contract",
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/package.json",
+   "oid": "76b84e30e2242366883fa4f401d28b3992c5619b",
+   "package": "A06-P001",
+   "name": "kubeclaw-nova-pipeline",
+   "workspace": true,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/architecture-validator/package.json",
+   "oid": "367646e9738681d5b6a283ecb152d0925fb1769a",
+   "package": "A09-P001",
+   "name": "@kubeclaw/plugin-architecture-validator",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/blueprint-sync/package.json",
+   "oid": "e301f1ab11a8c8bb9521f869205d63053ed35e4b",
+   "package": "A09-P003",
+   "name": "@kubeclaw/plugin-blueprint-sync",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/buster-quality-gate/package.json",
+   "oid": "8bb84edb11aa3f3fbea82c682d167db296810f8b",
+   "package": "A12-P012",
+   "name": "@kubeclaw/plugin-buster-quality-gate",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/pipeline-test-gate-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/case-study/package.json",
+   "oid": "b32eebbcf66251b0bae8593015fd3ec8363359ff",
+   "package": "A09-P004",
+   "name": "@kubeclaw/plugin-case-study",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/delivery-lint/package.json",
+   "oid": "a90bc3d3786453fb8650032881aeb92748a86b45",
+   "package": "A14-P003",
+   "name": "@kubeclaw/plugin-delivery-lint",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/demo-handoff/package.json",
+   "oid": "f859cf6f8eefb5d7c2e7d615cac0cf6ef724b179",
+   "package": "A09-P005",
+   "name": "@kubeclaw/plugin-demo-handoff",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/plugin-operator-messaging"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/human-approval/package.json",
+   "oid": "50b6e78022ad5f61bee76593c1f82f5a25b1227a",
+   "package": "A09-P007",
+   "name": "@kubeclaw/plugin-human-approval",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/implementation-agent/package.json",
+   "oid": "f7f323e07592c07b70f731cd45872a328580d75f",
+   "package": "A10-P003",
+   "name": "@kubeclaw/plugin-implementation-agent",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/lint/package.json",
+   "oid": "302b1d676f62663a4139c8b736bba3b3ba664f4e",
+   "package": "A14-P005",
+   "name": "@kubeclaw/plugin-lint",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/pipeline-review/package.json",
+   "oid": "25740912a276a2e212d2988184cbd660b284457d",
+   "package": "A11-P003",
+   "name": "@kubeclaw/plugin-pipeline-review",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/nova-core",
+     "@kubeclaw/pipeline-test-gate-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/preflight-contract/package.json",
+   "oid": "8130823632e7f2f319d0ad95439648ea64280038",
+   "package": "A09-P009",
+   "name": "@kubeclaw/plugin-preflight-contract",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/prism-design/package.json",
+   "oid": "ccfdd82187e71334d2b53eab5e5b93c583d96fa0",
+   "package": "A15-P001",
+   "name": "@kubeclaw/plugin-prism-design",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/prism-contracts-v1"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/project-summary/package.json",
+   "oid": "5e92fbb6cd4d9653e2b4b18f7e388416864a2052",
+   "package": "A09-P011",
+   "name": "@kubeclaw/plugin-project-summary",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/delivery-manifest-contract",
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/pipeline-test-gate-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/remote-test-gate/package.json",
+   "oid": "27d24160e5a414f6fc5fee1865ee70de023ad188",
+   "package": "A12-P014",
+   "name": "@kubeclaw/plugin-remote-test-gate",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/delivery-manifest-contract",
+     "@kubeclaw/nova-core",
+     "@kubeclaw/pipeline-test-gate-contract",
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/repository-adapter/package.json",
+   "oid": "e36b5bdc088d195e4e66607c60f9de1b3e2c9fc7",
+   "package": "A10-P005",
+   "name": "@kubeclaw/plugin-repository-adapter",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/plugins/review/package.json",
+   "oid": "517dea0d1d679f25d1f7b3592152478fecb020a7",
+   "package": "A11-P005",
+   "name": "@kubeclaw/plugin-review",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/pipeline-test-gate-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/nova/project/package.json",
+   "oid": "f13f48c6da69e64cde47887888c90553cf48d8ea",
+   "package": "A09-P012",
+   "name": "@kubeclaw/nova-project",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/delivery-manifest-contract",
+     "@kubeclaw/nova-core",
+     "@kubeclaw/plugin-sdk",
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/pipeline-test-gate-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/prism/openclaw-plugin/package.json",
+   "oid": "dcc87ec89128d1ad66edbbe74a7f9e6035ded04d",
+   "package": "A15-P012",
+   "name": "@kubeclaw/openclaw-prism",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/prism/package.json",
+   "oid": "62a8a8fa2ede70d598bc72832fd912c7b9658b65",
+   "package": "A15-P002",
+   "name": "@kubeclaw/prism",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/pipeline-worker-core-contract",
+     "@kubeclaw/prism-contracts-v1",
+     "@kubeclaw/worker-core"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "skills/worker/core/package.json",
+   "oid": "57bdac6334bbdd07562d592328e5ca66a0342719",
+   "package": "A05-P002",
+   "name": "@kubeclaw/worker-core",
+   "workspace": true,
+   "deps": {
+    "dependencies": [
+     "@kubeclaw/plugin-foundation",
+     "@kubeclaw/pipeline-worker-core-contract"
+    ],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "spikes/prism/mobile-editor/package.json",
+   "oid": "df809f9ec0d62e1a89defee505258c548625d837",
+   "package": "A24-P011",
+   "name": "prism-mobile-editor-spike",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "spikes/prism/postgres-retrieval/package.json",
+   "oid": "22608d290e39aeef999edfc3b1d770c07444e954",
+   "package": "A24-P014",
+   "name": "prism-postgres-retrieval-spike",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "spikes/prism/preview-isolation/package.json",
+   "oid": "d738aabf934a16db30af4e2b36e50515dda2232f",
+   "package": "A24-P015",
+   "name": "prism-preview-isolation-spike",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "spikes/prism/puck-adapter/package.json",
+   "oid": "67426bb642a813906e821df26e1cec55469a04c6",
+   "package": "A24-P017",
+   "name": "prism-puck-adapter-spike",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "tests/fixtures/plugin-system-v2/graph-plugin/package.json",
+   "oid": "3cc9bec2a9d8191bcf75b7bfce1372f5d6c73d7c",
+   "package": "A22-P073",
+   "name": "@kubeclaw/test-graph-plugin",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "tests/fixtures/plugin-system-v2/recovery-plugin/package.json",
+   "oid": "715931e20fc9828cb8e7d0ed8eabe9d824b18114",
+   "package": "A22-P073",
+   "name": "@test/recovery-plugin",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "tests/fixtures/plugin-system-v2/resume-plugin/package.json",
+   "oid": "d40dc1f87c412bb580773ec4b265e9fb9323f9be",
+   "package": "A22-P074",
+   "name": "@kubeclaw/test-resume-plugin",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "tests/verification/e2e/fixtures/nginx-project/package.json",
+   "oid": "ff16ea4c90409b6ad09198fcfa2856418de694d2",
+   "package": "A22-P114",
+   "name": "real-pipeline-e2e-nginx-fixture",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  },
+  {
+   "path": "tools/ops-mcp/package.json",
+   "oid": "74c9bfffb60ca5ed99dbb8654b8cf52fbda620d3",
+   "package": "A18-P015",
+   "name": "@kubeclaw/ops-mcp",
+   "workspace": false,
+   "deps": {
+    "dependencies": [],
+    "devDependencies": [],
+    "peerDependencies": [],
+    "optionalDependencies": []
+   }
+  }
+ ]
+}
