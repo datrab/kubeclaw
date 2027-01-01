@@ -648,3 +648,48 @@ done
 
 `timeout -k 2 180 node --test --test-concurrency=1 "$R"/adapter-*.test.m* "$R"/admin-repair.test.mjs` mit neun Dateien. 26 bestandene Einträge, neun Fehler und ein abgebrochener Eintrag laut Node. Der externe Schutz beendete die Gruppe mit 124. Echte Loopback-Proben zeigen unter anderem ein unverändertes Journal nach ungewisser Zustellung, keine Wiederzustellung nach HTTP-Fehler und genau eine Wirkung konkurrierender Autoren. Sieben Cleanup-Fälle scheitern in der Teilkopie am fehlenden Provider kubeclaw.pipeline-review:evidence. Zwei Admin-Fälle scheitern am fehlenden tests/fixtures/admin-repair/source-plugin nach lokalem Serverstart. Nachlieferung via GitHub wegen API-Ratenlimit 403 nicht vollständig möglich. Keine automatische Wiederholung mit Parallelität zwei, solange die Quellen fehlen. Beide Bewertungen bleiben offen. Verbesserung für den Testaufbau wäre eine Bereinigung bereits beim Fehlschlag des Fixture-Aufbaus. Kein Befund über das vollständige D-System.
 
+
+## R5-C9 · Ausführbarkeit und Teilbelege
+
+A22-P005 K08, AC-005-1/5. Mit TypeScript 6.0.3 führt `node scripts/check-capability-vocabulary-drift-mutations.mjs` zum echten ENOENT L11 für docs/blueprint/AP09-acceptance-fixtures.json. Auch das Sollinventar an D enthält diese Datei nicht. Der AC-005-5-Tabellenvergleich bleibt gültig. Vor einer Reaktivierung eine gültige Baseline samt Besitzer benennen, die fehlende Matrix nicht aus dem zu testenden Code nachbauen.
+
+A22-P049 K10, AC02 und AC-A22-P049-04. Die fehlenden Eingaben docker/buster-runtime-entrypoint.sh und charts/kubeclaw/templates/deployment.yaml der Teilkopie aus D ergänzt. Breitere Auswahl mit Filter annotation je 20 Tests, neun bestanden, zehn gescheitert und einer ausgelassen. Unter anderem fehlt der Teilkopie ops/pod/bootstrap.py. Nur zur Trennung der Interpreterfrage zusätzlich die drei zuständigen Fälle unter beiden vorhandenen Versionen ausgeführt.
+
+```sh
+for p in "$(dirname "$(command -v python3)")" /usr/bin;do PATH=$p:$PATH timeout -k 2 45 node --test --test-name-pattern='^native Python annotation capability|^native eager/lazy annotations|^native Python 3.14 lazy' scripts/tests/python-environment-discovery.test.mjs;done
+```
+
+3.12.16 und 3.13.5 jeweils zwei bestanden und einer explizit übersprungen. ANNOTATION_DEFINITION_REAL wurde gelesen. annotationlib in beiden Fällen false. Exit 0 reicht für die Abnahme der Lazy-Semantik nicht. Erst mit echtem 3.14-Interpreter die zweite Auswahl prüfen.
+
+**Gemeinsame Voraussetzungen aus C1–C9.** A22-P009 K09, P042 K03, P100 K09, P007/P013/P023/P031 K09 und P093 K08. `command -v go helm docker psql`, `go version`, `bash --version`, `uv python list --only-installed` und `npm cache ls` im lokalen Linux. /usr/bin/go gibt „Go: Unknown option: version“ aus, kein bestätigter Go-Compiler. Helm, Docker und psql fehlen in PATH, Bash 5.2.37 vorhanden. Keine passenden lokalen Helm-Archive für die genannten Profile bestätigt. Kein Schluss auf Laufzeit, Berechtigung oder die Abwesenheit eines Tools auf anderen Hosts. Die lokale API-Discovery in C4 scheitert noch vor der vollständigen Graphbildung. Das verhindert auch eine belastbare Messung der produktgleichen Inventarkopien in P023. Kein Feldtest von Containerd, keine Aktivierung einer Plattform. Bei P093 und P094 kam der Launcher-Build mit cc 14.2.0 zustande. Der Pfad /proc/<eigene PID>/task/<eigene PID>/children ist lokal nicht vorhanden, siehe auch B08. Damit ist eine isolierte Linux-Kopie noch keine Kernelabnahme.
+
+**Kontrollbelege zur Abnahmehoheit.** Unabhängige Prüfung zu T01-A22-P107-F01 und T08-A22-P094-F02 unter Node 24.24.0, kein erneuter Modellaufruf. P107 L170–216 je zweimal mit derselben serialisierten Antwort, P094 L194 mit eigenen Kindern. Originalbefunde bleiben von den 99 Schlüsseln getrennt.
+
+```sh
+# In einer neuen Kopie ohne test.json
+node --input-type=module <<'JS'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import {spawnSync} from 'node:child_process'
+const text = path=>fs.readFileSync('tests/verification/'+path,'utf8').split('\n')
+const src=text('e2e/check-real-e2e-capabilities.mjs').slice(169,216).join('\n')
+const {readReusedCapabilityProbeResult:read}=await import('data:text/javascript;base64,'+Buffer.from(src).toString('base64'))
+const good={ok:true,checks:[{ok:true}]},bad={ok:true,checks:[{ok:false}]}
+for(const v of [good,bad,{...bad,failures:[]},{ok:true,checks:[]},{...good,mode:'fast'},{ok:false,checks:[{ok:true}],failures:[]}]) {
+const a=()=>read({REAL_E2E_MODE:'full',REAL_E2E_CAPABILITY_PROBE_RESULT_JSON:JSON.stringify(v)})
+assert.deepEqual(a(),a());console.log(JSON.stringify(v),a().ok)
+}
+const raw=text('contracts/check-project-compiler.mts')[193]
+const probe=new Function("assert","fs","rejected","output",raw.slice(raw.indexOf("assert.notEqual")))
+for(const [stmt,marker] of [['process.exit(1)',false],['process.exit(0)',false],['setTimeout(()=>{},3000)',false],['process.exit(1)',true]]){
+if(marker) fs.writeFileSync("test.json","{}")
+const r=spawnSync(process.execPath,['-e',stmt],{timeout:250,killSignal:'SIGTERM'})
+let pass=true
+try{probe(assert,fs,r,"test.json")}catch(e){if(e.code!=='ERR_ASSERTION')throw e;pass=false}
+console.log(r.status,r.signal,r.error?.code,marker,pass)
+fs.rmSync("test.json",{force:true})
+}
+JS
+```
+
+P107 nimmt bei ok=true einen negativen Einzelcheck zusammen mit leerem failures an, auch eine leere Checkliste. Ohne failures wird der negative Check abgelehnt. P094 akzeptiert neben Exit 1 ohne Datei auch ETIMEDOUT mit status null ohne Datei. Exit 0 oder Exit 1 mit bestehender Datei werden verworfen. Die Gegenbeispiele sind reproduzierbare Regressionseingaben. Ein fachlich erwarteter Negativfall braucht den erwarteten Fehler und eine vollständig ausgeführte Prüfung.
