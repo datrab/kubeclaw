@@ -69,32 +69,62 @@
     },
     {
       "id": "A23-P025",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P025.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "IMPROVE. Der bestehende Leser genügt für Navigation. Eine kleine Gegenprobe auf den erwarteten Befehl je Link verhindert Zeilendrift ohne zweiten Generator. Restfrage vor realer Wiederholung bleibt die Übereinstimmung der installierten Clients und des Live-Objekts mit dem gewählten Belegstand."
+      ],
+      "evidence_commit": "d13231194153b2b11f8733d468c8548ee143d160",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "d13231194153b2b11f8733d468c8548ee143d160",
+        "result": "CROSS_CHECKED",
+        "scope": "9 OIDs, 48 Urteile, 4 Findings. P044 Manifest und flat.json 882/857/843 inkl. Wiederholungen, Ajv und Providerfehler. P025 vier versetzte Bereiche, P031 407 Meldungen und fehlende Katalogdateien, P061 Cleanup 858–887. Kein erneutes Flatten, keine vollständigen externen, Diagnose- oder Parserproben."
       }
     },
     {
       "id": "A23-P031",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P031.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "IMPROVE. Registry-Klassifikation, parameterisierte Fehler und N als Regression erhalten. Günstig ist eine klare Snapshot-Kennzeichnung mit Prüfung der geänderten Konstruktoren beim Eigentümer. Vor Reaktivierung des Generators müssten gültige Daten, Pfadmodell und Vergleich neu qualifiziert werden. Restfrage ist der Bedarf einer automatischen Neuerzeugung. Keine Entfernung beschlossen."
+      ],
+      "evidence_commit": "d13231194153b2b11f8733d468c8548ee143d160",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "d13231194153b2b11f8733d468c8548ee143d160",
+        "result": "CROSS_CHECKED",
+        "scope": "9 OIDs, 48 Urteile, 4 Findings. P044 Manifest und flat.json 882/857/843 inkl. Wiederholungen, Ajv und Providerfehler. P025 vier versetzte Bereiche, P031 407 Meldungen und fehlende Katalogdateien, P061 Cleanup 858–887. Kein erneutes Flatten, keine vollständigen externen, Diagnose- oder Parserproben."
       }
     },
     {
@@ -114,17 +144,32 @@
     },
     {
       "id": "A23-P044",
-      "status": "IN_PROGRESS",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P044.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "KEEP schmale Vertrags-ID, Digest und separate Defaultauflösung. IMPROVE eine aus Manifesten abgeleitete Differenzprüfung bei Änderungen, kein zweiter Generator oder Dienst. Historische Quelle verlinkt lassen und Bedienanweisung entfernen, sobald der Sollvergleich 58/58 plus Plattform und Inline-Schemas deckt. Restfrage: Welche Rollen aktivieren die registrierten Beiträge im konkreten Betrieb? Aus den Deklarationen folgt weder Nutzung noch Entbehrlichkeit."
+      ],
+      "evidence_commit": "d13231194153b2b11f8733d468c8548ee143d160",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "d13231194153b2b11f8733d468c8548ee143d160",
+        "result": "CROSS_CHECKED",
+        "scope": "9 OIDs, 48 Urteile, 4 Findings. P044 Manifest und flat.json 882/857/843 inkl. Wiederholungen, Ajv und Providerfehler. P025 vier versetzte Bereiche, P031 407 Meldungen und fehlende Katalogdateien, P061 Cleanup 858–887. Kein erneutes Flatten, keine vollständigen externen, Diagnose- oder Parserproben."
       }
     },
     {
@@ -159,17 +204,33 @@
     },
     {
       "id": "A23-P061",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T08/A23-P061.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "evidence_commit": null,
+      "restfragen": [
+        "## Empfehlung und Restfrage",
+        "IMPROVE den Controllerabschnitt an einer Stelle und dorthin verlinken. KEEP getrennte Entscheidung und optionales Urteil mit denselben Gegenvektoren. Für einen Neubau den Timeout mit fehlgeschlagenem Release bis zur sichtbaren Meldung testen. Offen bleibt die Live-Löschung, die sich aus keinem dieser Dokumente ableiten lässt."
+      ],
+      "evidence_commit": "d13231194153b2b11f8733d468c8548ee143d160",
       "review": {
-        "reviewer": null,
-        "commit": null,
-        "result": null,
-        "scope": null
+        "reviewer": "qa",
+        "commit": "d13231194153b2b11f8733d468c8548ee143d160",
+        "result": "CROSS_CHECKED",
+        "scope": "9 OIDs, 48 Urteile, 4 Findings. P044 Manifest und flat.json 882/857/843 inkl. Wiederholungen, Ajv und Providerfehler. P025 vier versetzte Bereiche, P031 407 Meldungen und fehlende Katalogdateien, P061 Cleanup 858–887. Kein erneutes Flatten, keine vollständigen externen, Diagnose- oder Parserproben."
       }
     },
     {
