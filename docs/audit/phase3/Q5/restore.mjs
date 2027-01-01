@@ -11,7 +11,7 @@ await fs.writeFile(file,["import {createHash,randomUUID} from 'node:crypto'",...
 const {RevisionRepository}=await import(pathToFileURL(file))
 let head={id:'a',content:{meta:{revision:3,schema:'s'}}},writes=[],next
 const db={async query(sql,v){
- if(sql.startsWith('SELECT content'))return {rows:v[0]==='old'?[{content:{meta:{revision:1,schema:'s'}}}]:[]}
+ if(sql.startsWith('SELECT content'))return {rows:v[0]==='old'&&v[1]==='doc'?[{content:{meta:{revision:1,schema:'s'}}}]:[]}
  if(sql.startsWith('SELECT r.id'))return {rows:[head]}
  if(sql.startsWith('INSERT INTO prism.design_revision'))next={id:v[0],content:JSON.parse(v[4]),parent:v[6]}
  else if(sql.startsWith('UPDATE prism.design_document')){
@@ -21,6 +21,7 @@ const db={async query(sql,v){
  return {rows:[]}
 }}
 const repo=new RevisionRepository(db)
+await assert.rejects(repo.restore('foreignDoc','old','user'),/revision not found/)
 await assert.rejects(repo.restore('doc','foreign','user'),/revision not found/)
 await repo.restore('doc','old','user') // Antwort unbeachtet
 await repo.restore('doc','old','user')
