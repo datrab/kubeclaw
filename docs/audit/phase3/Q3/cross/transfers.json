@@ -244,5 +244,105 @@
       "FINDING Dauer verändert",
       "BLOCKED Q6 Profile ungeprüft"
     ]
+  },
+  {
+    "id": "Q3-R29",
+    "owner": "Q3",
+    "ac": "AC-012-D · Q3-A09-P012-Q010",
+    "source": "skills/nova/project/cli.ts:30-36",
+    "target": "skills/nova/project/recovery.ts:36-51",
+    "forward": "Projektmodus wählt Recovery oder portable Neuanlage.",
+    "reverse": "verifyPinnedGraph verlangt vollständigen Vergleich nach Rekonstruktion aus gespeicherten Stufen.",
+    "contract": "Source-, Report-, Review- und Manifestkodierung separat, fehlender Marker nur im historischen Modus.",
+    "actual": "Legacy-Skelett liefert Identität, keine Erlaubnis zur Ersetzung des Graphen. Gemischte Modi scheitern Z16,32.",
+    "probe": "A09-P012 AC-012-D Wiederholung mit relativen Links 6/6 inkl. frischer Prozesse alter und neuer Quellen und Ablehnung geänderter Projekte. Kein aktueller Betriebsnachweis.",
+    "verdict": "PASS",
+    "reuse": "KEEP historischen Leser bis alle fortsetzbaren Snapshots migriert und rücklesbar sind.",
+    "risk": "Erzwungene portable Neubildung würde gebundene Altläufe verändern.",
+    "next": "Q1 identische alte und neue Aufträge nach Neustart lesen. Mischstand zurückweisen, gespeichertes Original als Rollback behalten.",
+    "findings": [
+      "Q010"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Projektcompiler besitzt Modus",
+      "PASS Snapshot vor Defaults",
+      "PASS runRoot und Snapshot",
+      "PASS Legacy bewusst aktiv",
+      "PASS Selektoren separat",
+      "PASS AC-012-D Modusfälle",
+      "PASS MIXED konkret",
+      "N/A Graphvergleich erteilt keine Schreibrechte",
+      "BLOCKED D5 Kosten aktiver Versuche offen",
+      "PASS Alte und neue Prozesse",
+      "PASS Vollgraph geprüft",
+      "PASS CLI Z34–36 trennt Modi"
+    ]
+  },
+  {
+    "id": "Q3-R30",
+    "owner": "Q3",
+    "ac": "AC-012-F · Q3-A09-P012-Q011",
+    "source": "skills/nova/project/cli.ts:14-18",
+    "target": "skills/nova/project/legacy-import-cli.ts:8-29",
+    "forward": "npm run pipeline → skills/nova/pipeline.ts:9–13 → project/cli.ts. --import-legacy vor normalem Einstieg.",
+    "reverse": "Neues Ziel wird erst nach importLegacyProject und Runtime-Prüfung mit wx geschrieben.",
+    "contract": "Vier benannte Argumente. Alte Projektdatei und Authoring, Plattform und neues Ziel. Keine automatische Rückfallwahl.",
+    "actual": "EEXIST hält Zieldatei unverändert. Ohne Implementierungsgrant keine Ausgabe.",
+    "probe": "A09-P012 AC-012-F fachlich identisch mit Direktimport ohne äussere 30s Testfrist. AC-012-D Originalaufruf erreichte Importprobe nicht. Statisch fehlt ein Argument → ARGUMENTS_REQUIRED.",
+    "verdict": "PASS",
+    "reuse": "KEEP expliziten Einwegimport. VERIFY externe Nutzer vor Entfall.",
+    "risk": "Altprojekte hätten keinen geprüften Erstimport.",
+    "next": "Q6 Aufrufer inventarisieren, Q1 Originaltest mit 30s wiederholen. Keine Überschreibung, gleiche Definition, fehlender Grant ohne Ausgabe.",
+    "findings": [
+      "Q011"
+    ],
+    "issues": [],
+    "k": [
+      "PASS CLI delegiert Import",
+      "PASS Explizites Flag zuerst",
+      "PASS Plattformprüfung vor Ausgabe",
+      "PASS Kein stiller Fallback",
+      "PASS Getrennter Importbefehl",
+      "PASS wx schützt bestehendes Ziel",
+      "PASS Argumentfehler und Exitcode",
+      "BLOCKED Zielberechtigung A09-P012/K08",
+      "BLOCKED Originalfrist offen",
+      "PASS AC-012-F begrenzt",
+      "PASS Definition gleich",
+      "BLOCKED Externe Nutzung unbekannt"
+    ]
+  },
+  {
+    "id": "Q3-R31",
+    "owner": "Q3",
+    "ac": "Q3-A04-P012-D2",
+    "source": "skills/common/plugin-runtime/foundation/isolation/runner.ts:29-55",
+    "target": "skills/common/plugin-runtime/foundation/isolation/cgroup.ts:18-30",
+    "forward": "invokeIsolated prüft Abbruch und kanonisches Modul, reicht Lease-Limits an IsolationCgroup.",
+    "reverse": "Gruppe vor Launcher erzeugen. runIsolationSession verwendet kill und Wandzeit, finally schliesst Gruppe.",
+    "contract": "D-internes invoke mit Paket, Export und Vertrag. Isolierter Prozess verlangt delegierte Gruppe.",
+    "actual": "Ohne Wurzel ISOLATION_CGROUP_REQUIRED vor spawn. Eine vorhandene Gruppe ist kein Beweis der wirksamen Bindung.",
+    "probe": "Statisch fehlender Wert vs vorhandene delegierte Gruppe. Struktur und memory-Controller vor Erstellung geprüft. A04-P012/K03 und K08 ohne delegierten Testhost nicht dynamisch abgeschlossen.",
+    "verdict": "BLOCKED",
+    "reuse": "VERIFY Prozessgrenze erhalten, solange kein gleichwertiger Ersatz kontrolliert gemessen ist.",
+    "risk": "Einfacher Direktaufruf verliert Ressourcen- und Abbruchgrenze.",
+    "next": "D2 auf isoliertem Linux-Worker vor erstem Befehl Zugehörigkeit prüfen. Ohne Zuweisung null Starts, bei Abbruch kein verbleibender Prozess.",
+    "findings": [],
+    "issues": [],
+    "k": [
+      "PASS Isolation vor Ausführung",
+      "PASS Lease bestimmt Speicher",
+      "BLOCKED D2 Hostauswahl offen",
+      "BLOCKED Gleichwertigkeit A04-P012/K04 offen",
+      "PASS Vertrag enthält Export",
+      "BLOCKED A04-P012/K06",
+      "PASS Fehlende Gruppe klar",
+      "BLOCKED D2 Bindung vor erstem Befehl",
+      "BLOCKED Effektive Limits nicht gemessen",
+      "BLOCKED Kein delegierter Worker",
+      "PASS Statischer Abbruch vor spawn",
+      "BLOCKED A04-P012/K12"
+    ]
   }
 ]
