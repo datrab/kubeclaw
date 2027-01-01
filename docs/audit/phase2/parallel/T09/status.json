@@ -39,7 +39,7 @@
     },
     {
       "id": "A23-P011",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P011.md",
       "criteria": [
         "PASS",
@@ -63,8 +63,8 @@
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
-        "result": "PENDING_REVIEW",
-        "scope": "Gegenprüfung ausstehend"
+        "result": "CROSS_CHECKED",
+        "scope": "6 OIDs, 36 Kriterien, 5 Befunde. P037 457 Namen, 894 Zuordnungen, 651 Literaltreffer und 16 verschobene Referenzen reproduziert. Timeout, Retention, Legacy-Rückbau, fehlende Traceability-Datei, Transport- und Browseridentität bestätigt. Keine historische Neugenerierung oder Live-Ausführung."
       }
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "id": "A23-P024",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P024.md",
       "criteria": [
         "PASS",
@@ -101,8 +101,8 @@
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
-        "result": "PENDING_REVIEW",
-        "scope": "Gegenprüfung ausstehend"
+        "result": "CROSS_CHECKED",
+        "scope": "6 OIDs, 36 Kriterien, 5 Befunde. P037 457 Namen, 894 Zuordnungen, 651 Literaltreffer und 16 verschobene Referenzen reproduziert. Timeout, Retention, Legacy-Rückbau, fehlende Traceability-Datei, Transport- und Browseridentität bestätigt. Keine historische Neugenerierung oder Live-Ausführung."
       }
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "id": "A23-P037",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T09/A23-P037.md",
       "criteria": [
         "PASS",
@@ -139,8 +139,8 @@
       "review": {
         "reviewer": "T09 /root/review",
         "commit": "c63770dd23a5fb4c4933d5cc9e8c538ccc23b810",
-        "result": "PENDING_REVIEW",
-        "scope": "Gegenprüfung ausstehend"
+        "result": "CROSS_CHECKED",
+        "scope": "6 OIDs, 36 Kriterien, 5 Befunde. P037 457 Namen, 894 Zuordnungen, 651 Literaltreffer und 16 verschobene Referenzen reproduziert. Timeout, Retention, Legacy-Rückbau, fehlende Traceability-Datei, Transport- und Browseridentität bestätigt. Keine historische Neugenerierung oder Live-Ausführung."
       }
     },
     {
@@ -272,5 +272,5 @@
       "review": null
     }
   ],
-  "next_step": "A23-P011: PENDING_REVIEW, A23-P020: OPEN, A23-P024: PENDING_REVIEW, A23-P030: OPEN, A23-P037: PENDING_REVIEW, A23-P042: OPEN, A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN, A23-P108: OPEN, A23-P119: OPEN, A23-P123: OPEN, A23-P133: OPEN"
+  "next_step": "A23-P020: OPEN, A23-P030: OPEN, A23-P042: OPEN, A23-P075: OPEN, A23-P084: OPEN, A23-P094: OPEN, A23-P095: OPEN, A23-P096: OPEN, A23-P108: OPEN, A23-P119: OPEN, A23-P123: OPEN, A23-P133: OPEN"
 }
