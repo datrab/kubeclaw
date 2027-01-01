@@ -1,0 +1,362 @@
+{
+  "assignment": "A23 T07",
+  "D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t07",
+  "start_commit": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "main_separate": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "scope": {
+    "files": 61,
+    "units": 33,
+    "lines": 30503,
+    "criteria": 216
+  },
+  "prerequisites": "A23-Pins gegen packages.csv. A01 2 REVIEWED, A09/21/22 15/123/157 eindeutige CROSS_CHECKED mit review.result und identischem Belegcommit. QA und T07 wiederholt. S6–8 separat. Keine Betriebsfreigabe.",
+  "packages": [
+    {
+      "id": "A23-P004",
+      "status": "OPEN",
+      "report": "A23-P004.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P005",
+      "status": "OPEN",
+      "report": "A23-P005.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P008",
+      "status": "OPEN",
+      "report": "A23-P008.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P022",
+      "status": "OPEN",
+      "report": "A23-P022.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P026",
+      "status": "CROSS_CHECKED",
+      "report": "A23-P026.md",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "evidence_commit": "b28d2f19c79c7e51dc358d2c6de397c6c5cf42f0",
+      "review": {
+        "reviewer": "qa",
+        "commit": "b28d2f19c79c7e51dc358d2c6de397c6c5cf42f0",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, 3 OIDs, 7 Einheiten, drei Findings. 1045→1115, 265 Änderungen und sechs INVALID, ZIP gegen SHA und 542 Sätze, Serviceauswahl und Browserdiagnose bestätigt. Kein neuer Download, Scan, HTTP-Gesamtlauf oder Livepfad."
+      },
+      "open_questions": [
+        "Grenzen und Folgefragen siehe A23-P026.md"
+      ]
+    },
+    {
+      "id": "A23-P034",
+      "status": "OPEN",
+      "report": "A23-P034.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P036",
+      "status": "OPEN",
+      "report": "A23-P036.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P052",
+      "status": "OPEN",
+      "report": "A23-P052.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P055",
+      "status": "CROSS_CHECKED",
+      "report": "A23-P055.md",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "evidence_commit": "b28d2f19c79c7e51dc358d2c6de397c6c5cf42f0",
+      "review": {
+        "reviewer": "qa",
+        "commit": "b28d2f19c79c7e51dc358d2c6de397c6c5cf42f0",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, 3 OIDs, 7 Einheiten, drei Findings. 1045→1115, 265 Änderungen und sechs INVALID, ZIP gegen SHA und 542 Sätze, Serviceauswahl und Browserdiagnose bestätigt. Kein neuer Download, Scan, HTTP-Gesamtlauf oder Livepfad."
+      },
+      "open_questions": [
+        "Grenzen und Folgefragen siehe A23-P055.md"
+      ]
+    },
+    {
+      "id": "A23-P057",
+      "status": "CROSS_CHECKED",
+      "report": "A23-P057.md",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "evidence_commit": "b28d2f19c79c7e51dc358d2c6de397c6c5cf42f0",
+      "review": {
+        "reviewer": "qa",
+        "commit": "b28d2f19c79c7e51dc358d2c6de397c6c5cf42f0",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, 3 OIDs, 7 Einheiten, drei Findings. 1045→1115, 265 Änderungen und sechs INVALID, ZIP gegen SHA und 542 Sätze, Serviceauswahl und Browserdiagnose bestätigt. Kein neuer Download, Scan, HTTP-Gesamtlauf oder Livepfad."
+      },
+      "open_questions": [
+        "Grenzen und Folgefragen siehe A23-P057.md"
+      ]
+    },
+    {
+      "id": "A23-P058",
+      "status": "OPEN",
+      "report": "A23-P058.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P073",
+      "status": "OPEN",
+      "report": "A23-P073.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P079",
+      "status": "OPEN",
+      "report": "A23-P079.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P105",
+      "status": "OPEN",
+      "report": "A23-P105.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P109",
+      "status": "IN_PROGRESS",
+      "report": "A23-P109.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P113",
+      "status": "OPEN",
+      "report": "A23-P113.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P114",
+      "status": "OPEN",
+      "report": "A23-P114.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    },
+    {
+      "id": "A23-P128",
+      "status": "OPEN",
+      "report": "A23-P128.md",
+      "criteria": [],
+      "blocked": [],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "qa",
+        "commit": null,
+        "result": null,
+        "scope": null
+      },
+      "open_questions": [
+        "Prüfung ausstehend"
+      ]
+    }
+  ],
+  "next_step": "A23-P004 A23-P005 A23-P008 A23-P022 A23-P034 A23-P036 A23-P052 A23-P058 A23-P073 A23-P079 A23-P105 A23-P109 A23-P113 A23-P114 A23-P128"
+}
