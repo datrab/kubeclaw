@@ -69,7 +69,7 @@
       "PASS Snapshot wird frisch erstellt",
       "PASS Konfliktcode vorhanden",
       "PASS Trust vor Index",
-      "pSchema-Cache im Aufbau belegt. A04-P016/K09 Lastprofil bleibt offen.",
+      "PASS Schema-Cache im Aufbau belegt. A04-P016/K09 Lastprofil bleibt offen.",
       "PASS Inventar plus negative Regel",
       "PASS Typ/ID in Index",
       "PASS Registry README beschreibt inerte Erkennung"
@@ -104,10 +104,10 @@
       "PASS Kontext und Store statt Core-Import",
       "PASS Keine zweite Summenbildung im Executor",
       "PASS Neue Stufe nutzt denselben Aufruf",
-      "pAttempt vor Ausführung, Journalabschluss siehe P23",
+      "PASS Attempt vor Ausführung, Journalabschluss siehe P23",
       "PASS Nicht aktiviert und Fachblock getrennt",
       "PASS Lease mit Grants",
-      "pTimeout und cleanup statisch vorhanden. Keine Aussage zu Spitzen oder Zielprofil.",
+      "PASS Timeout und cleanup statisch vorhanden. Keine Aussage zu Spitzen oder Zielprofil.",
       "PASS Konkrete Store-Assertion",
       "PASS Schema vor Statusanwendung",
       "PASS Projekt-README nennt Abschluss und Grants"
@@ -223,7 +223,7 @@
       "FINDING Blockierter Vorversuch verhindert Fortschritt",
       "FINDING Fehler vor Dispatch als Completion gemeldet",
       "PASS Run und Digest geprüft",
-      "pKein weiterer Dispatch im Fehlerfall. A04-P019/K09 Zielprofil separat offen.",
+      "PASS Kein weiterer Dispatch im Fehlerfall. A04-P019/K09 Zielprofil separat offen.",
       "PASS Zähler und leere Bindung unterschieden",
       "FINDING Historie verhindert zweite Übergabe",
       "PASS Vertragskommentar preflight nennt expliziten Vorfahren"
@@ -553,15 +553,15 @@
     "owner": "Q3",
     "ac": "AC-Q3-P15-A04-P013",
     "source": "skills/common/plugin-runtime/foundation/observability/durable-delivery.ts:394-435",
-    "target": "tests/verification/contracts/check-pipeline-observability-durable-delivery.mts:11-26",
+    "target": "skills/common/plugin-runtime/foundation/observability/durable-delivery.ts:829-836",
     "sourceOid": "af17eda18b8eb8d1eec0da37adc25cf359b449f7",
-    "targetOid": "6c8950a0198d64a574b36e4e46b0a170b1b3d85d",
+    "targetOid": "af17eda18b8eb8d1eec0da37adc25cf359b449f7",
     "packages": [
       "A04-P013",
-      "A22-P088"
+      "A04-P013"
     ],
     "forward": "Outbox liest persistiertes acknowledged vor pending und compact.",
-    "reverse": "Bestandstest fordert nur bestätigte Einträge zu entfernen. deliverPending 829–836 nutzt dieselbe Auswahl.",
+    "reverse": "Bestandstest fordert nur bestätigte Einträge zu entfernen. deliverPending 829–836 nutzt dieselbe Auswahl. Ursprünglicher Testanker tests/verification/contracts/check-pipeline-observability-durable-delivery.mts:11-26 (6c8950a0198d64a574b36e4e46b0a170b1b3d85d).",
     "contract": "producer-outbox.v1. Kompaktierung darf unbestätigte Records nicht verlieren.",
     "actual": "AC13-O: false bleibt pending, String \"false\" wird übergangen und entfernt. Keine Aussage über Häufigkeit oder Produktionsspeicher.",
     "probe": "A04-P013 AC13-O ändert nur den Feldtyp. Erwartet Ablehnung oder Erhalt, tatsächlich Verlust. Statisch beide Filter an D bestätigt.",
@@ -936,10 +936,10 @@
       "PASS Hostpfad getrennt",
       "N/A Statische Pfadauflösung ohne Betriebszustand",
       "N/A Kein Installationsaufruf",
-      "bA04-P001/K08 und A04-P003/K08, Read ist nur deklariert, isolierter Host mit Rollenvergleich fehlt",
+      "BLOCKED A04-P001/K08 und A04-P003/K08, Read ist nur deklariert, isolierter Host mit Rollenvergleich fehlt",
       "N/A Kein Agent gestartet",
       "PASS Gegenabgleich Suchwurzeln",
-      "bA04-P003/K11, Namensabgleich bestätigt, Hostaufnahme erst im isolierten Zielsystem prüfbar",
+      "BLOCKED A04-P003/K11, Namensabgleich bestätigt, Hostaufnahme erst im isolierten Zielsystem prüfbar",
       "PASS Beschreibung nennt Lesezweck"
     ]
   }
