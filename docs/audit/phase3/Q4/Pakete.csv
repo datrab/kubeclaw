@@ -1,0 +1,741 @@
+package,status,handoffs,basis,detail,forward,reverse,changes,blocked,na,recommendations
+A01-P001,Bezug,B03 B05 B06 B08 B10 G01 G17 G18 G28 G33 G41 G44,Endpunkt/Matrix,"(Root) · P2 - K02 PASS scripts/versions.mjs 37–48 verwirft ungenutzte Overrides, Bildwert vor Default. Buster-Snapshot 23.12. statt 17.12. Ops kubectl …",images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,,,K08,,
+A01-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,"Artefakte · (Root) · P2 - K02 PASS package.json 218–250 Overrides gegen aufgelöste Versionen abgeglichen. @tiptap/html 3.35.2, happy-dom 21.0.4. …",images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,,,,K12,
+A02-P001,Ausnahme,,Ausschluss,scripts/yaml-field-path.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,K08,
+A02-P002,Bezug,G03,Test/Doku-Kontext,scripts/lib/docs-configuration-editorial-language.mjs,,,,,,J27
+A02-P003,Bezug,G03,Test/Doku-Kontext,scripts/lib/docs-retained-configuration-formatters.mjs,,,,,,J27
+A02-P004,Bezug,G28,Kontext,scripts/lib/docs-retained-configuration-renderer.mjs · scripts/lib,,,,,,
+A02-P005,Bezug,B01,Endpunkt/Matrix,scripts/lib,,,,,,J27
+A02-P006,Bezug,G28,Endpunkt/Matrix,scripts/lib/cli,,,,,,J27
+A02-P007,Ausnahme,,Ausschluss,scripts/lib/cli/typed-cli-ast.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A03-P001,Bezug,B06 B08 B10,Endpunkt/Matrix,Artefakte · contracts/pipeline-observability/v1/go,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,K09,
+A03-P002,Bezug,B06 B10,Verpackung,Artefakte · contracts/prism/v1/src,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova prism,nova prism,,K09,,
+A03-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,contracts/agent-observability/v1,images=buster-gateway buster-runtime nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K08 K09,,
+A03-P004,Bezug,B05 B06 B10,Endpunkt/Matrix,contracts/delivery-manifest/v3,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,J10 P01 P07
+A03-P005,Bezug,B05 B06 B08 B10,Endpunkt/Matrix,contracts/pipeline-observability/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,
+A03-P006,Bezug,B06 B10,Verpackung,contracts/pipeline-observability/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,
+A03-P007,Bezug,B05 B06 B10,Endpunkt/Matrix,contracts/pipeline-test-gate/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,J08
+A03-P008,Bezug,B06 B10,Verpackung,contracts/pipeline-test-gate/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,
+A03-P009,Bezug,B06 B10,Verpackung,contracts/pipeline-test-gate/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,J01 J08 J11 U12
+A03-P010,Bezug,B06 B10,Verpackung,contracts/pipeline-test-gate/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,D02
+A03-P011,Bezug,B06 B10,Verpackung,contracts/pipeline-test-gate/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,K06,
+A03-P012,Bezug,B05 B06 B10,Endpunkt/Matrix,contracts/pipeline-worker-core/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,
+A03-P013,Bezug,B06 B10,Verpackung,contracts/pipeline-worker-core/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,
+A03-P014,Bezug,B05 B06 B10,Endpunkt/Matrix,contracts/prism/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova prism,nova prism,,K09,,
+A03-P015,Bezug,B06 B10,Verpackung,contracts/prism/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova prism,nova prism,,K09,,D05
+A03-P016,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,K11,,K06 K09,U07
+A03-P017,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,K05 K11,,K06 K07 K09,U07
+A03-P018,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,K06 K09,U07
+A03-P019,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,K07,,K06 K09,U07
+A03-P020,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,K06 K08 K09,U07
+A03-P021,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,K06 K08 K09,U07
+A03-P022,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,K06 K08 K09,U07
+A03-P023,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,K06 K08 K09,U07
+A03-P024,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,K09,,U07
+A03-P025,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,,U07
+A03-P026,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,K09,,U07
+A03-P027,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,K09,,U07
+A03-P028,Bezug,B06 B10,Verpackung,contracts/telemetry/v1,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster nova,,,,U07
+A04-P001,Bezug,G41,Kontext,"Codex Marketplace und Troubleshoot sind externe Pluginbeiträge, keine Rolle im Runtime-Archiv. .agents/plugins/marketplace.json",,,,K08,K06 K07 K09,
+A04-P002,Bezug,B06 B10 G33,Verpackung,Artefakte · skills/common/plugin-runtime/sdk/src/generated,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,K06 K09,P02 U13
+A04-P003,Bezug,G42,Kontext,"Codex Marketplace und Troubleshoot sind externe Pluginbeiträge, keine Rolle im Runtime-Archiv. plugins/kubeclaw-ops/.codex-plugin/plugin.json",,,,K03 K05 K07 K08 K10 K11,K06 K09,
+A04-P004,Bezug,G42,Kontext,"Codex Marketplace und Troubleshoot sind externe Pluginbeiträge, keine Rolle im Runtime-Archiv. plugins/kubeclaw-ops/skills/troubleshoot/SKILL.md",,,,K08 K11,K06,
+A04-P005,Bezug,B06 B10,Verpackung,scripts,images=buster-runtime bundles=buster nova prism,,,K05 K09,,J27 P02
+A04-P006,Bezug,G41,Endpunkt/Matrix,scripts,,,,K09,,P02
+A04-P007,Bezug,B05 B06,Endpunkt/Matrix,skills/common/plugin-runtime,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=,,,K09,K06 K08,
+A04-P008,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/contracts/plugin-system/v2,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,K06 K09,
+A04-P009,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugin-runtime/foundation,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,K06 K09,
+A04-P010,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/artifacts,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,K02 K07 K09,
+A04-P011,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/config,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,K02 K05 K06 K10,K09,,
+A04-P012,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/isolation,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,K05,K03 K04 K06 K07 K08 K09 K10 K12,,
+A04-P013,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/observability,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,D01 L08
+A04-P014,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/packages,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,K05 K06,K09,,
+A04-P015,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/processes,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,K10 K11,,,
+A04-P016,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/registry,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,
+A04-P017,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/foundation/registry,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,
+A04-P018,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugin-runtime/sdk,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,K08,
+A04-P019,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/sdk/src,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,P01
+A04-P020,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/sdk/src/testing,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,K03,,K02 K06 K08 K09,
+A04-P021,Bezug,B06 B10,Verpackung,skills/common/plugin-runtime/sdk/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,,,,K06,
+A04-P022,Bezug,B06,Verpackung,skills/common/plugins,images=buster-runtime bundles=,,,,K06 K07 K08 K09,
+A04-P023,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/command-runner,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster,buster,K05,K02 K03 K06 K08 K09,,
+A04-P024,Bezug,B06 B10,Verpackung,skills/common/plugins/command-runner,images=buster-runtime bundles=buster,buster,,,,
+A04-P025,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/network-http,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,D01 U03
+A04-P026,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/redis-transport,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,D04
+A04-P027,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/secret-resolver,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K09,,D01
+A04-P028,Bezug,B06,Verpackung,skills/nova/plugins,images=buster-runtime bundles=,,,,K06 K09,L01
+A05-P001,Bezug,B08 G40,Endpunkt/Matrix,Artefakte · tools/native-worker-nri,,,,K09,,
+A05-P002,Bezug,B05 B06 B08 B10,Endpunkt/Matrix,skills/worker/core,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster prism,buster prism,,K09,,
+A05-P003,Bezug,B06 B08 B10,Verpackung,skills/worker/core/src,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster prism,buster prism,,,K02 K06 K09,
+A05-P004,Bezug,B06 B08 B10,Verpackung,skills/worker/core/worker,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster prism,buster prism,,K08 K09,,J05
+A05-P005,Bezug,B06 B08 B10,Verpackung,skills/worker/core/worker,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster prism,buster prism,,K06 K08 K09,,J05
+A05-P006,Bezug,B06 B08 B10,Verpackung,skills/worker/core/worker,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster prism,buster prism,,K08 K10,,J05 P03
+A05-P007,Bezug,B08 G40,Endpunkt/Matrix,"NRI main.go · Host-Selektion AC57-C, separater Go-Bau, keine Agentenrolle",,,,K05 K06 K07 K08 K09 K10 K12,,
+A06-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,K06 K08,L01
+A06-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/core,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,U03
+A06-P003,Bezug,B06 B10,Verpackung,skills/nova/core/src,images=buster-runtime bundles=nova,nova,,,,U03
+A07-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/artifact-store,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,P03
+A07-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/state-store,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,K10,,,D03
+A07-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/wait-store,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,J12
+A07-P004,Bezug,B06 B10,Verpackung,skills/nova/core/effects,images=buster-runtime bundles=nova,nova,,,,D04 J03
+A07-P005,Bezug,B06 B10,Verpackung,skills/nova/core/lifecycle,images=buster-runtime bundles=nova,nova,,K08 K09,,J04 J11
+A07-P006,Bezug,B06 B10,Verpackung,skills/nova/core/state,images=buster-runtime bundles=nova,nova,,K09 K10,,D03 L08
+A08-P001,Bezug,B06 B10,Verpackung,skills/nova/core/execution,images=buster-runtime bundles=nova,nova,,,,J02
+A08-P002,Bezug,B06 B10,Verpackung,skills/nova/core/execution,images=buster-runtime bundles=nova,nova,,K09,,J01 J02 J21
+A08-P003,Bezug,B06 B10,Verpackung,skills/nova/core/execution,images=buster-runtime bundles=nova,nova,,K08,,J01 J03 J10 J12 J13 P02 U09
+A09-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/architecture-validator,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,D07 U09
+A09-P002,Bezug,B06 B10,Verpackung,skills/nova/plugins/architecture-validator,images=buster-runtime bundles=nova,nova,,,K08 K09 K12,
+A09-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/blueprint-sync,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,J11 P02
+A09-P004,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/case-study,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,D07 U09
+A09-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/demo-handoff,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,P07
+A09-P006,Bezug,B06 B10,Verpackung,skills/nova/plugins/demo-handoff,images=buster-runtime bundles=nova,nova,,K06 K08,,P07 U09
+A09-P007,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/human-approval,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,J12 P02
+A09-P008,Bezug,B06 B10,Verpackung,skills/nova/plugins/human-approval,images=buster-runtime bundles=nova,nova,K09,K09,K12,D08
+A09-P009,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/preflight-contract,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,D07 D08 U09
+A09-P010,Bezug,B06 B10,Verpackung,skills/nova/plugins/preflight-contract,images=buster-runtime bundles=nova,nova,K09,K09,,D08
+A09-P011,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/project-summary,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,P07
+A09-P012,Bezug,B05 B06 B10 G35,Endpunkt/Matrix,skills/nova/project,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K08 K09,,J10 J11 J13
+A09-P013,Bezug,B06,Verpackung,skills/nova/project_setup,images=buster-runtime bundles=,,,,K09,J13 L09
+A09-P014,Bezug,B06,Verpackung,skills/nova/project_setup/tools,images=buster-runtime bundles=,,,,,J13 L09
+A09-P015,Bezug,B06,Verpackung,skills/nova/project_setup/types,images=buster-runtime bundles=,,,,K06 K07 K08 K09,L09
+A10-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/git-workspace,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,J14 U14
+A10-P002,Bezug,B06 B10,Verpackung,skills/common/plugins/git-workspace,images=buster-runtime bundles=nova,nova,,,,U14
+A10-P003,Bezug,B05 B06 B10 R13,Endpunkt/Matrix,skills/nova/plugins/implementation-agent,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,J14 U14
+A10-P004,Bezug,B06 B10,Verpackung,skills/nova/plugins/implementation-agent,images=buster-runtime bundles=nova,nova,,,K06 K09,U14
+A10-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/repository-adapter,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
+A11-P001,Bezug,G22,Endpunkt/Matrix,scripts,,,,K09,,
+A11-P002,Ausnahme,,Ausschluss,scripts/lib/repository-review-run-root.mjs · Q3 keine belegte Rolle oder Auslieferungsentscheidung,,,,,,L14 P17
+A11-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/pipeline-review,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,
+A11-P004,Bezug,B06 B10,Verpackung,skills/nova/plugins/pipeline-review,images=buster-runtime bundles=nova,nova,,,,
+A11-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/review,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
+A11-P006,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,
+A11-P007,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,J15
+A11-P008,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,J15
+A11-P009,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,
+A11-P010,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,
+A11-P011,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,
+A11-P012,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,K06,,,
+A11-P013,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,J16
+A11-P014,Bezug,B06 B10 R14,Endpunkt/Matrix,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,
+A11-P015,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,,,,,
+A11-P016,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,,,,,J15 P15
+A11-P017,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,,,,,
+A11-P018,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,,,,,J16
+A11-P019,Bezug,B06 B10,Verpackung,skills/nova/plugins/review,images=buster-runtime bundles=nova,nova,,,,P15
+A12-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster,buster,,K09 K11,K06,
+A12-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/engine,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster,buster,K03 K10,K09,,
+A12-P003,Bezug,B06 B10,Verpackung,skills/buster/engine/src,images=buster-runtime bundles=buster,buster,,,K06 K08 K09,
+A12-P004,Bezug,B06 B10,Verpackung,skills/buster/engine/test-gates,images=buster-runtime bundles=buster,buster,,K08,,L15 P17
+A12-P005,Bezug,B06 B10 G24,Endpunkt/Matrix,skills/buster/engine/test-gates,images=buster-runtime bundles=buster,buster,K04,K08 K09,,J19
+A12-P006,Bezug,B06 B10 R08 R11,Endpunkt/Matrix,skills/buster/engine/test-gates,images=buster-runtime bundles=buster,buster,,,,J19
+A12-P007,Bezug,B06 B10 G45,Endpunkt/Matrix,skills/buster/engine/test-gates,images=buster-runtime bundles=buster,buster,K09,K12,,U15
+A12-P008,Bezug,B06 B10,Verpackung,skills/buster/engine/test-gates,images=buster-runtime bundles=buster,buster,,K09,,D11 J08 J11 J17 J18
+A12-P009,Bezug,B06 B10,Verpackung,skills/buster/engine/test-gates/tests,images=buster-runtime bundles=buster,,K10,,,
+A12-P010,Bezug,B06 B10,Verpackung,skills/nova/core/test-gates,images=buster-runtime bundles=nova,nova,,,,J08 J11 J17 J18 U12
+A12-P011,Bezug,B06 B10 G31,Endpunkt/Matrix,skills/nova/core/test-gates,images=buster-runtime bundles=nova,nova,,,,
+A12-P012,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/buster-quality-gate,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,K06,,,D11 J08 J11 J17 U12
+A12-P013,Bezug,B06 B10,Verpackung,skills/nova/plugins/buster-quality-gate,images=buster-runtime bundles=nova,nova,,,K06 K09,D11
+A12-P014,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/remote-test-gate,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
+A12-P015,Bezug,B06 B10,Verpackung,skills/nova/plugins/remote-test-gate,images=buster-runtime bundles=nova,nova,,,K06 K08 K12,D11
+A13-P001,Bezug,B06 B10,Verpackung,skills/buster/plugins,images=buster-runtime bundles=nova,,,,K06 K07 K08 K09,
+A13-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/api-flow,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,U16
+A13-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/axe,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,K12,,U16
+A13-P004,Bezug,B05 B06 B10 G24,Endpunkt/Matrix,skills/buster/plugins/container-build,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,K06,,
+A13-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/coverage-budget,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,U15
+A13-P006,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/demo-auth-smoke,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,
+A13-P007,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/direct-command,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,U15
+A13-P008,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/http,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,
+A13-P009,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/junit-report-adapter,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,K08,K09,,U15
+A13-P010,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/kubernetes-fixture,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,J19
+A13-P011,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/lighthouse,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,K06,,
+A13-P012,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/openapi,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,U16
+A13-P013,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/playwright,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,
+A13-P014,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/security-providers,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,K08 K09,,
+A13-P015,Bezug,B06 B10 G24,Verpackung,skills/buster/plugins/security-providers,images=buster-runtime bundles=buster nova,buster,,K06 K09,,
+A13-P016,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/size-budget,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,
+A13-P017,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/tailscale-exposure,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,K09,,
+A13-P018,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/buster/plugins/visual,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova,buster,,,,
+A14-P001,Bezug,G23,Endpunkt/Matrix,charts/kubeclaw/files,,,,K06 K09,,D12
+A14-P002,Bezug,G23,Kontext,scripts/lint-baseline-prune.mjs · scripts,,,,,,D12 J25
+A14-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/delivery-lint,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,
+A14-P004,Bezug,B06 B10,Verpackung,skills/nova/plugins/delivery-lint,images=buster-runtime bundles=nova,nova,,K09,K06 K08,
+A14-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/lint,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,K09 K12,,,J20
+A14-P006,Bezug,B06 B10,Verpackung,skills/nova/plugins/lint,images=buster-runtime bundles=nova,nova,,,,D12
+A14-P007,Bezug,B06 B10 G23,Endpunkt/Matrix,skills/nova/plugins/lint,images=buster-runtime bundles=nova,nova,K06 K12,K09,,D12 U16
+A14-P008,Bezug,B06 B10,Verpackung,skills/nova/plugins/lint,images=buster-runtime bundles=nova,nova,,,,
+A14-P009,Bezug,B06 B10,Verpackung,skills/nova/plugins/lint,images=buster-runtime bundles=nova,nova,K06,K12,,J20
+A14-P010,Bezug,B06 B10,Verpackung,skills/nova/plugins/lint,images=buster-runtime bundles=nova,nova,,,K06 K08 K09,
+A15-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/prism-design,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,K04 K06,K07 K12,,
+A15-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/prism,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K09,K06,
+A15-P003,Bezug,B06 B10,Verpackung,skills/prism/config,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K04 K11 K12,K06,
+A15-P004,Bezug,B06 B10,Verpackung,skills/prism/control,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K05,K09,,U01
+A15-P005,Bezug,B06 B10,Verpackung,skills/prism/control,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,,,
+A15-P006,Bezug,B06 B10,Verpackung,skills/prism/corpus,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K07,K04 K12,,
+A15-P007,Bezug,B06 B10,Verpackung,skills/prism/directions,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K05,K09,K06 K08,
+A15-P008,Bezug,B06 B10,Verpackung,skills/prism/domain,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K09,,
+A15-P009,Bezug,B06 B10,Verpackung,skills/prism/engine,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K03 K08 K10 K12,K09,,
+A15-P010,Bezug,B06 B10,Verpackung,skills/prism/evaluation,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K09,,
+A15-P011,Bezug,B06 B10,Verpackung,skills/prism/integration,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K07 K08 K09 K10 K11,,
+A15-P012,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/prism/openclaw-plugin,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K03 K06 K08,,
+A15-P013,Bezug,B06 B10,Verpackung,skills/prism/pipeline-adapter,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K01 K02 K05 K08,,,D05
+A15-P014,Bezug,B06 B10,Verpackung,skills/prism/preferences,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K09,,U01
+A15-P015,Bezug,B06 B10,Verpackung,skills/prism/renderer,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K09,,
+A15-P016,Bezug,B06 B10,Verpackung,skills/prism/server,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,,,
+A15-P017,Bezug,B06 B10,Verpackung,skills/prism/server,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K06,K03 K04 K05 K08 K09 K10 K12,,P10
+A15-P018,Bezug,B06 B10 G30,Endpunkt/Matrix,skills/prism/server,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K06,K03 K05 K09 K10,,U01
+A15-P019,Bezug,B06 B10,Verpackung,skills/prism/server,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K08 K10,,D06
+A15-P020,Bezug,B06 B10,Verpackung,skills/prism/storage,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K09 K10,,
+A15-P021,Bezug,B06 B10,Verpackung,skills/prism/storage,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,K04 K06 K07 K09,,
+A15-P022,Bezug,B06 B10,Verpackung,skills/prism/studio,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K08,K10,,D05
+A15-P023,Bezug,B06 B10,Verpackung,skills/prism/studio,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,K08 K10,K09,,
+A15-P024,Bezug,B06 B10,Verpackung,skills/prism/studio,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,K09,,
+A15-P025,Bezug,B06 B10,Verpackung,skills/prism/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,,,D06
+A15-P026,Bezug,B06 B10,Verpackung,skills/prism/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,,,
+A15-P027,Bezug,B06 B10,Verpackung,skills/prism/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,K09 K11,,U01
+A15-P028,Bezug,B06 B10,Verpackung,skills/prism/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,,,
+A15-P029,Bezug,B06 B10,Verpackung,skills/prism/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,K07 K08 K09 K10 K11,,
+A15-P030,Bezug,B06 B10,Verpackung,skills/prism/tests,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,,,K03 K06 K08 K09 K10,,
+A16-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/operator-messaging,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K08 K09,,D01 D08
+A16-P002,Bezug,B06 B10,Verpackung,skills/common/plugins/operator-messaging,images=buster-runtime bundles=nova,nova,K11,K06 K09,,D01
+A16-P003,Bezug,B05 B06,Endpunkt/Matrix,skills/common/plugins/prompt-contract,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=,,K09,K09,,L02
+A16-P004,Bezug,B05 B06 B10 R16,Endpunkt/Matrix,skills/common/plugins/runtime-dispatch,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K08,,
+A16-P005,Bezug,B06 B10 R16,Endpunkt/Matrix,skills/common/plugins/runtime-dispatch,images=buster-runtime bundles=buster nova prism,buster nova prism,,,,J09 L03
+A17-P001,Bezug,B05 B06 B10,Endpunkt/Matrix,Artefakte · skills/common/plugins/openclaw-agent-observer,images=buster-gateway buster-runtime nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,K06 K07 K09,
+A17-P002,Bezug,G29,Kontext,scripts/observability-retirement-plan.mjs · scripts,,,,K03 K06 K08 K09 K10,,
+A17-P003,Bezug,G29,Kontext,scripts/generate-telemetry-contracts.mjs · scripts/generate,,,,,K08,U07
+A17-P004,Bezug,G29,Kontext,scripts/observability-retirement/dispatch.mjs · scripts/observability-retirement,,,,K06 K10,,L04
+A17-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/agent-observability,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,K08,,U04
+A17-P006,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/notification-observer,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
+A17-P007,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/openclaw-agent-events,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K03 K04,,
+A17-P008,Bezug,B05 B06 B10 G29,Endpunkt/Matrix,skills/common/plugins/openclaw-agent-observer,images=buster-gateway buster-runtime nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,K10 K12,K04 K06 K08,,
+A17-P009,Bezug,B06 B10,Verpackung,skills/common/plugins/openclaw-agent-observer,images=buster-gateway buster-runtime nova prism-agent bundles=buster nova prism,buster nova prism,,,,
+A17-P010,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/telemetry-observer,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,U04
+A17-P011,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/telemetry-store,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,buster nova prism,,,,D01
+A17-P012,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/common/plugins/transport-publisher,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
+A17-P013,Bezug,B06 B10,Verpackung,skills/nova/core/observability,images=buster-runtime bundles=nova,nova,,,,
+A17-P014,Bezug,B06 B10,Verpackung,skills/nova/core/telemetry,images=buster-runtime bundles=nova,nova,K10,,,U04
+A18-P001,Bezug,B05 G16,Endpunkt/Matrix,Artefakte · ops/pod,,,,,K06 K07 K09,
+A18-P002,Bezug,B08 G01 G16,Endpunkt/Matrix,Artefakte · ops/pod/gh-build,images=nova bundles=,,,K07 K08 K09 K11,K06,L05
+A18-P003,Bezug,B08 G16,Endpunkt/Matrix,Artefakte · ops/pod/helm-build,,,,K07 K08 K09 K10 K11,K06,L05
+A18-P004,Bezug,B08 G16,Endpunkt/Matrix,Artefakte · ops/pod/kubectl-build,,,,K08 K11,K06 K09,
+A18-P005,Bezug,B05 G16,Endpunkt/Matrix,Artefakte · tools/ops-mcp,,,,K11,K09,
+A18-P006,Bezug,B08 G16,Endpunkt/Matrix,Artefakte · tools/ops-mcp/hubble,,,,,K06 K07 K09,
+A18-P007,Bezug,G16,Kontext,ops/host-diagnostics/README.md · ops/host-diagnostics,,,,,,
+A18-P008,Bezug,B05 B12 G16,Endpunkt/Matrix,ops/pod,,,,K06,,
+A18-P009,Bezug,B08 G01 G16,Endpunkt/Matrix,ops/pod/gh-build,images=nova bundles=,,,K08 K09,K06,L05
+A18-P010,Bezug,B08 G16,Endpunkt/Matrix,ops/pod/helm-build,,,,K06 K09 K11,,
+A18-P011,Bezug,B08 G16,Endpunkt/Matrix,ops/pod/kubectl-build,,,K07,K03 K08 K09 K11,K06,
+A18-P012,Bezug,G16,Kontext,ops/pod/test/agent-authority.test.mjs · ops/pod/test,,,,K11,,
+A18-P013,Bezug,B04 G16,Kontext,scripts/activate-native-worker-ax41.sh · scripts,,,,,,
+A18-P014,Bezug,G16,Kontext,tools/familyclaw-paperless-binding.py · tools,,,,K08 K09 K10,,
+A18-P015,Bezug,B05 B12 G16,Endpunkt/Matrix,tools/ops-mcp,,,,K06 K08,,
+A18-P016,Bezug,B08 G16,Endpunkt/Matrix,tools/ops-mcp/hubble,,,K09,K03 K07 K08 K11,K06,
+A18-P017,Bezug,G42,Endpunkt/Matrix,"Ops-Zugriffsprofil und Clientwahl vor allgemeiner Sichtbarkeit laut A18-P017/018, kein Live-Rechtenachweis",,,,K03 K08,,
+A18-P018,Bezug,G42,Kontext,"Ops-Zugriffsprofil und Clientwahl vor allgemeiner Sichtbarkeit laut A18-P017/018, kein Live-Rechtenachweis",,,K06,,,P06 U05 U12
+A18-P019,Bezug,G42,Kontext,tools/ops-mcp/test/access-policy.test.mjs · tools/ops-mcp/test,,,,,,
+A18-P020,Bezug,G42,Kontext,tools/ops-mcp/test/kubernetes.test.mjs · tools/ops-mcp/test,,,,K03 K09,,U05
+A18-P021,Bezug,G42,Kontext,tools/ops-mcp/test/tls-reload.test.mjs · tools/ops-mcp/test,,,,,K12,
+A19-P001,Bezug,B08 G01,Endpunkt/Matrix,Artefakte · docker/go-tools · P2 - K02 PASS — AC01-A und C bestätigen die drei Toolversionen im aufgelösten Graphen. Eine geänderte Summe gewinnt nicht gegen die unveränderte …,images=nova bundles=,,,K07 K09 K12,,
+A19-P002,Bezug,B05 B08 G01,Endpunkt/Matrix,Artefakte · docker/nova-tools · P2 - K02 PASS · Der zentrale Pin wurde bis zum installierten Paket verfolgt. Eine veränderte Integritätsangabe bei sonst gleichen Versionen führt …,images=nova bundles=,,,,K09,
+A19-P003,Bezug,B05 B06 B08,Endpunkt/Matrix,Artefakte · docker/npm-tools · P2 - K02 PASS · Der zentrale Pin wurde bis zum installierten Paket verfolgt. Eine veränderte Integritätsangabe bei sonst gleichen Versionen führt …,images=buster-runtime bundles=,,,,K09,
+A19-P004,Bezug,B05 B08 G01,Endpunkt/Matrix,Artefakte · docker/openclaw-tools · P2 - K02 PASS · Der zentrale Pin wurde bis zum installierten Paket verfolgt. Eine veränderte Integritätsangabe bei sonst gleichen Versionen führt …,images=buster-gateway prism-agent bundles=,,,,K09,
+A19-P005,Bezug,B06 B08,Endpunkt/Matrix,"Artefakte · docker/runtime-binaries/buildkit · P2 - K02 PASS · Bezogen auf die Bindung an github.com/moby/buildkit. versions.json, versions.env, go.mod und der tatsächliche go-list-Wert v0.35.2 …",images=buster-runtime nova bundles=,,,K09,,
+A19-P006,Bezug,B06 B08,Endpunkt/Matrix,"Artefakte · docker/runtime-binaries/helm · P2 - K02 PASS versions.json buildArgs → scripts/versions.mjs:188–190 → versions.env. Go 1.27.5 exakt, Modulminimum 1.27.0. helm.sh/helm/v3 v3.22.2 …",images=buster-runtime nova bundles=,,,K06 K08 K09 K11,,
+A19-P007,Bezug,B06 B08,Endpunkt/Matrix,"Artefakte · docker/runtime-binaries/kubeconform · P2 - K02 PASS versions.json buildArgs → scripts/versions.mjs:188–190 → versions.env. Go 1.27.5 exakt, Modulminimum 1.27.0. …",images=buster-runtime nova bundles=,,,K06 K08 K09 K11,,
+A19-P008,Bezug,B06 B08,Endpunkt/Matrix,Artefakte · docker/runtime-binaries/kubectl · P2 - K02 PASS Historische 0.35.10 und 0.35.11 ändern die Anforderung v0.35.12 nicht. Die 1.x-Umrechnung steht im …,images=buster-runtime nova bundles=,,K12,K05 K07 K09 K11 K12,,
+A19-P009,Bezug,B06 B08,Endpunkt/Matrix,"Artefakte · docker/runtime-binaries/rootlesskit · P2 - K02 PASS · Bezogen auf die Bindung an github.com/rootless-containers/rootlesskit/v3. versions.json, versions.env, go.mod und der tatsächliche …",images=buster-runtime nova bundles=,,,K09,,
+A19-P010,Bezug,B06 B08,Endpunkt/Matrix,Artefakte · docker/runtime-binaries/runc · P2 - K02 PASS · Die ältere runc-Fassung v1.5.2 steht weiterhin im Lock. Die tatsächliche Auswahl aus go.mod und dem Pin in versions.env stimmt laut …,images=buster-runtime nova bundles=,,,,K09,
+A19-P011,Bezug,B06 B08,Endpunkt/Matrix,"Artefakte · docker/runtime-binaries/shfmt · P2 - K02 PASS · Bezogen auf die Bindung an mvdan.cc/sh/v3. versions.json, versions.env, go.mod und der tatsächliche go-list-Wert v3.15.0 stimmen …",images=buster-runtime nova bundles=,,,K09,,
+A19-P012,Bezug,B06 B08,Endpunkt/Matrix,"Artefakte · docker/runtime-binaries/tflint · P2 - K02 PASS · Bezogen auf die Bindung an github.com/terraform-linters/tflint. versions.json, versions.env, go.mod und der tatsächliche …",images=buster-runtime nova bundles=,,,K09,,
+A19-P013,Bezug,B06 B08,Endpunkt/Matrix,Artefakte · docker/runtime-binaries/trivy · P2 - K02 PASS — AC19-G belegt die Priorität der versions.env vor der Umgebung durch Ablehnung. AC13-A selektiert v0.77.0 unabhängig vom …,images=buster-runtime nova bundles=,,,K06 K08 K09 K10 K11 K12,,U06
+A19-P014,Bezug,B04 B06 B08 G01 G45 R05 R06 R12,Endpunkt/Matrix,docker · P2 - K02 FINDING S1-A19-P014-F01. Die Startprüfung Z. 4 verlangt auch im SPIFFE-Zweig den Token. Der JSON-Generator und der Startzweig Z. 350ff …,images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=,,,K05 K06 K08 K09 K10 K11,,
+A19-P015,Bezug,B09 G01,Endpunkt/Matrix,"docker · P2 - K02 FINDING · S2-A19-P015-F01. Ohne Wert stoppt der Helfer, ein leeres Argument überschreibt die zeitliche Bindung beider URIs. AC2 belegt den …",images=prism-control prism-ingestion bundles=,,,K08 K09,,
+A19-P016,Bezug,B08 G01,Endpunkt/Matrix,docker/go-tools · P2 - K02 PASS · Die Moduluntergrenze Go 1.26.5 wurde mit Compiler 1.27.5 erfüllt. Die vier Werte aus versions.json ergaben mit der Ausgabeformel …,images=nova bundles=,,,,K09,
+A19-P017,Bezug,B05 B08 G01,Endpunkt/Matrix,"docker/nova-tools · P2 - K02 PASS · Der zentrale Wert allein kann den Installations-Lock nicht überschreiben. Nur ajv im Manifest auf 8.21.0 geändert, npm benennt den …",images=nova bundles=,,,K09,,
+A19-P018,Bezug,B08 G01,Verpackung,docker/nova-tools/terraform · P2 - K02 PASS — AC19-G belegt die Priorität der versions.env vor der Umgebung durch Ablehnung. Der Quellhash aus Dockerfile.nova:22 wird in AC18-C …,images=nova bundles=,,,K06 K08 K09 K10 K11,,U06
+A19-P019,Bezug,B05 B06 B08,Endpunkt/Matrix,docker/npm-tools · P2 - K02 PASS — AC19-A misst 8.1.7 und 6.29.2 statt der gebündelten 7.5.22 und 6.29.1. Ein abweichender Quellhash stoppt den Austausch in B. Der …,images=buster-runtime bundles=,,,K09,,
+A19-P020,Bezug,B05 B08 G01,Endpunkt/Matrix,docker/openclaw-tools · P2 - K02 PASS — AC20-C wählt bei gleichem NODE_PATH einmal das Paket 6.1.1 und nach Ergänzung den lokalen Testersatz. Der Fallback hat keinen …,images=buster-gateway prism-agent bundles=,,,K07 K08 K09 K11,,
+A19-P021,Bezug,B06 B09,Verpackung,"docker/python-tools · P2 - K02 PASS scripts/versions.mjs:153–161 Ruff 0.17.7, Mypy 2.4.1, pip-audit 2.10.1 und Semgrep 1.189.0. Bei Änderung des globalen Semgrep bleibt …",images=buster-runtime nova bundles=,,,K06 K08 K09 K11,,
+A19-P022,Bezug,B06 B09,Verpackung,"docker/python-tools · P2 - K02 PASS scripts/versions.mjs 159 erzeugt semgrep-nova.in aus versions.json. Der Root 1.189.0 stimmt mit Dockerfile.nova 93,107 und Z. 767 …",images=buster-runtime nova bundles=,,,K04 K05 K09 K11,,
+A19-P023,Bezug,B06 B08,Endpunkt/Matrix,docker/runtime-binaries · P2 - K02 PASS · Der falsche Go-Pin im geladenen versions.env stoppt vor der Ausgabeverzeichniserstellung. TARGETARCH=arm64 erscheint bei allen zehn …,images=buster-runtime nova bundles=,,,K08 K09 K11,,U06
+A19-P024,Bezug,B06 B08,Endpunkt/Matrix,"docker/runtime-binaries/buildkit · P2 - K02 PASS versions.json buildArgs → scripts/versions.mjs:188–190 → versions.env. Go 1.27.5 exakt, Modulminimum 1.27.3. github.com/moby/buildkit …",images=buster-runtime nova bundles=,,,K06 K08 K09 K11,,
+A19-P025,Bezug,B06 B08,Endpunkt/Matrix,docker/runtime-binaries/helm · P2 - K02 PASS — AC19-G belegt die Priorität der versions.env vor der Umgebung durch Ablehnung. AC25-A liefert v3.22.2. Das Kubernetes-Default wird …,images=buster-runtime nova bundles=,,,K06 K08 K09 K10 K11 K12,,U06
+A19-P026,Bezug,B06 B08,Endpunkt/Matrix,docker/runtime-binaries/kubeconform · P2 - K02 PASS · Die Moduluntergrenze Go 1.27.0 und der konkrete Compiler 1.27.5 sind vereinbar. Sowohl die eingebettete Modulversion als auch die …,images=buster-runtime nova bundles=,,,K11,K09,
+A19-P027,Bezug,B06 B08,Endpunkt/Matrix,"docker/runtime-binaries/kubectl · P2 - K02 PASS · AC4 meldet v1.35.12, go list k8s.io/kubectl meldet v0.35.12. Der Ops-Override v1.34.13 ist nicht der Runtime-Pin. R27-B verwirft …",images=buster-runtime nova bundles=,,,K09,,
+A19-P028,Bezug,B06 B08,Endpunkt/Matrix,docker/runtime-binaries/rootlesskit · P2 - K02 PASS Go 1.27.3 im Modul und exakte Builder-Version 1.27.5 haben verschiedene Aufgaben. ROOTLESSKIT_VERSION bestimmt das verlangte …,images=buster-runtime nova bundles=,,K12,K05 K07 K09 K11 K12,,
+A19-P029,Bezug,B06 B08,Endpunkt/Matrix,"docker/runtime-binaries/runc · P2 - K02 PASS versions.json buildArgs → scripts/versions.mjs:188–190 → versions.env. Go 1.27.5 exakt, Modulminimum 1.27.3. …",images=buster-runtime nova bundles=,,,K06 K08 K09 K11,,
+A19-P030,Bezug,B06 B08,Endpunkt/Matrix,"docker/runtime-binaries/shfmt · P2 - K02 PASS v3.14.1 in go.sum bleibt historisch. Die Modulauflösung muss v3.15.0 ergeben, bevor der Linker diesen Text …",images=buster-runtime nova bundles=,,K12,K05 K09 K12,,
+A19-P031,Bezug,B06 B08,Endpunkt/Matrix,"docker/runtime-binaries/tflint · P2 - K02 PASS TFLINT_VERSION prüft v0.66.0 gegen die CLI, nicht die unabhängige Versionsfolge des …",images=buster-runtime nova bundles=,,K12,K05 K06 K07 K08 K09 K11 K12,,
+A19-P032,Bezug,B06 B08,Endpunkt/Matrix,"docker/runtime-binaries/trivy · P2 - K02 PASS versions.json buildArgs → scripts/versions.mjs:188–190 → versions.env. Go 1.27.5 exakt, Modulminimum 1.27.0. …",images=buster-runtime nova bundles=,,,K06 K08 K09 K11,,
+A19-P033,Bezug,B05 B10,Endpunkt/Matrix,"packaging/runtime · P2 - K02 PASS Rollen wählen aus erlaubten Paketen und Plugins. scripts/check-runtime-role-manifests.mjs 84–119,146–187 prüft Einstieg, Auswahl und …",images= bundles=buster nova prism,,,K05,K09,L01
+A19-P034,Bezug,B10 G01,Endpunkt/Matrix,packaging/runtime/roles · P2 - K02 PASS — In AC34-B/D kann --role-addition die Eigentümerregel nicht übersteuern. Der Aufruf ohne Zusatz akzeptiert denselben Basiskatalog. …,images= bundles=buster nova prism,,,,K09,L01
+A20-P001,Bezug,G04,Kontext,"charts/gitops/Chart.yaml · charts/gitops · P2 - K02 PASS · Erzeugte Werte ersetzen leere Defaults, CLI ersetzt auch die ganze Gruppenliste, …",,,,,,
+A20-P002,Bezug,G26,Endpunkt/Matrix,charts/gitops/files · P2 K02 PASS · AC2002-H belegt Fehler vor observed und strikte Prüfung ohne Annotation. Die manuelle Variante zeigt ausdrücklich auch bei Drift den …,,,,,K08,
+A20-P003,Bezug,G06,Kontext,"charts/gitops/templates/applications.yaml · charts/gitops/templates · P2 - K02 PASS · AC3-R/C. Leere Defaults in charts/gitops/values.yaml werden aus config.json/naming und Receipt belegt. Direkter Chart verlangt SHA, …",,,,K06 K09,,
+A20-P004,Bezug,R02 R03,Endpunkt/Matrix,"charts/kubeclaw · P2 | K02 | FINDING | AC04-A widerspricht dem Kommentar, CLI gewinnt über Release und Defaults. …",,,,K08,,J06 P10
+A20-P005,Bezug,G34 G38 R15,Endpunkt/Matrix,"charts/kubeclaw/files · P2 K02 PASS · configmap-swarm-config.yaml:10–15 wählt vorhandenes swarmConfigJson vor Datei, values.yaml leer. deployment.yaml:710–715 kopiert die …",,,,,,P06
+A20-P006,Bezug,R01,Endpunkt/Matrix,charts/kubeclaw/templates,,,K10,,,
+A20-P007,Bezug,G38 R02 R03 R04 R07,Endpunkt/Matrix,charts/kubeclaw/templates · P2 - K02 FINDING · S1-A20-P007-F01. C zeigt unterschiedliche Feldauswahl je nach Erststart oder Bestand. Init-Vorlage allein belegt keine wirksame …,,,,K06 K08,,
+A20-P008,Bezug,R07,Kontext,charts/kubeclaw/templates/service-extra-nodeports.yaml · charts/kubeclaw/templates · P2 - K02 FINDING · S1-A20-P008-F01. Account-Schalter verliert in beiden Templates gegen Konstanten (deployment.yaml …,,,,K06,,
+A20-P009,Bezug,G16,Kontext,charts/ops-pod/Chart.yaml · charts/ops-pod · P2 - K02 PASS · AC-A und B belegen Listenersatz und skalaren CLI-Vorrang. Separater manueller Pfad scripts/deploy-ops-pod.sh:16–29 Discovery → …,,,,,,
+A20-P010,Bezug,G16 G42,Endpunkt/Matrix,charts/ops-pod/templates,,,,,,
+A20-P011,Bezug,G10,Kontext,"charts/prism/Chart.yaml · charts/prism · P2 - K02 PASS · AC-A zeigt verschachtelte Übernahme und CLI-Vorrang. scripts/deploy.sh:100–101,1711–1735 benutzt Release, optionales Betreiberfile …",,,,,,U08
+A20-P012,Bezug,G20,Endpunkt/Matrix,charts/prism/files · P2 - K02 PASS · A/C belegen Umgebung und Ablehnung von Null. Z.93–98 begrenzen zusätzlich auf freien Rest nach …,,,,,,P10
+A20-P013,Bezug,G10 G20 G36,Endpunkt/Matrix,"charts/prism/templates · P2 - K02 PASS · AC-A bis C unterscheiden externe DB (argocd-chart-order ohne Migration und DB-Claim), interne DB, deaktivierte und explizit …",,,,,,P04 U08
+A20-P014,Bezug,G10,Kontext,charts/prism/templates/serviceaccounts.yaml · charts/prism/templates · P2 - K02 PASS · A/B belegen wirksame Grenzen samt Ablehnung. C trennt Chart-Defaults von wirksamer …,,,,K08,,U08
+A20-P015,Bezug,G01 G39 R10,Endpunkt/Matrix,cmd/buster-namespace-controller · P2 - K02 PASS · AC15-A/B. Der Release-Wert für den Broker aktiviert den Reconciler. configureReadiness L17–30 bleibt ohne Listen-Adresse inaktiv. …,images=namespace-controller bundles=,,,K11,,
+A20-P016,Bezug,G01 G39 R10,Endpunkt/Matrix,"cmd/buster-namespace-controller · P2 | K02 | PASS | demo-retention.go:14–50 und beide Tests begrenzen Sekunden und Kalenderüberlauf. Übernahme nur für bestätigten Vorgänger, alte …",images=namespace-controller bundles=,,,,,J07
+A20-P017,Bezug,G01 R10,Verpackung,"cmd/buster-namespace-controller · P2 - K02 PASS · charts/kubeclaw/values.yaml:418–421 deaktiviert die Ops-Erwartung, my-values/buster-values.yaml:234–237 aktiviert sie bei …",images=namespace-controller bundles=,,,,,J07
+A20-P018,Bezug,G26 G37,Endpunkt/Matrix,"gitops/platform · P2 - K02 PASS · AC18-D. Root main → bootstrap, recurse false, automated selfHeal ohne prune oder allowEmpty. Kind-Sync kommt aus dem jeweiligen …",,,,K08 K09,,P05
+A20-P019,Bezug,G14 G16,Endpunkt/Matrix,"gitops/platform/bootstrap · P2 - K02 PASS · B trennt Kinderflags vom Elternmodus, C verifiziert den resultierenden …",,,,K08 K09,,P05
+A20-P020,Bezug,G18 G26,Endpunkt/Matrix,"gitops/platform/bootstrap · P2 | K02 | PASS | AC20-B und P026 bestätigen Ausnahme, exakten Dateifilter und Vorrang des Operatorfeldes. Promtail verwendet die Retirement-Datei …",,,,K06 K08 K09,,P05
+A20-P021,Bezug,G17 G18 G37,Endpunkt/Matrix,"gitops/platform/bootstrap · P2 - K02 PASS · AC-B zeigt Quellenbindung. Zwei Chartversionen mit Werten von main, zwei lokale Registry-Pfade auf main und zwei externe Commits …",,,,K08,K09,
+A20-P022,Bezug,G11,Endpunkt/Matrix,gitops/platform/bootstrap · P2 | K02 | FINDING | Zwei unterschiedliche Tailscale-Auswahlen. Die tatsächlich gewählte Version hängt vom Installationsweg ab. Kein automatischer …,,,,K06 K08 K09,,
+A20-P023,Bezug,G14,Endpunkt/Matrix,gitops/platform/familyclaw-initialization · P2 K02 PASS · run.mjs:8 setzt aa0660b993f304cc02b8cff8643aa308cccaabe1 für Fetch und Sync-Anforderung. household-applications.yaml:58 folgt main …,,,,,,J08
+A20-P024,Bezug,G14,Kontext,"Familien-Repository Provisionierung, separates Liveobjekt vor Wiederholung, keine Aussage zum Abschluss der Initialisierung",,,,,,
+A20-P025,Bezug,G13,Endpunkt/Matrix,gitops/platform/litellm · P2 | K02 | PASS | AC25-B bestätigt den zentralen Imagewert ausschliesslich für die Argo-Quelle. Bei separater Installation gilt AC25-C. …,,,,K08 K09,,L06 P11
+A20-P026,Bezug,G26,Kontext,"gitops/platform/nova-argocd-access/cilium-optional.yaml · gitops/platform/nova-argocd-access · P2 | K02 | PASS | AC26-A prüft genau /spec/externalName als ignoriertes Service-Feld, übrige Zielparameter bleiben in der Argo-Quelle. …",,,,K06 K07 K08 K09 K11,,
+A20-P027,Bezug,G12,Endpunkt/Matrix,gitops/platform/registry-local · P2 - K02 PASS · A/B unterscheiden explizite Verzeichnisauswahl und optionalen Lab-Pfad anhand zweier unterschiedlicher …,,,,K08,,L07
+A20-P028,Bezug,G17,Kontext,gitops/platform/values/alloy.yaml · gitops/platform/values · P2 - K02 PASS · B bestätigt Grafana-Übergabe ohne konkurrierendes Literal. AC-019-A bestätigt die erzeugte …,,,K11,K06 K07 K08 K09,,
+A20-P029,Bezug,B10 G06,Verpackung,gitops/production · P2 - K02 PASS · AC-A/B bestätigen main statt temporärem Commit und explizites runtimeAutoSync. scripts/gitops-continuous.mjs:182–191 setzt die vier …,images= bundles=nova,,,,,P09 U02 U11
+A20-P030,Bezug,G06,Endpunkt/Matrix,gitops/production/apps · P2 - K02 PASS · AC30-A/B. config.json aktiviert runtimeAutoSync und beide Zugänge. selection.json benennt 52357462678-1. Die vorherige Datei ist …,,,,K08 K09,,P09 U02
+A20-P031,Bezug,G15,Kontext,"gitops/production/nova-gateway-access/README.md · gitops/production/nova-gateway-access · P2 K02 PASS · G prüft explizites true, false und falschen Namespace. bootstrap.yaml:36–46 hält die Application-Liste aus main mit selfHeal und …",,,,,K09,
+A20-P032,Bezug,B10 R04 R05 R08 R10 R15,Endpunkt/Matrix,"gitops/production/overlays · P2 - K02 PASS · AC32-A/B. Konfigurierte Datei verdrängt gleichnamige Umgebungsvariable. deploy.sh L100–103,1292–94,1388–93,1712,1727 setzt Release …",images= bundles=nova,,,K06 K08 K09 K10,,
+A20-P033,Bezug,G15,Kontext,"gitops/production/prism-control-access/resources.yaml · gitops/production/prism-control-access · P2 - K02 PASS · A bestätigt Opt-in und harte Namespace-Bindung. C zeigt, dass false vorhandene Eingabe unverändert …",,,,K08,,P09 U02
+A20-P034,Bezug,G35 R01,Endpunkt/Matrix,"my-values · P2 | K02 | FINDING | F01. Spätere Helm-Liste überschreibt die Digestbindung eines Sidecars, Hauptimage bleibt stabil. Q017 dagegen inaktive …",,,,K06 K08 K09,,L03
+A20-P035,Bezug,G13,Kontext,"my-values/infra/argocd-tailscale-ingress.yaml · my-values/infra · P2 - K02 PASS · AC35-R/A. deploy.sh L74–96,1087–90,1153–60,1736,2885ff. LITELLM_NODE_PORT überschreibt erst per Patch den Service, Standard 30050. …",,,,K08 K09,,
+A20-P036,Bezug,G12,Kontext,"my-values/infra/postgresql-recovery.yaml · my-values/infra · P2 - K02 PASS · AC36-T. REDIS_VALUES_FILE, POSTGRESQL_VALUES_FILE, SPIRE_VALUES_FILE und TAILSCALE_VALUES_FILE vor Infra-Defaults. …",,,,K07 K08 K09,,L06 L07
+A21-P001,Bezug,B13,Endpunkt/Matrix,".github · P2 | K02 | PASS | Der Kommentar ändert keine Auswahl. check-action-pins.mjs:37–52 verlangt Repo, Pfad und SHA. AC-P001-C scheitert trotz 28 …",,,,K04 K08 K09,,D10
+A21-P002,Bezug,B07 G01 G02,Endpunkt/Matrix,.github/workflows · P2 | K02 | PASS | AC02-B/C belegen Priorität von Fehler vor Erfolg für die deklarierten Eingaben. Fehlende Ergebnismenge gesondert unter K10. …,,,,K08 K09,,P08 U12
+A21-P003,Bezug,G08,Endpunkt/Matrix,".github/workflows · P2 | K02 | PASS | rollback-runtime:3–23 setzt previous als Default, prüft main aus. Explizite volle ID vor Historie. AC-003-A weist ungültige …",,,,K08,,P08 U10
+A21-P004,Bezug,G03 R01 R06 R07,Endpunkt/Matrix,Artefakte · releases/values · P2 | K02 | PASS | A/B belegen Vorrang der Receipt-Werte über Quellwerte einschliesslich Sidecar und Bundle-Revision. deploy-ops-pod.sh 11–28 legt …,,,,K08 K09,,D09
+A21-P005,Bezug,G10,Endpunkt/Matrix,"Artefakte · releases/values · P2 | K02 | PASS | deploy.sh:100–101,1577–1595,1710–1721 übernimmt Basis, dann Overlay, dann explizite Flags. Effektive CPU-Werte siehe AC-005-C. …",,,,K08 K09,,
+A21-P006,Bezug,B12,Kontext,"scripts/generated/ops-tool-versions.json · Artefakte · scripts/generated · P2 | K02 | PASS | scripts/versions.mjs:20–21,131–132,193–195 und AC006-B. Nur der zentrale Wert ändert alle drei Ziele, Änderungen des Ziels werden …",,,,,K09,D09
+A21-P007,Bezug,B14 G07 G16,Endpunkt/Matrix,"releases · P2 K02 PASS · R, M und D belegen den Vorrang der Komponente vor der globalen Auswahl im Materialisierungspfad. Trotz Lauf 52357462678/1 haben Nova, …",,,,,K09,L11 U11
+A21-P008,Bezug,G04,Kontext,releases/gitops/ax41-adoption-35208467907-v2/bundle.receipt · releases/gitops/ax41-adoption-35208467907-v2 · P2 | K02 | PASS | AC-A zeigt die wirksame Reihenfolge. Hier übernimmt expectedCommit noch code.commit für alle Rollen. Keine eigene bundle.source …,,,K10,K06 K09,,D10 U11
+A21-P009,Bezug,G04,Kontext,releases/gitops/ax41-initial-35208467907/bundle.receipt · releases/gitops/ax41-initial-35208467907,,,,K08 K09,,D10
+A21-P010,Bezug,G04,Kontext,releases/gitops/buster-diagnosis-40578646470/bundle.receipt · releases/gitops/buster-diagnosis-40578646470 · P2 K02 PASS · AC-V/R bestätigt den Vorrang des gebundenen Altbestands gegenüber dem aktuellen Render für Nova und Prism. Die Auswahl in D verdrängt …,,,,,K09,D10 U10 U11
+A21-P011,Bezug,G04,Kontext,releases/gitops/buster-diagnosis-mcp-40598494650/bundle.receipt · releases/gitops/buster-diagnosis-mcp-40598494650,,,,,,L10 L11 U10
+A21-P012,Bezug,G04,Kontext,releases/gitops/buster-diagnosis-ownership-40583424839/bundle.receipt · releases/gitops/buster-diagnosis-ownership-40583424839,,,,K06 K09,,D10
+A21-P013,Bezug,G04,Kontext,releases/gitops/buster-diagnosis-terminal-40591869710/bundle.receipt · releases/gitops/buster-diagnosis-terminal-40591869710,,,,K08 K09,,D10 U10
+A21-P014,Bezug,G04,Kontext,releases/gitops/buster-memory-24gi-20261020/bundle.receipt · releases/gitops/buster-memory-24gi-20261020,,,,,K09,D10 U10 U11
+A21-P015,Bezug,G04,Kontext,releases/gitops/prism-agent-memory-20261031/bundle.receipt · releases/gitops/prism-agent-memory-20261031,,,,,,L10 U10
+A21-P016,Bezug,G04,Kontext,releases/gitops/prism-cpu-headroom-20261027/bundle.receipt · releases/gitops/prism-cpu-headroom-20261027,,,K06,K02 K09,,D10 L10 L11 U10
+A21-P017,Bezug,G04,Kontext,releases/gitops/runtime-35231644743-1/bundle.receipt · releases/gitops/runtime-35231644743-1,,,,K08 K09,,D10
+A21-P018,Bezug,G04,Kontext,releases/gitops/runtime-35471064102-1/bundle.receipt · releases/gitops/runtime-35471064102-1,,,,,K09,D10 U10 U11
+A21-P019,Bezug,G04,Kontext,releases/gitops/runtime-35490083727-1/bundle.receipt · releases/gitops/runtime-35490083727-1,,,,,,L10 U10
+A21-P020,Bezug,G04,Kontext,releases/gitops/runtime-35490677835-1/bundle.receipt · releases/gitops/runtime-35490677835-1,,,,,K09,D10
+A21-P021,Bezug,G04,Kontext,releases/gitops/runtime-35498048075-1/bundle.receipt · releases/gitops/runtime-35498048075-1,,,,K06 K09,,D10
+A21-P022,Bezug,G04,Kontext,releases/gitops/runtime-35573997952-1/bundle.receipt · releases/gitops/runtime-35573997952-1,,,,K08 K09,,D10 U10
+A21-P023,Bezug,G04,Kontext,releases/gitops/runtime-35585048821-1/bundle.receipt · releases/gitops/runtime-35585048821-1,,,,,K09,D10 U10 U11
+A21-P024,Bezug,G04,Kontext,releases/gitops/runtime-35607354281-1/bundle.receipt · releases/gitops/runtime-35607354281-1,,,,,,D10 L10 U10
+A21-P025,Bezug,G04,Kontext,releases/gitops/runtime-37900431391-1/bundle.receipt · releases/gitops/runtime-37900431391-1,,,,,K09,D10
+A21-P026,Bezug,G04,Kontext,releases/gitops/runtime-37908675872-1/bundle.receipt · releases/gitops/runtime-37908675872-1,,,,K06 K09,,D10
+A21-P027,Bezug,G04,Kontext,releases/gitops/runtime-37922000533-1/bundle.receipt · releases/gitops/runtime-37922000533-1,,,,K08 K09,,D10 U10
+A21-P028,Bezug,G04,Kontext,releases/gitops/runtime-37925686422-2/bundle.receipt · releases/gitops/runtime-37925686422-2,,,,,K09,D10 U10 U11
+A21-P029,Bezug,G04,Kontext,releases/gitops/runtime-37928264333-1/bundle.receipt · releases/gitops/runtime-37928264333-1,,,,,,L10 U10
+A21-P030,Bezug,G04,Kontext,releases/gitops/runtime-37929589807-1/bundle.receipt · releases/gitops/runtime-37929589807-1,,,,,K09,D10
+A21-P031,Bezug,G04,Kontext,releases/gitops/runtime-37931371658-1/bundle.receipt · releases/gitops/runtime-37931371658-1,,,,K06 K09,,D10
+A21-P032,Bezug,G04,Kontext,releases/gitops/runtime-37933425783-1/bundle.receipt · releases/gitops/runtime-37933425783-1,,,,K08 K09,,D10 U10
+A21-P033,Bezug,G04,Kontext,releases/gitops/runtime-37939029761-1/bundle.receipt · releases/gitops/runtime-37939029761-1,,,,,K09,D10 U10 U11
+A21-P034,Bezug,G04,Kontext,releases/gitops/runtime-38532312084-1/bundle.receipt · releases/gitops/runtime-38532312084-1,,,,,,L10 U10
+A21-P035,Bezug,G04,Kontext,releases/gitops/runtime-38542596018-1/bundle.receipt · releases/gitops/runtime-38542596018-1,,,,,K09,D10
+A21-P036,Bezug,G04,Kontext,releases/gitops/runtime-39492026683-1/bundle.receipt · releases/gitops/runtime-39492026683-1,,,,K06 K09,,D10
+A21-P037,Bezug,G04,Kontext,releases/gitops/runtime-39581128822-1/bundle.receipt · releases/gitops/runtime-39581128822-1,,,,K08 K09,,D10 U10
+A21-P038,Bezug,G04,Kontext,releases/gitops/runtime-39623175348-1/bundle.receipt · releases/gitops/runtime-39623175348-1,,,,,K09,D10 U10 U11
+A21-P039,Bezug,G04,Kontext,releases/gitops/runtime-39632793620-1/bundle.receipt · releases/gitops/runtime-39632793620-1,,,,,,L10 U10
+A21-P040,Bezug,G04,Kontext,releases/gitops/runtime-39635601716-1/bundle.receipt · releases/gitops/runtime-39635601716-1,,,,,K09,D10
+A21-P041,Bezug,G04,Kontext,releases/gitops/runtime-39731855192-1/bundle.receipt · releases/gitops/runtime-39731855192-1,,,,K06 K09,,D10
+A21-P042,Bezug,G04,Kontext,releases/gitops/runtime-39747800068-1/bundle.receipt · releases/gitops/runtime-39747800068-1,,,,K08 K09,,D10 U10
+A21-P043,Bezug,G04,Kontext,releases/gitops/runtime-39957884958-1/bundle.receipt · releases/gitops/runtime-39957884958-1,,,,,K09,D10 U10 U11
+A21-P044,Bezug,G04,Kontext,releases/gitops/runtime-39967257479-1/bundle.receipt · releases/gitops/runtime-39967257479-1,,,,,,L10 U10
+A21-P045,Bezug,G04,Kontext,releases/gitops/runtime-40000895109-1/bundle.receipt · releases/gitops/runtime-40000895109-1,,,,,K09,D10
+A21-P046,Bezug,G04,Kontext,releases/gitops/runtime-40014910703-1/bundle.receipt · releases/gitops/runtime-40014910703-1,,,,K06 K09,,D10
+A21-P047,Bezug,G04,Kontext,releases/gitops/runtime-40019008606-1/bundle.receipt · releases/gitops/runtime-40019008606-1,,,,K08 K09,,D10 U10
+A21-P048,Bezug,G04,Kontext,releases/gitops/runtime-40075425970-1/bundle.receipt · releases/gitops/runtime-40075425970-1,,,,,K09,D10 U10 U11
+A21-P049,Bezug,G04,Kontext,releases/gitops/runtime-40087275752-1/bundle.receipt · releases/gitops/runtime-40087275752-1,,,,,,L10 U10
+A21-P050,Bezug,G04,Kontext,releases/gitops/runtime-40090120356-2/bundle.receipt · releases/gitops/runtime-40090120356-2,,,,,K09,D10 U11
+A21-P051,Bezug,G04,Kontext,releases/gitops/runtime-40105335746-2/bundle.receipt · releases/gitops/runtime-40105335746-2,,,,K06 K09,,D10
+A21-P052,Bezug,G04,Kontext,releases/gitops/runtime-40131525623-1/bundle.receipt · releases/gitops/runtime-40131525623-1,,,,K08 K09,,D10 U10
+A21-P053,Bezug,G04,Kontext,releases/gitops/runtime-40197640696-1/bundle.receipt · releases/gitops/runtime-40197640696-1,,,,,K09,D10 U10 U11
+A21-P054,Bezug,G04,Kontext,releases/gitops/runtime-40209959246-1/bundle.receipt · releases/gitops/runtime-40209959246-1,,,,,,L10 U10
+A21-P055,Bezug,G04,Kontext,releases/gitops/runtime-40246516019-1/bundle.receipt · releases/gitops/runtime-40246516019-1,,,,,K09,D10 U11
+A21-P056,Bezug,G04,Kontext,releases/gitops/runtime-40262283722-1/bundle.receipt · releases/gitops/runtime-40262283722-1,,,,K06 K09,,D10
+A21-P057,Bezug,G04,Kontext,releases/gitops/runtime-40295044835-1/bundle.receipt · releases/gitops/runtime-40295044835-1,,,,K08 K09,,D10 U10
+A21-P058,Bezug,G04,Kontext,releases/gitops/runtime-40325431094-1/bundle.receipt · releases/gitops/runtime-40325431094-1,,,,,K09,D10 U10 U11
+A21-P059,Bezug,G04,Kontext,releases/gitops/runtime-40422265477-3/bundle.receipt · releases/gitops/runtime-40422265477-3,,,,,,L10 U10
+A21-P060,Bezug,G04,Kontext,releases/gitops/runtime-40477954636-1/bundle.receipt · releases/gitops/runtime-40477954636-1,,,,,K09,D10 U11
+A21-P061,Bezug,G04,Kontext,releases/gitops/runtime-40510945631-1/bundle.receipt · releases/gitops/runtime-40510945631-1,,,,K06 K09,,D10
+A21-P062,Bezug,G04,Kontext,releases/gitops/runtime-41107130975-1/bundle.receipt · releases/gitops/runtime-41107130975-1,,,,K08 K09,,D10 U10
+A21-P063,Bezug,G04,Kontext,releases/gitops/runtime-41111231907-1/bundle.receipt · releases/gitops/runtime-41111231907-1,,,,,K09,D10 U10 U11
+A21-P064,Bezug,G04,Kontext,releases/gitops/runtime-41222330849-1/bundle.receipt · releases/gitops/runtime-41222330849-1,,,,,,L10 U10
+A21-P065,Bezug,G04,Kontext,releases/gitops/runtime-41227505980-1/bundle.receipt · releases/gitops/runtime-41227505980-1,,,,,K09,D10
+A21-P066,Bezug,G04,Kontext,releases/gitops/runtime-41229560345-1/bundle.receipt · releases/gitops/runtime-41229560345-1,,,,K06 K09,,D10
+A21-P067,Bezug,G04,Kontext,releases/gitops/runtime-41239241350-1/bundle.receipt · releases/gitops/runtime-41239241350-1,,,,K08 K09,,D10 U10
+A21-P068,Bezug,G04,Kontext,releases/gitops/runtime-41241013304-1/bundle.receipt · releases/gitops/runtime-41241013304-1,,,,,K09,D10 U10 U11
+A21-P069,Bezug,G04,Kontext,releases/gitops/runtime-41244431754-1/bundle.receipt · releases/gitops/runtime-41244431754-1,,,,,,L10 U10
+A21-P070,Bezug,G04,Kontext,releases/gitops/runtime-41247076588-1/bundle.receipt · releases/gitops/runtime-41247076588-1,,,,,K09,D10
+A21-P071,Bezug,G04,Kontext,releases/gitops/runtime-41249462666-1/bundle.receipt · releases/gitops/runtime-41249462666-1,,,,K06 K09,,D10
+A21-P072,Bezug,G04,Kontext,releases/gitops/runtime-41335994611-1/bundle.receipt · releases/gitops/runtime-41335994611-1,,,,K08 K09,,D10 U10
+A21-P073,Bezug,G04,Kontext,releases/gitops/runtime-41369711938-1/bundle.receipt · releases/gitops/runtime-41369711938-1,,,,,K09,D10 U10 U11
+A21-P074,Bezug,G04,Kontext,releases/gitops/runtime-41414241326-1/bundle.receipt · releases/gitops/runtime-41414241326-1,,,,,,L10 U10
+A21-P075,Bezug,G04,Kontext,releases/gitops/runtime-42718613144-1/bundle.receipt · releases/gitops/runtime-42718613144-1,,,,,K09,D10
+A21-P076,Bezug,G04,Kontext,releases/gitops/runtime-42909475802-1/bundle.receipt · releases/gitops/runtime-42909475802-1,,,,K06 K09,,D10
+A21-P077,Bezug,G04,Kontext,releases/gitops/runtime-44820049210-1/bundle.receipt · releases/gitops/runtime-44820049210-1,,,,K08 K09,,D10 U10
+A21-P078,Bezug,G04,Kontext,releases/gitops/runtime-44826247830-1/bundle.receipt · releases/gitops/runtime-44826247830-1,,,,,K09,D10 U10 U11
+A21-P079,Bezug,G04,Kontext,releases/gitops/runtime-44829933998-1/bundle.receipt · releases/gitops/runtime-44829933998-1,,,,,,L10 U10
+A21-P080,Bezug,G04,Kontext,releases/gitops/runtime-48307771365-1/bundle.receipt · releases/gitops/runtime-48307771365-1,,,,,K09,D10
+A21-P081,Bezug,G04,Kontext,releases/gitops/runtime-48743029076-3/bundle.receipt · releases/gitops/runtime-48743029076-3,,,,K06 K09,,D10
+A21-P082,Bezug,G04,Kontext,releases/gitops/runtime-48977378257-1/bundle.receipt · releases/gitops/runtime-48977378257-1,,,,K08 K09,,D10 U10
+A21-P083,Bezug,G04,Kontext,releases/gitops/runtime-51370702137-1/bundle.receipt · releases/gitops/runtime-51370702137-1,,,,,K09,D10 U10 U11
+A21-P084,Bezug,G04,Kontext,releases/gitops/runtime-51848456417-1/bundle.receipt · releases/gitops/runtime-51848456417-1,,,,,,L10 U10
+A21-P085,Bezug,G04,Kontext,releases/gitops/runtime-51848701801-1/bundle.receipt · releases/gitops/runtime-51848701801-1,,,,,K09,D10
+A21-P086,Bezug,G04,Kontext,releases/gitops/runtime-51849293150-1/bundle.receipt · releases/gitops/runtime-51849293150-1,,,,K06 K09,,D10
+A21-P087,Bezug,G04,Kontext,releases/gitops/runtime-51854446546-1/bundle.receipt · releases/gitops/runtime-51854446546-1,,,,K08 K09,,D10 U10
+A21-P088,Bezug,G04,Kontext,releases/gitops/runtime-51856891168-1/bundle.receipt · releases/gitops/runtime-51856891168-1,,,,,K09,D10 U10 U11
+A21-P089,Bezug,G04,Kontext,releases/gitops/runtime-51858863356-1/bundle.receipt · releases/gitops/runtime-51858863356-1,,,,,,L10 U10
+A21-P090,Bezug,G04,Kontext,releases/gitops/runtime-51971008030-1/bundle.receipt · releases/gitops/runtime-51971008030-1,,,,,K09,D10
+A21-P091,Bezug,G04,Kontext,releases/gitops/runtime-51972244950-1/bundle.receipt · releases/gitops/runtime-51972244950-1,,,,K06 K09,,D10
+A21-P092,Bezug,G04,Kontext,releases/gitops/runtime-51980204141-1/bundle.receipt · releases/gitops/runtime-51980204141-1,,,,K08 K09,,D10 U10
+A21-P093,Bezug,G04,Kontext,releases/gitops/runtime-51999360011-1/bundle.receipt · releases/gitops/runtime-51999360011-1,,,,,K09,D10 U10 U11
+A21-P094,Bezug,G04,Kontext,releases/gitops/runtime-52012369645-1/bundle.receipt · releases/gitops/runtime-52012369645-1,,,,,,L10 U10
+A21-P095,Bezug,G04,Kontext,releases/gitops/runtime-52173646860-1/bundle.receipt · releases/gitops/runtime-52173646860-1,,,,,K09,D10
+A21-P096,Bezug,G04,Kontext,releases/gitops/runtime-52182162504-1/bundle.receipt · releases/gitops/runtime-52182162504-1,,,,K06 K09,,D10
+A21-P097,Bezug,G04,Kontext,releases/gitops/runtime-52186276590-1/bundle.receipt · releases/gitops/runtime-52186276590-1,,,,K08 K09,,D10 U10
+A21-P098,Bezug,G04,Kontext,releases/gitops/runtime-52245807817-1/bundle.receipt · releases/gitops/runtime-52245807817-1,,,,,K09,D10 U10 U11
+A21-P099,Bezug,G04,Kontext,releases/gitops/runtime-52252485783-1/bundle.receipt · releases/gitops/runtime-52252485783-1,,,,,,L10 U10
+A21-P100,Bezug,G04,Kontext,releases/gitops/runtime-52257878486-1/bundle.receipt · releases/gitops/runtime-52257878486-1,,,,,K09,D10
+A21-P101,Bezug,G04 G30,Endpunkt/Matrix,"releases/gitops/runtime-52265382692-1 · SHA256 je Gruppe in Archiv, Rückspielbarkeit offen",,,,K06 K09,,D10
+A21-P102,Bezug,G04,Kontext,releases/gitops/runtime-52272965894-1/bundle.receipt · releases/gitops/runtime-52272965894-1,,,,K08 K09,,D10 U10
+A21-P103,Bezug,G04,Kontext,releases/gitops/runtime-52281302549-1/bundle.receipt · releases/gitops/runtime-52281302549-1,,,,,K09,D10 U10 U11
+A21-P104,Bezug,G04,Kontext,releases/gitops/runtime-52291249327-1/bundle.receipt · releases/gitops/runtime-52291249327-1,,,,,,L10 U10
+A21-P105,Bezug,G04,Kontext,releases/gitops/runtime-52317419065-1/bundle.receipt · releases/gitops/runtime-52317419065-1,,,,,K09,D10
+A21-P106,Bezug,G04,Kontext,releases/gitops/runtime-52328391527-1/bundle.receipt · releases/gitops/runtime-52328391527-1,,,,K06 K09,,D10
+A21-P107,Bezug,B05 B06 B10 B11 G11 G26 G43,Endpunkt/Matrix,"scripts · P2 | K02 | PASS | AC107-C zeigt Overlay vor Basis, leeren Fallback und Fehler bei falschem Typ. …",images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,,,K08,,L13 P12
+A21-P108,Bezug,G13 G19 G21 G36 G43,Endpunkt/Matrix,"scripts · P2 | K02 | FINDING | F02. PRISM_NAMESPACE im Hauptpfad variabel, eigenständiger Historienpatch benutzt ausschliesslich kubeclaw. …",,,,K09,,J22 P10
+A21-P109,Bezug,G03,Kontext,"Externe Helm-Snapshots nur historische Autorität, neun abweichende Profile S5-A21-P109-F02",,,,,K09,L12
+A21-P110,Bezug,G04 G05 G06 G08 G09 G15 G25,Endpunkt/Matrix,"scripts · P2 | K02 | PASS | A und B. Git-Receipt und gewählte Revision bestimmen den Stand, config.json steuert Namen und Overlays. Aktiver Pfad gewinnt bei …",,,,,,D10 L10 L12 P08 P12 U10 U11
+A21-P111,Bezug,B10 B11 G22 G40,Endpunkt/Matrix,"scripts · P2 K02 FINDING · F01. Spawn-Intervall 1500 ms, bei 0 Promise.allSettled. Collector wählt agents_wait, sonst Liste. Weder die bekannte Run-ID noch …",images= bundles=buster nova prism,,,,,P13 U12
+A21-P112,Bezug,G26,Kontext,"scripts/pipeline-light-openclaw-notify.sh · scripts · P2 | K02 | PASS | AC1. Kanalzugang ist nicht erforderlich, wenn nur der Agent gewählt wurde. AC2 belegt den Vorrang des beobachteten Dienstzustands …",,,,,,J27 L13 P13 U12
+A21-P113,Bezug,B06 B09 B10 G27 G32,Endpunkt/Matrix,scripts · P2 | K02 | PASS | A weist falsche erwartete Revision trotz gültiger Testsignatur ab. B priorisiert vorhandenen Checkpoint und Journal ausdrücklich …,images=buster-runtime bundles=nova,,,K04 K06 K08 K09 K12,,P13
+A21-P114,Bezug,B03 B06 B12 G19,Endpunkt/Matrix,scripts · P2 | K02 | PASS | AC114-A/B. Zentraler Sollwert gewinnt über abweichende Lockfelder im Check. C verweigert inkompatible Istversion. …,images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=,,,K08,,P10 P13
+A21-P115,Bezug,B07,Endpunkt/Matrix,scripts/ci · P2 | K02 | PASS | reliability-tests.mjs selectTests verwendet bei core vorhandenes Gewicht vor Fallback. native und services verteilen per Index …,,,,K08,,P12
+A21-P116,Bezug,G33 G34,Endpunkt/Matrix,scripts/generate · P2 | K02 | FINDING | Root-Override vor Compiler-Anforderung. Frischer Lock-Install reproduziert SDK-Abbruch vor der Typprüfung. F01. Die …,,,,,,J27 L12 U13
+A21-P117,Bezug,G15,Endpunkt/Matrix,"scripts/install · P2 | K02 | PASS | A belegt Priorität von Modus, Kontext und lokalem config.json. D-Automatik blockiert vor jedem Cluster-Aufruf. …",,,,,,P09
+A21-P118,Bezug,G12 G13,Endpunkt/Matrix,scripts/render · P2 | K02 | PASS | P führt einen geänderten Dienstport bis zur Egress-Regel. G verweigert einen widersprechenden Altbestand. L unterscheidet …,,,,K06 K08 K09,,P11
+A21-P119,Bezug,G01 G03 G05,Endpunkt/Matrix,scripts/updates · P2 K02 PASS · --check-selected-source funktioniert ausschliesslich gemeinsam mit --check und liest versionierte my-values statt aktueller Dateien. …,,,,,,D09 D10 L11 P12 U11
+A21-P120,Bezug,B01 B14 G02 G32 G46,Endpunkt/Matrix,"scripts/updates · P2 | K02 | PASS | A zeigt die tatsächliche Auswahl. B bestätigt, dass selbst eine vorhandene lokale Auswahl keinen fehlenden Code-Release in eine …",,,,,,D09 P12 U12
+A21-P121,Bezug,G04,Kontext,releases/gitops/runtime-52343900962-4/bundle.receipt · releases/gitops/runtime-52343900962-4,,,,K08 K09,,D10 U10 U11
+A21-P122,Bezug,G04,Kontext,releases/gitops/runtime-52355495375-1/bundle.receipt · releases/gitops/runtime-52355495375-1,,,,,K09,D10 U10 U11
+A21-P123,Bezug,G04 G29,Endpunkt/Matrix,"releases/gitops/runtime-52357462678-1 · SHA256 je Gruppe in Archiv, Rückspielbarkeit offen · P2 | K02 | PASS | AC-Grenzen verifiziert die Wirkung der vier Overlays getrennt pro Container. AC-Quelle zeigt, warum eine ausgewählte …",,,,,,D10 U11
+A22-P001,Bezug,G19,Test/Doku-Kontext,tests/fixtures/postgresql-native/Packages.gz,,,,,,
+A22-P002,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/.swarm/visual/home-desktop.png · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P003,Ausnahme,,Ausschluss,scripts/suite-parity-report.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
+A22-P004,Bezug,B02 B06 B13,Endpunkt/Matrix,scripts/check,images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=,,,K08,,
+A22-P005,Bezug,G03,Kontext,scripts/check-capability-swarm-boundary.mjs · scripts/check,,,,K08,,J27
+A22-P006,Bezug,G03 G26,Test/Doku-Kontext,scripts/check-local-helm-boolean-semantics.mjs,,,,K08,,J27
+A22-P007,Bezug,B04 B10 G01 G46,Endpunkt/Matrix,scripts/check,images=buster-gateway nova prism-agent bundles=buster nova prism,,,K09,,
+A22-P008,Ausnahme,,Ausschluss,scripts/check-sdk-contract-mutation-constructors.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,,,J27 L16
+A22-P009,Ausnahme,,Ausschluss,scripts/tests/api-output-cli-compiler-custody.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08,K06 K09,,J27
+A22-P010,Ausnahme,,Ausschluss,scripts/tests/api-output-publication-native-custody.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08 K11,K03 K06,,
+A22-P011,Ausnahme,,Ausschluss,scripts/tests/api-reference.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K11,K09,,
+A22-P012,Bezug,R04,Test/Doku-Kontext,scripts/tests/api-schema-reference-overlay.test.mjs,,,,K10,,
+A22-P013,Bezug,G04,Test/Doku-Kontext,scripts/tests/argocd-checked-artifacts.test.mjs,,,,K09,,
+A22-P014,Ausnahme,,Ausschluss,scripts/tests/auth-delete-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P015,Ausnahme,,Ausschluss,scripts/tests/buster-authored-unknown-field.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,L18
+A22-P016,Bezug,G03 G37,Test/Doku-Kontext,scripts/tests/cluster-configuration-receiver.test.mjs,,,,K10,,
+A22-P017,Ausnahme,,Ausschluss,scripts/tests/clusterspiffeid-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K10,,K06,
+A22-P018,Ausnahme,,Ausschluss,scripts/tests/common-error-input-surface.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,J27
+A22-P019,Bezug,G03,Test/Doku-Kontext,scripts/tests/configuration-family-reference.test.mjs,,,K09,K09,K06,J27
+A22-P020,Bezug,G37,Test/Doku-Kontext,scripts/tests/cronjob-deferred-child-defaults.test.mjs,,,,,K08,
+A22-P021,Ausnahme,,Ausschluss,scripts/tests/daemonset-template-semantics.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K08,K09,
+A22-P022,Bezug,G43,Kontext,scripts/tests/deploy-bundle-override-values.test.mjs · scripts/tests/deploy,,,K09 K11,,,
+A22-P023,Bezug,G03,Test/Doku-Kontext,scripts/tests/deployment-config-output-custody.test.mjs,,,,K09,,
+A22-P024,Bezug,G03,Test/Doku-Kontext,scripts/tests/docs-api-versions-map-output.test.mjs,,,,,,
+A22-P025,Bezug,G03,Test/Doku-Kontext,scripts/tests/docs-helm-gateway-command-projection.test.mjs,,,,,,J27
+A22-P026,Bezug,G44,Kontext,scripts/tests/docs-prepared-go-parsers.test.mjs · scripts/tests/docs,,,,,,L18
+A22-P027,Ausnahme,,Ausschluss,scripts/tests/docs-route-continuity.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,J27
+A22-P028,Bezug,G44,Kontext,scripts/tests/docs_cli_go_test.py · scripts/tests/docs_cli_go_test.py,,,,,K12,L18
+A22-P029,Ausnahme,,Ausschluss,scripts/tests/docs_cli_python_test.py · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L18
+A22-P030,Ausnahme,,Ausschluss,scripts/tests/documentation-variable-child-custody.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P031,Bezug,G03,Test/Doku-Kontext,scripts/tests/environment-custody-boundaries.test.mjs,,,,K09,,
+A22-P032,Ausnahme,,Ausschluss,scripts/tests/expanded-workload-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
+A22-P033,Bezug,G39,Kontext,scripts/tests/exposure-predecessor-role.test.mjs · scripts/tests/exposure,,,K06 K11,,,
+A22-P034,Bezug,G03,Test/Doku-Kontext,scripts/tests/external-helm-inline-transport.test.mjs,,,,,K06,
+A22-P035,Bezug,G44,Kontext,scripts/tests/go-cache-authority.test.mjs · scripts/tests/go,,,,K06,,
+A22-P036,Bezug,G03,Test/Doku-Kontext,scripts/tests/helm-memory-chart.test.mjs,,,,,,
+A22-P037,Ausnahme,,Ausschluss,scripts/tests/identity-secret-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09 K11,K06,
+A22-P038,Bezug,G01,Kontext,scripts/tests/image-assembly-byte-custody.test.mjs · scripts/tests/image,,,,,,
+A22-P039,Bezug,G03,Test/Doku-Kontext,scripts/tests/kubernetes-workload-receiver.test.mjs,,,,,K06 K08 K09 K12,
+A22-P040,Bezug,G03,Test/Doku-Kontext,scripts/tests/local-helm-inventory-transport.test.mjs,,,,,,
+A22-P041,Ausnahme,,Ausschluss,scripts/tests/namespace-isolation-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
+A22-P042,Ausnahme,,Ausschluss,scripts/tests/native-output-adapter-custody.test.py · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K03,,
+A22-P043,Ausnahme,,Ausschluss,scripts/tests/node-root-metadata-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09,K06 K08,
+A22-P044,Bezug,G29,Kontext,scripts/tests/observer-materialized-source.test.mjs · scripts/tests/observer,,,,,,
+A22-P045,Bezug,G03 G37,Test/Doku-Kontext,scripts/tests/ops-bootstrap-environment-contracts.test.mjs,,,,,,
+A22-P046,Bezug,B05,Kontext,scripts/tests/plugin-dependency-aggregate.test.mjs · scripts/tests/plugin,,,,,,
+A22-P047,Ausnahme,,Ausschluss,scripts/tests/prism-playwright-discovery.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K08,
+A22-P048,Ausnahme,,Ausschluss,scripts/tests/prometheus-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06,
+A22-P049,Bezug,G03,Test/Doku-Kontext,scripts/tests/python-environment-discovery.test.mjs,,,,K10,,
+A22-P050,Ausnahme,,Ausschluss,scripts/tests/recover-openclaw-audit-input.integration.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,,
+A22-P051,Bezug,G22,Kontext,scripts/tests/integration/repository-review-supervisor-adoption.mjs · scripts/tests/repository,,,K06 K07 K08 K11,,,
+A22-P052,Bezug,G22,Kontext,scripts/tests/fixtures/review-supervisor.mjs · scripts/tests/review,,,,,,
+A22-P053,Bezug,B01,Kontext,scripts/tests/runtime-bundle-copy-custody.test.mjs · scripts/tests/runtime,,,,K08,,L13
+A22-P054,Ausnahme,,Ausschluss,scripts/tests/schema-field-drift.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08 K09,K08 K09,K02,J27
+A22-P055,Ausnahme,,Ausschluss,scripts/tests/service-product-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K11,,K06 K08,
+A22-P056,Ausnahme,,Ausschluss,scripts/tests/suite-parity-report.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
+A22-P057,Bezug,G03,Test/Doku-Kontext,scripts/tests/vendor-external-helm-authorities.test.mjs,,,,,,
+A22-P058,Ausnahme,,Ausschluss,scripts/tests/webhook-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P059,Ausnahme,,Ausschluss,scripts/tests/workload-termination-defaults.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09,K06 K08,
+A22-P060,Ausnahme,,Ausschluss,scripts/verify-all-skill-tests.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K08,,
+A22-P061,Ausnahme,,Ausschluss,tests/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K02 K06 K07 K08 K09,
+A22-P062,Ausnahme,,Ausschluss,tests/documentation/endpoint-publication.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,,
+A22-P063,Bezug,B13,Kontext,tests/documentation/workflow-inventory.test.mjs · tests/documentation,,,,,,
+A22-P064,Ausnahme,,Ausschluss,tests/documentation/fixtures/retained-observer-editorial.expected.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P065,Ausnahme,,Ausschluss,tests/fixtures/buster-fixture-control-child.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,K08,,
+A22-P066,Ausnahme,,Ausschluss,tests/fixtures/worker-observation-writer.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P067,Ausnahme,,Ausschluss,tests/fixtures/adapter-dependency/legacy-core.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P068,Ausnahme,,Ausschluss,tests/fixtures/admin-repair/source-plugin/config.schema.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P069,Bezug,G27,Kontext,tests/fixtures/clawdeck/README.md · tests/fixtures/clawdeck,,,K08,K08,K04 K06 K09,
+A22-P070,Bezug,G03,Test/Doku-Kontext,tests/fixtures/helm/runtime-registry.yaml,,,,,K06 K09,
+A22-P071,Ausnahme,,Ausschluss,tests/fixtures/litellm-database/LICENSE · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06 K08,,
+A22-P072,Ausnahme,,Ausschluss,tests/fixtures/pipeline-test-gate/manifest-parity/legacy-comparison.v1.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
+A22-P073,Bezug,B05,Endpunkt/Matrix,tests/fixtures/plugin-system-v2,,,K08,,,P14
+A22-P074,Bezug,B05,Endpunkt/Matrix,tests/fixtures/plugin-system-v2,,,,,,P14
+A22-P075,Bezug,G19,Test/Doku-Kontext,tests/fixtures/postgresql-native/InRelease,,,,,,
+A22-P076,Bezug,G19,Test/Doku-Kontext,tests/fixtures/postgresql-native/packages.json,,,,,,
+A22-P077,Ausnahme,,Ausschluss,tests/fixtures/repair-budget/legacy-core.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06 K09 K11,,,L24
+A22-P078,Ausnahme,,Ausschluss,tests/fixtures/review-cache-stage/plugin/config.schema.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06 K08,,,
+A22-P079,Bezug,G41,Test/Doku-Kontext,tests/fixtures/runtime-regressions/plugin-system-phase6-lifecycle.json,,,,,,L15
+A22-P080,Ausnahme,,Ausschluss,tests/fixtures/test-gate/remote-plan.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P081,Ausnahme,,Ausschluss,tests/skills/nova/project_setup/progress-scaffold.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,L09
+A22-P082,Ausnahme,,Ausschluss,tests/verification/familyclaw-project.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
+A22-P083,Bezug,B13,Test/Doku-Kontext,tests/verification/contracts/action-pins.test.mjs,,,,,,L14
+A22-P084,Bezug,B06,Verpackung,tests/verification/contracts,images=buster-runtime bundles=,,,K06,,
+A22-P085,Bezug,G24,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-container-build-runtime.mts,,,,K08,,L16
+A22-P086,Bezug,G03 G24,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-kubernetes-fixture-baseline.mjs,,,,K08,,L16 U15 U18
+A22-P087,Bezug,G23,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-manifest-lint-baseline.mjs,,,,,,J27
+A22-P088,Ausnahme,,Ausschluss,tests/verification/contracts/check-pipeline-observability-durable-delivery.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P089,Bezug,G31,Endpunkt/Matrix,tests/verification/contracts,,,K06,,,
+A22-P090,Ausnahme,,Ausschluss,tests/verification/contracts/check-pipeline-size-budget-cutover.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06 K08,,L16
+A22-P091,Ausnahme,,Ausschluss,tests/verification/contracts/check-pipeline-test-plan-runner.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06 K08,,L16
+A22-P092,Bezug,G41,Test/Doku-Kontext,tests/verification/contracts/check-plugin-system-v2-boundaries.mjs,,,K06,K08,,D11 J08 U12
+A22-P093,Bezug,G41,Test/Doku-Kontext,tests/verification/contracts/check-plugin-system-v2-contracts.mjs,,,,K08,,D11 U17
+A22-P094,Bezug,B10 G27 G41,Test/Doku-Kontext,tests/verification/contracts/check-plugin-system-v2-phase6.mjs,,,,K08,,U14
+A22-P095,Bezug,B10 G03,Test/Doku-Kontext,tests/verification/contracts/kubernetes-api-policy.test.mjs,,,,,,
+A22-P096,Bezug,G41,Test/Doku-Kontext,tests/verification/contracts/plugin-system-v2-observer-expectations.mjs,,,,K08 K11,,
+A22-P097,Bezug,G23,Kontext,tests/verification/contracts/support/manifest-lint-parity-fixture.mts · tests/verification/contracts/support,,,,,,
+A22-P098,Bezug,B02 B06,Endpunkt/Matrix,tests/verification/deployment,images=buster-runtime bundles=,,,K06 K08,,P16
+A22-P099,Bezug,G03 G37,Test/Doku-Kontext,tests/verification/deployment/familyclaw-bootstrap-schema.test.mjs,,,,K09,,
+A22-P100,Bezug,G09,Endpunkt/Matrix,tests/verification/deployment,,,,K09,,D10 U11
+A22-P101,Bezug,G03 G04 G20,Test/Doku-Kontext,tests/verification/deployment/nova-argocd-access.test.mjs,,,K06,K08,,P10
+A22-P102,Bezug,G03 G12 R04,Test/Doku-Kontext,tests/verification/deployment/prism-cpu-headroom.test.mjs,,,,K08,,
+A22-P103,Bezug,B06,Verpackung,tests/verification/deployment,images=buster-runtime nova bundles=,,,,,
+A22-P104,Bezug,B03 G03,Test/Doku-Kontext,tests/verification/deployment/test-secrets-crd-structural.test.mjs,,,,,,
+A22-P105,Bezug,G15,Test/Doku-Kontext,tests/verification/docs/check-install-schema-step.mjs,,,,,,
+A22-P106,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,,,P14 P17 U17
+A22-P107,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K10,,P15 U17
+A22-P108,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K08,,U17
+A22-P109,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K08,,P15 U17
+A22-P110,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K09,,U17 U18
+A22-P111,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,,,U18
+A22-P112,Bezug,B10 R13 R14,Endpunkt/Matrix,tests/verification/e2e,images= bundles=nova,,,,,P15 U17
+A22-P113,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,,K06 K08 K12,
+A22-P114,Bezug,B05 B10 G24,Endpunkt/Matrix,"nginx-project/Dockerfile ist Fixture, keine der zwölf Produktionen. G24 als Verbrauchergrenze.",images= bundles=nova,,,,K12,
+A22-P115,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/.swarm,images= bundles=nova,,,,K06 K09,
+A22-P116,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/.swarm/visual,images= bundles=nova,,,K09,K08,
+A22-P117,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/k8s,images= bundles=nova,,,,K06,
+A22-P118,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/nginx/default.conf · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08,K08,K06 K09,
+A22-P119,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/scripts,images= bundles=nova,,,,K06 K08,
+A22-P120,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/src/index.html · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
+A22-P121,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/src/assets/branch-b.css · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K08,
+A22-P122,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/src/content/branch-a.html · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K02 K06 K08 K09,
+A22-P123,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/src/integration,images= bundles=nova,,,,K08,
+A22-P124,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/ops-diamond,images= bundles=nova,,,,,
+A22-P125,Bezug,B10,Verpackung,tests/verification/e2e/support,images= bundles=nova,,,,,
+A22-P126,Bezug,B10,Verpackung,tests/verification/e2e/support/config-profiles,images= bundles=nova,,,,,
+A22-P127,Ausnahme,,Ausschluss,tests/verification/fixtures/evidence-discovery/json.bin · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L17
+A22-P128,Ausnahme,,Ausschluss,tests/verification/helpers/observed-evidence-discovery.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L17
+A22-P129,Ausnahme,,Ausschluss,tests/verification/integration/architecture-approval.test.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K09,,
+A22-P130,Bezug,G12,Test/Doku-Kontext,tests/verification/integration/registry-local-gc.test.mjs,,,,K09,,
+A22-P131,Ausnahme,,Ausschluss,tests/verification/integration/fixtures/prism-baseline-input.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K10,,,
+A22-P132,Ausnahme,,Ausschluss,tests/verification/lib/contract-check-helpers.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P133,Bezug,G01,Verpackung,tests/verification/live,images=prism-control bundles=,,,K08,,U17
+A22-P134,Ausnahme,,Ausschluss,tests/verification/reliability/adapter-cleanup-scope.test.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06 K08,,K12,
+A22-P135,Ausnahme,,Ausschluss,tests/verification/reliability/admission-retirement.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P136,Ausnahme,,Ausschluss,tests/verification/reliability/blob-read-boundary.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P137,Ausnahme,,Ausschluss,tests/verification/reliability/delivery-manifest-gate-reference.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,P16
+A22-P138,Bezug,G03,Test/Doku-Kontext,tests/verification/reliability/kubernetes-full-stack-runtime.test.mts,,,K06,K09,,
+A22-P139,Ausnahme,,Ausschluss,tests/verification/reliability/lifecycle.test.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,P16 P17 U14
+A22-P140,Ausnahme,,Ausschluss,tests/verification/reliability/observability-retirement-plan.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,K08,,P14 P16
+A22-P141,Ausnahme,,Ausschluss,tests/verification/reliability/project-recovery-version.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,,
+A22-P142,Bezug,G35,Kontext,tests/verification/reliability/repair-budget-fixture.mjs · tests/verification/reliability,,,K06,,,
+A22-P143,Ausnahme,,Ausschluss,tests/verification/reliability/repository-result-paths.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,K03,,L15
+A22-P144,Ausnahme,,Ausschluss,tests/verification/reliability/review-report-compiler-recovery.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,P16
+A22-P145,Bezug,R13,Test/Doku-Kontext,tests/verification/reliability/runtime-dispatch-native-profile.test.mjs,,,K09,,,
+A22-P146,Ausnahme,,Ausschluss,tests/verification/reliability/tailscale-api-fixture.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K09,,
+A22-P147,Bezug,G24,Kontext,tests/verification/reliability/playwright-workspace-permissions.test.mts · tests/verification/reliability,,,,K08,,P16 P17
+A22-P148,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/forge-runtime.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P149,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-effects/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06 K11,,K09,
+A22-P150,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-review-cache/engine-snapshots.ts.txt · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P151,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-producer/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
+A22-P152,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-producer/core/execution/engine-run.ts.txt · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,K08,
+A22-P153,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-producer/project/cli.ts.txt · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,K09,
+A22-P154,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-snapshots/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K08 K09,L15
+A22-P155,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-snapshots/ascii/definition.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
+A22-P156,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-snapshots/unicode/definition.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P157,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-transport-profile/engine-snapshots-v2.ts.txt · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L15
+A23-P001,Ausnahme,,Ausschluss,CODE_OF_CONDUCT.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
+A23-P002,Bezug,G23,Test/Doku-Kontext,docs/reference/lint-policy-generated.md,,,,,,J27
+A23-P003,Bezug,B05,Endpunkt/Matrix,Artefakte · scripts/docs-reader,,,,,,
+A23-P004,Ausnahme,,Ausschluss,scripts/vendor/api-authorities/483500149ee52ce5753d75f5639101d985bb4f5e902cc05b1ba7627465d62446.json.gz · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
+A23-P005,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/06210eef7c23d15f7699c79e2fe3a1ec9c389024c5c5c006ea04022d322449a2.tgz,,,,,,D14 J27 L12
+A23-P006,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/559201cb0542919206405caea864b33d4fa7426f35f47b2e2aca4b8a4aa93cd2.tgz,,,,,,D14 J27
+A23-P007,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/8e133a142915f4938328e2524f6262607e41f61e06f15cb06dc3d94f018be341.tgz,,,,,,J27 J28
+A23-P008,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/e561d54dd2247552937f90c11e62a828ffcd85456a1b43162691500223bcac07.tgz,,,,,,D14
+A23-P009,Ausnahme,,Ausschluss,docs/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
+A23-P010,Ausnahme,,Ausschluss,docs/decisions/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J24
+A23-P011,Ausnahme,,Ausschluss,docs/decisions/test-gate.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,K06,P24
+A23-P012,Ausnahme,,Ausschluss,docs/extend/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P20
+A23-P013,Ausnahme,,Ausschluss,docs/extend/developer-handbook.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
+A23-P014,Ausnahme,,Ausschluss,docs/extend/documentation-maintenance.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
+A23-P015,Bezug,B03,Kontext,docs/extend/nova.md · docs/extend,,,,,,D13
+A23-P016,Ausnahme,,Ausschluss,docs/extend/deep-guides/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
+A23-P017,Bezug,B05,Endpunkt/Matrix,docs/extend/examples,,,,,,J25
+A23-P018,Ausnahme,,Ausschluss,docs/extend/examples/observer-lifecycle/plugin/schemas/config.schema.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P019,Ausnahme,,Ausschluss,docs/extend/platform/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 U07
+A23-P020,Ausnahme,,Ausschluss,docs/extend/plugin-catalogue/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P18
+A23-P021,Bezug,G24,Test/Doku-Kontext,docs/extend/plugin-catalogue/kubeclaw.container-build.md,,,,,,J25
+A23-P022,Bezug,G03 G24,Test/Doku-Kontext,docs/extend/plugin-catalogue/kubeclaw.kubernetes-fixture.md,,,,,,P19
+A23-P023,Bezug,R13,Test/Doku-Kontext,docs/extend/plugin-catalogue/kubeclaw.runtime-dispatch.md,,,,,,J24
+A23-P024,Ausnahme,,Ausschluss,docs/extend/plugin-catalogue/kubeclaw.telemetry-store.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P19
+A23-P025,Ausnahme,,Ausschluss,docs/reference/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U22
+A23-P026,Ausnahme,,Ausschluss,docs/reference/buster-error-codes.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U20
+A23-P027,Bezug,G45,Kontext,docs/reference/buster-namespace-lease.md · docs/reference,,,,,,L22 L23
+A23-P028,Ausnahme,,Ausschluss,docs/reference/buster-suites.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L22
+A23-P029,Bezug,G21,Kontext,docs/reference/cli.md · docs/reference,,,,,,J22 P10
+A23-P030,Ausnahme,,Ausschluss,docs/reference/common-errors-configuration.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 P18
+A23-P031,Ausnahme,,Ausschluss,docs/reference/common-errors-foundation.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 P24
+A23-P032,Ausnahme,,Ausschluss,docs/reference/common-errors-nova.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
+A23-P033,Ausnahme,,Ausschluss,docs/reference/common-errors-platform.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
+A23-P034,Bezug,G03,Test/Doku-Kontext,docs/reference/configuration-change-impact.md,,,,,,D13 J27
+A23-P035,Bezug,G03,Test/Doku-Kontext,docs/reference/configuration-compatibility.md,,,,,,J27 L20
+A23-P036,Ausnahme,,Ausschluss,docs/reference/endpoints.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
+A23-P037,Bezug,G03,Test/Doku-Kontext,docs/reference/environment-variables.md,,,,,,P18
+A23-P038,Ausnahme,,Ausschluss,docs/reference/errors.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P039,Ausnahme,,Ausschluss,docs/reference/events.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J24 J27
+A23-P040,Ausnahme,,Ausschluss,docs/reference/glossary.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,K09,L22
+A23-P041,Bezug,G03,Test/Doku-Kontext,docs/reference/helm-values.md,,,,,,L19 L20
+A23-P042,Bezug,G23,Test/Doku-Kontext,docs/reference/lint-policy.md,,,,,,P18 U22
+A23-P043,Ausnahme,,Ausschluss,docs/reference/nova-project.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J21
+A23-P044,Bezug,G41,Test/Doku-Kontext,docs/reference/plugin-configuration.md,,,,,,P20
+A23-P045,Ausnahme,,Ausschluss,docs/reference/project-pipeline-publication.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J22
+A23-P046,Ausnahme,,Ausschluss,docs/reference/sdk-exports.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P20
+A23-P047,Ausnahme,,Ausschluss,docs/reference/sdk.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
+A23-P048,Ausnahme,,Ausschluss,docs/reference/secrets.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J22
+A23-P049,Bezug,G36,Kontext,docs/reference/service-routing.md · docs/reference,,,,,,J26
+A23-P050,Ausnahme,,Ausschluss,docs/reference/workflows.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
+A23-P051,Bezug,G45,Kontext,docs/runtime/buster-run-retention.md · docs/runtime,,,,,,J23
+A23-P052,Ausnahme,,Ausschluss,docs/status/acceptance.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P23
+A23-P053,Ausnahme,,Ausschluss,docs/status/roadmap.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P23
+A23-P054,Ausnahme,,Ausschluss,docs/status/evidence/buster-trivy-20261109/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P055,Ausnahme,,Ausschluss,docs/status/evidence/buster-trivy-20261109/remaining-unfixed-findings.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P056,Ausnahme,,Ausschluss,docs/status/evidence/buster-trivy-20261109/studio-base-followup.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P057,Ausnahme,,Ausschluss,docs/testing/buster-capability-isolation-20261208.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P22
+A23-P058,Bezug,B03,Test/Doku-Kontext,docs/testing/version-update-20261209/README.md,,,,,,P23
+A23-P059,Bezug,B03,Test/Doku-Kontext,docs/testing/version-update-20261209/kube-retention.json,,,,,,
+A23-P060,Bezug,B03,Test/Doku-Kontext,docs/testing/version-update-20261211/README.md,,,,,,J23
+A23-P061,Ausnahme,,Ausschluss,docs/understand/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P19
+A23-P062,Ausnahme,,Ausschluss,docs/understand/communication.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P21
+A23-P063,Ausnahme,,Ausschluss,docs/understand/components-and-authority.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L24 L25
+A23-P064,Bezug,G20,Kontext,docs/understand/data-and-state.md · docs/understand,,,,,,J23
+A23-P065,Bezug,G03,Test/Doku-Kontext,docs/understand/deployment-and-trust.md,,,,,,J26
+A23-P066,Ausnahme,,Ausschluss,docs/understand/nova-core.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L24 L25
+A23-P067,Bezug,G16,Test/Doku-Kontext,docs/understand/ops-mcp.md,,,,,,J26
+A23-P068,Ausnahme,,Ausschluss,docs/understand/plugin-runtime.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P069,Ausnahme,,Ausschluss,docs/understand/prism-runtime.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P21
+A23-P070,Ausnahme,,Ausschluss,docs/understand/security-and-trust.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
+A23-P071,Ausnahme,,Ausschluss,docs/understand/telemetry.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J24
+A23-P072,Ausnahme,,Ausschluss,docs/understand/worker-core.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J26
+A23-P073,Bezug,G04 R04,Test/Doku-Kontext,docs/use/continuous-gitops.md,,,,,,D13
+A23-P074,Bezug,G15 G37,Test/Doku-Kontext,docs/use/familyclaw-argo-checks-20261030.json,,,,,,J23
+A23-P075,Bezug,G03 G15,Test/Doku-Kontext,docs/use/familyclaw-argo.md,,,,,,P24
+A23-P076,Bezug,G07,Endpunkt/Matrix,docs/use,,,,,,P21
+A23-P077,Bezug,G06,Kontext,docs/use/operate.md · docs/use,,,,,,P18
+A23-P078,Ausnahme,,Ausschluss,docs/use/plugins.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
+A23-P079,Bezug,G19,Kontext,docs/use/postgresql-migration.md · docs/use,,,,,,D13
+A23-P080,Bezug,G30,Kontext,docs/use/prism-studio.md · docs/use,,,,,,J26 L29
+A23-P081,Bezug,R04,Test/Doku-Kontext,docs/use/registry-clients.md,,,,,,J22
+A23-P082,Bezug,G15,Test/Doku-Kontext,docs/use/integrations/familyclaw-argo.md,,,,,,J22
+A23-P083,Bezug,G03 G24,Test/Doku-Kontext,docs/use/workflows/kubernetes-fixture.md,,,,,,P22
+A23-P084,Ausnahme,,Ausschluss,docs/use/workflows/examples/buster-fixture-matrix-report.pipeline.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P22
+A23-P085,Ausnahme,,Ausschluss,docs/use/workflows/examples/local-core.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P22
+A23-P086,Bezug,B05,Endpunkt/Matrix,docs/use/workflows,,,,,,P21
+A23-P087,Bezug,R01,Kontext,examples/buster-values.yaml · examples,,,,,,P22
+A23-P088,Bezug,G24,Kontext,examples/cilium/project-network-policy.yaml · examples/cilium,,,,,K06 K09,
+A23-P089,Bezug,G03,Test/Doku-Kontext,scripts/vendor-external-helm-authorities.mjs,,,,,,J27
+A23-P090,Ausnahme,,Ausschluss,scripts/check-ap08-advanced-guides.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
+A23-P091,Bezug,G03 G04,Test/Doku-Kontext,scripts/docs-api-argocd-checked-artifact-authority.json,,,,,,J27
+A23-P092,Ausnahme,,Ausschluss,scripts/docs-api-documentation-role-custody.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
+A23-P093,Bezug,G04,Test/Doku-Kontext,scripts/docs-api-gitops-output-profile-authority.json,,,,,,J28 L18
+A23-P094,Ausnahme,,Ausschluss,scripts/docs-api-go-output-shapes.go · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
+A23-P095,Ausnahme,,Ausschluss,scripts/docs-api-output-discovery.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
+A23-P096,Ausnahme,,Ausschluss,scripts/docs-api-output-role-classification.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
+A23-P097,Ausnahme,,Ausschluss,scripts/docs-api-probe39-original-output.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
+A23-P098,Ausnahme,,Ausschluss,scripts/docs-api-producer-adapter-authorities.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L21
+A23-P099,Ausnahme,,Ausschluss,scripts/docs-api-product-scope.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
+A23-P100,Ausnahme,,Ausschluss,scripts/docs-api-rejected-output-profiles.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
+A23-P101,Ausnahme,,Ausschluss,scripts/docs-api-top-level-script-purpose-authority.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
+A23-P102,Ausnahme,,Ausschluss,scripts/docs-api-top-level-script-purpose.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L21
+A23-P103,Bezug,G03,Test/Doku-Kontext,scripts/docs-api-versions-map-output-authority.json,,,,,,J28
+A23-P104,Bezug,G03,Test/Doku-Kontext,scripts/docs-api-versions-map-output.mjs,,,,,,D13
+A23-P105,Bezug,G37,Test/Doku-Kontext,scripts/docs-argo-receiver-contracts.mjs,,,,,,D13 D14
+A23-P106,Ausnahme,,Ausschluss,scripts/docs-buster-authored-unknown-field-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 L21 L23
+A23-P107,Ausnahme,,Ausschluss,scripts/docs-cilium-receiver-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P108,Ausnahme,,Ausschluss,scripts/docs-clusterspiffeid-selected-receiver-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D15 J27
+A23-P109,Bezug,G03,Test/Doku-Kontext,scripts/docs-configuration-inventory.mjs,,,,,,U21
+A23-P110,Bezug,G03,Test/Doku-Kontext,scripts/docs-deployment-config-output-custody.mjs,,,,,,D13
+A23-P111,Bezug,G03,Test/Doku-Kontext,scripts/docs-helm-environment-projections.mjs,,,,,,U21
+A23-P112,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-admission-receiver-contracts.mjs,,,,,,
+A23-P113,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-apps-receiver-contracts.mjs,,,,,,U22
+A23-P114,Bezug,G03 G37,Test/Doku-Kontext,scripts/docs-kubernetes-auth-delete-receiver-contracts.mjs,,,,,,
+A23-P115,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-core-receiver-contracts.mjs,,,,,,J29
+A23-P116,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-envelope-receiver-contracts.mjs,,,,,,J29
+A23-P117,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-metadata-receiver-contracts.mjs,,,,,,J29
+A23-P118,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-namespace-isolation-receiver-contracts.mjs,,,,,,J29
+A23-P119,Bezug,G03 G23,Test/Doku-Kontext,scripts/docs-kubernetes-webhook-selected-receiver-contracts.mjs,,,,,,U22
+A23-P120,Bezug,G03,Test/Doku-Kontext,scripts/docs-local-helm-authorities.mjs,,,,,,U21
+A23-P121,Bezug,G03,Kontext,scripts/docs-local-helm-field-authorities.json · scripts/docs,,,,,,L19 L20
+A23-P122,Bezug,G44,Endpunkt/Matrix,scripts/docs,,,,,,D14
+A23-P123,Ausnahme,,Ausschluss,scripts/docs-prometheus-selected-receiver-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U22
+A23-P124,Ausnahme,,Ausschluss,scripts/docs-publication-embedded-yaml.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D15
+A23-P125,Ausnahme,,Ausschluss,scripts/docs-runtime-bundle-copy-custody.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L13
+A23-P126,Ausnahme,,Ausschluss,scripts/docs-runtime-consumer-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,K11,,,U21
+A23-P127,Ausnahme,,Ausschluss,scripts/docs-schema-fields.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D15
+A23-P128,Ausnahme,,Ausschluss,scripts/docs-yaml-field-authorities.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U21
+A23-P129,Bezug,B05,Endpunkt/Matrix,scripts/docs-reader,,,K11,,,J27 L26 P21 U19
+A23-P130,Ausnahme,,Ausschluss,scripts/docs-reader/serve.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 L21 L26 U19
+A23-P131,Ausnahme,,Ausschluss,scripts/docs-reader/data/finding-identities.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J30
+A23-P132,Ausnahme,,Ausschluss,scripts/docs-reader/data/open-issues.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J30
+A23-P133,Ausnahme,,Ausschluss,scripts/generate-buster-error-reference.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U20
+A24-P001,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/CLOUD-PROMPT.txt · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L27 L28
+A24-P002,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/evidence-index.json · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,U23
+A24-P003,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/goal-objective.md · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L27 U23
+A24-P004,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/evidence.tar.gz · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L27
+A24-P005,Bezug,B05,Endpunkt/Matrix,Artefakte · spikes/prism/mobile-editor,,,,,,J26 L29
+A24-P006,Bezug,B05,Endpunkt/Matrix,Artefakte · spikes/prism/postgres-retrieval,,,,,,L31
+A24-P007,Bezug,B05,Endpunkt/Matrix,Artefakte · spikes/prism/preview-isolation,,,,,,J36
+A24-P008,Bezug,B05,Endpunkt/Matrix,Artefakte · spikes/prism/puck-adapter,,,,,,
+A24-P009,Bezug,B05 B06 B10,Kontext,"LF beeinflusst Paketauswahl L30, kein Rollen-Deployment. Keine Entfernung.",images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=prism,prism,,,,L30
+A24-P010,Ausnahme,,Ausschluss,spikes/prism/README.md · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L31
+A24-P011,Bezug,B05,Endpunkt/Matrix,spikes/prism/mobile-editor,,,K11,,,J26 L29
+A24-P012,Ausnahme,,Ausschluss,spikes/prism/mobile-editor/src/main.tsx · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,J32
+A24-P013,Ausnahme,,Ausschluss,spikes/prism/mobile-editor/tests/mobile.spec.mjs · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,J26 L29 U25
+A24-P014,Bezug,B05,Endpunkt/Matrix,spikes/prism/postgres-retrieval,,,,,,J35 U27
+A24-P015,Bezug,B05,Endpunkt/Matrix,spikes/prism/preview-isolation,,,,,,J36
+A24-P016,Ausnahme,,Ausschluss,spikes/prism/preview-isolation/tests/isolation.spec.mjs · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,U28
+A24-P017,Bezug,B05,Endpunkt/Matrix,spikes/prism/puck-adapter,,,,,,L29
+A24-P018,Ausnahme,,Ausschluss,spikes/prism/puck-adapter/src/adapter.ts · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,J33 J34 U26
+A24-P019,Ausnahme,,Ausschluss,spikes/prism/puck-adapter/tests/adapter.test.ts · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,U26
+A24-P020,Bezug,G41,Kontext,"Historischer Branch-Test, nur als Vergleich für Pflichtrezepte. Kein aktuelles Rollenmanifest. tests/verification/historical-branch-acceptance/README.md",,,,,,D16 J31 P25
+A24-P021,Bezug,G41,Kontext,"Historischer Branch-Test, nur als Vergleich für Pflichtrezepte. Kein aktuelles Rollenmanifest. tests/verification/historical-branch-acceptance/review-semantic-selector-independent.test.mjs",,,,,,D16 P26 U24
