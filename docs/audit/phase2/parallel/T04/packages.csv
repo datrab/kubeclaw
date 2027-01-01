@@ -1,0 +1,3 @@
+id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
+A24-P020,A24,tests/verification/historical-branch-acceptance,12,1206,73060,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,phase2/parallel/T04/A24-P020.md,
+A24-P021,A24,tests/verification/historical-branch-acceptance,4,324,24367,STANDARD,1,REVIEWED,A01 A22 A23,K01-K12,phase2/parallel/T04/A24-P021.md,

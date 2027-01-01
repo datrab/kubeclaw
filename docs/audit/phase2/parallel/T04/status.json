@@ -36,28 +36,70 @@
   "packages": [
     {
       "id": "A24-P020",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A24-P020.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "BLOCKED",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "evidence_commit": null,
       "review": null,
-      "blocked": [],
+      "blocked": [
+        "K03"
+      ],
       "restfragen": [
-        "Laufgrenzen und K01–12 prüfen"
+        "Originalkorpus und autorisierte Vor-v3-Baseline für AC-A24-P020-03?"
       ]
     },
     {
       "id": "A24-P021",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A24-P021.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "evidence_commit": null,
       "review": null,
       "blocked": [],
       "restfragen": [
-        "Laufgrenzen und K01–12 prüfen"
+        "Welche Altstände werden extern wiederaufgenommen?"
       ]
     }
   ],
-  "next_step": "D-Baum ed0a3973006d3eae9af490a58d2c426bcb603e4b bestätigt. Nach Executor-Ausfall Einzelproben und Gegenprüfung abschliessen."
+  "next_step": "Unabhängige Prüfung des Belegcommits und separater Statuscommit.",
+  "summary": {
+    "packages": 2,
+    "files": 16,
+    "blocks": 2,
+    "text_lines": 1530,
+    "criteria": 24,
+    "findings": 9,
+    "PASS": 7,
+    "FINDING": 16,
+    "BLOCKED": 1,
+    "N/A": 0
+  },
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "main_delta": "16/16 Inhalte identisch, nur D bewertet"
 }
