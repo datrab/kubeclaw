@@ -7,9 +7,9 @@
   "inventory": "blocked.csv",
   "proposals": "results.csv",
   "summary": "README.md",
-  "packages_cross_checked": 420,
-  "criteria": 5040,
-  "initial_blocked": 506,
+  "packages_cross_checked": 577,
+  "criteria": 6924,
+  "initial_blocked": 605,
   "activity": {
     "r2_input": 344,
     "r2_packages": 142,
@@ -18,9 +18,9 @@
     "r2_source_checks_only": 219
   },
   "proposed": {
-    "BLOCKED": 457,
-    "FINDING": 11,
-    "PASS": 38,
+    "BLOCKED": 523,
+    "FINDING": 18,
+    "PASS": 64,
     "N/A": 0
   },
   "new_observations": [
@@ -28,15 +28,17 @@
     "S6-N01",
     "S6-R01",
     "S6-R4-F01",
-    "S6-R4-F02"
+    "S6-R4-F02",
+    "S6-R5-A01",
+    "S6-R5-A02",
+    "S6-R5-A03",
+    "S6-R5-B01",
+    "S6-R5-B02",
+    "S6-R5-C01",
+    "S6-R5-C02"
   ],
   "review": {
-    "result": "CROSS_CHECKED",
-    "reviewer": "review (unabhängiger Subagent)",
-    "commit": "a09349748f423be990b48efde6fcbb3acb4f1804",
-    "base": "046457ff47c95ebc4386645160bf6f3a6731421d",
-    "scope": "16 Commits, acht S6-Dateien. 353 S8-Vektoren und 67 weitere Berichte, 420 Pakete, 5040 Urteile. 205 neue Berichte an 105 Belegcommits. 506 Schlüssel, 151 Entscheidungen, 18 Änderungen und 355 frühere Bewertungen geprüft. Sieben Quellenstände, zehn Gruppen, P1–P4 und D1–D6 bestätigt. Keine bewertungsrelevante Beanstandung.",
-    "limits": "Unabhängige GitHub-Quellen-, Register- und Belegprüfung einschliesslich Gruppenprüfungen. Keine eigene Linux-Wiederholung oder unabhängige Bestätigung der Bereinigung. E2/E3 nach persistiertem Write vor Rückgabe an die Stage, beim Dispatch zusätzlich vor Journalquittung. Keine Zusage für andere Ausfallpunkte oder Betriebsfreigabe."
+    "result": "PENDING_REVIEW"
   },
   "next": "D1–D6 klären. Keine weitere Phase gestartet.",
   "round1": {
@@ -504,6 +506,184 @@
     "s8": {
       "A21-P016/K06": "FINDING R4-G1, gleiche Ursache",
       "A21-P008/K10": "PASS → FINDING R4-G3, ausserhalb Inventar"
-    }
+    },
+    "review": {
+      "result": "CROSS_CHECKED",
+      "reviewer": "review (unabhängiger Subagent)",
+      "commit": "a09349748f423be990b48efde6fcbb3acb4f1804",
+      "base": "046457ff47c95ebc4386645160bf6f3a6731421d",
+      "scope": "16 Commits, acht S6-Dateien. 353 S8-Vektoren und 67 weitere Berichte, 420 Pakete, 5040 Urteile. 205 neue Berichte an 105 Belegcommits. 506 Schlüssel, 151 Entscheidungen, 18 Änderungen und 355 frühere Bewertungen geprüft. Sieben Quellenstände, zehn Gruppen, P1–P4 und D1–D6 bestätigt. Keine bewertungsrelevante Beanstandung.",
+      "limits": "Unabhängige GitHub-Quellen-, Register- und Belegprüfung einschliesslich Gruppenprüfungen. Keine eigene Linux-Wiederholung oder unabhängige Bestätigung der Bereinigung. E2/E3 nach persistiertem Write vor Rückgabe an die Stage, beim Dispatch zusätzlich vor Journalquittung. Keine Zusage für andere Ausfallpunkte oder Betriebsfreigabe."
+    },
+    "revision": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a"
+  },
+  "round5": {
+    "task": "335499849f334ece2cc4fdedddeca1f32778e30e",
+    "revision_D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+    "source": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
+    "register_commit": "870464212558214f69eb7e74cf142c53310d67d9",
+    "original": {
+      "PASS": 3868,
+      "FINDING": 2200,
+      "BLOCKED": 605,
+      "N/A": 251
+    },
+    "additional": {
+      "packages": 157,
+      "criteria": 1884,
+      "PASS": 1115,
+      "FINDING": 589,
+      "BLOCKED": 99,
+      "N/A": 81,
+      "affected_packages": 74,
+      "evidence_commits": 44
+    },
+    "input": 556,
+    "proposed": {
+      "BLOCKED": 523,
+      "FINDING": 18,
+      "PASS": 64,
+      "N/A": 0
+    },
+    "added": {
+      "BLOCKED": 66,
+      "FINDING": 7,
+      "PASS": 26
+    },
+    "priorities": {
+      "P4": 15,
+      "P2": 56,
+      "P1": 22,
+      "P3": 6
+    },
+    "open_new": {
+      "P4": 15,
+      "P1": 12,
+      "P2": 34,
+      "P3": 5
+    },
+    "closed": {
+      "P2": 22,
+      "P1": 10,
+      "P3": 1
+    },
+    "open": {
+      "P2": 94,
+      "P1": 37,
+      "P3": 114,
+      "P4": 278
+    },
+    "when": {
+      "Vor Wiederverwendung": 94,
+      "Vor Architekturentscheidung": 37,
+      "Während der Implementierung": 114,
+      "Nur bei tatsächlicher Übernahme erforderlich": 195,
+      "Vor Betriebsfreigabe": 83
+    },
+    "decisions": {
+      "D4": 2,
+      "D2": 17,
+      "D1": 10,
+      "D3": 5,
+      "D5": 2,
+      "D6": 1
+    },
+    "primary": {
+      "BUILD": {
+        "P2": 33,
+        "P4": 148,
+        "P3": 23,
+        "P1": 1
+      },
+      "STREAM": {
+        "P1": 2,
+        "P3": 10,
+        "P2": 2
+      },
+      "LOCAL": {
+        "P3": 13,
+        "P4": 9,
+        "P2": 3
+      },
+      "POOLTEST": {
+        "P3": 16,
+        "P1": 8,
+        "P4": 9,
+        "P2": 11
+      },
+      "HOST": {
+        "P1": 14,
+        "P3": 12,
+        "P4": 7,
+        "P2": 19
+      },
+      "CONTAINER": {
+        "P3": 10,
+        "P4": 14,
+        "P2": 9
+      },
+      "PG": {
+        "P4": 5,
+        "P2": 7,
+        "P3": 10,
+        "P1": 4
+      },
+      "CHOICE": {
+        "P3": 8,
+        "P4": 6,
+        "P2": 2
+      },
+      "LAB": {
+        "P4": 75,
+        "P3": 12,
+        "P1": 8,
+        "P2": 8
+      },
+      "RUN": {
+        "P4": 5
+      }
+    },
+    "references": 77,
+    "changes": {
+      "A22-P011/K11": "FINDING R5-A03",
+      "A22-P015/K06": "FINDING R5-A01",
+      "A22-P017/K10": "PASS R5-A04",
+      "A22-P033/K06": "PASS R5-A05",
+      "A22-P033/K11": "PASS R5-A05",
+      "A22-P131/K10": "PASS R5-A07",
+      "A22-P010/K08": "PASS R5-A02",
+      "A22-P010/K11": "FINDING R5-A02",
+      "A22-P078/K06": "PASS R5-A06",
+      "A22-P078/K08": "PASS R5-A06",
+      "A22-P140/K06": "PASS R5-A08",
+      "A22-P148/K06": "PASS R5-A08",
+      "A22-P008/K09": "FINDING R5-B01",
+      "A22-P022/K11": "PASS R5-B02",
+      "A22-P077/K06": "FINDING R5-B10",
+      "A22-P077/K11": "PASS R5-B10",
+      "A22-P092/K06": "PASS R5-B05",
+      "A22-P149/K06": "PASS R5-B04",
+      "A22-P149/K11": "PASS R5-B04",
+      "A22-P066/K06": "PASS R5-B03",
+      "A22-P067/K06": "PASS R5-B06",
+      "A22-P081/K06": "PASS R5-B07",
+      "A22-P089/K06": "FINDING R5-B08 R4-B7",
+      "A22-P136/K06": "PASS R5-B09",
+      "A22-P143/K06": "PASS R5-B11",
+      "A22-P009/K08": "PASS R5-C2",
+      "A22-P055/K11": "PASS R5-C5",
+      "A22-P150/K06": "PASS R5-C3",
+      "A22-P051/K06": "PASS R5-C1",
+      "A22-P051/K07": "PASS R5-C1",
+      "A22-P051/K08": "PASS R5-C1",
+      "A22-P051/K11": "PASS R5-C1",
+      "A22-P145/K09": "FINDING R5-C6"
+    },
+    "remaining": 523,
+    "new_independent_findings": 6,
+    "additional_observation": "S6-R5-C02 · A22-P135 K09 ausserhalb BLOCKED",
+    "existing_cause": "A22-P089/K06 = S6-R4-F02",
+    "review_groups": "C1/C2 a37b76ec, C3–C8 1b3c0123, A/B 9984b728",
+    "scope": "A03 bis A22. Keine zentrale A01-Blockade, keine A23-Pakete."
   }
 }
