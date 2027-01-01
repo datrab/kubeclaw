@@ -20,17 +20,16 @@
         "path": "tools/ops-mcp/src/server.mjs",
         "package": "A18-P018",
         "oid": "736f757fa4570198a6724eebd7f0253a66428671",
-        "lines": "243-257"
+        "lines": "242-257"
       }
     ],
     "links": [
       "S2-A18-P018-F01",
       "S2-A18-P018-F04",
-      "S5-A18-P020-F01",
-      "PCR-OBS-002"
+      "S5-A18-P020-F01"
     ],
     "operation": "nova_control evidence an D → MCP-Ausgabe",
-    "forward": "Audit und telemetry-envelope.v2 per Run und Event-ID abgleichen. Duplikate, abweichende Reihenfolge und Lücken zählen.",
+    "forward": "policyFile und bridge-nova für nova_control. Audit und telemetry-envelope.v2 per Run und Event-ID abgleichen. Duplikate, abweichende Reihenfolge und Lücken zählen.",
     "backward": "Sechs Zähler beim Leser nur geprüft, wenn evidence truthy. Rückgabe enthält angefragten Run, keine vollständige Ursachenkette.",
     "positive": "proben.mjs O01 vollständiges 1/1 akzeptiert, leeres Objekt abgelehnt.",
     "negative": "Ohne Objekt bei exitCode 0 und succeeded gibt callNova Erfolg ohne Zahlen zurück. Double am Exec-Rand, normaler Produzent liefert Zähler.",
@@ -158,6 +157,12 @@
     "ac": "AC-Q5-A18-P018-O04",
     "sources": [
       {
+        "path": "tools/ops-mcp/src/server.mjs",
+        "package": "A18-P018",
+        "oid": "736f757fa4570198a6724eebd7f0253a66428671",
+        "lines": "242-257"
+      },
+      {
         "path": "tools/ops-mcp/src/nova.mjs",
         "package": "A18-P018",
         "oid": "ce0395cc7c1d2aa308d3c929b39e0895b806a524",
@@ -181,7 +186,7 @@
       "S2-A18-P018-F04"
     ],
     "operation": "nova_control recover → lokaler Claim → Worker an D",
-    "forward": "Recover nur unknown ohne Stop. mkdir vor Zustandswrite vor detached Spawn.",
+    "forward": "policyFile und bridge-nova erforderlich. Recover nur unknown ohne Stop. mkdir vor Zustandswrite vor detached Spawn.",
     "backward": "recovering bestätigt nur Startabsicht, tatsächlicher Worker ruft recoverPipelineV2. busy identifiziert keinen aktiven Besitzer.",
     "positive": "Ein erster Aufruf passiert die Sperre, konkurrierender Aufruf soll nicht starten.",
     "negative": "S6 linux.md AC5 an zwei Abbruchpunkten vier Folgeversuche gesperrt. mkdir-Fehler pauschal busy.",
