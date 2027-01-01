@@ -1,0 +1,976 @@
+[
+ {
+  "id": "Q6-D01",
+  "owner": "Q6",
+  "ac": "AC-Q6-D01-A23-P014",
+  "contract": "Wartung → Reader-Quellprüfung",
+  "version": "D",
+  "refs": [
+   "docs/extend/documentation-maintenance.md:18-38",
+   "package.json:195-203",
+   ".github/workflows/docs-checks.yaml:22-28",
+   "scripts/docs-reader/build.mjs:11-52",
+   "scripts/docs-reader/package.json:1-10"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "Wartungsweg installiert beide Locks, docs:check lädt build.checkDocumentation.",
+  "reverse": "Seitentitel, Owner, reale Ziele und Diagrammregister werden vor der Ausgabe verlangt.",
+  "expected": "Ohne Reader-Abhängigkeiten stoppen, mit physischem docs-Baum Ziele prüfen.",
+  "actual": "Root allein ERR_MODULE_NOT_FOUND, zweiter Lock macht 213/81 prüfbar.",
+  "probe": "Proben.md Schritt 1, CI führt Test getrennt.",
+  "next": "Q4 bei Lockwechsel beide Installationen im leeren Checkout prüfen. Fehlender Owner muss Pfad ausgeben.",
+  "reuse": "KEEP getrennte kurze Anleitung, sonst fehlen private Reader-Abhängigkeiten.",
+  "K": [
+   "PASS Owner pro Seite",
+   "PASS Reader-Lock ergänzend",
+   "PASS Workflow installiert beide",
+   "PASS kein zweiter Seitenbaum",
+   "PASS konkrete Vorbereitung",
+   "N/A Check liest nur",
+   "PASS fehlendes Paket benannt",
+   "PASS Symlinks verweigert",
+   "PASS ein Quelllauf ohne Browser",
+   "PASS Negativlauf vor zweiter Installation",
+   "PASS 213 Seiten angenommen",
+   "PASS Grenze zur Laufzeit explizit"
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D02",
+  "owner": "Q6",
+  "ac": "AC-Q6-D02-A23-P019",
+  "contract": "Publikationsalias → Testauswahl",
+  "version": "D",
+  "refs": [
+   "docs/extend/platform/README.md:677-685",
+   "package.json:195-203",
+   ".github/workflows/docs-checks.yaml:22-28",
+   "scripts/docs-reader/build.mjs:86-95"
+  ],
+  "findings": [
+   "T04-A23-P019-F01"
+  ],
+  "issues": [],
+  "forward": "Plattformtabelle verspricht Test vor publication:check.",
+  "reverse": "npm löst Alias zu docs:check auf, nur Workflow fordert docs:test separat.",
+  "expected": "Lokale Anleitung nennt tatsächlich ausgeführte Suite.",
+  "actual": "Kein docs:publication:test im Root. Separater docs:test läuft 12/12.",
+  "probe": "Skriptauflösung gegen Workflow statt aus einem grünen CI-Lauf auf Alias zu schliessen.",
+  "next": "Lokal und in CI absichtlich fehlschlagenden Reader-Test einsetzen. Nur Lauf mit Suite darf ihn erkennen.",
+  "reuse": "IMPROVE Aliasgrenze nennen, sonst falsche Testabdeckung.",
+  "K": [
+   "PASS Owner Root",
+   "FINDING Alias schwächer als Text",
+   "PASS CI-Schritte einzeln",
+   "FINDING zweites Rezept",
+   "FINDING Entwickler überspringt Suite",
+   "N/A keine Persistenz im Alias",
+   "FINDING grün ohne Test",
+   "N/A keine neue Berechtigung",
+   "PASS Test einmal separat",
+   "PASS 12 separate Tests",
+   "FINDING Test wird nicht übergeben",
+   "FINDING Z682 falsch"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D03",
+  "owner": "Q6",
+  "ac": "AC-Q6-D03-A23-P014",
+  "contract": "Manifest v1 → Freigabe des lokalen Reader-Artefakts",
+  "version": "D",
+  "refs": [
+   "docs/extend/documentation-maintenance.md:28-38",
+   "scripts/docs-reader/build.mjs:30-34,54-84",
+   "scripts/docs-reader/check-artifact.mjs:8-59",
+   "scripts/docs-reader/check-search.mjs:6-17",
+   ".github/workflows/docs-checks.yaml:25-33"
+  ],
+  "findings": [
+   "T10-A23-P129-F01"
+  ],
+  "issues": [],
+  "forward": "Build verlangt Startseite, check-artifact läuft vor Upload.",
+  "reverse": "Prüfer vertraut pageCount und outputs. Suchprüfung leitet Soll selbst aus docs ab.",
+  "expected": "Leerer Lieferumfang darf nicht bestehen.",
+  "actual": "235 HTML und 350 Digests grün. Auch 0/0 grün. Separater Suchprüfer scheitert an fehlendem Index.",
+  "probe": "Proben.md Schritt 4. Einzelprüfer, kein erfolgreicher Leer-Upload behauptet.",
+  "next": "P1 Phase 4 zwischen Ausgabe und Abnahme Manifest leeren oder eine Seite samt Digest streichen. Vor Upload mit fehlendem Pfad stoppen, sauber neu bauen.",
+  "reuse": "IMPROVE Digestraum gegen unabhängige Seitenliste prüfen. Sonst stille Inhaltsverluste.",
+  "K": [
+   "PASS Checker vor Upload",
+   "FINDING Selbstauskunft gewinnt",
+   "PASS Suchprüfung separat",
+   "FINDING zwei Sollmodelle",
+   "PASS Fehler auf Einzelchecker begrenzt",
+   "FINDING Teilbestand akzeptierbar",
+   "FINDING kein Fehler bei null",
+   "PASS Pfade lokal begrenzt",
+   "PASS Leerfall ohne Browser reproduziert",
+   "PASS Positiv und Nullfall",
+   "FINDING keine Mindestmenge",
+   "FINDING Abnahmegrenze fehlt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D04",
+  "owner": "Q6",
+  "ac": "AC-A23-P062-01 / Job",
+  "contract": "Prism-Job → Wiederaufnahme nach unklarem Start",
+  "version": "D",
+  "refs": [
+   "docs/understand/communication.md:237",
+   "scripts/docs-reader/renderer.mjs:60-107",
+   "skills/prism/server/agent-job-routes.ts:8-17",
+   "skills/prism/control/agent-jobs.ts:43-53"
+  ],
+  "findings": [
+   "T10-A23-P062-F01"
+  ],
+  "issues": [],
+  "forward": "Vier Spalten nennen Fence und Nichtwiederholung.",
+  "reverse": "Claim und Jobzustand brauchen dieselbe Identität, nicht einen neuen Auftrag.",
+  "expected": "An uncertain launch is not replayed muss im Reader bleiben.",
+  "actual": "Sechs statt vier Felder, Hinweis fehlt. Zwei maskierte Trenner stellen ihn wieder her.",
+  "probe": "Reader.json Z237, Original gegen In-Memory-Variante.",
+  "next": "Q5 unterbrochenen Claim vor Rückmeldung abgleichen. Nur gleichen Job und Fence lesen, keine zweite Ausführung.",
+  "reuse": "IMPROVE Routen einzeln zeigen. Risiko doppelter Start.",
+  "K": [
+   "PASS Prism entscheidet",
+   "PASS Jobzustand vor Nachricht",
+   "PASS Route und Claim",
+   "PASS Markdown als Quelle",
+   "FINDING Leser verliert Regel",
+   "FINDING Stopphinweis fehlt",
+   "FINDING kein Renderfehler",
+   "PASS Agent und Nutzer im Original getrennt",
+   "FINDING Wiederholung nahegelegt",
+   "PASS Kontrollrender",
+   "FINDING Zellen abgeschnitten",
+   "FINDING Schlüsselhinweis verloren"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D05",
+  "owner": "Q6",
+  "ac": "AC-A23-P062-01 / Direction",
+  "contract": "Prism-Richtungswahl → Antwortverlust",
+  "version": "D",
+  "refs": [
+   "docs/understand/communication.md:240",
+   "scripts/docs-reader/renderer.mjs:60-107",
+   "skills/prism/server/control-server.ts:388-408"
+  ],
+  "findings": [
+   "T10-A23-P062-F01"
+  ],
+  "issues": [],
+  "forward": "Feedback und Auswahl teilen eine Tabellenzelle.",
+  "reverse": "Beide POST-Zweige übergeben directionIdempotencyKey und Akteur an decideDirection.",
+  "expected": "Ursprünglichen Schlüssel wiederverwenden.",
+  "actual": "Fünf statt vier Felder, Reuse the original key fehlt. Maskierter Trenner erhält den Satz.",
+  "probe": "Reader.json Z240 gegen Handler. Keine Aussage über DB-Lauf.",
+  "next": "Q5 Antwort nach Commit verlieren, Zustand lesen und mit gleichem Schlüssel genau ein Ereignis zeigen.",
+  "reuse": "IMPROVE Getrennte POST-Beispiele verhindern Schlüsselwechsel.",
+  "K": [
+   "PASS Control bindet Nutzer",
+   "PASS Originalschlüssel massgeblich",
+   "PASS beide POST-Pfade",
+   "PASS gemeinsame Entscheidung",
+   "FINDING Anweisung fehlt",
+   "FINDING Replayregel fehlt",
+   "FINDING stille Kürzung",
+   "PASS Nutzerbezug im Handler",
+   "FINDING Doppelarbeit möglich",
+   "PASS Kontrollrender",
+   "FINDING letzte Zelle fehlt",
+   "FINDING Leser sieht falsche Grenze"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D06",
+  "owner": "Q6",
+  "ac": "AC-Q6-D06-A14-P005",
+  "contract": "Dependency Cruiser → Fachwirkung der Lint-Regel",
+  "version": "D",
+  "refs": [
+   "skills/nova/plugins/lint/src/engine/architecture-tools.ts:198-214",
+   "docs/reference/lint-policy.md:420",
+   "scripts/docs-reader/renderer.mjs:60-107"
+  ],
+  "findings": [
+   "T10-A23-P062-F01"
+  ],
+  "issues": [],
+  "forward": "depcruise erhält --do-not-follow und Zielpfade.",
+  "reverse": "Leser sucht genaue Ausnahme und Aussagen zu Zyklen in der Werkzeugtabelle.",
+  "expected": "Regex und Wirkung vollständig wiedergeben.",
+  "actual": "Q6-D06 erweitert bekannten Tabellenfehler. HTML endet nach (^, Aussage zu verbotenen Kanten fehlt. Maskieren erhält sie.",
+  "probe": "Reader.json Z420 und Vergleich mit exakt demselben Ausdruck im Aufruf.",
+  "next": "Q2 mit verbotener Kante und node_modules-Gegenfall prüfen. HTML muss ganzen Ausdruck und Wirkung enthalten.",
+  "reuse": "IMPROVE Regex aus Spaltenkontext lösen. Sonst falscher Scope.",
+  "K": [
+   "PASS Lint-Adapter",
+   "PASS Konfiguration über targets",
+   "PASS Parser und Tool getrennt",
+   "PASS gleicher Renderer",
+   "FINDING Regex verstümmelt",
+   "N/A lesende Erklärung",
+   "FINDING stille Kürzung",
+   "N/A kein neuer Zugriff",
+   "PASS Tooltimeout im Aufruf",
+   "PASS Maskierung als Kontrolle",
+   "FINDING dritte Zelle verworfen",
+   "FINDING Wirkung fehlt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D07",
+  "owner": "Q6",
+  "ac": "AC-R7-129",
+  "contract": "Tag oder Commit → nachprüfbarer Quellenlink",
+  "version": "D",
+  "refs": [
+   "docs/use/familyclaw-argo.md:36",
+   "docs/use/native-worker-hosts.md:300-301",
+   "scripts/docs-reader/renderer.mjs:46-57",
+   "scripts/docs-reader/source-links.mjs:7-19",
+   "scripts/docs-reader/check-source-links.mjs:11-35",
+   "scripts/docs-reader/check-artifact.mjs:45-56"
+  ],
+  "findings": [
+   "Q039"
+  ],
+  "issues": [],
+  "forward": "Seiten verlinken Argo und containerd über Tags.",
+  "reverse": "Lokaler Fragmentcheck lässt absolute Links aus. Separater Quellenleser verlangt 40 Hexzeichen.",
+  "expected": "Jedes gebundene Quellziel muss reproduzierbar sein.",
+  "actual": "20’996 eindeutige GitHub-Ziele passieren die Syntax, drei scheitern. Keine Aussage zu deren Erreichbarkeit.",
+  "probe": "Reader.json, derselbe Parser an sämtlichen gerenderten href.",
+  "next": "L26 vor Freigabe mit Historie und vollständigen Pins alle Objekte und Fragmente prüfen. Weder bewegliche Tags noch Wegwerfcommit als Referenz freigeben.",
+  "reuse": "VERIFY Provenienz erhalten, sonst Versionsdrift.",
+  "K": [
+   "PASS getrennte Checker",
+   "PASS Pin vor Tag",
+   "PASS Historie erforderlich",
+   "FINDING CI lässt separaten Test aus",
+   "PASS Ziele einzeln genannt",
+   "N/A Syntax ohne Änderung",
+   "PASS Pin-Fehler konkret",
+   "PASS kanonische Herkunft verlangt",
+   "PASS URL-Menge dedupliziert",
+   "PASS Tag gegen Vollpin",
+   "FINDING drei abgelehnt",
+   "FINDING Quellen nicht fest"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D08",
+  "owner": "Q6",
+  "ac": "AC-Q6-D08-A23-P014",
+  "contract": "Routenregister → bestehender Leserlink",
+  "version": "D",
+  "refs": [
+   "docs/extend/documentation-maintenance.md:47-54",
+   "scripts/docs-reader/redirects.mjs:10-45",
+   "scripts/docs-reader/build.mjs:70-82",
+   "scripts/tests/docs-reader-redirects.test.mjs:18-38",
+   "scripts/docs-reader/serve.mjs:31"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "Alte öffentliche Route bei Umzug bewahren.",
+  "reverse": "Ziel braucht kanonische Seite mit Owner. Baseline-Digest begrenzt Austausch.",
+  "expected": "Ein registrierter Sprung bleibt erreichbar, tote Ziele und Ketten scheitern.",
+  "actual": "Redirect-Tests einschliesslich GET und HEAD, Fragmentverlust und Loop positiv bzw. korrekt abgewiesen.",
+  "probe": "node --test scripts/tests/docs-reader-{redirects,source-links,diagrams}.test.mjs unter Bash, gemeinsam 24/24.",
+  "next": "Q3 vor Umzug bestehende URL samt Fragment und Query auf Ziel testen, keine Schleife.",
+  "reuse": "KEEP Baseline und Redirecttest schützen externe Links.",
+  "K": [
+   "PASS Owner aus Page",
+   "PASS Baseline vor Änderung",
+   "PASS Server liest Ziel",
+   "PASS Register einmal",
+   "PASS Umzug lokal",
+   "PASS Altlink überlebt Neubau",
+   "PASS fehlendes Ziel verweigert",
+   "PASS Loopback-Vorschau",
+   "PASS keine Kette",
+   "PASS GET und HEAD",
+   "PASS Fallback mit Digest",
+   "PASS Wartungsweg zutreffend"
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D09",
+  "owner": "Q6",
+  "ac": "AC-Q6-D09-A23-P052",
+  "contract": "Statusquelle v1 → Ansicht offener Arbeit",
+  "version": "D",
+  "refs": [
+   "docs/status/current.md:12-18",
+   "scripts/docs-reader/data/open-issues.json:1-28",
+   "scripts/docs-status.mjs:7-41,142-166",
+   "docs/status/open-issues.md:10",
+   "package.json:201-203"
+  ],
+  "findings": [],
+  "issues": [
+   "PCR-BUSTER-ENGINE-001"
+  ],
+  "forward": "Statusseite verweist auf JSON, dann status:generate.",
+  "reverse": "status:check vergleicht generierte Ausgabe bytegenau, prüft IDs vor Ausgabe.",
+  "expected": "Geänderter Titel sichtbar, doppelte ID abgewiesen.",
+  "actual": "39 Vorgänge, bestehende Ansicht stimmt. In Memory geänderter erster Titel ändert renderStatus, zweite ID gleich erster ergibt Duplicate issue: PCR-BUSTER-ENGINE-001.",
+  "probe": "Node import renderStatus, JSON.parse, erste title um Q6 ergänzen, dann issues[1].id=issues[0].id. Nur Titel und exakte ID geprüft.",
+  "next": "Bei Änderungen generieren und checken. Getrennt Slug-Kollision, Priorität und Altfixtures gemäss T06-A23-P132-F01/F02 und T07-A23-P052-F01 verfolgen.",
+  "reuse": "KEEP kleine gezielte Projektion, sonst verlorene Bearbeitungshinweise.",
+  "K": [
+   "PASS Statusowner",
+   "PASS JSON vor Ansicht",
+   "PASS Identitäten separat",
+   "PASS Titel aus Quelle",
+   "PASS genauer Befehl",
+   "PASS Neurender deterministisch im Check",
+   "PASS ID genannt",
+   "N/A kein Zielzugriff",
+   "PASS 39 Einträge",
+   "PASS Mutation ohne Schreibzugriff",
+   "PASS Titel übertragen",
+   "PASS Statusgrenze genannt"
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D10",
+  "owner": "Q6",
+  "ac": "AC-Q6-D10-A23-P020",
+  "contract": "Manifest → Plugin-Katalog",
+  "version": "D",
+  "refs": [
+   "docs/extend/plugin-catalogue/README.md:16-25",
+   "docs/extend/documentation-maintenance.md:40-54",
+   "skills/common/plugins/openclaw-agent-observer/openclaw.plugin.json:1-5",
+   "packaging/runtime/roles/nova.json:60",
+   "docs/extend/plugin-catalogue/kubeclaw-agent-observer.md:1-8",
+   "scripts/docs-reader/build.mjs:11-34,54-82"
+  ],
+  "findings": [
+   "T09-A23-P020-F01"
+  ],
+  "issues": [],
+  "forward": "Katalog verspricht Generierung aus Rollen, Tests und Manifest.",
+  "reverse": "Reader nimmt Markdown unter docs, keine Ableitung der Rollenfakten aus Nova-JSON.",
+  "expected": "Agent muss eine Rollenänderung bis zur Seite bringen können.",
+  "actual": "Gleichnamiges Plugin an D in Nova enthalten. Alleinige Änderung ausserhalb docs ändert die gelesene Seiteneingabe nicht.",
+  "probe": "Statisch selectDocumentation gegen Rollenpfad, docs:build ohne Kataloggenerator. Git-Revision kann sich dennoch ändern.",
+  "next": "Q3 Registrierung in isolierter Kopie variieren. Inhalt muss nach redaktioneller Änderung zur Rolle passen oder enger Faktentest muss vorher stoppen.",
+  "reuse": "IMPROVE Autorentext bewahren, Fakten an Manifest testen.",
+  "K": [
+   "PASS Rolle bei Paket",
+   "FINDING Katalog gegen Wartung",
+   "PASS Reader selektiert docs",
+   "FINDING Tatsache doppelt",
+   "FINDING undeutlicher Editierort",
+   "N/A keine Migration",
+   "FINDING kein Faktendriftfehler",
+   "N/A keine Rollenaktivierung",
+   "PASS kein Vollgenerator nötig für Darstellung",
+   "PASS Gegenfall über Lesemenge",
+   "FINDING kein automatischer Refresh",
+   "FINDING Index irreführend"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D11",
+  "owner": "Q6",
+  "ac": "AC-Q6-D11-A23-P075",
+  "contract": "Installationsrezept → historisches CLI-Inventar",
+  "version": "D",
+  "refs": [
+   "docs/use/install.md:11-14,418-425",
+   "package.json:195-203",
+   "scripts/docs-inventory.mjs:2,464-467",
+   "scripts/lib/cli/cli-native-driver.mjs:14-18",
+   "docs/extend/documentation-maintenance.md:40-58"
+  ],
+  "findings": [
+   "Q016",
+   "T09-A23-P075-F01",
+   "T10-A23-P111-F01"
+  ],
+  "issues": [],
+  "forward": "Warnung zieht Inventarrezept zurück, Pflichtblock nennt docs:check:generated.",
+  "reverse": "Auch Direktstart des alten Inventars braucht zuerst CLI-Ownership unter docs/blueprint.",
+  "expected": "Prüfblock darf nur verfügbare und wirksame Prüfungen verlangen.",
+  "actual": "Kein npm-Eintrag, direkter Inventarlauf scheitert noch vor Auswahl. Reader besteht trotzdem.",
+  "probe": "Rezepte.csv plus Proben.md. Kein Shell-Block mit Deployment gestartet.",
+  "next": "Q3 und Q4 vor Wechsel deklarierte Installationsvoraussetzungen einzeln testen. Installation bei fehlender Produktprüfung stoppen.",
+  "reuse": "IMPROVE Ersatztest am Besitzer vor Entfall. Linkprüfung allein verlöre Feldabdeckung.",
+  "K": [
+   "PASS Root registriert",
+   "FINDING Warnung gegen Rezept",
+   "FINDING Ownership fehlt",
+   "FINDING Altpfad bleibt",
+   "FINDING Block unbrauchbar",
+   "N/A vor Installation gestoppt",
+   "PASS fehlende Datei genannt",
+   "PASS kein Zielzugriff nötig",
+   "PASS Fehler vor Generierung",
+   "PASS Direktstart verglichen",
+   "FINDING kein Inventar",
+   "FINDING Pflichtschritt veraltet"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D12",
+  "owner": "Q6",
+  "ac": "AC-Q6-D12-A23-P025",
+  "contract": "Gespeichertes Inventar → generierte Referenz",
+  "version": "D",
+  "refs": [
+   "docs/reference/README.md:3-8,39-55",
+   "docs/extend/documentation-maintenance.md:40-58",
+   "scripts/docs-generate.mjs:174-177,294-302",
+   "scripts/docs-reader/build.mjs:54-82"
+  ],
+  "findings": [
+   "T10-A23-P111-F01",
+   "T01-A23-P041-F03"
+  ],
+  "issues": [],
+  "forward": "Index nennt erzeugte Inventare als Basis.",
+  "reverse": "stableWriteMap liest deploy-script.json vor Referenzausgabe, Reader publiziert vorhandene Texte.",
+  "expected": "Agent kann Aktualität der Quelle vom Publikationserfolg trennen.",
+  "actual": "Historischer Direktlauf ENOENT. Realer Reader baut denselben Baum ohne dieses JSON.",
+  "probe": "node scripts/docs-generate.mjs --check gegen docs:build. Keine Rekonstruktion entfernter Dateien.",
+  "next": "L20 und J27 mit Q3. Externe Aufrufer, Testimporte und benötigte Feldzusagen vor Ablösung dokumentieren, alte Revision als Rückweg sichern.",
+  "reuse": "VERIFY historische Programme, KEEP handgeschriebene Auswahlgründe. Kein Nachweis der Entbehrlichkeit aller Generatoren.",
+  "K": [
+   "PASS Wartungsseite begrenzt",
+   "PASS Reader liest Snapshot",
+   "FINDING Eingang fehlt",
+   "FINDING Index konkurriert",
+   "FINDING manuelle Pflege unklar",
+   "FINDING keine Regeneration aus D",
+   "PASS ENOENT mit Pfad",
+   "N/A keine Freigaberechte",
+   "PASS Direktprobe ohne Neuaufbau",
+   "PASS Build gegen Generator",
+   "FINDING kein Refresh",
+   "FINDING Aktualität überzeichnet"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D13",
+  "owner": "Q6",
+  "ac": "AC-Q6-D13-A23-P083",
+  "contract": "Qualitätsbeispiel → Capability-Drift",
+  "version": "D",
+  "refs": [
+   "docs/use/workflows/quality-validation.md:100-126",
+   "docs/use/workflows/examples/quality-validation.mjs:21-25",
+   "scripts/check-capability-registrations-drift.mjs:6-62",
+   "skills/buster/plugins/container-build/plugin.json:32-39"
+  ],
+  "findings": [
+   "T08-A23-P083-F01",
+   "T08-A23-P083-F02",
+   "T10-A23-P085-F01"
+  ],
+  "issues": [],
+  "forward": "Beispiel erwartet saubere Baseline vor state.read-Mutation.",
+  "reverse": "Prüfer vergleicht Registrierungen mit capabilities.md, meldet image-manifest noch vor direct-command.",
+  "expected": "Unverändert 0, gezielte Mutation 1, Rücknahme 0.",
+  "actual": "Erster Lauf bereits DOC_DRIFT_CAPABILITY für kubeclaw.container-build:image-manifest. Beispiel erwartet zudem früheren site-Pfad.",
+  "probe": "node scripts/check-capability-registrations-drift.mjs. Kontrollfall mit korrigierter Eingabe siehe A23-P085 Zeile 32.",
+  "next": "Q2 Registrierung abgleichen, dann 0/1/0 mit genau benannter Mutation und bytegleicher Rücknahme. Keine Aussage über wirksame Grants.",
+  "reuse": "IMPROVE gezielten Negativtest erhalten, sonst fremder Fehler als Erfüllung gezählt.",
+  "K": [
+   "PASS Registrierung ist Sollquelle",
+   "FINDING Ausgangslage vor Mutation falsch",
+   "PASS Manifest gelesen",
+   "FINDING alter site-Pfad",
+   "FINDING Beispiel stockt",
+   "PASS Rücknahme im finally",
+   "FINDING Assertion erwartet alten Pfad",
+   "PASS kein Grant-Test behauptet",
+   "FINDING spawnSync ohne Frist",
+   "PASS Baseline direkt",
+   "FINDING Mutation nicht erreicht",
+   "FINDING Anleitung verspricht Abfolge"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D14",
+  "owner": "Q6",
+  "ac": "AC-Q6-D14-A23-P083",
+  "contract": "Lokaler Core → Delivery-Lint-Artefakt und Telemetrie",
+  "version": "D",
+  "refs": [
+   "docs/use/workflows/local-core.md:53-96,148,208,272-279",
+   "docs/use/workflows/examples/local-core.mjs:31-36,103-132",
+   "skills/nova/core/telemetry/observers.ts:70-103"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "Frischer Agent folgt prepare, run, verify statt Live-Befehl.",
+  "reverse": "Verifier verlangt Blob, Run, Stage, Telemetrie, Ablehnung ohne Grant und kein Repositorylesen bei ungültigem Pfad.",
+  "expected": "Gültig succeeded mit Artefakt, ungültig blocked, fehlendes Recht vor Ausführung abgewiesen.",
+  "actual": "Alle drei beobachtet, 47 Bytes und 27 Telemetrieeinträge. Kein Nachweis für Forge, Echo oder entfernten Buster.",
+  "probe": "Proben.md lokaler Lauf mit gebundenem Git-Baum und bestehendem Verifier.",
+  "next": "Q5 nach Unterbrechung vor Checkpoint Journal und Senke vergleichen. Kein zweiter terminaler Lauf als Ersatz.",
+  "reuse": "KEEP ausführbares Miniaturbeispiel. Ohne Negativfälle bleibt blosser Prozessstatus.",
+  "K": [
+   "PASS Beispiel nennt Grenze",
+   "PASS Revision gebunden",
+   "PASS Observer und Store",
+   "PASS Verifier liest Produktbeleg",
+   "PASS ohne Chat ausführbar",
+   "PASS Journal und Rohkopie geprüft",
+   "PASS Pfadfehler differenziert",
+   "PASS Grant abgewiesen",
+   "PASS 60s und 8MiB Kindlimit",
+   "PASS Verifikation gelaufen",
+   "PASS Blob und Events",
+   "PASS Wirkung erklärt"
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D15",
+  "owner": "Q6",
+  "ac": "AC-Q6-D15-A23-P001",
+  "contract": "Quickstart → Deployment-Nachweis",
+  "version": "D",
+  "refs": [
+   "README.md:18-30",
+   "tests/verification/deployment/check-deployment-truth.mjs:939-945,1138-1152,1225-1233"
+  ],
+  "findings": [
+   "T09-A23-P001-F01"
+  ],
+  "issues": [],
+  "forward": "README verspricht Summaries je Rolle und frühere Stückzahlen.",
+  "reverse": "Schluss-JSON hat fünf Felder ohne Rollenzähler. Kubeconform nur mit verfügbarem Werkzeug und erfolgreichem Helm.",
+  "expected": "Leser unterscheidet geprüfte, übersprungene und fehlgeschlagene Rollen.",
+  "actual": "Selbst bei Erfolg fehlen Summaries im Abschlussobjekt. Fehlendes Helm kann den optionalen Zweig überspringen.",
+  "probe": "Statischer Vergleich beider Bedingungen mit letzter Ausgabe, invariant gegenüber Werkzeugversion. Keine Clusterprobe.",
+  "next": "Q4 mit und ohne Werkzeuge getrennt prüfen. Freigabe erfordert zwei tatsächliche rollenbezogene Reports.",
+  "reuse": "IMPROVE kurze lokale Route behalten, Zahlen nicht als aktuellen Nachweis übernehmen.",
+  "K": [
+   "PASS Prüfer entscheidet",
+   "PASS Werkzeugstatus bedingt",
+   "PASS Helm optional",
+   "FINDING Zahlen im README",
+   "FINDING Sollausgabe unerreichbar",
+   "N/A lesender Bericht",
+   "FINDING Skip nicht im Schlussobjekt",
+   "PASS Render von Live getrennt",
+   "N/A kein Laufzeitversprechen geprüft",
+   "PASS Objektschlüssel eindeutig",
+   "FINDING Summaries fehlen",
+   "FINDING Erwartung falsch"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D16",
+  "owner": "Q6",
+  "ac": "AC-T05-029 / Wirkung",
+  "contract": "Bestätigung teardown → PVC-Umfang",
+  "version": "D",
+  "refs": [
+   "docs/reference/cli.md:68-71",
+   "scripts/deploy.sh:2764-2775,2790-2823,2987-2989,3051-3054"
+  ],
+  "findings": [
+   "T05-A23-P029-F03"
+  ],
+  "issues": [],
+  "forward": "Operator erwartet Agenten und Infrastruktur bei Erhalt des Namespace.",
+  "reverse": "cleanup_leftover_pvcs iteriert verbleibende Namen ohne Eigentümerfilter.",
+  "expected": "Vor Zustimmung Umfang erkennen, bei Abbruch keinen Erfolg verbuchen.",
+  "actual": "Nicht yes ergibt Aborted und Exit 0. Bei yes und erreichtem Cleanup würden auch fachfremde PVCs in der Liste adressiert.",
+  "probe": "Ausschliesslich Kontrollfluss und fiktive Namensliste [eigen,fremd], keine destruktive Ausführung. C07 prüft nur Namen.",
+  "next": "P1 Q4 vor jeder Anwendung in isoliertem Stub bestätigen. Bei Abbruch keine Löschung, fremder Claim muss geschützt oder Eingriff gesperrt sein.",
+  "reuse": "IMPROVE explizite Vorschau und Stoppsignal. Risiko Datenverlust.",
+  "K": [
+   "PASS Shell entscheidet",
+   "PASS Exaktes yes",
+   "PASS Listenaufruf belegt",
+   "FINDING Hilfe zu eng",
+   "FINDING Agent unterschätzt Umfang",
+   "FINDING keine Rücknahme im Loop",
+   "FINDING Abbruch Exit 0",
+   "FINDING kein Besitzerfilter",
+   "PASS je Name ein Aufruf",
+   "PASS beide Zweige statisch",
+   "FINDING Status mehrdeutig",
+   "FINDING Hinweis unvollständig"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D17",
+  "owner": "Q6",
+  "ac": "AC-T05-064 / Restore",
+  "contract": "Wiederherstellung → Buster-Speicherlayout",
+  "version": "D",
+  "refs": [
+   "docs/understand/data-and-state.md:88,203,280,644",
+   "docs/runtime/buster-run-retention.md:10-16,65-81",
+   "skills/buster/engine/test-gates/run-records.ts:19-46",
+   "skills/buster/engine/test-gates/remote-plan-runtime.ts:52-53",
+   "tests/verification/reliability/buster-run-retention.test.mts:59-66"
+  ],
+  "findings": [
+   "T05-A23-P064-F01"
+  ],
+  "issues": [],
+  "forward": "S09 beschreibt gemeinsamen Altbestand und keine Alterslöschung.",
+  "reverse": "Normalstart prüft Legacy-Datei. Je Job eigene Ablage, laufender Collector sofort und alle 60000 ms.",
+  "expected": "Vor Restore Ablage, Maintenance-Schalter und aktive Jobs klären.",
+  "actual": "BUSTER_LEGACY_JOURNAL_PRESENT im Normalpfad. Wartung ist getrennt, C16 belegt Auswahl der Values.",
+  "probe": "11 Retentiontests und Timerquelle gegen S09. Kein Live-Restore.",
+  "next": "P1 Q5 Altbestand, aktiven Job und Quittung getrennt wiederherstellen. Unklarer Besitz muss blockieren, keine stillen Verluste.",
+  "reuse": "IMPROVE S09 auf Laufzeitseite verweisen. Sonst falscher Sicherungssatz.",
+  "K": [
+   "PASS Buster besitzt Daten",
+   "FINDING S09 gegen Runtime",
+   "PASS Timer angeschlossen",
+   "FINDING Altmodell weiter beschrieben",
+   "FINDING mehrere Anleitungen",
+   "FINDING Restore-Ziel falsch",
+   "PASS Legacy-Fehler konkret",
+   "PASS Wartung gesondert",
+   "PASS 60s belegt",
+   "PASS Bestandstests",
+   "FINDING S09 verweist zurück",
+   "FINDING Sammlung verneint"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D18",
+  "owner": "Q6",
+  "ac": "AC-T05-051 / ohne ACK",
+  "contract": "Terminaler Job → Frist ohne Nova-Quittung",
+  "version": "D",
+  "refs": [
+   "docs/runtime/buster-run-retention.md:30-36,40-52",
+   "skills/nova/core/test-gates/remote-result-import.ts:229-260",
+   "skills/buster/engine/test-gates/run-retention.ts:106-132",
+   "tests/verification/reliability/buster-run-retention.test.mts:36-39"
+  ],
+  "findings": [
+   "T05-A23-P051-F01"
+  ],
+  "issues": [],
+  "forward": "Nova quittiert nach Import. Anleitung stellt unbestätigten Daten pauschal 14 Tage in Aussicht.",
+  "reverse": "Sammlung prüft terminales Alter, Policy und Quittung. C15 behandelt Parameter, hier zählt die reale Löschwirkung.",
+  "expected": "Bei pauschaler Zusage kein Verlust an Tag 2.",
+  "actual": "Default ohne Quittung Tag 13 erhalten, 14 entfernt. retain_days=2 ohne Quittung Tag 1 erhalten, 2 entfernt. Laufender Vergleichsjob bleibt erhalten.",
+  "probe": "Zusatzprobe in Proben.md. Kleine Replay-Quittung ist kein Payload.",
+  "next": "P1 Q5 Import zwischen Ablage und ACK abbrechen, Collector über Frist, Wiederanlauf muss fehlende Daten ausdrücklich melden und Mehrfachwirkung verhindern.",
+  "reuse": "IMPROVE Fristentabelle mit konkretem Wiederanlauf. Risiko Verlust des Nachweises.",
+  "K": [
+   "PASS Buster sammelt",
+   "PASS Modus bestimmt Alter",
+   "PASS Nova bestätigt getrennt",
+   "FINDING Pauschalregel konkurriert",
+   "FINDING Recoveryfenster unklar",
+   "FINDING vorzeitiger Verlust relativ zum Text",
+   "PASS Beleg vor Entfernen",
+   "PASS aktiver Kontrolljob bleibt",
+   "PASS begrenzte Frist",
+   "PASS Tag davor und Grenze",
+   "FINDING keine garantierten 14 Tage",
+   "FINDING Z36 falsch"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D19",
+  "owner": "Q6",
+  "ac": "AC01 Q001 / Dokumentation",
+  "contract": "Standard-Lint → Ablauf vor Werkzeugstart",
+  "version": "D",
+  "refs": [
+   "docs/reference/lint-policy.md:629,666,733",
+   "charts/kubeclaw/files/config/lint-baseline.json:5-12",
+   "skills/nova/plugins/lint/src/engine/policy.ts:234-254",
+   "skills/nova/plugins/lint/src/engine/lint-governance.ts:12-19",
+   "tests/verification/e2e/manifest-lint-production.mts:25-33"
+  ],
+  "findings": [
+   "Q001"
+  ],
+  "issues": [],
+  "forward": "Standardprofil lädt Gruppen, Anleitung trennt ungültige Policy und Werkzeugbefund.",
+  "reverse": "Loader vergleicht expires mit today. HTTP-Test ersetzt Gruppen durch leere Liste.",
+  "expected": "Ablauf im Standard stoppt vor Werkzeugstart, HTTP-Erfolg nicht übertragbar.",
+  "actual": "04.11.2026 akzeptiert, 05.11. abgelehnt. Q001 bleibt P0, die Fehlerbeschreibung selbst stimmt.",
+  "probe": "Proben.md Datumspaar und A14-P001 AC02 als Gegenprofil.",
+  "next": "P1 Q2 und Q4 vor Freigabe Standard und HTTP getrennt am ausgelieferten Pack prüfen. Nur genehmigte, gültige Ausnahme.",
+  "reuse": "KEEP Fehlertabelle, Datumsgrenze und Profilbindung. Keine Übernahme der abgelaufenen Regel.",
+  "K": [
+   "PASS Governance entscheidet",
+   "PASS Datum vor Pack",
+   "PASS Datei und Writer",
+   "PASS Testprofil erklärt",
+   "PASS Fehlerklasse auffindbar",
+   "N/A keine Zustandsänderung",
+   "PASS Feld und Datum",
+   "PASS keine automatische Verlängerung",
+   "PASS Stopp vor Tools",
+   "PASS Grenztage",
+   "PASS Fehler vor Ausführung",
+   "PASS Z666 korrekt"
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D20",
+  "owner": "Q6",
+  "ac": "AC-Q6-D20-A23-P069",
+  "contract": "Prism Ingestion → Darstellung der Eingabearten",
+  "version": "D",
+  "refs": [
+   "docs/understand/prism-runtime.md:915-922",
+   "skills/prism/server/ingestion.ts:63-70",
+   "scripts/docs-reader/renderer.mjs:60-67"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "Nach den Endpunkten folgen zwei erklärende Sätze zu Quellen.",
+  "reverse": "POST und DELETE sind Routen. Fliesstext beschreibt keine weiteren Methoden.",
+  "expected": "Nach DELETE endet die Tabelle, Quellenarten sind als Erläuterung erkennbar.",
+  "actual": "Q6-D20. Beide Sätze stehen als Methoden mit leerer zweiter Spalte im HTML. Text vorhanden.",
+  "probe": "Reader.json, tr_open und HTML-Zeilen 1313–1323 gegen Route. Anders als D06 kein Textverlust.",
+  "next": "Leerzeile vor Absatz im Teststring einfügen. Tabelle soll nach DELETE enden und beide Sätze sollen sichtbar bleiben.",
+  "reuse": "IMPROVE Tabellenabschluss, sonst falsche Routen beim Extrahieren.",
+  "K": [
+   "PASS Ingestion besitzt Route",
+   "N/A kein Wertkonflikt",
+   "PASS HTML gegen Handler",
+   "PASS keine zweite Route",
+   "FINDING Erklärung in Methodenfeld",
+   "N/A keine Speicherung",
+   "FINDING kein Formatfehler gemeldet",
+   "N/A keine Zugriffsänderung",
+   "N/A keine neue Ausführung",
+   "PASS Zeilenform belegt",
+   "FINDING zusätzliche Zeilen",
+   "FINDING Lesestruktur falsch"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D21",
+  "owner": "Q6",
+  "ac": "AC-Q6-D21-A23-P019",
+  "contract": "Plugin-Inventar → Konflikt mit Reader-Eingang",
+  "version": "D",
+  "refs": [
+   "docs/extend/platform/README.md:362",
+   "package.json:51-52,162",
+   "scripts/plugin-system-inventory.mjs:5-18,147-150,171-195",
+   "scripts/docs-reader/build.mjs:11-26",
+   "scripts/tests/docs-root-layout.test.mjs:10-16"
+  ],
+  "findings": [
+   "S3-A04-P006-F01"
+  ],
+  "issues": [],
+  "forward": "Anleitung verlangt plugin-system:inventory:check. Fehler empfiehlt plugin-system:inventory.",
+  "reverse": "Reader braucht Owner. Layout-Test verbietet generated und architecture. Beide Ziele vom Generator geschrieben.",
+  "expected": "Korrekturanweisung muss lokalen Check reparieren und Dokumentationsweg funktionsfähig lassen.",
+  "actual": "Q6-D21. Frisch stale. Nach Generierung 49 Wurzeln und 68 Registrierungen verifiziert. Reader stoppt bei Page needs an owner: architecture/plugin-system-current-inventory.md. Auch ergänzter Owner liesse zwei verbotene Verzeichnisse.",
+  "probe": "Im Wegwerfbaum nacheinander npm run docs:check, plugin-system:inventory:check, plugin-system:inventory, plugin-system:inventory:check und docs:check jeweils über npm run. Nur zusätzliche Ausgaben danach aus dem Baum genommen.",
+  "next": "Q3 zuerst Manifestvergleich ohne verbotene Ausgabe prüfen. Beide Checks aus sauberem Baum zweimal grün bei unverändertem Git-Status, fehlende Registrierung rot.",
+  "reuse": "REFACTOR mechanische Registrierung bewahren. Keine Rückkehr zum alten Seitenbaum.",
+  "K": [
+   "PASS getrennte Besitzer",
+   "FINDING Reparatur gegen Layout",
+   "PASS beide Leser aktiv",
+   "FINDING zwei unvereinbare Zielregeln",
+   "FINDING Anweisung erzeugt Folgefehler",
+   "FINDING Teilreparatur hinterlässt Altbaum",
+   "FINDING Hinweis unvollständig",
+   "N/A keine Aktivierung",
+   "FINDING vermeidbarer zweiter Lauf",
+   "PASS vorher und nachher",
+   "FINDING Reader blockiert",
+   "FINDING Folgeschritt fehlt"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D22",
+  "owner": "Q6",
+  "ac": "AC-R6-A15-P017-K06 / Leser",
+  "contract": "PostgreSQL-Smoke → Restore-Entscheidung",
+  "version": "D",
+  "refs": [
+   "docs/use/recovery.md:249-259,896-914,1083",
+   "charts/prism/files/prism-backup.sh:100-124,162-191"
+  ],
+  "findings": [
+   "S6-R6-F01"
+  ],
+  "issues": [
+   "IFR-26-001"
+  ],
+  "forward": "Runbook verlangt Datenbank und Objekte gemeinsam, Stop vor Umschaltung.",
+  "reverse": "database-proof fragt drei Tabellen ab. Index bildet vorhandene Objekte ab.",
+  "expected": "Smoke reicht nicht zur Freigabe.",
+  "actual": "Positive SQL-Meldung trotz zuvor fehlender Datei gemäss S6. Text warnt korrekt, verlangt Leserabnahme.",
+  "probe": "An D SELECT und Index gegen S6 Zeile 123 aus Kriterien A15-P017/K06, AC-R6-A15-P017-K06. Kein neuer Restore.",
+  "next": "P1 Q5 Gruppe identifizieren, vor Backup fehlendes Objekt simulieren. Wiederanlauf muss fehlenden Digest benennen und Umschaltung verweigern.",
+  "reuse": "KEEP explizite Stoppschwelle. Bei Wegfall droht falsch positive Freigabe.",
+  "K": [
+   "PASS Prism-Owner",
+   "PASS Leser vor Smoke",
+   "PASS SQL und Objekte",
+   "PASS keine zweite Autorität",
+   "PASS Grenze klar",
+   "PASS Runbook fordert Leser",
+   "PASS Smoke-Erfolg begrenzt",
+   "PASS kein Cutover",
+   "PASS Frist über Gesamtoperation",
+   "PASS S6-Gegenfall",
+   "PASS keine Freigabe durch SQL",
+   "PASS Z907 korrekt"
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "id": "Q6-D23",
+  "owner": "Q6",
+  "ac": "AC18-D / Leser",
+  "contract": "GitOps-Übergabe → Reichweite des Root-Sync",
+  "version": "D",
+  "refs": [
+   "gitops/platform/README.md:26-49",
+   "scripts/argocd-self-management.mjs:200-226",
+   "gitops/platform/platform.yaml:9-24",
+   "gitops/platform/bootstrap/ps-interactive-guard.yaml:1-48",
+   "gitops/platform/bootstrap/familyclaw-repository.yaml:19-23"
+  ],
+  "findings": [
+   "S3-A20-P018-F01"
+  ],
+  "issues": [],
+  "forward": "Übergabe nennt Registrierungen und manuelle Kinder.",
+  "reverse": "Root selektiert flach bootstrap samt direkter Policy, Kind hat eigenen automatischen Sync mit prune.",
+  "expected": "Agent muss direkte Ressourcen und automatische Kinder vor Merge kennen.",
+  "actual": "recurse false schliesst Unterordner, nicht die Policy der ersten Ebene aus. Kind überschreibt keine Root-Regel, es entscheidet eigenständig.",
+  "probe": "Statisch Policy neben Application gegen Datei in Unterordner. Kein Abgleich mit Live-Argo.",
+  "next": "P1 Q4 vor Freigabe gerenderte Objektarten und Kind-Sync gegen beabsichtigte Änderung prüfen. Nach Abbruch tatsächliche Revision abgleichen.",
+  "reuse": "IMPROVE explizite Liste direkter Wirkungen statt impliziter manueller Freigabe.",
+  "K": [
+   "FINDING Root weiter als angekündigt",
+   "PASS Kind hat eigene Policy",
+   "PASS Pfadwahl im Generator",
+   "FINDING Handtext driftet",
+   "FINDING neue Datei erweitert Scope",
+   "FINDING manueller Halt nicht garantiert",
+   "N/A kein Laufzeitfehler untersucht",
+   "FINDING direkte Clusterwirkung ungenannt",
+   "N/A reine Auswahl",
+   "PASS flacher Gegenfall",
+   "FINDING Freigabe irreführend",
+   "FINDING Z39-43 zu eng"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D24",
+  "owner": "Q6",
+  "ac": "AC-Q6-D24-A23-P001",
+  "contract": "Beitrag → E2E-Nachweis",
+  "version": "D",
+  "refs": [
+   "CONTRIBUTING.md:22-36",
+   "tests/verification/e2e/fixture-coverage.test.mjs:1-14,30-46",
+   "package.json:48-50",
+   "tests/verification/e2e/run-real-pipeline-e2e.mjs:60-78"
+  ],
+  "findings": [
+   "T09-A23-P001-F04"
+  ],
+  "issues": [],
+  "forward": "Beitragsseite nennt Testglob für reale Szenarien.",
+  "reverse": "Realer Runner wählt Modus und Szenario. Glob wählt Testmodule, darunter isolierte Fixture.",
+  "expected": "Testmodul und realer Abnahmelauf müssen erkennbar verschieden sein.",
+  "actual": "Runnername endet nicht auf .test.mjs. Ein grüner Fixturetest beweist keine Auslieferung.",
+  "probe": "Namensauflösung und Testziel an D nach Delta A22-P108. Keine Ausführung eines realen Szenarios.",
+  "next": "Q2 getrennte Nachweise für lokale Prüfung und autorisierten E2E-Lauf mit Ergebnis, Revision und Versuch.",
+  "reuse": "IMPROVE Fixturetest behalten, sonst fehlt Schutz gegen erfundene Abdeckung.",
+  "K": [
+   "PASS getrennte Einstiegspunkte",
+   "PASS Glob eindeutig",
+   "PASS Runner liest Szenario",
+   "FINDING Rezept suggeriert Austausch",
+   "FINDING falsche Einstiegswahl",
+   "PASS Fixture prüft Resume",
+   "FINDING Erfolg falsch deutbar",
+   "PASS keine Live-Autorität abgeleitet",
+   "PASS kein Realstart",
+   "PASS statischer Glob",
+   "FINDING kein Szenarionachweis",
+   "FINDING Real E2E irreführend"
+  ],
+  "verdict": "FINDING"
+ },
+ {
+  "id": "Q6-D25",
+  "owner": "Q6",
+  "ac": "AC-Q6-QA-A23-P038",
+  "contract": "RegistryError → Betriebsdiagnose",
+  "version": "D",
+  "refs": [
+   "docs/reference/errors.md:21-28,43,52,62",
+   "skills/common/plugin-runtime/foundation/registry/errors.ts:1-2,28-38",
+   "skills/common/plugin-runtime/foundation/registry/discovery.ts:13-24,39-40,105-110"
+  ],
+  "findings": [],
+  "issues": [],
+  "forward": "Fehlende Pluginwurzel nach Code einordnen.",
+  "reverse": "canonicalRoot bindet Ursache an RegistryError.code und details.root.",
+  "expected": "Existierende Wurzel auflösen, fehlende stabil zuordnen.",
+  "actual": "Unabhängige QA meldet REGISTRY_ROOT_INVALID mit ./absent und gesperrtem Detailobjekt.",
+  "probe": "Rueckprobe.md, lokale Funktion und Kontrollverzeichnis.",
+  "next": "Q3 Serialisierung am Prozessrand auf Erhalt des Codes ohne zusätzliche Pfadangaben prüfen.",
+  "reuse": "KEEP stabiler Code statt Meldungszerlegung.",
+  "K": [
+   "PASS Registry",
+   "PASS Code vor Text",
+   "PASS Fehlerklasse importiert",
+   "PASS ein Code",
+   "PASS Leser findet Feld",
+   "N/A kein Schreibpfad",
+   "PASS Detailbezug",
+   "PASS keine Rechteerhöhung nötig",
+   "N/A kein externer Dienst",
+   "PASS unabhängiger Lauf",
+   "PASS Code beim Fänger",
+   "PASS Anleitung passt"
+  ],
+  "verdict": "PASS"
+ }
+]
