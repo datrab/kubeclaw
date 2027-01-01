@@ -175,7 +175,7 @@
     },
     {
       "id": "A24-P015",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "A24-P015.md",
       "evidence_commit": "b29870a0519bbf8e332bd93a871fa82d18de6089",
       "criteria": [
@@ -196,11 +196,16 @@
       "open_questions": [
         "Welche Nachrichtenregeln gelten für den aktiven Studio-Frame?"
       ],
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "b29870a0519bbf8e332bd93a871fa82d18de6089",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, vier Dateien, zwei Befunde und Preview-Anteil des Vorgangs bestätigt. Playwright 1.66.0 und Chrome Headless Shell 1259 an D erneut ausgeführt, 3/3 bestanden. Testtitel gegen Assertions und Studio-Vertrag am Code geprüft. Zusatzprobe FLOW und Studio-Lauf nicht wiederholt."
+      }
     },
     {
       "id": "A24-P016",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "A24-P016.md",
       "evidence_commit": "b29870a0519bbf8e332bd93a871fa82d18de6089",
       "criteria": [
@@ -221,8 +226,41 @@
       "open_questions": [
         "Welche der getesteten Eigenschaften bleiben im Studio und in weiteren Browsern nachweisbar?"
       ],
-      "review": null
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "b29870a0519bbf8e332bd93a871fa82d18de6089",
+        "result": "CROSS_CHECKED",
+        "scope": "24 Urteile, vier Dateien, zwei Befunde und Preview-Anteil des Vorgangs bestätigt. Playwright 1.66.0 und Chrome Headless Shell 1259 an D erneut ausgeführt, 3/3 bestanden. Testtitel gegen Assertions und Studio-Vertrag am Code geprüft. Zusatzprobe FLOW und Studio-Lauf nicht wiederholt."
+      }
     }
   ],
-  "next": "P015 und P016 unabhängig gegenprüfen, dann Gesamtabgleich."
+  "next": "Unabhängige Gesamtabschlussprüfung T03, danach nur Statusabschluss.",
+  "coverage": {
+    "packages": 7,
+    "files": 12,
+    "units": 7,
+    "text_lines": 683,
+    "bytes": 27227,
+    "criteria": 84,
+    "PASS": 59,
+    "FINDING": 25,
+    "BLOCKED": 0,
+    "N/A": 0,
+    "new_findings": 6,
+    "priorities": {
+      "P2": 4,
+      "P3": 2
+    },
+    "existing": [
+      "Q013"
+    ],
+    "issue_links": [
+      "PRISM-SPIKE-BROWSER-PATH-001"
+    ]
+  },
+  "limits": [
+    "Nur fachlicher Teamabschluss auf D. Keine zentrale Freigabe und keine Produktänderung. main separat verglichen, vier Commits und 39 geänderte Pfade, keine der zwölf Dateien betroffen.",
+    "Temporäre Umgebung einmal ausgefallen, native DB und gepinnter Browser nach Wiederaufbau geprüft. Alle drei Subagenten lieferten. Keine Live-CI, kein Deployment, keine vollständige Image- oder Studio-Abnahme.",
+    "Lokale Testdaten belegen weder Produktqualität noch Betriebslatenz. Preview-Anteil für Browserrevision 1259 bestätigt, Mobile bei T02. Q013 bleibt zentral offen."
+  ]
 }
