@@ -164,12 +164,12 @@ D · `scripts/cleanup-consolidated-branches.py:18-28` · `scripts/pipeline-unit-
 
 **D und bestätigte Beobachtung.** Core und Skripte suchen denselben Run. v2 hat Vorrang, bei r:x und r_x entscheidet ein 28-Byte-Journal richtig. Nur Core mit explizitem Limit 16 verweigert. Fehlendes Journal sperrt, defektes oder übergrosses kann zu v2 führen. Heartbeat kann trotz neuer Samples veraltet sein.
 
-`scripts/lib/repository-review-run-root.mjs:8–65` · `skills/nova/core/execution/run-root.ts:8–76` · `scripts/supervise-repository-review.mjs:210–217,247` · `scripts/repository-review-status.mjs:55–75,117,152` · `scripts/lib/repository-review-supervisor-heartbeat.mjs:47–70`  
-R3S5/A11-P002.md:7–17,28 S5-A11-P002-F01 S5-A11-P002-F02 S5-A11-P002-F03
+`tests/verification/contracts/check-nova-run-root.mts:1–19` · `scripts/lib/repository-review-run-root.mjs:8–65` · `skills/nova/core/execution/run-root.ts:8–76` · `scripts/supervise-repository-review.mjs:210–217,247` · `scripts/repository-review-status.mjs:55–75,117,152` · `scripts/lib/repository-review-supervisor-heartbeat.mjs:47–70`  
+R3S5/A11-P002.md:7–17,28 S5-A11-P002-F01 S5-A11-P002-F02 S5-A11-P002-F03 · R3T02/A22-P083.md:32 
 
 **Vorschlag.** Ausschliesslich die Skriptkopie zur Entfernung vormerken. Ein gemeinsamer Resolver mit explizitem Budget für Status, Supervisor und Core reduziert doppelte Pflege. IDs und Journalzugriff erhalten. Samples nach Run, Attempt und Sequenz abgleichen, nie allein zur Übernahme nutzen.
 
-**Abnahme und Rückweg.** AC2-B mit Kollision, 16/28/262181 Bytes, fehlenden und defekten Einträgen über beide CLI und Recovery. Unklar sperrt. Erst nach Entscheidungsparität, bestandenem Restore, null ungeklärten Läufen und null Direktimporten Kopie entfernen. Bei Abweichung auf gepinnten Leser und schreibgeschützten Snapshot zurück.
+**Abnahme und Rückweg.** AC083-09 mit langen und ungültigen IDs sowie Kollision als Regression erhalten. AC2-B mit Kollision, 16/28/262181 Bytes, fehlenden und defekten Einträgen über beide CLI und Recovery. Unklar sperrt. Erst nach Entscheidungsparität, bestandenem Restore, null ungeklärten Läufen und null Direktimporten Kopie entfernen. Bei Abweichung auf gepinnten Leser und schreibgeschützten Snapshot zurück.
 
 ## L15 · Produktive Altjournalbereinigung und historische Testdaten
 
@@ -177,10 +177,10 @@ R3S5/A11-P002.md:7–17,28 S5-A11-P002-F01 S5-A11-P002-F02 S5-A11-P002-F03
 
 **D und bestätigte Beobachtung.** Der Buster-Schalter ist verdrahtet. Eine fehlerhafte leere Liste kann die Datensatzprüfung vor unlink umgehen, keine beobachtete Löschung. Dagegen erhalten historische Profile wertvolle Ablehnungen gegen Registry-Wechsel. Falsche Länge fiel auf, fünf gleiche Provenienzeinträge bestanden. Unicode verhält sich je Locale verschieden.
 
-`skills/buster/engine/test-gates/discard-legacy-journal.ts:37–48,105–134` · `skills/buster/engine/test-gates/production.ts:216–221` · `my-values/buster-values.yaml:98–99` · `tests/verification/reliability/runtime-dispatch-native-profile.test.mjs:45–68` · `tests/verification/reliability/fixtures/legacy-transport-profile/provenance.json:1–7` · `tests/fixtures/runtime-regressions/provenance.json:1–41`  
-R3S5/A12-P004.md:19–26 S5-A12-P004-F01 S5-A12-P004-F02 S5-A12-P004-F03 · R3T03/A22-P157.md:16–33 T03-A22-P157-F01 · R3T05/A22-P154.md:9–13 T05-A22-P154-F01 · R3T03/A22-P079.md:21–27 T03-A22-P079-F01
+`tests/verification/reliability/retained-runtime-fixtures.test.mjs:1–21` · `skills/buster/engine/test-gates/discard-legacy-journal.ts:37–48,105–134` · `skills/buster/engine/test-gates/production.ts:216–221` · `my-values/buster-values.yaml:98–99` · `tests/verification/reliability/runtime-dispatch-native-profile.test.mjs:45–68` · `tests/verification/reliability/fixtures/legacy-transport-profile/provenance.json:1–7` · `tests/fixtures/runtime-regressions/provenance.json:1–41`  
+R3S5/A12-P004.md:19–26,37–73 S5-A12-P004-F01 · R3T07/A22-P143.md:9,40  · R3T03/A22-P157.md:16–33 T03-A22-P157-F01 · R3T05/A22-P154.md:9–13 T05-A22-P154-F01 · R3T03/A22-P079.md:21–27 T03-A22-P079-F01
 
-**Vorschlag.** Altdaten vor jeder Bereinigung strikt parsen und zuordnen. Regressionsdaten als passive Vektoren behalten. Ein aktiver Kompatibilitätszweig braucht einen nachgewiesenen Leser. Bei Browserverteilung nur gleiche Reihenfolge teilen, Abbruchzeitpunkt separat spezifizieren.
+**Vorschlag.** Altdaten vor jeder Bereinigung strikt parsen und zuordnen. Regressionsdaten als passive Vektoren behalten. Ein aktiver Kompatibilitätszweig braucht einen nachgewiesenen Leser.
 
 **Abnahme und Rückweg.** AC04-B ohne Löschung mit defekten Kommas, AC79-A/B mit vertauschtem, fehlendem und wiederholtem Blob sowie AC154-B in en/sv. Exakte Menge aus Revision, Pfad, Blob und Schema verlangen. Vor Ausstieg null offene Snapshots und belegter Restore, bei Drift Originalbytes zurück und Bereinigung sperren.
 
