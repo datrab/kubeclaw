@@ -2,9 +2,9 @@ package,status,handoffs,basis,detail,forward,reverse,changes,blocked,na,recommen
 A01-P001,Bezug,B03 B05 B06 B08 B10 G01 G17 G18 G28 G33 G41 G44,Endpunkt/Matrix,"(Root) · P2 - K02 PASS scripts/versions.mjs 37–48 verwirft ungenutzte Overrides, Bildwert vor Default. Buster-Snapshot 23.12. statt 17.12. Ops kubectl …",images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,,,K08,,
 A01-P002,Bezug,B05 B06 B10,Endpunkt/Matrix,"Artefakte · (Root) · P2 - K02 PASS package.json 218–250 Overrides gegen aufgelöste Versionen abgeglichen. @tiptap/html 3.35.2, happy-dom 21.0.4. …",images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=buster nova prism,,,,K12,
 A02-P001,Ausnahme,,Ausschluss,scripts/yaml-field-path.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,K08,
-A02-P002,Bezug,G03,Test/Doku-Kontext,scripts/lib/docs-configuration-editorial-language.mjs,,,,,,J27
+A02-P002,Bezug,B05 G01 G03 G10 R01,Test/Doku-Kontext,scripts/lib/docs-catalogue-input-surface.mjs:7 → docker/Dockerfile.,,,,,,J27
 A02-P003,Bezug,G03,Test/Doku-Kontext,scripts/lib/docs-retained-configuration-formatters.mjs,,,,,,J27
-A02-P004,Bezug,G28,Kontext,scripts/lib/docs-retained-configuration-renderer.mjs · scripts/lib,,,,,,
+A02-P004,Bezug,G03 G10 G28 R01,Test/Doku-Kontext,scripts/lib/docs-retained-configuration-renderer.mjs:487 → scripts/deploy.sh,,,,,,
 A02-P005,Bezug,B01,Endpunkt/Matrix,scripts/lib,,,,,,J27
 A02-P006,Bezug,G28,Endpunkt/Matrix,scripts/lib/cli,,,,,,J27
 A02-P007,Ausnahme,,Ausschluss,scripts/lib/cli/typed-cli-ast.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
@@ -104,7 +104,7 @@ A10-P003,Bezug,B05 B06 B10 R13,Endpunkt/Matrix,skills/nova/plugins/implementatio
 A10-P004,Bezug,B06 B10,Verpackung,skills/nova/plugins/implementation-agent,images=buster-runtime bundles=nova,nova,,,K06 K09,U14
 A10-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/repository-adapter,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
 A11-P001,Bezug,G22,Endpunkt/Matrix,scripts,,,,K09,,
-A11-P002,Ausnahme,,Ausschluss,scripts/lib/repository-review-run-root.mjs · Q3 keine belegte Rolle oder Auslieferungsentscheidung,,,,,,L14 P17
+A11-P002,Bezug,G22,Kontext,"supervise-repository-review.mjs:209–218 liest storageRoot. repository-review-run-root.mjs:54–64 bevorzugt v2, dann geprüftes Altjournal. Wiederanlauf an Q5.",,,,,,L14 P17
 A11-P003,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/pipeline-review,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,K09,,
 A11-P004,Bezug,B06 B10,Verpackung,skills/nova/plugins/pipeline-review,images=buster-runtime bundles=nova,nova,,,,
 A11-P005,Bezug,B05 B06 B10,Endpunkt/Matrix,skills/nova/plugins/review,images=buster-runtime prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=nova,nova,,,,
@@ -432,40 +432,40 @@ A22-P001,Bezug,G19,Test/Doku-Kontext,tests/fixtures/postgresql-native/Packages.g
 A22-P002,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/.swarm/visual/home-desktop.png · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
 A22-P003,Ausnahme,,Ausschluss,scripts/suite-parity-report.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
 A22-P004,Bezug,B02 B06 B13,Endpunkt/Matrix,scripts/check,images=archviewer buster-gateway buster-runtime namespace-controller nova prism-agent prism-control prism-ingestion prism-studio prism-worker bundles=,,,K08,,
-A22-P005,Bezug,G03,Kontext,scripts/check-capability-swarm-boundary.mjs · scripts/check,,,,K08,,J27
-A22-P006,Bezug,G03 G26,Test/Doku-Kontext,scripts/check-local-helm-boolean-semantics.mjs,,,,K08,,J27
+A22-P005,Bezug,B03 G03 G10 G37 G46 R01,Test/Doku-Kontext,scripts/check,,,,K08,,J27
+A22-P006,Bezug,B03 G03 G10 G26 G37 R01,Test/Doku-Kontext,scripts/check-local-helm-boolean-semantics.mjs:37 → charts/kubeclaw/,,,,K08,,J27
 A22-P007,Bezug,B04 B10 G01 G46,Endpunkt/Matrix,scripts/check,images=buster-gateway nova prism-agent bundles=buster nova prism,,,K09,,
-A22-P008,Ausnahme,,Ausschluss,scripts/check-sdk-contract-mutation-constructors.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,,,J27 L16
-A22-P009,Ausnahme,,Ausschluss,scripts/tests/api-output-cli-compiler-custody.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08,K06 K09,,J27
-A22-P010,Ausnahme,,Ausschluss,scripts/tests/api-output-publication-native-custody.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08 K11,K03 K06,,
-A22-P011,Ausnahme,,Ausschluss,scripts/tests/api-reference.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K11,K09,,
+A22-P008,Bezug,G33,Test/Doku-Kontext,"scripts/check-sdk-contract-mutation-constructors.mjs · SDK-Vertragskontext Q3/Q6, kein erfolgreicher Generatorlauf abgeleitet",,,K09,,,J27 L16
+A22-P009,Bezug,B03 B05 B10 B11 B12 G02 G03 G04 G27 G43 G44,Test/Doku-Kontext,scripts/tests/api-output-cli-native-protocol-custody.test.mjs:73 → scripts/docs-prepare-go-parsers.mjs,,,K08,K06 K09,,J27
+A22-P010,Bezug,B03 B05 G03 G10 R01,Test/Doku-Kontext,scripts/tests/api-output-publication-native-custody.test.mjs:56 → charts/prism/,,,K08 K11,K03 K06,,
+A22-P011,Bezug,B03 G01 G02 G03 G04 G06 R01,Test/Doku-Kontext,scripts/tests/api-reference.test.mjs:816 → versions.json,,,K11,K09,,
 A22-P012,Bezug,R04,Test/Doku-Kontext,scripts/tests/api-schema-reference-overlay.test.mjs,,,,K10,,
-A22-P013,Bezug,G04,Test/Doku-Kontext,scripts/tests/argocd-checked-artifacts.test.mjs,,,,K09,,
+A22-P013,Bezug,B03 B05 G01 G02 G03 G04 G06 G07 G26 G37,Test/Doku-Kontext,scripts/tests/argocd-checked-artifacts.test.mjs:49 → versions.json,,,,K09,,
 A22-P014,Ausnahme,,Ausschluss,scripts/tests/auth-delete-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
-A22-P015,Ausnahme,,Ausschluss,scripts/tests/buster-authored-unknown-field.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,L18
-A22-P016,Bezug,G03 G37,Test/Doku-Kontext,scripts/tests/cluster-configuration-receiver.test.mjs,,,,K10,,
+A22-P015,Bezug,B03 B12 G03 R01,Test/Doku-Kontext,scripts/tests/buster-authored-unknown-field.test.mjs:40 → versions.json,,,K06,,,L18
+A22-P016,Bezug,G03 G37,Test/Doku-Kontext,scripts/tests/cluster-configuration-receiver.test.mjs:85 → gitops/platform/,,,,K10,,
 A22-P017,Ausnahme,,Ausschluss,scripts/tests/clusterspiffeid-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K10,,K06,
-A22-P018,Ausnahme,,Ausschluss,scripts/tests/common-error-input-surface.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,J27
-A22-P019,Bezug,G03,Test/Doku-Kontext,scripts/tests/configuration-family-reference.test.mjs,,,K09,K09,K06,J27
-A22-P020,Bezug,G37,Test/Doku-Kontext,scripts/tests/cronjob-deferred-child-defaults.test.mjs,,,,,K08,
+A22-P018,Bezug,B05,Test/Doku-Kontext,scripts/tests/common-error-input-surface.test.mjs:16 → package-lock.json,,,,,,J27
+A22-P019,Bezug,B10 G03,Test/Doku-Kontext,scripts/tests/configuration-family-reference.test.mjs:49 → packaging/runtime/,,,K09,K09,K06,J27
+A22-P020,Bezug,G03 G37,Test/Doku-Kontext,scripts/tests/cronjob-selected-claims.test.mjs:16 → my-values/,,,,,K08,
 A22-P021,Ausnahme,,Ausschluss,scripts/tests/daemonset-template-semantics.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K08,K09,
-A22-P022,Bezug,G43,Kontext,scripts/tests/deploy-bundle-override-values.test.mjs · scripts/tests/deploy,,,K09 K11,,,
-A22-P023,Bezug,G03,Test/Doku-Kontext,scripts/tests/deployment-config-output-custody.test.mjs,,,,K09,,
-A22-P024,Bezug,G03,Test/Doku-Kontext,scripts/tests/docs-api-versions-map-output.test.mjs,,,,,,
-A22-P025,Bezug,G03,Test/Doku-Kontext,scripts/tests/docs-helm-gateway-command-projection.test.mjs,,,,,,J27
+A22-P022,Bezug,G03 G43,Test/Doku-Kontext,scripts/tests/deploy-bundle-override-values.test.mjs:10 → scripts/deploy.sh,,,K09 K11,,,
+A22-P023,Bezug,G03 G43 R01,Test/Doku-Kontext,scripts/tests/deployment-config-output-custody.test.mjs:12 → scripts/deploy.sh,,,,K09,,
+A22-P024,Bezug,B03 B10 G01 G02 G03 G37,Test/Doku-Kontext,scripts/tests/docs-api-top-level-script-purpose.test.mjs:115 → scripts/versions.mjs,,,,,,
+A22-P025,Bezug,G03 G04 G41 G46 R01,Test/Doku-Kontext,scripts/tests/docs-documentation-owner-purpose.test.mjs:17 → scripts/gitops,,,,,,J27
 A22-P026,Bezug,G44,Kontext,scripts/tests/docs-prepared-go-parsers.test.mjs · scripts/tests/docs,,,,,,L18
-A22-P027,Ausnahme,,Ausschluss,scripts/tests/docs-route-continuity.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,J27
+A22-P027,Bezug,B10 G01 G03 G10 R01,Test/Doku-Kontext,scripts/tests/docs-runtime-receiving-custody.test.mjs:155 → docker/Dockerfile.,,,,,,J27
 A22-P028,Bezug,G44,Kontext,scripts/tests/docs_cli_go_test.py · scripts/tests/docs_cli_go_test.py,,,,,K12,L18
 A22-P029,Ausnahme,,Ausschluss,scripts/tests/docs_cli_python_test.py · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L18
-A22-P030,Ausnahme,,Ausschluss,scripts/tests/documentation-variable-child-custody.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
-A22-P031,Bezug,G03,Test/Doku-Kontext,scripts/tests/environment-custody-boundaries.test.mjs,,,,K09,,
-A22-P032,Ausnahme,,Ausschluss,scripts/tests/expanded-workload-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
+A22-P030,Bezug,B03 G03,Test/Doku-Kontext,scripts/tests/documentation-variable-child-custody.test.mjs:77 → versions.json,,,,,,
+A22-P031,Bezug,G03 G10 R01,Test/Doku-Kontext,scripts/tests/environment-custody-boundaries.test.mjs:382 → scripts/deploy.sh,,,,K09,,
+A22-P032,Bezug,G03,Test/Doku-Kontext,scripts/tests/expanded-workload-receiver.test.mjs:16 → scripts/deploy.sh,,,,,K08,
 A22-P033,Bezug,G39,Kontext,scripts/tests/exposure-predecessor-role.test.mjs · scripts/tests/exposure,,,K06 K11,,,
 A22-P034,Bezug,G03,Test/Doku-Kontext,scripts/tests/external-helm-inline-transport.test.mjs,,,,,K06,
 A22-P035,Bezug,G44,Kontext,scripts/tests/go-cache-authority.test.mjs · scripts/tests/go,,,,K06,,
 A22-P036,Bezug,G03,Test/Doku-Kontext,scripts/tests/helm-memory-chart.test.mjs,,,,,,
-A22-P037,Ausnahme,,Ausschluss,scripts/tests/identity-secret-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09 K11,K06,
-A22-P038,Bezug,G01,Kontext,scripts/tests/image-assembly-byte-custody.test.mjs · scripts/tests/image,,,,,,
+A22-P037,Bezug,G37,Test/Doku-Kontext,scripts/tests/identity-secret-selected-receiver.test.mjs:21 → gitops/platform/,,,K09,K09 K11,K06,
+A22-P038,Bezug,G01,Test/Doku-Kontext,scripts/tests/image-assembly-byte-custody.test.mjs:49 → docker/Dockerfile.,,,,,,
 A22-P039,Bezug,G03,Test/Doku-Kontext,scripts/tests/kubernetes-workload-receiver.test.mjs,,,,,K06 K08 K09 K12,
 A22-P040,Bezug,G03,Test/Doku-Kontext,scripts/tests/local-helm-inventory-transport.test.mjs,,,,,,
 A22-P041,Ausnahme,,Ausschluss,scripts/tests/namespace-isolation-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
@@ -473,25 +473,25 @@ A22-P042,Ausnahme,,Ausschluss,scripts/tests/native-output-adapter-custody.test.p
 A22-P043,Ausnahme,,Ausschluss,scripts/tests/node-root-metadata-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09,K06 K08,
 A22-P044,Bezug,G29,Kontext,scripts/tests/observer-materialized-source.test.mjs · scripts/tests/observer,,,,,,
 A22-P045,Bezug,G03 G37,Test/Doku-Kontext,scripts/tests/ops-bootstrap-environment-contracts.test.mjs,,,,,,
-A22-P046,Bezug,B05,Kontext,scripts/tests/plugin-dependency-aggregate.test.mjs · scripts/tests/plugin,,,,,,
+A22-P046,Bezug,B05 B10,Test/Doku-Kontext,scripts/tests/plugin-dependency-aggregate.test.mjs:16 → packaging/runtime/,,,,,,
 A22-P047,Ausnahme,,Ausschluss,scripts/tests/prism-playwright-discovery.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K08,
-A22-P048,Ausnahme,,Ausschluss,scripts/tests/prometheus-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06,
-A22-P049,Bezug,G03,Test/Doku-Kontext,scripts/tests/python-environment-discovery.test.mjs,,,,K10,,
+A22-P048,Bezug,G37,Test/Doku-Kontext,scripts/tests/prometheus-selected-receiver.test.mjs:15 → gitops/platform/,,,,,K06,
+A22-P049,Bezug,G03 R01,Test/Doku-Kontext,scripts/tests/python-environment-discovery.test.mjs:1835 → charts/kubeclaw/,,,,K10,,
 A22-P050,Ausnahme,,Ausschluss,scripts/tests/recover-openclaw-audit-input.integration.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,,
 A22-P051,Bezug,G22,Kontext,scripts/tests/integration/repository-review-supervisor-adoption.mjs · scripts/tests/repository,,,K06 K07 K08 K11,,,
 A22-P052,Bezug,G22,Kontext,scripts/tests/fixtures/review-supervisor.mjs · scripts/tests/review,,,,,,
-A22-P053,Bezug,B01,Kontext,scripts/tests/runtime-bundle-copy-custody.test.mjs · scripts/tests/runtime,,,,K08,,L13
-A22-P054,Ausnahme,,Ausschluss,scripts/tests/schema-field-drift.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08 K09,K08 K09,K02,J27
+A22-P053,Bezug,B01 B10 B11 G46,Test/Doku-Kontext,scripts/tests/runtime,,,,K08,,L13
+A22-P054,Bezug,G10,Test/Doku-Kontext,scripts/tests/schema-field-drift.test.mjs:26 → charts/prism/,,,K08 K09,K08 K09,K02,J27
 A22-P055,Ausnahme,,Ausschluss,scripts/tests/service-product-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K11,,K06 K08,
 A22-P056,Ausnahme,,Ausschluss,scripts/tests/suite-parity-report.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
-A22-P057,Bezug,G03,Test/Doku-Kontext,scripts/tests/vendor-external-helm-authorities.test.mjs,,,,,,
+A22-P057,Bezug,G03,Test/Doku-Kontext,scripts/tests/vendor-external-helm-authorities.test.mjs:40 → my-values/,,,,,,
 A22-P058,Ausnahme,,Ausschluss,scripts/tests/webhook-selected-receiver.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
 A22-P059,Ausnahme,,Ausschluss,scripts/tests/workload-termination-defaults.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K09,K09,K06 K08,
 A22-P060,Ausnahme,,Ausschluss,scripts/verify-all-skill-tests.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K08,,
 A22-P061,Ausnahme,,Ausschluss,tests/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K02 K06 K07 K08 K09,
-A22-P062,Ausnahme,,Ausschluss,tests/documentation/endpoint-publication.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,,
+A22-P062,Bezug,G03 G37,Test/Doku-Kontext,tests/documentation/store-policy-rendered.test.mjs:8 → my-values/,,,,K06,,
 A22-P063,Bezug,B13,Kontext,tests/documentation/workflow-inventory.test.mjs · tests/documentation,,,,,,
-A22-P064,Ausnahme,,Ausschluss,tests/documentation/fixtures/retained-observer-editorial.expected.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P064,Bezug,G03 G37 R01,Test/Doku-Kontext,tests/documentation/fixtures/retained-observer-editorial.expected.json:1947 → gitops/platform/,,,,,,
 A22-P065,Ausnahme,,Ausschluss,tests/fixtures/buster-fixture-control-child.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,K08,,
 A22-P066,Ausnahme,,Ausschluss,tests/fixtures/worker-observation-writer.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
 A22-P067,Ausnahme,,Ausschluss,tests/fixtures/adapter-dependency/legacy-core.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
@@ -509,34 +509,34 @@ A22-P078,Ausnahme,,Ausschluss,tests/fixtures/review-cache-stage/plugin/config.sc
 A22-P079,Bezug,G41,Test/Doku-Kontext,tests/fixtures/runtime-regressions/plugin-system-phase6-lifecycle.json,,,,,,L15
 A22-P080,Ausnahme,,Ausschluss,tests/fixtures/test-gate/remote-plan.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
 A22-P081,Ausnahme,,Ausschluss,tests/skills/nova/project_setup/progress-scaffold.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,L09
-A22-P082,Ausnahme,,Ausschluss,tests/verification/familyclaw-project.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
-A22-P083,Bezug,B13,Test/Doku-Kontext,tests/verification/contracts/action-pins.test.mjs,,,,,,L14
-A22-P084,Bezug,B06,Verpackung,tests/verification/contracts,images=buster-runtime bundles=,,,K06,,
-A22-P085,Bezug,G24,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-container-build-runtime.mts,,,,K08,,L16
-A22-P086,Bezug,G03 G24,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-kubernetes-fixture-baseline.mjs,,,,K08,,L16 U15 U18
-A22-P087,Bezug,G23,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-manifest-lint-baseline.mjs,,,,,,J27
-A22-P088,Ausnahme,,Ausschluss,tests/verification/contracts/check-pipeline-observability-durable-delivery.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
+A22-P082,Bezug,B10 B11 G06,Test/Doku-Kontext,tests/verification/familyclaw-project.test.mjs:6 → gitops/production/,,,,,K06 K09,
+A22-P083,Bezug,B10 B13 G03 G10 R01,Test/Doku-Kontext,tests/verification/contracts/check-agent-namespace-rbac.mts:4 → charts/kubeclaw/,,,,,,L14
+A22-P084,Bezug,B06 G01 G03 R01,Verpackung,tests/verification/contracts,images=buster-runtime bundles=,,,K06,,
+A22-P085,Bezug,B10 G01 G03 G24 G27,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-e2e-cutover.mts:12 → scripts/deploy.sh,,,,K08,,L16
+A22-P086,Bezug,B10 G03 G24 R01,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-kubernetes-fixture-cutover.mts:28 → scripts/deploy.sh,,,,K08,,L16 U15 U18
+A22-P087,Bezug,G23 R01,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-manifest-lint-baseline.mjs:13 → charts/kubeclaw/,,,,,,J27
+A22-P088,Bezug,G03,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-phase10-cutover.mts:105 → scripts/deploy.sh,,,,,,
 A22-P089,Bezug,G31,Endpunkt/Matrix,tests/verification/contracts,,,K06,,,
-A22-P090,Ausnahme,,Ausschluss,tests/verification/contracts/check-pipeline-size-budget-cutover.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06 K08,,L16
-A22-P091,Ausnahme,,Ausschluss,tests/verification/contracts/check-pipeline-test-plan-runner.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06 K08,,L16
+A22-P090,Bezug,G01 G03 R01,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-tailscale-exposure-cutover.mts:41 → scripts/deploy.sh,,,,K06 K08,,L16
+A22-P091,Bezug,B10 G03 G27,Test/Doku-Kontext,tests/verification/contracts/check-pipeline-unit-parity-ledger.mjs:22 → scripts/deploy.sh,,,,K06 K08,,L16
 A22-P092,Bezug,G41,Test/Doku-Kontext,tests/verification/contracts/check-plugin-system-v2-boundaries.mjs,,,K06,K08,,D11 J08 U12
 A22-P093,Bezug,G41,Test/Doku-Kontext,tests/verification/contracts/check-plugin-system-v2-contracts.mjs,,,,K08,,D11 U17
-A22-P094,Bezug,B10 G27 G41,Test/Doku-Kontext,tests/verification/contracts/check-plugin-system-v2-phase6.mjs,,,,K08,,U14
-A22-P095,Bezug,B10 G03,Test/Doku-Kontext,tests/verification/contracts/kubernetes-api-policy.test.mjs,,,,,,
-A22-P096,Bezug,G41,Test/Doku-Kontext,tests/verification/contracts/plugin-system-v2-observer-expectations.mjs,,,,K08 K11,,
-A22-P097,Bezug,G23,Kontext,tests/verification/contracts/support/manifest-lint-parity-fixture.mts · tests/verification/contracts/support,,,,,,
+A22-P094,Bezug,B10 G27 G41,Test/Doku-Kontext,tests/verification/contracts/check-prism-nova-stage.mts:6 → packaging/runtime/,,,,K08,,U14
+A22-P095,Bezug,B03 B10 B11 G03 G10 G46 R01,Test/Doku-Kontext,tests/verification/contracts/check-rollout-health.mjs:11 → charts/prism/,,,,,,
+A22-P096,Bezug,B10 G41,Test/Doku-Kontext,tests/verification/contracts/plugin-system-v2-observer-expectations.mjs:40 → packaging/runtime/,,,,K08 K11,,
+A22-P097,Bezug,G23 R01,Test/Doku-Kontext,tests/verification/contracts/support/manifest-lint-parity-fixture.mts:124 → charts/kubeclaw/,,,,,,
 A22-P098,Bezug,B02 B06,Endpunkt/Matrix,tests/verification/deployment,images=buster-runtime bundles=,,,K06 K08,,P16
-A22-P099,Bezug,G03 G37,Test/Doku-Kontext,tests/verification/deployment/familyclaw-bootstrap-schema.test.mjs,,,,K09,,
+A22-P099,Bezug,B01 B03 B05 G01 G02 G03 G06 G07 G10 G37 R01,Test/Doku-Kontext,tests/verification/deployment/check-git-disabled.mjs:7 → my-values/,,,,K09,,
 A22-P100,Bezug,G09,Endpunkt/Matrix,tests/verification/deployment,,,,K09,,D10 U11
-A22-P101,Bezug,G03 G04 G20,Test/Doku-Kontext,tests/verification/deployment/nova-argocd-access.test.mjs,,,K06,K08,,P10
-A22-P102,Bezug,G03 G12 R04,Test/Doku-Kontext,tests/verification/deployment/prism-cpu-headroom.test.mjs,,,,K08,,
-A22-P103,Bezug,B06,Verpackung,tests/verification/deployment,images=buster-runtime nova bundles=,,,,,
-A22-P104,Bezug,B03 G03,Test/Doku-Kontext,tests/verification/deployment/test-secrets-crd-structural.test.mjs,,,,,,
+A22-P101,Bezug,B03 B05 G02 G03 G04 G06 G10 G20 G37 R01,Test/Doku-Kontext,tests/verification/deployment/native-worker-node.test.mjs:33 → scripts/deploy.sh,,,K06,K08,,P10
+A22-P102,Bezug,B01 G02 G03 G04 G06 G10 G12 R01 R04,Test/Doku-Kontext,tests/verification/deployment/prism-cpu-headroom.test.mjs:5 → scripts/gitops,,,,K08,,
+A22-P103,Bezug,B01 B03 B06 B10 G01 G02 G03 G04 G06 G07 G10 G37 R01,Verpackung,tests/verification/deployment,images=buster-runtime nova bundles=,,,,,
+A22-P104,Bezug,B03 B05 G01 G02 G03 G10 G37 R01,Test/Doku-Kontext,tests/verification/deployment/trusted-version-updater.test.mjs:16 → versions.json,,,,,,
 A22-P105,Bezug,G15,Test/Doku-Kontext,tests/verification/docs/check-install-schema-step.mjs,,,,,,
 A22-P106,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,,,P14 P17 U17
 A22-P107,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K10,,P15 U17
-A22-P108,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K08,,U17
-A22-P109,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K08,,P15 U17
+A22-P108,Bezug,B03 B10 R01,Verpackung,tests/verification/e2e,images= bundles=nova,,,K08,,U17
+A22-P109,Bezug,B05 B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K08,,P15 U17
 A22-P110,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,K09,,U17 U18
 A22-P111,Bezug,B10,Verpackung,tests/verification/e2e,images= bundles=nova,,,,,U18
 A22-P112,Bezug,B10 R13 R14,Endpunkt/Matrix,tests/verification/e2e,images= bundles=nova,,,,,P15 U17
@@ -545,11 +545,11 @@ A22-P114,Bezug,B05 B10 G24,Endpunkt/Matrix,"nginx-project/Dockerfile ist Fixture
 A22-P115,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/.swarm,images= bundles=nova,,,,K06 K09,
 A22-P116,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/.swarm/visual,images= bundles=nova,,,K09,K08,
 A22-P117,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/k8s,images= bundles=nova,,,,K06,
-A22-P118,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/nginx/default.conf · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K08,K08,K06 K09,
+A22-P118,Bezug,G24,Test/Doku-Kontext,"tests/verification/e2e/fixtures/nginx-project/nginx/default.conf · COPY im Fixture-Dockerfile A22-P114:3–4, keine Produktrolle",,,K08,K08,K06 K09,
 A22-P119,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/scripts,images= bundles=nova,,,,K06 K08,
-A22-P120,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/src/index.html · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
-A22-P121,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/src/assets/branch-b.css · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K08,
-A22-P122,Ausnahme,,Ausschluss,tests/verification/e2e/fixtures/nginx-project/src/content/branch-a.html · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K02 K06 K08 K09,
+A22-P120,Bezug,G24,Test/Doku-Kontext,"tests/verification/e2e/fixtures/nginx-project/src/index.html · COPY im Fixture-Dockerfile A22-P114:3–4, keine Produktrolle",,,,,K06 K09,
+A22-P121,Bezug,G24,Test/Doku-Kontext,"tests/verification/e2e/fixtures/nginx-project/src/assets/branch-b.css · COPY im Fixture-Dockerfile A22-P114:3–4, keine Produktrolle",,,,,K06 K08,
+A22-P122,Bezug,G24,Test/Doku-Kontext,"tests/verification/e2e/fixtures/nginx-project/src/content/branch-a.html · COPY im Fixture-Dockerfile A22-P114:3–4, keine Produktrolle",,,,,K02 K06 K08 K09,
 A22-P123,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/nginx-project/src/integration,images= bundles=nova,,,,K08,
 A22-P124,Bezug,B10,Verpackung,tests/verification/e2e/fixtures/ops-diamond,images= bundles=nova,,,,,
 A22-P125,Bezug,B10,Verpackung,tests/verification/e2e/support,images= bundles=nova,,,,,
@@ -557,25 +557,25 @@ A22-P126,Bezug,B10,Verpackung,tests/verification/e2e/support/config-profiles,ima
 A22-P127,Ausnahme,,Ausschluss,tests/verification/fixtures/evidence-discovery/json.bin · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L17
 A22-P128,Ausnahme,,Ausschluss,tests/verification/helpers/observed-evidence-discovery.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L17
 A22-P129,Ausnahme,,Ausschluss,tests/verification/integration/architecture-approval.test.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K09,,
-A22-P130,Bezug,G12,Test/Doku-Kontext,tests/verification/integration/registry-local-gc.test.mjs,,,,K09,,
+A22-P130,Bezug,G03 G12,Test/Doku-Kontext,tests/verification/integration/product-native-api.mjs:92 → my-values/,,,,K09,,
 A22-P131,Ausnahme,,Ausschluss,tests/verification/integration/fixtures/prism-baseline-input.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K10,,,
 A22-P132,Ausnahme,,Ausschluss,tests/verification/lib/contract-check-helpers.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
 A22-P133,Bezug,G01,Verpackung,tests/verification/live,images=prism-control bundles=,,,K08,,U17
 A22-P134,Ausnahme,,Ausschluss,tests/verification/reliability/adapter-cleanup-scope.test.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06 K08,,K12,
 A22-P135,Ausnahme,,Ausschluss,tests/verification/reliability/admission-retirement.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
-A22-P136,Ausnahme,,Ausschluss,tests/verification/reliability/blob-read-boundary.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P136,Bezug,G45,Test/Doku-Kontext,tests/verification/reliability/buster-run-retention.test.mts:12 → run-retention.ts,,,K06,,,
 A22-P137,Ausnahme,,Ausschluss,tests/verification/reliability/delivery-manifest-gate-reference.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,P16
 A22-P138,Bezug,G03,Test/Doku-Kontext,tests/verification/reliability/kubernetes-full-stack-runtime.test.mts,,,K06,K09,,
 A22-P139,Ausnahme,,Ausschluss,tests/verification/reliability/lifecycle.test.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,P16 P17 U14
 A22-P140,Ausnahme,,Ausschluss,tests/verification/reliability/observability-retirement-plan.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,K08,,P14 P16
-A22-P141,Ausnahme,,Ausschluss,tests/verification/reliability/project-recovery-version.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K06,,
+A22-P141,Bezug,G03,Test/Doku-Kontext,tests/verification/reliability/redis-durability.test.mts:23 → my-values/,,,,K06,,
 A22-P142,Bezug,G35,Kontext,tests/verification/reliability/repair-budget-fixture.mjs · tests/verification/reliability,,,K06,,,
 A22-P143,Ausnahme,,Ausschluss,tests/verification/reliability/repository-result-paths.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,K03,,L15
 A22-P144,Ausnahme,,Ausschluss,tests/verification/reliability/review-report-compiler-recovery.test.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,P16
-A22-P145,Bezug,R13,Test/Doku-Kontext,tests/verification/reliability/runtime-dispatch-native-profile.test.mjs,,,K09,,,
+A22-P145,Bezug,B03 G03 R13,Test/Doku-Kontext,tests/verification/reliability/stateful-release-pins.test.mjs:25 → versions.json,,,K09,,,
 A22-P146,Ausnahme,,Ausschluss,tests/verification/reliability/tailscale-api-fixture.mjs · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,K09,,
 A22-P147,Bezug,G24,Kontext,tests/verification/reliability/playwright-workspace-permissions.test.mts · tests/verification/reliability,,,,K08,,P16 P17
-A22-P148,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/forge-runtime.mts · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
+A22-P148,Bezug,R01,Test/Doku-Kontext,tests/verification/reliability/fixtures/forge-runtime.mts:54 → charts/kubeclaw/,,,K06,,,
 A22-P149,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-effects/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06 K11,,K09,
 A22-P150,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-review-cache/engine-snapshots.ts.txt · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,K06,,,
 A22-P151,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-producer/README.md · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K06 K09,
@@ -585,141 +585,141 @@ A22-P154,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-sou
 A22-P155,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-snapshots/ascii/definition.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,K08,
 A22-P156,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-source-snapshots/unicode/definition.json · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,
 A22-P157,Ausnahme,,Ausschluss,tests/verification/reliability/fixtures/legacy-transport-profile/engine-snapshots-v2.ts.txt · Q2 Test/Fixture ohne belegte Produktionsauswahl im Detektor oder Rollenplan,,,,,,L15
-A23-P001,Ausnahme,,Ausschluss,CODE_OF_CONDUCT.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
-A23-P002,Bezug,G23,Test/Doku-Kontext,docs/reference/lint-policy-generated.md,,,,,,J27
+A23-P001,Bezug,G02 G03 R01,Test/Doku-Kontext,CONTRIBUTING.md:27 → my-values/,,,,,,P24
+A23-P002,Bezug,B03 B05 G03 G10 G23 G37 R01,Test/Doku-Kontext,docs/reference/lint-policy-generated.md:7 → versions.json,,,,,,J27
 A23-P003,Bezug,B05,Endpunkt/Matrix,Artefakte · scripts/docs-reader,,,,,,
 A23-P004,Ausnahme,,Ausschluss,scripts/vendor/api-authorities/483500149ee52ce5753d75f5639101d985bb4f5e902cc05b1ba7627465d62446.json.gz · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
 A23-P005,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/06210eef7c23d15f7699c79e2fe3a1ec9c389024c5c5c006ea04022d322449a2.tgz,,,,,,D14 J27 L12
 A23-P006,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/559201cb0542919206405caea864b33d4fa7426f35f47b2e2aca4b8a4aa93cd2.tgz,,,,,,D14 J27
 A23-P007,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/8e133a142915f4938328e2524f6262607e41f61e06f15cb06dc3d94f018be341.tgz,,,,,,J27 J28
 A23-P008,Bezug,G03,Test/Doku-Kontext,scripts/vendor/external-helm-charts/e561d54dd2247552937f90c11e62a828ffcd85456a1b43162691500223bcac07.tgz,,,,,,D14
-A23-P009,Ausnahme,,Ausschluss,docs/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
-A23-P010,Ausnahme,,Ausschluss,docs/decisions/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J24
+A23-P009,Bezug,B10 G03 G37 R01,Test/Doku-Kontext,docs/README.md:6 → packaging/runtime/,,,,,,J27
+A23-P010,Bezug,B03 B10 G37,Test/Doku-Kontext,docs/decisions/README.md:6 → packaging/runtime/,,,,,,J24
 A23-P011,Ausnahme,,Ausschluss,docs/decisions/test-gate.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,K06,P24
-A23-P012,Ausnahme,,Ausschluss,docs/extend/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P20
-A23-P013,Ausnahme,,Ausschluss,docs/extend/developer-handbook.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
-A23-P014,Ausnahme,,Ausschluss,docs/extend/documentation-maintenance.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
-A23-P015,Bezug,B03,Kontext,docs/extend/nova.md · docs/extend,,,,,,D13
+A23-P012,Bezug,B10 G46,Test/Doku-Kontext,docs/extend/README.md:6 → packaging/runtime/,,,,,,P20
+A23-P013,Bezug,B03 B05 B10 B11 G03 G44 R01,Test/Doku-Kontext,docs/extend/developer-handbook.md:6 → versions.json,,,,,,P24
+A23-P014,Bezug,B03 B05 B10 G01 G02 G46 R01,Test/Doku-Kontext,docs/extend/first-plugin.md:6 → packaging/runtime/,,,,,,J25
+A23-P015,Bezug,B03 B10 G01 G46 R01,Test/Doku-Kontext,docs/extend/nova.md:6 → packaging/runtime/,,,,,,D13
 A23-P016,Ausnahme,,Ausschluss,docs/extend/deep-guides/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
 A23-P017,Bezug,B05,Endpunkt/Matrix,docs/extend/examples,,,,,,J25
 A23-P018,Ausnahme,,Ausschluss,docs/extend/examples/observer-lifecycle/plugin/schemas/config.schema.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
-A23-P019,Ausnahme,,Ausschluss,docs/extend/platform/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 U07
+A23-P019,Bezug,B10 G04 G06,Test/Doku-Kontext,docs/extend/platform/README.md:562 → scripts/gitops,,,,,,J27 U07
 A23-P020,Ausnahme,,Ausschluss,docs/extend/plugin-catalogue/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P18
 A23-P021,Bezug,G24,Test/Doku-Kontext,docs/extend/plugin-catalogue/kubeclaw.container-build.md,,,,,,J25
 A23-P022,Bezug,G03 G24,Test/Doku-Kontext,docs/extend/plugin-catalogue/kubeclaw.kubernetes-fixture.md,,,,,,P19
 A23-P023,Bezug,R13,Test/Doku-Kontext,docs/extend/plugin-catalogue/kubeclaw.runtime-dispatch.md,,,,,,J24
 A23-P024,Ausnahme,,Ausschluss,docs/extend/plugin-catalogue/kubeclaw.telemetry-store.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P19
-A23-P025,Ausnahme,,Ausschluss,docs/reference/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U22
+A23-P025,Bezug,G03 G26 G37,Test/Doku-Kontext,docs/reference/api-object-updates.md:6 → scripts/deploy.sh,,,,,,U22
 A23-P026,Ausnahme,,Ausschluss,docs/reference/buster-error-codes.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U20
-A23-P027,Bezug,G45,Kontext,docs/reference/buster-namespace-lease.md · docs/reference,,,,,,L22 L23
-A23-P028,Ausnahme,,Ausschluss,docs/reference/buster-suites.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L22
-A23-P029,Bezug,G21,Kontext,docs/reference/cli.md · docs/reference,,,,,,J22 P10
-A23-P030,Ausnahme,,Ausschluss,docs/reference/common-errors-configuration.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 P18
+A23-P027,Bezug,G45 R01,Test/Doku-Kontext,docs/reference/buster-namespace-lease.md:6 → charts/kubeclaw/,,,,,,L22 L23
+A23-P028,Bezug,R01,Test/Doku-Kontext,docs/reference/capabilities.md:192 → charts/kubeclaw/,,,,,,L22
+A23-P029,Bezug,B03 B10 B11 G02 G03 G04 G10 G21 G22 G26 G27 G37 G41 G43 G44 G46 R01,Test/Doku-Kontext,docs/reference,,,,,,J22 P10
+A23-P030,Bezug,G10 G26 R01,Test/Doku-Kontext,docs/reference/common-errors-configuration.md:151 → charts/kubeclaw/,,,,,,J27 P18
 A23-P031,Ausnahme,,Ausschluss,docs/reference/common-errors-foundation.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 P24
 A23-P032,Ausnahme,,Ausschluss,docs/reference/common-errors-nova.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
-A23-P033,Ausnahme,,Ausschluss,docs/reference/common-errors-platform.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
-A23-P034,Bezug,G03,Test/Doku-Kontext,docs/reference/configuration-change-impact.md,,,,,,D13 J27
-A23-P035,Bezug,G03,Test/Doku-Kontext,docs/reference/configuration-compatibility.md,,,,,,J27 L20
-A23-P036,Ausnahme,,Ausschluss,docs/reference/endpoints.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
-A23-P037,Bezug,G03,Test/Doku-Kontext,docs/reference/environment-variables.md,,,,,,P18
-A23-P038,Ausnahme,,Ausschluss,docs/reference/errors.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
-A23-P039,Ausnahme,,Ausschluss,docs/reference/events.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J24 J27
-A23-P040,Ausnahme,,Ausschluss,docs/reference/glossary.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,K09,L22
-A23-P041,Bezug,G03,Test/Doku-Kontext,docs/reference/helm-values.md,,,,,,L19 L20
-A23-P042,Bezug,G23,Test/Doku-Kontext,docs/reference/lint-policy.md,,,,,,P18 U22
+A23-P033,Bezug,B12 G01 G10 G26 G37 R01,Test/Doku-Kontext,docs/reference/common-errors-platform.md:144 → docker/Dockerfile.,,,,,,J27
+A23-P034,Bezug,G03 G10 G26 G37 R01,Test/Doku-Kontext,docs/reference/configuration-change-impact.md:491 → gitops/platform/,,,,,,D13 J27
+A23-P035,Bezug,B03 B10 G02 G03 G04 G10 G26 G37 R01,Test/Doku-Kontext,docs/reference/configuration-precedence.md:6 → charts/kubeclaw/,,,,,,J27 L20
+A23-P036,Bezug,G03 G10 G37 R01,Test/Doku-Kontext,docs/reference/endpoints.md:125 → gitops/platform/,,,,,,P24
+A23-P037,Bezug,B03 B11 G01 G02 G03 G10 G37 R01,Test/Doku-Kontext,docs/reference/environment-variables.md:450 → versions.json,,,,,,P18
+A23-P038,Bezug,B03,Test/Doku-Kontext,docs/reference/errors.md:437 → versions.json,,,,,,
+A23-P039,Bezug,G37,Test/Doku-Kontext,docs/reference/events.md:4785 → gitops/platform/,,,,,,J24 J27
+A23-P040,Bezug,G03 G10 R01,Test/Doku-Kontext,docs/reference/glossary.md:168 → charts/kubeclaw/,,,,,K09,L22
+A23-P041,Bezug,B03 G02 G03 G04 G06 G10 G26 G37 R01,Test/Doku-Kontext,docs/reference/helm-values.md:4183 → versions.json,,,,,,L19 L20
+A23-P042,Bezug,B03 B05 B10 B12 G01 G02 G04 G07 G10 G23 R01,Test/Doku-Kontext,docs/reference/host-and-prism-configuration.md:6 → charts/kubeclaw/,,,,,,P18 U22
 A23-P043,Ausnahme,,Ausschluss,docs/reference/nova-project.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J21
-A23-P044,Bezug,G41,Test/Doku-Kontext,docs/reference/plugin-configuration.md,,,,,,P20
-A23-P045,Ausnahme,,Ausschluss,docs/reference/project-pipeline-publication.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J22
-A23-P046,Ausnahme,,Ausschluss,docs/reference/sdk-exports.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P20
-A23-P047,Ausnahme,,Ausschluss,docs/reference/sdk.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
-A23-P048,Ausnahme,,Ausschluss,docs/reference/secrets.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J22
-A23-P049,Bezug,G36,Kontext,docs/reference/service-routing.md · docs/reference,,,,,,J26
-A23-P050,Ausnahme,,Ausschluss,docs/reference/workflows.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
-A23-P051,Bezug,G45,Kontext,docs/runtime/buster-run-retention.md · docs/runtime,,,,,,J23
-A23-P052,Ausnahme,,Ausschluss,docs/status/acceptance.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P23
-A23-P053,Ausnahme,,Ausschluss,docs/status/roadmap.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P23
-A23-P054,Ausnahme,,Ausschluss,docs/status/evidence/buster-trivy-20261109/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
+A23-P044,Bezug,G41 R01,Test/Doku-Kontext,docs/reference/plugin-configuration.md:1647 → charts/kubeclaw/,,,,,,P20
+A23-P045,Bezug,B10 G10 G46 R01,Test/Doku-Kontext,docs/reference/roles-and-package-ownership.md:6 → packaging/runtime/,,,,,,J22
+A23-P046,Bezug,G33,Test/Doku-Kontext,"docs/reference/sdk-exports.md · SDK-Vertragskontext Q3/Q6, kein erfolgreicher Generatorlauf abgeleitet",,,,,,P20
+A23-P047,Bezug,G33,Test/Doku-Kontext,"docs/reference/sdk.md · SDK-Vertragskontext Q3/Q6, kein erfolgreicher Generatorlauf abgeleitet",,,,,,J25
+A23-P048,Bezug,G03 G10 G37 R01,Test/Doku-Kontext,docs/reference/secrets.md:91 → scripts/deploy.sh,,,,,,J22
+A23-P049,Bezug,G03 G10 G36 G37 R01,Test/Doku-Kontext,docs/reference/service-routing.md:34 → scripts/deploy.sh,,,,,,J26
+A23-P050,Bezug,B03 B05 G02 G03 G04 R01,Test/Doku-Kontext,docs/reference/workflows.md:33 → versions.json,,,,,,J27
+A23-P051,Bezug,G03 G45,Test/Doku-Kontext,docs/runtime,,,,,,J23
+A23-P052,Bezug,B03 B10 G02 G03 G04 G06 G10 G26 R01,Test/Doku-Kontext,docs/status/acceptance.md:22 → versions.json,,,,,,P23
+A23-P053,Bezug,B03 B10 R01,Test/Doku-Kontext,docs/status/roadmap.md:44 → versions.json,,,,,,P23
+A23-P054,Bezug,B03,Test/Doku-Kontext,docs/status/evidence/buster-trivy-20261109/README.md:42 → scripts/versions.mjs,,,,,,
 A23-P055,Ausnahme,,Ausschluss,docs/status/evidence/buster-trivy-20261109/remaining-unfixed-findings.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
 A23-P056,Ausnahme,,Ausschluss,docs/status/evidence/buster-trivy-20261109/studio-base-followup.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
 A23-P057,Ausnahme,,Ausschluss,docs/testing/buster-capability-isolation-20261208.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P22
-A23-P058,Bezug,B03,Test/Doku-Kontext,docs/testing/version-update-20261209/README.md,,,,,,P23
+A23-P058,Bezug,B03 B05 B12 G03 R01,Test/Doku-Kontext,docs/testing/version-update-20261209/README.md:87 → ops/pod/Dockerfile,,,,,,P23
 A23-P059,Bezug,B03,Test/Doku-Kontext,docs/testing/version-update-20261209/kube-retention.json,,,,,,
-A23-P060,Bezug,B03,Test/Doku-Kontext,docs/testing/version-update-20261211/README.md,,,,,,J23
-A23-P061,Ausnahme,,Ausschluss,docs/understand/README.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P19
-A23-P062,Ausnahme,,Ausschluss,docs/understand/communication.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P21
-A23-P063,Ausnahme,,Ausschluss,docs/understand/components-and-authority.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L24 L25
-A23-P064,Bezug,G20,Kontext,docs/understand/data-and-state.md · docs/understand,,,,,,J23
-A23-P065,Bezug,G03,Test/Doku-Kontext,docs/understand/deployment-and-trust.md,,,,,,J26
-A23-P066,Ausnahme,,Ausschluss,docs/understand/nova-core.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L24 L25
-A23-P067,Bezug,G16,Test/Doku-Kontext,docs/understand/ops-mcp.md,,,,,,J26
-A23-P068,Ausnahme,,Ausschluss,docs/understand/plugin-runtime.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
-A23-P069,Ausnahme,,Ausschluss,docs/understand/prism-runtime.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P21
-A23-P070,Ausnahme,,Ausschluss,docs/understand/security-and-trust.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P24
-A23-P071,Ausnahme,,Ausschluss,docs/understand/telemetry.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J24
-A23-P072,Ausnahme,,Ausschluss,docs/understand/worker-core.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J26
-A23-P073,Bezug,G04 R04,Test/Doku-Kontext,docs/use/continuous-gitops.md,,,,,,D13
-A23-P074,Bezug,G15 G37,Test/Doku-Kontext,docs/use/familyclaw-argo-checks-20261030.json,,,,,,J23
-A23-P075,Bezug,G03 G15,Test/Doku-Kontext,docs/use/familyclaw-argo.md,,,,,,P24
+A23-P060,Bezug,B03 B05 G01 G03 R01,Test/Doku-Kontext,docs/testing/version-update-20261211/source-closures.json:218 → docker/Dockerfile.,,,,,,J23
+A23-P061,Bezug,B10 G01 G03 R01,Test/Doku-Kontext,docs/understand/README.md:6 → packaging/runtime/,,,,,,P19
+A23-P062,Bezug,B10 G03 G10 G37 R01,Test/Doku-Kontext,docs/understand/communication.md:337 → gitops/platform/,,,,,,P21
+A23-P063,Bezug,B10,Test/Doku-Kontext,docs/understand/components-and-authority.md:6 → packaging/runtime/,,,,,,L24 L25
+A23-P064,Bezug,B03 G01 G03 G10 G20 G37 R01,Test/Doku-Kontext,docs/understand,,,,,,J23
+A23-P065,Bezug,B10 G03 G10 G22 R01,Test/Doku-Kontext,docs/understand/deployment-and-trust.md:6 → packaging/runtime/,,,,,,J26
+A23-P066,Bezug,G03 R01,Test/Doku-Kontext,docs/understand/openclaw.md:239 → charts/kubeclaw/,,,,,,L24 L25
+A23-P067,Bezug,B03 B10 G01 G03 G10 G16 G37 R01,Test/Doku-Kontext,docs/understand/ops-mcp.md:152 → gitops/platform/,,,,,,J26
+A23-P068,Bezug,G10,Test/Doku-Kontext,docs/understand/prism-data.md:672 → charts/prism/,,,,,,
+A23-P069,Bezug,B10 G03 G10,Test/Doku-Kontext,docs/understand/prism-runtime.md:129 → packaging/runtime/,,,,,,P21
+A23-P070,Bezug,G01 G03 G10 G37 R01,Test/Doku-Kontext,docs/understand/security-and-trust.md:399 → scripts/deploy.sh,,,,,,P24
+A23-P071,Bezug,G37 R01,Test/Doku-Kontext,docs/understand/telemetry.md:1784 → gitops/platform/,,,,,,J24
+A23-P072,Bezug,G03 G10 R01,Test/Doku-Kontext,docs/understand/worker-trust.md:6 → charts/kubeclaw/,,,,,,J26
+A23-P073,Bezug,B03 B10 G01 G03 G04 G06 G10 G26 G37 R04,Test/Doku-Kontext,docs/use/README.md:135 → versions.json,,,,,,D13
+A23-P074,Bezug,G01 G03 G10 G15 G37 R01,Test/Doku-Kontext,docs/use/diagnose.md:6 → scripts/deploy.sh,,,,,,J23
+A23-P075,Bezug,B03 B12 G01 G02 G03 G04 G06 G15 R01,Test/Doku-Kontext,docs/use/familyclaw-argo.md:23 → scripts/gitops,,,,,,P24
 A23-P076,Bezug,G07,Endpunkt/Matrix,docs/use,,,,,,P21
-A23-P077,Bezug,G06,Kontext,docs/use/operate.md · docs/use,,,,,,P18
-A23-P078,Ausnahme,,Ausschluss,docs/use/plugins.md · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J25
-A23-P079,Bezug,G19,Kontext,docs/use/postgresql-migration.md · docs/use,,,,,,D13
-A23-P080,Bezug,G30,Kontext,docs/use/prism-studio.md · docs/use,,,,,,J26 L29
-A23-P081,Bezug,R04,Test/Doku-Kontext,docs/use/registry-clients.md,,,,,,J22
-A23-P082,Bezug,G15,Test/Doku-Kontext,docs/use/integrations/familyclaw-argo.md,,,,,,J22
-A23-P083,Bezug,G03 G24,Test/Doku-Kontext,docs/use/workflows/kubernetes-fixture.md,,,,,,P22
-A23-P084,Ausnahme,,Ausschluss,docs/use/workflows/examples/buster-fixture-matrix-report.pipeline.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P22
+A23-P077,Bezug,B03 G03 G06 G37,Test/Doku-Kontext,docs/use/operate.md:29 → scripts/deploy.sh,,,,,,P18
+A23-P078,Bezug,B05 G03,Test/Doku-Kontext,docs/use/plugins.md:165 → my-values/,,,,,,J25
+A23-P079,Bezug,B03 G03 G19,Test/Doku-Kontext,docs/use/postgresql-migration.md:24 → versions.json,,,,,,D13
+A23-P080,Bezug,B05 G01 G02 G03 G10 G30 R01,Test/Doku-Kontext,docs/use/prism-studio.md:6 → scripts/deploy.sh,,,,,,J26 L29
+A23-P081,Bezug,B03 B05 G01 G02 G03 G10 G27 R01 R04,Test/Doku-Kontext,docs/use/quickstart.md:6 → scripts/deploy.sh,,,,,,J22
+A23-P082,Bezug,G04 G06 G15,Test/Doku-Kontext,docs/use/integrations/familyclaw-argo.md:34 → scripts/gitops,,,,,,J22
+A23-P083,Bezug,B05 G01 G03 G24,Test/Doku-Kontext,docs/use/workflows/README.md:551 → package-lock.json,,,,,,P22
+A23-P084,Bezug,G03 R01,Test/Doku-Kontext,docs/use/workflows/examples/compiled-project.mjs:43 → charts/kubeclaw/,,,,,,P22
 A23-P085,Ausnahme,,Ausschluss,docs/use/workflows/examples/local-core.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,P22
 A23-P086,Bezug,B05,Endpunkt/Matrix,docs/use/workflows,,,,,,P21
 A23-P087,Bezug,R01,Kontext,examples/buster-values.yaml · examples,,,,,,P22
 A23-P088,Bezug,G24,Kontext,examples/cilium/project-network-policy.yaml · examples/cilium,,,,,K06 K09,
-A23-P089,Bezug,G03,Test/Doku-Kontext,scripts/vendor-external-helm-authorities.mjs,,,,,,J27
-A23-P090,Ausnahme,,Ausschluss,scripts/check-ap08-advanced-guides.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27
-A23-P091,Bezug,G03 G04,Test/Doku-Kontext,scripts/docs-api-argocd-checked-artifact-authority.json,,,,,,J27
-A23-P092,Ausnahme,,Ausschluss,scripts/docs-api-documentation-role-custody.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
-A23-P093,Bezug,G04,Test/Doku-Kontext,scripts/docs-api-gitops-output-profile-authority.json,,,,,,J28 L18
-A23-P094,Ausnahme,,Ausschluss,scripts/docs-api-go-output-shapes.go · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
-A23-P095,Ausnahme,,Ausschluss,scripts/docs-api-output-discovery.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
-A23-P096,Ausnahme,,Ausschluss,scripts/docs-api-output-role-classification.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
+A23-P089,Bezug,B10 G03,Test/Doku-Kontext,scripts/ap08-extension-inventory.mjs:47 → packaging/runtime/,,,,,,J27
+A23-P090,Bezug,B03 G01 G03 G10 R01,Test/Doku-Kontext,scripts/check-ap08-host-lifecycle-catalogue.mjs:21 → versions.json,,,,,,J27
+A23-P091,Bezug,B03 B05 G02 G03 G04 G06 G26 G37 G43,Test/Doku-Kontext,scripts/docs-api-argocd-checked-artifact-authority.json:75 → versions.json,,,,,,J27
+A23-P092,Bezug,B03 B05 G03 G10 G26 G37 G41 G44 G46 R01,Test/Doku-Kontext,scripts/docs-api-documentation-role-custody.mjs:7131 → scripts/deploy.sh,,,,,,J28
+A23-P093,Bezug,B05 G01 G02 G04 G06 G07 G26,Test/Doku-Kontext,scripts/docs-api-gitops-output-profile-authority.json:180 → releases/runtime-images.json,,,,,,J28 L18
+A23-P094,Bezug,B03 B05 G03,Test/Doku-Kontext,scripts/docs-api-infrastructure-output-profile-authority.json:327 → versions.json,,,,,,D14
+A23-P095,Bezug,B03 B05 B10 B11 B12 G02 G03 G04 G06 G10 G26 G27 G37 G43 G44 R01,Test/Doku-Kontext,scripts/docs-api-output-discovery.mjs:931 → versions.json,,,,,,D14
+A23-P096,Bezug,B03 B05 B10 G01 G02 G07 G27,Test/Doku-Kontext,scripts/docs-api-output-role-classification.mjs:545 → versions.json,,,,,,D14
 A23-P097,Ausnahme,,Ausschluss,scripts/docs-api-probe39-original-output.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
-A23-P098,Ausnahme,,Ausschluss,scripts/docs-api-producer-adapter-authorities.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L21
+A23-P098,Bezug,B03 B05 B10 B11 G01 G02 G03 G04 G06 G10 G26 G27 G37 G41 G43 G46 R01,Test/Doku-Kontext,scripts/docs-api-producer-adapter-authorities.json:16 → versions.json,,,,,,L21
 A23-P099,Ausnahme,,Ausschluss,scripts/docs-api-product-scope.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
-A23-P100,Ausnahme,,Ausschluss,scripts/docs-api-rejected-output-profiles.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J28
-A23-P101,Ausnahme,,Ausschluss,scripts/docs-api-top-level-script-purpose-authority.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D14
-A23-P102,Ausnahme,,Ausschluss,scripts/docs-api-top-level-script-purpose.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L21
-A23-P103,Bezug,G03,Test/Doku-Kontext,scripts/docs-api-versions-map-output-authority.json,,,,,,J28
-A23-P104,Bezug,G03,Test/Doku-Kontext,scripts/docs-api-versions-map-output.mjs,,,,,,D13
-A23-P105,Bezug,G37,Test/Doku-Kontext,scripts/docs-argo-receiver-contracts.mjs,,,,,,D13 D14
-A23-P106,Ausnahme,,Ausschluss,scripts/docs-buster-authored-unknown-field-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 L21 L23
+A23-P100,Bezug,R01,Test/Doku-Kontext,scripts/docs-api-rejected-output-profiles.json:11 → charts/kubeclaw/,,,,,,J28
+A23-P101,Bezug,B03 B10 G02 G03 G04 G27 G37 R01,Test/Doku-Kontext,scripts/docs-api-top-level-script-purpose-authority.json:4263 → versions.json,,,,,,D14
+A23-P102,Bezug,B03 G02,Test/Doku-Kontext,scripts/docs-api-top-level-script-purpose.mjs:677 → versions.json,,,,,,L21
+A23-P103,Bezug,B03 B05 B11 B12 G01 G02 G03 G04 G06 G10 G27 G37 G43 R01,Test/Doku-Kontext,scripts/docs-api-versions-map-output-authority.json:22 → versions.json,,,,,,J28
+A23-P104,Bezug,B03 G03,Test/Doku-Kontext,scripts/docs-api-versions-map-output.mjs:8 → scripts/versions.mjs,,,,,,D13
+A23-P105,Bezug,G04 G26 G37,Test/Doku-Kontext,scripts/docs-argo-receiver-contracts.mjs:470 → scripts/gitops,,,,,,D13 D14
+A23-P106,Bezug,B03 B05 B12 G03 R01,Test/Doku-Kontext,scripts/docs-buster-authored-unknown-field-contracts.mjs:17 → versions.json,,,,,,J27 L21 L23
 A23-P107,Ausnahme,,Ausschluss,scripts/docs-cilium-receiver-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,
 A23-P108,Ausnahme,,Ausschluss,scripts/docs-clusterspiffeid-selected-receiver-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D15 J27
-A23-P109,Bezug,G03,Test/Doku-Kontext,scripts/docs-configuration-inventory.mjs,,,,,,U21
-A23-P110,Bezug,G03,Test/Doku-Kontext,scripts/docs-deployment-config-output-custody.mjs,,,,,,D13
-A23-P111,Bezug,G03,Test/Doku-Kontext,scripts/docs-helm-environment-projections.mjs,,,,,,U21
-A23-P112,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-admission-receiver-contracts.mjs,,,,,,
+A23-P109,Bezug,B03 G02 G03 G04 G10 G26 G37 R01,Test/Doku-Kontext,scripts/docs-configuration-inventory.mjs:162 → versions.json,,,,,,U21
+A23-P110,Bezug,G03 G10 G41 G43 R01,Test/Doku-Kontext,scripts/docs-deployment-config-output-custody.mjs:15 → scripts/deploy.sh,,,,,,D13
+A23-P111,Bezug,G02 G03 G04 G06 G10 R01,Test/Doku-Kontext,scripts/docs-generate.mjs:942 → scripts/deploy.sh,,,,,,U21
+A23-P112,Bezug,G03 R01,Test/Doku-Kontext,scripts/docs-kubernetes-admission-receiver-contracts.mjs:27 → scripts/deploy.sh,,,,,,
 A23-P113,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-apps-receiver-contracts.mjs,,,,,,U22
 A23-P114,Bezug,G03 G37,Test/Doku-Kontext,scripts/docs-kubernetes-auth-delete-receiver-contracts.mjs,,,,,,
-A23-P115,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-core-receiver-contracts.mjs,,,,,,J29
+A23-P115,Bezug,G03 G10 G37 R01,Test/Doku-Kontext,scripts/docs-kubernetes-core-receiver-contracts.mjs:472 → gitops/platform/,,,,,,J29
 A23-P116,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-envelope-receiver-contracts.mjs,,,,,,J29
-A23-P117,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-metadata-receiver-contracts.mjs,,,,,,J29
+A23-P117,Bezug,G03 G04 G10 G26 G37 R01,Test/Doku-Kontext,scripts/docs-kubernetes-metadata-receiver-contracts.mjs:385 → scripts/gitops,,,,,,J29
 A23-P118,Bezug,G03,Test/Doku-Kontext,scripts/docs-kubernetes-namespace-isolation-receiver-contracts.mjs,,,,,,J29
-A23-P119,Bezug,G03 G23,Test/Doku-Kontext,scripts/docs-kubernetes-webhook-selected-receiver-contracts.mjs,,,,,,U22
+A23-P119,Bezug,B03 B05 G03 G23 R01,Test/Doku-Kontext,scripts/docs-lint-policy-reference.mjs:14 → versions.json,,,,,,U22
 A23-P120,Bezug,G03,Test/Doku-Kontext,scripts/docs-local-helm-authorities.mjs,,,,,,U21
-A23-P121,Bezug,G03,Kontext,scripts/docs-local-helm-field-authorities.json · scripts/docs,,,,,,L19 L20
+A23-P121,Bezug,G03 G06 G10 G26 G37 R01,Test/Doku-Kontext,scripts/docs,,,,,,L19 L20
 A23-P122,Bezug,G44,Endpunkt/Matrix,scripts/docs,,,,,,D14
-A23-P123,Ausnahme,,Ausschluss,scripts/docs-prometheus-selected-receiver-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U22
-A23-P124,Ausnahme,,Ausschluss,scripts/docs-publication-embedded-yaml.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D15
-A23-P125,Ausnahme,,Ausschluss,scripts/docs-runtime-bundle-copy-custody.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,L13
-A23-P126,Ausnahme,,Ausschluss,scripts/docs-runtime-consumer-contracts.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,K11,,,U21
-A23-P127,Ausnahme,,Ausschluss,scripts/docs-schema-fields.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,D15
-A23-P128,Ausnahme,,Ausschluss,scripts/docs-yaml-field-authorities.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U21
+A23-P123,Bezug,G37,Test/Doku-Kontext,scripts/docs-prometheus-selected-receiver-contracts.mjs:3 → gitops/platform/,,,,,,U22
+A23-P124,Bezug,B03 G10 R01,Test/Doku-Kontext,scripts/docs-publication-embedded-yaml.mjs:34 → versions.json,,,,,,D15
+A23-P125,Bezug,B10 B11 G46,Test/Doku-Kontext,scripts/docs-runtime-bundle-copy-custody.mjs:17 → packaging/runtime/,,,,,,L13
+A23-P126,Bezug,B11 B12 G01 G02 G03 G10 G37 R01,Test/Doku-Kontext,scripts/docs-runtime-consumer-contracts.mjs:339 → scripts/deploy.sh,,,K11,,,U21
+A23-P127,Bezug,B05 G03,Test/Doku-Kontext,scripts/docs-schema-fields.mjs:113 → package-lock.json,,,,,,D15
+A23-P128,Bezug,G03 G06 G37,Test/Doku-Kontext,scripts/docs-yaml-field-authorities.mjs:609 → gitops/production/,,,,,,U21
 A23-P129,Bezug,B05,Endpunkt/Matrix,scripts/docs-reader,,,K11,,,J27 L26 P21 U19
 A23-P130,Ausnahme,,Ausschluss,scripts/docs-reader/serve.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J27 L21 L26 U19
 A23-P131,Ausnahme,,Ausschluss,scripts/docs-reader/data/finding-identities.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J30
-A23-P132,Ausnahme,,Ausschluss,scripts/docs-reader/data/open-issues.json · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,J30
+A23-P132,Bezug,B03 B10 G02 G03 G04 G06 G10 G26 R01,Test/Doku-Kontext,scripts/docs-reader/data/open-issues.json:314 → versions.json,,,,,,J30
 A23-P133,Ausnahme,,Ausschluss,scripts/generate-buster-error-reference.mjs · Q6 Doku/Projektion ohne nachgewiesenen eigenen Auswahlentscheid im Runtime-Build,,,,,,U20
 A24-P001,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/CLOUD-PROMPT.txt · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L27 L28
-A24-P002,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/evidence-index.json · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,U23
+A24-P002,Bezug,B03 G01 G03 G10 R01,Test/Doku-Kontext,.codex/handoffs/documentation-cloud/evidence-index.json:958 → versions.json,,,,,,U23
 A24-P003,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/goal-objective.md · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L27 U23
 A24-P004,Ausnahme,,Ausschluss,.codex/handoffs/documentation-cloud/evidence.tar.gz · Q3 historische Abnahme oder Spike ohne angeschlossene Live-Rolle,,,,,,L27
 A24-P005,Bezug,B05,Endpunkt/Matrix,Artefakte · spikes/prism/mobile-editor,,,,,,J26 L29
