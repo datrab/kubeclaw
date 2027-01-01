@@ -1,0 +1,65 @@
+{
+  "strand": "T02",
+  "assignment": "docs/audit/phase2/auftraege/A23.md",
+  "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t02",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "coordination": "a7b93033d06299bd3b0a9d260294bb6b1cf69584 · Festlegung getrennter A23-Branches, Auftragsbasis unverändert.",
+  "counts": {
+    "packages": 1,
+    "files": 1,
+    "units": 68,
+    "lines": 196551,
+    "bytes": 12100668,
+    "fields": 1797,
+    "criteria": 12,
+    "PASS": 3,
+    "FINDING": 9,
+    "BLOCKED": 0,
+    "N/A": 0,
+    "findings": 5
+  },
+  "agents": {
+    "alpha": "1–599",
+    "beta": "600–1198",
+    "root": "1199–1797, Quellen- und Gesamtvergleich, GitHub",
+    "review": "Unabhängiger Sollabgleich, Gruppen- und Schlussprüfung"
+  },
+  "group_review": {
+    "commit": "fde5d0dc591d1a0aae058905d73abd0b972625f5",
+    "reviewer": "review",
+    "scope": "AC121-A/B, 68 Abschnitte, 19 Quellen, 595 Textvarianten und 297 Vorgänger bestätigt."
+  },
+  "packages": [
+    {
+      "id": "A23-P121",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T02/A23-P121.md",
+      "evidence_commit": "293200f31ce90757ad46c43fb8fcae87d66394e1",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining": "Indirekte Pfade nach Reparatur der Selektion qualifizieren, dann zwei saubere Builds, Mutationen und Renderprüfung. Kein Rolloutnachweis.",
+      "review": {
+        "reviewer": "review",
+        "commit": "293200f31ce90757ad46c43fb8fcae87d66394e1",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle 68 Einheiten, Quellenmatrix, Gegenrichtung, zwölf Urteile, fünf Befunde und vier Register bestätigt. Nachprüfung umfasst 27 Helper-Fehlbelege und Verweise S3-A21-P116-F03/F04. Feld- und Hashabgleich, API-Schemas, beide Generatorprüfungen, Inventar-, Boolean- und E4-Proben wiederholt. Keine erneute Kostenmessung, vollständige Mutationsserie oder Live-Render."
+      }
+    }
+  ],
+  "next": "Unabhängige Gesamtabschlussprüfung am Statuscommit"
+}
