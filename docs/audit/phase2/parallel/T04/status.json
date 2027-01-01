@@ -1,0 +1,255 @@
+{
+  "team": "T04",
+  "assignment": "335499849f334ece2cc4fdedddeca1f32778e30e docs/audit/phase2/auftraege/A23.md",
+  "D": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t04",
+  "authors": {
+    "alpha": "007 010 019 021 032 047",
+    "beta": "049 056 065 068 080 081",
+    "root": "039 082 099 118"
+  },
+  "gate": "A01 2 REVIEWED. S1–5 und T01–10 an Auftragspins 15+123+157 CROSS_CHECKED, Soll-IDs, review.result und commit=evidence_commit und Berichtsblobs gegen Pins geprüft. S6–8 separat. main 09a8fe8d kein Produktbeleg.",
+  "packages": [
+    {
+      "id": "A23-P007",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P007.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P010",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P010.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P019",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P019.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P021",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P021.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P032",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P032.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P039",
+      "status": "IN_PROGRESS",
+      "report": "docs/audit/phase2/parallel/T04/A23-P039.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P047",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P047.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P049",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P049.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P056",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P056.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P065",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P065.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P068",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P068.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P080",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P080.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P081",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P081.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P082",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P082.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P099",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P099.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P118",
+      "status": "OPEN",
+      "report": "docs/audit/phase2/parallel/T04/A23-P118.md",
+      "evidence_commit": null,
+      "criteria": [],
+      "blocked": [],
+      "restfragen": [],
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    }
+  ],
+  "next_step": "P039 Quellabgleich abschliessen"
+}
