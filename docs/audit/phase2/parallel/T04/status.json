@@ -31,14 +31,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P007.md"
+        "Welche Verbraucher brauchen die alte Ableitung nach Q021?"
       ],
       "review": {
         "reviewer": "review",
         "commit": "cebf684df3623256f522d5012e684e93321b76d0",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
-      }
+      },
+      "author": "alpha"
     },
     {
       "id": "A23-P010",
@@ -61,14 +62,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P010.md"
+        "Wie werden Versuchslimit und ungewisse Zustellung getrennt dokumentiert?"
       ],
       "review": {
         "reviewer": "review",
         "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
-      }
+      },
+      "author": "alpha"
     },
     {
       "id": "A23-P019",
@@ -91,14 +93,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P019.md"
+        "Welche Prüfungen müssen vor Publikation tatsächlich laufen?"
       ],
       "review": {
         "reviewer": "review",
         "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
-      }
+      },
+      "author": "alpha"
     },
     {
       "id": "A23-P021",
@@ -121,14 +124,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P021.md"
+        "Katalog mit vollständigem Providerbestand und Endpoint-Regel abgleichen."
       ],
       "review": {
         "reviewer": "review",
         "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
-      }
+      },
+      "author": "alpha"
     },
     {
       "id": "A23-P032",
@@ -151,14 +155,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P032.md"
+        "Historischen Snapshot kennzeichnen oder Generator neu qualifizieren?"
       ],
       "review": {
         "reviewer": "review",
         "commit": "cebf684df3623256f522d5012e684e93321b76d0",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
-      }
+      },
+      "author": "alpha"
     },
     {
       "id": "A23-P039",
@@ -181,14 +186,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P039.md"
+        "Externe Konsumenten und reale Zustellwirkung bleiben offen. Snapshot nicht als aktuellen Vollkatalog verwenden."
       ],
       "review": {
         "reviewer": "review",
         "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
-      }
+      },
+      "author": "root"
     },
     {
       "id": "A23-P047",
@@ -211,14 +217,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P047.md"
+        "Terminalmodus und Navigation nach Compilerkorrektur gemeinsam prüfen."
       ],
       "review": {
         "reviewer": "review",
         "commit": "cebf684df3623256f522d5012e684e93321b76d0",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
-      }
+      },
+      "author": "alpha"
     },
     {
       "id": "A23-P049",
@@ -241,14 +248,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P049.md"
+        "Reale Erreichbarkeit und Restore bleiben ungeprüft."
       ],
       "review": {
         "reviewer": "review",
         "commit": "cebf684df3623256f522d5012e684e93321b76d0",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
-      }
+      },
+      "author": "beta"
     },
     {
       "id": "A23-P056",
@@ -271,14 +279,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P056.md"
+        "Historische Durchführung nicht als heutige Freigabe behandeln."
       ],
       "review": {
         "reviewer": "review",
         "commit": "cebf684df3623256f522d5012e684e93321b76d0",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
-      }
+      },
+      "author": "beta"
     },
     {
       "id": "A23-P065",
@@ -301,14 +310,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P065.md"
+        "Opt-in für direkte Verbindung explizit dokumentieren."
       ],
       "review": {
         "reviewer": "review",
         "commit": "cebf684df3623256f522d5012e684e93321b76d0",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
-      }
+      },
+      "author": "beta"
     },
     {
       "id": "A23-P068",
@@ -331,14 +341,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P068.md"
+        "Tabellenbestand mit S5-A15-P021-F02 abgleichen."
       ],
       "review": {
         "reviewer": "review",
         "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
-      }
+      },
+      "author": "beta"
     },
     {
       "id": "A23-P080",
@@ -361,14 +372,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P080.md"
+        "Browserbetrieb und Chat-Grenze an der Zielversion abnehmen."
       ],
       "review": {
         "reviewer": "review",
         "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
-      }
+      },
+      "author": "beta"
     },
     {
       "id": "A23-P081",
@@ -391,14 +403,15 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P081.md"
+        "Versionsgebundene Betriebsangaben an der Zielrevision bestätigen."
       ],
       "review": {
         "reviewer": "review",
         "commit": "65399bf6a4d8dbc8eb35035acce1faa29d90bd00",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 3: 48 Kriterien, 28 Pfade, OIDs und IDs. Wiederholt Packaging 18/18/24, Observer-Recovery statisch, Telemetriegenerator 53/16/132, Ajv-Originalfehler, HTTP-Muster, zwei Container- und 26 Deploymenttests. Keine Alias-, historischen Link-, Prism-Domain- oder Redis-Gesamtwiederholung."
-      }
+      },
+      "author": "beta"
     },
     {
       "id": "A23-P082",
@@ -421,45 +434,116 @@
       ],
       "blocked": [],
       "restfragen": [
-        "Grenzen und Abnahme gemäss A23-P082.md"
+        "Private Version, Rechte und tatsächlich erreichter Endzustand bleiben ungeprüft."
       ],
       "review": {
         "reviewer": "review",
         "commit": "fba6379645aa7a14c27aea615706dbda794a5325",
         "result": "CROSS_CHECKED",
         "scope": "Gruppe 2: 48 Kriterien und OIDs. Wiederholt korrigierte 1572 Verweise, Discovery, doppelte Wurzel, 17/19 Migrationen, 16 Prism-Tests, Helm 1/2 Repliken, Browserkonfiguration, FamilyClaw-Pins und GitOps 28/29. Keine vollständige historische Link-, Storage-, Browser- oder Betriebswiederholung."
-      }
+      },
+      "author": "root"
     },
     {
       "id": "A23-P099",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P099.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "977b4b358c3340558627fd221c73a4f16648b2fe",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Erforderliche Altverbraucher und Qualifikation der abweichenden Profile klären."
+      ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
-      }
+        "commit": "977b4b358c3340558627fd221c73a4f16648b2fe",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4: 9 OIDs und 24 Kriterien, Patch, Selektion, Chartdrift, Bootstrap-Audit, 451 Feldverträge, 3015 Fälle, 14315 Bezüge, 575 Bereiche, drei Bereichsfehler und 73 Belegwiederholungen. DaemonSet 3/3 wiederholt. Protokolle 82/201 und 27/30 kontrolliert, nicht komplett wiederholt."
+      },
+      "author": "root"
     },
     {
       "id": "A23-P118",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P118.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "977b4b358c3340558627fd221c73a4f16648b2fe",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Vor Wiederverwendung echte Produktauswahl nach P099 erneut prüfen."
+      ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
-      }
+        "commit": "977b4b358c3340558627fd221c73a4f16648b2fe",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 4: 9 OIDs und 24 Kriterien, Patch, Selektion, Chartdrift, Bootstrap-Audit, 451 Feldverträge, 3015 Fälle, 14315 Bezüge, 575 Bereiche, drei Bereichsfehler und 73 Belegwiederholungen. DaemonSet 3/3 wiederholt. Protokolle 82/201 und 27/30 kontrolliert, nicht komplett wiederholt."
+      },
+      "author": "root"
     }
   ],
-  "next_step": "Unabhängige Prüfung und Abschluss offener Pakete"
+  "next_step": "Unabhängige Gesamtprüfung T04 am vollständigen Stand",
+  "strand": "T04",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5",
+  "main_delta": "git diff D 09a8fe8d auf allen 58 zugewiesenen Pfaden leer. Änderungen ausserhalb des Bestands etwa an Chart und Namespace-Controller nicht in D übernommen.",
+  "pins": {
+    "S1": "4370f69cee6ab2cc60c94564cb58cd1fff3c3c16",
+    "S2": "6b644b6e15077df8999b29751d6e81c62560f827",
+    "S3": "9c66b7efaf47949de257775dee3224b9e8411854",
+    "S4": "9f2a526f53cba04455ff4ba2dcdb6202a7dd8ab0",
+    "S5": "80cc714b450ad4f40fc7961d9dec059f6cc9b333",
+    "S6": "63ea1c6b708b201e22ec99f50c1ac39747cbfd3a",
+    "S7": "38c09569b521a1a6517f062988e5d90e1ed08fd0",
+    "S8": "3f80da81e5ca3ce3a7839e213479c75d0d1fa7b7",
+    "T01": "5060d88cfb6173c56e55f4929322778ed83cd47f",
+    "T02": "a199a547b7ac12b9827a281c43b3e72a5d987108",
+    "T03": "82f924426cbdc99425db01cf7295c5a0c80981e8",
+    "T04": "3434e0b42a6b8949f011101ebb8ad80e5d1be715",
+    "T05": "724bc2d464c5da4543f983a2624f27f32b7ef3f5",
+    "T06": "e021e2f4a5ea76602c8697ad3b40b1cecd4f8e28",
+    "T07": "61f61f63e0d92313b5f3675cf8daa67c354ad0a2",
+    "T08": "0f28e69ff0505fb99766a6c24d2298c401bd1ca4",
+    "T09": "6bdd3aa388777b0e01221fbad93e1c76ec9e49c1",
+    "T10": "80946ff4434aaa157401b37d50a53047f7eb1a34"
+  },
+  "summary": {
+    "files": 58,
+    "units": 31,
+    "lines": 53867,
+    "packages": 16,
+    "criteria": {
+      "PASS": 101,
+      "FINDING": 91
+    },
+    "new_findings": 24,
+    "first_area_issues": 0
+  },
+  "final_review": null
 }
