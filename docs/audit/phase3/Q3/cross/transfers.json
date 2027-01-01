@@ -344,5 +344,76 @@
       "PASS Statischer Abbruch vor spawn",
       "BLOCKED A04-P012/K12"
     ]
+  },
+  {
+    "id": "Q3-R32",
+    "owner": "Q3",
+    "ac": "AC15-C · Q3-A12-P015-D11",
+    "source": "skills/nova/plugins/remote-test-gate/tsconfig.json:1-5",
+    "target": "scripts/build-v2-plugins.mjs:19-38",
+    "forward": "remote-test-gate schliesst src und tests mit noEmit ein.",
+    "reverse": "Zentraler tsc-Aufruf erzwingt Emit und erwartet mindestens ein JS nach erfolgreichem Prozess.",
+    "contract": "v2, TS 6.0.3. Kein rootDir im Plugin, explizite Ausgabe ausserhalb.",
+    "actual": "AC15-C meldet TS5011 trotz vier src- und drei Testartefakten. Bei --rootDir . ab Root 17 JS, leere Diagnose, kein bestätigter Gesamtstatus.",
+    "probe": "A12-P015 AC15-C mit --noEmit false --declaration false --declarationMap false --outDir im frischen Ordner. P07 gleicher Modus, eigene Quellmenge. JS-Präsenz allein genügt nicht.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE explizite Emissionsgrenze. Testquellen typprüfen und Nutzartefakte separat abnehmen.",
+    "risk": "Ein pauschales Root-Verzeichnis kann zusätzliche Dateien aufnehmen.",
+    "next": "Q4 saubere Kopie, gleicher Pin. Nur vorgesehene Dateien, Exit 0 und geladener Export. Danach unabhängige Importprüfung R33.",
+    "findings": [
+      "S2-A12-P015-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Plugin wählt Quellen",
+      "FINDING Zentraler Emit übersteuert noEmit",
+      "PASS Basis plus Tests",
+      "PASS Typprüfung und Ausgabe verschieden",
+      "FINDING Testimporte verändern Layout",
+      "N/A Temporärer Build ohne Journal",
+      "PASS TS5011 gibt Projekt an",
+      "N/A Kein Rollenwechsel durch tsc",
+      "FINDING Zusätzliche Ausgabe",
+      "PASS AC15-C",
+      "FINDING Artefakte trotz Fehler",
+      "N/A Interner Buildvertrag"
+    ]
+  },
+  {
+    "id": "Q3-R33",
+    "owner": "Q3",
+    "ac": "AC1213-B · Q3-A12-P013-D11",
+    "source": "skills/nova/plugins/buster-quality-gate/src/stage.ts:1-4",
+    "target": "tests/verification/contracts/check-plugin-system-v2-boundaries.mjs:175-185",
+    "forward": "Stage importiert Coverage-Prüfer am Vertragsroot, Gate-Entscheid über Unterpfad.",
+    "reverse": "Graphprüfung Z572→215→179 testet Erlaubnis am jeweiligen Import.",
+    "contract": "v2 Stage. buster-quality-gate/tsconfig.json:1–11 begrenzt rootDir auf src. Zulässige Importe separat prüfen.",
+    "actual": "Lokaler Build akzeptiert den Root-Import. Nach Erzeugung des Observers lehnt die zentrale Prüfung den Stage-Import ab.",
+    "probe": "AC1213-B node tests/verification/contracts/check-plugin-system-v2-boundaries.mjs nach sync-contract.mjs im Observer. Einzelvergleich echter Stage-Import abgewiesen, SDK resolveSourceRevision erlaubt, node:fs abgewiesen.",
+    "verdict": "FINDING",
+    "reuse": "VERIFY schmalen Coverage-Export und zulässigen Stage-Vertrag zusammen definieren. Keine generelle Aufweichung.",
+    "risk": "Nur den Check zu entfernen verliert den Schutz der Importgrenze. Nur rootDir zu setzen ändert keine Importrechte.",
+    "next": "Q2/Q4 am selben Artefakt typprüfen, emittieren, erlaubten Export laden und aktivieren. Negativkontrolle weiter verweigern.",
+    "findings": [
+      "S4-A12-P013-F01",
+      "S5-A12-P012-F01"
+    ],
+    "issues": [
+      "DOC-AP08-BOUNDARY-CHECK-001"
+    ],
+    "k": [
+      "PASS Stage braucht Coverage",
+      "PASS Whitelist separat",
+      "FINDING Root-Import gesperrt",
+      "PASS Compiler und Grenze verschiedene Zwecke",
+      "FINDING Stage braucht schmaleren Vertrag",
+      "N/A Statische Auswahl ohne Persistenz",
+      "PASS Z179 lokalisiert Ablehnung",
+      "PASS Unzulässiger Direktimport abgelehnt",
+      "N/A Kein Betriebsbudget in Importregel",
+      "PASS AC1213-B positiv und negativ",
+      "FINDING Lokaler Build reicht nicht",
+      "FINDING Vorgang DOC-AP08-BOUNDARY-CHECK-001"
+    ]
   }
 ]

@@ -9,7 +9,7 @@ D07,REFACTOR,Q3,Q3-R25 Q3-R26,"Gemeinsame Bundle-Regel einmal pflegen, eingebett
 D08,IMPROVE,Q3,Q3-P07 Q3-P08,Buildmenge und registrierte IDs können unabhängig driften. Beide negativen Kontrollen behalten.
 D09,REFACTOR,Q4,,Rollenauswahl vor Publikation vollständig aus einer Quelle ableiten. Erweiterung braucht Rollenbeitrag.
 D10,IMPROVE,Q4,,Bytegleichheit und unabhängige Sollrollen haben verschiedene Beweisziele.
-D11,VERIFY,Q3,Q3-P07 Q3-P09 Q3-P16,"SDK nur nach Check, Emit, Import und Aktivierung desselben Pakets freigeben."
+D11,VERIFY,Q3,Q3-P07 Q3-P09 Q3-P16 Q3-R32 Q3-R33,"SDK nur nach Check, Emit, Import und Aktivierung desselben Pakets freigeben."
 D12,REFACTOR,Q4,,Baselineprojektion muss auch bei abgelaufener Ausnahme reparierbar bleiben. Q001 sperrt Standardprofil.
 D13,REFACTOR,Q4,,Auswahlquelle von gerendertem Versionswert trennen.
 D14,REFACTOR,Q4,,"Offline-Bezug als Liefergrenze prüfen, kein zusätzlicher Modulmanager."
