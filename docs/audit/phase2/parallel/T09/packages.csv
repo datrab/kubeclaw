@@ -1,10 +1,10 @@
 id,area,focus,files,text_lines,bytes,mode,blocks,status,depends_on,check,evidence,next_step
 A23-P001,A23,(Root),4,158,8959,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T09/A23-P001.md,Gegenprüfung siehe status.json
-A23-P011,A23,docs/decisions,1,1221,98599,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P011,A23,docs/decisions,1,1221,98599,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T09/A23-P011.md,Gegenprüfung siehe status.json
 A23-P020,A23,docs/extend/plugin-catalogue,12,1679,84961,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
-A23-P024,A23,docs/extend/plugin-catalogue,4,592,31742,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P024,A23,docs/extend/plugin-catalogue,4,592,31742,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T09/A23-P024.md,Gegenprüfung siehe status.json
 A23-P030,A23,docs/reference,1,2189,133684,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
-A23-P037,A23,docs/reference,1,554,2278343,SLICE,13,OPEN,A01 A09 A21 A22,K01-K12,,
+A23-P037,A23,docs/reference,1,554,2278343,SLICE,13,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T09/A23-P037.md,Gegenprüfung siehe status.json
 A23-P042,A23,docs/reference,4,1745,161743,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
 A23-P053,A23,docs/status,1,217,12981,STANDARD,1,PENDING_REVIEW,A01 A09 A21 A22,K01-K12,docs/audit/phase2/parallel/T09/A23-P053.md,Gegenprüfung siehe status.json
 A23-P075,A23,docs/use,6,2514,133279,STANDARD,1,OPEN,A01 A09 A21 A22,K01-K12,,
