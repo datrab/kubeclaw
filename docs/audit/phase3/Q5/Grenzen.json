@@ -395,7 +395,7 @@
         "path": "tools/ops-mcp/src/server.mjs",
         "package": "A18-P018",
         "oid": "736f757fa4570198a6724eebd7f0253a66428671",
-        "lines": "243-257"
+        "lines": "242-257"
       },
       {
         "path": "charts/kubeclaw/files/ops-mcp/client.mjs",
@@ -408,10 +408,10 @@
       "S4-A20-P005-F02"
     ],
     "operation": "JSON-RPC 2.0 → CLI",
-    "forward": "Client setzt ID 1, SSE sucht passende ID, JSON nur parse.",
+    "forward": "nova_control setzt policyFile und bridge-nova voraus. Generischer Client setzt ID 1, SSE sucht passende ID, JSON nur parse.",
     "backward": "Von CLI-Ausgabe zurück zu result. Keine gleichwertige Prüfung der JSON-Zuordnung.",
     "positive": "SSE mit ID 1 ausgewählt, error verworfen.",
-    "negative": "AC2005-R fremde ID oder fehlendes Ergebnis im JSON-Zweig nicht gleich geprüft. Transporterfolg kein Aktionsbeleg.",
+    "negative": "AC2005-R fremde ID im JSON-Zweig nicht geprüft. Fehlendes result auch bei SSE mit richtiger ID als undefined möglich. Transporterfolg kein Aktionsbeleg.",
     "judgment": "FINDING",
     "next": "Gleiche Antwort als SSE und JSON mit falscher ID und leerem Resultat muss deterministisch scheitern.",
     "reuse": "IMPROVE ein Antwortvertrag nach beiden Decodern.",
@@ -421,10 +421,10 @@
       "K03": "PASS · MCP",
       "K04": "FINDING · zwei Regeln",
       "K05": "FINDING · gemeinsam prüfen",
-      "K06": "N/A · nur Darstellung",
+      "K06": "PASS · Timeoutwirkung explizit unbekannt",
       "K07": "FINDING · kein Pflichtfehler",
       "K08": "PASS · Tokenformat",
-      "K09": "N/A · kein Retryentscheid",
+      "K09": "PASS · 2 MiB und 130000 ms",
       "K10": "PASS · AC2005-R",
       "K11": "FINDING · falsche Zuordnung",
       "K12": "N/A · Wireprüfung"
