@@ -158,7 +158,7 @@ R3S1/A10-P001.md:16–17 S1-A10-P001-F02 · R3S4/A10-P003.md:20–22 S4-A10-P003
 **D und bestätigte Beobachtung.** Beim Repository-Audit mit Adaptern folgte auf einen Dispatch ein Cachetreffer ohne weiteren Dispatch. Geänderter Inhalt und falsche Baselinegrösse wurden zurückgewiesen. Explizit leere Pfadauswahl kann bestehen. AC1108-R liefert mit bewusst abweichendem Executor zuerst last, beim Resume first aus dem Checkpoint. Beide Stränge beobachten die Differenz, Produktionshäufigkeit unbekannt.
 
 `skills/nova/plugins/review/src/repository-audit-stage.ts:584–614,654–680` · `skills/nova/plugins/review/src/review-content-cache.ts:40–49,82–118,141–189`  
-R3S1/A11-P007.md:16–17 S1-A11-P007-F01 S1-A11-P007-F03 · R3S4/A11-P008.md:22 S4-A11-P008-F01 · R3S5/A11-P016.md:1–30 S5-A11-P016-F03
+R3S1/A11-P007.md:16–17 S1-A11-P007-F01 S1-A11-P007-F03 · R3S4/A11-P008.md:22 S4-A11-P008-F01 · R3S5/A11-P016.md:33,47–65 S5-A11-P016-F03
 
 **Vorschlag.** Gebundene Prüfung als Teil von J04 erhalten. Eine erneute Modellantwort wäre kein reproduzierbarer Abgleich. Quelle, ausgewählte Pfade, Policy, Protokoll und Laufzeit gemeinsam binden. Den endgültigen Befund mit der gespeicherten Antwort vergleichen.
 
@@ -168,9 +168,9 @@ R3S1/A11-P007.md:16–17 S1-A11-P007-F01 S1-A11-P007-F03 · R3S4/A11-P008.md:22 
 
 **REFACTOR** · S6 D6
 
-**D und bestätigte Beobachtung.** Echo unterscheidet fremde Quellen als incomplete. Ohne Vorschlag führen satisfied, unverified und violated zu leeren Folgen. Bei gleichem Fingerprint kann die erste sortierte Job-ID den Widerspruch entscheiden. Die Eskalation zählt unresolved und unavailable unterschiedlich.
+**D und bestätigte Beobachtung.** Echo unterscheidet fremde Quellen als incomplete. Ohne Vorschlag führen satisfied, unverified und violated zu leeren Folgen. Bei gleichem Fingerprint kann die erste sortierte Job-ID den Widerspruch entscheiden. Beim Dispatch mit maxRetries=1 ergaben unresolved einen und simuliertes unavailable zwei Aufrufe.
 
-`skills/nova/plugins/review/src/scalable-review-verification.ts:142–167,179–195,364–389` · `skills/nova/plugins/review/src/review-verdict-policy.ts:29–52`  
+`skills/nova/plugins/review/src/scalable-review-verification.ts:142–167,179–195,364–389` · `skills/nova/plugins/review/src/scalable-review-execution.ts:28–50` · `skills/nova/plugins/review/src/review-verdict-policy.ts:29–52`  
 R3S2/A11-P013.md:26–32 S2-A11-P013-F01 S2-A11-P013-F02 · R3S1/A11-P018.md:9–11 
 
 **Vorschlag.** Nova braucht vor dem Reduzieren ein Urteil pro Pflichtanforderung. Belegprüfung, Scope und begrenzte Eskalation erhalten. Vorschlagserzeugung und Entscheidung trennen, damit eine neue Prüfrolle keine fremde Prioritätsliste ändern muss.
@@ -184,7 +184,7 @@ R3S2/A11-P013.md:26–32 S2-A11-P013-F01 S2-A11-P013-F02 · R3S1/A11-P018.md:9�
 **D und bestätigte Beobachtung.** Buster liefert an Nova. Im Stage-Double schreibt passed zweimal, bei deaktiviertem Agenten ohne Dispatch, sonst mit einem. failed und cancelled schreiben einmal ohne Dispatch, fremder Run gar nicht. completed mit leerem Pflicht-JUnit scheitert. Ein vorgeschaltetes skipped kann ohne geplante Begründung zum Gesamterfolg beitragen.
 
 `skills/nova/plugins/buster-quality-gate/src/stage.ts:14–70` · `skills/nova/core/test-gates/remote-result-authority.ts:70–81,140–189` · `skills/buster/engine/test-gates/runner.ts:494–538,1469–1513`  
-R3S5/A12-P012.md:11–18 S5-A12-P012-F02 · R3S3/A12-P010.md:32–33 S3-A12-P010-F01 · R3S2/A12-P008.md:19 
+R3S5/A12-P012.md:11–18,28–37 S5-A12-P012-F02 · R3S3/A12-P010.md:32–33,60–69,91–92 S3-A12-P010-F01 · R3S2/A12-P008.md:19 
 
 **Vorschlag.** Bericht vor Reasoning und eindeutige Pflicht-ID bewahren. Ein Modell kann fehlende Ausführung nicht beglaubigen. Unabhängige Testautoren fixieren Plan, Belegtypen und zulässige Ausnahmen vor Implementierung. Nova prüft Ausnahmen gegen die Planrevision. Opt-out allein beweist kein Replay.
 
@@ -222,7 +222,7 @@ R3S4/A12-P006.md:20–30 S4-A12-P006-F01 · R3S1/A12-P005.md:24–25 S1-A12-P005
 
 **D und bestätigte Beobachtung.** Lint prüfte Commit a trotz Arbeitsdatei b, räumte nach Throw auf und erkannte Rück- und Selbstkante unabhängig von der Reihenfolge. Das schützt parallele Änderungen vor Verwechslung. Beim Hadolint-Double blieb ein Objekt statt Array ohne Befund. Einen leeren Toolbericht akzeptierte die direkte Stage trotz strengerem Validator.
 
-`skills/nova/plugins/lint/src/candidate.ts:7–27` · `skills/nova/plugins/lint/src/engine/architecture-tools.ts:73–119` · `skills/nova/plugins/lint/src/engine/container-yaml-tools.ts:12–62` · `skills/nova/plugins/lint/src/stage.ts:29–54,83–102`  
+`skills/nova/plugins/lint/src/candidate.ts:7–27` · `skills/nova/plugins/lint/src/engine/architecture-tools.ts:20–119` · `skills/nova/plugins/lint/src/engine/container-yaml-tools.ts:12–62` · `skills/nova/plugins/lint/src/stage.ts:29–54,83–102`  
 R3S2/A14-P005.md:20–28 S2-A14-P005-F01 · R3S3/A14-P009.md:28–52 S3-A14-P009-F01
 
 **Vorschlag.** Kandidat und Zyklenerkennung für Modulgrenzen bewahren. Adapter prüft Form, Nova vor dem Schreiben Digest, anwendbare Werkzeuge und Vollständigkeit. Keine Aussage über tatsächlich vorhandene Produktzyklen.
