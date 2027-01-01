@@ -1,5 +1,7 @@
 # KubeClaw · Engineering-Audit
 
+**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert. Phase 4 und 5 bleiben Vorbereitung.
+
 Die aktuellen Register entsprechen vollständig [D](phase2/delta.md). 3’896 Pfade, 740 Pakete und 1’068 Einheiten. Keine Überlagerung nötig. A und die damaligen Register bleiben unter Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95 erhalten.
 
 Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in die [Gesamtarchitektur und Verantwortungsmatrix](phase1/10.md). [Übergabe](HANDOVER.md) regelt die Fortsetzung.
@@ -20,7 +22,7 @@ Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC beze
 
 [Ergebnisse und Grenzen](phase2/Abschluss.md) · [740 Berichte](phase2/Berichte.md) · [Urteile](phase2/Kriterien.csv) · [530 Restfragen](phase2/Restfragen.csv) · [137 Empfehlungen](phase2/Wiederverwendung.md)
 
-**Phase 2 zentral abgeschlossen.** 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. [Schritt 7 bestanden](phase2/Schlusspruefung.md). 9 Pakete REVIEWED, 731 CROSS_CHECKED, 0 VERIFIED. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+**Phase 2 zentral abgeschlossen.** 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. [Schritt 7 bestanden](phase2/Schlusspruefung.md). 9 Pakete REVIEWED, 731 CROSS_CHECKED, 0 VERIFIED. Keine Betriebsfreigabe. Der gesonderte Auftrag für Phase 3 wurde erteilt.
 
 ## Nachprüfung vom 29.12.2026
 

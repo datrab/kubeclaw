@@ -1,5 +1,7 @@
 # Übergabe · KubeClaw
 
+**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert. Phase 4 und 5 bleiben Vorbereitung.
+
 Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben. Keine Live-Starts, Produktänderungen oder Eingriffe in fremde Arbeitskopien. D ist fest. Aktuelle Register direkt nutzen. Historische Angaben unten beschreiben den Stand am Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95.
 
 ## Phase 5 · Vorbereitung vom 02.01.2027
@@ -8,17 +10,17 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Phase 4 · Vorbereitung vom 02.01.2027
 
-[Prüfplan](phase4/README.md) und [36 konkrete Fälle](phase4/Szenarien.md) liegen als Entwurf für den Neubau vor. Keine Ausführung und keine Reparaturen am Bestand. Vor einer gesonderten Beauftragung die Ergebnisse von Q1–Q6 mit der [Zuordnung](phase4/Zuordnung.csv) abgleichen. Bisherige Urteile bleiben unverändert.
+[Prüfplan](phase4/README.md) und [36 konkrete Fälle](phase4/Szenarien.md) liegen als Entwurf für den Neubau vor. Keine Ausführung und keine Reparaturen am Bestand. Vor Ausführung die [vorgeschlagenen Varianten](phase3/Entscheidungsabgleich.csv) in der [Zuordnung](phase4/Zuordnung.csv) konkretisieren. Bisherige Urteile bleiben unverändert.
 
 ## Phase 2 · 01.01.2027
 
 [Ergebnisse und Grenzen](phase2/Abschluss.md) · [740 Berichte](phase2/Berichte.md) · [Urteile](phase2/Kriterien.csv) · [530 Restfragen](phase2/Restfragen.csv) · [137 Empfehlungen](phase2/Wiederverwendung.md)
 
-**Phase 2 zentral abgeschlossen.** 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. [Schritt 7 bestanden](phase2/Schlusspruefung.md). 9 Pakete REVIEWED, 731 CROSS_CHECKED, 0 VERIFIED. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+**Phase 2 zentral abgeschlossen.** 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. [Schritt 7 bestanden](phase2/Schlusspruefung.md). 9 Pakete REVIEWED, 731 CROSS_CHECKED, 0 VERIFIED. Keine Betriebsfreigabe. Der gesonderte Auftrag für Phase 3 wurde erteilt.
 
 ### Wiedereinstieg
 
-Die Querschnittsprüfung kann nach separatem Auftrag auf D beginnen. Zuerst [Konsolidierung](phase2/Abschluss.md), [137 Vorschläge](phase2/Empfehlungen.csv) und [main-Delta](phase2/main-delta.csv) lesen. Bis zur Klärung der 18 P1-Fragen zu D2 keine Ausführungs- oder Identitätsverträge übernehmen. Der bestätigte P0 Q001 betrifft das Standardprofil an D. Keine Änderung der Prüfbasis ohne vollständigen Neuabgleich.
+Die Querschnittsprüfung auf D ist abgeschlossen. Zuerst [Konsolidierung](phase2/Abschluss.md), [137 Vorschläge](phase2/Empfehlungen.csv) und [main-Delta](phase2/main-delta.csv) lesen. Bis zur Klärung der 18 P1-Fragen zu D2 keine Ausführungs- oder Identitätsverträge übernehmen. Der bestätigte P0 Q001 betrifft das Standardprofil an D. Keine Änderung der Prüfbasis ohne vollständigen Neuabgleich.
 
 ## Historischer Arbeitsstand vor der Konsolidierung
 

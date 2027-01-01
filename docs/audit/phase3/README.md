@@ -1,6 +1,8 @@
 # Phase 3 · Querschnittsprüfung
 
-**Entwurf · kein Startauftrag.** Voraussetzung sind der unabhängig bestätigte [Abschluss von Phase 2](../phase2/auftraege/Abschluss.md) und ein eigener Auftrag. Diese Methodik ändert keine Urteile. Vorbereitet am Auditstand 7675b81b7b8833e2071e52e0587f33d8b6940b18.
+**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](Abschluss.md) und [unabhängige Gesamtprüfung](Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert. Phase 4 und 5 bleiben Vorbereitung.
+
+**Ursprünglicher Prüfauftrag.** Voraussetzung sind der unabhängig bestätigte [Abschluss von Phase 2](../phase2/auftraege/Abschluss.md) und ein eigener Auftrag. Diese Methodik ändert keine Urteile. Vorbereitet am Auditstand 7675b81b7b8833e2071e52e0587f33d8b6940b18.
 
 ## Prüfziel
 

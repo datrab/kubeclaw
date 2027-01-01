@@ -1,7 +1,7 @@
 {
   "repo": "datrab/kubeclaw",
   "reference": "refs/heads/main",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "commit": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "tree": "ed0a3973006d3eae9af490a58d2c426bcb603e4b",
   "files": 3896,
@@ -22,8 +22,8 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Auf separaten Auftrag für Phase 3 warten. Technische Restfragen vor Vertragsübernahme klären.",
-  "last_completed": "Phase 2 · Schritt 7 · unabhängige Gesamtabschlussprüfung der Konsolidierung bestanden",
+  "next_step": "Phase 4 nur nach separatem Auftrag. Varianten und offene Nachweise vor Ausführung konkretisieren.",
+  "last_completed": "Phase 3 · Konsolidierung und unabhängige Gesamtprüfung bestanden",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -823,7 +823,7 @@
   "delta_count": 18,
   "existing_issues": 39,
   "classification": "3896/3896",
-  "phase3": "NOT_STARTED",
+  "phase3": "COMPLETE",
   "phase4": "OPEN",
   "phase5": "OPEN",
   "phase6": "OPEN",
@@ -6269,6 +6269,23 @@
     "result": "PASSED",
     "scope": "Zentrale Konsolidierung auf D",
     "evidence": "phase2/Schlusspruefung.md",
+    "operational_approval": false,
+    "architecture_approved": false
+  },
+  "phase3_final_review": {
+    "commit": "8ecb3ae2c002f78396f033d8b6f92aedc05ddc50",
+    "result": "PASSED",
+    "evidence": "phase3/Schlusspruefung.md",
+    "packages": 740,
+    "direct_packages": 387,
+    "indirect_packages": 353,
+    "records": 546,
+    "primary_records": 531,
+    "primary_counts": {
+      "PASS": 114,
+      "FINDING": 380,
+      "BLOCKED": 37
+    },
     "operational_approval": false,
     "architecture_approved": false
   }
