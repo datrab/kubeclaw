@@ -1,7 +1,7 @@
 {
   "repo": "datrab/kubeclaw",
   "reference": "refs/heads/main",
-  "date": "2026-12-29",
+  "date": "2027-01-01",
   "commit": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
   "tree": "ed0a3973006d3eae9af490a58d2c426bcb603e4b",
   "files": 3896,
@@ -22,8 +22,8 @@
   "reviewed": 57,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Anhalten. A03-P001 erst nach neuem Auftrag. AC11-R bei neuen Belegen nachprüfen.",
-  "last_completed": "2.2.1 Nachverifikation A01/A02 auf D, REVIEWED",
+  "next_step": "A24 pausiert. Technische Nachprüfung und unabhängige Gegenprüfung gemäss HANDOVER.md vor Fortsetzung. Teilberichte noch nicht in die zentralen Paketzähler übernommen.",
+  "last_completed": "Befundregister A01–A23 importiert, technische Teilnachweise in phase2/2.23.1.md. Zentraler Paketstand weiterhin 2.2.1.",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -61,7 +61,8 @@
     "phase2/A02-P005.md",
     "phase2/A02-P006.md",
     "phase2/A02-P007.md",
-    "phase2/2.2.1.md"
+    "phase2/2.2.1.md",
+    "phase2/2.23.1.md"
   ],
   "previous_reference": "e43e1e874995f414832508b774c53354fef6a059",
   "delta_count": 18,
@@ -88,7 +89,7 @@
   },
   "drift_commit": "9ea8f9aeeac4d3cbcb771241807f98845f69ff22",
   "drift_tree": "d813301d067227ba053a1a7cf00c4c7de1e0d8c9",
-  "finding_records": 38,
+  "finding_records": 1094,
   "phase1_inventory": {
     "base": "63dc54dc725dd14c4523e59a58efec4d864e0c95:docs/audit/inventory.csv",
     "overlay": "phase1/inventory-delta.csv",
