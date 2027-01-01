@@ -1,4 +1,9 @@
 path,mode,object,oid,bytes,lines,area,kind,scope,package,status,review,consumers,dependencies,evidence
+docs/README.md,100644,blob,585292473e212706e2e93e2bc6f7282a1d1316e1,6796,84,A23,DOC,docs,A23-P009,CLASSIFIED,REVIEWED,A23-P009.md,A23-P009.md,phase2/parallel/T05/A23-P009.md
+docs/product-surfaces.md,100644,blob,f2aefb0b231f3e93d3b763ebcca18d2927a6e3dc,30744,219,A23,DOC,docs,A23-P009,CLASSIFIED,REVIEWED,A23-P009.md,A23-P009.md,phase2/parallel/T05/A23-P009.md
+docs/extend/deep-guides/README.md,100644,blob,d89e23ca9b5ea2e9b23524f82f837e0944023eeb,9152,78,A23,DOC,docs/extend/deep-guides,A23-P016,CLASSIFIED,REVIEWED,A23-P016.md,A23-P016.md,phase2/parallel/T05/A23-P016.md
+docs/extend/deep-guides/demo-handoff.md,100644,blob,926e8d194044461b6f01001a33f432729f24510f,19804,279,A23,DOC,docs/extend/deep-guides,A23-P016,CLASSIFIED,REVIEWED,A23-P016.md,A23-P016.md,phase2/parallel/T05/A23-P016.md
+docs/extend/deep-guides/reports.md,100644,blob,5215373a9ca478e55c3360ead843a2bfe2f6032f,18451,270,A23,DOC,docs/extend/deep-guides,A23-P016,CLASSIFIED,REVIEWED,A23-P016.md,A23-P016.md,phase2/parallel/T05/A23-P016.md
 scripts/docs-kubernetes-envelope-receiver-contracts.mjs,100644,blob,30a62453dd1aa6f8f83c4bd02c380498fe91a921,9285,85,A23,CODE,scripts/docs-kubernetes,A23-P116,CLASSIFIED,REVIEWED,A23-P116.md,A23-P116.md,phase2/parallel/T05/A23-P116.md
 scripts/docs-kubernetes-identity-secret-receiver-contracts.mjs,100644,blob,450cf2e46e3757f81580c053d933d7cb4a2be244,14016,49,A23,CODE,scripts/docs-kubernetes,A23-P116,CLASSIFIED,REVIEWED,A23-P116.md,A23-P116.md,phase2/parallel/T05/A23-P116.md
 scripts/docs-kubernetes-metadata-receiver-contracts.mjs,100644,blob,ad794fce3f07504c1325afa91fad4b65b6245b2d,186836,742,A23,CODE,scripts/docs-kubernetes,A23-P117,CLASSIFIED,REVIEWED,A23-P117.md,A23-P117.md,phase2/parallel/T05/A23-P117.md
