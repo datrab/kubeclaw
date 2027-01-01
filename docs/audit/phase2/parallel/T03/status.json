@@ -25,25 +25,51 @@
   "packages": [
     {
       "id": "A24-P006",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P006.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Wann deckt der Produktpfad die historischen Gegenproben ab?"
       ],
       "review": null
     },
     {
       "id": "A24-P007",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P007.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Wie wird beim nächsten Upgrade die Browserrevision mitgeprüft?"
       ],
       "review": null
     },
@@ -109,13 +135,26 @@
     },
     {
       "id": "A24-P014",
-      "status": "IN_PROGRESS",
-      "report": null,
+      "status": "PENDING_REVIEW",
+      "report": "A24-P014.md",
       "evidence_commit": null,
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS"
+      ],
       "blocked": [],
       "open_questions": [
-        "Fachprüfung und unabhängiges Urteil ausstehend"
+        "Wie schneidet die Produktsuche mit unabhängig gelabelten Fällen ab?"
       ],
       "review": null
     },
@@ -144,5 +183,5 @@
       "review": null
     }
   ],
-  "next": "P006 und P007 sichern, anschliessend P014–016."
+  "next": "Unabhängige Prüfung der gesicherten Berichte, offene Pakete fortführen."
 }
