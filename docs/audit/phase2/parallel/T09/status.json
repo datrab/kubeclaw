@@ -590,7 +590,7 @@
       ]
     }
   ],
-  "next_step": "Unabhängige Schlussprüfung",
+  "next_step": "Anhalten. T09 A23 abgeschlossen.",
   "summary": {
     "files": 59,
     "packages": 17,
@@ -632,5 +632,13 @@
     ],
     "supplement": "Hauptagent vervollständigte P094 und P095 nach OID-Abgleich. Drei Subagenten gestartet, unabhängiger Prüfer /root/review ohne Autorenrolle."
   },
-  "limits": "Fachlicher Audit an D, keine Live- oder Betriebsfreigabe. Keine Produktänderung, Nova-Ausführung oder Infrastruktur. S6–S8 separat, keine neue Bewertung von Vorgängern. Fragen sind Folgeentscheidungen, keine Aufträge."
+  "limits": "Fachlicher Audit an D, keine Live- oder Betriebsfreigabe. Keine Produktänderung, Nova-Ausführung oder Infrastruktur. S6–S8 separat, keine neue Bewertung von Vorgängern. Fragen sind Folgeentscheidungen, keine Aufträge.",
+  "final_review": {
+    "reviewer": "T09 /root/review",
+    "commit": "646f6ebaf49d832ed2851960cada262b040d89d7",
+    "result": "CROSS_CHECKED",
+    "scope": "297 Vorgänger, 17 Berichte, 59 D-OIDs, 38 Einheiten und 28’856 Zeilen bestätigt. Alle 204 Urteile stimmen mit den Berichten überein. 100 PASS, 103 FINDING, 1 begründetes N/A, 0 BLOCKED. 38 neue Befunde, davon 21 P2 und 17 P3. Alle Belegcommits und Befundverweise stimmen. Keine offenen Beanstandungen. GitHub-Commit-Patches bestätigen Register und Status trotz HTTP 403 beim direkten Dateiabruf.",
+    "repeated": "ENV-Bestand, Timeout- und Retention-Fälle, 24 Infrastruktur- und 554 Discovery-Bindungen, 52 Shell-Blöcke, Workflow-Verifikation sowie 3’233 Prometheus-Kontexte am archivierten Render.",
+    "limits": "Keine Wiederholung der Worker-Tests, vollständigen Generatorläufe, Go-Kompilation oder historischen Installationen. Keine Live-, Nova-, CI- oder Betriebsfreigabe."
+  }
 }
