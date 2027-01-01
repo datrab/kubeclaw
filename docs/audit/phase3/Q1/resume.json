@@ -590,11 +590,13 @@
       "A12-P012",
       "A03-P009",
       "A07-P005",
-      "A23-P066"
+      "A23-P066",
+      "A12-P010"
     ],
     "findings": [
       "Q003",
-      "Q005"
+      "Q005",
+      "S2-A03-P009-F01"
     ],
     "issues": [
       "DELIVERY-OUTPUTS-001"
@@ -638,11 +640,17 @@
         "oid": "50b7fbc376ee8bc2978104ea46cf5f0e7e399f21",
         "package": "A23-P066",
         "lines": "274-284"
+      },
+      {
+        "path": "skills/nova/core/test-gates/remote-result-authority.ts",
+        "oid": "8b3fbdb13bf746d7cec982425a4382f71b2fee38",
+        "package": "A12-P010",
+        "lines": "72-80,148-169"
       }
     ],
     "operation": "Modultest → Korrekturentscheidung",
     "contract": "test-gate-decision.v2 → stage-result.v2. Q2 entscheidet Evidenz. Q1 routet Ergebnis nur an das deklarierte Modul.",
-    "actual": "Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung.",
+    "actual": "Beides request_fix an Forge, execution_error und review_required blocked, cancelled bricht ab. Native Nichtfreigabe beendet vor Modell. skipped und advisory_failure erscheinen in der Evaluatorsicht positiv, kein Ersatz für Pflichtabdeckung. AC09-C aus A03-P009 und D-Zweig 152–161. completed mit outcome skipped kann ausserhalb der JUnit-Sonderregel als passed eingehen. Q2 muss die tatsächliche Ausführung vor Q1-Freigabe bestätigen.",
     "verdict": "FINDING",
     "reuse": "REFACTOR Fehlerklasse vor Routing | Fehlende Tests dürfen keine fachfremde Quelländerung auslösen.",
     "next": "Q2 gleiche Suite gegen geänderte Revision neu ausführen, Altbeleg am Summary ablehnen. Bei Coverage-Lücke Testverantwortlichen statt Forge adressieren.",
@@ -1933,7 +1941,7 @@
         "path": "docs/understand/nova-core.md",
         "oid": "50b7fbc376ee8bc2978104ea46cf5f0e7e399f21",
         "package": "A23-P066",
-        "lines": "980-1000"
+        "lines": "836-855,980-1000"
       }
     ],
     "operation": "Echo-Eskalation → Core-Wait",
@@ -1954,7 +1962,7 @@
       "K09": "PASS · Vor Modellaufruf unveränderte Cache-Einheiten R17 prüfen.",
       "K10": "PASS · Statisch fehlender Review-Wait gegen gültigen Wait bei Restbudget. Plugin-Signal gegen effektives Core-Signal.",
       "K11": "PASS · Nur normalisierter Core-Wait ist fortsetzbar",
-      "K12": "PASS · docs/understand/nova-core.md 980-1000 · nova-core.md 980–1000 bindet aktiven Wait."
+      "K12": "PASS · docs/understand/nova-core.md 836–855 bezeichnet den effektiven Core-Wait und die Grenze der Guidance korrekt."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "method": "Statischer Grenzvergleich an D. Identische Eingabe bis zum bezeichneten Zweig, keine Aussage über externe Laufwirkung.",
@@ -2158,7 +2166,7 @@
     ],
     "operation": "Standard-Lint → Zulassung der Prüfung",
     "contract": "pipeline_lint_baseline.v2. Pflichtprofil vor fachlichem Urteil validieren.",
-    "actual": "31 Tools am 04.11.2026. Ab 05.11.2026 expired on 2026-11-04. Keine Aussage über abweichendes HTTP-Profil. Fehlendes Pack bei frischer Projektion separat prüfen.",
+    "actual": "31 Tools am 04.11.2026. Ab 05.11.2026 expired on 2026-11-04. Keine Aussage über abweichendes HTTP-Profil. Fehlendes Pack bei frischer Projektion separat prüfen. Q1 führte validateLintPolicy isoliert aus, keinen vollständigen Lint- oder Auslieferungslauf.",
     "verdict": "FINDING",
     "reuse": "IMPROVE frühe Prüfung | Kein Forge-Retry wegen ungültigem Prüfprofil.",
     "next": "Q2/Q4 nach fachlicher Entscheidung aktuelle Projektionsdateien inklusive Pack prüfen, vollständiger erfolgreicher Profilladevorgang vor Dispatch.",
@@ -2235,13 +2243,13 @@
       "K03": "PASS · preflight-contract/src/stage:65-92 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
       "K04": "PASS · validate.preflight-contract liest FORGE.md für angeforderte Pfade",
       "K05": "PASS ·  Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
-      "K06": "PASS · blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
+      "K06": "PASS · Bei blocked R13, für request_fix nur deklarierte Kante R06. Fehlendes Ziel wie R10 abweisen.",
       "K07": "PASS · blocked mit preflight_contract.blueprint_missing gegen request_fix mit erstem Pfadfehler. Ohne Verstoss passed.",
-      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K08": "PASS · Ausschliesslich Aufrufgrenze stage-executor.ts 35–45. Ohne Owner oder Aktivierung kein execute. Keine Aussage zu effektiv erteilten Zielrechten, D2 offen.",
       "K09": "PASS · Kein automatisches Wiederholen nach blocked. Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
       "K10": "PASS · Statisch Lesefehler gegen lesbare Deklaration mit fehlender Pfadfreigabe",
       "K11": "PASS · Keine Quelle umschreiben, bevor ein Ziel deklariert ist.",
-      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+      "K12": "PASS · execution/README.md 20–21 bestätigt dynamische Auswahl. Export im referenzierten D-Manifest geprüft. Keine Bewertung des vollständigen Plugin-Handbuchs."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "forward": "validate.preflight-contract liest FORGE.md für angeforderte Pfade",
@@ -2303,13 +2311,13 @@
       "K03": "PASS · delivery-lint/src/stage:103-145 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
       "K04": "PASS · lint.delivery erhält optionalen Dockerfile-Pfad",
       "K05": "PASS ·  Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
-      "K06": "FINDING · null und Treffer liefern passed. Auch Lesefehler liefert request_fix mit dockerfile_unavailable.",
+      "K06": "FINDING · Bei Leseausfall droht über R06 eine unnötige Reparatur. R10 greift ohne Ziel.",
       "K07": "FINDING · null und Treffer liefern passed. Auch Lesefehler liefert request_fix mit dockerfile_unavailable.",
-      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K08": "PASS · Ausschliesslich Aufrufgrenze stage-executor.ts 35–45. Ohne Owner oder Aktivierung kein execute. Keine Aussage zu effektiv erteilten Zielrechten, D2 offen.",
       "K09": "PASS · Kein automatisches Wiederholen nach blocked. Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
       "K10": "PASS · Statisch null, lesbare passende Datei und temporärer Lesefehler",
       "K11": "FINDING · Keine ausgelassene Prüfung als produktbezogenen Erfolg zählen.",
-      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+      "K12": "PASS · execution/README.md 20–21 bestätigt dynamische Auswahl. Export im referenzierten D-Manifest geprüft. Keine Bewertung des vollständigen Plugin-Handbuchs."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "forward": "lint.delivery erhält optionalen Dockerfile-Pfad",
@@ -2371,13 +2379,13 @@
       "K03": "PASS · lint/src/stage:25-56,60-74,94-110 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
       "K04": "PASS · lint.pre-check wählt pre-check",
       "K05": "PASS ·  Vorprüfung ersetzt keinen Volltest.",
-      "K06": "PASS · tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
+      "K06": "PASS · Toolfehler sperrt R06, technischer Fehler vor Resultat unterliegt R02.",
       "K07": "PASS · tools_failed vor total_blocking. blocked statt request_fix. Ohne Fehler passed.",
-      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K08": "PASS · Ausschliesslich Aufrufgrenze stage-executor.ts 35–45. Ohne Owner oder Aktivierung kein execute. Keine Aussage zu effektiv erteilten Zielrechten, D2 offen.",
       "K09": "PASS · Kein automatisches Wiederholen nach blocked. Vorprüfung ersetzt keinen Volltest.",
       "K10": "PASS · Statisch Werkzeugfehler und gleichzeitig blockierende Treffer gegen reine Treffer",
       "K11": "PASS · Vorprüfung ersetzt keinen Volltest.",
-      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+      "K12": "PASS · execution/README.md 20–21 bestätigt dynamische Auswahl. Export im referenzierten D-Manifest geprüft. Keine Bewertung des vollständigen Plugin-Handbuchs."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "forward": "lint.pre-check wählt pre-check",
@@ -2439,13 +2447,13 @@
       "K03": "PASS · lint/src/stage:25-56,60-74,94-110 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
       "K04": "PASS · lint.full wählt full",
       "K05": "PASS ·  Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
-      "K06": "PASS · lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
+      "K06": "PASS · Bei Reparatur R06. Im Finale ohne Ziel gilt R10.",
       "K07": "PASS · lint.blocking_findings fordert request_fix. Kein Treffer und kein Toolfehler ergeben passed.",
-      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K08": "PASS · Ausschliesslich Aufrufgrenze stage-executor.ts 35–45. Ohne Owner oder Aktivierung kein execute. Keine Aussage zu effektiv erteilten Zielrechten, D2 offen.",
       "K09": "PASS · Kein automatisches Wiederholen nach blocked. Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
       "K10": "PASS · Statisch Blockierende Treffer bei erfolgreichem Werkzeug gegen fehlerfreien Report",
       "K11": "PASS · Nur für bereits geladenes Profil. R30 bleibt vorgelagert.",
-      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+      "K12": "PASS · execution/README.md 20–21 bestätigt dynamische Auswahl. Export im referenzierten D-Manifest geprüft. Keine Bewertung des vollständigen Plugin-Handbuchs."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "forward": "lint.full wählt full",
@@ -2509,13 +2517,13 @@
       "K03": "PASS · review/src/repository-audit-stage:725-770 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
       "K04": "PASS · audit.repository-review liefert Bericht und Ausführungsfakten",
       "K05": "PASS ·  Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
-      "K06": "PASS · Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
+      "K06": "PASS · Wiedereinstieg prüft einzelne Caches nach R17, sonst erneute Berechnung. Keine Rücksetzung von R02.",
       "K07": "PASS · Bericht kann mit confirmed > 0 passed sein. Integritätsfehler liefern repository_audit_incomplete.",
-      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K08": "PASS · Ausschliesslich Aufrufgrenze stage-executor.ts 35–45. Ohne Owner oder Aktivierung kein execute. Keine Aussage zu effektiv erteilten Zielrechten, D2 offen.",
       "K09": "PASS · Kein automatisches Wiederholen nach blocked. Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
       "K10": "PASS · Statisch Bestätigte Befunde mit abgeschlossenem Bericht gegen Cache-Integritätsfehler",
       "K11": "PASS · Tatsächliche Aufrufe, Wiederholungen und reservierte Kosten getrennt lesen.",
-      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+      "K12": "PASS · execution/README.md 20–21 bestätigt dynamische Auswahl. Export im referenzierten D-Manifest geprüft. Keine Bewertung des vollständigen Plugin-Handbuchs."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "forward": "audit.repository-review liefert Bericht und Ausführungsfakten",
@@ -2577,13 +2585,13 @@
       "K03": "PASS · review/src/repository-revalidation-stage:290-315,343-355 execution/stage-executor:35-52 lifecycle/reducer:75-94,104-109",
       "K04": "PASS · audit.repository-review-revalidation bindet Basis und Zielkopf",
       "K05": "PASS ·  Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
-      "K06": "PASS · Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
+      "K06": "PASS · Erneuter Versuch benötigt gültige Abstammung und Quittung. R02 ist kein Ersatz für den Herkunftsnachweis.",
       "K07": "PASS · Backlog mit Zielkopf und Digest bei passed. Integritätsfehler führen zu repository_revalidation_incomplete.",
-      "K08": "PASS · Nur aktivierte Registrierung mit geprüftem Resultatschema.",
+      "K08": "PASS · Ausschliesslich Aufrufgrenze stage-executor.ts 35–45. Ohne Owner oder Aktivierung kein execute. Keine Aussage zu effektiv erteilten Zielrechten, D2 offen.",
       "K09": "PASS · Kein automatisches Wiederholen nach blocked. Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
       "K10": "PASS · Statisch Gültige Abstammung gegen inkonsistenten Herkunftsnachweis",
       "K11": "PASS · Kein pauschaler Transfer alter Findings auf einen neuen Kopf.",
-      "K12": "PASS · execution/README.md 20–21 beschreibt dynamische Auswahl."
+      "K12": "PASS · execution/README.md 20–21 bestätigt dynamische Auswahl. Export im referenzierten D-Manifest geprüft. Keine Bewertung des vollständigen Plugin-Handbuchs."
     },
     "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
     "forward": "audit.repository-review-revalidation bindet Basis und Zielkopf",

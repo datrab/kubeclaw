@@ -16,7 +16,7 @@ P1,S1-A12-P005-F01,Kontext,Q1-G17,Fixture meldet das angeforderte Image auch bei
 P1,S1-A13-P005-F01,Kontext,Q1-R09,Eine von zwei gemeldeten Zeilen genügt bei nur einem DA-Eintrag
 P1,S1-A13-P007-F01,Kontext,Q1-R09,JUnit zählt einen alten Test im neuen Versuch
 P1,S2-A03-P004-F01,Ursache,Q1-G12,Gestaffelte Commits blockieren v3-Summary
-P1,S2-A03-P009-F01,Kontext,Q1-R09,Positives Ledger ohne ausgeführten Pflichtfall möglich
+P1,S2-A03-P009-F01,Ursache,Q1-R09,Positives Ledger ohne ausgeführten Pflichtfall möglich
 P1,S2-A04-P019-F01,Ursache,Q1-A10,Kein erneuter Dispatch bei erhaltener Historie
 P1,S2-A15-P014-F01,Kontext,Q1-R19,Effektive Gewichtung ändert sich ohne neue Evidenz
 P1,S2-A20-P013-F01,Kontext,Q1-G15,Prism-E2E kann bei ausschliesslicher Geltung der geprüften Regeln vor dem ersten Dispatch stoppen

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "AC-Q1-P4-01",
+    "priority": 1,
+    "partners": "Q5",
+    "refs": [
+      "Q1-R16",
+      "Q1-R37",
+      "Q1-R05"
+    ],
+    "pre": "Externes Schreiben und verzögertes Geschwister mit getrennten UIDs.",
+    "fault": "Nach Commit vor Receipt bzw. vor attempt.completed abbrechen.",
+    "restart": "Empfänger lesen, alten Besitzer beenden, dann Recovery.",
+    "accept": "Je eine Wirkung, keine überlappenden Writer. Ohne Beleg RECOVERY_EFFECT_OUTCOME_UNRESOLVED bzw. RECOVERY_EXTERNAL_CONTINUATION_REQUIRED."
+  },
+  {
+    "id": "AC-Q1-P4-02",
+    "priority": 1,
+    "partners": "Q2 Q5",
+    "refs": [
+      "Q1-R07",
+      "Q1-R06",
+      "Q1-G14"
+    ],
+    "pre": "Forge A, Review B und Test C danach, unabhängiges D.",
+    "fault": "Nach jedem Präfix aus B request_fix und C altem Erfolg, Reihenfolge umkehren.",
+    "restart": "Je Präfix neu öffnen und verspäteten Job C zustellen.",
+    "accept": "Keine alten Fakten in neuer Generation, D unverändert. Versuchszähler monoton. C und B vor Zusammenführung frisch."
+  },
+  {
+    "id": "AC-Q1-P4-03",
+    "priority": 1,
+    "partners": "Q2",
+    "refs": [
+      "Q1-A08",
+      "Q1-A12",
+      "Q1-R09",
+      "Q1-R21"
+    ],
+    "pre": "Freigabe und grüner Beleg für Revision 1.",
+    "fault": "Getrennt Spezifikation, Quellcommit, Suite und Eingangskante wechseln.",
+    "restart": "Alten Wait und Beleg einzeln anbieten, dann neue Bindung liefern.",
+    "accept": "Jede relevante Änderung sperrt alte Belege, fremder Aussteller abgewiesen. Nur richtige neue Kombination passiert."
+  },
+  {
+    "id": "AC-Q1-P4-04",
+    "priority": 1,
+    "partners": "Q2",
+    "refs": [
+      "Q1-G13",
+      "Q1-R09"
+    ],
+    "pre": "Zwei Module mit Fehler in A und separater ausgelassener Pflichtprüfung.",
+    "fault": "Finaltest nach Pass der Einzelstufen. Varianten completed/skipped, execution_error, missing coverage.",
+    "restart": "Module vertauschen, nach Fehler neu öffnen.",
+    "accept": "Keine Fehlfreigabe. Q2 benennt Testlücke getrennt vom Produktfehler. Eigentümer A bleibt A oder explizit ungeklärt, kein impliziter B-Auftrag."
+  },
+  {
+    "id": "AC-Q1-P4-05",
+    "priority": 1,
+    "partners": "Q4 Q5",
+    "refs": [
+      "Q1-A02",
+      "Q1-G11",
+      "Q1-G15"
+    ],
+    "pre": "Zwei isolierte Jobs, gemeinsamer Parent und verweigertes Ziel.",
+    "fault": "Nach erstem Merge vor ACK Worker verlieren.",
+    "restart": "Publizierten HEAD lesen und zweiten Merge gegen veralteten Parent anbieten.",
+    "accept": "Kein verlorener Commit, unberechtigtes Ziel unverändert, veralteter Parent erfordert Neubewertung."
+  },
+  {
+    "id": "AC-Q1-P4-06",
+    "priority": 1,
+    "partners": "Q5",
+    "refs": [
+      "Q1-R04",
+      "Q1-R08",
+      "Q1-R13",
+      "Q1-R20"
+    ],
+    "pre": "Letzter Zusatzauftrag, separates Prism needs_nova mit Beleg.",
+    "fault": "Nach Signal-Append bzw. Prism-Transaktion vor Bestätigung stoppen.",
+    "restart": "Identische und abweichende Entscheidung erneut einliefern.",
+    "accept": "Jeder Pfad verbraucht sein Budget einmal. Abweichung und altes Fence abgewiesen. Kein unbestätigter Agentenstart."
+  },
+  {
+    "id": "AC-Q1-P4-07",
+    "priority": 1,
+    "partners": "Q2 Q4",
+    "refs": [
+      "Q1-R30",
+      "Q1-R34"
+    ],
+    "pre": "Standardprofil und HTTP-Profil getrennt mit Originalpack.",
+    "fault": "Stichtag überschreiten und in zweiter Variante Pack aus Projektion entfernen.",
+    "restart": "Nach fachlich genehmigter Aktualisierung neu laden.",
+    "accept": "Keine stillschweigende Verlängerung. Vor Korrektur datierter Fehler, danach vollständiger Toolumfang am wirksamen Ziel."
+  },
+  {
+    "id": "AC-Q1-P4-08",
+    "priority": 2,
+    "partners": "Q2 Q5",
+    "refs": [
+      "Q1-G09",
+      "Q1-G10",
+      "Q1-R17",
+      "Q1-R18"
+    ],
+    "pre": "Zwei gleichwertige Slots, ch/d/h, zwei Review-Einheiten.",
+    "fault": "Langsames Geschwister, Localewechsel, dann geänderte zweite Einheit.",
+    "restart": "Cache lesen und Modellnachweis vergleichen.",
+    "accept": "Gleiche Startreihenfolge bei gleicher Kapazität, nur geänderte Einheit im Dispatch. Queuezeit, Modellaufrufe und Versuche getrennt protokolliert."
+  },
+  {
+    "id": "AC-Q1-P4-09",
+    "priority": 2,
+    "partners": "Q5 Q6",
+    "refs": [
+      "Q1-R22",
+      "Q1-R23",
+      "Q1-R24",
+      "Q1-R25",
+      "Q1-R39"
+    ],
+    "pre": "Genehmigter Ops-Testlauf plus separater Review-Supervisor.",
+    "fault": "Nach Claim vor Spawn stoppen, Heartbeat verfälscht oder Evidenzobjekt fehlt.",
+    "restart": "Besitz klären, Wiederanlauf einmal freigeben.",
+    "accept": "Keine Mehrfachausführung. Status ohne Evidenz nie als vollständige Bestätigung anzeigen. Aktiven Wait nicht über Recover pollen."
+  },
+  {
+    "id": "AC-Q1-P4-10",
+    "priority": 2,
+    "partners": "Q2 Q5",
+    "refs": [
+      "Q1-A13",
+      "Q1-A14",
+      "Q1-A15",
+      "Q1-G12"
+    ],
+    "pre": "Mehrere Modulstände, v2 und v3, jeweils Demo ein und aus.",
+    "fault": "Alte Modulrevision und abweichende Quittung vor Übergabe.",
+    "restart": "Quittung und externe Lieferung vor Neuversand prüfen.",
+    "accept": "Unklare Quittung sperrt Erfolg. Keine doppelte Demo. Ohne Demo endet der Auftrag nach gültiger Summary."
+  }
+]

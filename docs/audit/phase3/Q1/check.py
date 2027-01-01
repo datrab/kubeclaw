@@ -66,3 +66,9 @@ print(len(distinct),Counter(a['verdict'] for a in distinct),len(paths),'D-Pfade'
 print(Counter(a['scope'] for a in c.values()))
 for area in sorted({a['area'] for a in p.values()}):
  print(area,Counter(c[n]['scope'] for n in p if n.startswith(area)))
+for n,count in [('aenderungen',12),('phase4',10)]:
+ records=idx(json.loads((q/(n+'.json')).read_text()),'id')
+ assert len(records)==count and all(x['refs'] and set(x['refs'])<=set(t) for x in records.values())
+assert len(distinct)==69 and len(paths)==137 and len(t)==71
+assert len(set((a['forward_source'],a['reverse_sink'],t[a['id']]['contract']) for a in s.values()))==len(s)
+print('Abgleich bestanden')
