@@ -121,17 +121,17 @@ Restfragen,A22-P147/K08,Arbeit P1 D2,Q6-C22,Q4,"Keine Zusage zur gemeinsamen Hos
 issue-links,PCR-BUSTER-ENGINE-001,in-progress,Q6-R14,Q2,Providerprozess und ausgelagerte Capability getrennt messen und gegen Gesamtlimit halten.
 issue-links,PCR-BUSTER-ENGINE-004,partially-implemented,Q6-D18,Q5,"Restart nach Terminaleintrag ohne Stillstandsnachweis, verbliebene Arbeitskopie prüfen."
 issue-links,PCR-OBS-002,partially-implemented,Q6-C14,Q5,Retirement nach Bestätigung über alle Stores samt Cursor nachweisen.
-issue-links,IFR-21-001,in-progress,Q6-C17,Q4,Zwei saubere Builds mit gleichen Pins und SBOM vergleichen.
+issue-links,IFR-21-001,in-progress,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Zwei saubere Builds mit gleichen Pins und SBOM vergleichen."
 issue-links,IFR-29-001,open,Q6-C08,Q4,Öffentliches Beispiel ohne lokale Overrides rendern und Herkunft aller Pflichtwerte vergleichen.
-issue-links,IFR-04-001,open,Q6-C20,Q4,Zugriff und Wiederherstellung bei Ausfall des externen Kontrollwegs belegen.
-issue-links,IFR-10-001,open,Q6-C24,Q4,Pro Job Ressourcenzuordnung und Ende nach Cancel nachweisen.
-issue-links,IFR-01-001,open,Q6-C23,Q4,Leeren Host bis Restore mit vollständigen Voraussetzungen prüfen.
-issue-links,IFR-02-001,open,Q6-C22,Q4,Einzelknoten-Migration und Rückkehr bei fehlender API-Verbindung im Labor prüfen.
-issue-links,IFR-06-001,open,Q6-C17,Q4,"Persistenz, Zertifikatslaufzeit und Wiederaufnahme nach Serververlust belegen."
-issue-links,IFR-16-001,open,Q6-C20,Q4,"Anforderungen inkl. Sidecars, PVC, Buildcache und temporären Disks unter Last addieren."
+issue-links,IFR-04-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Zugriff und Wiederherstellung bei Ausfall des externen Kontrollwegs belegen."
+issue-links,IFR-10-001,open,,Q2,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Pro Job Ressourcenzuordnung und Ende nach Cancel nachweisen."
+issue-links,IFR-01-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Leeren Host bis Restore mit vollständigen Voraussetzungen prüfen."
+issue-links,IFR-02-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Einzelknoten-Migration und Rückkehr bei fehlender API-Verbindung im Labor prüfen."
+issue-links,IFR-06-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Persistenz, Zertifikatslaufzeit und Wiederaufnahme nach Serververlust belegen."
+issue-links,IFR-16-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Anforderungen inkl. Sidecars, PVC, Buildcache und temporären Disks unter Last addieren."
 issue-links,IFR-26-001,in-progress,Q6-D22,Q5,Saubere Wiederherstellung inklusive DB und Objektbezügen prüfen.
-issue-links,IFR-28-001,open,Q6-C20,Q4,Unabhängigen Wiederaufbau ohne laufenden Ops-Pod belegen.
-issue-links,GITHUB-7,open,Q6-C17,Q4,Neueste Ergebnisse den ausgewählten Digests zuordnen. Offenstatus allein beweist keinen Fehler.
+issue-links,IFR-28-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Unabhängigen Wiederaufbau ohne laufenden Ops-Pod belegen."
+issue-links,GITHUB-7,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Neueste Ergebnisse den ausgewählten Digests zuordnen. Offenstatus allein beweist keinen Fehler."
 issue-links,DOC-AP03-GITOPS-001,open,Q6-D23,Q4,"Branch, ausgewählten Commit und gesundes Ende derselben Synchronisation verbinden."
 issue-links,DOC-AP04-PREFERENCE-001,open,Q6-R21,Q3,Entscheidungsstatus klären und Score nach 0 und 180 Tagen vergleichen.
 issue-links,DOC-AP08-BOUNDARY-CHECK-001,open,Q6-D21,Q3,Aktuellen Boundaries-Check isoliert gegen Stage und Negativfall ausführen.
@@ -140,23 +140,23 @@ issue-links,DOC-AP08-RUNTIME-CHECKS-003,open,Q6-R14,Q2,"Runner, Reportadapter, B
 issue-links,DOC-AP08-PRISM-TOOL-LIMITS-004,open,Q6-R20,Q3,"Gesamtdeadline, Abbruch und maximale Antwortgrösse je Tool inklusive Gateway testen."
 issue-links,PRISM-SPIKE-BROWSER-PATH-001,open,Q6-D27,Q3,"D lokal bestätigt, 1228-Vorgabe überholt (T04-A23-P080-F02). A24-P012/K03 externe Inter-Schrift, Layout, Touch und visuelle Qualität separat abnehmen. S8 R5-T02 und R5-T03."
 issue-links,NOVA-PLATFORM-TIMEOUT-RANGE-001,open,Q6-C12,Q4,"Parser, wirksame Obergrenze und Timeout am Grenzwert prüfen."
-issue-links,CILIUM-POLICY-EMPTY-001,open,Q6-C22,Q4,Realisierte Policy und erlaubte sowie verweigerte Flüsse im isolierten Setup nachweisen.
-issue-links,PRISM-LEASE-PROFILE-001,open,Q6-R20,Q3,"Gerendertes Schema, Admission, tatsächliches Volume und Cleanup prüfen."
+issue-links,CILIUM-POLICY-EMPTY-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Realisierte Policy und erlaubte sowie verweigerte Flüsse im isolierten Setup nachweisen."
+issue-links,PRISM-LEASE-PROFILE-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Gerendertes Schema, Admission, tatsächliches Volume und Cleanup prüfen."
 issue-links,PRISM-NOVA-NOTIFICATION-001,open,Q6-C03,Q1,Vollständige Nachricht gegen Adapter und Wait-ID im Test prüfen.
 issue-links,DELIVERY-PREP-001,open,Q6-C01,Q1,Zwei verschieden benannte Repos mit gestattetem und verweigertem Zugriff vergleichen.
 issue-links,DELIVERY-E2E-001,open,Q6-C18,Q4,Freigabe-Digest bis zur extern beobachteten Funktion derselben Revision verfolgen. Offen. Lokale Spike-Proben und historische Releases ersetzen den durchgängigen Beleg nicht.
-issue-links,DELIVERY-ESO-001,in-progress,Q6-C17,Q4,Isolierte Rotation und Ablehnung fremder Secret-Referenzen belegen.
+issue-links,DELIVERY-ESO-001,in-progress,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Isolierte Rotation und Ablehnung fremder Secret-Referenzen belegen."
 issue-links,DELIVERY-APP-001,in-progress,Q6-R01,Q4,"Jede Rolle bis zum tatsächlich gewählten Broker prüfen, vor Umstellung Login entfernen."
 issue-links,DELIVERY-OBS-001,open,Q6-C04,Q5,"Retry, Pause und Resume gegen ursprünglichen Auftrag in ClawDeck abgleichen."
-issue-links,DELIVERY-BLUEPRINT-001,open,Q6-C05,Q3,Eignung zweier Blueprint-Varianten aus denselben Kriterien reproduzierbar entscheiden.
-issue-links,DELIVERY-COST-001,open,Q6-R13,Q2,Last und Leerlauf pro Dienst vor Konsolidierung vergleichen.
+issue-links,DELIVERY-BLUEPRINT-001,open,,Q1,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Eignung zweier Blueprint-Varianten aus denselben Kriterien reproduzierbar entscheiden."
+issue-links,DELIVERY-COST-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Last und Leerlauf pro Dienst vor Konsolidierung vergleichen."
 issue-links,DELIVERY-ROLES-001,open,Q6-R01,Q4,Effektive Rechte je Rolle und getrennte Identitäten mit Negativtests vergleichen.
 issue-links,DELIVERY-REFS-001,open,Q6-R23,Q1,Abruf exakt dieser Revision aus frischem Worker ohne lokales Repo nachweisen.
-issue-links,DELIVERY-CACHE-001,open,Q6-C03,Q1,"Cachetreffer, unabhängige Worktrees, Abbruch und Bereinigung getrennt testen."
+issue-links,DELIVERY-CACHE-001,open,,Q1,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Cachetreffer, unabhängige Worktrees, Abbruch und Bereinigung getrennt testen."
 issue-links,DELIVERY-OUTPUTS-001,open,Q6-R07,Q2,"Produzent, Attempt, Digest und unabhängigen Abruf beider Ergebnisse belegen."
-issue-links,DELIVERY-PARALLEL-001,open,Q6-C17,Q4,"10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast messen."
-issue-links,DELIVERY-CUTOVER-001,open,Q6-C17,Q4,"Erst nach nachgewiesener Remote-Revision, Brokerbetrieb und Rückweg Altpfade ausmustern."
-issue-links,REGISTRY-TLS-001,open,Q6-C20,Q4,Nach vertrauenswürdiger HTTPS-Verbindung und erfolgreichem Digest-Scan Ausnahme entfernen und Ablehnung unsicherer Konfiguration testen.
+issue-links,DELIVERY-PARALLEL-001,open,,Q1,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · 10-GB-Referenz mit parallelen Jobs, Platzbedarf und Cachelast messen."
+issue-links,DELIVERY-CUTOVER-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Erst nach nachgewiesener Remote-Revision, Brokerbetrieb und Rückweg Altpfade ausmustern."
+issue-links,REGISTRY-TLS-001,open,,Q4,"Eigenständiger Betriebsnachweis, keine direkte Q6-Abnahme · Nach vertrauenswürdiger HTTPS-Verbindung und erfolgreichem Digest-Scan Ausnahme entfernen und Ablehnung unsicherer Konfiguration testen."
 Empfehlungen,J27,REMOVE bedingt,Q6-D11,Q3,Pflichtrezepte erst nach wirksamer Ersatzprüfung und Aktualisierung aller Aufrufer lösen.
 Empfehlungen,L02,REMOVE bedingt,Q6-R19,Q3,Prompt-Format erst nach Abgleich aller externen Empfänger und Grössenlimits ablösen.
 Empfehlungen,L09,REMOVE bedingt,Q6-C10,Q3,Alte Suite erst nach unabhängiger Zuordnung aller Pflichtfälle und lokaler Typen ablösen.

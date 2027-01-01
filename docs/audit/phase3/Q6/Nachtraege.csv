@@ -55,7 +55,7 @@ A17-P008/K12,BLOCKED,PASS,179,,Q6-C14 Q6-D10,OpenClaw Agent Observer · R2-O · 
 A17-P014/K10,BLOCKED,FINDING,180,,Q6-C04 Q6-D14,Nova · Zustellung und Wiederanlauf · R2-O2 S1-A17-P014-F01 · node.md
 A18-P011/K07,BLOCKED,PASS,200,,,kubectl im Ops-Image · R2-B07 · Originalbericht und README.md
 A18-P016/K09,BLOCKED,PASS,213,,,Hubble-CLI im MCP-Image · runtime-r2.md · Originalbericht und README.md
-A18-P018/K06,BLOCKED,FINDING,217,,Q6-C23,tools/ops-mcp/src · S6-C01 · linux.md
+A18-P018/K06,BLOCKED,FINDING,217,,Q6-C23 Q6-D31 Q6-D32 Q6-D33 Q6-D34,tools/ops-mcp/src · S6-C01 · linux.md
 A19-P008/K12,N/A,BLOCKED,609,1,,Die Neubauanweisung gilt auch für kubectl. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build kubectl · AC-R7-REST · replay-r7.md
 A19-P028/K12,N/A,BLOCKED,610,2,,Die Neubauanweisung gilt auch für rootlesskit. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build rootlesskit · AC-R7-REST · replay-r7.md
 A19-P030/K12,N/A,BLOCKED,611,3,,Die Neubauanweisung gilt auch für shfmt. Allein der Dateityp schliesst den Dokumentationsvergleich nicht aus. Go-Build shfmt · AC-R7-REST · replay-r7.md
