@@ -1,3 +1,35 @@
+# S6 · Runde 6 · Entscheidungen vor dem Neubau
+
+**35 von 35 P1 bearbeitet. Drei PASS und zwei FINDING vorgeschlagen, 30 bleiben BLOCKED.** D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. [Versuche und Einzelurteile](replay-r6.md) · [605 Schlüssel](results.csv) · [Prüfstatus](status.json) · [Runde 5](https://github.com/datrab/kubeclaw/tree/f376754355866677ece29a72aae66fbeac23b7b2/docs/audit/phase2/parallel/S6)
+
+| Gruppe | Geprüft | PASS | FINDING | BLOCKED |
+|---|---:|---:|---:|---:|
+| HOST | 12 | 1 | 0 | 11 |
+| POOLTEST | 8 | 0 | 0 | 8 |
+| LAB | 8 | 0 | 0 | 8 |
+| PG | 4 | 2 | 2 | 0 |
+| STREAM | 2 | 0 | 0 | 2 |
+| BUILD | 1 | 0 | 0 | 1 |
+
+## Konsequenzen für D1–D6
+
+Empfehlungen für den Entwurf. Keine Freigabe zur Übernahme des Gesamtsystems.
+
+- **D1 · Besitz und Wiederholung.** A16-P002/K11 zeigt für den JSON-Empfänger je ID eine Wirkung trotz Antwortverlust. A22-P065/K06 bewahrt eine Reservierung und eine gebundene Fehlerquittung über zwei Prozessabbrüche. Diese Regressionen schützen. Eine unklare Wirkung bleibt bis zur Rücklesung offen. Vor Übernahme des Observers, der Push-Logik oder des Controllers deren eigene Unterbrechungsstellen prüfen.
+- **D2 · Identität.** Auftrag, Ausführender und Ziel getrennt festlegen. Weder ein abgewiesener Start vor der Rollenprüfung noch ein gerendertes Manifest beweist wirksame Trennung. Bei Wahl eines nativen Workers zuerst die acht Kernelproben gemeinsam auf delegiertem Linux nachholen. Für den Cluster braucht es davon getrennte Kontroll- und Empfängerbelege.
+- **D3 · Wiederherstellung.** A15-P018/K06 bestätigt Statusabgleich über PostgreSQL und HTTPS bei einer ausstehenden Entscheidung. Die echte Controllerwirkung bleibt A20-P015/K11. **S6-R6-F01** an A15-P017/K06 zeigt, dass eine vor Sicherung fehlende Datei trotz positiver SQL-Probe fehlt. Vor Freigabe aus der wiederhergestellten DB jede Referenz gegen die Objektkopie auflösen. **S6-R6-F02** an A22-P101/K06 grenzt die getestete Migration ein. 17.10 und 17.11 sowie der 18.6-Kontrolllauf bestanden, 17.12 → 18.6 scheiterte am Spaltenparameter pg_attver. Ein gemeinsames Major-Label reicht zur Freigabe nicht aus.
+- **D4 · Ereignisse.** Im Redis-Versuch enthielt auch control ein privates synthetisches Zusatzfeld. Beide Rohströme bis zur Rollenprüfung privat behandeln. Eine Diagnoseansicht braucht eine explizite Feldauswahl. Kaltstart, Neustart und Entzug getrennt abnehmen.
+- **D5 · Revisionen.** Fachliche Abhängigkeiten und Reihenfolge der Veröffentlichung getrennt modellieren. Die zusätzliche Kante im Compiler begrenzt auch bei höherem Slotlimit die Ausführung. Kosten erst mit abgestimmtem Budget und vergleichbaren Versuchsdaten beurteilen. Bei abweichender Lease-Beobachtung den ursprünglichen Stand erhalten.
+- **D6 · Abnahmehoheit.** Vor Wiederverwendung des Freigabepfads die wirksame Installation für erlaubtes und fremdes Ziel unabhängig belegen. Keine CI-Auslösung in dieser Runde.
+
+## Bilanz und Wiedereinstieg
+
+Der S6-Strang bleibt partiell. 577 Pakete, 6924 Kriterien, 605 ursprüngliche Blockaden, jetzt 67 PASS, 20 FINDING und 518 BLOCKED als S6-Vorschlag. Offen nach Priorität 32/94/114/278. Die 32 P1 enthalten A22-P134/K06 und A22-P138/K06 aus der separaten zentralen Prüfung. Ohne diese beiden verteilen sich die 30 auf D1–D6 mit 6/17/2/2/2/1. Die beiden zentralen K08- bzw. K06-Vorschläge zu P134 und P142 betreffen P2. Alle vier bleiben ausserhalb der S6-Buchung. Bei gemeinsamer Annahme der bisherigen Projektion aus 2.23.1 und dieser fünf Änderungen verbleiben rechnerisch 536 BLOCKED im Gesamtbestand, davon 514 aus S6, 21 zusätzliche aus S8 und eine zentrale. Kein Import und keine Änderung der Teamurteile.
+
+In results.csv identifiziert r6_evidence den Abschnitt in replay-r6.md. r6_previous bewahrt für jeden der 35 Schlüssel die bisherigen Werte von s6_activity, s6_evidence, proposal und reference in dieser Reihenfolge als JSON-Array. Unberührte Schlüssel haben zwei leere Zusatzfelder. Bei Fortsetzung erst D1–D6 festlegen, dann je gewähltem Adapter die verknüpfte Voraussetzung und Abnahme verwenden. Keine weitere Runde gestartet.
+
+## Archiv · bisheriger Stand bis Runde 5
+
 # S6 · Runde 5 · Was die A22-Tests für den Neubau belegen
 
 **Eine einmalige Buchung beweist keine einmalige Wirkung.** Nach SIGKILL unmittelbar nach dem zweiten Git-Commit schloss die Reparatur-Fixture erfolgreich ab. Sie hatte dabei einen dritten Quellstand erzeugt. Das Budget zeigte weiter genau eine Reparatur. Im Kontrolllauf endete die Arbeit beim zweiten Stand. Dies betrifft die getestete Fixture und ihre Wiederaufnahme. Eine entsprechende Wirkung bei allen realen Implementierungsaufträgen ist nicht belegt.
