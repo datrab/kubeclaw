@@ -1,0 +1,219 @@
+[
+  {
+    "id": "Q3-L01",
+    "owner": "Q3",
+    "ac": "AC-Q3-L01",
+    "source": "skills/nova/plugins/prism-design/src/stage.ts:10-29",
+    "target": "skills/common/plugins/operator-messaging/src/payload.ts:76-91",
+    "forward": "Stage → signal.wait → operator.request",
+    "reverse": "artifact im Operator-Payload verlangt Digest aus gelesener Architektur",
+    "contract": "stage-result.v2 / wait-request.v2. requiresDesign entscheidet vor Konfiguration. Nur der benannte Operator darf den zur Architektur passenden Auftrag lösen.",
+    "actual": "Ohne Design sofort passed und keine Artefakte. Sonst liefert die Lease die Run-ID. Nach Dispatch entstehen Wait und Nachricht mit artifact.architectureDigest.",
+    "probe": "AC15-1-N aus S6, statisch nachvollzogen. Gleiche Architektur ohne Design → null Aufrufe. Mit Design vor Publish abbrechen und t+1s wiederholen → gleicher Wait-Schlüssel, neue expiresAt statt Wiederaufnahme.",
+    "verdict": "FINDING",
+    "reuse": "IMPROVE optionalen Kurzpfad und gebundene Freigabe erhalten",
+    "risk": "Warten ohne zustellbare Nachricht",
+    "next": "P4 zweimal nach Wait abbrechen, eine persistierte Frist und eine zustellbare Nachricht prüfen. Q5 bestätigt Quittung.",
+    "findings": [
+      "S6-R01"
+    ],
+    "issues": [
+      "PRISM-NOVA-NOTIFICATION-001"
+    ],
+    "k": [
+      "PASS Stage besitzt Wahl",
+      "PASS Lease vor Eingabe",
+      "PASS artifact erlaubt",
+      "PASS kein zweiter Notify-Kanal im Zweig",
+      "FINDING Zeitwahl im Stage-Retry",
+      "FINDING neue Frist",
+      "BLOCKED Dispatchfehler zusammengefasst, Korrelation A15-P001/K07 offen",
+      "PASS Issuer und Digest geprüft",
+      "PASS 256 KiB Architekturgrenze",
+      "PASS AC15-1-N",
+      "FINDING Replay kollidiert",
+      "PASS früherer Top-Level-Verdacht durch verschachteltes Feld entkräftet"
+    ]
+  },
+  {
+    "id": "Q3-L02",
+    "owner": "Q3",
+    "ac": "AC-Q3-L02",
+    "source": "skills/prism/server/control-server.ts:775-816",
+    "target": "skills/nova/plugins/prism-design/src/archive.ts:78-88",
+    "forward": "Publikation schreibt BASELINE_V2, Dispatch 235–242 holt archivierte Bytes",
+    "reverse": "Stage 31–33 schreibt erst nach verifyBaselineArchive mit freigegebenem Digest",
+    "contract": "Baseline v1/v2. Projekt, Revision, freigegebene Prüfsumme, Dateien und Vorschau müssen zusammenpassen.",
+    "actual": "Neu v2. Vorhandene Bindung wird 600–606 wiederverwendet. Leser 22–29 akzeptiert beide Schemas mit je passender Manifestversion.",
+    "probe": "Statischer Versionsvergleich wegen gespeicherter Altbytes. Identischer Projektwert mit v1/v1 oder v2/v2 durchläuft die Schemawahl. v2 mit v1-Manifest → PRISM_ARCHIVE_MANIFEST_MISMATCH. Leere Vorschau scheitert L70.",
+    "verdict": "PASS",
+    "reuse": "KEEP doppelte Prüfung an Produzent und Importgrenze, alte Bytes lesbar halten",
+    "risk": "Bei reinem v2-Leser verlieren ältere Genehmigungen ihre Grundlage.",
+    "next": "P4 Altarchiv wiederherstellen, nach Objektablage vor INSERT stoppen, erneut publizieren und genau eine gültige Bindung mit lesbarer Vorschau prüfen. Kein Rückbau vor Bestandszählung und getestetem Rückweg.",
+    "findings": [],
+    "issues": [
+      "IFR-26-001"
+    ],
+    "k": [
+      "PASS Control publiziert, Nova prüft",
+      "PASS Archivschema bestimmt Leser",
+      "PASS CAS zu Dispatch",
+      "PASS Version verzweigt gezielt",
+      "PASS gemeinsames checksum-Modul",
+      "BLOCKED Objekt und SQL getrennt, Restore offen",
+      "PASS präziser Mismatch-Code",
+      "PASS Projektbindung lokal",
+      "PASS 4096 Dateien, 32 MiB Import",
+      "PASS Versionen statisch trennbar",
+      "PASS Leser prüft Mitglieder",
+      "N/A kein Bedienbefehl im internen Formatvergleich"
+    ]
+  },
+  {
+    "id": "Q3-L03",
+    "owner": "Q3",
+    "ac": "AC-Q3-L03",
+    "source": "skills/prism/preferences/index.ts:76-88",
+    "target": "skills/prism/control/preference-snapshot.ts:15-29",
+    "forward": "Ereignisse → Profil → persistierter Snapshot",
+    "reverse": "server/preference-prompt.mjs 1–8 liest effective mit generationId und Digest",
+    "contract": "Präferenz v1, genehmigtes Soll ohne automatischen Verfall. Projekt schlägt persönlich pro Kontext und Trait.",
+    "actual": "Genau eine Rechnung im Projektor. Snapshot notiert decay180-project-override und die Referenzzeit. Der Prompt serialisiert den Snapshot.",
+    "probe": "U01, statischer Formelnachweis für gleichen Score 1. Tag 0 ergibt 1, Tag 180 ergibt 0.5 statt 1. Persönlich deaktiviert → vor Projektion entfernt.",
+    "verdict": "FINDING",
+    "reuse": "VERIFY Zeitregel entscheiden, Herkunft und Projektvorrang erhalten",
+    "risk": "Stilles Neuberechnen entwertet alte Generationsbelege.",
+    "next": "P4 dieselbe Generation nach 180 Tagen laden, Digest unverändert, neue Generation nach beschlossener Regel testen. Q6 klärt D11.",
+    "findings": [
+      "S2-A15-P014-F01",
+      "S2-A15-P014-F02",
+      "S1-A15-P018-F01",
+      "S4-A15-P004-F01",
+      "S5-A15-P027-F02"
+    ],
+    "issues": [
+      "DOC-AP04-PREFERENCE-001"
+    ],
+    "k": [
+      "PASS Projektor rechnet",
+      "FINDING Zeit überschreibt Soll",
+      "PASS Snapshot → Prompt",
+      "PASS eine Potenzfunktion",
+      "PASS Policy versioniert",
+      "PASS Referenzzeit im Snapshot",
+      "PASS fehlender Snapshot wirft",
+      "PASS Scope vor Berechnung",
+      "BLOCKED A15-P014/K09 Historienvolumen offen",
+      "PASS 0/180 deterministisch",
+      "FINDING wirksamer Wert halbiert",
+      "FINDING docs/decisions/prism.md 103–106 nennt Konflikt"
+    ]
+  },
+  {
+    "id": "Q3-L04",
+    "owner": "Q3",
+    "ac": "AC-Q3-L04",
+    "source": "skills/prism/pipeline-adapter/index.ts:20-48",
+    "target": "skills/prism/pipeline-adapter/index.ts:50-57",
+    "forward": "Gleiche Baseline in Buster- und Forge-Projektion, kein Aufruf der zweiten aus der ersten",
+    "reverse": "Modulziel verlangt eindeutige ID, Buster liefert Zielliste. tests/pipeline-adapter.test.mts 4,25,45 sind Verbraucher.",
+    "contract": "BaselineHandoff an D, kubeclaw.visual@1 / strict-v1. Derselbe Zielschlüssel soll denselben Pfad bezeichnen.",
+    "actual": "Array behält beide, Map gewinnt zuletzt. Nur Mapper lokal belegt, kein Schluss auf produktive Verkettung.",
+    "probe": "AC-Z-L25 aus HANDOVER. Gültiger Digest, M mit allen eindeutigen IDs, a/b auf /a,/b → beide gleich. a/a → Buster beide, Forge /b. Weitere statische Gegenprobe: zwei wide-Ziele teilen dasselbe Objekt (L15–19,45).",
+    "verdict": "FINDING",
+    "reuse": "REFACTOR vor beiden Projektionen eindeutige IDs verlangen und Werte kopieren",
+    "risk": "Unterschiedliche Auftrags- und Testziele. wide ist 1440 im Plan und 1280 im Studio (app.tsx 786–792), Gleichheit fachlich offen.",
+    "next": "P4 doppelte IDs vor beiden Ausgaben ablehnen. Nach Mutation eines Ziels bleiben Peer und Folgelauf unverändert. Q2 verifiziert Manifest und tatsächliche Ausführung.",
+    "findings": [
+      "S5-A15-P013-F01",
+      "Q040",
+      "S3-A15-P026-F01"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Adapter projiziert",
+      "FINDING Map last wins",
+      "PASS beide Leser im Test",
+      "FINDING ID-Regel fehlt gemeinsam",
+      "FINDING Zieländerung trifft zwei Pfade",
+      "FINDING geteilte Referenz",
+      "PASS unbekannte ID wirft",
+      "N/A keine Rechteentscheidung im Mapper, read-only ist Metadatum",
+      "PASS Map einmal vor Zuordnung",
+      "FINDING E2E prüft uses statt Digest",
+      "FINDING Kardinalität divergiert",
+      "N/A interne Mapper, kein CLI-Default"
+    ]
+  },
+  {
+    "id": "Q3-L05",
+    "owner": "Q3",
+    "ac": "AC-Q3-L05",
+    "source": "spikes/prism/puck-adapter/src/domain.ts:80-96",
+    "target": "skills/prism/domain/index.ts:44-57",
+    "forward": "Vergleich zweier Operationsempfänger, keine Importkante",
+    "reverse": "Unveränderter Ausgangsbaum und vollständige Kinder nach Move sind am Editor beobachtbar.",
+    "contract": "node.move an D, Spike root/revision und Studio DesignDocument v1 mit baseRevision. Kein Verschieben in eigene Nachkommen.",
+    "actual": "Aktiver Vertrag prüft containsNode vor splice. Spike entfernt zuerst und hängt an den getrennten Teilbaum.",
+    "probe": "AC-Z-PUCK und Bestandstest skills/prism/tests/domain.test.mts 39–59. root(a(b),c), a nach c erhält b. a nach b → Spike nur c, aktiv Ablehnung vor Mutation. Node 24.24.0, Domain 12 Tests bestanden, AJV 8.21.0 statt Lock 8.20.0.",
+    "verdict": "FINDING",
+    "reuse": "KEEP aktiven Vorabcheck und atomare Kopie. REFACTOR Spike nur bei tatsächlicher Übernahme.",
+    "risk": "Datenverlust trotz höherer Revision",
+    "next": "P4 Move in Nachfahren vor Speicherung ablehnen, nach Neustart alter Baum samt Revision. Gültiger Move erhält Identitäten und Patches.",
+    "findings": [
+      "T02-A24-P018-F01",
+      "T02-A24-P018-F03"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Domain entscheidet",
+      "PASS baseRevision vor Mutation",
+      "PASS Studio ruft applyOperation L199",
+      "FINDING Spike weicht ab",
+      "PASS zyklische Eltern lokal verhindert",
+      "FINDING Spike verliert Teilbaum",
+      "PASS aktive Fehlermeldung",
+      "N/A reine Baumoperation ohne externen Zugriff",
+      "FINDING wiederholte Baumsuche beim Kopieren im Spike",
+      "PASS Domain 12/12 mit Versionsgrenze",
+      "FINDING Move nicht austauschbar",
+      "N/A kein Bedien- oder Promptvertrag im Baumschnitt"
+    ]
+  },
+  {
+    "id": "Q3-L06",
+    "owner": "Q3",
+    "ac": "AC-Q3-L06",
+    "source": "spikes/prism/puck-adapter/src/adapter.ts:88-95",
+    "target": "spikes/prism/puck-adapter/src/domain.ts:90-96",
+    "forward": "replace → node.props.set → Projektionsleser 29–43",
+    "reverse": "Erneut angezeigte Props stammen aus dem Merge der Domäne",
+    "contract": "Puck-Aktion an D. Identität bleibt, Ersatz und Teiländerung explizit unterscheiden.",
+    "actual": "Abweichende ID oder Typ werfen. Gleiche ID wird auf Patch abgebildet. Aktives Studio nimmt onChange und puckChangeToOperation (app.tsx 772–782, puck-adapter.ts 267–286).",
+    "probe": "AC-S8-R5-P018-REPLACE. content new ohne tone → red bleibt, mit green → green. Gegenprobe andere ID → Fehler. Keine Übertragung des Spike-Urteils auf Studio.",
+    "verdict": "FINDING",
+    "reuse": "KEEP Identitätsprüfung J33. REFACTOR Ersatzsemantik J34 und Speicherprobe U26.",
+    "risk": "Entfernte Eigenschaften erscheinen wieder, flache Kopien teilen Unterobjekte.",
+    "next": "P4 nach Speichern neu laden und vollständige Props einschliesslich Abwesenheit prüfen. ID-Wechsel darf die Revision nicht erhöhen.",
+    "findings": [
+      "T02-A24-P018-F02",
+      "T02-A24-P019-F01",
+      "Q045"
+    ],
+    "issues": [],
+    "k": [
+      "PASS Adapter übersetzt",
+      "FINDING Merge statt Ersatz",
+      "PASS Projektionsleser bekannt",
+      "PASS Studio separat",
+      "FINDING gleiche Operation für zwei Zusagen",
+      "FINDING Altwert bleibt",
+      "PASS Identitätsfehler explizit",
+      "N/A kein Fremdzugriff im In-Memory-Adapter",
+      "N/A keine externe Ressource beim einzelnen Vergleich",
+      "FINDING P019 ohne Speicherrundlauf",
+      "FINDING Patch verliert Löschabsicht",
+      "N/A kein Prompt am Spike-Übergang"
+    ]
+  }
+]
