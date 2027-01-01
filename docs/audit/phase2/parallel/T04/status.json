@@ -12,7 +12,7 @@
   "packages": [
     {
       "id": "A23-P007",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P007.md",
       "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
       "criteria": [
@@ -35,9 +35,9 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "cebf684df3623256f522d5012e684e93321b76d0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
       }
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "id": "A23-P032",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P032.md",
       "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
       "criteria": [
@@ -110,16 +110,16 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "cebf684df3623256f522d5012e684e93321b76d0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
       }
     },
     {
       "id": "A23-P039",
       "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P039.md",
-      "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
+      "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
       "criteria": [
         "PASS",
         "FINDING",
@@ -147,7 +147,7 @@
     },
     {
       "id": "A23-P047",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P047.md",
       "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
       "criteria": [
@@ -170,14 +170,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "cebf684df3623256f522d5012e684e93321b76d0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
       }
     },
     {
       "id": "A23-P049",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P049.md",
       "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
       "criteria": [
@@ -200,14 +200,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "cebf684df3623256f522d5012e684e93321b76d0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
       }
     },
     {
       "id": "A23-P056",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P056.md",
       "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
       "criteria": [
@@ -230,14 +230,14 @@
       ],
       "review": {
         "reviewer": "review",
-        "commit": null,
-        "result": "PENDING_REVIEW",
-        "scope": "D, Bericht, Register und Gegenproben"
+        "commit": "cebf684df3623256f522d5012e684e93321b76d0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
       }
     },
     {
       "id": "A23-P065",
-      "status": "PENDING_REVIEW",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T04/A23-P065.md",
       "evidence_commit": "cebf684df3623256f522d5012e684e93321b76d0",
       "criteria": [
@@ -260,39 +260,69 @@
       ],
       "review": {
         "reviewer": "review",
+        "commit": "cebf684df3623256f522d5012e684e93321b76d0",
+        "result": "CROSS_CHECKED",
+        "scope": "Gruppe 1: D, OIDs und Kriterien. Wiederholt Archivdigests, Inhalte, Vendorfixture, Nova-Katalog ENOENT, SDK terminalOnly/1024/1025, Cachegrenzen, GitOps-Quelle, Archiv-JSON und drei Netztests. Keine komplette synthetische Helm-, historische Link-, SDK-, Reader-, Supervisor-, Git- oder Live-Wiederholung."
+      }
+    },
+    {
+      "id": "A23-P068",
+      "status": "PENDING_REVIEW",
+      "report": "docs/audit/phase2/parallel/T04/A23-P068.md",
+      "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P068.md"
+      ],
+      "review": {
+        "reviewer": "review",
         "commit": null,
         "result": "PENDING_REVIEW",
         "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
-      "id": "A23-P068",
-      "status": "OPEN",
-      "report": "docs/audit/phase2/parallel/T04/A23-P068.md",
-      "evidence_commit": null,
-      "criteria": [],
-      "blocked": [],
-      "restfragen": [],
-      "review": {
-        "reviewer": "review",
-        "commit": null,
-        "result": null,
-        "scope": null
-      }
-    },
-    {
       "id": "A23-P080",
-      "status": "IN_PROGRESS",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P080.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+      "criteria": [
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P080.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
@@ -312,17 +342,32 @@
     },
     {
       "id": "A23-P082",
-      "status": "OPEN",
+      "status": "PENDING_REVIEW",
       "report": "docs/audit/phase2/parallel/T04/A23-P082.md",
-      "evidence_commit": null,
-      "criteria": [],
+      "evidence_commit": "fba6379645aa7a14c27aea615706dbda794a5325",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
+      "restfragen": [
+        "Grenzen und Abnahme gemäss A23-P082.md"
+      ],
       "review": {
         "reviewer": "review",
         "commit": null,
-        "result": null,
-        "scope": null
+        "result": "PENDING_REVIEW",
+        "scope": "D, Bericht, Register und Gegenproben"
       }
     },
     {
