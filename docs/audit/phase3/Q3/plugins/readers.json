@@ -1,0 +1,940 @@
+[
+  {
+    "key": "kubeclaw.api-flow:flow",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.api-flow@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.axe:axe",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.axe@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.container-build:buildkit",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.container-build@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.container-build:image-manifest",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.image-manifest@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.coverage-budget:lcov",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.coverage-budget@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.demo-auth-smoke:session",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.demo-auth-smoke@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.direct-command:command",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.direct-command@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.http:request",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.http@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.junit-report:junit",
+    "transfer": "Q3-P11",
+    "reader": "skills/buster/engine/test-gates/runner.ts:1481-1496",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "junit:v1",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.kubernetes-fixture:deployment",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.kubernetes-fixture@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.lighthouse:lighthouse",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.lighthouse@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.openapi:operations",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.openapi@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.playwright:playwright",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.playwright@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.security-providers:headers",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.security-headers@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.security-providers:dependency-trivy",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.dependency-scan-trivy@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.security-providers:image-trivy",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.image-scan-trivy@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.security-providers:kubernetes-policy",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.kubernetes-policy-security@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.security-providers:kubernetes-runtime",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.kubernetes-runtime-security@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.size-budget:artifact",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.size-budget@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.tailscale-exposure:exposure",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.tailscale-exposure@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.visual:visual",
+    "transfer": "Q3-P10",
+    "reader": "skills/buster/engine/test-gates/runner.ts:319-333",
+    "readerOid": "aa15fa6565a1cf18065f85f6138af5c2a4894911",
+    "readerPackage": "A12-P008",
+    "lookup": "kubeclaw.visual@1",
+    "providers": null
+  },
+  {
+    "key": "kubeclaw.agent-observability:ingester",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/telemetry/observer-delivery.ts:15-35",
+    "readerOid": "bd0ccabd60facff46fdbf6c13631a4010f87c5e4",
+    "readerPackage": "A17-P014",
+    "lookup": "kubeclaw.agent-observability:ingester",
+    "providers": {
+      "telemetry.emit": [
+        "kubeclaw.redis-transport:telemetry",
+        "kubeclaw.telemetry-store:telemetry"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.agent-observability:evidence",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/telemetry/observer-delivery.ts:15-35",
+    "readerOid": "bd0ccabd60facff46fdbf6c13631a4010f87c5e4",
+    "readerPackage": "A17-P014",
+    "lookup": "kubeclaw.agent-observability:evidence",
+    "providers": {
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.artifact-store:artifact-store",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.artifact-store:artifact-store",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.command-runner:command",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.command-runner:command",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.git-workspace:git",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.git-workspace:git",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.network-http:http",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.network-http:http",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.notification-observer:notifications",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/telemetry/observer-delivery.ts:15-35",
+    "readerOid": "bd0ccabd60facff46fdbf6c13631a4010f87c5e4",
+    "readerPackage": "A17-P014",
+    "lookup": "kubeclaw.notification-observer:notifications",
+    "providers": {
+      "operator.request": [
+        "kubeclaw.operator-messaging:operator"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.notification-observer:preview-delivery",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/telemetry/observer-delivery.ts:15-35",
+    "readerOid": "bd0ccabd60facff46fdbf6c13631a4010f87c5e4",
+    "readerPackage": "A17-P014",
+    "lookup": "kubeclaw.notification-observer:preview-delivery",
+    "providers": {
+      "operator.request": [
+        "kubeclaw.operator-messaging:operator"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.openclaw-agent-events:source",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.openclaw-agent-events:source",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.operator-messaging:operator",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.operator-messaging:operator",
+    "providers": {
+      "network.http": [
+        "kubeclaw.network-http:http"
+      ],
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.redis-transport:publisher",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.redis-transport:publisher",
+    "providers": {
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.redis-transport:telemetry",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.redis-transport:telemetry",
+    "providers": {
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.runtime-dispatch:runtime",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.runtime-dispatch:runtime",
+    "providers": {
+      "network.http": [
+        "kubeclaw.network-http:http"
+      ],
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.runtime-dispatch:openclaw",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.runtime-dispatch:openclaw",
+    "providers": {
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "network.http": [
+        "kubeclaw.network-http:http"
+      ],
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.secret-resolver:secrets",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.secret-resolver:secrets",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.state-store:state",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.state-store:state",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.telemetry-observer:telemetry",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/telemetry/observer-delivery.ts:15-35",
+    "readerOid": "bd0ccabd60facff46fdbf6c13631a4010f87c5e4",
+    "readerPackage": "A17-P014",
+    "lookup": "kubeclaw.telemetry-observer:telemetry",
+    "providers": {
+      "telemetry.emit": [
+        "kubeclaw.redis-transport:telemetry",
+        "kubeclaw.telemetry-store:telemetry"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.telemetry-store:telemetry",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.telemetry-store:telemetry",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.transport-publisher:publisher",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.transport-publisher:publisher",
+    "providers": {
+      "network.http": [
+        "kubeclaw.network-http:http"
+      ],
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.wait-store:waits",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.wait-store:waits",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.architecture-validator:architecture",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.validate.architecture",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.blueprint-sync:sync",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.generate.blueprint-sync",
+    "providers": {
+      "git.sync": [
+        "kubeclaw.git-workspace:git"
+      ],
+      "git.commit": [
+        "kubeclaw.git-workspace:git"
+      ],
+      "state.append": [
+        "kubeclaw.state-store:state"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.buster-quality-gate:quality",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.test.quality-evaluation",
+    "providers": {
+      "test.plan.execute": [
+        "kubeclaw.remote-test-gate:plan"
+      ],
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.case-study:case-study",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.report.case-study",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "report.evidence.read": [
+        "kubeclaw.pipeline-review:evidence"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.delivery-lint:delivery-lint",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.lint.delivery",
+    "providers": {
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.demo-handoff:candidate",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.demo.candidate",
+    "providers": {
+      "test.plan.evidence": [
+        "kubeclaw.remote-test-gate:evidence"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.demo-handoff:delivery",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.demo.delivery",
+    "providers": {
+      "demo.handoff": [
+        "kubeclaw.demo-handoff:handoff"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.demo-handoff:ready",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.demo.ready",
+    "providers": {
+      "demo.handoff": [
+        "kubeclaw.demo-handoff:handoff"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.demo-handoff:handoff",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.demo-handoff:handoff",
+    "providers": {
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "test.plan.evidence": [
+        "kubeclaw.remote-test-gate:evidence"
+      ],
+      "operator.request": [
+        "kubeclaw.operator-messaging:operator"
+      ],
+      "operator.receipt": [
+        "kubeclaw.operator-messaging:operator"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.human-approval:approval",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.decision.human-approval",
+    "providers": {
+      "operator.request": [
+        "kubeclaw.operator-messaging:operator"
+      ],
+      "signal.wait": [
+        "kubeclaw.wait-store:waits"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.human-approval:architecture-approval",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.decision.architecture-approval",
+    "providers": {
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "operator.request": [
+        "kubeclaw.operator-messaging:operator"
+      ],
+      "signal.wait": [
+        "kubeclaw.wait-store:waits"
+      ],
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.implementation-agent:implementation",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.agent.implementation",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "git.workspace.create": [
+        "kubeclaw.git-workspace:git"
+      ],
+      "git.workspace.remove": [
+        "kubeclaw.git-workspace:git"
+      ],
+      "git.commit": [
+        "kubeclaw.git-workspace:git"
+      ],
+      "git.merge": [
+        "kubeclaw.git-workspace:git"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.lint:pre-check",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.lint.pre-check",
+    "providers": {
+      "lint.execute": [
+        "kubeclaw.lint:executor"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.lint:full",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.lint.full",
+    "providers": {
+      "lint.execute": [
+        "kubeclaw.lint:executor"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.lint:executor",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.lint:executor",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.pipeline-review:review",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.report.pipeline-review",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "report.evidence.read": [
+        "kubeclaw.pipeline-review:evidence"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.pipeline-review:evidence",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.pipeline-review:evidence",
+    "providers": {
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.preflight-contract:validate",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.validate.preflight-contract",
+    "providers": {
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.preflight-contract:source",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.validate.source-preflight",
+    "providers": {
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.prism-design:design",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.design.prism",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "operator.request": [
+        "kubeclaw.operator-messaging:operator"
+      ],
+      "signal.wait": [
+        "kubeclaw.wait-store:waits"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.project-summary:summary",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.report.project-summary",
+    "providers": {
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.remote-test-gate:plan",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.remote-test-gate:plan",
+    "providers": {
+      "secrets.read": [
+        "kubeclaw.secret-resolver:secrets"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.remote-test-gate:evidence",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.remote-test-gate:evidence",
+    "providers": {
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.repository-adapter:repository",
+    "transfer": "Q3-P05",
+    "reader": "skills/nova/core/execution/adapter-startup.ts:35-58",
+    "readerOid": "7c79ce675992d47b2dab22d7ac011f82ccd83468",
+    "readerPackage": "A08-P001",
+    "lookup": "kubeclaw.repository-adapter:repository",
+    "providers": {}
+  },
+  {
+    "key": "kubeclaw.review:review",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.decision.review",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.review:repository-audit",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.audit.repository-review",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  },
+  {
+    "key": "kubeclaw.review:repository-revalidation",
+    "transfer": "Q3-P03",
+    "reader": "skills/nova/core/execution/stage-executor.ts:35-52",
+    "readerOid": "be58e5b409f65f2cd945d71b661e670d7f917ac9",
+    "readerPackage": "A08-P003",
+    "lookup": "kubeclaw.audit.repository-review-revalidation",
+    "providers": {
+      "runtime.dispatch": [
+        "kubeclaw.runtime-dispatch:runtime",
+        "kubeclaw.runtime-dispatch:openclaw"
+      ],
+      "git.repository.read": [
+        "kubeclaw.repository-adapter:repository"
+      ],
+      "artifacts.read": [
+        "kubeclaw.artifact-store:artifact-store"
+      ],
+      "artifacts.write": [
+        "kubeclaw.artifact-store:artifact-store"
+      ]
+    }
+  }
+]
