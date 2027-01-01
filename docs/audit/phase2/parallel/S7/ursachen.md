@@ -270,7 +270,7 @@ R3S1/A10-P001.md:13–17 S1-A10-P001-F01 · R3S3/A10-P002.md:45–47 S3-A10-P002
 
 **Vorschlag.** J10 und P06 brauchen getrennte Status für Prozess, Protokoll und Fachentscheidung. Verbotenen Callback zählen und Ablehnungsgrund prüfen, bei Transportfehler keine fachliche Reparatur starten. Schutz vor ready ohne Checks erhalten.
 
-**Abnahme und Rückweg.** AC-P004-01/02 um die vollständige Statusmatrix und Parsefehler ergänzen, dann, AC-94-B mit Timeout und PROJECT_TEXT_REQUIRED:review.agent sowie AC-139-3 mit Callbackzähler wiederholen. Nur benannte Ablehnung und null Aufrufe gelten. Alte untypisierte Resultate gesperrt anzeigen.
+**Abnahme und Rückweg.** AC-P004-01/02 um die vollständige Statusmatrix und Parsefehler ergänzen, dann AC-94-B mit Timeout und PROJECT_TEXT_REQUIRED:review.agent sowie AC-139-3 mit Callbackzähler wiederholen. Nur benannte Ablehnung und null Aufrufe gelten. Alte untypisierte Resultate gesperrt anzeigen.
 
 ## U15 · Frische, Konsistenz und Bedeutung eines Testberichts
 
