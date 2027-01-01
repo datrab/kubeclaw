@@ -1,0 +1,41 @@
+{
+  "strand": "T01",
+  "assignment": "docs/audit/phase2/auftraege/A23.md",
+  "base": "335499849f334ece2cc4fdedddeca1f32778e30e",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t01",
+  "predecessors": "297/297 gemäss AC41-01, main 09a8fe8d separat",
+  "packages": [
+    {
+      "id": "A23-P041",
+      "status": "CROSS_CHECKED",
+      "report": "docs/audit/phase2/parallel/T01/A23-P041.md",
+      "evidence_commit": "706e4357d1b8b7c080ac320a034a06636daf66dd",
+      "criteria": [
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "remaining_questions": [
+        "Aktualisierung der Feld- und Bindungsbelege gemäss F01–F05. Keine Live-Qualifikation."
+      ],
+      "review": {
+        "reviewer": "review",
+        "commit": "706e4357d1b8b7c080ac320a034a06636daf66dd",
+        "result": "CROSS_CHECKED",
+        "scope": "Alle fünf Belegdateien, 106 Matrixzeilen, 10’316 Verweise, H/D, AX41, Buster-Beispiel und Ressourcen einschliesslich Fehlerfällen, Bundle-Auswahl, Helm-Typunterschied, Rollenverweigerung, LiteLLM-Override, Processor-Gleichheit, 144 statt 93 Boolesche Einträge, URL-Summen und beide Reader-Gegenproben direkt am Renderer. K01 und K10 PASS, übrige zehn FINDING, fünf Befunde. Keine Beanstandung. Nicht vollständig wiederholt wurden 213-Seiten-Lauf, Helm-Profilserie, Authority-Hashes, Inventargenerierung und API-Zeilennachweise."
+      }
+    }
+  ],
+  "next": "Unabhängige Gesamtprüfung am Statuscommit"
+}
