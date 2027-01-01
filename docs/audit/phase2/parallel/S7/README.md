@@ -1,5 +1,56 @@
 # S7 · Architektur und Konsistenz auf D
 
+## Runde 4 · Übernahmeprüfung am 01.01.2027
+
+**Wichtigster Befund für den Neubau.** Eine bestandene Prüfung kann die falsche Arbeitsmenge bestätigen. Prism übergibt bei doppelter Ziel-ID zwei Pfade an Buster und nur den letzten an Forge (L25). Im Beispiel werden zwei Entscheidungen derselben Stage akzeptiert (P22). Der Reader akzeptiert bei leerer Sollangabe null Seiten (U19). Das sind drei unterschiedliche Ursachen. In allen drei Fällen muss der Abnahmetest seine Erwartung unabhängig vom erzeugten Ergebnis kennen.
+
+| Stand | Pakete | Pfade | parallele IDs | P1 | ursprüngliche BLOCKED | betroffene Pakete |
+|---|---:|---:|---:|---:|---:|---:|
+| Runden 1–3 | 577 | 3328 | 838 | 76 | 605 | 300 |
+| A23 | 133 | 457 | 219 | 3 | 2 | 2 |
+| Gesamt | 710 | 3785 | 1057 | 79 | 607 | 302 |
+
+**1058 zugeordnete IDs** einschliesslich der zusätzlichen zentralen Q039. Keine Zahl unabhängiger Defekte. **117 Empfehlungen** aus 85 unveränderten und 32 neuen Vorschlägen. 19 KEEP, 39 IMPROVE, 38 REFACTOR, 2 REWRITE, 5 bedingte REMOVE und 14 VERIFY. Die folgenden älteren Abschnitte dokumentieren jeweils ihren damaligen Stand.
+
+### Was bei einer Übernahme zuerst zu sichern wäre
+
+1. **Daten und Wiederanlauf.** Alle drei A23-P1 betreffen Bedienung oder Datenverlust. P029/F03 in [J22](architektur.md) trennt einen Abbruch von erfolgreichem Rückbau und verlangt eine Eigentumsprüfung je PVC. P051/F01 und P064/F01 in J23 verlangen gemeinsam Frist, Quittung, konsistenten Restore und Weiterführung der Sammlung. [P18 und P21](uebergaben.md) ergänzen den ENV-Vertrag und den Stop vor Adapterstart. Das Beispiel bad in P18 betrifft AGENT_HELM_TIMEOUT. Für J23 ist die Dreierprobe entscheidend. Neustart vor ACK, nach ACK und während Löschung muss je genau den erwarteten Bestand ergeben.
+2. **Bewährte Funktion.** [L22 und L24](legacy.md) bewahren die rechtearme Registrierung und die Effektquittung. J21 und J24 sichern Graphrekonstruktion und abgestufte Zustellung. P19 und P20 erhalten Budget und Antwortmodi. Bei einer Migration die jeweilige Negativprobe zusammen mit dem Positivfall portieren. Eine Liste nach Berechtigungen allein würde einen aktiven Provider verlieren. Eine Datei als universelle Ergebnisbedingung würde den Terminalmodus beschädigen.
+3. **Dokumentation und Diagnose.** [U19–22 und D13–15](ursachen.md) unterscheiden Reader, unabhängige Zusatzprüfungen, Statusprojektion und historische Generatoren. R4C phase2/2.2.1.md AC24-L liefert Routen als bestehendes Soll. AC-Q039 aus phase2/2.23.1.md betrifft externe Quellziele. Beide Richtungen testen. Nur die in L20 und J27 eingegrenzten Pflichten zur Ablösung vorschlagen. Externe Nutzung, Parität und Rückweg bleiben Voraussetzung.
+
+### Gegenprobe zum Zielbild
+
+Anknüpfend an J01–20 und P14–17 eine zusätzliche Prüffunktion mit eigenen Verträgen, Beispiel und Tests in einer isolierten Kopie erproben. Nova würde den bisherigen Graphen mit Revision, Zielmenge und Versuch festhalten. Forge setzt den freigegebenen Funktionsvertrag einschliesslich Unit-Tests um. Echo beurteilt die Änderung je Anforderung. Buster erhält unverändertes Soll und prüft das beobachtbare Ergebnis von aussen. Kein Prüfer übernimmt den Erfolg eines anderen als Beweis. Diese Rollenverteilung ist eine Prüfhypothese.
+
+- **Änderung im Lauf.** Zweiten unabhängigen Zweig einfügen, danach eine Abhängigkeit ändern. Frühere Versuche bleiben lesbar. Ein veralteter Vorgänger, doppelte Ziel-ID oder Zyklus sperrt den Wechsel. Betroffene Freigaben müssen neu nachgewiesen werden. Kein erneuter Versand eines bereits quittierten Effekts. Bei Unterbrechung vor dem Wechsel muss der alte Stand vollständig rekonstruierbar bleiben. Simultane Schreibbereiche und echte Parallelität sind offen.
+- **Verantwortung.** Je Feature eine zuständige Stelle für Schema, Semantik und Fehler (SOLID). Versionsauswahl und gemeinsam benötigte Identitätsprüfung einmal definieren (DRY). Keine Vereinheitlichung fachlich verschiedener Normalisierer. Für optionale Beiträge die Grundfunktion ohne Registrierung nachweisen. Nur bei belegtem Isolations- oder Lastbedarf eine zusätzliche Prozessgrenze untersuchen (KISS, YAGNI). Zahl fremder Codeänderungen, Dienste, Prüfzeit und Speicher messen. Neue Funktionen sollen ohne fachliche Fallunterscheidung im Core auskommen.
+- **Agentenwartung.** Ein Agent ohne Verlauf muss Quelle, aktive Auswahl, Ziel, Test und Fehlerreaktion aus dem Feature finden. Deterministisch prüfbar sind Mengen, Pins, Digests, Fristen, Berechtigungsentscheidung nach gegebener Regel und Versuchszustand. Widersprüche im Soll und fachliche Auswirkung einer Änderung benötigen Beurteilung. Ungeklärte Fälle mit Beleg und eigener Entscheidung offenlassen. Keine automatische Rückkehr zu Legacy-Pfaden.
+
+### S7-AC17 · Umfang und Reproduktion
+
+Auftrag R4A, Zentrale R4C, Produkt D, Ausgang c7e1a578a24b25b354b1e780207fe8ce49a8fe7e. Vollständige Pins in [revisionen.csv](revisionen.csv). R4Tnn steht für docs/audit/phase2/parallel/Tnn/ am jeweiligen A23-Pin aus HANDOVER.md. README, CHECKLIST, HANDOVER, progress.json, delta, 2.2.1, 2.23.1 und Register unter docs/audit an R4C. Phase 1 Abschnitte 1, 2, 5, 7, 9 und 10 dienen als Kontext. Frühere Prüffragen und issue-links.csv sind keine aktuellen Laufbelege. main 09a8fe8d und Nachlauf sind ausgenommen. Keine A24-Pakete, keine zentralen Änderungen.
+
+| Arbeit | Pakete | Dateien | Einheiten | Zeilen | Team-IDs | Empfehlungen |
+|---|---:|---:|---:|---:|---:|---|
+| A · T01–03 | 14 | 31 | 221 | 325229 | 28 | L19–26 |
+| B · T04–06 | 50 | 164 | 99 | 141814 | 77 | J21–30 |
+| Hauptagent · T07–10 | 69 | 262 | 127 | 135808 | 114 | P18–24, U19–22, D13–15 |
+| Gesamt | 133 | 457 | 447 | 602851 | 219 | 32 |
+
+Nur der Hauptagent schreibt. Dritter Agent review prüft unabhängig. Die temporäre Ausführungsumgebung fiel zwischenzeitlich aus. Die Arbeitskopie wurde aus den gepinnten Abrufen neu aufgebaut. Kein Prüfer ausgefallen. Keine Live-, CI-, Nova- oder Deploymentausführung.
+
+**Reproduktion mit GitHub fetch_file und Python 3.12.16 (csv.DictReader, json.loads, Counter).** Aus R4C packages.csv und inventory.csv nur area=A23 wählen. T01–10 an den Statuspins über id bzw. path verbunden auf Eindeutigkeit, Paket, Anzahl, Zeilen, Bytes der Pfade, Blöcke, OID und Modus vergleichen. Pro Pfad fetch_file(ref=D,start_line=1,end_line=1) und die zurückgegebene gesamte Blob-SHA vergleichen, für Archive Base64 verwenden. Alle 457 stimmen, Modus 100644 in beiden Inventaren. Der Dateiabruf selbst liefert keinen Modus. Die vollständige Inhaltsprüfung der 602851 Zeilen stammt aus den fixierten Fachberichten. Keine erneute Vollausführung aller Ursprungstests.
+
+Pro Statusobjekt status und review.result CROSS_CHECKED sowie review.commit gleich evidence_commit verlangen. Bericht an beiden Revisionen textgleich vergleichen, sämtliche Inventar-OIDs im Bericht suchen und zwölf criteria zählen. 133/133 gleich, 457 OID-Bezüge, 1596 Kriterien mit 896 PASS, 694 FINDING, 2 BLOCKED und 4 N/A. Keine Umeinstufung. P126/K11 und P129/K11 getrennt in U21 und L26. Die 607 ursprünglichen Sperren aus [nachweise.csv](nachweise.csv) zählen die K-Schlüssel einschliesslich früherer Berichtsauswertungen. Die historische Statusspalte in abdeckung.csv allein ist dafür unvollständig. Keine Verrechnung laufender S6/S8-Vorschläge.
+
+**Leseschlüssel.** [abdeckung.csv](abdeckung.csv) nutzt für A23 die Paketzeile in R4C, das gesamte Statusobjekt mit Klammern, den vollständigen Bericht und die Zeilen der Teamregister. Die historische Spalte R2_R3_Berichtszeile_FremdID führt für A23 auch explizite Verweise auf bekannte fremde Pakete an R4C (73 Berichte, 61 verschiedene IDs). Kontext allein bestätigt keine gemeinsame Ursache. 15 Pakete ohne eigene T-ID sind in den Funktionsabschnitten genannt. [zuordnung.csv](zuordnung.csv) bewahrt je Team-ID Originalpriorität, Originalstatus und fachlichen Bezug. Ausnahme Q039 direkt aus R4C findings.csv:1095. T03-A23-P106-F04 ursprünglich P4, zentral P3. Keine zweite Buchung normalisierter Quellen.
+
+**Drei weitere zentrale A23-Bezüge** bleiben als Kontext in R4C findings.csv:9,10,17. Q008 wird durch P043-A bestätigt, dependsOn erwartet Modulschlüssel. Q009 in P014-D demonstriert den Ablauf der Beispieldaten am Folgetag, keinen Validatorfehler. Q016 in P012 ist durch contracts.md:11–14 historisch eingeordnet. Der fehlende separate Observer-Befehl ändert diese Einordnung nicht.
+
+---
+
+## Historischer Stand bis Runde 3
+
 **Runde 3 · Welche Funktion darf ein neuer Core nicht verlieren?** Bei einer Wiederaufnahme muss sich feststellen lassen, für welchen Arbeitsstand eine Freigabe erteilt wurde. In den lokalen Tests blieb ein Beschluss an seine Wait-ID gebunden (P14). Dagegen kann ein in sich stimmiger Bericht eines anderen Laufs eine lokale Prüfung bestehen (U17). Die unabhängige Abnahme braucht daher neben dem Bericht ein vorab festgelegtes Soll. Die dynamische Änderung eines laufenden Graphen bleibt offen (P15).
 
 **Entscheidungsbedarf aus Runde 2.** Nova benötigt eine belastbare Zuordnung zwischen Modulstand, Integrationsstand und Prüfergebnis (J10–J13). Beim Rückweg fehlt runtime-code.json in der Stagingliste (U10, AC11). Die 306 gespeicherten Rollenmanifeste sind bytegenau ihren Quittungen zugeordnet. Ältere Pfade bleiben teils aktive Quellen. Vor jeder Bereinigung sind Rückkehrziele und Abhängigkeiten je Rolle zu klären (L10–L12, AC10).
