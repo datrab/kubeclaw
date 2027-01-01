@@ -34,23 +34,63 @@
   "packages": [
     {
       "id": "A23-P014",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P014.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Tutorialrevision neu qualifizieren"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "d69889492852e76cd50167a62f570bd5622ff52a",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Kriterien, 18 OIDs, 3 Einheiten. Checkout-Fehlpfade an beiden Pins, Parser positiv/negativ, Prism-Test und fehlendes drittes Tool, Stage 2/2, Standard-Journey inkl. Reopen, Drain-Fehler und Cleanup, Workflow-Tabelle 16 gegen 13 samt Spaltendeltas und drei Null-Drift-Prüfungen. Nicht alle Anker, Lint-Tageswechsel, Subscription- und Marker-Mutation wiederholt."
+      },
+      "evidence_commit": "d69889492852e76cd50167a62f570bd5622ff52a"
     },
     {
       "id": "A23-P017",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P017.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Fristen für Rollentests"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "d69889492852e76cd50167a62f570bd5622ff52a",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Kriterien, 18 OIDs, 3 Einheiten. Checkout-Fehlpfade an beiden Pins, Parser positiv/negativ, Prism-Test und fehlendes drittes Tool, Stage 2/2, Standard-Journey inkl. Reopen, Drain-Fehler und Cleanup, Workflow-Tabelle 16 gegen 13 samt Spaltendeltas und drei Null-Drift-Prüfungen. Nicht alle Anker, Lint-Tageswechsel, Subscription- und Marker-Mutation wiederholt."
+      },
+      "evidence_commit": "d69889492852e76cd50167a62f570bd5622ff52a"
     },
     {
       "id": "A23-P043",
@@ -64,13 +104,33 @@
     },
     {
       "id": "A23-P050",
-      "status": "OPEN",
+      "status": "CROSS_CHECKED",
       "report": "docs/audit/phase2/parallel/T06/A23-P050.md",
-      "criteria": [],
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
       "blocked": [],
-      "restfragen": [],
-      "review": null,
-      "evidence_commit": null
+      "restfragen": [
+        "Workflow-Snapshot nachführen"
+      ],
+      "review": {
+        "reviewer": "qa · unabhängiger T06-Prüfer",
+        "commit": "d69889492852e76cd50167a62f570bd5622ff52a",
+        "result": "CROSS_CHECKED",
+        "scope": "36 Kriterien, 18 OIDs, 3 Einheiten. Checkout-Fehlpfade an beiden Pins, Parser positiv/negativ, Prism-Test und fehlendes drittes Tool, Stage 2/2, Standard-Journey inkl. Reopen, Drain-Fehler und Cleanup, Workflow-Tabelle 16 gegen 13 samt Spaltendeltas und drei Null-Drift-Prüfungen. Nicht alle Anker, Lint-Tageswechsel, Subscription- und Marker-Mutation wiederholt."
+      },
+      "evidence_commit": "d69889492852e76cd50167a62f570bd5622ff52a"
     },
     {
       "id": "A23-P060",
@@ -285,7 +345,7 @@
   ],
   "next_step": "Offene Pakete bearbeiten und gegenprüfen",
   "counts": {
-    "PASS": 24,
-    "FINDING": 24
+    "PASS": 52,
+    "FINDING": 32
   }
 }
