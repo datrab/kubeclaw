@@ -1,0 +1,254 @@
+{
+  "team": "T03",
+  "assignment": "A23 @ 335499849f334ece2cc4fdedddeca1f32778e30e",
+  "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9",
+  "branch": "audit/p2-a23-t03",
+  "main": "09a8fe8d2d75a5148c74cba195b39fff7728d0c5 separat, keine Übertragung",
+  "gate": "A23-Pins: 577 eindeutige CROSS_CHECKED mit review.result und review.commit=evidence_commit. Vorgänger 297/297 inkl. 2 zentral REVIEWED. S6–8 separat. Keine Betriebsfreigabe.",
+  "packages": [
+    {
+      "id": "A23-P027",
+      "status": "IN_PROGRESS",
+      "report": "A23-P027.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P028",
+      "status": "IN_PROGRESS",
+      "report": "A23-P028.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P035",
+      "status": "IN_PROGRESS",
+      "report": "A23-P035.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P040",
+      "status": "CROSS_CHECKED",
+      "report": "A23-P040.md",
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "FINDING"
+      ],
+      "blocked": [],
+      "open_questions": [
+        "**IMPROVE** Begriffspaar lokal schärfen. KEEP für Fehler-/Ungewissheits- und Ziel-/Messwerttrennung. Abnahme durch Klassifikation von JUnit und einem Effektadapter ohne Überschneidung. Offen bleibt die Live-Konfiguration ausserhalb des Glossars."
+      ],
+      "evidence_commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, OIDs, Register, JUnit, Worker-Trust, acht Prism-Assertions, Quittierung, sieben Schemata, negative Portmutation, Richtungen und Verifier. Keine Live- oder historische Zeilenprüfung."
+      }
+    },
+    {
+      "id": "A23-P063",
+      "status": "CROSS_CHECKED",
+      "report": "A23-P063.md",
+      "criteria": [
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "FINDING",
+        "FINDING"
+      ],
+      "blocked": [],
+      "open_questions": [
+        "**IMPROVE** Autoritätsgrenzen berichtigen, getrennte Regressionen für doppelte bzw. fehlende Ziele und die Persistenzreihenfolge behalten. Ein neuer Dienst würde keine dieser Zusagen herstellen. Offen bleibt, welche vorgelagerten Aufrufer Eindeutigkeit über alle Einstiegspfade erzwingen. Keine Abnahme von Replay, Storage oder Deployment."
+      ],
+      "evidence_commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, OIDs, Register, JUnit, Worker-Trust, acht Prism-Assertions, Quittierung, sieben Schemata, negative Portmutation, Richtungen und Verifier. Keine Live- oder historische Zeilenprüfung."
+      }
+    },
+    {
+      "id": "A23-P066",
+      "status": "IN_PROGRESS",
+      "report": "A23-P066.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P088",
+      "status": "CROSS_CHECKED",
+      "report": "A23-P088.md",
+      "criteria": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "N/A",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "blocked": [],
+      "open_questions": [
+        "**KEEP als Beispiel.** Bei Übernahme zuerst zentralen Rollout und Endpoint-Realisierung verifizieren, dann die projektspezifische Regel separat prüfen. Offen bleibt die effektive Konnektivität in der jeweiligen Zielumgebung. Keine Live-Aktion, keine Aussage über andere Cluster oder weitere Allows."
+      ],
+      "evidence_commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
+      "review": {
+        "reviewer": "/root/review",
+        "commit": "677367aed769df3b0449d44eb52ec407d2ed234b",
+        "result": "CROSS_CHECKED",
+        "scope": "36 K, OIDs, Register, JUnit, Worker-Trust, acht Prism-Assertions, Quittierung, sieben Schemata, negative Portmutation, Richtungen und Verifier. Keine Live- oder historische Zeilenprüfung."
+      }
+    },
+    {
+      "id": "A23-P098",
+      "status": "IN_PROGRESS",
+      "report": "A23-P098.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P102",
+      "status": "IN_PROGRESS",
+      "report": "A23-P102.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P106",
+      "status": "IN_PROGRESS",
+      "report": "A23-P106.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P112",
+      "status": "IN_PROGRESS",
+      "report": "A23-P112.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    },
+    {
+      "id": "A23-P130",
+      "status": "IN_PROGRESS",
+      "report": "A23-P130.md",
+      "criteria": [],
+      "blocked": [],
+      "open_questions": [
+        "Prüfung und Gegenprüfung abschliessen"
+      ],
+      "evidence_commit": null,
+      "review": {
+        "reviewer": "review",
+        "commit": null,
+        "result": null,
+        "scope": null
+      }
+    }
+  ],
+  "next": "Offene Pakete gemäss Status, dann unabhängige Gesamtprüfung."
+}
