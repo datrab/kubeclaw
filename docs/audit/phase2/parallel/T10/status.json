@@ -539,7 +539,7 @@
       }
     }
   ],
-  "next_step": "Unabhängige Gesamtprüfung am Statuscommit. Keine Produktfreigabe.",
+  "next_step": "T10 abgeschlossen. Anhalten. Restnachweise P126/K11 und P129/K11 gemäss Berichten separat qualifizieren.",
   "scope": {
     "packages": 17,
     "files": 83,
@@ -566,5 +566,17 @@
   "finding_counts": {
     "P2": 26,
     "P3": 7
+  },
+  "final_review": {
+    "reviewer": "qa",
+    "commit": "867a14f44bf8ee97cd39e594e8b9677f156d5f93",
+    "result": "CROSS_CHECKED",
+    "scope": "22 Remote-Blobs mit dem lokalen Prüfstand identisch. Seit 6d2cdb9a nur Status und Teilregister geändert. 297 Vorgänger, 17 Pakete, 83 Dateien, 25 Einheiten, 36377 Zeilen, 204 Urteile und 33 Befunde bestätigt. 114 PASS, 88 FINDING, 2 BLOCKED. 26 P2, 7 P3.",
+    "repeated": [
+      "P046 119 Exporte, 38 Laufzeitwerte, 551 plus 235 Regelwerte, Terminalmodus einschliesslich Überlänge",
+      "P085 48 Manifeste und 1/0/1/0",
+      "P129 Erfolg mit Leerartefakt und 320 positive Digestprüfungen"
+    ],
+    "limits": "P126 und P129 K11 bleiben BLOCKED. Keine neuen Live-, Nova-, ARM-, SVG- oder vollständigen externen Linkprüfungen. Unveränderte Gruppenproben übernommen. Keine Produktfreigabe."
   }
 }
