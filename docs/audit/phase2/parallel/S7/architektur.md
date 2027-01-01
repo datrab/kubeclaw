@@ -228,3 +228,67 @@ R3S2/A14-P005.md:20–28 S2-A14-P005-F01 · R3S3/A14-P009.md:28–52 S3-A14-P009
 **Vorschlag.** Kandidat und Zyklenerkennung für Modulgrenzen bewahren. Adapter prüft Form, Nova vor dem Schreiben Digest, anwendbare Werkzeuge und Vollständigkeit. Keine Aussage über tatsächlich vorhandene Produktzyklen.
 
 **Abnahme und Rückweg.** AC05-C mit a→b, Rückkante und Selbstkante permutieren. Gültiges leeres Array zulassen, Objekt, fremden Digest und fehlendes Pflichtwerkzeug sperren. Gleiche Fixtures vor Wechsel gegen beide Versionen laufen lassen, bei Drift alten Prüfstand pinnen und Freigabe halten.
+
+# Runde 4 · T04–T06 · S7-AC14
+
+D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Prüfer B hat die 50 A23-Berichte und 164 Blob-IDs mit GitHub fetch_file geprüft. Pnnn verweist auf den kompletten Bericht und dessen AC am Fixstand R4T04–06 einschliesslich Eingaben, Werkzeugen und D-Zeilen. Die Laufwerte sind übernommene Gegenproben. Die Abnahmekriterien sind offen.
+
+## J21 · Reproduzierbarer Graph · KEEP
+
+P043, Q008 als historischer Kontext. skills/nova/core/execution/engine-snapshots.ts:19–31,68–121 und graph-build.ts. Bei umgekehrter Modulfolge sind 13 Stages tiefengleich, unbekannte Kante und Zyklus scheitern. Andere ID führt zu RECOVERY_PIPELINE_ID_MISMATCH, zweiter Write zu RUN_ALREADY_EXISTS. Ohne diese Bindung könnte ein Neustart Arbeit gegen einen veränderten Plan freigeben.
+
+Abnahme mit Nova als Orchestrator. Alten Versuch nach Neustart exakt rekonstruieren. Als Hypothese für P15 eine Folgeversion mit Vorgänger-Digest und zusätzlichem unabhängigen Modul prüfen. Nur abhängige Belege neu verlangen, bei veraltetem Vorgänger oder Zyklus alte Version aktiv lassen. Reale Graphänderung während eines Laufs bleibt unbelegt.
+
+## J22 · Bedienvertrag und Datenbesitz · IMPROVE
+
+P029,045,048,081,082. scripts/deploy.sh:533–550,2763–2777,2804–2835,2858–3066. 39 Dispatcher-Namen stimmen. P029 F03 (P1) zeigt dennoch bei anderer Eingabe als yes bzw. destroy einen Abbruch mit Exit 0. Die Rest-PVC-Auswahl umfasst den Namespace und kann fremde Daten betreffen. Siehe auch S5-A21-P108-F01. 348 gemeinsame, 132 alte und drei neue Skripte begrenzen die Verlässlichkeit statischer Listen.
+
+Vor Ausführung Ziel, Besitzer und Sicherung zeigen. Mit fremdem PVC im selben Namespace muss dieses erhalten bleiben. Abbruch maschinenlesbar und ohne Wirkung, nach Unterbrechung Bestand vor Wiederholung abgleichen. CLI am effektiven Rollenpin inklusive Prism-Schalter, Fixture-Ausnahme und Overwrite gegen Manifest prüfen. Keine echte Löschung ausgeführt. Externe Aliasnutzer vor Entfernung ermitteln.
+
+## J23 · Aufbewahrung bis zur Übernahme · IMPROVE
+
+P051 und P064 je F01 (P1), P074,060. skills/buster/engine/test-gates/run-retention.ts:20–30,64–80,117,150 und run-records.ts:19–45, skills/nova/core/test-gates/remote-result-import.ts:229–260. AC-T05-051 zeigt ohne ACK bei retain_days=2 bereits an Tag 2 Löschung gegenüber Tag 14 im Standard. Geschützte Jobs bleiben. Das alte store.json verfehlt die Ablage jobs/<SHA256(jobId)>/run.ndjson samt results. Ein verspäteter Import kann den Beleg verlieren.
+
+Journal je Job und ACK erst nach vollständigem Import bewahren. Vertrag für Ablauf ohne ACK ausdrücklich festlegen. Abnahme per isoliertem Restore vor ACK, vollständige Ergebnisbytes und Digests vergleichen, Konflikt 409, fehlenden Plan oder Stage ohne Quittung beantworten. ACK und späteres 410 zeitlich getrennt belegen. Beim Neustart startup-status vom schreibenden startup trennen (charts/kubeclaw/templates/deployment.yaml:833–846,977–1010). Keine reale Wiederherstellung nachgewiesen.
+
+## J24 · Zustellgrenzen für Beobachter · KEEP
+
+P010,023,039,071. skills/nova/core/telemetry/observers.ts:51–108, core/execution/pipeline-loop.ts:49,142 und run-decisions.ts:77,100,126 unter skills/nova, skills/common/plugins/telemetry-observer/plugin.json:11–42. 31 statt 27 Abos, 27 statt 13 Eingangstypen. run.resumed und stage.scheduled haben Produzenten, run.waiting und run.paused sind im Kern nicht belegt. Ein Typ allein rechtfertigt keine Zustellzusage.
+
+Bewahren, weil optionale Diagnose ausfallen darf und verpflichtende Zustellung die Freigabe beeinflusst. Abnahme mit und ohne Observer, Grant und Redaktion prüfen. best_effort isoliert den Ausfall, required sperrt. Bei Sequenzkonflikt stoppen. Nach Checkpoint keine Doppelzustellung, verlorene Projektion ohne erneute Fachaktion aufbauen. Keine globale Exactly-once-Garantie.
+
+## J25 · Ausführbares Plugin-Beispiel · IMPROVE
+
+P014,016,017,021,047,078. Q009 als historische Lint-Anweisung. skills/buster/plugins/container-build/plugin.json:32–56 deklariert zusätzlich image-manifest. skills/common/plugin-runtime/sdk/src/runtime-agent-task.ts:14–27 unterscheidet terminalOnly ohne Datei von atomarer Ausgabe. 1024 × é akzeptiert, 1025 abgelehnt. Die Beispiele können dadurch trotz erfolgreichem Standardfall eine aktive Variante verlieren.
+
+Abnahme minimal-stage per npm test einschliesslich requested_failure (2/2). Handler ohne optionalen Observer betreiben. Ungültige Ein- oder Ausgabe ablehnen, Rollenprobe befristen. Nach Neustart keine Teildatei als Antwort akzeptieren. Tatsächliche externe Plugin-Nutzung offen.
+
+## J26 · Rollen und wirksame Zugriffswege · IMPROVE
+
+P049,065,067,068,072,080. gitops/production/prism-control-access/resources.yaml:11–22 erlaubt Nova zu Control TCP 8443. packaging/runtime/roles/buster.json:32 ordnet command-runner Buster zu. skills/worker/core/worker/trust.ts:20–51 und P072-J (44/44 lokal) tragen die Peer-Prüfung. Falscher Peer und abgelaufener Claim dürfen keine Annahme auslösen, Neustart keine zweite. Ops-Auswahl aus Chart und Modellversion aus aktivem Pin prüfen. Reale Erreichbarkeit bleibt offen.
+
+Prism separat testen. skills/prism/storage/index.ts:25–61 enthält 19 statt 17 Migrationen. studio/app.tsx:360–362,723,836,939 aus P080 zeigt die Bediengrenze. Chat allein darf weder Präferenz noch Freigabe erzeugen. Explizit speichern und Sitzung nach Neustart prüfen. Keine Gleichsetzung mit der offenen Präferenzentscheidung.
+
+## J27 · Überholte Pflichtrezepte · REMOVE
+
+P002,009,019,032,033,050,056,089–091. Nur die Verpflichtung zu alten AP08- und Generatorrezepten streichen, wenn alle aktuellen Leser erfasst sind. 0/6 AP08-npm-Einstiege und fehlende Quellen bei Q021. .github/workflows/docs-checks.yaml:18–28 über package.json:195–203 zu scripts/docs-reader/build.mjs:11–52,66–70 übernimmt auch Evidenz als Bestand. Ein erfolgreicher Build belegt keine Regeneration.
+
+Dokumentationsverantwortliche prüfen vorab CI, manuelle Nutzung und externe Aufrufer. Ohne altes Ledger müssen Reader, Assets, Diagnose für fremde jobId aus dispatch-operation.ts:13 (P032), negative Parserfälle, Buster-Vorlage und drei passende Abschnitte aus scripts/docs-product-pipeline-reference.mjs:143–162 reproduzierbar bleiben. Bei Lücken historischem Pin folgen und Ablösung aussetzen. Q039 separat prüfen.
+
+## J28 · Offline-Herkunft · REFACTOR
+
+P007,092,093,097,099,100,103,125. scripts/docs-generate.mjs:259,546–553 nur ohne currentSelected. scripts/docs-api-documentation-role-custody.mjs:11876–11894,32755–32769,32812–32832 zeigt 181/345 gleiche Zweckinputs, 136 negative und 28 Fehler. scripts/docs-api-schema-authorities.mjs:107–137 liefert nach Helm-SIGTERM beim Folgeaufruf MISSING ohne erneute Prüfung.
+
+Je Version und Feature eine geprüfte Quelle. Digest, Modus und Mehrfachpfade gegen unabhängige Erwartung prüfen. Parserfrist und Signal getrennt melden, alle Abweichungen sammeln. Erst vollständige Prüfung cachen. Nach Unterbrechung muss der Zweitlauf dem frischen Lauf entsprechen. Externe Wiederverwendung des historischen Generators offen.
+
+## J29 · Empfänger und Fundstelle · REFACTOR
+
+P115–118. scripts/docs-api-product-scope.mjs:880–928 und scripts/docs-kubernetes-core-receiver-contracts.mjs:2129–2133. P115-D liefert ohne zweite Expansion denselben SHA256-Anfang fb93c108. P118 findet drei überlange Bereiche und 73 Wiederholungen. Doppelte Expansion erschwert die Zuordnung zur Quelle.
+
+Abnahme je Version, Kind und Pfad. Typwechsel auch bei bekanntem Go-Typ verwerfen. Null von fehlend unterscheiden, wiederholte Anreicherung bytegleich und Quellbereich exakt. Reale Serverannahme separat prüfen.
+
+## J30 · Eindeutige Statusverweise · IMPROVE
+
+P131,132. scripts/docs-status.mjs:25–105,108–169. Fremde Abhängigkeit abgelehnt, Integrations-ID gleich Original zugelassen, P0 auf P3 unsichtbar und gleiche Titel kollidieren. Am alten Pfad 0/15 Tests, nur in angepasster Wegwerfkopie 15/15. Die aktive Projektion kann dadurch einen anderen Eintrag zeigen.
+
+IDs und Anker global eindeutig, Priorität einmal pflegen. Gleiche Titel mit getrennten IDs darstellen. Widersprüchliche Disposition vor Veröffentlichung sperren, nach Neustart identisch neu rendern. Unveränderten Testpfad vor Übernahme bestätigen.
