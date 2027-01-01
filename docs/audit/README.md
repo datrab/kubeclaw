@@ -16,6 +16,12 @@ Der aktuelle Abnahmestand steht in [progress.json](progress.json). Einstieg in d
 
 Die ursprünglichen 13 Hypothesen bleiben über ihre IDs verfolgbar. STATIC bezeichnet eine am Code nachvollziehbare Aussage unter den genannten Bedingungen, ACTIVE_PATH einen noch eingebundenen Mechanismus und VERIFY offenen Nachweisbedarf. Prioritäten und Aufwand sind vorläufig. Verknüpfungen mit Projektvorgängen bezeichnen Prüfbezüge, keine doppelten Implementierungsaufträge. Organisatorisch bleibt der bestehende Projektkatalog massgeblich.
 
+## Phase 2 · 01.01.2027
+
+[Ergebnisse und Grenzen](phase2/Abschluss.md) · [740 Berichte](phase2/Berichte.md) · [Urteile](phase2/Kriterien.csv) · [530 Restfragen](phase2/Restfragen.csv) · [137 Empfehlungen](phase2/Wiederverwendung.md)
+
+Schritte 3–6 konsolidiert. 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. Die unabhängige Abschlussprüfung am festen Commit steht aus. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+
 ## Nachprüfung vom 29.12.2026
 
 [Phase 2.2.1](phase2/2.2.1.md) aktualisiert die 13 offenen Kriterien, die CI-Evidenz und die Gegenproben. [Prüfregeln für Folgephasen](CHECKLIST.md). REPRODUCED benennt eine beobachtete Gegenprobe im beschriebenen Umfang. OBSERVED bezeichnet einen konkret zitierten externen Lauf. source bleibt der Codeanker. Ein nach D beobachteter Zustand gilt nur für den genannten Lauf. Kurz-IDs AC sind lokale Auditkriterien.
@@ -72,7 +78,7 @@ Die 297 Renderings alleine umfassen 2’124’726 Zeilen. Allein die Prüftypen 
 
 ## Unabhängig nachprüfen
 
-Im Audit-Checkout mit lokal vorhandenem Git-Objekt D vom Projektstamm aus ausführen. Der folgende Abgleich ist lesend und benötigt Python 3. Er vergleicht die vollständigen Pfade einschliesslich Modus, Typ, Grösse und Git-ID, danach die Paketzuordnung.
+Im Audit-Checkout vom Projektstamm aus ausführen. Standardmässig wird das lokale Git-Objekt D gelesen. Ohne Produkt-Checkout kann AUDIT_BASE_INVENTORY auf die unveränderte [inventory.csv vor der Konsolidierung](https://github.com/datrab/kubeclaw/blob/98e24d963563e4b599c113387c20d1a15d727565/docs/audit/inventory.csv) zeigen. Dieser Modus rekonstruiert den vollständigen Git-Baum gegen die feste Baum-ID. Grössen stammen dann aus dem Vergleichsinventar. Die Inhalte der Produktblobs werden dabei nicht erneut gelesen. Der folgende Abgleich ist lesend und benötigt Python 3. Er vergleicht die vollständigen Pfade einschliesslich Modus, Typ, Grösse und Git-ID, danach die Paketzuordnung.
 
 ```bash
 python3 - <<'PY'
@@ -85,11 +91,36 @@ def rows(name):
     with (root/name).open(encoding='utf-8', newline='') as f:
         return list(csv.DictReader(f))
 rev = meta['commit']
-assert git('rev-parse', rev+'^{tree}').decode().strip() == meta['tree']
-tree = {}
-for rec in git('ls-tree','--full-tree','-r','-l','-z',rev).split(b'\0')[:-1]:
-    head,path = rec.decode().split('\t',1)
-    tree[path] = head.split()
+import os,hashlib
+snapshot=os.environ.get('AUDIT_BASE_INVENTORY')
+if snapshot:
+    # Offline-Vergleich mit dem unveränderten Inventar vor der Konsolidierung.
+    def tree_id(nodes):
+        body=bytearray()
+        def order(pair):
+            return (pair[0]+('/' if isinstance(pair[1],dict) else '')).encode()
+        for name,value in sorted(nodes.items(),key=order):
+            mode,oid=('40000',tree_id(value)) if isinstance(value,dict) else value
+            body.extend(mode.encode()+b' '+name.encode()+b'\0'+bytes.fromhex(oid))
+        return hashlib.sha1(b'tree %d\0'%len(body)+body).hexdigest()
+    prior={}
+    tree={}
+    with open(snapshot,encoding='utf-8',newline='') as f:
+        for item in csv.DictReader(f):
+            d=prior
+            *dirs,name=item['path'].split('/')
+            for x in dirs:
+                d=d.setdefault(x,{})
+            assert name not in d and item['object']=='blob'
+            d[name]=(item['mode'],item['oid'])
+            tree[item['path']]=[item[k] for k in ('mode','object','oid','bytes')]
+    assert tree_id(prior)==meta['tree']=='ed0a3973006d3eae9af490a58d2c426bcb603e4b'
+else:
+    assert git('rev-parse', rev+'^{tree}').decode().strip() == meta['tree']
+    tree = {}
+    for rec in git('ls-tree','--full-tree','-r','-l','-z',rev).split(b'\0')[:-1]:
+        head,path = rec.decode().split('\t',1)
+        tree[path] = head.split()
 files = rows('inventory.csv')
 actual = {r['path']:[r[k] for k in ('mode','object','oid','bytes')] for r in files}
 assert len(actual)==len(files)==meta['files'] and actual == tree
@@ -120,20 +151,67 @@ assert meta['verified']==sum(f['review']=='VERIFIED' for f in files)
 assert meta['finding_records']==len(set(q['id'] for q in rows('findings.csv')))==len(rows('findings.csv'))
 assert meta['existing_issues']==len(set(i['issue_id'] for i in rows('issue-links.csv')))==len(rows('issue-links.csv'))
 assert all((root/p).is_file() for p in meta['ledger'])
+vectors=rows('phase2/Kriterien.csv')
+states={(r['package'],r['criterion']):r for r in vectors}
+assert len(states)==len(vectors)==len(packages)*12==8880
+refs={r['id'] for r in rows('findings.csv')}
+issues={r['issue_id'] for r in rows('issue-links.csv')}
+assert all(not q['issue_id'] or q['issue_id'] in issues for q in rows('findings.csv'))
+original=collections.Counter()
 results=collections.Counter()
+pattern=r'\b(K\d\d)\b[\s*|:·–-]+(PASS|FINDING|BLOCKED|N/A)\b'
+changed={}
+linked=set()
 for p in packages:
-    part=[f for f in files if f['package']==p['id']]
-    if p['status'] not in done: continue
+    pid=p['id']
     report=(root/p['evidence']).read_text()
-    assert rev in report and p['id'] in report
-    states=re.findall(r'^- (K[0-9]{2}) (PASS|FINDING|BLOCKED|N/A) .+',report,re.M)
-    assert [k for k,v in states]==['K%02d'%i for i in range(1,13)]
-    assert [k for k,v in states if v=='BLOCKED']==meta['phase2_evidence'][p['id']]['blocked']
-    results.update(v for k,v in states)
-    for f in part:
-        assert f['review'] in done and f['path'] in report and f['oid'] in report
+    assert rev in report and pid in report
+    data=meta['phase2_evidence'][pid]
+    assert data['report']==p['evidence']
+    raw=re.findall(pattern,report)
+    unique=dict(raw)
+    assert len(unique)==len(set(raw))==12
+    blocked=[]
+    for j in range(1,13):
+        k='K%02d'%j
+        r=states[pid,k]
+        a,b=r['original'],r['accepted']
+        assert unique[k]==a
+        original[a]+=1
+        results[b]+=1
+        if a!=b:
+            changed[pid+'/'+k]=(a,b)
+            assert r['note'] and (r['S6'] or r['S8'])
+        if b=='BLOCKED': blocked.append(k)
+        if b=='FINDING': assert r['findings'] or r['issues']
+        ids=set((r['findings']+' '+r['context']).split())
+        assert ids<=refs and set(r['issues'].split())<=issues
+        linked.update(ids)
+    assert data['blocked']==blocked
+    for f in (f for f in files if f['package']==pid):
+        assert f['review']==p['status'] and f['oid'] in report
+        assert f['path'] in report or (pid=='A23-P012' and 'docs/extend' in report and pathlib.Path(f['path']).name in report)
         assert p['evidence'] in f['evidence']
-assert dict(results)==meta['criteria_counts']
+assert linked==refs
+decision=(root/'phase2/Entscheidungsvorlage.md').read_text()
+approved=re.findall(r'\[(A\d\d-P\d{3}/K\d\d)\].*?\| (\S+) → (\S+) \|',decision)
+assert len(approved)==len(changed)==118 and changed=={k:(a,b) for k,a,b in approved}
+assert dict(original)==meta['original_counts'] and dict(results)==meta['criteria_counts']
+open_rows=rows('phase2/Restfragen.csv')
+keys={p+'/'+k for (p,k),r in states.items() if r['accepted']=='BLOCKED'}
+assert keys=={r['key'] for r in open_rows} and len(keys)==len(open_rows)
+assert all(all(r[k] for k in ('question','prerequisite','acceptance','limit','when')) for r in open_rows)
+assert collections.Counter(r['priority'] for r in open_rows)==meta['work_priorities']
+architecture=rows('phase2/Empfehlungen.csv')
+assert len(architecture)==len(set(r['id'] for r in architecture))==137
+assert collections.Counter(r['action'] for r in architecture)==meta['recommendations']
+book=(root/'phase2/Wiederverwendung.md').read_text()
+for r in architecture:
+    assert r['source'] in book and r['packages'] and set(r['packages'].split())<=set(counts)
+    assert set((r['S7_findings']+' '+r['additional_context']).split())<=refs
+    assert set(r['blocked_in_packages'].split())=={k for k in keys if k[:8] in r['packages'].split()}
+assert collections.Counter(p['status'] for p in packages)==meta['package_reviews']
+assert collections.Counter(f['review'] for f in files)==meta['file_reviews']
 for key,field in [('reviewed_bytes','bytes'),('reviewed_lines','lines')]:
     assert meta[key]==sum(int(f[field] or 0) for f in files if f['review'] in done)
 assert meta['reviewed_blocks']==sum(int(p['blocks']) for p in packages if p['status'] in done)

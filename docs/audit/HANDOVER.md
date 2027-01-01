@@ -2,6 +2,14 @@
 
 Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben. Keine Live-Starts, Produktänderungen oder Eingriffe in fremde Arbeitskopien. D ist fest. Aktuelle Register direkt nutzen. Historische Angaben unten beschreiben den Stand am Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95.
 
+## Phase 2 · 01.01.2027
+
+[Ergebnisse und Grenzen](phase2/Abschluss.md) · [740 Berichte](phase2/Berichte.md) · [Urteile](phase2/Kriterien.csv) · [530 Restfragen](phase2/Restfragen.csv) · [137 Empfehlungen](phase2/Wiederverwendung.md)
+
+Schritte 3–6 konsolidiert. 118 Änderungen angenommen. 3’896 Pfade und 1’068 Einheiten. 5’064 PASS, 3’048 FINDING, 530 BLOCKED und 238 N/A. Die unabhängige Abschlussprüfung am festen Commit steht aus. Keine Betriebsfreigabe. Phase 3 nur mit eigenem Auftrag.
+
+## Historischer Arbeitsstand vor der Konsolidierung
+
 ## Koordination · 01.01.2027 · Stand der verlinkten Commits
 
 **Phase 2 · 740 Originalberichte zentral verfügbar.** [Paketübersicht mit Belegcommits und Nachträgen](phase2/Berichte.md). Im ersten Teil der [Konsolidierung](phase2/auftraege/Abschluss.md) wurden die 29 Stränge auf Paketebene zusammengeführt. 731 neue Berichte und 15 ergänzende Belege aus den festgehaltenen Lieferständen, neun zentrale Berichte aus A01–A02 unverändert. Kein Merge von Produktcode oder konkurrierenden Teilregistern.

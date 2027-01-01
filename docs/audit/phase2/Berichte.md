@@ -1,6 +1,6 @@
 # Phase 2 · Paketberichte
 
-**740 Originalberichte aus 24 Prüfgebieten.** Die neun Berichte aus A01 und A02 lagen bereits zentral vor. 731 weitere stammen aus 29 Strängen. Die Berichte geben die ursprünglichen Urteile wieder. Über die 118 vorgeschlagenen Änderungen wird getrennt entschieden. [Aktuelle Übergabe](../HANDOVER.md) · [Prüfkatalog](../CHECKLIST.md) · [Technische Nachprüfung A01–A02](2.2.1.md)
+**740 Originalberichte aus 24 Prüfgebieten.** Die neun Berichte aus A01 und A02 lagen bereits zentral vor. 731 weitere stammen aus 29 Strängen. Die Berichte geben die ursprünglichen Urteile wieder. Die [118 Beschlüsse](Entscheidungsvorlage.md) sind in den [aktuellen Urteilen](Kriterien.csv) enthalten. [Aktuelle Übergabe](../HANDOVER.md) · [Prüfkatalog](../CHECKLIST.md) · [Technische Nachprüfung A01–A02](2.2.1.md)
 
 Die Paket-ID ist der eindeutige Schlüssel. Teamnummern werden über mehrere Gebiete wiederverwendet. Der Link am Paket öffnet die zentrale Kopie. Die letzte Spalte führt zum geprüften Quellstand. Für A01 und A02 ist das der Zentralstand vor dem Import. Bei A23-P012 ergänzt die Verzeichnisangabe docs/extend die vier Dateinamen.
 

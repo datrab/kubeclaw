@@ -1,6 +1,6 @@
-# Phase 2 · 118 Vorschläge zur gemeinsamen Entscheidung
+# Phase 2 · 118 angenommene Bewertungsänderungen
 
-**Entwurf. Alle Entscheidungen sind offen.** Grundlage sind die [Originalberichte](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/Berichte.md) und der [Prüfkatalog](../CHECKLIST.md). 118 unterschiedliche Kombinationen aus Paket und Kriterium in 88 Paketen. Die Links führen zu den ursprünglichen Bewertungen. Die Nummern bei S6 und S8 bezeichnen CSV-Datensätze ab 1 ohne Kopfzeile. Im verlinkten Register nach Paket und Kriterium suchen.
+**Beschluss vom 01.01.2027. Alle sechs Gruppen A–F angenommen.** Die letzte Tabellenzeile gilt. [Aktuelle Bewertung je Kriterium](Kriterien.csv). Grundlage sind die [Originalberichte](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/Berichte.md) und der [Prüfkatalog](../CHECKLIST.md). 118 unterschiedliche Kombinationen aus Paket und Kriterium in 88 Paketen. Die Links führen zu den ursprünglichen Bewertungen. Die Nummern bei S6 und S8 bezeichnen CSV-Datensätze ab 1 ohne Kopfzeile. Im verlinkten Register nach Paket und Kriterium suchen.
 
 S8 prüfte einen früheren S6-Stand. Bei sechs Fragen liegen [neuere Nachweise](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/replay-r7.md) vor. Vier bestätigen das ursprüngliche PASS für K08 in A17-P001 sowie A18-P001, P005 und P006. Sie zählen nicht als Änderungen. A22-P073/K08 und A22-P077/K09 sind unten mit der neueren Empfehlung aufgeführt. Überschneidungen nur einmal zählen.
 
@@ -8,7 +8,7 @@ S8 prüfte einen früheren S6-Stand. Bei sechs Fragen liegen [neuere Nachweise](
 |---|---:|---:|---:|---:|
 | Unveränderter Ausgangsstand | 4996 | 3018 | 609 | 257 |
 | Nur A bis D angenommen | 5064 | 3046 | 532 | 238 |
-| Alle Vorschläge angenommen | 5064 | 3048 | 530 | 238 |
+| Beschlossen A bis F | 5064 | 3048 | 530 | 238 |
 
 Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe widerlegen, obwohl weitergehende Teilfragen offen bleiben. Bei E und F deshalb den ausstehenden Nachlauf ausdrücklich erhalten. Ein PASS gilt nur für den bezeichneten Vertrag und Prüfstand.
 
@@ -16,7 +16,7 @@ Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe
 
 15 bisher als N/A eingestufte Kriterien auf BLOCKED setzen. Vier betreffen Anleitungen, acht Laufzeit oder Ressourcen und drei die Isolation. Die Prüfpflicht ist begründet. Für ein Urteil fehlt der Nachweis.
 
-| Original | Vorschlag | Gegenstand | Belegregister |
+| Original | Beschluss | Gegenstand | Belegregister |
 |---|---|---|---|
 | [A09-P008/K09](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A09-P008.md#L32) | N/A → BLOCKED | Runner Baumgrenze | [S6 Nr. 617](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) · [S8 Nr. 16](https://github.com/datrab/kubeclaw/blob/e0f8cce74982a46c768cb21c37cccf79cd0bfcb5/docs/audit/phase2/parallel/S8/Abweichungen.csv) |
 | [A09-P010/K09](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A09-P010.md#L30) | N/A → BLOCKED | Runner Baumgrenze | [S6 Nr. 618](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) · [S8 Nr. 17](https://github.com/datrab/kubeclaw/blob/e0f8cce74982a46c768cb21c37cccf79cd0bfcb5/docs/audit/phase2/parallel/S8/Abweichungen.csv) |
@@ -38,7 +38,7 @@ Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe
 
 28 Kriterien als FINDING führen. 20 waren blockiert, fünf galten als bestanden und drei als nicht anwendbar. Mehrere Kriterien können dieselbe Ursache beschreiben. Bei A15-P013 betreffen vier Urteile dieselbe veränderbare Rückgabe. Bei A22-P077 gehören K06 und K09 zur selben Ursache.
 
-| Original | Vorschlag | Gegenstand | Belegregister |
+| Original | Beschluss | Gegenstand | Belegregister |
 |---|---|---|---|
 | [A03-P016/K11](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A03-P016.md#L50) | BLOCKED → FINDING | Korrelation, Hülle und Bundle-Modelle | [S6 Nr. 13](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A03-P017/K11](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A03-P017.md#L50) | BLOCKED → FINDING | Drei Bundle-Schemas und Ereignismodelle | [S6 Nr. 15](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
@@ -73,7 +73,7 @@ Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe
 
 40 PASS im Umfang der jeweiligen Probe. Davon betreffen elf K10, zehn K08 und 19 die übrigen Kriterien ausser K06/K11. A22-P073/K08 prüft lokale Berechtigungen einschliesslich der Ablehnung. Das erlaubt keine Aussage über Rollen im Cluster.
 
-| Original | Vorschlag | Gegenstand | Belegregister |
+| Original | Beschluss | Gegenstand | Belegregister |
 |---|---|---|---|
 | [A03-P017/K05](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A03-P017.md#L44) | BLOCKED → PASS | Drei Bundle-Schemas und Ereignismodelle | [S6 Nr. 14](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A04-P011/K02](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A04-P011.md#L40) | BLOCKED → PASS | Plattform und gemeinsame JSON-Veröffentlichung | [S6 Nr. 33](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
@@ -120,7 +120,7 @@ Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe
 
 33 PASS. K06 umfasst 23 Nachweise und K11 zehn. A22-P077/K11 bestätigt lesbare, gespeicherte Referenzen. Die doppelte Git-Wirkung bleibt als Fehler unter K06 und K09 sichtbar. A24-P011/K11 bestätigt den lokalen Browserlauf. Layout und Touchverhalten sind damit nicht freigegeben.
 
-| Original | Vorschlag | Gegenstand | Belegregister |
+| Original | Beschluss | Gegenstand | Belegregister |
 |---|---|---|---|
 | [A04-P011/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A04-P011.md#L44) | BLOCKED → PASS | Plattform und gemeinsame JSON-Veröffentlichung | [S6 Nr. 35](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A04-P015/K11](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A04-P015.md#L19) | BLOCKED → PASS | Linux-Prozessgruppen | [S6 Nr. 51](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
@@ -142,7 +142,7 @@ Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe
 | [A22-P067/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P067.md#L28) | BLOCKED → PASS | Adapterwechsel über Locale-Grenzen | [S6 Nr. 567](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A22-P077/K11](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P077.md#L41) | BLOCKED → PASS | Reparaturartefakte | [S6 Nr. 543](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A22-P078/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P078.md#L36) | BLOCKED → PASS | Review-Checkpoint | [S6 Nr. 526](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
-| [A22-P081/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P081.md#L18) | BLOCKED → PASS | Atomare Projektpublikation | [S6 Nr. 568](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
+| [A22-P081/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P081.md#L29) | BLOCKED → PASS | Atomare Projektpublikation | [S6 Nr. 568](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A22-P092/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P092.md#L47) | BLOCKED → PASS | Checkpoint und CLI-Fortsetzung | [S6 Nr. 546](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A22-P134/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P134.md#L39) | BLOCKED → PASS | Adapter und erneute Genehmigung | [S6 Nr. 552](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 | [A22-P136/K06](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A22-P136.md#L58) | BLOCKED → PASS | Jobkompaktierung und Crash-Replay | [S6 Nr. 571](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
@@ -160,7 +160,7 @@ Die Zahlen beziehen sich auf Kriterien. Ein belegter Abbruch kann eine Übergabe
 
 FINDING für die reproduzierbar abgebrochene Helm-Übergabe. Die reguläre Bindung und danach beide Hilfsquellen scheitern. Vor Wiederverwendung beide regulären Eingänge und die 273 Schlüssel erneut abgleichen. Bereits erfasste Ursachen T10-A23-P120-F01 und T10-A23-P111-F02 verknüpfen.
 
-| Original | Vorschlag | Gegenstand | Belegregister |
+| Original | Beschluss | Gegenstand | Belegregister |
 |---|---|---|---|
 | [A23-P126/K11](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A23-P126.md#L33) | BLOCKED → FINDING | Helm-Helfer | [S6 Nr. 606](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
 
@@ -168,6 +168,6 @@ FINDING für die reproduzierbar abgebrochene Helm-Übergabe. Die reguläre Bindu
 
 FINDING für den Vertrag zwischen publizierten Links und Quellenprüfer. Drei GitHub-Ziele verwenden Tags, der Prüfer verlangt vollständige Commit-IDs. Q039 einmal führen. Nach Korrektur den gesamten Zielbestand mit Historie und Quellenzugriff prüfen. Keine Aussage über die Erreichbarkeit aller Ziele.
 
-| Original | Vorschlag | Gegenstand | Belegregister |
+| Original | Beschluss | Gegenstand | Belegregister |
 |---|---|---|---|
 | [A23-P129/K11](https://github.com/datrab/kubeclaw/blob/fd9532ffe1e52a6c5da828717c9f8f8808949ac3/docs/audit/phase2/A23-P129.md#L48) | BLOCKED → FINDING | Quellen im Reader | [S6 Nr. 607](https://github.com/datrab/kubeclaw/blob/d7303d80049cc7e9626f451986a0b894d1d4f4cf/docs/audit/phase2/parallel/S6/results.csv) |
