@@ -32,7 +32,7 @@ assert {x['key'] for x in six}=={x['key'] for x in B if x['priority']=='P1'} and
 assert all(x['package'] in pk for x in F+I)
 aliases={'R13':'W01','R16':'B01','R19':'B02','R20':'B02 B03','R21':'B06','E18':'R18'}
 edges={}; direct=C.defaultdict(set); count=C.Counter(); statuses=C.Counter()
-for n in ('Betrieb','Persistenz','Diagnose','Grenzen','Dispatch','WeiterePfade','Rueckwege','events/edges','run/kanten'):
+for n in ('Betrieb','Persistenz','Diagnose','Grenzen','Dispatch','WeiterePfade','Rueckwege','Migration','events/edges','run/kanten'):
     for a in json.loads((Q/(n+'.json')).read_text()):
         id=a['id'][3:]
         assert a['lead']=='Q5' and id not in edges
