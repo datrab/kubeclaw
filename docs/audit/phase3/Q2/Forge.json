@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "F01",
+    "owner": "Q2",
+    "ac": "AC-Q2-F01",
+    "packages": [
+      "A09-P012",
+      "A03-P009",
+      "A22-P141",
+      "A10-P003"
+    ],
+    "contract": "nova-project.v2 → source-preflight / gate-coverage.v1 → Implementierung, Review, Test",
+    "forward": "--project kompiliert portable Modi. Blueprint, Task, Checks und Requirements prägen den Quellauftrag.",
+    "backward": "test-api liest expectedCoverage, review-api die qualifizierten IDs. Ohne review folgt Test auf Lint.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/cli.ts",
+        "lines": "28-39",
+        "oid": "b5f299527e43d0ec0061a56ff32d75d9743e7d92",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/source.ts",
+        "lines": "34-66",
+        "oid": "6fb0bc2f6df98e5dfb071846f8c1abfe0aff5e13",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "lines": "55-85",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "lines": "100-114",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "lines": "11-22",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "lines": "41-65",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012"
+      },
+      {
+        "path": "contracts/pipeline-test-gate/v1/src/coverage-expectation.ts",
+        "lines": "33-42",
+        "oid": "021bf36f5751a20c1e462c7ddcc51c5491eaf823",
+        "package": "A03-P009"
+      },
+      {
+        "path": "tests/verification/reliability/project-source-fixture.mjs",
+        "lines": "31-55",
+        "oid": "00031c2e56d52874c3f58f0a0f761da64d24c7e6",
+        "package": "A22-P141"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/protocol.ts",
+        "lines": "40-69",
+        "oid": "60973a5b07bb222557a9f1e9e95a7391c609a3ac",
+        "package": "A10-P003"
+      }
+    ],
+    "findings": [
+      "Q004"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "probe": "V · api-exists, Echo an/aus, Forge als Reviewer, geändertes Statement mit altem Plan",
+    "expected": "Alter Plan scheitert. Ein vorgeschriebenes unabhängiges Review müsste gegen Entfall und Rollengleichheit gebunden sein.",
+    "actual": "COVERAGE_EXPECTED_POLICY_MISMATCH. Alle drei Rollenvarianten kompilieren mit gleichem sourceBinding.inputDigest. Diesen Digest nicht mit vollständiger Graphidentität verwechseln. Die AC-Bindung ist lokal bestätigt, offen ist die erzwungene Rollentrennung.",
+    "judgement": "BLOCKED",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Compiler weist Requirement und Modul zu"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Review-Präsenz entscheidet über Vorgänger"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Testplan-Digest und Scope verlangt"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Review und Tests projizieren dieselbe Coverage"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Qualifikation unter module: vermeidet Namenskollisionen"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Alter Plan bei Inhaltsänderung abgewiesen"
+      },
+      "K07": {
+        "status": "PASS",
+        "evidence": "Policy-Mismatch spezifisch"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "evidence": "Compiler akzeptiert denselben Agentnamen. Tatsächliche Grant-Ablehnung am Ziel mit getrennten Konten nachweisen"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Maximal 128 Module im Compiler"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "V mutiert nur das Statement"
+      },
+      "K11": {
+        "status": "PASS",
+        "evidence": "Optionalität ist explizit, unabhängige Prüfung damit nicht garantiert"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Fixture begrenzt sich explizit auf Präfix"
+      }
+    },
+    "reuse": "IMPROVE · Planprüfung und deterministische IDs behalten, sonst verliert die Abnahme ihren Bezug.",
+    "next": "Q1 soll bei geänderter Reviewpflicht den vorherigen Lauf separat halten. Reale Grants zusätzlich testen, kein altes Review übernehmen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F02",
+    "owner": "Q2",
+    "ac": "AC-Q2-F02",
+    "packages": [
+      "A10-P003",
+      "A04-P019",
+      "A22-P141"
+    ],
+    "contract": "SourceBinding → approvedSource → git.workspace.create → kubeclaw.implementation.v2",
+    "forward": "Nova bindet Subject und Lease, Forge erhält Task und konfigurierten Agent.",
+    "backward": "Workspace muss zu Versuch, Pfad, Branch, Repo und Quellstand passen. SDK verfolgt dafür alle Belege des Subjects.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/implementation-agent/plugin.json",
+        "lines": "2-22",
+        "oid": "0a04c0f781065e9bdbb6d5b4bb10dc7174084c81",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "13-39",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "81-112",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/protocol.ts",
+        "lines": "40-76",
+        "oid": "60973a5b07bb222557a9f1e9e95a7391c609a3ac",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-approval.ts",
+        "lines": "46-96",
+        "oid": "6ee25ecdd54f3c41490cbead83048ec30bfc51c3",
+        "package": "A04-P019"
+      },
+      {
+        "path": "tests/verification/reliability/project-source.test.mjs",
+        "lines": "17-106",
+        "oid": "d443f862bbc3845d14ad676db088f3e4bd7fd493",
+        "package": "A22-P141"
+      }
+    ],
+    "findings": [
+      "S2-A04-P019-F01",
+      "S4-A10-P003-F02"
+    ],
+    "issues": [],
+    "probe": "T · fehlender Producer, veränderte Quelle, genehmigter sauberer Auftrag. Zusätzlich statisch SDK 80–93 mit gespeichertem blocked aus F03.",
+    "expected": "Nur aktuelle Freigabe integriert. Beleg über eine Blockade darf nicht als integrierter Commit gelten.",
+    "actual": "Positivlauf und Ablehnung bestehen. Innerhalb desselben Subjects verwirft der Reader bei blocked die ganze Linie vor einem erneuten Dispatch.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Lease überschreibt Eingabeversuch"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Freigabe vor Workspace"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Plugin fordert Git und Dispatch"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Eigene Autorität im SDK"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Workspaceprüfung am Übergang gebündelt"
+      },
+      "K06": {
+        "status": "FINDING",
+        "evidence": "AC19-A Blockade verhindert neuen Versuch"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Dispatchfehler erscheint als invalid_completion"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Veränderte Quelle stoppt Integration"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Fehlender Producer vor Dispatch abgewiesen"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "T nutzt echtes Git und lokalen Transport"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Historie vermischt Blockade und Commit"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Auftrag nennt Blueprint und Owned Paths"
+      }
+    },
+    "reuse": "IMPROVE J14 · Quelle und eigenen Arbeitsstand erhalten, sonst geht eine unintegrierte Korrektur verloren.",
+    "next": "Q5 · Nach Erhalt der Blockade Workspace zuerst abgleichen, dann autorisierten Neuversuch genau einmal gegen letzten integrierten Stand ausführen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F03",
+    "owner": "Q2",
+    "ac": "AC-Q2-F03",
+    "packages": [
+      "A16-P004",
+      "A10-P003",
+      "A10-P004"
+    ],
+    "contract": "runtime.dispatch → parseCompletion → stage-result.v2",
+    "forward": "OpenClaw ergänzt Session nach Transport. HTTP übernimmt Antwortobjekt.",
+    "backward": "ready_for_testing verlangt abgeschlossene Session, Pfade und erfolgreiche Eigenchecks. blocked verlangt gegenteilige Session.",
+    "evidence": [
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-result.ts",
+        "lines": "26-31",
+        "oid": "3ffbe7069c41287efba804c2e701dd7bc3e6695c",
+        "package": "A16-P004"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/openclaw-result.ts",
+        "lines": "116-127",
+        "oid": "3ffbe7069c41287efba804c2e701dd7bc3e6695c",
+        "package": "A16-P004"
+      },
+      {
+        "path": "skills/common/plugins/runtime-dispatch/src/adapter.ts",
+        "lines": "123-145",
+        "oid": "713f666ae36bf73823b63fb299db450386effb62",
+        "package": "A16-P004"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/protocol.ts",
+        "lines": "120-143",
+        "oid": "60973a5b07bb222557a9f1e9e95a7391c609a3ac",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "73-78",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "146-152",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/tests/protocol.test.ts",
+        "lines": "4-24",
+        "oid": "b575adc713992a06051317054fea26bcf1daec87",
+        "package": "A10-P004"
+      }
+    ],
+    "findings": [
+      "S2-A10-P004-F01",
+      "S4-A10-P003-F02",
+      "S5-A16-P004-F03"
+    ],
+    "issues": [],
+    "probe": "T plus V8 Originalfunktion assertCompletionConsistency Z.125–128 mit blocked, [], [], termination completed oder blocked",
+    "expected": "Erfolgreich übertragene Ablehnung muss ihren Grund behalten.",
+    "actual": "completed wirft blocked completion contradicts session evidence, blocked akzeptiert. Eigenchecks sind freie Namen mit Bool, ohne externen Testbeleg.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Runtime ergänzt Session"
+      },
+      "K02": {
+        "status": "FINDING",
+        "evidence": "Transportstatus überstimmt Fachstatus"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "HTTP und OpenClaw getrennte Rückgaben"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Statusregel verbindet zwei Verantwortungen"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Gleicher Typ für fachliches und technisches Ende ungeeignet"
+      },
+      "K06": {
+        "status": "FINDING",
+        "evidence": "Historienfallback nach S5 ohne Run-Abgleich"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Blockadegrund geht verloren"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Eintrag mit unbekanntem Feld wird abgelehnt"
+      },
+      "K09": {
+        "status": "N/A",
+        "evidence": "Reine Konsistenzfunktion ohne eigenen Dispatch, Kosten in F02"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Positives Protokolltestpaar deckt Konflikt nicht ab"
+      },
+      "K11": {
+        "status": "PASS",
+        "evidence": "Eigencheck nur als Implementierungsvoraussetzung, separater Nachweis bei Buster."
+      },
+      "K12": {
+        "status": "FINDING",
+        "evidence": "Ausgabe erlaubt blocked, Session gehört laut Prompt dem Runtime"
+      }
+    },
+    "reuse": "IMPROVE U14 · Sessionbindung bewahren, sonst sind Transport und inhaltliche Ablehnung ununterscheidbar.",
+    "next": "HTTP und OpenClaw getrennt mit identischer fachlicher Blockade messen. Ziel ist derselbe Fachcode und kein Commit.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F04",
+    "owner": "Q2",
+    "ac": "AC-Q2-F04",
+    "packages": [
+      "A10-P003",
+      "A10-P001",
+      "A04-P019",
+      "A22-P141",
+      "A22-P143"
+    ],
+    "contract": "git.commit → git.merge → implementation:<Modul>:<Versuch> → Resolver",
+    "forward": "Nach ready_for_testing commit mit expectedParent, Merge der gebundenen Revision, Cleanup erst nach Integration.",
+    "backward": "Leser verlangt genau ein passendes Artefakt je gewähltem Versuch und verifizierte Bytes. Report enthält Merge-Revision.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "43-73",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/common/plugins/git-workspace/src/operations.ts",
+        "lines": "75-111",
+        "oid": "4e5211273e4631ce1256a37c7a45051adfe8a12a",
+        "package": "A10-P001"
+      },
+      {
+        "path": "skills/common/plugins/git-workspace/src/runner.ts",
+        "lines": "59-73",
+        "oid": "3d060e590ea15cec94d6f18a29943d4ddab22c68",
+        "package": "A10-P001"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "100-152",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-revision.ts",
+        "lines": "6-50",
+        "oid": "84e486fa74ad659648a96ce097d8ff6498078d15",
+        "package": "A04-P019"
+      },
+      {
+        "path": "tests/verification/reliability/project-source.test.mjs",
+        "lines": "45-75",
+        "oid": "d443f862bbc3845d14ad676db088f3e4bd7fd493",
+        "package": "A22-P141"
+      },
+      {
+        "path": "tests/verification/reliability/review-candidate.test.mts",
+        "lines": "54-108",
+        "oid": "f2548a513687a73c971fd1313a983e50c777086e",
+        "package": "A22-P143"
+      },
+      {
+        "path": "skills/common/plugins/git-workspace/src/operations.ts",
+        "lines": "13-45",
+        "oid": "4e5211273e4631ce1256a37c7a45051adfe8a12a",
+        "package": "A10-P001"
+      }
+    ],
+    "findings": [
+      "S1-A10-P001-F01",
+      "S1-A10-P001-F02",
+      "S3-A10-P002-F03",
+      "S2-A04-P019-F02"
+    ],
+    "issues": [],
+    "probe": "T plus statischer Vergleich der erlaubten Revisionslängen",
+    "expected": "Fremden HEAD und mehrdeutige Referenz sperren. Unterstützte Objektformate müssen durchgängig passen.",
+    "actual": "Ablehnungen bestätigt. SDK liest 40 und 64 Hexzeichen. Forge prüft create, commit und merge auf genau 40. Der erfolgreiche SHA-256-Lesertest umfasst keinen Forge-Schreiber.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Git verwaltet Merge"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Commit-OID vor beweglichem Namen"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Owner und Parent werden geprüft"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Uneinheitliche Revisionslängen"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Drei lokale Formprüfungspunkte"
+      },
+      "K06": {
+        "status": "FINDING",
+        "evidence": "Owner kann nach Cleanup bleiben"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Signalfehler aus Callback"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Workspace-Ressource gegen Referenz geprüft"
+      },
+      "K09": {
+        "status": "FINDING",
+        "evidence": "Abbruchpfad kann fehlschlagen"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "T isoliert Reader und Integration"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "S2-A04-P019-F02 · SDK unterstützt zwei Objektformate, Forge nur eines"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Reader-Test benennt seine Grenze"
+      }
+    },
+    "reuse": "IMPROVE J14 · Getrennte Worktrees und Merge-Pin erhalten. Unklarer Merge darf keine zweite Wirkung auslösen.",
+    "next": "Q5 · Nach Merge vor Artefakt abbrechen, Originalrevision und Owner lesen. Genau eine Wirkung und deterministischen Cleanup belegen. Objektformat für D vor Übernahme klären.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F05",
+    "owner": "Q2",
+    "ac": "AC-Q2-F05",
+    "packages": [
+      "A09-P012",
+      "A11-P014",
+      "A04-P019",
+      "A11-P009",
+      "A11-P011",
+      "A11-P007",
+      "A22-P143"
+    ],
+    "contract": "implementation → ReviewBundle → Echo v1",
+    "forward": "Review liest sourceStageId. Modul verwendet erste Basis und letzten Kopf. Kumulativ überschreibt die Projektbasis die lokale Basis.",
+    "backward": "Echo darf nur vorhandene Belege zitieren. Bindung der verlangten IDs und Präfixe an gate-coverage vor Kontextwahl.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "lines": "45-57",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/stage.ts",
+        "lines": "275-291",
+        "oid": "fc1fd4a3b12fa727523fa679fbcdf655c24037a1",
+        "package": "A11-P014"
+      },
+      {
+        "path": "skills/common/plugin-runtime/sdk/src/source-revision.ts",
+        "lines": "42-50",
+        "oid": "84e486fa74ad659648a96ce097d8ff6498078d15",
+        "package": "A04-P019"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-coverage.ts",
+        "lines": "8-46",
+        "oid": "e38da68a0bf2694e8e74f9acaf1bcbb333294f48",
+        "package": "A11-P009"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-preparation.ts",
+        "lines": "114-139",
+        "oid": "9499eb2781f62b6b308fceb32813e1f3b8969c9d",
+        "package": "A11-P011"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/protocol.ts",
+        "lines": "31-55",
+        "oid": "5a937f4fb513041ac425b4aa1029574f4d760626",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/stage.ts",
+        "lines": "179-196",
+        "oid": "fc1fd4a3b12fa727523fa679fbcdf655c24037a1",
+        "package": "A11-P014"
+      },
+      {
+        "path": "tests/verification/reliability/review-candidate.test.mts",
+        "lines": "69-108",
+        "oid": "f2548a513687a73c971fd1313a983e50c777086e",
+        "package": "A22-P143"
+      }
+    ],
+    "findings": [
+      "S3-A11-P009-F01",
+      "S3-A11-P009-F02",
+      "S1-A11-P014-F02"
+    ],
+    "issues": [],
+    "probe": "T · mehrere Module, Reparatur, fremder HEAD und doppelter Beleg. Quellvergleich gate-result-request gegen compiler.ts:77–79.",
+    "expected": "Nach Reparatur vollständiger Moduldiff, keine frei deklarierte Testerfolgsbehauptung.",
+    "actual": "T besteht. Projektgraph liefert Coverage vor Testausführung. Nur ein expliziter gate-result-request würde bereits bestätigte Ergebnisse einlesen.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Snapshot ist Autorität für Echo"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Explizite kumulative Basis gewinnt"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Resolver und Git-Reader sind erforderlich"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Gate-Request ist separater Eingang"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Kontextwahl und Entscheidung getrennt"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "T behält Basis über Reparatur"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "bindReviewGate-Fehler landen in derselben ungültigen Eingabe."
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "verified-gate-result vom Aufrufer verboten"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Einzelpfad erlaubt eine Erweiterung, Slices seriell"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "Reale Git- und Artefaktkontrolle"
+      },
+      "K11": {
+        "status": "PASS",
+        "evidence": "Geänderte unselektierte Datei führt zum Limitfehler"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Echo-Anweisung begrenzt auf Bundle"
+      }
+    },
+    "reuse": "KEEP · Eingefrorene Basis samt Manifest und Digest. Sonst könnte der letzte Fix eine frühere Regression verdecken.",
+    "next": "Bei Kontextgrenze mehrere Slices und fehlende geänderte Datei prüfen. Alle Pflicht-IDs müssen sichtbar bleiben oder sperren.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F06",
+    "owner": "Q2",
+    "ac": "AC-Q2-F06",
+    "packages": [
+      "A11-P014",
+      "A11-P007",
+      "A11-P011",
+      "A11-P012",
+      "A11-P013",
+      "A11-P009",
+      "A22-P143",
+      "A11-P018",
+      "A11-P019",
+      "A11-P005"
+    ],
+    "contract": "echo-review-output.v1 → Preflight → Verifier → Reviewentscheidung",
+    "forward": "Standardprofil gate wählt nur P0 zur semantischen Prüfung. Review und Verifikation adressieren denselben konfigurierten Agent.",
+    "backward": "Reducer braucht zertifizierte Befunde. Unverified und fehlende Feststellung sperren. violated braucht nur irgendeinen Vorschlag.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/src/stage.ts",
+        "lines": "40-50",
+        "oid": "fc1fd4a3b12fa727523fa679fbcdf655c24037a1",
+        "package": "A11-P014"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/stage.ts",
+        "lines": "235-269",
+        "oid": "fc1fd4a3b12fa727523fa679fbcdf655c24037a1",
+        "package": "A11-P014"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/protocol.ts",
+        "lines": "46-56",
+        "oid": "5a937f4fb513041ac425b4aa1029574f4d760626",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-policy-profiles.ts",
+        "lines": "22-57",
+        "oid": "c8a04d3321b8fc3bada5d7b6e772c0f8f1261bdb",
+        "package": "A11-P011"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-proposal-preflight.ts",
+        "lines": "95-112",
+        "oid": "7846ca761b69c080cacd65f9b22bb43aa6ff78cf",
+        "package": "A11-P011"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-semantic-flow.ts",
+        "lines": "93-122",
+        "oid": "e46f8d1e7b183e1d6ad114d36d4902c03787daf4",
+        "package": "A11-P012"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-verifier.ts",
+        "lines": "15-37",
+        "oid": "c3b260e39f2c6ea834f79b84e052090e93e27b27",
+        "package": "A11-P013"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-stage-verification.ts",
+        "lines": "137-150",
+        "oid": "4c3a19db4450b5baaa306d06eb02c46b4d545631",
+        "package": "A11-P012"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-stage-verification.ts",
+        "lines": "277-303",
+        "oid": "4c3a19db4450b5baaa306d06eb02c46b4d545631",
+        "package": "A11-P012"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-reducer.ts",
+        "lines": "180-273",
+        "oid": "7a3b20827e1bc6b109a7c8e9ddbaf87dc7f3ffbd",
+        "package": "A11-P011"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-governor-decision.ts",
+        "lines": "20-35",
+        "oid": "7931e4907ad37c49ff88f0152f80e02ec22a3255",
+        "package": "A11-P009"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-report-builder.ts",
+        "lines": "96-108",
+        "oid": "ca836dac5a686c0c1a075c27b14d79e6e3e9195c",
+        "package": "A11-P011"
+      },
+      {
+        "path": "tests/verification/reliability/review-candidate.test.mts",
+        "lines": "1-57",
+        "oid": "f2548a513687a73c971fd1313a983e50c777086e",
+        "package": "A22-P143"
+      },
+      {
+        "path": "skills/nova/plugins/review/tests/review-stage-verification.unit.test.mjs",
+        "lines": "17-57",
+        "oid": "1bdf4560fc383c554fc84658df7ddd49476c3792",
+        "package": "A11-P018"
+      },
+      {
+        "path": "skills/nova/plugins/review/tests/review-verification-reconciliation.unit.test.mjs",
+        "lines": "1-30",
+        "oid": "c39263aaca574b919abc023cef559dba46361b94",
+        "package": "A11-P019"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-governor.ts",
+        "lines": "108-158",
+        "oid": "f2125bd8e98271904eb204a80a49d21308e4f9b5",
+        "package": "A11-P009"
+      },
+      {
+        "path": "skills/nova/plugins/review/plugin.json",
+        "lines": "5-20",
+        "oid": "fbd1a1eed4b32738563e194325325582994e5273",
+        "package": "A11-P005"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-verification-reconciliation.ts",
+        "lines": "76-111",
+        "oid": "abfaf7b672e000d583034639ac44100b49dc9b2b",
+        "package": "A11-P013"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-report-flow.ts",
+        "lines": "46-78",
+        "oid": "351f962a53e840429759f3e3bb51f3ee4028b0ec",
+        "package": "A11-P012"
+      }
+    ],
+    "findings": [],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "probe": "E und R · module:beta:three bzw. REQ-1. Reproduktion im Bericht.",
+    "expected": "Fehlendes Pflichtverhalten darf fachlich nicht positiv erscheinen. Ein auf P0 beschränktes Review darf nur seinen eigenen Umfang bescheinigen.",
+    "actual": "Q2-F06 · E meldet bei beta=2 statt 3 und expliziter Verletzung P1 passed samt Bundle und Report. P0 mit fehlerhafter Zweitantwort stoppt. R bestätigt P2, unverified sperrt.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Echo schlägt vor, Reducer entscheidet"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Profil gate priorisiert P0"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Verifikation nur bei eligible"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Integrität und fachlicher Schweregrad getrennt"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Verletzung hat keine eigene Sperrentscheidung"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Fehlendes Lifecycle sperrt auch bei positivem Reducer"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Passed trotz verletztem Kriterium"
+      },
+      "K08": {
+        "status": "BLOCKED",
+        "evidence": "Gleiches Dispatchziel beobachtet. Unabhängige Ausführungsidentität nur am Ziel über zwei getrennte Grants beweisbar"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "E zählt einen bzw. zwei simulierte Aufrufe"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "R zeigt auch Selbstbestätigung bei satisfied"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Kein zwingender Einzelbezug zwischen Verletzung und Vorschlag"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Prompt reserviert P0 für schwere Blocker"
+      }
+    },
+    "reuse": "IMPROVE · Priorisierung erhalten, Erfüllung von Pflichtkriterien separat ausweisen. Verlustgefahr bei pauschaler Sperre für jeden Hinweis.",
+    "next": "Falsches Beta mit unrelated Test bis Summary verfolgen. AC gezielt beobachten und korrigierten Wert 3 gegenprüfen. Keine Freigabe auf Basis der Reviewfarbe.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F07",
+    "owner": "Q2",
+    "ac": "AC-Q2-F07",
+    "packages": [
+      "A11-P012",
+      "A09-P011",
+      "A09-P012"
+    ],
+    "contract": "Review → review-bundle / review-report → project-summary",
+    "forward": "Bei gate-coverage speichert die Stage Bundle und Bericht nach Governorentscheidung.",
+    "backward": "Summary liest optionales finales Paar, verifiziert Basis, Head, Coverage und Reportbezug.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/src/review-report-flow.ts",
+        "lines": "46-78",
+        "oid": "351f962a53e840429759f3e3bb51f3ee4028b0ec",
+        "package": "A11-P012"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-report-storage.ts",
+        "lines": "42-81",
+        "oid": "9edd3a7ced07bde6130741177d0afff9c40ce45e",
+        "package": "A11-P012"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "lines": "50-76",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "package": "A09-P011"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "lines": "108-146",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "package": "A09-P011"
+      },
+      {
+        "path": "skills/nova/project/coverage.ts",
+        "lines": "54-65",
+        "oid": "1d7e534f70980ed04043f01506126834c6022643",
+        "package": "A09-P012"
+      }
+    ],
+    "findings": [
+      "S4-A09-P011-F02",
+      "S4-A09-P011-F03"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "probe": "E plus statische Gegenprobe summary.ts:53–58, gleiche Revision oder abweichende Basis",
+    "expected": "Andere Basis sperrt. Ohne bestelltes finales Review wird kein Review-Beweis unterstellt.",
+    "actual": "E schreibt beide Referenzen. Falsche Basis löst DELIVERY_FINAL_REVIEW_COVERAGE_MISMATCH aus. Der Abgleich wertet keine einzelne Echo-Aussage neu aus.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Summary prüft Bindung"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Historische und neue Modi separat"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Zwei Leser und Coverage erforderlich"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Unabhängiger Abgleich sinnvoll"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Zuständigkeit für Fachprüfung bleibt upstream"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "S6 Zeile 364 A11-P012/K06 PASS nur lokal"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Mehrdeutige und fehlende Belege gleich diagnostiziert"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Producer wird verglichen"
+      },
+      "K09": {
+        "status": "FINDING",
+        "evidence": "Implementierung mehrfach gelesen"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "Fremde Basis explizit geprüft"
+      },
+      "K11": {
+        "status": "PASS",
+        "evidence": "Reportausgang ist kein Testnachweis"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Kommentar dokumentiert Versionswahl"
+      }
+    },
+    "reuse": "KEEP · Beide Artefakte pro Attempt und Modus prüfen. Ohne Bundle fehlt der Bezug zum Prüfgegenstand.",
+    "next": "Q5 · Nach erster Quittung abbrechen, erneut laden und nur vollständiges Paar akzeptieren. Externer Abruf von Review und Gate desselben Versuchs steht aus.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F08",
+    "owner": "Q2",
+    "ac": "AC-Q2-F08",
+    "packages": [
+      "A09-P012",
+      "A07-P005",
+      "A10-P003",
+      "A22-P142"
+    ],
+    "contract": "request_fix → repair-request.v1 → Forge",
+    "forward": "Lint, Review und Test adressieren Implementierung. Nova invalidiert abhängige Stufen und bindet Antrag, Ergebnis und Ledger.",
+    "backward": "Forge lädt Referenzen nur für denselben Lauf und Antragsteller. Digest, Bytes, Duplikate und Ziel zählen vor erneutem Auftrag.",
+    "evidence": [
+      {
+        "path": "skills/nova/project/compiler.ts",
+        "lines": "58-85",
+        "oid": "dbbbdf3f00cd1aa741defc95b4c453af69bab31e",
+        "package": "A09-P012"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/remediation.ts",
+        "lines": "15-57",
+        "oid": "a9797eed624d10b8eb3f675d6108932d3bb78090",
+        "package": "A07-P005"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/repair-budget.ts",
+        "lines": "38-91",
+        "oid": "70b69cb0fa657f280741395bb01a5f948f407da8",
+        "package": "A07-P005"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/repair-evidence.ts",
+        "lines": "4-47",
+        "oid": "d9ab054f543a345c0ff946b82be0b6ec60745a9c",
+        "package": "A10-P003"
+      },
+      {
+        "path": "skills/nova/plugins/implementation-agent/src/stage.ts",
+        "lines": "88-100",
+        "oid": "a65c1354fac7aeac8cdacab29192021fa3d3e707",
+        "package": "A10-P003"
+      },
+      {
+        "path": "tests/verification/reliability/repair-evidence.test.mts",
+        "lines": "10-51",
+        "oid": "f68f996543e15c859cf1a1b008567b7747f9db45",
+        "package": "A22-P142"
+      },
+      {
+        "path": "tests/verification/reliability/repair-budget.test.mjs",
+        "lines": "1-120",
+        "oid": "7db151c9cc387fa54af17550233133937ddd3692",
+        "package": "A22-P142"
+      },
+      {
+        "path": "tests/verification/reliability/repair-budget-recovery.test.mjs",
+        "lines": "1-105",
+        "oid": "51b0a888da5ae64d3a0b9f0672dc8935eeda0b14",
+        "package": "A22-P142"
+      }
+    ],
+    "findings": [
+      "Q012",
+      "S4-A10-P003-F01",
+      "S6-R5-B02"
+    ],
+    "issues": [],
+    "probe": "T plus V8 repairDisposition Z.49–55, 0 bis 3 Reviewaufträge, dritter autorisiert",
+    "expected": "Zwei Bestellungen je Kategorie, eine Zusatzentscheidung pro Modul. Fehlerhafte Belege stoppen vor Dispatch.",
+    "actual": "allowed, allowed, authorize, blocked. T bestätigt Wiederanlauf und Ablehnungen. Ein Digest garantiert keinen brauchbaren Reproducer. S6-R5-B02 betrifft die lokale Fixture.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Core erteilt, Forge liest"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Zusatzorder sperrt späteren Repair auch anderer Kategorie"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Abhängige Stufen invalidiert"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "SDK-Byteprüfung wiederholt"
+      },
+      "K05": {
+        "status": "PASS",
+        "evidence": "Budget und Evidenz getrennt"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "T zählt je Auftrag einmal, keine Zusage über Git"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Q012 AC und Repro nicht verpflichtend"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Fremder Run und falsches Ziel abgelehnt"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "32 Referenzen und 256 KiB Gesamtgrenze, technische Wiederholung separat"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "T belegt Korruption und Recovery"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Formal gültige Belege können fachlich unvollständig sein"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Kommentar und Prüfung verlangen Antrag aus Core"
+      }
+    },
+    "reuse": "IMPROVE · Kategoriebudget, Invalidierung und unveränderte Belege erhalten. Verlorene Quittung kann sonst eine Korrektur doppelt anwenden.",
+    "next": "Q1 Änderung gegen unveränderte Anforderung, Q5 Quittung nach Commit verlieren. Sichtbarer Effekt einmal, alle betroffenen Prüfungen neu und Kosten getrennt.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F09",
+    "owner": "Q2",
+    "ac": "AC-Q2-F09",
+    "packages": [
+      "A11-P005",
+      "A11-P007",
+      "A11-P013",
+      "A11-P019"
+    ],
+    "contract": "repository-review → scalable-review-job.v1 → Reduktion",
+    "forward": "Optionale Planphase liefert ausschliesslich Coverage. Execute prüft Jobs und reduziert Verifikationen.",
+    "backward": "Report liest bestätigte und abgelehnte Fingerprints und offene Mengen. Das ist kein project-summary Review.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/plugin.json",
+        "lines": "5-34",
+        "oid": "fbd1a1eed4b32738563e194325325582994e5273",
+        "package": "A11-P005"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+        "lines": "421-458",
+        "oid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+        "lines": "694-759",
+        "oid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/scalable-review-verification.ts",
+        "lines": "130-167",
+        "oid": "e37390d245535eb70540c34935fc115ebca5e67a",
+        "package": "A11-P013"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/scalable-review-verification.ts",
+        "lines": "366-386",
+        "oid": "e37390d245535eb70540c34935fc115ebca5e67a",
+        "package": "A11-P013"
+      },
+      {
+        "path": "skills/nova/plugins/review/tests/scalable-review-verification.unit.test.mjs",
+        "lines": "13-58",
+        "oid": "2407de066356d547f1bcb351c0d7dae76eadcbb8",
+        "package": "A11-P019"
+      }
+    ],
+    "findings": [
+      "S2-A11-P013-F01",
+      "S2-A11-P013-F02",
+      "S2-A11-P019-F01",
+      "S1-A11-P007-F03"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "probe": "T plus AC13-1/2 aus A11-P013. Statischer Abgleich der Schleifen bei leerer Vorschlagsmenge und vertauschten Urteilen desselben Fingerprints.",
+    "expected": "Offene AC und Konflikte bleiben sichtbar. Fehlende Jobs zählen separat.",
+    "actual": "Leeres Finding-Array kann trotz unverified keine Verifikation erzeugen. Sortiert erste proposalId gewinnt. Nicht bestätigte Urteile fallen unter rejected.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Audit und Projekt unterschiedliche Registrierung"
+      },
+      "K02": {
+        "status": "FINDING",
+        "evidence": "Erste ID entscheidet über Konflikt"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Execute benötigt Plan und Jobs"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Abweichende Verletzungsregel gegenüber F06"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Fingerprint reduziert verschiedene Aussagen"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Unvollständige Verifikation stoppt"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Unklarheit als rejected gezählt"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "T prüft fremden Evidenzdigest"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Miss und Retry getrennte Zähler, keine Livekosten"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Test deckt semantische Lücke nicht ab"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Planerfolg und inhaltliche Vollständigkeit verschieden"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Planbericht trägt eigenes Schema"
+      }
+    },
+    "reuse": "REFACTOR J16 · Je Anforderung auch offene Urteile behalten, sonst verliert die Deduplikation Gegenbelege.",
+    "next": "Phase 5 · Zwei gegensätzliche Urteile in beiden ID-Zuordnungen und explizit leeren Scope einspeisen. Ungeklärtes nie als abschliessend geprüft zählen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F10",
+    "owner": "Q2",
+    "ac": "AC-Q2-F10",
+    "packages": [
+      "A11-P007",
+      "A11-P008",
+      "A11-P016"
+    ],
+    "contract": "Repository-Audit → Checkpoint / Cache → Folgeprüfung",
+    "forward": "Prüf- und Verifikationsjobs werden über runWithReviewCache geladen, nur Misses gehen an den Executor.",
+    "backward": "Erneuter Reader nutzt den gespeicherten Wert, aktueller Durchgang den Rückgabewert.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+        "lines": "574-631",
+        "oid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-content-cache.ts",
+        "lines": "140-190",
+        "oid": "8c871bace24f143379b5c5783d0e2a836fee9787",
+        "package": "A11-P008"
+      },
+      {
+        "path": "skills/nova/plugins/review/tests/review-content-cache.unit.test.mjs",
+        "lines": "1-36",
+        "oid": "663e8bd7d528489a6d28e1593f75d612ece63f2d",
+        "package": "A11-P016"
+      }
+    ],
+    "findings": [
+      "S4-A11-P008-F01",
+      "S5-A11-P016-F03"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "probe": "C · isoliert Cache-Wiederholung mit MemoryStore, A und B derselben Unit.",
+    "expected": "Entweder Gleichheit oder Konflikt. Derselbe Schlüssel soll dasselbe Ergebnis liefern.",
+    "actual": "Erstleser B bei 0 Hits, Wiederholung A bei 1 Hit mit identischem Schlüssel. Testdaten, keine Häufigkeitsaussage.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Store schreibt für Unit"
+      },
+      "K02": {
+        "status": "FINDING",
+        "evidence": "Aktueller und nächster Leser priorisieren verschieden"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Identität und Profil Teil des Cachepfads"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Zwei konkurrierende Ergebniswerte"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Gleichheitsregel fehlt an Schreibgrenze"
+      },
+      "K06": {
+        "status": "FINDING",
+        "evidence": "Wiederanlauf kann Ergebnis ändern"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Kein Konfliktcode für A/B"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Fremde Unit-ID abgewiesen"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Hit spart Modellauftrag"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Bestandstest schützt A/B nicht"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Checkpoint und Rückgabe nicht abgeglichen"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Kommentar beschreibt Checkpoint als Teil derselben Transaktion"
+      }
+    },
+    "reuse": "IMPROVE J15 · Revalidierung ohne Modell bei identischem Beleg erhalten. Sonst Kosten und instabile Urteile.",
+    "next": "P15 · Lokaler Doppellauf A/B mit Abriss direkt nach A. Treffer nur bei passender Identität, Abweichung sichtbar sperren.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F11",
+    "owner": "Q2",
+    "ac": "AC-Q2-F11",
+    "packages": [
+      "A11-P005",
+      "A11-P007"
+    ],
+    "contract": "repository-review-revalidation → Backlog",
+    "forward": "Baseline und Zielabstammung bestimmen die nachzuprüfenden Findings. Wellen dispatchen gegen Zielstand.",
+    "backward": "storeBacklog quittiert den Bericht. Zum Vergleich prüft der Hauptbericht auch exakte Produzentendaten.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/review/plugin.json",
+        "lines": "35-46",
+        "oid": "fbd1a1eed4b32738563e194325325582994e5273",
+        "package": "A11-P005"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/repository-revalidation-stage.ts",
+        "lines": "117-139",
+        "oid": "d4aba3a77868cb56058f002523ef9793faccf365",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/repository-revalidation-stage.ts",
+        "lines": "292-346",
+        "oid": "d4aba3a77868cb56058f002523ef9793faccf365",
+        "package": "A11-P007"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/repository-audit-stage.ts",
+        "lines": "653-681",
+        "oid": "bf614a72e281d56ad87d90b2720f9253435f616a",
+        "package": "A11-P007"
+      }
+    ],
+    "findings": [
+      "S1-A11-P007-F01"
+    ],
+    "issues": [
+      "DELIVERY-OUTPUTS-001"
+    ],
+    "probe": "Statisch Primärquittung und Backlog bei gleicher attemptId und abweichender attemptNumber vergleichen.",
+    "expected": "Quittungsbindung je Schreibweg gleich strikt.",
+    "actual": "Backlog prüft Run, Stage und Attempt-ID, nicht separat Attemptnummer wie vollständige Produzentenprüfung. Kein Beleg für falsche Daten im realen Store.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Revalidierung eigener Auftrag"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Baseline und Ziel getrennt"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Git-Ancestry vor Dispatch"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Abweichende Quittungslogik"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Gemeinsame Vergleichsregel fehlt"
+      },
+      "K06": {
+        "status": "FINDING",
+        "evidence": "Wiederholung verlangt exakte Produzentenprüfung"
+      },
+      "K07": {
+        "status": "PASS",
+        "evidence": "Integritätsfehler benannt"
+      },
+      "K08": {
+        "status": "FINDING",
+        "evidence": "Versuchsnummer nicht explizit geprüft"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "Wellen begrenzen Dispatch"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "Statischer Vergleich isoliert Nummer"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Quittung schwächer als Hauptbericht"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Task kennt needs_additional_reproduction"
+      }
+    },
+    "reuse": "IMPROVE J15 · Baseline und Nachfolge unterscheiden, sonst verliert der Backlog seinen Ursprung.",
+    "next": "Abweichende Nummer am Writer simulieren, späteren unabhängigen Read verlangen. Offene Punkte bleiben Backlog.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F12",
+    "owner": "Q2",
+    "ac": "AC-Q2-F12",
+    "packages": [
+      "A11-P003",
+      "A09-P011"
+    ],
+    "contract": "report.evidence.read → pipeline-review → Entwurf",
+    "forward": "Separater Plugin-Typ liest historischen Snapshot und dispatcht fünf Dimensionen gemäss lokalem Vertrag.",
+    "backward": "Report verlangt Beleg-IDs und Quittung an aktiven Producer. Projektabschluss liest stattdessen kubeclaw.review.",
+    "evidence": [
+      {
+        "path": "skills/nova/plugins/pipeline-review/src/stage.ts",
+        "lines": "4-32",
+        "oid": "17288886cdc6fcbadc03236e67631fdbd8e22106",
+        "package": "A11-P003"
+      },
+      {
+        "path": "skills/nova/plugins/pipeline-review/src/protocol.ts",
+        "lines": "16-53",
+        "oid": "39b9f5de2545e05b5203f4797fc0b8c6237bf9a2",
+        "package": "A11-P003"
+      },
+      {
+        "path": "skills/nova/plugins/project-summary/src/summary.ts",
+        "lines": "61-76",
+        "oid": "b2df32e923c9e4d2faadf0fa5fe88149873515af",
+        "package": "A09-P011"
+      }
+    ],
+    "findings": [
+      "S3-A11-P003-F01",
+      "S3-A11-P003-F02",
+      "S4-A11-P004-F02"
+    ],
+    "issues": [],
+    "probe": "Statisch priority high oder [high] gegen String-Konversion, fehlerhafter Read gegen fehlerhaften Parse.",
+    "expected": "Nur String gemäss Schema, Evidenzfehler unterscheidbar.",
+    "actual": "Beide Prioritäten bestehen lokalen Stringvergleich. Beide Fehler ergeben invalid_report. Keine Wirkung auf die Entscheidung F06.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Bericht eigener Stage-Typ"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Aktiver Attempt für Ausgabe"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Evidenz vor Dispatch erforderlich"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Getrennt vom Projektgate"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Schema und Parser divergieren"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Digest und Producer der Quittung geprüft"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Read und Parse gleich gemeldet"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Zitate gegen Bundle geprüft"
+      },
+      "K09": {
+        "status": "BLOCKED",
+        "evidence": "S6 363 · Belastbare Vollbelegung fehlt, Quellvergleich misst keine Kosten. Messung vor Übernahme"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Array besteht lokalen Test"
+      },
+      "K11": {
+        "status": "PASS",
+        "evidence": "Summary liest getrennten Namespace"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Prompt begrenzt Aussagekraft ausdrücklich"
+      }
+    },
+    "reuse": "IMPROVE · Gebundene Zitate behalten. Eine narrative Beobachtung bleibt ein Entwurf.",
+    "next": "A11-P003/K09 · Ein und maximaler Snapshot mit echtem Tokenizer an derselben Budgetgrenze. Anzahl und Ablehnungsgrund erfassen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F13",
+    "owner": "Q2",
+    "ac": "AC-Q2-F13",
+    "packages": [
+      "A22-P112",
+      "A11-P009",
+      "A07-P005",
+      "A22-P109",
+      "A22-P119"
+    ],
+    "contract": "HTTP-Diamond → Forge → Buster → Echo mit gate-result-request",
+    "forward": "Separater E2E-Graph gibt 04-nginx die Integration und den wörtlichen Platzhalter vor. Module haben eigene Worktrees und gemeinsamen Merge-Head.",
+    "backward": "final-review verlangt die letzte eindeutige bestandene Entscheidung von final-buster mit passender Coverage und Revision. Der vorherige module-review prüft nur Modulanforderungen.",
+    "evidence": [
+      {
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "lines": "65-75",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "package": "A22-P112"
+      },
+      {
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "lines": "595-668",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "package": "A22-P112"
+      },
+      {
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "lines": "705-733",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "package": "A22-P112"
+      },
+      {
+        "path": "skills/nova/plugins/review/src/review-coverage.ts",
+        "lines": "24-46",
+        "oid": "e38da68a0bf2694e8e74f9acaf1bcbb333294f48",
+        "package": "A11-P009"
+      },
+      {
+        "path": "skills/nova/core/lifecycle/reducer.ts",
+        "lines": "86-94",
+        "oid": "0982f190222618795011e82ff892ecc1873ba902",
+        "package": "A07-P005"
+      },
+      {
+        "path": "tests/verification/e2e/production-graph-validation.test.mts",
+        "lines": "62-137",
+        "oid": "78c1c1703c648a71a6d3e651784dd4aa2c1aa582",
+        "package": "A22-P109"
+      },
+      {
+        "path": "tests/verification/e2e/fixtures/nginx-project/scripts/verify-fixture.mjs",
+        "lines": "157-172",
+        "oid": "75b61cf0755dc78edeef70e37693de9ee45ce661",
+        "package": "A22-P119"
+      },
+      {
+        "path": "tests/verification/e2e/run-v2-production-pipeline.mts",
+        "lines": "299-312",
+        "oid": "b0b0a96fa1ce8190b6c27d071ea8cb3d2aeeae87",
+        "package": "A22-P112"
+      }
+    ],
+    "findings": [
+      "Q004",
+      "Q007",
+      "T03-A22-P114-F01",
+      "T07-A22-P119-F01",
+      "T07-A22-P119-F02"
+    ],
+    "issues": [
+      "DELIVERY-E2E-001"
+    ],
+    "probe": "H · node --test tests/verification/e2e/production-graph-validation.test.mts und direkter Reducer Q.",
+    "expected": "Wörtlicher Platzhalter besteht, konkreter Runwert scheitert. Reparatur eines frühen Moduls niemals ungeprüft an letztes senden.",
+    "actual": "H 2/2 im Dry-Run. Q stoppt bei realem Limit 1/0. Nur mit synthetischem 2/1 geht Fehler zu 01-nginx an forge-04-nginx. Damit ist Q007 ein latentes Risiko.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Forge setzt Platzhalter, Buster liefert Urteil"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Letzter Attempt und genau ein Entscheid"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Buster vor finalem Echo, anders als F01"
+      },
+      "K04": {
+        "status": "PASS",
+        "evidence": "Anderer Vertrag wegen Deployment-Beleg"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Reparaturziel unabhängig von Fehlerquelle"
+      },
+      "K06": {
+        "status": "PASS",
+        "evidence": "Abbruch bei erschöpftem Budget"
+      },
+      "K07": {
+        "status": "PASS",
+        "evidence": "H prüft html run id placeholder im Fehlerkanal"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Selbst deklarierte Gate-Ergebnisse verboten"
+      },
+      "K09": {
+        "status": "PASS",
+        "evidence": "H prüft zwei Slots und getrennte Worktrees"
+      },
+      "K10": {
+        "status": "FINDING",
+        "evidence": "Stringtests belegen keine aktive Verpackung"
+      },
+      "K11": {
+        "status": "PASS",
+        "evidence": "Gate-Entscheidung im Review auf Revision geprüft"
+      },
+      "K12": {
+        "status": "PASS",
+        "evidence": "Auftrag und negativer Platzhaltertest deckungsgleich"
+      }
+    },
+    "reuse": "IMPROVE · Explizite Deployment-Entscheidung im Schlussreview sowie negative Platzhalterkontrolle behalten. Falsche Zuordnung beim späteren Öffnen des Budgets vermeiden.",
+    "next": "Mit realem Provider das ausgelieferte HTML derselben Revision beobachten. Vor weiterem Versuch eindeutigen Eigentümer und neues Review verlangen.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  },
+  {
+    "id": "F14",
+    "owner": "Q2",
+    "ac": "AC-Q2-F14",
+    "packages": [
+      "A11-P001",
+      "A11-P002",
+      "A08-P002",
+      "A22-P083"
+    ],
+    "contract": "Review-Supervisor → Run-Verzeichnis → Status und Recover",
+    "forward": "Startmodus liest Ereignispfad über eigenen Resolver. Status ruft denselben Resolver auf.",
+    "backward": "Legacy-Verzeichnis nur mit passender Run-ID, andernfalls gehashter Pfad. Core kann optional die Gesamtlektüre begrenzen.",
+    "evidence": [
+      {
+        "path": "scripts/supervise-repository-review.mjs",
+        "lines": "193-216",
+        "oid": "e663316cfb585019754e9f931e112f6bd05ac700",
+        "package": "A11-P001"
+      },
+      {
+        "path": "scripts/repository-review-status.mjs",
+        "lines": "117-174",
+        "oid": "1fba616e306fa421fd552708368694d27c99b626",
+        "package": "A11-P001"
+      },
+      {
+        "path": "scripts/lib/repository-review-run-root.mjs",
+        "lines": "6-65",
+        "oid": "13313b6e4e867e5d064e5ef39dcf0852b8210e1a",
+        "package": "A11-P002"
+      },
+      {
+        "path": "skills/nova/core/execution/run-root.ts",
+        "lines": "61-76",
+        "oid": "07e7d3612a4ca1fbfccb34598f0480def2cb9d6b",
+        "package": "A08-P002"
+      },
+      {
+        "path": "tests/verification/contracts/check-nova-run-root.mts",
+        "lines": "1-19",
+        "oid": "5a8c2bbbcb941154686fe2baa3d4ace7adffdc24",
+        "package": "A22-P083"
+      }
+    ],
+    "findings": [
+      "S2-A11-P001-F01",
+      "S2-A11-P001-F02",
+      "S5-A11-P002-F01",
+      "S5-A11-P002-F02",
+      "S5-A11-P002-F03"
+    ],
+    "issues": [],
+    "probe": "node tests/verification/contracts/check-nova-run-root.mts plus statisch Vergleich zweier Resolver bei vorhandenem v2-Verzeichnis und altem Journal.",
+    "expected": "Identischer Befund für gültige und unlesbare Daten. Kein irrtümliches neues Review.",
+    "actual": "Core-Test besteht für legacy:run und legacy_run. Status und Supervisor nutzen weiterhin zweiten Scanner ohne Gesamtgrenze. Test gilt nur für Core.",
+    "judgement": "FINDING",
+    "K": {
+      "K01": {
+        "status": "PASS",
+        "evidence": "Supervisor startet, Status beobachtet"
+      },
+      "K02": {
+        "status": "PASS",
+        "evidence": "Neuer Pfad gewinnt"
+      },
+      "K03": {
+        "status": "PASS",
+        "evidence": "Zwei Leser des zweiten Resolvers"
+      },
+      "K04": {
+        "status": "FINDING",
+        "evidence": "Doppelte Legacy-Suche"
+      },
+      "K05": {
+        "status": "FINDING",
+        "evidence": "Scanlimit separat zu pflegen"
+      },
+      "K06": {
+        "status": "FINDING",
+        "evidence": "Unlesbare Identität kann wie fremde wirken"
+      },
+      "K07": {
+        "status": "FINDING",
+        "evidence": "Heartbeat und Wartestatus mehrdeutig"
+      },
+      "K08": {
+        "status": "PASS",
+        "evidence": "Run-ID-Muster beschränkt Pfadwahl"
+      },
+      "K09": {
+        "status": "BLOCKED",
+        "evidence": "A11-P001/K09 Ohne kontrollierte Lease belegen Quelllimit und Lokalscan kein Prozessende"
+      },
+      "K10": {
+        "status": "PASS",
+        "evidence": "Core-Doppelbelegung geprüft"
+      },
+      "K11": {
+        "status": "FINDING",
+        "evidence": "Keine Parität bei Gesamtbudget"
+      },
+      "K12": {
+        "status": "N/A",
+        "evidence": "Interner Resolver ist kein Agentenprompt, CLI-Beschreibung bei Q6"
+      }
+    },
+    "reuse": "VERIFY L14 · Kein REMOVE vor identischem Legacy-Verhalten bei beiden Verbrauchern. Rückweg alten Leser bereithalten.",
+    "next": "S6 362 · Lokales verzögertes Testkind und kontrollierte Lease, vor Ablauf null Nachfahren. Vor Ablösung zusätzlich gleiche Status- und Recoverywahl bei beiden Aufrufern.",
+    "revision": "ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9"
+  }
+]
