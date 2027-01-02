@@ -1,0 +1,315 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+BELEG,Q1-R38,G1C-P001,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Unvollständige Reconciliation muss den Diagnosezustand sichtbar begrenzen
+BELEG,Q2-B23,G1C-P002,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Ein neuer Attempt muss den akzeptierten Digest vor neuem Build wiederfinden
+BELEG,Q2-B24,G1C-P003,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Ein zulässiger Buildname muss auch beim Manifestleser gültig sein
+BELEG,Q2-B35,G1C-P004,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Der Scan muss die untersuchten Schichten pro Digest ausweisen
+BELEG,Q3-P15,G1C-P005,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Beim erneuten Öffnen darf nur boolesches true einen Auftrag entfernen
+BELEG,Q3-R19,G1C-P006,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Gleiche Aliasreferenzen müssen denselben Payloadvertrag erreichen
+BELEG,Q3-R22,G1C-P007,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Eine fehlgeschlagene Wirkung bleibt auch ohne Fehlertext offen
+BELEG,Q4-B01,G1C-P008,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Planänderung und direkte Builderänderung müssen alle betroffenen Rollen auswählen
+BELEG,Q4-B02,G1C-P009,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Auch Änderungen im aufgerufenen Pflichtcheck müssen eine sinnvolle Matrix erzeugen
+BELEG,Q4-B03,G1C-P010,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Ein gemeinsamer Node-Wechsel muss alle beteiligten Rezepte erreichen
+BELEG,Q4-B05,G1C-P011,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Eine fehlende erforderliche Kante muss den unabhängigen Lock-Vergleich stoppen
+BELEG,Q4-B07,G1C-P012,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Bei Tagwechsel zwischen Treffer und Pin muss der zweite Digest abgewiesen werden
+BELEG,Q4-B08,G1C-P013,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Ein falscher Go-Pin muss vor dem Build mit Modul und Sollwert scheitern
+BELEG,Q4-B09,G1C-P014,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Drift muss die konkret abweichende Lockdatei nennen
+BELEG,Q4-B11,G1C-P015,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Derselbe Quellstand muss bei definiertem Zeitinput bytegleiche Archive ergeben
+BELEG,Q4-B13,G1C-P016,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Eine nur per Tag gebundene fremde Action muss die Bindungsprüfung verfehlen
+BELEG,Q4-G01,G1C-P017,G1C-07,BELEGT,Nur vollständig rücklesbare Stände freigeben · Der Leser muss fremden Commit und fehlende oder doppelte Rollen abweisen
+BELEG,Q4-G12,G1C-P018,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Eine gesperrte Migration darf nicht als dauerhafte Registry gelten
+BELEG,Q4-G29,G1C-P019,G1C-03,ABNAHME,"Feldvorrang belegt, keine Aussage über Empfang oder Kapazität · Bei widersprüchlichen Werten muss der Hook die wirksame Quelle je Feld ausweisen"
+BELEG,Q4-G44,G1C-P020,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Digest und Versionsanforderung müssen zum selben Tool-Artefakt gehören
+BELEG,Q4-R05,G1C-P021,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Abruf und GC müssen denselben Datenbestand der tatsächlich gewählten Registry treffen
+BELEG,Q5-B07,G1C-P022,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Nach Ersatz muss der freigegebene Digest erneut lesbar sein
+BELEG,Q5-E01,G1C-P023,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Ohne optionalen Observer bleibt der Kern nutzbar und behauptet keine Zustellung
+BELEG,Q5-E02,G1C-P024,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Nach letztem Fehlversuch darf der Cursor auch bei leerem Text nicht steigen
+BELEG,Q5-E03,G1C-P025,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Eine abgelehnte Projektion darf nicht als aufgenommener Beleg gelten
+BELEG,Q5-E05,G1C-P026,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Sichere Zähler bleiben erhalten und jeder fehlende Eingang wird gezählt
+BELEG,Q5-E06,G1C-P027,G1C-01,ABNAHME,Blockade je Senke bleibt relevant. Unabhängige Fortschritte nach Neustart fehlen · Ein blockierter Ingester darf den unabhängigen Artefaktleser nicht mit anhalten
+BELEG,Q5-E07,G1C-P028,G1C-03,ABNAHME,"K12 betrifft die zu enge README, keinen erwiesenen Blobverlust · Der zusätzliche nichtterminale Beleg muss nach Abbruch als lesbarer Blob nachweisbar sein"
+BELEG,Q5-E08,G1C-P029,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Zwei Einlieferungen nach verlorener Antwort dürfen nur eine fachliche Anzeige erzeugen
+BELEG,Q5-E09,G1C-P030,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Payload und Control brauchen getrennte Verlustzähler und unabhängige Rücklesung
+BELEG,Q5-E10,G1C-P031,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Unterdrückung und HTTP-Annahme dürfen keine gelesene Nachricht vortäuschen
+BELEG,Q5-E11,G1C-P032,G1C-02,VOR_ENTSCHEID,Automatische Wiederholung nur bei nachgewiesener Zielbindung · Ein wiedergefundener Beleg muss zur ursprünglichen Zustellung und ihrem Inhalt gehören
+BELEG,Q5-E12,G1C-P033,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Eine JSON-Annahme ohne Nachrichtenbindung darf den Discord-Handoff nicht freigeben
+BELEG,Q5-E14,G1C-P034,G1C-02,VOR_ENTSCHEID,Automatische Wiederholung nur bei nachgewiesener Zielbindung · Nach POST vor lokaler Buchung muss dieselbe publicationId zur Zielwirkung zurückführen
+BELEG,Q5-E15,G1C-P035,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Der Leser muss inkonsistente ACK-Typen vor dem Kompaktieren ablehnen
+BELEG,Q5-E24,G1C-P036,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Ersatz muss den gelesenen Inhalt auch bei gleichzeitigem Import bewahren
+BELEG,Q5-E25,G1C-P037,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Eine wiederhergestellte Freigabe muss zur ursprünglichen Anfrage und Authority passen
+BELEG,Q5-E26,G1C-P038,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Eine markierte Zeile muss nach Rotation auffindbar oder als Lücke erkennbar sein
+BELEG,Q5-E27,G1C-P039,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Das ausgewählte Monitoring muss ein konkretes Sample der richtigen Wirkung zuordnen
+BELEG,Q5-E28,G1C-P040,G1C-06,ABNAHME,K10 betrifft den verwendeten Compiler im Test. Kein Beleg eines defekten Zielimages · Der paketgebundene Compiler muss denselben lauffähigen Hook wie der Imagebau liefern
+BELEG,Q5-E29,G1C-P041,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Eine Warnung in Lauf A darf die Diagnose von Lauf B nicht unterdrücken
+BELEG,Q5-M03,G1C-P042,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Ein verbliebener Schlüssel darf nach Trim keinen fehlenden Stream-Eintrag bestätigen
+BELEG,Q5-O02,G1C-P043,G1C-04,ABNAHME,Die Ausschnittsgrenze ist explizit. Eine vollständige Historie ist damit nicht zugesagt · Der Leser muss Ausschnitt und unbekannte Historie auch bei leeren Logs unterscheiden
+BELEG,Q5-O03,G1C-P044,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fehlendes SwapFree muss an Quelle und Empfänger gleich eingeordnet werden
+BELEG,Q5-O07,G1C-P045,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Relay und MCP müssen dasselbe Zeitfenster samt fehlerhafter Zeilen erklären
+BELEG,Q5-R23,G1C-P046,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Ein einzelner Marker darf keine vollständige geordnete Übergabe bestätigen
+BELEG,Q6-C14,G1C-P047,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Ein ungültiger Hook-Wert muss von explizitem Abschalten unterscheidbar sein
+BELEG,Q6-C23,G1C-P048,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Eine deaktivierte Metrikquelle muss von null Treffern unterscheidbar sein
+BELEG,Q6-D25,G1C-P049,G1C-04,BELEGT,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Bei falschem Root muss die Diagnose die betroffene Eingabe eindeutig benennen
+BELEG,Q6-D39,G1C-P050,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Eine Diagnoseanleitung muss die tatsächliche Aktivierung von Client und Ziel nennen
+Befund,Q006,G1C-P051,G1C-05,BELEGT,Nur den eigenen Auftrag mit beobachteter Identität werten · Erstlauf und Zusatzversuch aus Core-Budget erklären
+Befund,Q017,G1C-P052,G1C-02,BELEGT,Empfang und Zustimmung getrennt binden · Fremden Thread trotz passendem Rollentext abweisen
+Befund,Q038,G1C-P053,G1C-06,BESTAND,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Fehlende Jobidentität vor Update als blockiert melden
+Befund,Q042,G1C-P054,G1C-02,BELEGT,Empfang und Zustimmung getrennt binden · Deaktivierte Vorlage gegen wirksames Thread-Ziel abgrenzen
+Befund,S1-A16-P001-F01,G1C-P055,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Gleiche Payload in Parser und Schema gleich behandeln
+Befund,S1-A16-P001-F02,G1C-P056,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Grund auch mit 25 Feldern erhalten
+Befund,S1-A16-P001-F03,G1C-P057,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Zweiten Adapter separat gegen Fehlziel testen
+Befund,S1-A16-P001-F04,G1C-P058,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Token-Modus nur für unterstützte Ziele ausweisen
+Befund,S1-A17-P003-F01,G1C-P059,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Überzähliges Ereignis vor Paketierung erkennen
+Befund,S1-A17-P003-F02,G1C-P060,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Festhängenden Formatierer mit Dateibezug abbrechen
+Befund,S1-A17-P008-F01,G1C-P061,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Ohne Hook keine aktive Subscription melden
+Befund,S1-A17-P008-F02,G1C-P062,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Unbekanntes enabled als Konfigurationsfehler zeigen
+Befund,S1-A17-P014-F01,G1C-P063,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Bei leerer Exception keinen Pflichtcursor schreiben
+Befund,S1-A17-P014-F02,G1C-P064,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Rekonstruktion getrennt von Neuzustellung zählen
+Befund,S1-A18-P009-F01,G1C-P065,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Overlay nur bei abweichendem Inhalt gesondert pflegen
+Befund,S1-A18-P009-F02,G1C-P066,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Im gestarteten Image Version gegen Soll prüfen
+Befund,S1-A18-P009-F03,G1C-P067,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Versionsanleitung aus aktueller Eingabe herleiten
+Befund,S1-A18-P011-F01,G1C-P068,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Kopplung aus einer Komponentenliste bestimmen
+Befund,S1-A18-P011-F02,G1C-P069,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Builder und Sprachminimum unabhängig vergleichen
+Befund,S1-A18-P016-F01,G1C-P070,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fehlertext am ausgelieferten Binary lesen
+Befund,S1-A18-P016-F02,G1C-P071,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Builder aus tatsächlichem Build referenzieren
+Befund,S1-A18-P017-F01,G1C-P072,G1C-08,BELEGT,Wirksame Auswahl einmal festlegen und separat nachlesen · Grenzwerte an CLI und Empfänger gleich prüfen
+Befund,S1-A18-P017-F02,G1C-P073,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Diagnoseausfall im Abschluss ausweisen
+Befund,S1-A18-P017-F03,G1C-P074,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Pagination auch bei endlosen Folgeseiten begrenzen
+Befund,S1-A19-P014-F01,G1C-P075,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Auswahl SPIFFE ohne Token gegen Startprüfung abgleichen"
+Befund,S1-A19-P033-F01,G1C-P076,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Abweichende Quellversion vor Build sperren
+Befund,S1-A20-P007-F01,G1C-P077,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Bestehende Installation gegen frisch gerenderte Defaults prüfen
+Befund,S1-A20-P007-F02,G1C-P078,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Hängenden Bundleabruf innerhalb Gesamtfrist beenden
+Befund,S1-A20-P007-F03,G1C-P079,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Matrix mit gültiger Registry bis zur Zielprüfung bringen
+Befund,S1-A20-P007-F04,G1C-P080,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Dateimodus als effektive Rechte nachlesen
+Befund,S1-A20-P008-F01,G1C-P081,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Automount am Pod mit Anleitung vergleichen"
+Befund,S1-A20-P008-F02,G1C-P082,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Controller und Ziel im Selektor getrennt zählen"
+Befund,S1-A20-P012-F01,G1C-P083,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Zweiten Sicherungslauf mit Sperrgrund ausweisen
+Befund,S1-A20-P014-F01,G1C-P084,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Ohne Ingestion keine optionale Bindung verlangen"
+Befund,S1-A20-P014-F02,G1C-P085,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Erlaubte Evictions beim Einzelpod ausweisen"
+Befund,S1-A20-P014-F03,G1C-P086,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Ingestion mit echter Native-Bindung prüfen"
+Befund,S1-A20-P019-F01,G1C-P087,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Kindmodus aus gewählter Application lesen
+Befund,S1-A20-P019-F02,G1C-P088,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Zusätzliche Datei gegen Sollinventar prüfen
+Befund,S1-A20-P027-F01,G1C-P089,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Nach Ersatz Digest vom gewählten Endpunkt lesen
+Befund,S1-A20-P027-F02,G1C-P090,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Readiness an tatsächlichem Zugriff messen
+Befund,S1-A20-P028-F01,G1C-P091,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Nach Collector-Wechsel Lücken je Quelle prüfen
+Befund,S1-A20-P028-F02,G1C-P092,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Alte Pins nur für nachgewiesene Altleser übernehmen
+Befund,S1-A20-P033-F01,G1C-P093,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Fremde Application mit gleicher Identität ablehnen
+Befund,S1-A21-P001-F01,G1C-P094,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Manifestinhalt unabhängig von der Form nachlesen
+Befund,S1-A21-P004-F01,G1C-P095,G1C-08,BELEGT,Wirksame Auswahl einmal festlegen und separat nachlesen · Alle Rollen aus gleicher aktueller Auswahl ableiten
+Befund,S1-A21-P004-F02,G1C-P096,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Nach Abbruch nur vollständige Dateifamilie ausliefern
+Befund,S1-A21-P008-F01,G1C-P097,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Fremden Image-Slot gegen unabhängigen Sollsatz erkennen
+Befund,S1-A21-P016-F01,G1C-P098,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Teilweise Prism-Auswahl im Render explizit prüfen
+Befund,S1-A21-P113-F01,G1C-P099,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Fingerprint-Option auch am Typleser prüfen
+Befund,S1-A21-P113-F02,G1C-P100,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Ablehnung mit Signierphase diagnostizieren
+Befund,S1-A21-P118-F01,G1C-P101,G1C-08,BELEGT,Wirksame Auswahl einmal festlegen und separat nachlesen · Genau einen aktiven LiteLLM-Sollstand benennen
+Befund,S1-A21-P118-F02,G1C-P102,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Ingress ohne Regel nicht als Zugang zählen
+Befund,S1-A21-P118-F03,G1C-P103,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Config-Volume ohne Mount nicht als genutzt bestätigen
+Befund,S2-A16-P003-F01,G1C-P104,G1C-05,VOR_ENTSCHEID,Entfall der Hülle nur bei geklärten Altlesern · Erstauftrag und Reparatur mit allen Vertragsfeldern lesen
+Befund,S2-A16-P003-F02,G1C-P105,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Ungültiges Auftragsfeld eindeutig melden
+Befund,S2-A16-P003-F03,G1C-P106,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Rundlauf auf tatsächlich unterstützte Felder begrenzen
+Befund,S2-A17-P002-F01,G1C-P107,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Fehlgeschlagenes Apply nach Ursache unterscheiden
+Befund,S2-A17-P005-F01,G1C-P108,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Abonnierte Nichtterminalereignisse in Belegumfang aufnehmen
+Befund,S2-A17-P005-F02,G1C-P109,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Nach Erschöpfung Rückstand je Leser sichtbar halten
+Befund,S2-A17-P007-F01,G1C-P110,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Erlaubte Tokenzahlen ohne sensible Inhalte erhalten
+Befund,S2-A17-P007-F02,G1C-P111,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Ereignis ohne Run als verworfen zählen
+Befund,S2-A17-P007-F03,G1C-P112,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Nach Emit-Fehler Verlust oder Nachholung ausweisen
+Befund,S2-A18-P012-F01,G1C-P113,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Ablehnungsgrund am Leser unterscheiden
+Befund,S2-A18-P018-F01,G1C-P114,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fehlendes Belegobjekt trotz Prozessende erkennen
+Befund,S2-A18-P018-F02,G1C-P115,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Provisionierungsfehler bis zum Aufrufer erhalten
+Befund,S2-A18-P018-F03,G1C-P116,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Zeitbudget über alle Seiten messen
+Befund,S2-A18-P018-F04,G1C-P117,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Aktive Nova-Steueroperation im Leitfaden auffinden
+Befund,S2-A19-P005-F01,G1C-P118,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Versionskonflikt mit beiden Werten melden
+Befund,S2-A19-P015-F01,G1C-P119,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Leeren Snapshot vor Paketaufruf abweisen
+Befund,S2-A19-P015-F02,G1C-P120,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Drift mit konkretem Quellpfad benennen
+Befund,S2-A20-P001-F01,G1C-P121,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Bundle bei Gruppenabbruch identifizieren
+Befund,S2-A20-P009-F01,G1C-P122,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Referenz aus beiden Eingabewegen eindeutig auflösen
+Befund,S2-A20-P011-F01,G1C-P123,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Studio- und DB-Grenzen auch bei Overrides erzwingen
+Befund,S2-A20-P011-F02,G1C-P124,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Fehlende native Voraussetzung vor Ingestion-Test zeigen"
+Befund,S2-A20-P013-F01,G1C-P125,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Vom Runner aus genau den nötigen Dispatch belegen"
+Befund,S2-A20-P013-F02,G1C-P126,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Migrationsabbruch innerhalb der Frist nachweisen"
+Befund,S2-A20-P013-F03,G1C-P127,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Abweichenden Lesewert mit Feldbezug melden
+Befund,S2-A20-P017-F01,G1C-P128,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Nach negativem Nachlesen ursprünglichen POST-Fehler erhalten"
+Befund,S2-A20-P017-F02,G1C-P129,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Bei stabiler Lease Zahl der Folgeabfragen begrenzen"
+Befund,S2-A20-P017-F03,G1C-P130,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Nur Statusänderungen vor Handlerende zählen"
+Befund,S2-A20-P017-F04,G1C-P131,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Fixture-Felder mit tatsächlichem Vertrag abgleichen
+Befund,S2-A20-P021-F01,G1C-P132,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Manuelle Bootstrap-Dateien separat auf Drift prüfen
+Befund,S2-A20-P029-F01,G1C-P133,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Kollision bei Zugang und normaler App identisch behandeln
+Befund,S2-A20-P029-F02,G1C-P134,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Nova-Herkunft sowohl explizit als auch geerbt prüfen
+Befund,S2-A21-P006-F01,G1C-P135,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Vollständig fehlende Ausgabe neu erzeugen oder gezielt sperren
+Befund,S2-A21-P011-F01,G1C-P136,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Eingefrorene Rollen beim Chartwechsel benennen
+Befund,S2-A21-P019-F01,G1C-P137,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Historischen Rückweg mit passendem Chart lesen
+Befund,S2-A21-P110-F01,G1C-P138,G1C-07,BELEGT,Nur vollständig rücklesbare Stände freigeben · Geplanten Code-Receipt im Rückkehrcommit nachweisen
+Befund,S2-A21-P110-F02,G1C-P139,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Helm-Abbruch mit Laufzeitgrenze melden
+Befund,S2-A21-P110-F03,G1C-P140,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Direkte Publikation vom früheren PR-Verfahren trennen
+Befund,S2-A21-P110-F04,G1C-P141,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Alten Snapshot mit damaligen Eingaben reproduzieren
+Befund,S2-A21-P117-F01,G1C-P142,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Registrierte und zusätzliche Objekte nach Besitzer trennen
+Befund,S2-A21-P117-F02,G1C-P143,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Nach Fehler letzte bestätigte Registrierung zeigen
+Befund,S2-A21-P120-F01,G1C-P144,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Leere Quellmenge ausdrücklich als Skip oder Fehler werten
+Befund,S2-A21-P120-F02,G1C-P145,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Rollenumfang aus derselben Pflichtliste lesen
+Befund,S2-A21-P120-F03,G1C-P146,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Hängenden Scanner mit eigener Frist beenden
+Befund,S3-A16-P002-F01,G1C-P147,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Je Format wirksamen Lookup trotz gleicher URL prüfen
+Befund,S3-A16-P002-F02,G1C-P148,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Beide Prüfwege mit fremder Zustell-ID vergleichen
+Befund,S3-A17-P006-F01,G1C-P149,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Fehlziel vor Zustellversuch erkennen
+Befund,S3-A17-P006-F02,G1C-P150,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Unbekannten Filterrest und überzählige Abos abweisen
+Befund,S3-A17-P006-F03,G1C-P151,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Ersatztitel innerhalb Nutzlastbudget halten
+Befund,S3-A17-P010-F01,G1C-P152,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Folgeereignis nach Erschöpfung kontrolliert nachholen
+Befund,S3-A17-P010-F02,G1C-P153,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Prozessausfall von simuliertem Fehler unterscheiden
+Befund,S3-A17-P013-F01,G1C-P154,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Nach zweitem Abgleich aktuelle Fehlmenge nennen
+Befund,S3-A17-P013-F02,G1C-P155,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Scanaufwand bei wachsendem Journal messen
+Befund,S3-A17-P013-F03,G1C-P156,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Wiederanlauf am tatsächlich gelesenen Ergebnis prüfen
+Befund,S3-A18-P008-F01,G1C-P157,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Lokalen Filter gegen CI-Auswahl stellen
+Befund,S3-A18-P008-F02,G1C-P158,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Hängenden kubectl-Schritt zuordnen und abbrechen
+Befund,S3-A18-P008-F03,G1C-P159,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fehlende Pflichtobjekte trotz leerem Erfolg erkennen
+Befund,S3-A18-P010-F01,G1C-P160,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Helm-Ausgabe gegen externe Erwartung prüfen
+Befund,S3-A18-P015-F01,G1C-P161,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fremde Init-Antwort zurückweisen
+Befund,S3-A18-P015-F02,G1C-P162,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Letzte Fehlerklasse bei Fristablauf behalten
+Befund,S3-A18-P019-F01,G1C-P163,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Vertragsprüfungen dem tatsächlichen Besitzer zuordnen
+Befund,S3-A18-P019-F02,G1C-P164,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Genau die erwartete Anzahl Apply-Aufrufe verlangen
+Befund,S3-A19-P018-F01,G1C-P165,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Herkunft des Terraform-Binaries bis zum Build verfolgen
+Befund,S3-A19-P018-F02,G1C-P166,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Abweichende Go-Version am Build ausweisen
+Befund,S3-A19-P034-F01,G1C-P167,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Fehlenden execute-Export am geladenen Modul erkennen
+Befund,S3-A20-P003-F01,G1C-P168,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Konflikt mit Objekt und Besitzer melden
+Befund,S3-A20-P015-F01,G1C-P169,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Unlesbare Lease im Listenresultat kennzeichnen"
+Befund,S3-A20-P018-F01,G1C-P170,G1C-08,BELEGT,Wirksame Auswahl einmal festlegen und separat nachlesen · Direkte Policies und automatische Kinder im Übergabeplan zählen
+Befund,S3-A20-P018-F02,G1C-P171,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Doppelte Objektidentität auch beim Generatorcheck ablehnen
+Befund,S3-A20-P030-F01,G1C-P172,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Beim Anhängen zweite Prism-Application abweisen
+Befund,S3-A20-P032-F01,G1C-P173,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Effektive Volumes nach Standortwechsel nachlesen
+Befund,S3-A20-P032-F02,G1C-P174,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Anleitung mit ausgewählter Generation vergleichen
+Befund,S3-A20-P035-F01,G1C-P175,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Wirksame Fence aus gewähltem Manifest bestimmen"
+Befund,S3-A20-P035-F02,G1C-P176,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Rollen nach Identität und aktueller Auswahl prüfen"
+Befund,S3-A20-P036-F01,G1C-P177,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Manuelle Schritte nach Argo-Übernahme abgrenzen
+Befund,S3-A20-P036-F02,G1C-P178,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Tatsächlichen Datenmount der gewählten Registry prüfen
+Befund,S3-A21-P003-F01,G1C-P179,G1C-07,BELEGT,Nur vollständig rücklesbare Stände freigeben · Gestagte Pfade vollständig mit Rückkehrplan vergleichen
+Befund,S3-A21-P003-F02,G1C-P180,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Nach Antwortverlust vorhandene Publikation abgleichen
+Befund,S3-A21-P115-F01,G1C-P181,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Gewicht auch nach Import auf Quelle zurückführen
+Befund,S3-A21-P115-F02,G1C-P182,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Fehlendes Programm von Suitefehler unterscheiden
+Befund,S3-A21-P116-F01,G1C-P183,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Generatorimport vor Typvergleich separat nachweisen
+Befund,S3-A21-P116-F02,G1C-P184,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Bild und Manifest nur als vollständigen Satz bestätigen
+Befund,S3-A21-P116-F03,G1C-P185,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Inventarabbruch mit Signal und Frist anzeigen
+Befund,S3-A21-P116-F04,G1C-P186,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Register und Vorlagen beidseitig vergleichen
+Befund,S3-A21-P121-F01,G1C-P187,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Betroffene Imagegruppe in Diagnose erhalten
+Befund,S3-A21-P121-F02,G1C-P188,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Negativprobe muss effektive Quelle tatsächlich ändern
+Befund,S4-A16-P005-F01,G1C-P189,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Startabstand über zwei frische Kontexte desselben Controllers messen
+Befund,S4-A16-P005-F02,G1C-P190,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Fehlendes Modell bei Wiederanschluss als unbekannt lassen
+Befund,S4-A16-P005-F03,G1C-P191,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Rollenfremdes Ziel je Dispatch ablehnen"
+Befund,S4-A17-P001-F01,G1C-P192,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Ohne Root-Compiler im isolierten Paket prüfen
+Befund,S4-A17-P011-F01,G1C-P193,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Leeren Record vor Append ablehnen
+Befund,S4-A17-P011-F02,G1C-P194,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Projektionsfehler mit Event-ID korrelieren
+Befund,S4-A17-P011-F03,G1C-P195,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Beide Adapter getrennt gegen Grenzfall prüfen
+Befund,S4-A17-P012-F01,G1C-P196,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Nach POST und Abbruch vor Neuversand nachlesen
+Befund,S4-A17-P012-F02,G1C-P197,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Leere Publikationsschlüssel im Schema zurückweisen
+Befund,S4-A17-P012-F03,G1C-P198,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Abbruch genau nach Antwort als eigenen Fall abnehmen
+Befund,S4-A17-P012-F04,G1C-P199,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Gültige Stage vor Abbruchprobe erreichen
+Befund,S4-A18-P006-F01,G1C-P200,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Go-Minimum und tatsächlichen Hubble-Builder ausweisen
+Befund,S4-A18-P006-F02,G1C-P201,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Unbenutzte Summen gegen vollständige Abhängigkeiten prüfen
+Befund,S4-A18-P007-F01,G1C-P202,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Teildaten als unvollständig markieren
+Befund,S4-A18-P007-F02,G1C-P203,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fehlende Verfügbarkeit mit Ursache melden
+Befund,S4-A18-P007-F03,G1C-P204,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Messabstand bei langer Abfrage ab Start und Ende prüfen
+Befund,S4-A18-P013-F01,G1C-P205,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Hängende Inspektion abbrechen
+Befund,S4-A18-P013-F02,G1C-P206,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Gleichen CLI-Fehler in beiden Pfaden gleich klassifizieren
+Befund,S4-A18-P013-F03,G1C-P207,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Vor Löschung ungeklärten Providerabschluss abgleichen
+Befund,S4-A18-P013-F04,G1C-P208,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Modulimport unter gewähltem Node separat abnehmen
+Befund,S4-A18-P021-F01,G1C-P209,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Nach erfolglosem Refresh Ablaufstatus prüfen
+Befund,S4-A19-P023-F01,G1C-P210,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Terraform-Bauweg anhand realer Eingaben erklären
+Befund,S4-A19-P023-F02,G1C-P211,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Go-Pin mit erwarteter und gefundener Version melden
+Befund,S4-A20-P002-F01,G1C-P212,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Fehlende Destination mit Objektbezug ablehnen
+Befund,S4-A20-P005-F01,G1C-P213,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Gemischte Antwortformen explizit ablehnen
+Befund,S4-A20-P005-F02,G1C-P214,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fremde JSON-ID und fehlendes result unabhängig zurückweisen
+Befund,S4-A20-P005-F03,G1C-P215,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Fixture-Root genau einmal festlegen"
+Befund,S4-A20-P005-F04,G1C-P216,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Kommentar am effektiven Fixture-Verhalten prüfen"
+Befund,S4-A20-P006-F01,G1C-P217,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Lease-Antrag am Controller gegen Schema lesen"
+Befund,S4-A20-P006-F02,G1C-P218,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Grenznamen in beiden Schichten gleich bewerten"
+Befund,S4-A20-P006-F03,G1C-P219,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Ungültiges Oktett vor Übergabe ablehnen"
+Befund,S4-A20-P006-F04,G1C-P220,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Bereitschaft am Endpunkt statt aus Werten ableiten"
+Befund,S4-A20-P010-F01,G1C-P221,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Präfixwechsel bis zur gestarteten Revision verfolgen
+Befund,S4-A20-P010-F02,G1C-P222,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Tooldrift vor Auslieferung erkennen
+Befund,S4-A20-P010-F03,G1C-P223,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Rollenbeschreibung an installierter CLI abnehmen
+Befund,S4-A20-P023-F01,G1C-P224,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Geänderten Jobcode in wirksamer Generation unterscheiden
+Befund,S4-A20-P023-F02,G1C-P225,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Ohne Änderung keinen Patch auslösen
+Befund,S4-A20-P023-F03,G1C-P226,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Fristablauf trotz Exit null als unvollständig melden
+Befund,S4-A20-P023-F04,G1C-P227,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Projekttext gegen tatsächliche Auswahl prüfen
+Befund,S4-A20-P024-F01,G1C-P228,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · CLI-Abbruch mit Ursache ausgeben
+Befund,S4-A20-P024-F02,G1C-P229,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Datenfluss vom aktuellen Leser aus erklären
+Befund,S4-A20-P031-F01,G1C-P230,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Vor Rückbau Parent-Entscheidung nachlesen
+Befund,S4-A20-P031-F02,G1C-P231,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Namespacefehler mit erwartetem und gewähltem Ziel melden
+Befund,S4-A21-P007-F01,G1C-P232,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Prism-Archiv gegen rollenspezifische Quelle prüfen
+Befund,S4-A21-P010-F01,G1C-P233,G1C-07,BELEGT,Nur vollständig rücklesbare Stände freigeben · Historische Auswahl samt Code wieder einlesen
+Befund,S4-A21-P010-F02,G1C-P234,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Fehlende Rolle im Gruppenfehler benennen
+Befund,S4-A21-P010-F03,G1C-P235,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Negativkontrolle nur bei veränderter Herkunft zählen
+Befund,S4-A21-P111-F01,G1C-P236,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Fremden Abschluss in beiden Modi aus eigener Menge ausschliessen
+Befund,S4-A21-P111-F02,G1C-P237,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Abbruchantwort bis zur gemeinsamen Frist nachverfolgen
+Befund,S4-A21-P111-F03,G1C-P238,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Verkehrsbestätigung vor Folgeschritt fordern
+Befund,S4-A21-P119-F01,G1C-P239,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Alle Slots vor erstem sichtbarem Schreiben prüfen
+Befund,S4-A21-P119-F02,G1C-P240,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Fehlenden Slot in Quittung benennen
+Befund,S4-A21-P119-F03,G1C-P241,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Materialisierung samt Helm zeitlich begrenzen
+Befund,S4-A21-P119-F04,G1C-P242,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Bei leerem Renderpaar fehlende Pflichtrollen melden
+Befund,S5-A16-P004-F01,G1C-P243,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Fehlende Identität nicht aus fremdem Kontext ergänzen
+Befund,S5-A16-P004-F02,G1C-P244,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Antwortvarianten gegen denselben Leser prüfen
+Befund,S5-A16-P004-F03,G1C-P245,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Historieneintrag mit fremdem Run abweisen
+Befund,S5-A17-P004-F01,G1C-P246,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Mischbestand mit beiden Formaten vollständig ausweisen
+Befund,S5-A17-P004-F02,G1C-P247,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Tatsächlichen Provider an der Senke prüfen
+Befund,S5-A17-P004-F03,G1C-P248,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Testverweise gegen ausführbare Fälle auflösen
+Befund,S5-A17-P009-F01,G1C-P249,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Nach Wechsel ausschliesslich neues Ziel beobachten
+Befund,S5-A17-P009-F02,G1C-P250,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Schreibeingang mit gelesener Stream-ID abgleichen
+Befund,S5-A17-P009-F03,G1C-P251,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Senkenausfall im Status sichtbar machen
+Befund,S5-A18-P002-F01,G1C-P252,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Bytegleiches Overlay gegen unverändertes Archiv prüfen
+Befund,S5-A18-P002-F02,G1C-P253,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Aktualisierungsweg mit aktuellem Builder vergleichen
+Befund,S5-A18-P003-F01,G1C-P254,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Helm-Overlay reproduzierbar aus Quelle erzeugen
+Befund,S5-A18-P003-F02,G1C-P255,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Beide Helm-Vorgaben mit gebautem Werkzeug abgleichen
+Befund,S5-A18-P014-F01,G1C-P256,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Nach Telegram-Unterbruch bestätigten Stand ermitteln
+Befund,S5-A18-P014-F02,G1C-P257,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Bei Timeout sicheren Abgleichschritt nennen
+Befund,S5-A18-P014-F03,G1C-P258,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Freigegebene Dokumente separat vom Bestand zählen
+Befund,S5-A18-P014-F04,G1C-P259,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Anleitung an gebundener Revision prüfen
+Befund,S5-A18-P020-F01,G1C-P260,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Beleginhalt am Verbraucher validieren
+Befund,S5-A18-P020-F02,G1C-P261,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Metrik gegen unabhängig gezählte Wirkungen prüfen
+Befund,S5-A19-P006-F01,G1C-P262,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Vergleichsfehler am gemeinsamen Lock sichtbar machen
+Befund,S5-A20-P004-F01,G1C-P263,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Mehrfachreplik mit gemeinsamem Claim vor Start zurückweisen"
+Befund,S5-A20-P004-F02,G1C-P264,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Minimaleingaben bis zum Render prüfen
+Befund,S5-A20-P016-F01,G1C-P265,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Vor und nach Anlage 503 simulieren und Generation abgleichen"
+Befund,S5-A20-P016-F02,G1C-P266,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Tatsächlichen Ingress-Konflikt vor Testurteil erreichen"
+Befund,S5-A20-P016-F03,G1C-P267,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Aufräumzeit bei mehreren Leases messen"
+Befund,S5-A20-P016-F04,G1C-P268,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Effektive Berechtigung zusätzlich zum Rollenmodell prüfen"
+Befund,S5-A20-P016-F05,G1C-P269,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Fehler bis zum einzelnen Controller-Versuch verfolgen"
+Befund,S5-A20-P020-F01,G1C-P270,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Synchronisation für alle beteiligten Besitzer erklären
+Befund,S5-A20-P022-F01,G1C-P271,G1C-06,BELEGT,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Tailscale-Version aus einem Sollstand beziehen
+Befund,S5-A20-P022-F02,G1C-P272,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Gewählte Version im Übergabetext eindeutig ausweisen
+Befund,S5-A20-P025-F01,G1C-P273,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Betriebsbereitschaft am Dienst prüfen
+Befund,S5-A20-P025-F02,G1C-P274,G1C-08,BELEGT,Wirksame Auswahl einmal festlegen und separat nachlesen · Konkurrierende LiteLLM-Schreiber ausschliessen
+Befund,S5-A20-P034-F01,G1C-P275,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Effektive Nebencontainer-Digests nach Overlay prüfen
+Befund,S5-A20-P034-F02,G1C-P276,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Prism unabhängig von fremden Vorbedingungen prüfen"
+Befund,S5-A21-P002-F01,G1C-P277,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Leere Pflichtmenge vor Core-Erfolg erkennen
+Befund,S5-A21-P002-F02,G1C-P278,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Unbekannte Releaseantwort durch Nachlesen klären
+Befund,S5-A21-P020-F01,G1C-P279,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Auswahlfehler mit Pfad und Revision erklären
+Befund,S5-A21-P050-F01,G1C-P280,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Vor Löschprobe Existenz der Nova-Quelle prüfen
+Befund,S5-A21-P107-F01,G1C-P281,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Historische Bereinigung ohne Eingabe sicher stoppen
+Befund,S5-A21-P107-F02,G1C-P282,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Unplausible Ressourcenpaare vor Anwendung abweisen
+Befund,S5-A21-P107-F03,G1C-P283,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Bestandsbeleg an konkrete Build-ID binden
+Befund,S5-A21-P108-F01,G1C-P284,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Fremdes PVC im selben Namespace erhalten
+Befund,S5-A21-P108-F02,G1C-P285,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Historienabfrage an ausgewähltes Prism-Ziel binden
+Befund,S5-A21-P108-F03,G1C-P286,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Nach Prism-Rollback tatsächlich bediente Version prüfen
+Befund,S5-A21-P109-F01,G1C-P287,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Historischen Snapshot nur mit passenden Eingaben zusagen
+Befund,S5-A21-P109-F02,G1C-P288,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Chartbindung aller neun Profile einzeln lesen
+Befund,S5-A21-P109-F03,G1C-P289,G1C-08,ABNAHME,Wirksame Auswahl einmal festlegen und separat nachlesen · Längeren Bezeichner nicht als exakten Treffer werten
+Befund,S5-A21-P112-F01,G1C-P290,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Agentenfehler trotz erfolgreichem Aufruf erkennen
+Befund,S5-A21-P112-F02,G1C-P291,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Einfachen Tag von Registry-Adresse unterscheiden
+Befund,S5-A21-P112-F03,G1C-P292,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Bericht ohne Pflichtbasis als unvollständig ausweisen
+Befund,S5-A21-P114-F01,G1C-P293,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Geschriebenes Lock unabhängig nachlesen"
+Befund,S5-A21-P114-F02,G1C-P294,G1C-09,ABNAHME,"Besitz, Grenzen und wirksame Rechte am Ziel prüfen · Claims auch für weitere Ordinalzahlen prüfen"
+Befund,S6-C01,G1C-P295,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Nach Neustart verwaisten Claim kontrolliert auflösen
+Befund,S6-L01,G1C-P296,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Warnungen je Lauf getrennt zählen
+Befund,S6-R6-F01,G1C-P297,G1C-10,ABNAHME,Nur eigene Objekte ändern und vollständige Rücklesung verlangen · Alle aktiven Objektverweise vor und nach Restore lesen
+FALL,E20,G1C-P298,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Nach Antwortverlust entscheidet die unabhängige Zielzählung über Wiederholung
+FALL,E21,G1C-P299,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Ein neuer Leser muss fehlende und vertauschte Versuche trotz Rotation erkennen
+FALL,E23,G1C-P300,G1C-07,ABNAHME,Nur vollständig rücklesbare Stände freigeben · Der Empfänger muss den erwarteten Inhalt trotz Tagwechsel und leerem Cache verifizieren
+ZUSATZ,A03-P003/K08,G1C-P301,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Ein Betriebsleser darf Control ohne vertrauliche Payload auswerten
+ZUSATZ,A13-P004/K06,G1C-P302,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Vor neuem Push muss der alte Versuch über seinen Inhalt auffindbar sein
+ZUSATZ,A16-P001/K08,G1C-P303,G1C-02,ABNAHME,Empfang und Zustimmung getrennt binden · Zwei Rollen dürfen ausschliesslich ihre erlaubten Zielwirkungen erzeugen
+ZUSATZ,A16-P002/K06,G1C-P304,G1C-02,VOR_ENTSCHEID,Automatische Wiederholung nur bei nachgewiesener Zielbindung · Ein Neustart nach POST darf keine zweite Operatornachricht erzeugen
+ZUSATZ,A16-P004/K08,G1C-P305,G1C-05,ABNAHME,Nur den eigenen Auftrag mit beobachteter Identität werten · Zu jeder Rolle muss die effektive Gateway-Freigabe mit den erlaubten Zielen übereinstimmen
+ZUSATZ,A17-P008/K08,G1C-P306,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Nach Entzug darf der Leser beim Retry keine Rohfelder erhalten
+ZUSATZ,Q3/3,G1C-P307,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Bei parallelen Läufen darf eine falsche Quittung keinen anderen Leser freigeben
+ZUSATZ,Q4/E08,G1C-P308,G1C-06,ABNAHME,Pflichtumfang und tatsächliche Werkzeugkette unabhängig prüfen · Geänderte Pflichtquelle und wechselnder Cacheinhalt müssen unabhängig erkannt werden
+ZUSATZ,Q4/E09,G1C-P309,G1C-04,ABNAHME,Nur zugeordnete vollständige Antworten tragen die Entscheidung · Ein verspätetes Ergebnis mit falscher ID darf nach Frist keinen Runner bestätigen
+ZUSATZ,Q5/2,G1C-P310,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Alle zwanzig Abschlüsse müssen einzeln zu Generation und Digest passen
+ZUSATZ,Q5/6,G1C-P311,G1C-03,ABNAHME,Lücken je Quelle und Versuch sichtbar machen · Rollenwechsel und Collector-Pause dürfen Fehlerursache und Rechte nicht vermischen
+ZUSATZ,S1-A17-P014-F01,G1C-P312,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Zehn erfolglose Versuche mit leerem Text dürfen keinen Checkpoint erzeugen
+ZUSATZ,S1-A20-P027-F01,G1C-P313,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Der aktive Speicher muss nach Podwechsel die vom Leser benötigten Bytes liefern
+ZUSATZ,S4-A04-P013-F01,G1C-P314,G1C-01,ABNAHME,Nur bestätigte Übergänge zählen · Nach Neustart muss eine als Text gespeicherte Negation die Outbox erhalten
