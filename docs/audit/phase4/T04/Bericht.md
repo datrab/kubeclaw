@@ -1,0 +1,14 @@
+# T04 · Ausführung und Besitz
+
+Auftrag f0c1c4f74045ee3a5eb5708f36b1b0ce6ff1f94a, 02.01.2027. D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Nur E33 verwendet M 09a8fe8d2d75a5148c74cba195b39fff7728d0c5. Linux, Node 24.24.0, temporäre Dateien. Keine Produktänderung oder Betriebsfreigabe.
+
+## E11 · Welche Bestätigung trägt?
+
+Der Journal-Leser prüft die Bindung und den Spool. Für archivierte Versuche fordert die Recovery einen passenden entsorgten Besitzer mit identischer Endmessung. Das ist eine sinnvolle Sperre. Sie beantwortet nicht, ob beim Verlust zwischen Reservierung und Spawn ein zweiter Ausführer starten kann. Für H fehlt /sys/fs/cgroup. Für K fehlen isolierter Controller, zwei Rollen und Volumes. V bleibt auf den separaten Quellvergleich und lokale Vertragstests beschränkt. Keine produktiven Starts oder Modellaufrufe.
+
+- T04-C11-L1 · timeout 15s node --test tests/verification/reliability/native-process-launches.test.mts auf D. 5/5, 1005.973421 ms. Vier direkte Kinder nach SIGKILL mit ESRCH bestätigt. Kein Schluss auf Enkel. Testblob ecdb3eed0c00b4b847d95ced51db0d2a1cf6e069.
+- T04-GIT · timeout 12 node skills/common/plugins/git-workspace/tests/sync-disposition.test.ts. Nach Ergänzung des fehlenden originalen Workspace-SDK erfolgreich. 1024 Bytes bei Grenze 128, geordnete Ablehnung, Teiländerung an small.txt ausdrücklich erhalten. Kein allgemeiner Nachweis für fehlschlagende Signale.
+- T04-PACE · timeout 4 node probe.ts. Originalabschnitte openclaw.ts 37–46,96–98,188–209 und openclaw-session.ts 150–165, Originalimporte für Kontext, Registrierung und Antwort. Zwei lokale Markierungen je Controller A und B, Reihenfolge ABAB, Soll 80 ms. performance.now Differenzen mit demselben Kontext 134.084 und 134.120 ms, mit scopedOpenClawContext je Start 0.006 und 0.004 ms. Die Queue hängt am neuen Objekt. Keine Gateway-Zeitmessung.
+- T04-MODEL · im selben Prozess Registrierung ohne Modell für Label T04, Session s, Run r und Soll ok. completed für r mit ok, other oder ohne Modell liefert dreimal ok an assertOpenClawSessionCompleted. Der Collector übernimmt die erwartete Identität. Eine explizite Abweichung bereits in der Registrierung würde dagegen abgewiesen. Keine Aussage über die tatsächliche Modellausführung.
+- T04-SIGNAL · timeout 6 node signal.mjs. GitRunner.run mit ausführbarem lokalen Bash-Kind, 130 Bytes bei 128, 2000 ms Laufzeit und 25 ms Grace. Nur das negative SIGTERM im Testprozess wirft kontrolliert EPERM. runner.ts:54→48→71 beendet Node mit 1 ohne Promise-Ablehnung. Das Kind schreibt nach 200 ms noch end, bei ps nach 600 ms nicht mehr vorhanden. Das erklärt den Unterschied zum grünen Originaltest.
+- T04-ABORT · timeout 2 node abort.ts. Originalmethode #rollback aus adapter-startup.ts mit einem wartenden shutdown, 25 ms Timer und offenem Testintervall. Signal beobachtet, keine Rückkehr bis Exit 124. Äussere Frist beendet den Test. Kein echtes Adapterkind gestartet.
