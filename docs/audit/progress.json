@@ -22,7 +22,7 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Phase 4 nur nach separatem Auftrag. Varianten und offene Nachweise vor Ausführung konkretisieren.",
+  "next_step": "Phase 4 je Session gemäss phase4/Auftraege.md beauftragen. Keine Live-Starts oder Reparaturen.",
   "last_completed": "Phase 3 · Konsolidierung und unabhängige Gesamtprüfung bestanden",
   "ledger": [
     "inventory.csv",
@@ -6288,5 +6288,13 @@
     },
     "operational_approval": false,
     "architecture_approved": false
+  },
+  "phase4_plan": {
+    "status": "PREPARED",
+    "sessions": 9,
+    "cases": 36,
+    "source_records": 546,
+    "additional_checks": 194,
+    "source_commit": "ae7bd5a1652eb1decae30ee05b05d96deea5d07c"
   }
 }

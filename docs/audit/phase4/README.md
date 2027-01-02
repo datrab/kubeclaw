@@ -1,6 +1,6 @@
 # Phase 4 · Was die Pipeline tatsächlich leistet
 
-**Prüfplan vom 02.01.2027, noch nicht ausgeführt.** Wir bauen die Pipeline neu. Am Bestand wollen wir feststellen, welche fachlichen Zusagen funktionieren, wo sie brechen und woran man die Wirkung beim Empfänger erkennt. Ein reproduzierter Fehler ist ein verwertbares Auditergebnis. Die alte Pipeline wird dafür weder repariert noch auf Grün gebracht.
+**Ausführung vorbereitet · 02.01.2027.** [Session-Aufträge T01–T09](Auftraege.md) · [Belegzuordnung](Uebergaben.csv) · [Zusatzprüfungen](Varianten.csv). Noch keine Läufe. Wir prüfen die bestehende Pipeline als Grundlage für den Neubau. Keine Reparaturen.
 
 [36 Prüffälle](Szenarien.md) · [Zuordnung zu Q1–Q6 und offenen Nachweisen](Zuordnung.csv) · [Leere Ergebnisvorlage](Laufprotokoll.csv)
 
@@ -15,11 +15,11 @@ Die Reihenfolge ist ein Vorschlag für die Prüfung. Sie ändert keine Befundpri
 
 ## Stand und Geltung
 
-- [Freigegebener Auditstand](https://github.com/datrab/kubeclaw/tree/226fa30102ef3cfbda5de83f013ca83aad1663d9/docs/audit) mit [Prüfkatalog](../CHECKLIST.md), [Abschluss](../phase2/Schlusspruefung.md) und [Übergabe](../HANDOVER.md). Die Fallkarten verlinken die Paketberichte. [Inventar](../inventory.csv) und [aktuelle K-Urteile](../phase2/Kriterien.csv) gehören dazu. Originalberichte bleiben historisch.
+- [Freigegebener Auditstand](https://github.com/datrab/kubeclaw/tree/ae7bd5a1652eb1decae30ee05b05d96deea5d07c/docs/audit) mit [Prüfkatalog](../CHECKLIST.md), [Abschluss](../phase2/Schlusspruefung.md) und [Übergabe](../HANDOVER.md). Die Fallkarten verlinken die Paketberichte. [Inventar](../inventory.csv) und [aktuelle K-Urteile](../phase2/Kriterien.csv) gehören dazu. Originalberichte bleiben historisch.
 - [Produkt D](https://github.com/datrab/kubeclaw/tree/ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9) ist die feste Referenz. [Separater Vergleich](../phase2/main-delta.csv) mit [main 09a8fe8d](https://github.com/datrab/kubeclaw/tree/09a8fe8d2d75a5148c74cba195b39fff7728d0c5). Keine rückwirkende Übertragung des Job-Pfads auf D. Die Ausführungsform der Agenten bleibt eine eigene Entscheidung.
-- [Phase 3](../phase3/README.md) läuft parallel zur Vorbereitung. Die 36 Fälle sind der prüfbare Ausgangsbestand. Vor Ausführung die unabhängigen Q1–Q6-Schlussstände festschreiben, neue Übergaben ergänzen und Widersprüche mit beiden Belegen erhalten. Keine ungeprüfte Übernahme einer Branchspitze. Die Zuordnung zu Q1–Q6 benennt die fachliche Perspektive, keine bereits erfolgte Bestätigung der Teams.
+- [Phase 3](../phase3/Schlusspruefung.md) ist an ae7bd5a1652eb1decae30ee05b05d96deea5d07c abgeschlossen. 531 Hauptbelege und 15 ergänzende Sichtweisen sind einzeln zugeordnet. Die Session-Spalte regelt die Zuständigkeit.
 - [32 P1-Nachweise](../phase2/Restfragen.csv) sind mit ihren Schlüsseln zugeordnet. Für jeden einzelnen gelten weiterhin seine Voraussetzung, Abnahme, Auswirkung und Grenze. Mehrere Schlüssel im selben Fall brauchen getrennte Teilurteile. A01-P001/K08 bleibt zusätzlich separat. Die übrigen 497 S6-Fragen sind damit weder abgearbeitet noch ausgeschlossen. Die Arbeitspriorität P1 ist unabhängig von der Schwere eines Befunds.
-- Beim Abschluss von Phase 3 die Funktionsliste gegen die Fallkarten in beide Richtungen prüfen. Je Übergabe einen Fall oder begründete Abgrenzung dokumentieren. Alle P0/P1-Befunde, architekturentscheidenden Blockaden, Freigaben und Entfallkandidaten gesondert abgleichen. Auch erfolgreiche Funktionen ohne Ausgangsbefund aufnehmen. Fehlende Abdeckung explizit ergänzen. Erst danach den Umfang für die Ausführung festschreiben.
+- Alle 87 P0/P1-Befunde, 33 S6-Fragen, sechs bedingten REMOVE, zwei REWRITE und 61 Folgeversuche mit zwei getrennten D/M-Paaren sowie drei Zusatzkontrollen für E27, E29 und E36 ergeben 194 Zusatzaufträge. Die Fallkarten bleiben die Grundkontrollen. Die Zuordnung enthält die vollständigen Verweise.
 
 ## Prüfregeln
 

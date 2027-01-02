@@ -10,7 +10,7 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Phase 4 · Vorbereitung vom 02.01.2027
 
-[Prüfplan](phase4/README.md) und [36 konkrete Fälle](phase4/Szenarien.md) liegen als Entwurf für den Neubau vor. Keine Ausführung und keine Reparaturen am Bestand. Vor Ausführung die [vorgeschlagenen Varianten](phase3/Entscheidungsabgleich.csv) in der [Zuordnung](phase4/Zuordnung.csv) konkretisieren. Bisherige Urteile bleiben unverändert.
+[Neun Session-Aufträge](phase4/Auftraege.md) zu [36 Fallkarten](phase4/Szenarien.md) vorbereitet. Der jeweilige Session-Auftrag erteilt die Prüfberechtigung auf dem eigenen Branch. Keine Reparaturen oder Live-Starts. Zentraler Abgleich erst nach den Lieferungen.
 
 ## Phase 2 · 01.01.2027
 

@@ -1,0 +1,195 @@
+Session,Fall,Schluessel,Art,Quelle,Pruefauftrag
+T01,E01,Q015,P1,findings.csv,YAML-Felder umordnen und Materialisierung beider Pfade am gleichen Marker vergleichen.
+T01,E02,S2-A12-P008-F02,P1,findings.csv,Nach Ergebnis vor bestätigter Speicherung unterbrechen. Vor Retry dauerhafte Kopie prüfen.
+T01,E02,S3-A08-P003-F02,P1,findings.csv,Journalantwort nach Wirkung verlieren. Plugin-Aufrufe und Journalschreibversuche unterscheiden.
+T01,E02,Q1/AC-Q1-P4-01,Folgeversuch,phase3/Q1/phase4.json,Nach Commit vor Receipt bzw. vor attempt.completed abbrechen.
+T01,E02,Q2/P4-04,Folgeversuch,phase3/Q2/Phase4.csv,Antwortverlust nach Put vor ACK und separat nach ACK vor Journal
+T01,E02,Q3/1,Folgeversuch,phase3/Q3/phase4.csv,Journalantwort nach Stage-Wirkung verlieren
+T01,E02,Q5/1,Folgeversuch,phase3/Q5/Folgephasen.md," Gültige gepinnte Stage mit lesbarer Kontrollreferenz. Je einmal nach Append, nach Git-Commit und vor Referenzannahme unterbrechen. Zusätzlich fremden Producer liefern. "
+T01,E03,Q004,P1,findings.csv,"Zwei unabhängige Module in beiden Grapharten anfordern. Echte Kanten, Startzeiten und Entwertung vergleichen."
+T01,E03,A09-P012/K09,S6-P1,phase2/Restfragen.csv,"Muss die gesamte Arbeit oder allein die Veröffentlichung seriell sein? · Gleich geformte Runs mit zwei unabhängigen und einem abhängigen Modul vergleichen, identische Revision, null Konflikte und Queuezeit, Retries und Spitzen-RSS im vereinbarten Budget."
+T01,E03,Q1/AC-Q1-P4-02,Folgeversuch,phase3/Q1/phase4.json,"Nach jedem Präfix aus B request_fix und C altem Erfolg, Reihenfolge umkehren."
+T01,E03,Q1/AC-Q1-P4-08,Folgeversuch,phase3/Q1/phase4.json,"Langsames Geschwister, Localewechsel, dann geänderte zweite Einheit."
+T01,E04,S2-A11-P013-F01,P1,findings.csv,Offene Anforderung vor und nach Rückfrage zählen. Fehlende Antwort darf sie nicht erfüllen.
+T01,E04,S2-A11-P013-F02,P1,findings.csv,"Gleicher Fingerprint, abweichende Aussage. Konflikt und beide Quellen nach Replay suchen."
+T01,E04,Q1/AC-Q1-P4-03,Folgeversuch,phase3/Q1/phase4.json,"Getrennt Spezifikation, Quellcommit, Suite und Eingangskante wechseln."
+T01,E05,S3-A08-P003-F03,P1,findings.csv,Node 26 mit gültiger Approval-Fixture. Letzte erreichte Grenze vor Dispatch belegen.
+T01,E05,A08-P003/K08,S6-P1,phase2/Restfragen.csv,"Bleibt das erlaubte Operatorziel bis zum aktivierten Adapter verbindlich? · Auf dem Pin führt eine gültige Anfrage zu einem POST mit vorangehendem Wait, ein fremdes Ziel oder ein falscher Issuer zu null weiteren POSTs"
+T01,E05,Q1/AC-Q1-P4-06,Folgeversuch,phase3/Q1/phase4.json,Nach Signal-Append bzw. Prism-Transaktion vor Bestätigung stoppen.
+T02,E06,Q006,P1,findings.csv,"Budget bis zur Grenze und einmal darüber abspielen. Text, Freigaben und echte Starts zählen."
+T02,E06,Q007,P1,findings.csv,Erstes Modul scheitert erst im gemeinsamen Gate. Reparaturziel mit Ursprung vergleichen.
+T02,E06,Q014,P1,findings.csv,Finale und Blueprint getrennt mit request_fix wieder einlesen. Ziel oder explizite Ablehnung verlangen.
+T02,E06,S2-A04-P019-F01,P1,findings.csv,"Nach blocked erst gleiche, dann geänderte Quelle vorlegen. Neue Auflösung und Versuch untersuchen."
+T02,E06,S2-A10-P004-F01,P1,findings.csv,"Transport erfolgreich, Forge fachlich blockiert. Neue Arbeit nur nach eindeutiger Zustandsauflösung bewerten."
+T02,E06,A07-P005/K08,S6-P1,phase2/Restfragen.csv,"Welcher Aussteller darf nach einer Reparatur erneut Schreibarbeit auslösen? · Im Originaljournal genau eine zusätzliche Reparatur bei identischer Freigabe, null bei falschem Aussteller oder veraltetem Ledger, auch nach Neustart"
+T02,E06,Q1/AC-Q1-P4-04,Folgeversuch,phase3/Q1/phase4.json,"Finaltest nach Pass der Einzelstufen. Varianten completed/skipped, execution_error, missing coverage."
+T02,E06,Q1/AC-Q1-P4-05,Folgeversuch,phase3/Q1/phase4.json,Nach erstem Merge vor ACK Worker verlieren.
+T02,E06,Q2/P4-07,Folgeversuch,phase3/Q2/Phase4.csv,"Jeweils Missing, completed skipped, kaputter Report, Toolfehler und Produktdefekt erzeugen"
+T02,E07,S2-A03-P004-F01,P1,findings.csv,Frühen Modulstand mit unverändertem Modul am späteren Finalstand vergleichen. Betroffene Eingaben isolieren.
+T02,E07,T07-A22-P110-F02,P1,findings.csv,Workspace und Bericht verschiedener Läufe kombinieren. Wechselseitige Identitätsprüfung belegen.
+T02,E07,L14,REMOVE,phase3/Q3/s7.csv,Q3-R11 · Nur zweite Resolverkopie nach belegter Entscheidungsparität ersetzen.
+T02,E07,Q6/Q6-R08,Folgeversuch,phase3/Q6/Folgen.csv,Kontextwunsch vor Zusammenführung
+T03,E08,Q003,P1,findings.csv,"Deklaration entfernen, dann gültige Deklaration mit rotem Test. Adressat und Ursache müssen trennbar sein."
+T03,E08,Q005,P1,findings.csv,Pflichtfall nacheinander skipped und advisory_failure. Fachurteil gegen Leser und Summary halten.
+T03,E08,S1-A13-P005-F01,P1,findings.csv,Konsistentes und widersprüchliches LCOV mit identischer Quote. Rohzähler gegen Gate nachrechnen.
+T03,E08,S1-A13-P007-F01,P1,findings.csv,Alten Bericht liegen lassen und null aktuelle Fälle liefern. Laufbindung und Fallzahl prüfen.
+T03,E08,S2-A03-P009-F01,P1,findings.csv,Pflichtversuch mit skipped abschliessen. Tatsächliche Assertion und Entscheidung getrennt zählen.
+T03,E08,S2-A14-P005-F01,P1,findings.csv,Gleiches Hadolint-Ergebnis als Liste und Objekt. Parserfehler darf leere Trefferliste nicht ersetzen.
+T03,E08,S2-A13-P003-F01,P1,findings.csv,Leere und tatsächlich ausgewertete Axe-Regel gegeneinander prüfen. Zahl echter Regeln belegen.
+T03,E08,S3-A14-P009-F01,P1,findings.csv,Leeren Bericht und Bericht mit einem gültigen Fall an dieselbe Stage geben. Wirksame Fallzahl prüfen.
+T03,E08,S3-A12-P010-F01,P1,findings.csv,Ungeplanten Skip ohne Attempt importieren. Leser darf keinen ausgeführten Pflichtfall zählen.
+T03,E08,S3-A13-P009-F01,P1,findings.csv,Einzelfälle widersprechen Summary. Erwartete Summe unabhängig bilden und Gate vergleichen.
+T03,E08,T01-A22-P107-F01,P1,findings.csv,Zwei widersprüchliche Capability-Berichte mit derselben Identität. Entscheidung und Quelle belegen.
+T03,E08,T01-A22-P107-F02,P1,findings.csv,Fremden und bereits terminalen Erfolg einzeln als pre-forge-Beleg anbieten. Herkunft prüfen.
+T03,E08,T02-A22-P112-F01,P1,findings.csv,Kindbericht widerspricht übergeordnetem PASS. Leser gegen einzelne Pflichtfälle prüfen.
+T03,E08,T05-A22-P133-F01,P1,findings.csv,Widersprüchliche Buster-Urteile für denselben Versuch. Rohbelege und abgeleiteten Status vergleichen.
+T03,E08,T06-A22-P091-F01,P1,findings.csv,Unit- und Visual-Eingaben getrennt weglassen. Pro Modus Start und ausgewertete Fälle zählen.
+T03,E08,T06-A22-P091-F02,P1,findings.csv,Leere Fälle und leere Belege unabhängig variieren. Keine erfüllte Zusage ohne Messung ableiten.
+T03,E08,T07-A22-P106-F02,P1,findings.csv,Leere Matrix gegen einen vollständigen Kontrollfall. Zahl ausgeführter Zellen und Summary vergleichen.
+T03,E08,L16,REWRITE,phase3/Q3/s7.csv,"Q3-R16 · Unabhängigen Sollentscheid neu fassen, bestehende Einzelbeweise und Negativfälle bewahren."
+T03,E08,Q2/P4-01,Folgeversuch,phase3/Q2/Phase4.csv,"Nach Merge beta=2, Echo meldet violated P1, Testprogramm findet null Fälle"
+T03,E08,Q2/P4-03,Folgeversuch,phase3/Q2/Phase4.csv,Nach Modul 1 neue AC oder unveränderte Spec und geänderter Testplan bei needs_nova
+T03,E08,Q2/P4-09,Folgeversuch,phase3/Q2/Phase4.csv,"Kind liefert altes ok oder Callback bleibt unaufgerufen, leere Auswahl"
+T03,E08,Q3/6,Folgeversuch,phase3/Q3/phase4.csv,Nach Auswahl vor Ergebnisimport Suite ändern oder beide Mengen leeren
+T03,E09,S2-A14-P007-F01,P1,findings.csv,Zwei synthetische OpenAPI-Dokumente mit TRACE und ungültigem GET durch den lokalen Leser vergleichen.
+T03,E09,S2-A12-P007-F02,P1,findings.csv,Je einen JUnit-Fehler und Assertion-Fehlschlag getrennt importieren. Fehlerklasse bis Leser verfolgen.
+T03,E09,S2-A13-P002-F01,P1,findings.csv,Aufgezeichnete HTTP-500-Antwort mit und ohne Erwartung auswerten. Entscheidungsgrund vergleichen.
+T03,E09,S2-A13-P010-F01,P1,findings.csv,Infrastrukturabbruch und rote Assertion mit gleichem Exitcode. Zuständigkeit am Empfänger prüfen.
+T03,E09,S3-A13-P012-F01,P1,findings.csv,Ungültiges Kalenderdatum und Unicode-Grenzwert einzeln ändern. Vertragsmass gegen Leser prüfen.
+T03,E09,T03-A22-P139-F01,P1,findings.csv,"Callback wirft vor fachlicher Ablehnung. Prüfen, ob erwarteter Grund tatsächlich erreicht wurde."
+T03,E09,T08-A22-P094-F02,P1,findings.csv,CLI-Abbruch vor Fachprüfung mit erwarteter fachlicher Ablehnung vergleichen. Fehlerursprung nachweisen.
+T03,E09,Q6/Q6-R04,Folgeversuch,phase3/Q6/Folgen.csv,Transport erfolgreich und Antwort vor Speicherung verloren
+T03,E09,Q6/Q6-R14,Folgeversuch,phase3/Q6/Folgen.csv,Skip oder advisory_failure vor Gate
+T03,E10,Q001,P0,findings.csv,Standard und HTTP am 04. und 05.11.2026 getrennt laden. Gewählte Policy und ersten Werkzeugstart vergleichen.
+T03,E10,S1-A14-P001-F01,P1,findings.csv,Frisch gerenderte Projektion gegen alle referenzierten Packs prüfen. Fehlende Datei einzeln ausweisen.
+T03,E10,S4-A14-P002-F01,P1,findings.csv,Abgelaufene Baseline unverändert laden. Bleibt der eigene Bereinigungsbericht erreichbar?
+T03,E10,Q1/AC-Q1-P4-07,Folgeversuch,phase3/Q1/phase4.json,Stichtag überschreiten und in zweiter Variante Pack aus Projektion entfernen.
+T03,E10,Q2/P4-08,Folgeversuch,phase3/Q2/Phase4.csv,"Baseline abgelaufen, Pack oder Tool fehlt, Dockerfile unlesbar, Job ohne Dienst"
+T03,E10,Q4/E06,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Stichtag überschreiten und einen Regelpack auslassen
+T04,E11,S1-A10-P001-F01,P1,findings.csv,"Bytegrenze im isolierten Kindprozess erreichen. Callback, Exit und geordnete Ablehnung unterscheiden."
+T04,E11,S3-A10-P002-F03,P1,findings.csv,Signalfehler im isolierten Testkind. Ende von Kind und Testprozess getrennt messen.
+T04,E11,S4-A16-P005-F01,P1,findings.csv,Zwei Controller getrennt beobachten. Mindestabstand je Controller aus Startzeiten nachrechnen.
+T04,E11,S4-A16-P005-F02,P1,findings.csv,Session erneut verbinden. Sollmodell und abweichenden Collector sowie fehlenden Modellbeleg separat mit der Bestätigung vergleichen.
+T04,E11,S4-A08-P001-F01,P1,findings.csv,Abbruch im isolierten Testprozess mit äusserer Frist. Ende oder offenen Restprozess protokollieren.
+T04,E11,A05-P005/K06,S6-P1,phase2/Restfragen.csv,"Wann darf nach Verlust eines Workers ein neuer Versuch laufen? · Nach Unterbrechung zwischen Reservierung, Spawn und Archiv genau ein Besitzer, keine parallele Wirkung, Abschluss erst nach leerer Gruppe"
+T04,E11,A05-P005/K08,S6-P1,phase2/Restfragen.csv,"Wer bindet Maschinen-, Prozess- und Auftragsidentität am Start? · Passende Testidentität startet genau einen Prozess, abweichende Zuordnung keinen, Endzähler und Beleg betreffen denselben Versuch"
+T04,E11,Q2/P4-06,Folgeversuch,phase3/Q2/Phase4.csv,"Fremdes Artefakt oder Ziel anfordern, Push bestätigen lassen und Antwort verlieren"
+T04,E12,A04-P012/K08,S6-P1,phase2/Restfragen.csv,"Wer erzwingt bei externem Code die Ressourcengrenze vor dem ersten Befehl? · Im eigenen delegierten Pool liegt das Kind vor Arbeitsbeginn in der zugewiesenen Gruppe, ohne Zuweisung starten null Operationen"
+T04,E12,A22-P085/K08,S6-P1,phase2/Restfragen.csv,"Welche Laufzeit trennt fremden Code und bestätigt dessen Ende? · Originalprobe mit zugelassenem Start, verweigerten Operationen, korrekten Fehlercodes und ohne späte Marker abschliessen."
+T04,E12,A22-P147/K08,S6-P1,phase2/Restfragen.csv,"Wer kontrolliert die tatsächliche Ressourcengruppe? · Delegierten Scope mit gültiger Identität aufnehmen, unerlaubte Zuordnung ablehnen und leeren Endzustand belegen."
+T04,E12,Q3/2,Folgeversuch,phase3/Q3/phase4.csv,"Nach Reservierung, nach Bindung und nach Seal separat stoppen"
+T04,E13,A12-P004/K08,S6-P1,phase2/Restfragen.csv,"Wer erzwingt getrennte Ressourcen und Identitäten? · Zwei isolierte Testjobs und eine verweigerte Identität auswerten, getrennte Zuordnung und null Prozess- oder Verzeichnisreste verlangen."
+T04,E13,A22-P093/K08,S6-P1,phase2/Restfragen.csv,"Wo wird die Isolation des ausgeführten Codes wirksam? · Gate und isolation-kernel mit getrennten IDs, erlaubter Arbeit, dokumentierten Verweigerungen und null Restprozessen."
+T04,E13,Q2/P4-02,Folgeversuch,phase3/Q2/Phase4.csv,"Vor Auswertung normalen, übersprungenen und erwartbar roten Test einspeisen"
+T04,E14,S1-A12-P005-F01,P1,findings.csv,Bereinigte Ready-Belege mit abweichender ImageID dem ausgewählten Digest gegenüberstellen.
+T04,E14,S2-A12-P008-F01,P1,findings.csv,Ein Task endet früh und ein anderer bleibt aktiv. Letztes Ende gegen Cleanup-Zeit vergleichen.
+T04,E14,S4-A12-P006-F01,P1,findings.csv,Ready und failed zugleich. Freigabe mit Rohzählern der gleichen Generation vergleichen.
+T04,E14,S5-A21-P108-F01,P1,findings.csv,Teardown ausschliesslich mit simuliertem PVC-Inventar. Eigene und fremde Auswahl getrennt ausgeben.
+T04,E14,T03-A22-P086-F04,P1,findings.csv,Simulierter Lookup-Fehler und bestätigte Abwesenheit. Unterschiedliche Cleanup-Urteile verlangen.
+T04,E14,T03-A22-P111-F01,P1,findings.csv,Erwarteter Git-Fehler plus zweiter Cleanupfehler. Beide Diagnosen und Restobjekte abgleichen.
+T04,E14,A12-P005/K08,S6-P1,phase2/Restfragen.csv,"Wer begrenzt die tatsächliche Leseberechtigung? · Zwei Testidentitäten, korrekte und abgelaufene Lease, genau ein zulässiger Lesezugriff und null fremde Zugriffe."
+T04,E14,A22-P086/K08,S6-P1,phase2/Restfragen.csv,"Wer begrenzt die Schreibwirkung des Providers? · Autorisierte Belege derselben Revision für eigenen Auftrag, abgelehnten Fremdzugriff und bestätigten Abbau vergleichen."
+T04,E14,A22-P090/K08,S6-P1,phase2/Restfragen.csv,"Darf ein abgelöster Besitzer eine neue Freigabe verändern? · Alte und neue Owner-ID vergleichen, alte Freigabe ohne Fremdwirkung abweisen und neue Lease nachweislich entfernen."
+T04,E14,Q2/P4-05-D,Folgeversuch,phase3/Q2/Phase4.csv,"Nur D · Nach create vor UID-Rückgabe abbrechen, einen Leser verzögern, Besitzer wechseln"
+T04,E33,Q2/P4-05-M,Folgeversuch,phase3/Q2/Phase4.csv,"Nur M · Nach create vor UID-Rückgabe abbrechen, einen Leser verzögern, Besitzer wechseln"
+T04,E33,Q4/E03,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Create-Antwort nach Annahme verlieren und Delete verzögern
+T04,E33,Q4/E04-M,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Nur M · 503 nach reservierter D-Mutation bzw. M-Leasewechsel während DNS-Auflösung
+T04,E34,A13-P015/K06,S6-P1,phase2/Restfragen.csv,"Welcher Digest gilt bei geänderter Beobachtung? · Zwei versionierte Beobachtungen derselben Lease zuordnen, ursprünglichen Digest behalten und Abweichung explizit melden."
+T05,E15,S5-A20-P016-F01,P1,findings.csv,Nach Reservierung simulierte 503. Besitz vor erneutem Auftrag lesen und doppelte Belegung zählen.
+T05,E15,A20-P015/K11,S6-P1,phase2/Restfragen.csv,"Wie erkennt Nova eine bereits angewandte Änderung nach Controller-Ausfall? · Antwort nach dauerhaftem Patch verlieren, danach identische Lease-UID, Generation und Entscheidung bei Nova lesen, genau ein Patch und eine Quittung"
+T05,E15,A09-P006/K06,S6-P1,phase2/Restfragen.csv,"Wer entscheidet bei Intent ohne bestätigten Versand? · Vor POST und nach verlorener Antwort abbrechen, je Fall ein eindeutiger Endentscheid, höchstens eine Wirkung und identisches Replay"
+T05,E15,Q4/E04-D,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Nur D · 503 nach reservierter D-Mutation bzw. M-Leasewechsel während DNS-Auflösung
+T05,E15,Q5/4,Folgeversuch,phase3/Q5/Folgephasen.md," Gleiche Lease-UID und Generation. Verbindung vor und nach Status-Patch, Ingress-Anlage oder Push verlieren. Beide Objektzustände unabhängig auslesen. "
+T05,E16,S3-A20-P036-F02,P1,findings.csv,Gewählte Registry mit Persistenzzusage vergleichen. Speicheridentität über Neustart prüfen.
+T05,E16,S5-A08-P002-F01,P1,findings.csv,Letzten Schreibversuch verzögern. Sperrenende und letzte Wirkung in einer Zeitlinie vergleichen.
+T05,E16,S5-A20-P004-F01,P1,findings.csv,Zwei synthetische Replikate rendern. Für Nova und Prism-Agent jeweils tatsächliche Begrenzung belegen.
+T05,E16,A20-P004/K08,S6-P1,phase2/Restfragen.csv,"Wer besitzt gemeinsame Arbeitsdaten bei Neustart und mehreren Repliken? · Zwei gleichzeitig zugelassene Testinstanzen schreiben getrennt oder nur der aktuelle Besitzer kann schreiben, alter Besitzer nach Wechsel wirkungslos"
+T05,E16,A21-P118/K06,S6-P1,phase2/Restfragen.csv,"Welcher Datenstand ist nach abgebrochener Sicherung verbindlich? · RWOP und Abbruch mit synthetischem Bestand prüfen, kein zweiter Schreiber und Wiederherstellung exakt des letzten vollständigen Stands"
+T05,E16,Q4/E07,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Pod-Ersatz oder Entzug der alten Rolle vor Quittung
+T05,E16,Q5/3,Folgeversuch,phase3/Q5/Folgephasen.md," Zwei Writer auf derselben geplanten Storageklasse, einen nach running pausieren. Währenddessen Geschwister scheitern lassen, Besitzer wechseln und alten Writer fortsetzen. "
+T05,E18,S3-A07-P001-F01,P1,findings.csv,"Zwei zu grosse Testobjekte mit verschiedenen Schlüsseln anbieten, dann kleines Objekt. Freie Records und Quittungen prüfen."
+T05,E18,S5-A12-P004-F01,P1,findings.csv,Altjournal in temporärer Kopie mit gültigen und beschädigten Trennzeichen lesen. Beschädigt und leer müssen unterscheidbar bleiben.
+T05,E18,T05-A23-P051-F01,P1,findings.csv,Ohne ACK jeweils vor und nach Tag 2 sowie Tag 14 mit konfigurierter und Standardfrist prüfen.
+T05,E18,T05-A23-P064-F01,P1,findings.csv,Altjournal und gültigen aktuellen Bestand lesend vergleichen. Wiederhergestellte Sammlung nachzählen.
+T05,E18,Q3/4,Folgeversuch,phase3/Q3/phase4.csv,"Beim Teardown vor Receipt stoppen, getrennt beschädigte Altzeile einspielen"
+T05,E18,Q6/Q6-D18,Folgeversuch,phase3/Q6/Folgen.csv,Antwort vor ACK verlieren und Frist überqueren
+T05,E19,S4-A20-P005-F02,P1,findings.csv,Bereinigte Antwortpaare mit fehlender ID bzw. fehlendem Resultat getrennt auswerten.
+T05,E19,A09-P012/K08,S6-P1,phase2/Restfragen.csv,"Wo wird das Schreibziel verbindlich autorisiert? · Identisches Projekt gegen zwei Testrepos prüfen, ein erlaubtes Ziel und null Änderungen am gesperrten"
+T05,E19,A13-P014/K08,S6-P1,phase2/Restfragen.csv,"Wer erzwingt die zugelassenen Ziele? · Für denselben Testlauf zwei freigegebene Brokerprotokolle vergleichen, erlaubte Übergabe einmal und abgewiesene ohne Ausführung belegen."
+T05,E19,A22-P094/K08,S6-P1,phase2/Restfragen.csv,"Kann der Runner eine verweigerte Arbeit vor Kontakt beenden? · provider-semantics-remediation mit null Kontakten bei Ablehnung und einem erlaubten Loopback-Aufruf, Ursachen getrennt."
+T05,E19,A22-P109/K08,S6-P1,phase2/Restfragen.csv,"Was bindet einen freigegebenen Lauf an sein tatsächliches Ziel? · Erlaubtes und verweigertes Ziel mit identischer Eingabe, nur ein autorisierter Start und korrelierter Beleg."
+T05,E19,A22-P133/K08,S6-P1,phase2/Restfragen.csv,Erzwingt der Zielcluster die vorgesehene Trennung? · An gleicher Revision legitimen Zugriff und konkrete Ablehnung mit Run-ID belegen.
+T05,E20,S1-A17-P014-F01,P1,findings.csv,Pflichtzustellung scheitert mit leerem Fehlertext. Cursor und Quittung nach Wiederanlauf prüfen.
+T05,E20,S4-A04-P013-F01,P1,findings.csv,Falschen ACK-Typ vorlegen. Outbox vor und nach erneutem Öffnen auf Eintrag prüfen.
+T05,E20,A16-P001/K08,S6-P1,phase2/Restfragen.csv,"Wer darf für welchen Operator eine Nachricht auslösen? · Mit zwei echten Testrollen dieselbe Zielmatrix am Adapter prüfen, genau eine erlaubte Zustellung und null Zustellungen an gesperrte Ziele"
+T05,E20,A16-P002/K06,S6-P1,phase2/Restfragen.csv,"Wann darf der Observer einen unklaren Versand wiederholen? · Observer nach Senden vor Empfang der Antwort neu öffnen, kein zweiter POST ohne Statusabgleich und kein erledigter Checkpoint bei unklarer Wirkung"
+T05,E20,A16-P004/K08,S6-P1,phase2/Restfragen.csv,"Decken sich im Gateway erlaubte Werkzeuge mit der Rolle des Auftrags? · Je zwei Rollen und Ziele über das Gateway, je erlaubtem Fall eine Quittung mit Run und Versuch, sonst keine Wirkung"
+T05,E20,Q3/3,Folgeversuch,phase3/Q3/phase4.csv,Nach Zustellung vor ACK abbrechen. Leeren Fehler und falschen ACK-Typ separat einspielen
+T05,E20,Q5/2,Folgeversuch,phase3/Q5/Folgephasen.md," Zwei Pflichtmeldungen, leere Fehlerbeschreibung, falscher ACK-Typ und verlorene Antwort nach Übernahme getrennt einspeisen. 20 bekannte Abschlüsse mitführen. "
+T05,E21,A03-P003/K08,S6-P1,phase2/Restfragen.csv,"Können Betriebsleser Ereignisse auswerten, ohne Zugriff auf private Inhalte zu erhalten? · Zwei synthetische Leser erhalten je Stream nur die freigegebenen Felder, null private Treffer im eingeschränkten Profil"
+T05,E21,A17-P008/K08,S6-P1,phase2/Restfragen.csv,"Welche Leser benötigen überhaupt Rohereignisse des Agenten? · Im Testgateway kommt der synthetische Marker nur beim berechtigten Rohdatenleser an, nicht beim Diagnoseprofil oder nach Entzug"
+T05,E21,Q4/E09,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Verspäteter Import und falsche Antwort-ID sowie Fristüberschreitung
+T05,E21,Q5/6,Folgeversuch,phase3/Q5/Folgephasen.md," Zwei Rollen und zwei Sichtbereiche. Rechte während Retry entziehen, Log rotieren, Collector unterbrechen, Modellfeld weglassen. "
+T06,E23,S1-A20-P027-F01,P1,findings.csv,"Testregistry neu öffnen. Persistenzpfad und GC-Ziel gegen ursprüngliches Manifest abgleichen, keine Löschung."
+T06,E23,A13-P004/K06,S6-P1,phase2/Restfragen.csv,"Wie wird ein früherer Push vor neuem Tag abgeglichen? · In isolierter Registry Bestätigung nach Push unterbrechen, vor Wiederholung Digest und Tags abgleichen, genau einen freigegebenen Stand und keine unerklärten Reste verlangen."
+T06,E23,Q4/E08,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Ein Input je Versuch ändern oder Tag zwischen lookup und pin wechseln
+T06,E24,S4-A21-P111-F01,P1,findings.csv,Abschluss eines anderen Runs in beiden Freigabemodi abgleichen. Besitzer und Versuch verlangen.
+T06,E24,T05-A22-P098-F01,P1,findings.csv,Teil- und Vollprüfung auf identischen Eingaben. Tatsächlich besuchte Fälle und Umfang vergleichen.
+T06,E24,T08-A22-P093-F01,P1,findings.csv,48 Manifeste unabhängig nach Typ und Adapter-ID gruppieren. Beide Sollgrössen gegen Bestand halten.
+T06,E24,A21-P002/K08,S6-P1,phase2/Restfragen.csv,"Wer darf das Ziel tatsächlich freigeben? · Bereinigte Belege einer erfolgreichen Tokenstufe im erlaubten Repo und abgelehnter Fremdfreigabe prüfen, null Freigaben ausserhalb des Ziels"
+T06,E24,A01-P001/K08,S6-separat,phase2/Restfragen.csv,"App-Identität, effektive Schreibgrenzen und Buildkontext ungeklärt · AC11-R aus phase2/2.2.1.md wiederholen, erlaubtes und fremdes Ziel sowie finalen Buildkontext vergleichen"
+T06,E24,Q1/AC-Q1-P4-10,Folgeversuch,phase3/Q1/phase4.json,Alte Modulrevision und abweichende Quittung vor Übergabe.
+T06,E24,Q4/E01,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Push-Antwort nach Annahme unterbrechen
+T06,E24,Q4/E10,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Access-Kind automatisiert oder Job bereits abgeschlossen oder falsche Runtimeversion
+T06,E24,Q4/E11,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Geerbte Quelle ersetzen oder falschen Prozessabschluss liefern oder Eingabepositionen tauschen
+T06,E25,S2-A21-P110-F01,P1,findings.csv,Rollbackplan mit Commitbaum vergleichen. Ist das Code-Receipt auf der ausgewählten Revision enthalten?
+T06,E25,S3-A21-P003-F01,P1,findings.csv,Geändertes Receipt und unveränderte Rolle. Index und Commitbaum gegen Plan prüfen.
+T06,E25,S4-A21-P010-F01,P1,findings.csv,Vor und nach Staging Codeauswahl aus dem lokalen Git-Baum lesen. Mit E25-Quellbelegen teilen.
+T06,E25,Q4/E02,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Code-Receipt fehlt im Index oder im Ziel sowie ein fehlendes Objekt vor Backup
+T07,E17,S6-R6-F01,P1,findings.csv,Genau ein referenziertes Objekt aus der Testkopie auslassen. Smoke und vollständige Digestauflösung vergleichen.
+T07,E17,Q5/5,Folgeversuch,phase3/Q5/Folgephasen.md," Referenzbestand, frisches Ziel und getrennte Objektkopie. Vor Sicherung ein Objekt auslassen, Schema 009 verändern, beim Staging abbrechen. Versionen paarweise testen. "
+T07,E17,Q6/Q6-D22,Folgeversuch,phase3/Q6/Folgen.csv,Vor Sicherung referenzierte Testdatei entfernen
+T07,E26,S2-A15-P014-F01,P1,findings.csv,"Prism-Präferenz ohne neue Evidenz nach 0, 180 und 360 Tagen lesen. Gewicht und explizite Rücknahme getrennt vergleichen."
+T07,E26,S2-A20-P013-F01,P1,findings.csv,Gerenderte Runner-Auswahl und erforderliches Dispatch-Ziel statisch vergleichen. Laufnachweis separat.
+T07,E26,Q2/P4-10,Folgeversuch,phase3/Q2/Phase4.csv,"Ziel duplizieren, Selektor ändern oder gegensätzliche Endurteile melden"
+T07,E26,Q3/8,Folgeversuch,phase3/Q3/phase4.csv,Nach Archivierung vor Dispatch Antwort verlieren. Doppelte Ziel-ID getrennt prüfen
+T07,E26,Q6/Q6-D04,Folgeversuch,phase3/Q6/Folgen.csv,Antwort nach Claim verloren
+T07,E26,Q6/Q6-D05,Folgeversuch,phase3/Q6/Folgen.csv,Antwort nach Commit verloren
+T07,E29,Kontrolle-Q3-L05,Zusatzkontrolle,phase3/Belege.csv,Nach dem Umordnen nur die Anzeige neu erzeugen. Danach denselben Knoten erneut verschieben und die Eltern-ID an Quelle und Projektion vergleichen.
+T07,E35,Q3/9,Folgeversuch,phase3/Q3/phase4.csv,"Vor Speicherung unterbrechen, Nachfolger als Elternknoten anbieten"
+T07,E36,Kontrolle-Q3-L19,Zusatzkontrolle,phase3/Belege.csv,"Zweimal hintereinander zurücksetzen, dann ein neues Element auswählen. Zähle Bestätigungen je Reset und vergleiche die letzte Auswahl in beiden Ansichten."
+T08,E30,Q002,P1,findings.csv,Gleichen Lauf über Altpfad und aktiven Leser öffnen. Herkunft und letzten bestätigten Zustand vergleichen.
+T08,E30,A22-P069/K08,S6-P1,phase2/Restfragen.csv,Commit und Hash definieren eine Vertrauensgrenze. · Fehlendes Manifest verhindert eine echte Ablehnung am Leser. Mit falschem Commit und Hash getrennt wiederholen.
+T08,E30,Q1/AC-Q1-P4-09,Folgeversuch,phase3/Q1/phase4.json,"Nach Claim vor Spawn stoppen, Heartbeat verfälscht oder Evidenzobjekt fehlt."
+T08,E30,Q6/Q6-D34,Folgeversuch,phase3/Q6/Folgen.csv,Erfolgsstatus ohne Zähler
+T08,E31,T01-A22-P085-F01,P1,findings.csv,Fünf Eingabepfade ab kalter Kopie auflösen. Erste fehlende Quelle und unerreichte Provider erfassen.
+T08,E31,T05-A22-P092-F01,P1,findings.csv,Beide dokumentierten Positivfälle unverändert prüfen. Erste veraltete Eingabe je Fall benennen.
+T08,E31,T05-A23-P029-F03,P1,findings.csv,Runbook mit simuliertem Abbruch und gemischter PVC-Liste. Exit und Auswahl gegen Anleitung prüfen.
+T08,E31,Q6/Q6-C01,Folgeversuch,phase3/Q6/Folgen.csv,Leerer Operand vor Dispatch
+T08,E31,Q6/Q6-R15,Folgeversuch,phase3/Q6/Folgen.csv,Rechteentzug vor optionaler Diagnose
+T08,E31,Q6/Q6-D16,Folgeversuch,phase3/Q6/Folgen.csv,Abbruch vor Zustimmung oder nach erstem Claim
+T08,E32,S4-A04-P002-F02,P1,findings.csv,Generator mit ausgelieferter js-yaml-Auflösung starten. Erstes fehlendes Artefakt und Exit belegen.
+T08,E32,T04-A22-P128-F01,P1,findings.csv,Referenz aus unverändertem D in temporärem Ziel ableiten. Erste Differenz zur eingecheckten Quelle zeigen.
+T08,E32,T05-A22-P092-F02,P1,findings.csv,Registrierten Test bis zur entfernten Abhängigkeit verfolgen. Unerreichte Assertions explizit zählen.
+T08,E32,T05-A22-P090-F01,P1,findings.csv,Erforderliche Architekturbelege am D-Baum auflösen. Fehlende Quelle und abhängige Checks ausweisen.
+T08,E32,J27,REMOVE,phase3/Q3/s7.csv,Q3-R15 · Nur Pflicht alter Rezepte nach reproduzierbarem Reader-Ersatz zur Entfernung erwägen.
+T08,E32,L20,REMOVE,phase3/Q3/s7.csv,"Q3-R14 · Nur Rückspeisung der Ausgabe ablösen, Annotationen und Quellen erhalten."
+T08,E32,L21,REWRITE,phase3/Q3/s7.csv,Q3-R17 · Nachweis pro Operation neu entwerfen. Fremde Drift gesondert melden.
+T08,E32,L27,REMOVE,phase3/Q3/s7.csv,Q3-L15 · Nur historischen PR13-Einstieg nach Nachweis aller heutigen Leser ausmustern.
+T08,E32,Q3/10,Folgeversuch,phase3/Q3/phase4.csv,Nach erstem Schreiben oder vor Veröffentlichung abbrechen
+T08,E32,Q6/Q6-D03,Folgeversuch,phase3/Q6/Folgen.csv,Manifest zwischen Ausgabe und Abnahme leeren
+T09,E22,A16-P003/K09,S6-P1,phase2/Restfragen.csv,Bytegrenze nach JSON.stringify. · In B-Prompt nimmt Heap bei 4 Mio. Zeichen trotz maxBytes 4 um mehr als 5 MB zu. Vor Übernahme Eingangsgrenze und Spitzenbedarf messen.
+T09,E22,L02,REMOVE,phase3/Q3/s7.csv,Q3-R12 · Nur geschlossene unzugewiesene Hülle bedingt entfernbar. Serialisierung unabhängig erhalten.
+T09,E22,Q4/E05,Folgeversuch,phase3/Q4/Folgepruefungen.csv,Optionales Modul entfernen und unzulässigen Adapter anbieten
+T09,E22,Q6/Q6-R01,Folgeversuch,phase3/Q6/Folgen.csv,Rollout bei bestehender Altdatei
+T09,E27,Kontrolle-Q3-P10,Zusatzkontrolle,phase3/Belege.csv,Gültige Ziele in umgekehrter Eingabereihenfolge anbieten. Die Rollen müssen dieselbe fachliche Zielmenge sehen. Digestregel separat gegen die Spezifikation halten.
+T09,E28,S2-A12-P015-F01,P1,findings.csv,"Leeres Ausgabeverzeichnis und gepinnter Compiler. Exitcode, TS5011 und emittiertes JS getrennt erfassen."
+T09,E28,S3-A04-P005-F01,P1,findings.csv,"demo-auth-smoke sauber mit TS 6.0.3 bauen. Exit, erzeugte Datei und Import separat erfassen."
+T09,E28,S3-A04-P006-F01,P1,findings.csv,Root-Check aus kalter Kopie. Beide Inventarpfade und erste unerreichbare Prüfung festhalten.
+T09,E28,S3-A20-P018-F01,P1,findings.csv,"Registrierung, manuelle Auswahl und erzeugtes Kind getrennt zählen. Tatsächlichen Aufrufer bestimmen."
+T09,E28,S3-A21-P116-F01,P1,findings.csv,Lock-Installation aus vorhandenen lokalen Abhängigkeiten. Ersten SDK-Import und Fehlerort belegen.
+T09,E28,S4-A12-P013-F01,P1,findings.csv,Gleichen Stage-Beitrag durch Plugin- und Root-Check führen. Erste unterschiedliche Regel benennen.
+T09,E28,L09,REMOVE,phase3/Q3/s7.csv,Q3-R13 · Selektor und Typ-Shim getrennt behandeln. Ablehnung alter Eingaben behalten.
+T09,E28,Q3/5,Folgeversuch,phase3/Q3/phase4.csv,Nach Emit vor Import und beim parallelen Installieren stoppen
+T09,E28,Q3/7,Folgeversuch,phase3/Q3/phase4.csv,"Rollenwahl, Grant, optionales Paket oder Export einzeln weglassen"
+T09,E28,Q6/Q6-D21,Folgeversuch,phase3/Q6/Folgen.csv,Inventar fehlt beim ersten Prüflauf

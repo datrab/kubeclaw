@@ -16,7 +16,7 @@ Basis ist der [zentrale Stand 29b1401a](https://github.com/datrab/kubeclaw/tree/
 | [Nachträgliche PASS](../phase2/Entscheidungsvorlage.md) | 73 | Prüfen, ob der Nachtrag genau die beanspruchte Wirkung und Umgebung belegt. |
 | [Empfehlungen](../phase2/Empfehlungen.csv) | 137 | Erhalt, Änderung und Entfall mit identischen Massstäben prüfen. |
 
-Der [Phase-4-Index](../phase4/Zuordnung.csv) enthält für alle 32 P1-Nachweise und A01-P001/K08 direkte Fallbezüge. Bei den Befunden sind Q001 als einziger P0 und 11 von 86 P1 direkt genannt. **75 P1-Befunde haben noch keine direkte Fall-ID.** Zu jedem vor Ausführung entscheiden, ob ein bestehender Fall ergänzt wird, ein neuer Fall nötig ist oder ein anderer Nachweis die Frage besser beantwortet. Das gilt auch für die sechs REMOVE- und zwei REWRITE-Empfehlungen ohne direkten Verweis. Die Vorschläge in Gegenproben.md ändern die Phase-4-Planung nicht.
+Der [Phase-4-Index](../phase4/Zuordnung.csv) ordnet alle 87 P0/P1, 32 priorisierte S6-Fragen, A01-P001/K08 sowie sechs bedingte REMOVE und zwei REWRITE zu. Der Quellindex enthält die aktualisierten Fallverweise. Prüfergebnisse der Sessions bleiben abzuwarten.
 
 Das Feld direkte_fall_ids enthält ausschliesslich ausdrücklich aufgeführte Schlüssel. Für N/A und nachträgliche PASS hat der Phase-4-Index keine eigene Zuordnungsspalte. Ein leeres Feld belegt weder fehlende Prüfung noch Entbehrlichkeit. Eine Fall-ID belegt nur Planung. Keine automatische Ableitung aus gemeinsamem Paket oder Stichwort.
 
