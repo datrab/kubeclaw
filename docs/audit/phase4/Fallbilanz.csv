@@ -1,0 +1,37 @@
+Fall,Session,Gegenstand,Stand,Zeilen,PASS,FINDING,BLOCKED,Urteil
+E01,T01,Kleinster vollständiger Auftrag,D,16,5,8,3,FINDING
+E02,T01,Gespeichertes Ergebnis ohne Bestätigung,D,74,38,28,8,FINDING
+E03,T01,Zwei unabhängige Module und ein gemeinsamer Nachfolger,D,34,20,9,5,FINDING
+E04,T01,Änderung während einer Rückfrage,D,25,14,9,2,FINDING
+E05,T01,Manuelle Freigabe und Neustart,D,30,14,11,5,FINDING
+E06,T02,Reparatur nach abgebrochener Git-Wirkung,D,46,24,15,7,FINDING
+E07,T02,Echo prüft den richtigen Snapshot,D,67,33,27,7,FINDING
+E08,T03,Grünes Gate trotz fehlender Arbeit,D,149,65,64,20,FINDING
+E09,T03,"Produktfehler, Testfehler und Infrastruktur unterscheiden",D,75,35,34,6,FINDING
+E10,T03,Lint-Ausnahme an der Datumsgrenze,D,57,13,30,14,FINDING
+E11,T04,Worker geht zwischen Reservierung und Ergebnis verloren,D,56,8,19,29,FINDING
+E12,T04,Ressourcen gelten ab dem ersten Befehl,D,28,7,2,19,FINDING
+E13,T04,Browserlauf mit Abbruch und getrennten Aufträgen,D,22,4,7,11,FINDING
+E14,T04,Fixture nach verlorener Anlagebestätigung,D,38,1,20,17,FINDING
+E15,T05,Controller-Patch und Antwortverlust,D,19,4,7,8,FINDING
+E16,T05,Zweiter Schreiber und abgebrochene Sicherung,D,48,10,17,21,FINDING
+E17,T07,Prism-Restore mit fehlendem Objekt,D,18,12,5,1,FINDING
+E18,T05,Buster-Aufbewahrung vor und nach Import,D,60,33,25,2,FINDING
+E19,T05,Zielbindung vom Auftrag bis zum Empfänger,D,13,0,4,9,FINDING
+E20,T05,Operatornachricht und Gateway-Bindung,D,22,0,7,15,FINDING
+E21,T05,Diagnose aus einem fehlgeschlagenen Lauf,D,46,2,16,28,FINDING
+E22,T09,Promptgrenze vor Agentenstart,D,59,30,21,8,FINDING
+E23,T06,Build und mehrfacher Registry-Versuch,D,25,5,16,4,FINDING
+E24,T06,Freigabe und ausgelieferte Wirkung,D,53,8,33,12,FINDING
+E25,T06,Rollback mit unvollständiger Rollenauswahl,D,12,3,7,2,FINDING
+E26,T07,Prism optional und manuelle Designfreigabe,D,48,23,23,2,FINDING
+E27,T09,Gleicher Zielumfang für Forge und Buster,D,32,11,19,2,FINDING
+E28,T09,Zweite fachliche Komponente ohne Sonderfall,D,95,55,39,1,FINDING
+E29,T07,Editoränderung bis zur erneuten Anzeige,D,16,7,9,0,FINDING
+E30,T08,ClawDeck bis zum Ursprung einer Fehlentscheidung,D,35,17,11,7,FINDING
+E31,T08,Neuer Agent ohne Chatverlauf,D,117,59,51,7,FINDING
+E32,T08,Veröffentlichte Anleitung bis zur geprüften Quelle,D,62,19,29,14,FINDING
+E33,T04,Playwright auf main als getrennter Vergleich,M,26,7,1,18,FINDING
+E34,T04,Geänderte Beobachtung derselben Lease,D,9,5,2,2,FINDING
+E35,T07,Retrieval vor und nach einem Neustart,D,11,5,5,1,FINDING
+E36,T07,Preview von Auswahl bis Reset,D,12,4,6,2,FINDING

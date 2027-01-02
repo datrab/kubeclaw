@@ -1,0 +1,78 @@
+typ,id,fall_id,variante,urteil,beleg,grenze
+FALL,E17,E17,T07-001 T07-002 T07-003 T07-004 T07-005 T07-006 T07-007 T07-008 T07-009 T07-010 T07-011 T07-012 T07-013 T07-014 T07-015 T07-097 T07-098 T07-099,FINDING,T07-H17 / T07-S17-2 / T07-U17 / T07-K17 / T07-QA17 / T07-N17-6 / T07-A26 / T07-D17 / T07-R17a / T07-R17b / T07-R17c / T07-R17d / T07-C17 / T07-S17-15 / T07-R17v1 / T07-R17v2 / T07-R17v3,BLOCKED Kein isolierter nativer Worker mit zwei Controls. Store und SQL-Claim ersetzen ihn nicht · P3 BLOCKED K06 K11 siehe Bericht
+FALL,E26,E26,T07-016 T07-017 T07-018 T07-019 T07-020 T07-021 T07-022 T07-023 T07-024 T07-025 T07-026 T07-027 T07-028 T07-029 T07-030 T07-031 T07-032 T07-033 T07-034 T07-035 T07-036 T07-037 T07-038 T07-039 T07-040 T07-041 T07-042 T07-043 T07-044 T07-045 T07-046 T07-047 T07-048 T07-049 T07-050 T07-051 T07-052 T07-053 T07-054 T07-055 T07-056 T07-057 T07-058 T07-059 T07-100 T07-103 T07-104 T07-105,FINDING,T07-A26 / T07-K26N / T07-K26Y / T07-K26D / T07-F26-23 / T07-T26 / T07-B26 / T07-K26W / T07-AR26-29 / T07-P26 / T07-X26 / T07-R26 / T07-S26-36 / T07-D29 / T07-G26 / T07-S26-41 / T07-S26-42 / T07-S26-43 / T07-S26-46 / T07-W26 / T07-W26b / T07-S26-53 / T07-L26 / T07-N26-100 / T07-AR26s,"BLOCKED Kein freigegebenes Paar aus Nova, Operator und F1-Empfänger. Kein produktiver Start / BLOCKED Keine gekoppelte Ausführung mit identischem Archiv, Auftrag und Empfänger · P3 BLOCKED K06 siehe Bericht"
+FALL,E29,E29,T07-060 T07-061 T07-062 T07-063 T07-064 T07-065 T07-066 T07-067 T07-068 T07-069 T07-070 T07-071 T07-072 T07-073 T07-074 T07-095,FINDING,T07-P29 / T07-D29 / T07-S29-66 / T07-M29 / T07-A29 / T07-S29-71 / T07-S29-72 / T07-S29-73 / T07-J35s,Einzelgrenzen im Protokoll
+FALL,E35,E35,T07-075 T07-076 T07-077 T07-078 T07-079 T07-080 T07-081 T07-082 T07-083 T07-101 T07-102,FINDING,T07-R35c / T07-R35a / T07-R35b / T07-C35 / T07-S35-79 / T07-C35h / T07-A26 / T07-L26 / T07-J35x-101 / T07-J35s,"BLOCKED Keine gemeinsame Transaktion zwischen Spike, Studio, Retrieval und Preview"
+FALL,E36,E36,T07-084 T07-085 T07-086 T07-087 T07-088 T07-089 T07-090 T07-091 T07-092 T07-093 T07-094 T07-096,FINDING,T07-V36 / T07-V36x-90 / T07-QA36 / T07-E36x-92 / T07-E36a / T07-V36p / T07-V36s,BLOCKED A/B sequenziell geprüft. Zwei-Element-Probe benötigt passenden Verbraucher / BLOCKED Separater Assetleser und Mapper belegen keine integrierte Preview · P3 BLOCKED K07 K11 siehe Bericht
+BELEG,Q3-L21,E17,T07-001,PASS,T07-H17,"PASS Direkter Summary-Leser, historischer Builder und Rollbackbestand offen"
+BELEG,Q3-L22,E17,T07-002,PASS,T07-S17-2,PASS BLOCKED für echten V1-Archiv-Replay ohne Redispatch · P3 BLOCKED K10 siehe Bericht
+BELEG,Q3-L27,E17,T07-003,PASS,T07-U17,PASS Nur eingebetteter Rollenaufbau · P3 BLOCKED K09 K10 siehe Bericht
+BELEG,Q5-P01,E17,T07-004 T07-005,PASS,T07-K17 / T07-QA17,PASS Kein atomarer Link mit SQL-INSERT / PASS Kein HTTP-GET
+BELEG,Q5-P02,E17,T07-006,BLOCKED,T07-N17-6,BLOCKED Kein isolierter nativer Worker mit zwei Controls. Store und SQL-Claim ersetzen ihn nicht · P3 BLOCKED K06 K11 siehe Bericht
+BELEG,Q5-P03,E17,T07-007,PASS,T07-A26,"PASS Synthetische Evidence-ID, kein Hosteffekt"
+BELEG,Q5-P04,E17,T07-008,FINDING,T07-A26,FINDING Direkter restore ohne HTTP. Bewusster neuer Restore zulässig
+BELEG,Q5-P05,E17,T07-009,FINDING,T07-D17,FINDING Nur source_content_digest
+BELEG,Q5-P06,E17,T07-010 T07-011 T07-012 T07-013,FINDING,T07-R17a / T07-R17b / T07-R17c / T07-R17d,"PASS Eine direction, eigener pg_restore / FINDING Kein durch Restore verursachter Verlust / PASS Eine incomplete bleibt bis Entsorgung, keine Vollständigkeitsgarantie / PASS Dateikontrolle ohne SQL"
+BELEG,Q6-C24,E17,T07-014,FINDING,T07-C17,"FINDING CI-Werte, keine Auflösung echter Zugangsdaten"
+BELEG,Q6-D22,E17,T07-015,PASS,T07-S17-15,"PASS Nur Anleitung stimmt, Freigabeproblem P06"
+BELEG,Q1-R19,E26,T07-016,PASS,T07-A26,PASS Keine echte Launcherwirkung · P3 BLOCKED K08 siehe Bericht
+BELEG,Q1-R26,E26,T07-017 T07-018 T07-019 T07-020 T07-021 T07-022 T07-023,BLOCKED,T07-K26N / T07-K26Y / T07-K26D / T07-A26 / T07-F26-23,"PASS Geladenes Plugin, keine Deinstallation / PASS Nur Fixture / PASS Dispatch simuliert / PASS Stage ohne echten Operator / PASS Nur Control-Funktion / BLOCKED Kein freigegebenes Paar aus Nova, Operator und F1-Empfänger. Kein produktiver Start"
+BELEG,Q2-G18,E26,T07-024 T07-025,FINDING,T07-T26,"PASS Nur Adapter, keine Git-Profile / FINDING Kein Dispatch"
+BELEG,Q2-G22,E26,T07-026 T07-027,FINDING,T07-B26,PASS Isolierte Z16–17 · P3 BLOCKED K06 K08 siehe Bericht / FINDING Keine reale Buster-Quittung · P3 BLOCKED K06 K08 siehe Bericht
+BELEG,Q3-L02,E26,T07-028 T07-029 T07-103,BLOCKED,T07-K26W / T07-AR26-29 / T07-AR26s,"PASS Kein V1-Bestandsinventar · P3 BLOCKED K06 siehe Bericht / BLOCKED Keine gekoppelte Ausführung mit identischem Archiv, Auftrag und Empfänger · P3 BLOCKED K06 siehe Bericht / PASS Direkte SQL-Testfreigabe. Zwei Ziele und Autorisierung nicht nachgewiesen · P3 BLOCKED K06 siehe Bericht"
+BELEG,Q3-L03,E26,T07-030 T07-031,FINDING,T07-P26,FINDING Projektion ohne Modell · P3 BLOCKED K09 siehe Bericht / PASS Kein Widerruf in einem externen System · P3 BLOCKED K09 siehe Bericht
+BELEG,Q3-L08,E26,T07-032,FINDING,T07-X26,FINDING Keine dauerhafte Queue oder Statusprüfung · P3 BLOCKED K06 K08 siehe Bericht
+BELEG,Q3-L09,E26,T07-033,FINDING,T07-X26,FINDING Nur Diversity-Funktion · P3 BLOCKED K06 K09 siehe Bericht
+BELEG,Q3-L10,E26,T07-034,PASS,T07-R26,PASS Nur Repository. Keine API-Autorisierung · P3 BLOCKED K06 siehe Bericht
+BELEG,Q3-L11,E26,T07-035,FINDING,T07-T26,"FINDING Client mit Mapspeicher, keine partielle Serverlieferung bewiesen · P3 BLOCKED K10 siehe Bericht"
+BELEG,Q3-L23,E26,T07-036,PASS,T07-S26-36,PASS Wirksames NODE_ENV offen · P3 BLOCKED K04 K08 K12 siehe Bericht
+BELEG,Q3-L25,E26,T07-037,FINDING,T07-D29,"FINDING Renderer separat, kein Browserchart · P3 BLOCKED K09 siehe Bericht"
+BELEG,Q3-L26,E26,T07-038,FINDING,T07-D29,"FINDING Evaluator isoliert, Vollschema offen · P3 BLOCKED K09 siehe Bericht"
+BELEG,Q3-L28,E26,T07-039 T07-040,FINDING,T07-G26 / T07-R26,"FINDING Rechteabfrage in zurückgerollter Testtransaktion / PASS Lokaler Schlüssel, kein Controller"
+BELEG,Q3-L29,E26,T07-041,FINDING,T07-S26-41,"FINDING Zeitfenster statisch, kein realer Prozess"
+BELEG,Q3-L30,E26,T07-042,FINDING,T07-S26-42,FINDING Alias-Verbraucher und Liveantwort offen
+BELEG,Q3-L33,E26,T07-043,FINDING,T07-S26-43,FINDING Kein aktiver Browserlauf
+BELEG,Q3-L35,E26,T07-044,PASS,T07-A26,PASS Nur Konfigurationslader
+BELEG,Q3-P20,E26,T07-045 T07-104,PASS,T07-R26 / T07-AR26s,"PASS Nur revise, keine vollständige Designrunde / PASS Keine Diversity-Prüfung in diesem Repository-Test"
+BELEG,Q4-G30,E26,T07-046,PASS,T07-S26-46,PASS Ingestion-Erreichbarkeit offen · P3 BLOCKED K08 siehe Bericht
+BELEG,Q5-F06,E26,T07-047,PASS,T07-X26,PASS Keine Aussage über dauerhafte Worker-Effekte
+BELEG,Q5-P07,E26,T07-048,PASS,T07-R26,"PASS Neubewertung als Regelproblem L03, Offsetfrage offen"
+BELEG,Q5-P08,E26,T07-049 T07-050,FINDING,T07-W26 / T07-W26b,FINDING Kein Nachweis produktiver Schlüssel / FINDING Zustellung BLOCKED
+BELEG,Q5-P10,E26,T07-051,FINDING,T07-X26,FINDING Kein persistierter Toolerfolg · P3 BLOCKED K06 siehe Bericht
+BELEG,Q5-P11,E26,T07-052,FINDING,T07-T26,FINDING Lokale Reloadfunktion
+BELEG,Q6-C09,E26,T07-053,FINDING,T07-S26-53,FINDING Kein deploy.sh-Lauf
+BELEG,Q6-D04,E26,T07-054,FINDING,T07-L26,FINDING Nur HTML
+BELEG,Q6-D05,E26,T07-055 T07-056,FINDING,T07-L26 / T07-A26,"FINDING Nur HTML / PASS Feedback rejected, nicht vollständige Auswahl mit Dokument"
+BELEG,Q6-R20,E26,T07-057,FINDING,T07-X26,FINDING Queue nach Antwortverlust offen
+BELEG,Q6-R21,E26,T07-058,FINDING,T07-X26,FINDING Keine Modellwirkung
+BELEG,Q6-R22,E26,T07-059 T07-105,FINDING,T07-X26 / T07-AR26s,"FINDING Keine Livezustellung / PASS Direkter Agentenpfad mit Fence, kein Modell"
+BELEG,Q3-L05,E29,T07-060 T07-061 T07-062,FINDING,T07-P29 / T07-D29,"PASS Kein dauerhafter Adapterstore / FINDING Nur Spike / PASS Domain, kein Persistenzlauf"
+BELEG,Q3-L06,E29,T07-063 T07-064,FINDING,T07-P29,FINDING Keine echte Editoraktion / PASS Keine dauerhafte Ablage
+BELEG,Q3-L07,E29,T07-065 T07-095,PASS,T07-D29 / T07-J35s,"PASS Aktive Projektion. SQL separat A26 · P3 BLOCKED K09 siehe Bericht / PASS Repository separat, kein gemeinsamer Spike-Speicher · P3 BLOCKED K09 siehe Bericht"
+BELEG,Q3-L16,E29,T07-066,FINDING,T07-S29-66,FINDING Kein Root-Gesamtlauf
+BELEG,Q3-L17,E29,T07-067 T07-068 T07-069,FINDING,T07-M29,PASS Drei emulierte Grössen / FINDING Kein physisches Gerät / FINDING Synthetischer Speicherstand
+BELEG,Q3-L24,E29,T07-070,PASS,T07-A29,PASS SQL-Leser ohne Browser
+BELEG,Q3-L34,E29,T07-071,FINDING,T07-S29-71,FINDING Keine gemessene Netzlast
+BELEG,Q3-L36,E29,T07-072,FINDING,T07-S29-72,FINDING Kein UI-Retry gemessen
+BELEG,Q3-L38,E29,T07-073,FINDING,T07-S29-73,FINDING Keine solche Mutation behauptet
+BELEG,Q6-D26,E29,T07-074,FINDING,T07-M29,"FINDING Eigener Beobachter, keine visuelle Vollabnahme"
+BELEG,Q3-L18,E35,T07-075 T07-076 T07-077,FINDING,T07-R35c / T07-R35a / T07-R35b,"PASS Synthetische e1 und e1+e2 · P3 BLOCKED K04 siehe Bericht / FINDING Vektorreferenz, keine semantischen Labels · P3 BLOCKED K04 siehe Bericht / FINDING Kein festes Minimum vorgegeben · P3 BLOCKED K04 siehe Bericht"
+BELEG,Q3-L31,E35,T07-078 T07-079,FINDING,T07-C35 / T07-S35-79,PASS Normaler Verbindungsaufbau · P3 BLOCKED K07 K08 K10 K11 siehe Bericht / FINDING Restbestand bei tatsächlicher Unterbrechung ungemessen · P3 BLOCKED K07 K08 K10 K11 siehe Bericht
+BELEG,Q4-G10,E35,T07-080,PASS,T07-C35h,PASS Nur CI-Render
+BELEG,Q5-P09,E35,T07-081 T07-082,FINDING,T07-A26,"PASS Keine Modellqualität · P3 BLOCKED K06 K12 siehe Bericht / FINDING Direkte Suche, kein HTTP · P3 BLOCKED K06 K12 siehe Bericht"
+BELEG,Q6-D20,E35,T07-083,FINDING,T07-L26,FINDING HTML-String
+BELEG,Q3-L19,E36,T07-084 T07-085 T07-086 T07-087 T07-088 T07-089 T07-090 T07-096,FINDING,T07-V36 / T07-V36x-90 / T07-V36s,"PASS Nur eine Schaltfläche / FINDING 300 ms / FINDING Keine eindeutige Element-ID / FINDING Keine automatische Sitzungsbindung / FINDING Nur Demo / PASS Synthetisch aus Kind gesendet / BLOCKED A/B sequenziell geprüft. Zwei-Element-Probe benötigt passenden Verbraucher / PASS Studio-Brücke in Testframe, kein Reset-Vertrag"
+BELEG,Q5-E13,E36,T07-091 T07-092 T07-093,FINDING,T07-QA36 / T07-E36x-92 / T07-E36a,"FINDING Nur Mapper, keine Zustellung · P3 BLOCKED K07 K11 siehe Bericht / BLOCKED Separater Assetleser und Mapper belegen keine integrierte Preview · P3 BLOCKED K07 K11 siehe Bericht / PASS Lokales HTTP, kein Bilddecoder · P3 BLOCKED K07 K11 siehe Bericht"
+BELEG,Q6-D27,E36,T07-094,FINDING,T07-V36p,FINDING Nur Originaltest opaque preview renders
+ZUSATZ,S6-R6-F01,E17,T07-010 T07-011,FINDING,T07-R17a / T07-R17b,"PASS Eine direction, eigener pg_restore / FINDING Kein durch Restore verursachter Verlust"
+ZUSATZ,Q5/5,E17,T07-003 T07-009 T07-010 T07-011 T07-012 T07-013 T07-097 T07-098 T07-099,FINDING,T07-U17 / T07-D17 / T07-R17a / T07-R17b / T07-R17c / T07-R17d / T07-R17v1 / T07-R17v2 / T07-R17v3,"PASS Nur eingebetteter Rollenaufbau · P3 BLOCKED K09 K10 siehe Bericht / FINDING Nur source_content_digest / PASS Eine direction, eigener pg_restore / FINDING Kein durch Restore verursachter Verlust / PASS Eine incomplete bleibt bis Entsorgung, keine Vollständigkeitsgarantie / PASS Dateikontrolle ohne SQL / PASS Minimaldump / FINDING Minimaldump"
+ZUSATZ,Q6/Q6-D22,E17,T07-010 T07-011 T07-015,FINDING,T07-R17a / T07-R17b / T07-S17-15,"PASS Eine direction, eigener pg_restore / FINDING Kein durch Restore verursachter Verlust / PASS Nur Anleitung stimmt, Freigabeproblem P06"
+ZUSATZ,S2-A15-P014-F01,E26,T07-030 T07-031 T07-048,FINDING,T07-P26 / T07-R26,"FINDING Projektion ohne Modell · P3 BLOCKED K09 siehe Bericht / PASS Kein Widerruf in einem externen System · P3 BLOCKED K09 siehe Bericht / PASS Neubewertung als Regelproblem L03, Offsetfrage offen"
+ZUSATZ,S2-A20-P013-F01,E26,T07-100,FINDING,T07-N26-100,FINDING BLOCKED für effektiven Verkehr im Cluster
+ZUSATZ,Q2/P4-10,E26,T07-024 T07-025 T07-026 T07-027,FINDING,T07-T26 / T07-B26,"PASS Nur Adapter, keine Git-Profile / FINDING Kein Dispatch / PASS Isolierte Z16–17 · P3 BLOCKED K06 K08 siehe Bericht / FINDING Keine reale Buster-Quittung · P3 BLOCKED K06 K08 siehe Bericht"
+ZUSATZ,Q3/8,E26,T07-019 T07-024 T07-025 T07-029 T07-103 T07-104,FINDING,T07-K26D / T07-T26 / T07-AR26-29 / T07-AR26s,"PASS Dispatch simuliert / PASS Nur Adapter, keine Git-Profile / FINDING Kein Dispatch / BLOCKED Keine gekoppelte Ausführung mit identischem Archiv, Auftrag und Empfänger · P3 BLOCKED K06 siehe Bericht / PASS Direkte SQL-Testfreigabe. Zwei Ziele und Autorisierung nicht nachgewiesen · P3 BLOCKED K06 siehe Bericht / PASS Keine Diversity-Prüfung in diesem Repository-Test"
+ZUSATZ,Q6/Q6-D04,E26,T07-016 T07-054,FINDING,T07-A26 / T07-L26,PASS Keine echte Launcherwirkung · P3 BLOCKED K08 siehe Bericht / FINDING Nur HTML
+ZUSATZ,Q6/Q6-D05,E26,T07-055 T07-056,FINDING,T07-L26 / T07-A26,"FINDING Nur HTML / PASS Feedback rejected, nicht vollständige Auswahl mit Dokument"
+ZUSATZ,Kontrolle-Q3-L05,E29,T07-060,PASS,T07-P29,PASS Kein dauerhafter Adapterstore
+ZUSATZ,Q3/9,E35,T07-075 T07-101 T07-102,BLOCKED,T07-R35c / T07-J35x-101 / T07-J35s,"PASS Synthetische e1 und e1+e2 · P3 BLOCKED K04 siehe Bericht / BLOCKED Keine gemeinsame Transaktion zwischen Spike, Studio, Retrieval und Preview / PASS Dieselbe aktive Gegenprobe wie T07-095, separate Grenze des Folgeauftrags"
+ZUSATZ,Kontrolle-Q3-L19,E36,T07-084 T07-085 T07-086 T07-087 T07-088 T07-089,FINDING,T07-V36,PASS Nur eine Schaltfläche / FINDING 300 ms / FINDING Keine eindeutige Element-ID / FINDING Keine automatische Sitzungsbindung / FINDING Nur Demo / PASS Synthetisch aus Kind gesendet
