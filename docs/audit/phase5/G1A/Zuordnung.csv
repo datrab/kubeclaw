@@ -1,0 +1,298 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+Befund,Q003,G1A-B001,G1A-06,BELEGT,"Pflichtarbeit am Ergebnis abnehmen · Fehlende Coverage sperrt, nur ein belegter Defekt eröffnet Korrektur."
+Befund,Q004,G1A-B002,G1A-02,BELEGT,Fachkanten von Kapazität trennen · Unabhängige Projektmodule erreichen bei zwei Plätzen Peak zwei.
+Befund,Q005,G1A-B003,G1A-06,BELEGT,Pflichtarbeit am Ergebnis abnehmen · Hinweis und Skip zählen beide null bestandene Pflichtfälle.
+Befund,Q010,G1A-B004,G1A-03,VOR_ENTSCHEID,Version und Gültigkeit beim Replay sichern · Alte Graphen laden mit ursprünglicher Kodierung oder stoppen vor Dispatch.
+Befund,Q011,G1A-B005,G1A-03,VOR_ENTSCHEID,Version und Gültigkeit beim Replay sichern · Altimport verlangt explizite Wahl und meldet alle verworfenen Felder.
+Befund,Q012,G1A-B006,G1A-05,BELEGT,"Reparatur nach Ursache und Zuständigkeit wählen · Ein Dritter reproduziert den Fehler aus AC, Soll, Ist und gebundenem Beleg."
+Befund,Q014,G1A-B007,G1A-05,BELEGT,Reparatur nach Ursache und Zuständigkeit wählen · Kein Final- oder Sync-Fehler löst ohne Besitzer eine Buchung aus.
+Befund,Q018,G1A-B008,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Derselbe Plugincheck läuft einmal je identischem Eingabesatz.
+Befund,Q019,G1A-B009,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Imageinhalt und aktives Bundle sind getrennt ablesbar.
+Befund,Q020,G1A-B010,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein Schlüssel mit schliessender Klammer übersteht den Rundlauf.
+Befund,Q021,G1A-B011,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Jeder veröffentlichte Pflichtbefehl hat einen erreichbaren Einstieg.
+Befund,Q022,G1A-B012,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Observerlose Adapter bleiben mit Kennzeichnung sichtbar.
+Befund,Q023,G1A-B013,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Auch nach Emoji zeigt der Anker auf die richtige Zeile.
+Befund,Q024,G1A-B014,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Null Ergebnisse erfüllen keine Nachweispflicht.
+Befund,Q025,G1A-B015,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Abweichender Vorrang bleibt pro Verbraucher sichtbar.
+Befund,Q026,G1A-B016,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Veraltete semantische Bindungen sperren die betroffene Ausgabe.
+Befund,Q027,G1A-B017,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Syntaxcheck erzeugt keine Aufrufkante.
+Befund,Q028,G1A-B018,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Fallback erscheint genau einmal mit Aktivierungsbedingung.
+Befund,Q029,G1A-B019,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Individuelle Präfixe bleiben Optionen.
+Befund,Q030,G1A-B020,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein Hintergrundprozess verändert die Elternargumente nicht.
+Befund,Q031,G1A-B021,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Kompakte und ausführliche Flags ergeben denselben Default.
+Befund,Q032,G1A-B022,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Alias und Destrukturierung ergeben dieselbe CLI-Option.
+Befund,Q033,G1A-B023,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Unaufgelöste Symbole bleiben als Lücke sichtbar.
+Befund,Q034,G1A-B024,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Suchstart wird nie als Standardwert dokumentiert.
+Befund,Q035,G1A-B025,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Fehlendes Pflichtmanifest scheitert unabhängig vom Installationsstatus.
+Befund,Q036,G1A-B026,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Jede Programmreferenz passt zur gewählten Revision.
+Befund,Q037,G1A-B027,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Textoperatoren erzeugen dieselbe Route wie die Sollsyntax.
+Befund,S1-A03-P016-F01,G1A-B028,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Verschärfte Erweiterungsregel bleibt im erzeugten Schema wirksam.
+Befund,S1-A03-P005-F01,G1A-B029,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Beide Zeitparser entscheiden an jeder Sekundengrenze gleich.
+Befund,S1-A03-P006-F01,G1A-B030,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Ein erfasster Abschluss fehlt nie gleichzeitig.
+Befund,S1-A03-P003-F01,G1A-B031,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Dieselben Feldformen gelten im Typ und im Laufzeitleser.
+Befund,S1-A03-P003-F02,G1A-B032,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Eine erneute Zustellung behält dieselbe Ereignisidentität.
+Befund,S1-A04-P023-F01,G1A-B033,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Geteiltes UTF-8 liefert denselben Text wie ein Block.
+Befund,S1-A04-P023-F02,G1A-B034,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ungültiges Arbeitsverzeichnis liefert Ort und Operation.
+Befund,S1-A04-P023-F03,G1A-B035,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Der Katalog nennt effektive Auswahl und Stichprobenumfang.
+Befund,S1-A04-P011-F01,G1A-B036,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Fehlerhaftes JSON meldet die konkrete Konfigurationsdatei.
+Befund,S1-A04-P014-F01,G1A-B037,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Beide Pfadtrenner erreichen die eigentliche Installationsprüfung.
+Befund,S1-A07-P003-F01,G1A-B038,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Erst ein lesbarer Wait rechtfertigt Bereitschaft.
+Befund,S1-A07-P003-F02,G1A-B039,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Defekter Wait ist ohne Rohinhalt lokalisierbar.
+Befund,S1-A09-P010-F01,G1A-B040,G1A-09,ABNAHME,"Aktive Auswahl reproduzierbar prüfen · Leere Quelle scheitert, Kommentar allein bleibt wirkungslos."
+Befund,S1-A09-P006-F01,G1A-B041,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Fremder Fehlertext erscheint in keiner öffentlichen Antwort.
+Befund,S1-A09-P006-F02,G1A-B042,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Ein Start in ferner Zukunft bestätigt keine Bereitschaft.
+Befund,S1-A10-P001-F01,G1A-B043,G1A-07,BELEGT,Besitz bis zum Wirkungsende schützen · Verweigertes Signal führt zu genau einem kontrollierten Ende mit Restzustand.
+Befund,S1-A10-P001-F02,G1A-B044,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Zweites Cleanup bestätigt denselben Endzustand ohne verwaisten Besitzer.
+Befund,S1-A10-P001-F03,G1A-B045,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jedes ausgelieferte Modul erreicht den Grenztest.
+Befund,S1-A11-P018-F01,G1A-B046,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Leere Messvarianten verhindern eine positive Aussage.
+Befund,S1-A11-P007-F01,G1A-B047,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Abweichende Bytes oder Versuche sperren beide Speicherquittungen.
+Befund,S1-A11-P007-F02,G1A-B048,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Gescheiterter Kontextjob lässt betroffene Aussagen offen.
+Befund,S1-A11-P007-F03,G1A-B049,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Explizit leere Auswahl ergibt keine vollständige Prüfung.
+Befund,S1-A11-P014-F01,G1A-B050,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Rekursion allein beweist keine Weiterleitung.
+Befund,S1-A11-P014-F02,G1A-B051,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Unterschiedliche Gate-Ursachen erhalten verschiedene Codes.
+Befund,S2-A03-P004-F01,G1A-B052,G1A-06,BELEGT,"Pflichtarbeit am Ergebnis abnehmen · Frühere Modulrevision bleibt prüfbar, gemeinsame Abnahme bindet den Endstand."
+Befund,S2-A03-P004-F02,G1A-B053,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Run- und Mengenfehler nennen das jeweils falsche Feld.
+Befund,S2-A03-P009-F01,G1A-B054,G1A-06,BELEGT,Pflichtarbeit am Ergebnis abnehmen · Completed mit innerem Skip erfüllt null Pflichtfälle.
+Befund,S2-A03-P010-F01,G1A-B055,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Jede Planabweichung hat eine zuständige Prüfstelle je Vertrauensgrenze.
+Befund,S2-A03-P007-F01,G1A-B056,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Dokumentierter Testpfad startet den benannten Fall.
+Befund,S2-A03-P008-F01,G1A-B057,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jedes Beispielprofil ist in der passenden Auswahl auflösbar.
+Befund,S2-A03-P011-F01,G1A-B058,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Die Typprüfung erreicht Drahtformat und Resolver unter dem Pin.
+Befund,S2-A03-P013-F01,G1A-B059,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Dauer und Zeitpunkte passen innerhalb definierter Toleranz zusammen.
+Befund,S2-A03-P012-F01,G1A-B060,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · CPU in Bytes scheitert bereits am Produzenten.
+Befund,S2-A03-P012-F02,G1A-B061,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Die Anleitung führt zum tatsächlich verfügbaren Executor.
+Befund,S2-A04-P010-F01,G1A-B062,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Auch ein leerer Exportbereich verweist auf die Implementierung.
+Befund,S2-A04-P018-F01,G1A-B063,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Der angegebene SDK-Build findet die benötigten Typen ohne Umgebungshilfe.
+Befund,S2-A04-P026-F01,G1A-B064,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Schema und Aktivierung akzeptieren dieselben Ports und Fristen.
+Befund,S2-A04-P026-F02,G1A-B065,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein externer Testmarker fehlt in der gespeicherten Diagnose.
+Befund,S2-A04-P024-F01,G1A-B066,G1A-09,ABNAHME,"Aktive Auswahl reproduzierbar prüfen · Unterordner werden geprüft, Kommentare lösen keinen Befund aus."
+Befund,S2-A04-P024-F02,G1A-B067,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Fehlende Identitätsmarker beenden die Wartezeit kontrolliert.
+Befund,S2-A04-P019-F01,G1A-B068,G1A-05,BELEGT,"Reparatur nach Ursache und Zuständigkeit wählen · Ein blockierter Versuch bleibt als Historie lesbar, ohne eine Integration vorzutäuschen."
+Befund,S2-A04-P019-F02,G1A-B069,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Alle Teilnehmer akzeptieren dieselben Revisionsformate vor dem ersten Schreibzugriff.
+Befund,S2-A04-P021-F01,G1A-B070,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Manipulierter Digest scheitert gegen unabhängigen Sollwert.
+Befund,S2-A04-P026-F03,G1A-B071,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Die Gesamtfrist schliesst die Auflösung vor Transport ein.
+Befund,S2-A03-P009-F02,G1A-B072,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Jeder angenommene Plan passt in den daraus erzeugten Auftrag.
+Befund,S2-A07-P002-F01,G1A-B073,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Ein frischer Schlüssel löst nur einen nötigen Vorvergleich aus.
+Befund,S2-A07-P002-F02,G1A-B074,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Abbruch während Speicherung führt vor Retry zum Rücklesen.
+Befund,S2-A07-P002-F03,G1A-B075,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Fremdes Hüllenformat wird vor Verarbeitung abgelehnt.
+Befund,S2-A07-P006-F01,G1A-B076,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Fehlende und leere Version werden bewusst unterschieden oder einheitlich normalisiert.
+Befund,S2-A07-P006-F02,G1A-B077,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Doppelte und vertauschte Ereignisse ergeben einen erklärten Replayentscheid.
+Befund,S2-A09-P005-F01,G1A-B078,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Kein und mehrfacher Vorgänger sind getrennt diagnostizierbar.
+Befund,S2-A09-P001-F01,G1A-B079,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Alle gültigen Agentenbeispiele sind am Parser lesbar.
+Befund,S2-A09-P001-F02,G1A-B080,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Fehlender Dispatch ergibt keinen Vorwurf an die Modellantwort.
+Befund,S2-A10-P004-F01,G1A-B081,G1A-05,BELEGT,Reparatur nach Ursache und Zuständigkeit wählen · Abgeschlossener Transport mit fachlicher Blockade erhält den fehlenden Fall.
+Befund,S2-A11-P001-F01,G1A-B082,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Wartende Reviewer belegen keinen aktiven Rechenslot in der Anzeige.
+Befund,S2-A11-P001-F02,G1A-B083,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Fremdes Lebenszeichen schliesst keine Journallücke.
+Befund,S2-A11-P010-F01,G1A-B084,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Ersetzte Aliase gelten nur bei erneutem Identitätsnachweis als exakt.
+Befund,S2-A11-P013-F01,G1A-B085,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Jede ungeklärte Anforderung erzeugt einen offenen Eintrag.
+Befund,S2-A11-P013-F02,G1A-B086,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Gegenläufige Urteile bleiben unabhängig von der ID-Reihenfolge als Konflikt erhalten.
+Befund,S2-A11-P019-F01,G1A-B087,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Der Pflichtkorpus enthält ungeklärte und widersprüchliche Bewertungen.
+Befund,S3-A03-P002-F01,G1A-B088,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Saubere Generierung erzeugt auch die beanspruchte Deklaration.
+Befund,S3-A03-P018-F01,G1A-B089,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Ein zulässiges Erweiterungsfeld bleibt in der eingebetteten Projektion lesbar.
+Befund,S3-A03-P019-F01,G1A-B090,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Relative Nutzlastverweise lösen sich im tatsächlichen Schema-Register auf.
+Befund,S3-A03-P019-F02,G1A-B091,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Aktive Warnungen bleiben im Ereigniskatalog auffindbar.
+Befund,S3-A03-P014-F01,G1A-B092,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Duplizieren erzeugt auch ohne Vorgabe eine eindeutige neue Identität oder stoppt.
+Befund,S3-A03-P015-F01,G1A-B093,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Doppelte IDs scheitern vor jeder Referenzauflösung.
+Befund,S3-A03-P015-F02,G1A-B094,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Eine Liste ersetzt keine einzelne Richtung.
+Befund,S3-A04-P009-F01,G1A-B095,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Replay und Prozessgruppe haben dokumentierte Besitzer.
+Befund,S3-A04-P015-F01,G1A-B096,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Ein verspäteter Status beendet die Frist nicht rückwirkend erfolgreich.
+Befund,S3-A04-P027-F01,G1A-B097,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jeder Grenztest zählt unterschiedliche Quellen separat.
+Befund,S3-A04-P028-F01,G1A-B098,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Migrationsvorbehalt verlangt einen nachweisbaren Leser oder expliziten Archivstatus.
+Befund,S3-A04-P005-F01,G1A-B099,G1A-09,BELEGT,Aktive Auswahl reproduzierbar prüfen · Der gemeinsame Build emittiert das Demo-Plugin unter der gewählten TS-Version.
+Befund,S3-A04-P005-F02,G1A-B100,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jeder Berichtstest nutzt einen tatsächlich angebotenen Modus.
+Befund,S3-A04-P005-F03,G1A-B101,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Fehlender Compiler nennt Werkzeug und gescheiterte Operation.
+Befund,S3-A04-P006-F01,G1A-B102,G1A-09,BELEGT,Aktive Auswahl reproduzierbar prüfen · Inventarprüfung unterscheidet fehlende Referenz von geänderter Ausgabe.
+Befund,S3-A04-P006-F02,G1A-B103,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Eine interne Deklaration zählt ohne Export nicht als erreichbare Funktion.
+Befund,S3-A04-P006-F03,G1A-B104,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Manifeständerung aktualisiert die Auswahl auch bei gleichem Pfad.
+Befund,S3-A05-P006-F01,G1A-B105,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Eine Reservierung lässt Platz für die spätere Besitzbindung.
+Befund,S3-A06-P003-F01,G1A-B106,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Jede angenommene Frist ist im ausführenden Timer darstellbar.
+Befund,S3-A07-P001-F01,G1A-B107,G1A-01,BELEGT,Wirkung vor Wiederholung abgleichen · Zwei dauerhaft zu grosse Blobs verdrängen keinen gültigen kleinen Folgeauftrag.
+Befund,S3-A07-P001-F02,G1A-B108,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Nicht exakt darstellbare Ganzzahlen scheitern am Eingang.
+Befund,S3-A07-P001-F03,G1A-B109,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Eine unbekannte Operation erreicht die benannte Negativprüfung.
+Befund,S3-A08-P003-F01,G1A-B110,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Geänderte Definition beeinflusst den eingefrorenen Lauf nicht.
+Befund,S3-A08-P003-F02,G1A-B111,G1A-01,BELEGT,Wirkung vor Wiederholung abgleichen · Bestätigungsverlust nach Append erzeugt kein zweites Ende.
+Befund,S3-A08-P003-F03,G1A-B112,G1A-09,BELEGT,Aktive Auswahl reproduzierbar prüfen · Unterstützte Laufzeit erreicht den Approval-Adapter vor fachlichem Urteil.
+Befund,S3-A09-P003-F01,G1A-B113,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Fehlendes Sync-Feld bleibt von einer echten leeren Änderung unterscheidbar.
+Befund,S3-A09-P007-F01,G1A-B114,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Wiederholte Publikation behält Wait-ID und ursprüngliche Frist.
+Befund,S3-A09-P007-F02,G1A-B115,G1A-04,ABNAHME,Freigaben und offene Fragen erhalten · Eine Zustimmung zu Findings verlangt nachvollziehbar einen Grund.
+Befund,S3-A09-P013-F01,G1A-B116,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Import und Wiederaufnahme haben getrennt erklärte Versionen.
+Befund,S3-A09-P013-F02,G1A-B117,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Jede empfohlene Suite wählt die dokumentierten Provider.
+Befund,S3-A10-P002-F01,G1A-B118,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Abweichende Git-Defaults ändern den erwarteten Testbaum nicht.
+Befund,S3-A10-P002-F02,G1A-B119,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Ein Fehler nach Teiländerung meldet den erreichten Stand.
+Befund,S3-A10-P002-F03,G1A-B120,G1A-07,BELEGT,Besitz bis zum Wirkungsende schützen · Der Git-Grenztest endet mit kontrollierter Diagnose auch bei Signalfehler.
+Befund,S3-A11-P003-F01,G1A-B121,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Priorität muss ein gültiger Einzelwert sein.
+Befund,S3-A11-P003-F02,G1A-B122,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Unlesbarer Beleg bleibt von defektem Bericht unterscheidbar.
+Befund,S3-A11-P005-F01,G1A-B123,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Unbekannte Overrides brechen vor der Auswahl ab.
+Befund,S3-A11-P005-F02,G1A-B124,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein neuer Leser kann das semantische Versionspaar bestimmen.
+Befund,S3-A11-P017-F01,G1A-B125,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Null passende Kindtests stoppen die Recovery-Prüfung.
+Befund,S3-A11-P009-F01,G1A-B126,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Notwendiger Wurzelkontext erreicht die Auswahl.
+Befund,S3-A11-P009-F02,G1A-B127,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Go-Tests zählen nicht als Produktivänderungen.
+Befund,S3-A11-P009-F03,G1A-B128,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Nach Fristablauf bleibt eine unbestätigte Wirkung offen.
+Befund,S4-A03-P020-F01,G1A-B129,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Bruchteile sind für Stückzahlen unzulässig.
+Befund,S4-A03-P021-F01,G1A-B130,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Eine Anfrage trägt schon die später benötigte nichtleere Identität.
+Befund,S4-A03-P022-F01,G1A-B131,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Ein Zustandswechsel benötigt Ziel und aussagekräftigen Grund.
+Befund,S4-A03-P023-F01,G1A-B132,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Zähler sind nichtnegativ und jeder Produzent ist identifizierbar.
+Befund,S4-A04-P002-F01,G1A-B133,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Jede Ergebnisform gehört eindeutig zu einer Vertragsvariante.
+Befund,S4-A04-P022-F01,G1A-B134,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Rollenpaket und verfügbare Installationsarten sind getrennt benannt.
+Befund,S4-A04-P013-F01,G1A-B135,G1A-01,BELEGT,Wirkung vor Wiederholung abgleichen · Ein falsch typisiertes ACK entfernt keinen offenen Eintrag.
+Befund,S4-A04-P013-F02,G1A-B136,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Konfigurierte Snapshotgrösse bleibt auch im Leser darstellbar.
+Befund,S4-A04-P013-F03,G1A-B137,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Der Migrationstest misst den aktiven Besitzer der Funktion.
+Befund,S4-A04-P013-F04,G1A-B138,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Kompaktierung ist mit ihrer tatsächlichen Grenze beschrieben.
+Befund,S4-A04-P008-F01,G1A-B139,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Abbruch darf keine gleichzeitige Migration auslösen.
+Befund,S4-A04-P002-F02,G1A-B140,G1A-09,BELEGT,Aktive Auswahl reproduzierbar prüfen · Der installierte Generator erreicht den Bytevergleich unter der effektiven Auflösung.
+Befund,S4-A05-P004-F01,G1A-B141,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Jede Fristprobe weist den erreichten Auslöser eindeutig nach.
+Befund,S4-A06-P002-F01,G1A-B142,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Doppelte oder unbekannte Optionen starten null Aufträge.
+Befund,S4-A06-P002-F02,G1A-B143,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Erfolg setzt einen vollständig lesbaren Auditbeleg voraus.
+Befund,S4-A06-P002-F03,G1A-B144,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Die Plattform lehnt Fristen ausserhalb des Timerbereichs ab.
+Befund,S4-A07-P004-F01,G1A-B145,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Beide Sperradapter entscheiden gleiche TTL-Grenzfälle gleich.
+Befund,S4-A07-P004-F02,G1A-B146,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Besitzverlust nach Rückkehr erzwingt Wirkungsabgleich.
+Befund,S4-A08-P001-F01,G1A-B147,G1A-07,BELEGT,Besitz bis zum Wirkungsende schützen · Ein nicht kooperierender Adapter blockiert den Abbruch höchstens bis zur vereinbarten Grenze.
+Befund,S4-A08-P001-F02,G1A-B148,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Jeder Fähigkeitshinweis erreicht den aktiven Vertrag.
+Befund,S4-A09-P004-F01,G1A-B149,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Unbekannte Zitate bleiben auch neben gültigen Markern unzulässig.
+Befund,S4-A09-P004-F02,G1A-B150,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Lesefehler und fehlgeschlagene Ausführung bleiben getrennt.
+Befund,S4-A09-P004-F03,G1A-B151,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Beide Writer benutzen dieselbe Bundle-Regel.
+Befund,S4-A09-P008-F01,G1A-B152,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Die Prüfauswahl deckt die tatsächlich gebauten Dateien.
+Befund,S4-A09-P008-F02,G1A-B153,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jede aktivierbare Registrierung erhält einen geprüften Eintrag.
+Befund,S4-A09-P011-F01,G1A-B154,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Falsche Schreibquittung verhindert Summary-Erfolg.
+Befund,S4-A09-P011-F02,G1A-B155,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Wiederholte Lesevorgänge belasten dasselbe Gesamtbudget.
+Befund,S4-A09-P011-F03,G1A-B156,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Fehlende und mehrdeutige Belege nennen verschiedene nächste Prüfungen.
+Befund,S4-A10-P003-F01,G1A-B157,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Eine Integritätsregel hat eine definierte Quelle für SDK und Adapter.
+Befund,S4-A10-P003-F02,G1A-B158,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Dispatchfehler und leere fachliche Begründung sind getrennt sichtbar.
+Befund,S4-A11-P015-F01,G1A-B159,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Verblindete Kontrollen liefern dieselbe Qualitätsentscheidung.
+Befund,S4-A11-P015-F02,G1A-B160,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Ohne Varianten entsteht kein bestandener Qualitätslauf.
+Befund,S4-A11-P015-F03,G1A-B161,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Der Test meldet jede Abweichung von der aktiven Policy.
+Befund,S4-A11-P008-F01,G1A-B162,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Gespeicherter und zurückgegebener Wert bleiben nach Replay identisch.
+Befund,S4-A11-P008-F02,G1A-B163,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Die Reparaturklasse bleibt bei anderer Formulierung stabil.
+Befund,S4-A11-P008-F03,G1A-B164,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein ausgelassener Kandidat hat einen erklärten Grund.
+Befund,S4-A11-P004-F01,G1A-B165,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Geänderte Wirkung wird auch bei gleichem Text erkannt.
+Befund,S4-A11-P004-F02,G1A-B166,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Lesefehler wird vor Inhaltsvalidierung unterschieden.
+Befund,S4-A11-P006-F01,G1A-B167,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Ein fehlerhafter Job zählt genau einmal.
+Befund,S4-A11-P006-F02,G1A-B168,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Unterbrechung erhält das letzte gute Ergebnis und räumt temporäre Daten auf.
+Befund,S5-A03-P024-F01,G1A-B169,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Ein Agentenabschluss ist Auftrag und Ergebnis zuordenbar.
+Befund,S5-A03-P024-F02,G1A-B170,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Die Negativprobe variiert genau ein Pflichtfeld.
+Befund,S5-A03-P025-F01,G1A-B171,G1A-04,ABNAHME,Freigaben und offene Fragen erhalten · Ohne Wahl entsteht keine gültige Zustimmung.
+Befund,S5-A03-P025-F02,G1A-B172,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Metadaten bleiben innerhalb der veröffentlichten Grenze.
+Befund,S5-A03-P027-F01,G1A-B173,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Jeder Statuswechsel benennt einen zulässigen Folgezustand.
+Befund,S5-A03-P027-F02,G1A-B174,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Diagnosen geben keine fremden vertraulichen Felder aus.
+Befund,S5-A03-P028-F01,G1A-B175,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Ein Qualitätsurteil benötigt einen zugeordneten Prüfbeleg.
+Befund,S5-A03-P028-F02,G1A-B176,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Jeder Kindaufruf endet innerhalb eines überwachten Zeitfensters.
+Befund,S5-A03-P028-F03,G1A-B177,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Alle benötigten Schemas sind im gewählten Register kompilierbar.
+Befund,S5-A03-P026-F01,G1A-B178,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Eine leere Projektion reicht nicht zum Wiederanlauf.
+Befund,S5-A03-P026-F02,G1A-B179,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Eine Eskalation enthält Ursache oder expliziten Klärungsbedarf.
+Befund,S5-A04-P025-F01,G1A-B180,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Oberhalb des Timerlimits erfolgt kein Start.
+Befund,S5-A04-P025-F02,G1A-B181,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein unveränderter Stand wird nicht als Weiterleitung diagnostiziert.
+Befund,S5-A04-P025-F03,G1A-B182,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Zwei verschiedene Dateien werden je einmal geprüft.
+Befund,S5-A04-P007-F01,G1A-B183,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Fehlende Pflichtwurzel verhindert eine vollständige Prüfung.
+Befund,S5-A04-P016-F01,G1A-B184,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Gleiche Paketbytes ergeben unabhängig vom Trenner denselben Digest.
+Befund,S5-A04-P016-F02,G1A-B185,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Die getestete Registrierungsmenge entspricht der aktivierten Auswahl.
+Befund,S5-A04-P017-F01,G1A-B186,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein fehlendes Arbeitsverzeichnis bleibt beim Importkind erkennbar.
+Befund,S5-A05-P005-F01,G1A-B187,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Der ursprüngliche Speicherfehler bleibt nach Flush diagnostizierbar.
+Befund,S5-A06-P001-F01,G1A-B188,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Ein dokumentierter Alias erreicht genau einen CLI-Aufruf.
+Befund,S5-A06-P001-F02,G1A-B189,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Beide Einstiege treffen bei gleichen Optionen dieselbe Startentscheidung.
+Befund,S5-A07-P005-F01,G1A-B190,G1A-03,BELEGT,Version und Gültigkeit beim Replay sichern · Nach Entwertung erscheint kein alter Fakt erneut als gültig.
+Befund,S5-A07-P005-F02,G1A-B191,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Budgetende und Fehlerklasse stimmen in Vertrag und Entscheidung überein.
+Befund,S5-A08-P002-F01,G1A-B192,G1A-07,BELEGT,"Besitz bis zum Wirkungsende schützen · Solange ein Geschwister schreiben kann, übernimmt kein zweiter Besitzer."
+Befund,S5-A08-P002-F02,G1A-B193,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Die freigegebene Runtime importiert das Register ohne vorzeitigen Abbruch.
+Befund,S5-A09-P009-F01,G1A-B194,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Schreibfehler führt zur Speicherdiagnose statt zur fachlichen Ablehnung.
+Befund,S5-A09-P009-F02,G1A-B195,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Eine Modulregel wird vor und nach Import identisch entschieden.
+Befund,S5-A09-P014-F01,G1A-B196,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Selbstkanten und ungültige Reihenfolge scheitern vor Ausführung.
+Befund,S5-A09-P014-F02,G1A-B197,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Veraltete Optionen wirken nur bei explizitem Import.
+Befund,S5-A09-P014-F03,G1A-B198,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Wachsende Modulzahl erfordert keine erneute Gesamterfassung je Knoten.
+Befund,S5-A09-P015-F01,G1A-B199,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jede ausgelieferte Deklaration hat einen Build-Leser.
+Befund,S5-A09-P014-F04,G1A-B200,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ungültiges Modul nennt die Feldposition.
+Befund,S5-A09-P009-F03,G1A-B201,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Die Startfrist umfasst die tatsächlich nötige Adapteraktivierung.
+Befund,S5-A10-P005-F01,G1A-B202,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Die Anleitung nennt die direkten Aufrufer der Revisionsauswahl.
+Befund,S5-A10-P005-F02,G1A-B203,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Die Frist gilt über alle Git-Aufrufe gemeinsam.
+Befund,S5-A10-P005-F03,G1A-B204,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Jede Prüfung erfasst genau die vorgesehenen Einstiege.
+Befund,S5-A10-P005-F04,G1A-B205,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Nur die geforderte Form der Git-Referenz erreicht den Leser.
+Befund,S5-A11-P002-F01,G1A-B206,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Beide Scanner beachten ein Gesamtlimit.
+Befund,S5-A11-P002-F02,G1A-B207,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Unlesbare und fremde Identitäten bleiben unterscheidbar.
+Befund,S5-A11-P002-F03,G1A-B208,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Jede belastbare Laufmessung trägt Run und Versuch.
+Befund,S5-A11-P016-F01,G1A-B209,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Die Gegenprobe permutiert mindestens zwei verschiedene Elemente.
+Befund,S5-A11-P016-F02,G1A-B210,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Der reguläre Testweg führt den Pflichtfall nachweisbar aus.
+Befund,S5-A11-P016-F03,G1A-B211,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Nach Wiederaufnahme entspricht der gelesene Wert der bestätigten Ausgabe.
+Befund,S5-A11-P012-F01,G1A-B212,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Ein Array kann keine einzelne Laufzeitangabe ersetzen.
+Befund,S5-A11-P012-F02,G1A-B213,G1A-08,ABNAHME,Eingabe beim Verbraucher eindeutig auslegen · Textgrenzen erhalten vollständige Unicode-Zeichen.
+Befund,S5-A11-P012-F03,G1A-B214,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Diagnose benennt das tatsächlich überschrittene Limit.
+Befund,S5-A11-P012-F04,G1A-B215,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Die Anleitung erklärt die aktive v3-Auswahl vollständig.
+Befund,S5-A11-P011-F01,G1A-B216,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Widersprüchliche Blockerzähler sperren den Abschluss.
+Befund,S5-A11-P011-F02,G1A-B217,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Der gemeldete Grenzwert entspricht dem tatsächlich angewandten Budget.
+Befund,S5-A11-P011-F03,G1A-B218,G1A-07,ABNAHME,Besitz bis zum Wirkungsende schützen · Reservierungen und ausgeführte Modellaufrufe werden getrennt gezählt.
+Befund,S5-A13-P016-F01,G1A-B219,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Die Wurzelprüfung hat eine verfügbare und versionierte Vergleichsbasis.
+Befund,S6-N01,G1A-B220,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Nach konkurrierender Installation ist genau ein veröffentlichter Stand lesbar.
+BELEG,Q1-A01,G1A-Q001,G1A-03,BELEGT,Version und Gültigkeit beim Replay sichern · Unbekannte Schalter dürfen keine alternative Startart auslösen. Die Projektweiche und der Core prüfen unterschiedlich streng.
+BELEG,Q1-A03,G1A-Q002,G1A-02,BELEGT,Fachkanten von Kapazität trennen · Import muss dieselben Zyklusregeln wie der Compiler anwenden. Eine vorhandene eigene ID ist kein gültiger Vorgänger.
+BELEG,Q1-A06,G1A-Q003,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Schweregrad muss skalar sein. String-Konversion macht die Entscheidung typabhängig mehrdeutig.
+BELEG,Q1-A07,G1A-Q004,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Ein Publikationsfehler darf die Frist nicht verschieben. Der neue Zeitwert verändert gerade die verglichene Anfrage.
+BELEG,Q1-A08,G1A-Q005,G1A-04,BELEGT,"Freigaben und offene Fragen erhalten · Zustimmung braucht Bericht, Grund und gültiges Subjekt. T7–9 schützen den Quellstand, die Anleitung deckt den Grund nicht vollständig."
+BELEG,Q1-A11,G1A-Q006,G1A-03,ABNAHME,"Version und Gültigkeit beim Replay sichern · Gespeicherter Modus hat Vorrang. C05 schützt den gesamten Graphen, B09/B10 lassen geänderte Teilaufträge und verspätete Antworten offen."
+BELEG,Q1-G01,G1A-Q007,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Jedes geplante Gate braucht einen Besitzer. Die frühe Ablehnung verhindert Dispatch und lässt F1 offen.
+BELEG,Q1-G02,G1A-Q008,G1A-02,ABNAHME,"Fachkanten von Kapazität trennen · B darf ohne fachliche Kante beginnen. C04 erzeugt dennoch test-a als Vorgänger, B06 erlaubt keine Lastprognose."
+BELEG,Q1-G03,G1A-Q009,G1A-02,ABNAHME,"Fachkanten von Kapazität trennen · Forge 03 darf mit Test 02 überlappen. Die HTTP-Kante erlaubt das, B15 misst keinen echten Workerstart."
+BELEG,Q1-G04,G1A-Q010,G1A-09,ABNAHME,Aktive Auswahl reproduzierbar prüfen · Fehlende Zuständigkeit muss vor dem ersten Start auffallen. Die Vorauflösung schützt vor Teilstarts.
+BELEG,Q1-G05,G1A-Q011,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Erst alle Eltern geben einen Nachfolger frei. Ready und Zyklusprüfung schützen den regulären Graphen.
+BELEG,Q1-G06,G1A-Q012,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Das Ziel muss vor der ersten Korrektur bekannt sein. Die Strukturprüfung begrenzt Aufträge, sagt keine Versuchszahl voraus."
+BELEG,Q1-G07,G1A-Q013,G1A-04,BELEGT,"Freigaben und offene Fragen erhalten · Ein fehlender Fakt muss eine Entscheidung anhalten. R15 startet Sync wie R13, anders als R14. Die spätere Quellprüfung bleibt eigenständig."
+BELEG,Q1-G08,G1A-Q014,G1A-03,ABNAHME,"Version und Gültigkeit beim Replay sichern · Nur derselbe gespeicherte Graph darf fortsetzen. G6 sperrt Änderungen, G5 und G7 unterscheiden offene und bestätigte Eltern."
+BELEG,Q1-G09,G1A-Q015,G1A-02,ABNAHME,"Fachkanten von Kapazität trennen · Gleiches Angebot braucht dieselbe Auswahl. G3/G4 ändern die ersten Slots trotz identischem Digest, die Kostenfolge bleibt offen."
+BELEG,Q1-G10,G1A-Q016,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Ein freier Platz soll unabhängige Arbeit aufnehmen. Die Gruppenbarriere wartet auf den langsamsten Teilnehmer.
+BELEG,Q1-R03,G1A-Q017,G1A-03,BELEGT,Version und Gültigkeit beim Replay sichern · Ein gespeicherter Wait muss am Einstieg erkennbar sein. Eine eigene CLI-Exitklasse lässt sich daraus nicht ableiten.
+BELEG,Q1-R04,G1A-Q018,G1A-04,ABNAHME,"Freigaben und offene Fragen erhalten · Gültige Signale gelten nur für den aktuellen Wait. R17/R18 sperren falsche und alte Signale, L2 rettet die bestätigte Auflösung."
+BELEG,Q1-R13,G1A-Q019,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Eine identische Freigabe darf keine zweite Sonderausführung eröffnen. Der Inhaltsvergleich begrenzt das Ziel.
+BELEG,Q1-R14,G1A-Q020,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Ohne Deklaration und Budget darf sich kein Nachfolger ändern. Die Prüfung geht der Projektion voraus.
+BELEG,Q1-R15,G1A-Q021,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Abbruch muss wiederholbar bleiben. Ein gleichzeitiges Upgrade wird ausgeschlossen.
+BELEG,Q1-R21,G1A-Q022,G1A-06,ABNAHME,Pflichtarbeit am Ergebnis abnehmen · Ein terminaler Lauf braucht noch einen sachlichen Abschlussbeleg. Die Summary prüft zusätzliche Voraussetzungen.
+BELEG,Q2-F15,G1A-Q023,G1A-06,BELEGT,Pflichtarbeit am Ergebnis abnehmen · Ein Negativtest muss am erwarteten Fehler scheitern. Ein beliebiger fehlerhafter Prozess genügt dem Test bereits.
+BELEG,Q2-G37,G1A-Q024,G1A-06,ABNAHME,"Pflichtarbeit am Ergebnis abnehmen · Der Abschluss muss seinen Geltungsbereich erhalten. Die CLI trennt Demo und Technik, B01 isoliert keinen fehlenden zweiten Beleg."
+BELEG,Q3-L01,G1A-Q025,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Ein erneuter Zustellversuch muss denselben Wait nutzen. Eine neu berechnete Ablaufzeit unterläuft das auch ohne echte Zustellung.
+BELEG,Q3-P04,G1A-Q026,G1A-03,VOR_ENTSCHEID,"Version und Gültigkeit beim Replay sichern · Gespeicherte Selektoren müssen reproduzierbare Manifestbytes liefern. R12 schützt gegen leere Eingabe, R22 erreicht den Vergleich nicht."
+BELEG,Q3-R29,G1A-Q027,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Ein historischer Modus erlaubt keinen beliebigen Austausch aktiver Eingaben. C05 trennt unveränderten Stand und vier Abweichungen.
+BELEG,Q5-C03,G1A-Q028,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Eine Controllerquittung darf erst nach eindeutig zugeordneter Entscheidung gelten. Wiederzustellung des Umschlags belegt nur Transport.
+BELEG,Q5-F05,G1A-Q029,G1A-04,ABNAHME,"Freigaben und offene Fragen erhalten · Nach Timeout darf es nur einen offenen Wait geben. T4–6 zeigen Konflikt und zweite Anlage, B14 verbindet dies nicht mit C08."
+BELEG,Q5-R10,G1A-Q030,G1A-03,BELEGT,Version und Gültigkeit beim Replay sichern · Bereitschaft muss die gespeicherten Werte erfassen. Die Hülle allein schützt den nächsten Leser nicht.
+BELEG,Q5-R11,G1A-Q031,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Eine rechtzeitig gespeicherte Entscheidung darf nach Frist nicht ungeklärt verschwinden. Die Zeitprüfung liegt vor der Ergänzung.
+BELEG,Q5-R12,G1A-Q032,G1A-04,VOR_ENTSCHEID,Freigaben und offene Fragen erhalten · Vor neuer Wirkung muss der aktuelle Aussteller berechtigt sein. Lokaler Replayvergleich lässt den Widerruf am Host unentschieden.
+BELEG,Q5-R14,G1A-Q033,G1A-07,BELEGT,Besitz bis zum Wirkungsende schützen · Eine abgewiesene Gruppe darf keinen zweiten Schreiber freigeben. Die erste Ablehnung bestätigt kein Geschwisterende.
+BELEG,Q6-C03,G1A-Q034,G1A-03,BELEGT,Version und Gültigkeit beim Replay sichern · Mehrfachoptionen dürfen keinen impliziten Modus wählen. Letzter Wert im Core und Ablehnung im Projekt divergieren.
+BELEG,Q6-D14,G1A-Q035,G1A-10,ABNAHME,Entscheidungen am Leser erklären · Ein Beobachter muss das Lint-Ergebnis unabhängig sehen. Das lokale Beispiel leistet dies nur für den eigenen Pfad.
+BELEG,Q6-R16,G1A-Q036,G1A-04,BELEGT,Freigaben und offene Fragen erhalten · Ein ungültiger Schweregrad muss eindeutig diagnostiziert werden. Konversion und Sammelfehler verdecken den Auslöser.
+FALL,E01,G1A-Q037,G1A-06,ABNAHME,"Pflichtarbeit am Ergebnis abnehmen · Zwei Fälle am selben Commit sind nötig. C02 erreicht keinen Dispatch, C01 zeigt zusätzlich verschiedene Eingaben trotz gleichbleibendem Image."
+FALL,E03,G1A-Q038,G1A-02,ABNAHME,"Fachkanten von Kapazität trennen · A und B dürfen gleichzeitig laufen, C wartet auf beide. C09 belegt die Schleife, C04 widerlegt dieselbe Freiheit im Projekt."
+FALL,E04,G1A-Q039,G1A-03,ABNAHME,"Version und Gültigkeit beim Replay sichern · A darf nur bei gleichen Eingaben weitergelten. C05 weist Änderungen zurück, H2 zeigt daneben verlorenen Klärungsbedarf."
+FALL,E05,G1A-Q040,G1A-04,ABNAHME,"Freigaben und offene Fragen erhalten · Freigabe gilt einmal für den aktuellen Stand. C08 gelingt lokal, T5/T6 zeigen getrennt den Konflikt bei Zustellverlust."
+ZUSATZ,A08-P003/K08,G1A-Q041,G1A-04,ABNAHME,"Freigaben und offene Fragen erhalten · Nur der gültige Aussteller darf den Wait auflösen. T1 grenzt lokal ein, T2 stoppt früher und T3 hinterlässt zwei Waits."
+ZUSATZ,A09-P012/K09,G1A-Q042,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Gemessene Überlappung braucht auch einen passenden Projektgraphen. Die Timer in C09 ersetzen keine Ressourcenmessung.
+ZUSATZ,Q004,G1A-Q043,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Dieselbe Modulmenge soll dieselben fachlichen Kanten haben. Die beiden Erzeuger geben verschiedene Reihenfolgen vor.
+ZUSATZ,Q015,G1A-Q044,G1A-08,BELEGT,Eingabe beim Verbraucher eindeutig auslegen · Semantisch gleiches YAML muss dieselbe Auswahl liefern. C01b–d trennen Port und Marker von der unabhängigen Imagebindung.
+ZUSATZ,Q1/AC-Q1-P4-02,G1A-Q045,G1A-03,ABNAHME,"Version und Gültigkeit beim Replay sichern · Nach Entwertung darf kein verspätetes Ende alte Fakten aktivieren. G1/G2 erreichen dies als Zwischenzustand, B16 lässt den vollständigen Lauf offen."
+ZUSATZ,Q1/AC-Q1-P4-03,G1A-Q046,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Nur betroffene Ergebnisse verlieren bei Vertragswechsel ihre Gültigkeit. Globale Zurückweisung belegt diese Funktion noch nicht.
+ZUSATZ,Q1/AC-Q1-P4-06,G1A-Q047,G1A-04,ABNAHME,"Freigaben und offene Fragen erhalten · Ein anderer Entscheid muss gesperrt bleiben. F11 erkennt den Konflikt, der gekoppelte Prism-Weg fehlt."
+ZUSATZ,Q1/AC-Q1-P4-08,G1A-Q048,G1A-02,ABNAHME,Fachkanten von Kapazität trennen · Gleiche Freiplätze erfordern eine festgelegte Priorität. Der sprachabhängige Vergleich ändert die Auswahl ohne neue Graphversion.
+ZUSATZ,S2-A11-P013-F01,G1A-Q049,G1A-04,BELEGT,"Freigaben und offene Fragen erhalten · Ungeklärt oder verletzt bleibt sichtbar. H2/H3 verlieren den Fall trotz erfolgreicher ID-Prüfung, H4 erkennt einen fehlenden Job."
+ZUSATZ,S2-A11-P013-F02,G1A-Q050,G1A-04,BELEGT,"Freigaben und offene Fragen erhalten · Gegensätzliche Urteile erzwingen Klärung. H5–7 zeigen, wie die Sortierung eine Seite verwirft."
+ZUSATZ,S3-A08-P003-F03,G1A-Q051,G1A-09,BELEGT,Aktive Auswahl reproduzierbar prüfen · Vor der Ausstellerprobe muss der Adapter laufen. C06 und T2 scheitern bereits beim Import unter Node 26.
+BELEG,Q1-A09,G1A-Q052,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Gemischte Sync-Ergebnisse brauchen ein erklärtes Ziel. Erfolgreiche Schritte ersetzen weder eine deklarierte Reparatur noch den gemischten Abbruchbeleg.
+BELEG,Q1-G11,G1A-Q053,G1A-01,VOR_ENTSCHEID,"Wirkung vor Wiederholung abgleichen · Zwei Schreiber dürfen denselben Parent nicht unkontrolliert fortschreiben. Replay und Ablehnung sind lokal belegt, konkurrierende Übergabe fehlt."
+BELEG,Q1-G13,G1A-Q054,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Der Verursacher bleibt bei vertauschter Reihenfolge gleich. Die Zieldeklaration wechselt, der Versuch stoppt vor Dispatch."
+BELEG,Q1-G14,G1A-Q055,G1A-03,ABNAHME,Version und Gültigkeit beim Replay sichern · Nur die echte Abhängigkeitsmenge darf verfallen. Diamond erhält den unabhängigen Zweig.
+BELEG,Q1-R06,G1A-Q056,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Ein beschäftigtes Ziel darf sich nicht ändern. Busy sperrt, Diamond entwertet bei zulässiger Kante."
+BELEG,Q1-R08,G1A-Q057,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Der K12-Widerspruch bleibt bestehen. Nach Zusatzorder führt failed zu blocked. Die direkten Guards belegen keinen echten veralteten Aussteller im Journal.
+BELEG,Q1-R09,G1A-Q058,G1A-06,BELEGT,"Pflichtarbeit am Ergebnis abnehmen · Fehlender Nachweis darf keine Produktkorrektur begründen. Missing und Defect fallen zusammen, Tool wird separat blockiert."
+BELEG,Q1-R10,G1A-Q059,G1A-05,BELEGT,"Reparatur nach Ursache und Zuständigkeit wählen · Jede erlaubte Korrektur braucht ein Ziel. FinalTest, FinalLint und Blueprint stoppen vor der Buchung."
+BELEG,Q1-R11,G1A-Q060,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Der Besitzer muss der Ursache folgen. Die Treiberreihenfolge wählt das letzte Modul, eine falsche tatsächliche Ausführung ist offen."
+BELEG,Q2-F04,G1A-Q061,G1A-01,ABNAHME,"Wirkung vor Wiederholung abgleichen · Nur eine gepinnte Quelle darf integriert werden. Move stoppt, MergeReplay findet A, die Revisionsbreite bleibt inkompatibel."
+BELEG,Q2-F08,G1A-Q062,G1A-01,BELEGT,"Wirkung vor Wiederholung abgleichen · Die Buchung muss der dauerhaften Wirkung entsprechen. Das Journal bleibt begrenzt, Kill und Delay erzeugen dennoch je zwei Commits."
+BELEG,Q2-G14,G1A-Q063,G1A-01,ABNAHME,"Wirkung vor Wiederholung abgleichen · Ein freigegebener Zusatzauftrag darf höchstens eine Wirkung haben. Die Budgetkontrollen bestehen, die direkte Git-Fixture widerlegt die Ableitung."
+BELEG,Q3-P18,G1A-Q064,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Ein wiederholter Auftrag darf keine neue Buchung erzeugen. Verschiedene Aufträge zählen separat, Restart erhält die Zusatzorder."
+BELEG,Q5-R05,G1A-Q065,G1A-01,BELEGT,"Wirkung vor Wiederholung abgleichen · Derselbe logische Effekt muss den Schlüssel behalten. StateSame dedupliziert, StateNew legt erneut an."
+BELEG,Q5-X04,G1A-Q066,G1A-01,BELEGT,"Wirkung vor Wiederholung abgleichen · Antwortverlust nach Commit darf den Zielbaum nicht erneut ändern. Control bleibt einmalig, Kill und Delay schreiben zweimal."
+BELEG,Q6-R05,G1A-Q067,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Reparaturbelege müssen auch nach Restart zum selben Auftrag führen. Evidence bindet Referenzen, EvidenceRetry zählt keine Agentenstarts."
+FALL,E06,G1A-Q068,G1A-01,ABNAHME,"Wirkung vor Wiederholung abgleichen · Genau eine Zieländerung ist am Empfänger zu zählen. Direkte Commits wiederholen sich, der bekannte Merge bleibt einmalig."
+ZUSATZ,A07-P005/K08,G1A-Q069,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Eine Zusatzfreigabe bindet Historie, Aussteller und Digest. Direkte Ablehnung reicht nicht für den kombinierten Journalfall."
+ZUSATZ,Q006,G1A-Q070,G1A-05,BELEGT,Reparatur nach Ursache und Zuständigkeit wählen · Die aktive Grenze gilt pro Kategorie und zusätzlich modulweit. Der deaktivierte Text sagt die Zahl der Starts nicht voraus.
+ZUSATZ,Q007,G1A-Q071,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Ein Fehler in A bleibt bei Reihenfolge AB und BA in A. Das deklarierte Ziel wechselt, bevor ein Worker startet."
+ZUSATZ,Q014,G1A-Q072,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Finale und Blueprint-Korrekturen benötigen eine deklarierte Zuständigkeit. Alle drei Direktfälle scheitern beim Reduzieren.
+ZUSATZ,Q1/AC-Q1-P4-04,G1A-Q073,G1A-05,ABNAHME,Reparatur nach Ursache und Zuständigkeit wählen · Ein gemeinsames Gate muss die Ursache vor Auswahl nachweisen. Letztes Modul und fehlende Coverage erfüllen das nicht.
+ZUSATZ,Q1/AC-Q1-P4-05,G1A-Q074,G1A-01,ABNAHME,Wirkung vor Wiederholung abgleichen · Ein wiedererkannter Merge und ein neuer Quellstand brauchen verschiedene Entscheidungen. Der ungebundene Pfad integriert zusätzlich B.
+ZUSATZ,Q2/P4-07,G1A-Q075,G1A-06,ABNAHME,"Pflichtarbeit am Ergebnis abnehmen · Nur fachlicher Defekt rechtfertigt Reparatur. Ausführungsfehler blockieren, fehlende Abdeckung löst dennoch request_fix aus."
+ZUSATZ,S2-A04-P019-F01,G1A-Q076,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Blockierte Historie ist kein integrierter Kandidat. Dasselbe Subjekt sperrt, ein anderes erreicht Dispatch, echter Besitzwechsel bleibt offen."
+ZUSATZ,S2-A10-P004-F01,G1A-Q077,G1A-05,ABNAHME,"Reparatur nach Ursache und Zuständigkeit wählen · Die fachliche Ursache muss beim Empfänger ankommen. Ready gelingt, blocked wird bei completed zum Formfehler. Neuvergabe bleibt offen."

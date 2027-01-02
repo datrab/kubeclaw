@@ -1,0 +1,242 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+BELEG,Q1-A04,G1B-P001,G1B-02,ABNAHME,Review · Pflichtdateien und Modulhinweise vor der 128er-Grenze gemeinsam zählen
+BELEG,Q1-A05,G1B-P002,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach Antwortverlust genau einen lesbaren Preflight vor Dispatch nachweisen
+BELEG,Q1-A10,G1B-P003,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Gleiche blockierte Quelle wiedererkennen und nur geänderte Quelle neu beurteilen
+BELEG,Q1-R02,G1B-P004,G1B-04,ABNAHME,Fehlerzuordnung · Speicherfehler nach Pluginerfolg gesondert zuordnen
+BELEG,Q1-R12,G1B-P005,G1B-03,ABNAHME,Pflichtabdeckung · Leere Pflichtdateiliste explizit behandeln und ohne Ziel keine Reparatur auslösen
+BELEG,Q1-R17,G1B-P006,G1B-02,ABNAHME,"Review · Unveränderte Einheit bei neuer Aufteilung wiederverwenden, geänderte neu prüfen"
+BELEG,Q1-R27,G1B-P007,G1B-07,BELEGT,Wiederanlauf und Grenzen · Ohne wirksame Wait-Identität kein Resume zulassen
+BELEG,Q1-R28,G1B-P008,G1B-04,ABNAHME,Fehlerzuordnung · Unlesbaren und inhaltlich falschen Report getrennt diagnostizieren
+BELEG,Q1-R29,G1B-P009,G1B-04,ABNAHME,Fehlerzuordnung · Fehler vor Modellantwort nicht der Antwortqualität zuschreiben
+BELEG,Q1-R30,G1B-P010,G1B-05,ABNAHME,Policy und Lint · Abgelaufene Standardbaseline auch bei anderer Projektwahl vor Toolstart erkennen
+BELEG,Q1-R35,G1B-P011,G1B-02,BELEGT,Review · Berichtserfolg und offene bestätigte Befunde getrennt ausweisen
+BELEG,Q1-R36,G1B-P012,G1B-02,BELEGT,Review · Akzeptierten Restbefund mit Quittung erhalten und defekte Quittung sperren
+BELEG,Q1-R39,G1B-P013,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Ohne Abschlussbericht und geklärten Besitzer keinen terminalen Erfolg bestätigen
+BELEG,Q2-B14,G1B-P014,G1B-03,ABNAHME,Pflichtabdeckung · Pflichtknoten ohne Attempt darf keinen positiven Plan begründen
+BELEG,Q2-B18,G1B-P015,G1B-01,ABNAHME,Wirkungsnachweis · Fremde Run-ID trotz passendem Szenario abweisen
+BELEG,Q2-B28,G1B-P016,G1B-01,ABNAHME,Wirkungsnachweis · unhealthy bei exakt gefordertem healthy ablehnen und Timeout getrennt halten
+BELEG,Q2-F02,G1B-P017,G1B-01,ABNAHME,"Wirkungsnachweis · Bei abweichendem Head keine Integration, unterstützte Revisionsbreite durchgängig prüfen"
+BELEG,Q2-F03,G1B-P018,G1B-04,ABNAHME,Fehlerzuordnung · Fachliche Blockade trotz abgeschlossener Übergabe erhalten
+BELEG,Q2-F05,G1B-P019,G1B-02,ABNAHME,Review · Identische Kontextnachfrage bei einem und mehreren Teilen gleich behandeln
+BELEG,Q2-F06,G1B-P020,G1B-02,ABNAHME,Review · NaN statt Zahl bei formal gültigem Echo-Urteil unabhängig erkennen
+BELEG,Q2-F07,G1B-P021,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach erstem Write das vollständige Review- und Gate-Paar desselben Versuchs beim Empfänger bestätigen
+BELEG,Q2-F09,G1B-P022,G1B-02,ABNAHME,Review · Konflikt in beiden Reihenfolgen sperren und ungeprüfte Pflicht offen halten
+BELEG,Q2-F10,G1B-P023,G1B-02,ABNAHME,Review · Nach Neustart nur tatsächlich veränderte Einheiten erneut beauftragen
+BELEG,Q2-F11,G1B-P024,G1B-01,ABNAHME,Wirkungsnachweis · Versuch 1 mit Nummer 99 vor Backlogübernahme zurückweisen
+BELEG,Q2-F12,G1B-P025,G1B-02,ABNAHME,Review · Falschen Prioritätstyp ablehnen und bei überschrittenem Berichtsbudget begrenzt abbrechen
+BELEG,Q2-F14,G1B-P026,G1B-07,ABNAHME,"Wiederanlauf und Grenzen · Vor Übernahme Identität, Lease und vollständiges Kindende bestätigen"
+BELEG,Q2-F19,G1B-P027,G1B-08,ABNAHME,"Vertragsprüfung · Gültige kanonische Fixture bis zum letzten Vertragsaufruf prüfen, vorzeitigen Abbruch ausweisen"
+BELEG,Q2-G04,G1B-P028,G1B-03,ABNAHME,Pflichtabdeckung · Nur explizit erlaubte Auslassung als optional behandeln
+BELEG,Q2-G05,G1B-P029,G1B-03,ABNAHME,Pflichtabdeckung · completed mit ausgelassenem Ergebnis vor der Coverage sperren
+BELEG,Q2-G06,G1B-P030,G1B-03,ABNAHME,Pflichtabdeckung · Skip und Warnung als eigene Zustände bis zur Agenteneingabe erhalten
+BELEG,Q2-G07,G1B-P031,G1B-05,ABNAHME,Policy und Lint · Wirksame Standard- und HTTP-Ausnahmen beidseits des Stichtags getrennt prüfen
+BELEG,Q2-G08,G1B-P032,G1B-05,ABNAHME,Policy und Lint · Leeren Bericht gegen Pflichtinventar bereits in der Stage sperren
+BELEG,Q2-G09,G1B-P033,G1B-04,ABNAHME,"Fehlerzuordnung · Fehlenden optionalen Pfad, falsches COPY und EIO drei verschiedenen Zuständen zuweisen"
+BELEG,Q2-G15,G1B-P034,G1B-04,ABNAHME,Fehlerzuordnung · Fehlendes finales Reparaturziel vor Budgetbuchung mit Empfängerdiagnose sperren
+BELEG,Q2-G17,G1B-P035,G1B-03,ABNAHME,Pflichtabdeckung · Ohne ausgeführte Pflichtfälle keinen erfolgreichen Run abschliessen
+BELEG,Q2-G23,G1B-P036,G1B-01,ABNAHME,"Wirkungsnachweis · Fremdes Szenario, fremder Lauf und unerlaubtes Ende müssen auch einzeln sperren"
+BELEG,Q2-G25,G1B-P037,G1B-05,ABNAHME,Policy und Lint · Vor Prune aktive Version und vollständigen aktuellen Bericht prüfen
+BELEG,Q2-G26,G1B-P038,G1B-05,ABNAHME,Policy und Lint · Abgelaufene Ausnahme vor Übernahme sperren und vorherige Version erhalten
+BELEG,Q2-G27,G1B-P039,G1B-05,ABNAHME,Policy und Lint · Objekt statt Liste bei Exit 0 als Formfehler behandeln
+BELEG,Q2-G28,G1B-P040,G1B-05,ABNAHME,Policy und Lint · TRACE und GET mit fehlenden oder ungültigen Antworten erkennen
+BELEG,Q2-G29,G1B-P041,G1B-05,ABNAHME,Policy und Lint · Dienstproben nur bei entsprechender Betriebszusage fordern
+BELEG,Q2-G35,G1B-P042,G1B-02,ABNAHME,Review · Echten relativen Import erkennen und blosse Textnennung ausschliessen
+BELEG,Q3-P06,G1B-P043,G1B-01,ABNAHME,Wirkungsnachweis · Bei blockierter Quelle eindeutigen Fortschrittsbeleg statt fiktivem Commit verlangen
+BELEG,Q3-P11,G1B-P044,G1B-08,BELEGT,Vertragsprüfung · Ohne eindeutigen Adapter keine implizite Ersatzwahl zulassen
+BELEG,Q3-P14,G1B-P045,G1B-08,ABNAHME,Vertragsprüfung · Eigenen ausgegebenen Klammerpfad mit beiden Lesern zurücklesen
+BELEG,Q3-R11,G1B-P046,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Unter demselben Bytebudget in beiden Lesern dieselbe sichere Pfadentscheidung verlangen
+BELEG,Q3-R21,G1B-P047,G1B-04,ABNAHME,Fehlerzuordnung · Für denselben ungültigen Plan im Job genau eine korrelierbare Diagnose liefern
+BELEG,Q3-R25,G1B-P048,G1B-02,BELEGT,Review · Passendes Bundle in beiden Lesern akzeptieren und vertauschtes in beiden sperren
+BELEG,Q3-R26,G1B-P049,G1B-08,BELEGT,"Vertragsprüfung · Einzel- und Arraymodul gleich validieren, nach Feldänderung zweiten Generate ohne Diff verlangen"
+BELEG,Q4-G23,G1B-P050,G1B-05,ABNAHME,Policy und Lint · Referenziertes Pack auf leerem Ziel nachweisen und Ablauf separat erkennen
+BELEG,Q5-B06,G1B-P051,G1B-01,ABNAHME,Wirkungsnachweis · Alten Bericht trotz formal korrektem Digest vom aktuellen Versuch ausschliessen
+BELEG,Q5-F01,G1B-P052,G1B-04,ABNAHME,"Fehlerzuordnung · Transportabbruch und ungültige Completion getrennt melden, Cleanup nachlesen"
+BELEG,Q5-F02,G1B-P053,G1B-07,BELEGT,Wiederanlauf und Grenzen · Nach Prozessende mit gleichem Wirkungsschlüssel genau ein Bundle und einen Report lesen
+BELEG,Q5-F03,G1B-P054,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Defektes Journal von nachweislich fremdem unterscheiden und Neuanlage verhindern
+BELEG,Q5-F04,G1B-P055,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Ohne finalReport darf succeeded keinen vollständigen Bericht bestätigen
+BELEG,Q5-R21,G1B-P056,G1B-03,ABNAHME,Pflichtabdeckung · Fehlenden Versuch bis in die persistierte Entscheidung sichtbar halten
+BELEG,Q6-C11,G1B-P057,G1B-05,BELEGT,"Policy und Lint · Fehlenden Operanden, technischen Abbruch und Regelfund unterscheidbar ausgeben"
+BELEG,Q6-D19,G1B-P058,G1B-05,BELEGT,Policy und Lint · Dokumentierten Stichtag gegen den UTC-Vergleich prüfen
+BELEG,Q6-R04,G1B-P059,G1B-01,ABNAHME,Wirkungsnachweis · Forge-Eigenaussage ohne extern geprüfte Wirkung nicht freigeben
+BELEG,Q6-R07,G1B-P060,G1B-02,ABNAHME,Review · Identischen Inhalt nur einmal übermitteln und effektiven Empfang separat prüfen
+BELEG,Q6-R08,G1B-P061,G1B-02,ABNAHME,Review · Zulässige Rückfrage vor weiterem Dispatch unabhängig von der Stückelung behandeln
+BELEG,Q6-R09,G1B-P062,G1B-02,BELEGT,"Review · Gleiche Bindung wiederverwenden, bei Head- oder Sollwechsel keine alte Bestätigung übernehmen"
+BELEG,Q6-R10,G1B-P063,G1B-02,ABNAHME,Review · Verletzte und ungeprüfte Pflicht auch ohne Vorschlag getrennt offenhalten
+BELEG,Q6-R11,G1B-P064,G1B-02,BELEGT,Review · Fehlende Antwort auf erwarteten Vorschlag als unvollständige Verifikation erhalten
+BELEG,Q6-R12,G1B-P065,G1B-02,BELEGT,Review · Backlog nur mit gültiger Quittung für den aktuellen Befund anerkennen
+BELEG,Q6-R14,G1B-P066,G1B-03,ABNAHME,Pflichtabdeckung · Advisory und Skip auch nach erneuter Zustellung getrennt darstellen
+BELEG,Q6-R23,G1B-P067,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach fachlicher Blockade gleiche Eingabe ohne doppelte Wirkung korrekt wiederaufnehmen
+Befund,Q001,G1B-P068,G1B-05,ABNAHME,"Policy und Lint · Standard am 04.11. laden, am 05.11. UTC vor jedem Tool sperren und HTTP separat bewerten"
+Befund,Q040,G1B-P069,G1B-06,ABNAHME,Designentscheidung · Nach Änderung auf 17 muss das nächste Projekt weiterhin Breite 390 erhalten
+Befund,S1-A12-P002-F01,G1B-P070,G1B-04,ABNAHME,Fehlerzuordnung · Ungültige Eingabe darf nur sicheren Fehlercode und Phase ausgeben
+Befund,S1-A12-P002-F02,G1B-P071,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Signal während Start muss spätere Arbeit verhindern
+Befund,S1-A12-P002-F03,G1B-P072,G1B-08,ABNAHME,Vertragsprüfung · Fremden Test nur im zuständigen Paket entdecken und genau einmal ausführen
+Befund,S1-A12-P005-F01,G1B-P073,G1B-01,ABNAHME,Wirkungsnachweis · Bei Ready mit Digest B statt erwartetem A Ziel ablehnen und tatsächliche Identität ausweisen
+Befund,S1-A12-P005-F02,G1B-P074,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Verlorene Apply-Antwort vor erneuter Lease-Anlage über Besitzer abgleichen
+Befund,S1-A12-P005-F03,G1B-P075,G1B-04,ABNAHME,Fehlerzuordnung · Unbekannten Diagnosestatus als Vertragsfehler erhalten
+Befund,S1-A12-P005-F04,G1B-P076,G1B-08,ABNAHME,Vertragsprüfung · Provider intern umbenennen und Engine gegen den öffentlichen Vertrag bauen
+Befund,S1-A12-P009-F01,G1B-P077,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nicht eintretendes Signal muss den Test innerhalb der vereinbarten Frist beenden
+Befund,S1-A12-P009-F02,G1B-P078,G1B-04,ABNAHME,Fehlerzuordnung · Bei anderem Fehlercode Ursachendifferenz und unerreichte Folgeprüfungen ausweisen
+Befund,S1-A13-P005-F01,G1B-P079,G1B-03,BELEGT,"Pflichtabdeckung · LF=2 bei nur einem DA-Eintrag sperren, konsistente 1/1 akzeptieren"
+Befund,S1-A13-P005-F02,G1B-P080,G1B-07,ABNAHME,Wiederanlauf und Grenzen · LCOV über Limit vor vollständigem Lesen und Hashen stoppen
+Befund,S1-A13-P007-F01,G1B-P081,G1B-03,BELEGT,"Pflichtabdeckung · Vorhandenes test.xml plus leeren Prozess abweisen, frischen Versuch mit eigenem Fall akzeptieren"
+Befund,S1-A13-P007-F02,G1B-P082,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Fremde Zieldatei nach fehlgeschlagenem Kopieren bytegleich vorfinden
+Befund,S1-A13-P007-F03,G1B-P083,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Überbudgetierte Ausgabe schon während des Prozesses begrenzen
+Befund,S1-A13-P007-F04,G1B-P084,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Mehrbytezeichen an der UTF-8-Grenze in Host und Provider gleich zählen
+Befund,S1-A13-P007-F05,G1B-P085,G1B-04,ABNAHME,Fehlerzuordnung · Fehlendes Pflicht-XML als Belegfehler mit Fallbezug melden
+Befund,S1-A13-P007-F06,G1B-P086,G1B-08,ABNAHME,Vertragsprüfung · Dokumentierte und tatsächlich ergänzte Variablennamen ohne Werte vergleichen
+Befund,S1-A13-P014-F01,G1B-P087,G1B-03,ABNAHME,Pflichtabdeckung · Unvollständigen Headervergleich vor Übergabe ablehnen
+Befund,S1-A13-P014-F02,G1B-P088,G1B-03,ABNAHME,Pflichtabdeckung · Zwei Funde derselben Prüfung dürfen keine zweite Ausführung erzeugen
+Befund,S1-A13-P017-F01,G1B-P089,G1B-01,ABNAHME,Wirkungsnachweis · Unvollständige Übergabe ohne Identität und Zeit vor Erfolg sperren
+Befund,S1-A13-P017-F02,G1B-P090,G1B-08,ABNAHME,Vertragsprüfung · Bei fehlender Baseline Providerprüfung als unerreicht führen
+Befund,S1-A14-P001-F01,G1B-P091,G1B-05,BELEGT,"Policy und Lint · Auf frischem Volume jede Packreferenz per Digest auflösen, fehlendes Pack separat sperren"
+Befund,S1-A14-P001-F02,G1B-P092,G1B-05,ABNAHME,Policy und Lint · Semantisch gleiche exportierte und lokale Funktion gegen dieselbe Disziplinregel prüfen
+Befund,S1-A14-P004-F01,G1B-P093,G1B-08,ABNAHME,Vertragsprüfung · Test und emittierten Build separat nachweisen
+Befund,S1-A15-P007-F01,G1B-P094,G1B-06,ABNAHME,Designentscheidung · Nur geänderte Ansichtsschlüssel dürfen keine zusätzliche Designrichtung ergeben
+Befund,S1-A15-P009-F01,G1B-P095,G1B-06,ABNAHME,Designentscheidung · Unbekannte Operation ohne Veröffentlichung zurückweisen
+Befund,S1-A15-P012-F01,G1B-P096,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Auf hängende Toolantwort mit Frist und begrenztem Puffer reagieren
+Befund,S1-A15-P012-F02,G1B-P097,G1B-06,ABNAHME,Designentscheidung · HTTP 200 mit Nicht-JSON ohne Commitbestätigung lassen
+Befund,S1-A15-P012-F03,G1B-P098,G1B-08,ABNAHME,Vertragsprüfung · Chat-Aufruf aus der aktuellen Toolliste reproduzieren
+Befund,S1-A15-P017-F01,G1B-P099,G1B-06,ABNAHME,Designentscheidung · Im nativen Profil wirksamen Korpusprovider identifizieren und Testdoppel getrennt ausweisen
+Befund,S1-A15-P018-F01,G1B-P100,G1B-06,ABNAHME,Designentscheidung · Prompt und v1-Profil nach 180 Tagen bei gleicher Evidenz vergleichen
+Befund,S1-A15-P018-F02,G1B-P101,G1B-04,ABNAHME,Fehlerzuordnung · Ungültigen Port vor Workerstart diagnostizieren
+Befund,S1-A15-P030-F01,G1B-P102,G1B-08,ABNAHME,Vertragsprüfung · Usage-Pfad aus sauberem Checkout auflösen
+Befund,S2-A12-P007-F01,G1B-P103,G1B-04,ABNAHME,Fehlerzuordnung · Bei gleichem gültigem Request Speicherausfall dem Speicher zuordnen
+Befund,S2-A12-P007-F02,G1B-P104,G1B-04,BELEGT,Fehlerzuordnung · Ein errored und ein failed müssen in zwei getrennten Ursachenzählern ankommen
+Befund,S2-A12-P008-F01,G1B-P105,G1B-07,ABNAHME,"Wiederanlauf und Grenzen · Eine Task verwerfen und die zweite spät abschliessen, keine Fixture nach dem Cleanup übrig lassen"
+Befund,S2-A12-P008-F02,G1B-P106,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach storeResult-Fehler ohne bestätigte Nichtwirkung null neue Workerstarts
+Befund,S2-A12-P015-F01,G1B-P107,G1B-08,ABNAHME,"Vertragsprüfung · Emit mit TS5011 trotz sieben JS-Dateien sperren, nur erfolgreichen frischen Build akzeptieren"
+Befund,S2-A13-P002-F01,G1B-P108,G1B-01,BELEGT,"Wirkungsnachweis · HTTP 500 ohne Soll blockieren, bei Soll 200 fachlich verwerfen und 200 positiv kontrollieren"
+Befund,S2-A13-P002-F02,G1B-P109,G1B-03,ABNAHME,Pflichtabdeckung · WebSocket mit HTTP-Erwartung bereits im Schema ablehnen
+Befund,S2-A13-P003-F01,G1B-P110,G1B-03,BELEGT,"Pflichtabdeckung · Null ausgewertete Axe-Regeln dürfen die Pflicht nicht erfüllen, passende Regel positiv kontrollieren"
+Befund,S2-A13-P010-F01,G1B-P111,G1B-04,BELEGT,Fehlerzuordnung · Lease-Ausfall und echte Readiness-Verletzung verschieden zustellen
+Befund,S2-A13-P010-F02,G1B-P112,G1B-08,ABNAHME,Vertragsprüfung · Positive Testmeldung erst nach der letzten erfolgreichen Assertion ausgeben
+Befund,S2-A14-P005-F01,G1B-P113,G1B-05,BELEGT,"Policy und Lint · Hadolint-Objekt bei Exit 0 als Formatfehler abweisen, gültige Liste auswerten"
+Befund,S2-A14-P007-F01,G1B-P114,G1B-05,BELEGT,"Policy und Lint · TRACE ohne Felder und GET mit Array als responses beanstanden, gültiges GET annehmen"
+Befund,S2-A14-P007-F02,G1B-P115,G1B-05,ABNAHME,Policy und Lint · Genehmigung in der Zukunft am Prüftag zurückweisen
+Befund,S2-A15-P014-F01,G1B-P116,G1B-06,ABNAHME,"Designentscheidung · Unverändertes v1-Gewicht an Tag 0, 180 und 360 verlangen, explizite Rücknahme wirksam machen"
+Befund,S2-A15-P014-F02,G1B-P117,G1B-06,ABNAHME,Designentscheidung · Bei verschiedenen Zeitzonen nach Zeitpunkt statt Text sortieren
+Befund,S2-A15-P016-F01,G1B-P118,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach Stoppsignal keine neue Arbeit beanspruchen
+Befund,S2-A15-P016-F02,G1B-P119,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Hängenden Ergebnisaufruf mit Frist und Antwortlimit beenden
+Befund,S2-A15-P016-F03,G1B-P120,G1B-04,ABNAHME,Fehlerzuordnung · Control-Ausfall trotz gültiger Eingabe als Dienstfehler melden
+Befund,S2-A15-P023-F01,G1B-P121,G1B-06,ABNAHME,Designentscheidung · Jede angebotene Blockänderung speichern und nach erneutem Öffnen vergleichen
+Befund,S2-A15-P028-F01,G1B-P122,G1B-06,ABNAHME,Designentscheidung · Für jeden Katalogtyp die eigene gerenderte Ausgabe separat prüfen
+Befund,S3-A12-P001-F01,G1B-P123,G1B-08,ABNAHME,Vertragsprüfung · Dieselbe öffentliche Funktion über Quelle und Bundle mit gleichem Ergebnis erreichen
+Befund,S3-A12-P010-F01,G1B-P124,G1B-03,ABNAHME,"Pflichtabdeckung · Pflicht-Skip ohne Versuch auch ohne beigefügte Coverage sperren, optionalen Skip ausweisen"
+Befund,S3-A12-P010-F02,G1B-P125,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach POST und 404 zuerst bestehende Wirkung abgleichen
+Befund,S3-A12-P010-F03,G1B-P126,G1B-08,ABNAHME,Vertragsprüfung · Geerbten Namen und tatsächlichen eigenen Eintrag getrennt behandeln
+Befund,S3-A12-P010-F04,G1B-P127,G1B-07,ABNAHME,"Wiederanlauf und Grenzen · Zu grosse Frist vor Planung ablehnen, keinen Soforttimeout zulassen"
+Befund,S3-A12-P011-F01,G1B-P128,G1B-04,ABNAHME,Fehlerzuordnung · Unbekannten Zugriffsmodus vor Verbindungsaufbau zurückweisen
+Befund,S3-A12-P011-F02,G1B-P129,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Archivgrenze vor Dispatch mit Ausführungsgrenze abgleichen
+Befund,S3-A13-P008-F01,G1B-P130,G1B-01,ABNAHME,Wirkungsnachweis · Bei Soll healthy muss unhealthy scheitern
+Befund,S3-A13-P008-F02,G1B-P131,G1B-04,ABNAHME,Fehlerzuordnung · Zeitüberschreitung und falschen Antworttext getrennt melden
+Befund,S3-A13-P009-F01,G1B-P132,G1B-03,BELEGT,Pflichtabdeckung · Suite mit failures=1 und nur erfolgreichem Detail als inkonsistent sperren
+Befund,S3-A13-P009-F02,G1B-P133,G1B-03,ABNAHME,Pflichtabdeckung · Gekürzte Anzeige darf das Prüfergebnis des vollständigen Texts nicht verändern
+Befund,S3-A13-P009-F03,G1B-P134,G1B-04,ABNAHME,Fehlerzuordnung · Ungültige Fundzeile ohne erfundene Zeilennummer melden
+Befund,S3-A13-P012-F01,G1B-P135,G1B-03,BELEGT,Pflichtabdeckung · 30. Februar verwerfen und ein astrales Zeichen bei maxLength 1 akzeptieren
+Befund,S3-A13-P012-F02,G1B-P136,G1B-03,ABNAHME,Pflichtabdeckung · Nur Cleanup ohne Hauptoperation darf keine Pflichtabdeckung erzeugen
+Befund,S3-A13-P012-F03,G1B-P137,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Zu grosse Eingabedatei vor vollständiger Pufferung zurückweisen
+Befund,S3-A13-P015-F01,G1B-P138,G1B-01,ABNAHME,Wirkungsnachweis · Beleg vor und nach Runtime-Übergabe auf vollständige Identität vergleichen
+Befund,S3-A13-P015-F02,G1B-P139,G1B-08,ABNAHME,Vertragsprüfung · Freshness-Test in den tatsächlich geprüften Typumfang aufnehmen
+Befund,S3-A14-P003-F01,G1B-P140,G1B-08,ABNAHME,Vertragsprüfung · Beispiel unverändert gegen aktuelle Eingabeversion validieren
+Befund,S3-A14-P003-F02,G1B-P141,G1B-05,ABNAHME,Policy und Lint · Optional fehlenden Pfad von erfolgreich verglichenem COPY trennen
+Befund,S3-A14-P003-F03,G1B-P142,G1B-04,ABNAHME,"Fehlerzuordnung · EIO blockiert technisch, falsches COPY geht an den Featurebesitzer"
+Befund,S3-A14-P009-F01,G1B-P143,G1B-05,ABNAHME,Policy und Lint · Leeren Bericht bei erwarteter Werkzeugliste auch am Stage-Eingang sperren
+Befund,S3-A14-P009-F02,G1B-P144,G1B-04,ABNAHME,Fehlerzuordnung · Ursprungsfehler und sekundären Cleanupfehler beide erhalten
+Befund,S3-A15-P010-F01,G1B-P145,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Bei fehlendem Recovery-Ziel keine Bereitschaft quittieren
+Befund,S3-A15-P019-F01,G1B-P146,G1B-06,ABNAHME,Designentscheidung · Readiness und Kapazität am selben zugelassenen Probeaufruf vergleichen
+Befund,S3-A15-P020-F01,G1B-P147,G1B-06,ABNAHME,Designentscheidung · Nach Migration die neue Spalte über den Verbraucher lesen
+Befund,S3-A15-P024-F01,G1B-P148,G1B-06,ABNAHME,Designentscheidung · Neben POST auch andere schreibende Methoden im Lesetest erkennen
+Befund,S3-A15-P025-F01,G1B-P149,G1B-06,ABNAHME,Designentscheidung · Fremde Requests dürfen den Startnachweis nicht erfüllen
+Befund,S3-A15-P026-F01,G1B-P150,G1B-06,ABNAHME,Designentscheidung · Gewechselten Baseline-Digest und Revisionskonflikt separat erkennen
+Befund,S3-A15-P026-F02,G1B-P151,G1B-08,ABNAHME,Vertragsprüfung · Import eines Helfers darf keine vier zusätzlichen Tests registrieren
+Befund,S4-A12-P006-F01,G1B-P152,G1B-07,ABNAHME,"Wiederanlauf und Grenzen · Bei passed und failed=1 Readiness verweigern, konsistenten Fall bestätigen"
+Befund,S4-A12-P006-F02,G1B-P153,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach Startfehler keine verwaisten Snapshots zurücklassen
+Befund,S4-A12-P006-F03,G1B-P154,G1B-04,ABNAHME,Fehlerzuordnung · Fehlercode und Operation über RPC erhalten
+Befund,S4-A12-P006-F04,G1B-P155,G1B-08,ABNAHME,Vertragsprüfung · Capability an allen Auswahlstellen mit gleicher Policy zulassen oder ablehnen
+Befund,S4-A12-P006-F05,G1B-P156,G1B-07,ABNAHME,Wiederanlauf und Grenzen · CPU-Budget für Host und Kind gemeinsam nachweisen
+Befund,S4-A12-P006-F06,G1B-P157,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach abgebrochener Antwort Streamende verifizieren
+Befund,S4-A12-P013-F01,G1B-P158,G1B-08,BELEGT,Vertragsprüfung · Unzulässigen Stage-Import lokal und zentral gleicherweise zurückweisen
+Befund,S4-A12-P014-F01,G1B-P159,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Bei Neustart dasselbe stateRoot für Schreiber und Leser nachweisen
+Befund,S4-A12-P014-F02,G1B-P160,G1B-08,ABNAHME,Vertragsprüfung · Bei unveränderten Bytes und gleicher Vertrauensgrenze Integritätsarbeit nur einmal zählen
+Befund,S4-A12-P014-F03,G1B-P161,G1B-04,ABNAHME,Fehlerzuordnung · Fehlendes Artefakt mit Operation und sicherem Objektbezug diagnostizieren
+Befund,S4-A13-P001-F01,G1B-P162,G1B-08,ABNAHME,Vertragsprüfung · Wirksame Rolle und Workerwurzel mit Anleitung vergleichen
+Befund,S4-A13-P006-F01,G1B-P163,G1B-03,ABNAHME,Pflichtabdeckung · Gegensätzliche Assertions vor Ausführung ablehnen
+Befund,S4-A13-P006-F02,G1B-P164,G1B-04,ABNAHME,Fehlerzuordnung · Bei zwei Assertions die verletzte einzeln identifizieren
+Befund,S4-A13-P013-F01,G1B-P165,G1B-03,ABNAHME,Pflichtabdeckung · Erwarteten Fehlschlag getrennt von bestandener Pflicht ausweisen
+Befund,S4-A13-P013-F02,G1B-P166,G1B-03,ABNAHME,Pflichtabdeckung · Fall bei Umordnung über eine stabile ID wiederfinden
+Befund,S4-A13-P013-F03,G1B-P167,G1B-04,ABNAHME,Fehlerzuordnung · Fehlendes Browser-JSON mit Startstatus des Prozesses melden
+Befund,S4-A13-P018-F01,G1B-P168,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Capture-Frist auf Restzeit des Versuchs begrenzen
+Befund,S4-A13-P018-F02,G1B-P169,G1B-03,ABNAHME,Pflichtabdeckung · Negativen Differenzwert als ungültig zurückweisen
+Befund,S4-A13-P018-F03,G1B-P170,G1B-08,ABNAHME,Vertragsprüfung · Beide Browserpfade auf dieselbe verbindliche Zielwahl prüfen
+Befund,S4-A13-P018-F04,G1B-P171,G1B-01,ABNAHME,Wirkungsnachweis · Bei Wiederholung getrennte Belegnamen und unveränderten Erstbeleg verlangen
+Befund,S4-A14-P002-F01,G1B-P172,G1B-05,BELEGT,Policy und Lint · Abgelaufene Gruppe ohne neuen Scanbericht identifizieren und regulären Prune sperren
+Befund,S4-A14-P002-F02,G1B-P173,G1B-05,ABNAHME,Policy und Lint · Fremde Berichtsversion trotz passendem Digest ablehnen
+Befund,S4-A14-P002-F03,G1B-P174,G1B-05,ABNAHME,Policy und Lint · Bei ungültigem Update bisherige gültige Datei erhalten
+Befund,S4-A14-P006-F01,G1B-P175,G1B-05,ABNAHME,Policy und Lint · Gleiches Chart mit gleichen Parametern einmal rendern und beide Leser vergleichen
+Befund,S4-A14-P006-F02,G1B-P176,G1B-05,ABNAHME,Policy und Lint · Reine Zeilenverdichtung darf keinen Qualitätsgewinn vortäuschen
+Befund,S4-A14-P006-F03,G1B-P177,G1B-04,ABNAHME,Fehlerzuordnung · Renderposition korrekt als solche oder über Quellabbildung ausgeben
+Befund,S4-A14-P006-F04,G1B-P178,G1B-05,ABNAHME,Policy und Lint · Job ohne Dauerbetrieb von Deployment mit Probenpflicht unterscheiden
+Befund,S4-A15-P004-F01,G1B-P179,G1B-06,ABNAHME,Designentscheidung · Generationssnapshot bei unveränderter v1-Evidenz auf stabiles Gewicht prüfen
+Befund,S4-A15-P006-F01,G1B-P180,G1B-06,ABNAHME,Designentscheidung · Gebrochene Seitengrösse vor der Abfrage ablehnen
+Befund,S5-A12-P003-F01,G1B-P181,G1B-08,ABNAHME,Vertragsprüfung · Interne Ergänzung darf keine neue öffentliche API erzeugen
+Befund,S5-A12-P004-F01,G1B-P182,G1B-07,ABNAHME,"Wiederanlauf und Grenzen · Fehlerhafte Listen [,] und [{}{}] blockieren, [] und [{}] korrekt zählen"
+Befund,S5-A12-P004-F02,G1B-P183,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Vorabbruch muss null Browserstarts ergeben
+Befund,S5-A12-P004-F03,G1B-P184,G1B-04,ABNAHME,Fehlerzuordnung · Synthetische Logmarke darf in der externen Fehlermeldung nicht erscheinen
+Befund,S5-A12-P004-F04,G1B-P185,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Anhang vor vollständigem Lesen und Kodieren auf Budget prüfen
+Befund,S5-A12-P012-F01,G1B-P186,G1B-08,ABNAHME,Vertragsprüfung · Nur erlaubten Vertragseinstieg für Stage-Import akzeptieren
+Befund,S5-A12-P012-F02,G1B-P187,G1B-04,ABNAHME,Fehlerzuordnung · Array statt Fehlerklasse vor Klassifikation verwerfen
+Befund,S5-A13-P004-F01,G1B-P188,G1B-08,ABNAHME,Vertragsprüfung · Erzeugte Imagereferenz unverändert im Manifest binden
+Befund,S5-A13-P004-F02,G1B-P189,G1B-08,ABNAHME,Vertragsprüfung · Typfehler im Deadline-Test im zuständigen Prüflauf erkennen
+Befund,S5-A13-P004-F03,G1B-P190,G1B-08,ABNAHME,Vertragsprüfung · Beide registrierten Provider in der Anleitung auffinden
+Befund,S5-A13-P011-F01,G1B-P191,G1B-01,ABNAHME,Wirkungsnachweis · Bei vertauschter Route oder fehlendem Audit keine Freigabe
+Befund,S5-A13-P011-F02,G1B-P192,G1B-03,ABNAHME,Pflichtabdeckung · Zähler ohne Zeiteinheit und vollständige Auditanzahl ausweisen
+Befund,S5-A13-P011-F03,G1B-P193,G1B-08,ABNAHME,Vertragsprüfung · Grenzwert im Profil und beim Broker identisch durchsetzen
+Befund,S5-A13-P011-F04,G1B-P194,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Dateigrenze vor Vollpufferung erzwingen
+Befund,S5-A13-P011-F05,G1B-P195,G1B-08,ABNAHME,Vertragsprüfung · Zuständigen Profilbesitzer am wirksamen Aufruf identifizieren
+Befund,S5-A13-P016-F02,G1B-P196,G1B-01,ABNAHME,Wirkungsnachweis · Leere Herkunft der Baseline sperren
+Befund,S5-A13-P016-F03,G1B-P197,G1B-03,ABNAHME,Pflichtabdeckung · Bei null Regeln null ausgeführte und null bestandene Checks melden
+Befund,S5-A13-P016-F04,G1B-P198,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Zahl der eingelesenen Namen auch bei wenigen Treffern begrenzen
+Befund,S5-A13-P016-F05,G1B-P199,G1B-03,ABNAHME,Pflichtabdeckung · Gleiche Top-N unter zwei Locales erhalten
+Befund,S5-A14-P008-F01,G1B-P200,G1B-05,ABNAHME,Policy und Lint · Ruff Exit 2 mit leerer Liste als technischen Ausfall behandeln
+Befund,S5-A14-P008-F02,G1B-P201,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach Abbruchsignal keine späte Wirkung als Erfolg übernehmen
+Befund,S5-A14-P008-F03,G1B-P202,G1B-04,ABNAHME,Fehlerzuordnung · Werkzeugtext mit synthetischer Marke aus Warnung und Fehler heraushalten
+Befund,S5-A14-P008-F04,G1B-P203,G1B-05,ABNAHME,Policy und Lint · Fehlendes Pflichtwerkzeug trotz formal gültigem Bericht abweisen
+Befund,S5-A14-P010-F01,G1B-P204,G1B-05,ABNAHME,Policy und Lint · Vier Negativfälle mit gültiger Version bis zur jeweiligen Zielregel führen
+Befund,S5-A15-P011-F01,G1B-P205,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Cleanupfrist einschliesslich zweitem Verbindungsaufbau einhalten
+Befund,S5-A15-P013-F01,G1B-P206,G1B-06,ABNAHME,Designentscheidung · Doppelte Ziel-ID vor Aufteilung an beide Rollen sperren
+Befund,S5-A15-P015-F01,G1B-P207,G1B-06,ABNAHME,Designentscheidung · Zwei verschiedene Datenreihen müssen unterscheidbares Chart-Markup ergeben
+Befund,S5-A15-P021-F01,G1B-P208,G1B-06,ABNAHME,Designentscheidung · Dieselbe Journalregel bei Bootstrap und Migration durchsetzen
+Befund,S5-A15-P021-F02,G1B-P209,G1B-08,ABNAHME,Vertragsprüfung · Chat und Reconciliation ab dokumentierter Migrationsfolge nachweisen
+Befund,S5-A15-P022-F01,G1B-P210,G1B-06,ABNAHME,Designentscheidung · Eine von drei verlangten Richtungen darf die Runde nicht abschliessen
+Befund,S5-A15-P022-F02,G1B-P211,G1B-06,ABNAHME,Designentscheidung · Für eine Aktualisierung genau einen notwendigen Chatabruf auslösen
+Befund,S5-A15-P022-F03,G1B-P212,G1B-04,ABNAHME,Fehlerzuordnung · Projektfehler getrennt von erfolgreicher leerer Liste zeigen
+Befund,S5-A15-P022-F04,G1B-P213,G1B-06,ABNAHME,Designentscheidung · Abgelehnte Richtung in der UI nicht mehr auswählbar machen
+Befund,S5-A15-P022-F05,G1B-P214,G1B-08,ABNAHME,Vertragsprüfung · Beschriebenes Bedienelement in der aktuellen Oberfläche wiederfinden
+Befund,S5-A15-P027-F01,G1B-P215,G1B-06,ABNAHME,Designentscheidung · Nur bei der erwarteten Journalablehnung den Negativtest bestehen lassen
+Befund,S5-A15-P027-F02,G1B-P216,G1B-06,ABNAHME,Designentscheidung · Effektiven Wert bei gleicher Evidenz über 180 Tage vergleichen
+Befund,S6-R01,G1B-P217,G1B-07,ABNAHME,Wiederanlauf und Grenzen · Nach Wiederanlauf identische Wait-Frist und eine zuordenbare Anfrage verlangen
+Befund,S6-R4-F01,G1B-P218,G1B-04,ABNAHME,Fehlerzuordnung · Bei 1025 von 1024 Bytes Ausgabelimit melden und Prozessende bestätigen
+Befund,S6-R4-F02,G1B-P219,G1B-04,ABNAHME,Fehlerzuordnung · Abgelaufene Deadline von expliziter Stornierung unterscheiden
+FALL,E07,G1B-P220,G1B-02,ABNAHME,Review · Bei gleichem grünen Rohurteil falschen Wert und fremden Stand separat erkennen
+FALL,E09,G1B-P221,G1B-04,ABNAHME,Fehlerzuordnung · Nur bestätigte Sollverletzung bei gültiger Fixture an Forge übergeben
+FALL,E10,G1B-P222,G1B-05,ABNAHME,"Policy und Lint · Pflichtinventar, gültige Policy und tatsächliche Scannerstarts gemeinsam nachweisen"
+ZUSATZ,L14,G1B-P223,G1B-07,VOR_ENTSCHEID,"Wiederanlauf und Grenzen · Vor Ersatz beide CLI und Recovery mit 16-Byte-Limit, 28 und 262181 Bytes sowie Restore vergleichen"
+ZUSATZ,Q001,G1B-P224,G1B-05,BELEGT,Policy und Lint · UTC-Wechsel am 05.11.2026 nur für Standard als Ablauf werten
+ZUSATZ,Q1/AC-Q1-P4-07,G1B-P225,G1B-05,ABNAHME,Policy und Lint · Bei genehmigtem Profil effektive Pack- und Werkzeugauswahl nachweisen
+ZUSATZ,Q2/P4-08,G1B-P226,G1B-05,ABNAHME,"Policy und Lint · Toolausfall, ungültige Eingabe und echten Regelfund unabhängig klassifizieren"
+ZUSATZ,Q4/E06,G1B-P227,G1B-05,ABNAHME,Policy und Lint · Auf frischer Projektion nach genehmigtem Wechsel alle aktiven Referenzen rücklesen
+ZUSATZ,Q6/Q6-R04,G1B-P228,G1B-01,ABNAHME,Wirkungsnachweis · Am Forge-Empfänger nach verlorener Antwort dieselbe Blockade und Speicherbestätigung nachlesen
+ZUSATZ,Q6/Q6-R08,G1B-P229,G1B-02,ABNAHME,Review · Gleiches Rückfragerecht für Einzel- und Mehrfachauftrag sichern
+ZUSATZ,Q6/Q6-R14,G1B-P230,G1B-03,ABNAHME,Pflichtabdeckung · Beim Empfänger Auslassung und Warnung ohne positives Pflichtflag nachlesen
+ZUSATZ,S1-A14-P001-F01,G1B-P231,G1B-05,ABNAHME,Policy und Lint · Frische Projektion bei fehlendem Pack unabhängig vom Datum sperren
+ZUSATZ,S2-A03-P004-F01,G1B-P232,G1B-01,ABNAHME,Wirkungsnachweis · Frühere Modulrevision mit unveränderter Policy vom finalen Kandidaten unterscheiden
+ZUSATZ,S2-A12-P007-F02,G1B-P233,G1B-04,ABNAHME,Fehlerzuordnung · Im finalen Bericht technische Fehler und Assertionfehler trennen
+ZUSATZ,S2-A13-P002-F01,G1B-P234,G1B-01,ABNAHME,Wirkungsnachweis · HTTP 500 mit und ohne Erwartung verschiedenen Verantwortlichen zuweisen
+ZUSATZ,S2-A13-P010-F01,G1B-P235,G1B-04,ABNAHME,Fehlerzuordnung · Technischen Lease-Fehler nicht als negative Readiness-Assertion zählen
+ZUSATZ,S2-A14-P007-F01,G1B-P236,G1B-05,ABNAHME,Policy und Lint · Ungültiges TRACE und GET mit Antworten als Array als Regelfehler erkennen
+ZUSATZ,S3-A13-P012-F01,G1B-P237,G1B-03,ABNAHME,Pflichtabdeckung · Unmögliches Kalenderdatum ablehnen und Unicode-Codepunkte korrekt zählen
+ZUSATZ,S4-A14-P002-F01,G1B-P238,G1B-05,ABNAHME,Policy und Lint · Ablaufdiagnose auch ohne neu erzeugten Bereinigungsbericht ermöglichen
+ZUSATZ,T03-A22-P139-F01,G1B-P239,G1B-03,ABNAHME,Pflichtabdeckung · Nur die beabsichtigte Ablehnung akzeptieren und Callbackfehler durchreichen
+ZUSATZ,T07-A22-P110-F02,G1B-P240,G1B-01,ABNAHME,Wirkungsnachweis · Bei abweichendem result.runId keine Erfolgsevidenz anerkennen
+ZUSATZ,T08-A22-P094-F02,G1B-P241,G1B-03,ABNAHME,Pflichtabdeckung · Timeout und beliebigen Exit 1 ohne erwarteten Ablehnungsgrund zurückweisen

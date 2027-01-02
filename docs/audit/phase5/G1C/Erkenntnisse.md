@@ -1,0 +1,116 @@
+# G1C · Welche Wirkung kann der Betrieb bestätigen?
+
+1. **Zustellung am Ziel messen.** Das Journal kann weiterlaufen, obwohl die Pflichtzustellung scheitert. Für einen schreibenden Auftrag braucht es eine wiederauffindbare Zielquittung. Eine Freigabe des Menschen ist eine eigene Entscheidung.
+2. **Diagnose aus dem Lauf ableiten.** Ein gemeinsamer Laufbezug genügt für Operator, Agent und ClawDeck, wenn der Leser Lücken erkennt und zum konkreten Versuch zurückfindet. Telemetrie darf ausfallen, ohne eine fachliche Wirkung zu erfinden oder zu wiederholen.
+3. **Einmal pflegen, unabhängig kontrollieren.** Versionen und Rollen an einer Stelle festlegen. Erzeugte Stände für Reproduktion und Rückkehr behalten. Erst der Vergleich mit dem tatsächlich gelesenen Objekt oder der bedienten Revision deckt Fehler hinter einem grünen Generator auf.
+
+## Prüfansatz
+
+Kann ein neuer Bereitschaftsdienst nach einer verlorenen Antwort allein aus dem gespeicherten Stand entscheiden, ob er erneut senden darf? Erwartung aus D, tests/verification/reliability/operator-delivery.test.mts:89–123 und contracts/pipeline-observability/v1/src/types.ts. Zwei Versuche dürfen bei wiedergefundener Zustellung nur einen POST und eine Wirkung ergeben. Bei ungelöstem Empfang darf der Cursor nicht vorrücken. Eine zweite Zielwirkung oder eine als vollständig dargestellte Lücke widerlegt die Zusage. Für das Release gilt analog die Zuordnung der Antwort zum ausgewählten Inhalt.
+
+Geltungsbereich ist D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Quellen sind Phase 3 ae7bd5a1652eb1decae30ee05b05d96deea5d07c und Phase 4 ce3a00108f8cb04bb8c577d4ba9398bc8f1f1f5e. Statische Gegenlektüre und vorhandene lokale Belege. Keine Ausführung der Pipeline. F1 bleibt offen.
+
+## G1C-01 · Wann darf der Cursor weiter?
+
+**Befund.** Nova aktiviert Observer über Plattform und Grants (skills/nova/core/execution/engine-runtime.ts:35–59,90–98). Der Aufrufer wartet, wertet die Rückgabe aber nicht als fachliche Quittung aus. Ein geworfener Pflichtfehler wirkt anders. In core/telemetry/observers.ts:80–106 entscheidet der Fehlertext über Erfolg. T05/E20/Z25 zählt trotz zehn Fehlversuchen bei leerem Text Cursor 2. Beim zweiten Fehlerbild Z26 reicht dagegen ein gespeichertes „false“ als Text für Kompaktierung (durable-delivery.ts:392–435). Beide verlieren die Möglichkeit zum Nachholen an verschiedenen Grenzen. Eine Eingangsprüfung schützt keine beschädigte Datei.
+
+**Folge und Vorschlag.** Ein direkter typisierter Aufruf reicht für eine interne Entscheidung. Einen gesonderten Cursor nur führen, wo ein unabhängiger Empfänger später nachholen muss. Fachlichen Übergang und ausstehende Verpflichtung gemeinsam sichern. Der Cursor bezieht sich auf Empfänger, Lauf und bestätigte Reihenfolge. Eine Rekonstruktion aus completed spart erneute Arbeit, darf nicht als neuer Versand zählen. Die rein lokale Rekonstruktion reicht für eine lokale Projektion. Bei externen Nebenwirkungen zusätzlich G1C-02 verlangen. Erst wenn ein zweiter unabhängiger Leser mit anderer Aufbewahrung oder nachgewiesenem Rückstau die lokale Lösung überfordert, getrennte Zustellung erwägen.
+
+**AC-01.** Zwei Läufe, je zwei Ereignisse und zwei Leser. Leeren Fehler werfen, ACK-Typ verfälschen und nach completed vor Cursor abbrechen. Null falsche Bestätigungen, kein Verlust, der gesunde Leser bleibt aktuell, die Lücke bleibt dem richtigen Leser zugeordnet. Nach Korrektur genau einmal wirksam nachholen. Bei zwingender Reihenfolge bleibt der betroffene Strom stehen.
+
+## G1C-02 · Nachricht, Annahme und menschliche Entscheidung
+
+**Befund.** Unter skills/common/plugins prüft operator-messaging/src/receiver.ts:5–19 beim optionalen GET ID, Digest und Nachricht. adapter.ts:28–63,107–116 unterscheidet JSON-Annahme und Discord-Beleg. Der lokale Discord-Lookup ist für skills/nova/plugins/demo-handoff/src/binding.ts:19–30 relevant. Der Notification-Filter kann schon vor dem Aufruf enden. Beim separaten transport-publisher/src/adapter.ts:228–251,263–291 ist eine gespeicherte Antwort nutzbar, die Reservierung allein schliesst Wiederholung nicht aus.
+
+**Gegenkontrolle.** phase2/A22-P140.md AC02 und tests/verification/reliability/operator-delivery.test.mts:89–123 zeigen den Wert der Empfängerabfrage im Loopback. Bei verlorener Antwort zwei Versuche, ein POST, eine Wirkung, ein Cursor. Ohne Klärung trotz fünf Versuchen ein POST und kein Cursor. Das erklärt, warum E20 trotz null PASS-Zeilen eine erhaltenswerte Teilfunktion hat. Kein Nachweis für die reale Gegenstelle.
+
+**Vorschlag und AC-02.** Reine Hinweise dürfen zusammengefasst werden. Für eine Entscheidung Auftrag, Version, Ziel, Handlungsbedarf und Frist anzeigen. Zustellung und autorisierte Entscheidung separat speichern. Bei Timeout nach POST bleibt der Ausgang unbekannt. Mit gleicher stabiler ID und Inhaltsbindung nachlesen. Automatische Wiederholung nur bei gesicherter Idempotenz oder nach sicherem Negativnachweis. Sonst manuell abgleichen. Gegen dieselbe Loopback-Erwartung auch fremde Stage, veränderten Inhalt, verspätete Antwort, Entzug und Neustart prüfen. Null fremde Bestätigungen. Der einfache JSON-Kanal ersetzt Discord erst bei gleichwertiger Bindung für den Handoff. Keine Transportbibliothek im fachlichen Entscheider.
+
+## G1C-03 · Diagnose ohne Chatwissen
+
+**Befund.** agent-observability/plugin.json:7–62 registriert zwölf Typen zur Ingestion und fünf für Belege. Die Schnittmenge darf man vergleichen. Unterschiedliche Zähler allein beweisen keinen Verlust. T05/E21/Q5-E05,E08,E09,E29 zeigt Filterung auch von inputTokens, mögliche doppelte Stream-Einträge, schwächere Payload-Wiederholung und Warnunterdrückung über Läufe hinweg. Trace und Span dürfen fehlen (contracts/telemetry/v1/correlation_identity.schema.json:15–17). Die Konfiguration in releases/gitops/runtime-52357462678-1/buster/resources.yaml:523–541 begrenzt die Queue. Ein Hook-Status kann selbst ohne Registrierung positiv sein (openclaw-agent-observer/src/index.ts:162–173,257–267). Die Rückgabe blocked-incomplete aus skills/nova/core/observability/reconciler.ts:235–239,338–395 begrenzt die Folgeentscheidung in skills/nova/core/execution/engine-run.ts:61–68 nicht automatisch. Ohne Plan ist bereits diese Probe nicht übertragbar. Der direkte Pod-Ausschnitt und der CRI-Pfad über gitops/platform/values/alloy.yaml:116–129 nach Loki haben verschiedene Ausfallgrenzen.
+
+**Vorschlag.** Der Laufbesitzer speichert Aufgabe und Revision, geplante Stufen, gestartete Jobs, Versuche, Wiederaufnahmen, Ergebnis und Belegreferenzen. ClawDeck projiziert einschliesslich run.resumed mit letztem bestätigtem Stand und sichtbaren Lücken. Logs erklären Ursachen, Traces verbinden Prozessgrenzen, Metriken zählen begrenzte Kategorien. Keine dieser Sichten darf einen Übergang autorisieren. Ein lesbarer Beleg mit Digest bleibt unabhängig nötig, falls die Ereignisse früher verfallen. Ein eigener Collector lohnt sich für systemübergreifende Suche oder unabhängige Aufbewahrung, wenn die lokale Sicht die vereinbarte Diagnosezeit verfehlt. Seine Pause darf einen Run nicht erneut auslösen.
+
+**AC-03.** Zwei zeitgleiche Läufe, je zwei Versuche, Rotation, Neustart, pausierter Collector und fehlender Blob. Mensch und frischer Agent müssen binnen zwei Minuten denselben Versuch, die letzte sichere Wirkung und die nächste Prüfung benennen. Vorgeschlagener Zielwert. Null vertauschte Zuordnungen, null Rohprompts oder Secrets, alle absichtlichen Lücken sichtbar. Nach Replay eine fachliche Anzeige pro Ereignis. Ein Warnhinweis je Ursache und betroffenem Versuch mit Wiederholungszähler, keine Run-IDs als Metriklabel.
+
+Ein möglicher Hinweis im Neubau lautet „Der Versand ist ungeklärt. Die Freigabe wartet. Prüfe den Empfang zu R7/V2 vor erneutem Senden.“ Dazu maschinenlesbar etwa operation=publish, component=operator, run=R7, attempt=V2, trace=T8, target=channel-3, code=ACK_TIMEOUT, cause=unknown, effect=unknown, next=lookup. Interne Fehlerkette geschützt behalten. Ein fehlender Trace macht den Ausfallort unbekannt, nicht die bereits gespeicherte Entscheidung.
+
+## G1C-04 · Abfragen, die eine Entscheidung tragen
+
+**Befund.** charts/kubeclaw/files/ops-mcp/client.mjs:18–25 prüft bei SSE eine ID, bei JSON fehlt der gleiche Abgleich. Ein fehlendes Ergebnis kann weitergereicht werden. tools/ops-mcp/src/server.mjs:543–573 fordert dagegen sinnvoll ein zusätzliches Byte an, standardmässig 200 Zeilen ohne Zeitgrenze. diagnostics.mjs:10–29 begrenzt auf 64 KiB und lässt die Historie offen. Ein leerer Ausschnitt ist keine Entwarnung.
+
+**Vorschlag und AC-04.** Für dieselbe Operation eine Antwortprüfung hinter beiden Decodern. Ein gezielter Direktabruf genügt für frische Daten. Getrennte Historie erst bei Rotations- oder Aufbewahrungsbedarf. Mit korrekter leerer Liste, fehlendem Feld, fremder ID, abgeschnittener Seite und verweigertem Zugriff in beiden Formaten prüfen. Nur die echte leere Liste gilt als leer. Alle übrigen liefern sicheren Grund und nächsten Schritt innerhalb des Gesamtzeitlimits. Teilstand und unbekannten Rest benennen. Ein weiterer Adapter lohnt sich nur bei eigenem Rechte- oder Laufzeitbedarf.
+
+## G1C-05 · Welcher Auftrag wurde ausgeführt?
+
+**Befund.** Die deaktivierte Vorlage my-values/nova-values.yaml:196–214 mit drei Fehlern erklärt kein aktives Budget (Q006). Compiler und pipeline-loop entscheiden je Stufe und Override (T02/E06-Text). runtime-dispatch/src/openclaw.ts:38,188–208 begrenzt Starts pro Kontext. AC165-P misst bei zwei Kontexten 0 statt mindestens 50 ms, im selben 51 ms. openclaw-session.ts:73–93,150–155 lehnt expliziten Modellwiderspruch beim Registrieren ab, ergänzt aber fehlendes Modell aus dem Soll. Der Collector kann bei gleicher Run-ID eine abweichende Sitzung übergehen. scripts/openclaw-concurrency-preflight.mjs:155–182 zählt Abschlüsse statt die akzeptierte Menge zu fordern.
+
+**Vorschlag und AC-05.** Budget und Identitätsprüfung einmal am verantwortlichen Controller halten. Bei zwei parallelen Kontexten gilt das konfigurierte Intervall je Controller, getrennte Controller dürfen unabhängig starten. Erwartete und beobachtete Modellangabe getrennt zeigen. Bei fehlender, doppelter oder fremder Session null eigene Erfolge, bei vertauschter Reihenfolge alle richtigen akzeptieren. Budget nach Neustart unverändert. Einen verteilten Koordinator erst bei mehreren tatsächlichen Schreibern desselben Limits erwägen. L02 bleibt bedingt. T09/E22/L22-Huelle1 und Huelle2 verlieren protocol und outputContract beim direkten Austausch. SDK-Erstauftrag und Reparatur, dynamische und externe Leser erst gleichwertig abnehmen. Bis dahin Altversion lesbar halten.
+
+## G1C-06 · Version, Auswahl und tatsächlicher Build
+
+**Befund.** versions.json:13,30 führt denselben Bookworm-Pin zweimal. Alpine und das von OpenClaw mitgelieferte Node sind getrennt zu prüfen. T06/E23-B09 verändert beim Sync nur vier Prism-Rezepte. B07/B08 zeigen leere Auswahl bei Änderung am importierten Plan oder an der aufgerufenen Prüfung. B10 und B15 bestätigen trotzdem gültige Abhängigkeiten und feste Action-Stände. Der SDK-Check erreicht beim Import in scripts/generate-plugin-sdk-types.mjs:2 mit dem Lock den Typvergleich nicht (T09/L28-SDK, CORE_SCHEMA.withTags). Das belegt keinen Typfehler im erzeugten SDK.
+
+Verbindlich ist die eine manuelle Versionsquelle mit versions:sync und versions:check laut HANDOVER. **Vorschlag** für den Neubau ist eine explizite Zuordnung der wenigen Eingabegruppen zu Rollen. Ein vollständiger Build bei unklarer Zuordnung kostet Laufzeit, verhindert aber stille Auslassungen. Erst bei gemessenen Mehrkosten und gleicher Trefferquote auf bekannten Änderungen auf feinere Selektion umstellen. Die importierte Pflichtprüfung unabhängig von der erzeugten Matrix auswählen.
+
+**AC-06.** Einen gemeinsamen Pin einmal ändern. Zweiter Sync ohne Diff. Plan, aufgerufene Prüfung und Aufrufer einzeln ändern, jede betroffene Rolle genau einmal erwarten. Pro finalem Digest Werkzeugversion, Import, Approval, Dispatch und Start beobachten. Bei absichtlich falschem Ist-Wert oder nie gestartetem Prüfer keine Freigabe. Für bytegleiche Archive auch builtAt kontrollieren (B14). Eine grüne Lock-Prüfung allein reicht nicht.
+
+## G1C-07 · Publikation, Verfügbarkeit und Rückkehr
+
+**Befund.** scripts/ci/toolchain.mjs:59–65 und build-images.yaml:105–152 können beim erneuten Lesen eines Tags einen zweiten Digest übernehmen (T06/E23-Z07). E23-T14 findet am selben Root genau einen Tag und die richtigen Bytes, am frischen Root 404. Die gewählte gitops/platform/registry-local/resources.yaml bietet Port 5001 und keinen Datenmount. Der alternative PVC-Pfad mit GC aus A20-P036 belegt keine Persistenz dieser Auswahl. Kein beobachteter Produktivverlust. scripts/updates/release-images.mjs:8–32 verwirft lokal vier falsche Eingaben (B16), setzt aber eine richtige Rollenmenge voraus.
+
+**Rückwärtskontrolle.** gitops/production/selection.json und apps/applications.yaml:75,111,147 verweisen auf Nova und Buster 52357462678-1 sowie separat Prism 52265382692-1. Ein globaler Commit ist keine ausreichende Rollenidentität. scripts/gitops-rollback.mjs:45–51 berücksichtigt runtime-code.json, rollback-runtime.yaml:56 übernimmt acht benannte Pfade ohne diese Datei. T06/E25-B02 belegt sieben Änderungen und Ablehnung am Leser. S2-A21-P110-F01 (Plan), S3-A21-P003-F01 (Workflow) und S4-A21-P010-F01 (historischer Leser) bezeichnen einen Übergabefehler. T06/E23-T16 bestätigt den Wert einer unabhängigen Basis. Neun manipulierte Selbstvergleiche bestanden, alle neun scheiterten gegen die separate Erwartung.
+
+**Vorschlag und AC-07.** Ein unveränderliches Release-Inventar führt je Rolle Quelle, Code, Bilddigest, Konfiguration und Freigabe zusammen. Den letzten guten Stand vor Umschaltung erreichbar halten. Gleicher fachlicher Schlüssel über Versuche, neue Attempt-ID je Versuch. Nach Antwortverlust vor erneutem Build über Digest nachlesen. Bei abweichendem Inhalt stoppen. Cache ohne Persistenz genügt nur, wenn jeder benötigte Digest aus einer anderen Quelle innerhalb der vereinbarten Rückkehrzeit abrufbar ist. Andernfalls dauerhafte Ablage samt Restore einplanen. Nach leerem Speicher sowie Rückkehr zu previous alle erforderlichen Bytes und dieselben Rollen aus Plan, Index und Commit lesen, dann angewandte Revision, Pod-UID und Antwort zuordnen. Null fehlende Slots und null gemischte Revisionen. Ready allein genügt nicht.
+
+## G1C-08 · Konfiguration mit genau einem Schreiber je Feld
+
+**Befund.** charts/kubeclaw/templates/deployment.yaml:536–561 synchronisiert ausgewählte Modellfelder beim Neustart. Ein gerenderter Default beschreibt damit nicht jedes Bestandsfeld. A20-P018/AC18-D zeigt zusätzlich zwei direkte Policies mit Bindings und drei automatische Kinder, davon zwei mit Prune, trotz engerer Übergabe. A20-P025/AC25-C findet abweichende LiteLLM-Quellen. Dagegen ermöglichen reproduzierbare gerenderte Bundles dem Leser scripts/gitops.mjs:17–32 Integritätskontrollen und einen historischen Rückweg.
+
+**Vorschlag und AC-08.** Pro Feld eine schreibende Instanz, Vorrang und Zeitpunkt der Übernahme benennen. Effektiven Wert mit Herkunft ausgeben, sensible Werte nur als Referenz. Erzeugte Ansichten dürfen keine manuellen Eingaben für denselben Wert werden. Einen Override ändern, frisch starten und bestehenden Zustand neu laden. Erwartete Differenz je Feld explizit prüfen, zweite Erzeugung bytegleich. Doppelte Objektidentität, wirkungsloser Mount und nicht autorisierter Fremdschreiber müssen vor Übergabe auffallen. Eine zweite konfigurierbare Variante lohnt sich bei nachgewiesen anderem Verbraucher oder Recht. Bei Ausfall letzter vollständiger Stand. L20/L21 aus T08/E32 zeigen, warum ein fehlendes Quellregister und ein veränderter Zwecktext keine Ersatzparität belegen. Herkunft, Fehler je Operation und externe Leser vor Entfall nachweisen.
+
+## G1C-09 · Betriebsgrenzen und optionale Funktionen
+
+**Befund.** deployment.yaml:13,1742–1757 erlaubt für Nova und Prism-Agent trotz Singleton-Zusage mehrere Repliken mit denselben Claims. Die gewählte Einzelinstanz ist kein Beweis für exklusive Wiederaufnahme. Bei Prism erlaubt der geprüfte Runner-Ausschnitt in charts/prism/templates/networkpolicy.yaml:97–107,172 ff. Control und DNS, der Test braucht zusätzlich Agent-Dispatch (T07-100). Keine Aussage zu additiven Clusterregeln. In cmd/buster-namespace-controller/exposure-generation.go:34–65 bewahrt eine offene Reservierung nach 503 vor Doppelanlage, kann die Wiederaufnahme aber vor und nach simulierter Übernahme blockieren (AC16-B).
+
+**Vorschlag und AC-09.** Fachmodule für Laufsteuerung, Zustellung und Diagnose können mit direkten Verträgen gemeinsam ausgeliefert werden. Separate Prozesse für privilegierte Controller und isolierte Testausführung beibehalten, wenn Rechte, Laufzeit oder Fehlerfolgen dies verlangen. Ohne Prism keine Prism-Pflichten, mit Prism genau den erforderlichen Dispatch und einen abgelehnten Fremdzugriff nachweisen. Zwei Schreiber derselben Generation dürfen höchstens eine Wirkung auslösen. Vor und nach Anlage Antwort verlieren, Ziel nach Identität und Generation abgleichen. Ohne sicheren Besitz keine Übernahme. Zusätzliche Dienste erst bei belegter Isolation oder gemessener Überschreitung von Last- und Fristbudget. Separat zählen, wie viele Deployments, Konfigurationsstellen und manuelle Wiederanlaufschritte der gleiche Versuch benötigt.
+
+## G1C-10 · Besitz und Wiederherstellung
+
+**Befund.** scripts/deploy.sh:2764–2804 wählt Rest-PVCs im Namespace, sodass auch fremde Daten betroffen sein könnten. T07/E17 und S6-R6-F01 zeigen ein bereits vor der Sicherung fehlendes Objekt bei positivem SQL-Smoke. Die Probe weist eine Prüflücke nach. Sie lokalisiert keinen durch Restore verursachten Verlust. T05/E18 zeigt den Nutzen eines erneut bestätigbaren Imports und zugleich das Risiko einer früheren Frist ohne Erstquittung.
+
+**Vorschlag und AC-10.** Eine regenerierbare Projektion braucht keine zweite gleichberechtigte Datenpflege. Für nicht regenerierbare Inhalte bleiben unabhängige Sicherung und Vollständigkeitskontrolle nötig. Vor Sicherung und nach Restore jede aktive Referenz bis zu lesbaren Bytes und Digest verfolgen. Je ein vorher und nachher fehlendes Objekt korrekt zuordnen. Unbestätigte Importe müssen über Fristwechsel lesbar bleiben. Fremden Claim danebenstellen, null fremde Löschungen. Bei unvollständiger Menge keine Umschaltung, letzte lesbare Generation behalten. Nur bei bewiesener Rekonstruktion innerhalb des Wiederanlaufziels auf separate Sicherung einer Sicht verzichten.
+
+## Sechs Wechsel und ihre Grenzen
+
+Alle sechs erweiterten Ansprüche bleiben offen. Frühere Teilurteile behalten die folgende Reichweite.
+
+| Beleg | Was an D trägt | Was den Entscheid verändern würde |
+|---|---|---|
+| Q4-G29 | PASS für Vorrang Plugin vor ENV je Feld, Queue 100 ist ein Limit | Erst gemeinsamer Last- und ACK-Beleg beider Rollen trägt eine Zusage zur Zustellung. |
+| Q5-E06 | FINDING für Blockade nach Erschöpfung je Senke | Nach Neustart die gemeinsame Teilmenge beider Registrierungen lesen, getrennte Lücken nachholen. |
+| Q5-E07 | FINDING K12 für zu enge README gegenüber dem zusätzlichen Zielereignis | Abbruch zwischen Append und Blob separat prüfen. Erst nach erneutem Lesen und Digestvergleich auf eine zusätzliche Kopie verzichten. |
+| Q5-E14 | FINDING für Abbruchfenster nach POST trotz wiederverwendbarer persistierter Antwort | Zielzählung mit publicationId nach Neustart entscheidet über automatischen Retry. |
+| Q5-E28 | FINDING K10 für Root-Compiler im Test. Dockerfile.nova:295–310 nutzt erzeugten Vertrag | Nur reproduzierbarer isolierter Build mit anschliessender Hook-Beobachtung belegt Gleichwertigkeit. |
+| Q5-O02 | PASS für begrenzten Pod-Log-Ausschnitt | Zwei zeitgleiche Einträge, Rotation und Neustart gegen unabhängigen Laufbeleg prüfen. Keine Historiengarantie aus leerer Antwort. |
+
+## Übergang und Entscheidungsgrenzen
+
+Die einfachste zu prüfende Variante führt Laufzustand und offene Aufträge beim fachlichen Besitzer. Sie braucht keinen zusätzlichen Broker allein zur Modulkommunikation. Ein unabhängiger Zielbeleg bleibt auch mit Broker nötig. Ein separater Stream lohnt sich etwa bei unabhängigem Replay von ClawDeck über die Lebensdauer des Laufes hinaus. Als Gegenmessung bei gleichem Ereignisvolumen Rückstand, Wiederaufholzeit, doppelte Wirkungen und Zahl manueller Eingriffe vergleichen. Ein Geschwindigkeits- oder Kostenvorteil ist bisher eine Hypothese.
+
+Für automatische Wiederholung zuerst die zugesicherte Empfängerfunktion klären. Für die Speicherwahl zuerst festlegen, ob die Registry die einzige Quelle rückkehrfähiger Digests ist. Für die Wiederverwendung bestehender Rechte fehlen zusammengehörige erlaubte und abgelehnte Rollenbelege (T05/Z27, Z29, Z32, Z33). Die D2-Grenze bleibt bestehen. Ein isolierter Neubau kann diese Verträge neu abnehmen. Eine Wiederholung des ganzen Altbetriebs ist dafür entbehrlich.
+
+Bei einem späteren Wechsel zunächst Altbelege schreibgeschützt lesen, neue Projektion im Schatten vergleichen, offene Publikationen, laufende und pausierte Aufträge einzeln zuordnen. Genau einen Schreiber je Generation zulassen. Bei Abweichung neue Zustellung anhalten, externe Wirkungen abgleichen und auf die letzte konsistente Kombination aus Leser, Daten und Release zurückgehen. Erst bei null ungeklärten Altaufträgen und bestätigter Leserparität Übergangsadapter zur Entfernung vorlegen. Kein Löschentscheid.
+
+### Welche fehlende Beobachtung ändert die Wahl?
+
+| Entscheidung | Ohne zusätzlichen Beleg | Beobachtung, die die Option öffnet |
+|---|---|---|
+| Automatischer Versand nach unbekanntem Ergebnis (3 Verweise) | Zustand offen lassen und Empfänger abgleichen | Ziel garantiert dauerhafte Deduplizierung oder einen verbindlichen Abgleich auch bei verspäteter Wirkung. Nach verlorener Antwort und Neustart genau eine Wirkung je Schlüssel. |
+| Publikation und Speicher (7 Verweise) | Bereits akzeptierten Digest vor Wiederholung suchen. Keine flüchtige Registry als einzige Kopie einplanen. | Eine andere Quelle liefert die vollständigen freigegebenen Bytes nach leerem Root rechtzeitig zurück. Ein neuer Versuch erkennt den alten Digest vor erneutem Push. |
+| Stilllegung der alten Auftragshülle (1 Verweis) | Versioniert lesbar halten | Alle aktiven und externen Empfänger bestätigen den Ersatz für Erstauftrag und Reparatur ohne Feldverlust. |
+
+Die sechs priorisierten S6-Zusätze sind keine sechs neuen Produktfehler. A13-P004/K06 und A16-P002/K06 betreffen das Wiederfinden nach dem Schreiben. Die übrigen vier sind Abnahmebedingungen für den Neubau. A03-P003/K08 verlangt getrennte Leserechte für Control und Payload. A17-P008/K08 verlangt nachweisbaren Entzug auch bei Wiederholung. A16-P001/K08 bindet Operatorziele an den Absender, A16-P004/K08 Werkzeuge an die tatsächliche Gateway-Rolle. Jeweils Positiv- und Negativfall am Ziel zählen. Aus der Route allein folgen keine Rechte.
+
+**Leseschlüssel.** Die Einzelzeilen in Gegenurteil.csv prüfen die jeweilige Aussage mit ihrem ursprünglichen Umfang. Belegt bestätigt auch dokumentierte Fehlfunktionen. Die AC-Nummern 01 bis 10 verbinden die Einzelproben mit den Abnahmen oben. Nächste Proben beziehen sich auf den Neubau oder eine konkret erwogene Übernahme. Nur VOR_ENTSCHEID macht die Wahl von einem zusätzlichen Nachweis abhängig.

@@ -1,0 +1,108 @@
+Thema,team,quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+W1,G1A,BELEG,Q5-R12,G1A-Q032,G1A-04,VOR_ENTSCHEID,Freigaben und offene Fragen erhalten · Vor neuer Wirkung muss der aktuelle Aussteller berechtigt sein. Lokaler Replayvergleich lässt den Widerruf am Host unentschieden.
+W1,G3,Empfehlung,P01,G3-S7-P01,G3-27,VOR_ENTSCHEID,Modulstand und Endstand getrennt binden
+W1,G3,BELEG,Q3-L02,G3-E26-T07-028 G3-E26-T07-029 G3-E26-T07-103,G3-26,VOR_ENTSCHEID,PASS → BLOCKED · Wiederaufnahme mit derselben Freigabe vor Archivübernahme prüfen
+W2,G1A,BELEG,Q1-G11,G1A-Q053,G1A-01,VOR_ENTSCHEID,"Wirkung vor Wiederholung abgleichen · Zwei Schreiber dürfen denselben Parent nicht unkontrolliert fortschreiben. Replay und Ablehnung sind lokal belegt, konkurrierende Übergabe fehlt."
+W2,G1C,BELEG,Q5-E11,G1C-P032,G1C-02,VOR_ENTSCHEID,Automatische Wiederholung nur bei nachgewiesener Zielbindung · Ein wiedergefundener Beleg muss zur ursprünglichen Zustellung und ihrem Inhalt gehören
+W2,G1C,BELEG,Q5-E14,G1C-P034,G1C-02,VOR_ENTSCHEID,Automatische Wiederholung nur bei nachgewiesener Zielbindung · Nach POST vor lokaler Buchung muss dieselbe publicationId zur Zielwirkung zurückführen
+W2,G1C,ZUSATZ,A16-P002/K06,G1C-P304,G1C-02,VOR_ENTSCHEID,Automatische Wiederholung nur bei nachgewiesener Zielbindung · Ein Neustart nach POST darf keine zweite Operatornachricht erzeugen
+W2,G2B,Nachweis,A20-P004/K08,GB-129,GB1,VOR_ENTSCHEID,Gemeinsames Volume nur mit geprüftem Schreibschutz am Ziel wählen. E16 Z09 hat keinen Besitzerwechsel auf zwei Hosts.
+W2,G2B,ZUSATZ,A20-P004/K08,GB-347,GB1,VOR_ENTSCHEID,Gemeinsames Volume nur mit geprüftem Schreibschutz am Ziel wählen. E16 Z09 hat keinen Besitzerwechsel auf zwei Hosts.
+W2,G2C,BELEG,Q4-R10,G2C-P114,G2C-03,VOR_ENTSCHEID,Besitzervergleich beim Abbau erhalten. Den alten Besitzer während ausstehender Bereitschaft ablösen und die Route erneut lesen.
+W2,G2C,BELEG,Q4-R11,G2C-P115,G2C-03,VOR_ENTSCHEID,Lokalen Dienst und öffentliche TLS-Identität getrennt binden. Ein DNS-Wechsel muss die alte Route entwerten.
+W2,G2C,Nachweis,A22-P090/K08,G2C-P307,G2C-03,VOR_ENTSCHEID,Die Freigabe einer geteilten Route setzt Schutz gegen den früheren Besitzer voraus.
+W2,G2C,ZUSATZ,A22-P090/K08,G2C-P342,G2C-03,VOR_ENTSCHEID,Eine veraltete Freigabe darf die neue Route weder ändern noch löschen.
+W2,G2C,ZUSATZ,Q4/E04-M,G2C-P348,G2C-03,VOR_ENTSCHEID,"Beim Besitzerwechsel DNS, Zertifikat und Entfernung der alten Route gemeinsam belegen."
+W2,G3,BELEG,Q5-P02,G3-E17-T07-006,G3-17,VOR_ENTSCHEID,Nach Antwortverlust vor Transport Wirkung lesen
+W3,G2A,BELEG,Q3-R31,G2A-P127,G2A-04,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Ablehnung ungültiger Roots erhalten und den ersten Arbeitsmarker positiv einer Gruppe zuordnen.
+W3,G2A,Nachweis,A04-P012/K08,G2A-P227,G2A-04,VOR_ENTSCHEID,Gemeinsame Ausführung nur mit positiver Zuordnung vor erster Operation. Sonst getrennte Ausführung.
+W3,G2A,Nachweis,A05-P005/K08,G2A-P247,G2A-06,VOR_ENTSCHEID,"Native gemeinsame Hosts nur bei positiver Bindung von Rechner, Prozess und Versuch wählen."
+W3,G2A,Nachweis,A12-P004/K08,G2A-P279,G2A-05,VOR_ENTSCHEID,Geteilte Browserumgebung nur mit getrennten Identitäten und belegtem Ende erwägen.
+W3,G2A,ZUSATZ,A04-P012/K08,G2A-P356,G2A-04,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Ohne positive Zuweisung keine gemeinsame Ausführung fremder Arbeit erlauben.
+W3,G2A,ZUSATZ,A05-P005/K08,G2A-P358,G2A-06,VOR_ENTSCHEID,"Vor Wahl eines gemeinsam genutzten Hosts: Prozess, Maschine und Versuch vor Zulassung gemeinsam binden. Die negative Identitätsprobe allein reicht nicht."
+W3,G2A,ZUSATZ,A12-P004/K08,G2A-P359,G2A-05,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Zwei Identitäten mit getrennten Markern verlangen. Das Ende der lokalen Gruppe belegt keine Dateitrennung.
+W3,G2A,ZUSATZ,A22-P093/K08,G2A-P361,G2A-05,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Ohne getrennte Identitäten und Kindersicht keine Browserisolation zusagen.
+W3,G2A,ZUSATZ,A22-P147/K08,G2A-P362,G2A-04,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Aus der erfolgreichen Reservierung keine Kernelmessung ableiten. Es fehlen Endzähler und Leere.
+W3,G2A,ZUSATZ,Q3/2,G2A-P368,G2A-04,VOR_ENTSCHEID,"Vor Wahl eines gemeinsam genutzten Hosts: Boot-Identität, Endzähler und Prozessleere zusammen prüfen. Die Quotenprobe erreicht keinen Hostabbruch."
+W3,G2C,BELEG,Q2-B12,G2C-P088,G2C-01,VOR_ENTSCHEID,Byteerhalt und Linkablehnung bestätigen den Transportausschnitt. Abbruch und Import brauchen gemeinsame IDs.
+W3,G2C,BELEG,Q4-R08,G2C-P112,G2C-02,VOR_ENTSCHEID,"Das Overlay aktiviert den Brokerpfad. Nur der Abgleich mit ImageID, Lease und Austritt bestätigt den Betrieb."
+W3,G2C,BELEG,Q4-R12,G2C-P116,G2C-02,VOR_ENTSCHEID,CPU-Rate begrenzt keinen Gesamtverbrauch. Unter paralleler Last bis zum letzten Kind messen.
+W3,G2C,Nachweis,A22-P085/K08,G2C-P304,G2C-02,VOR_ENTSCHEID,Ohne Prozesssicht keine Aussage zur Sandbox. Native Ausführung nur bei belegtem Ende zulassen.
+W3,G2C,Nachweis,A22-P093/K08,G2C-P311,G2C-02,VOR_ENTSCHEID,Ein Timeout belegt keine Isolation. Gemeinsam genutzte Worker nur mit Prozess- und Rollentrennung.
+W3,G2C,Nachweis,A22-P147/K08,G2C-P335,G2C-02,VOR_ENTSCHEID,Ein abgewiesenes Verzeichnis ist kein Kernelbeleg. Workergrenze erst nach bestätigter Begrenzung und Räumung wählen.
+W3,G2C,ZUSATZ,A16-P003/K09,G2C-P340,G2C-06,VOR_ENTSCHEID,Der Heap-Unterschied nach Ablehnung begründet ein Eingangsbudget. Der Parallelpeak bleibt ungemessen.
+W3,G3,Empfehlung,J05,G3-S7-J05,G3-41,VOR_ENTSCHEID,Workerwechsel nur mit belastbarer Bindung
+W4,G1C,BELEG,Q4-G12,G1C-P018,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Eine gesperrte Migration darf nicht als dauerhafte Registry gelten
+W4,G1C,BELEG,Q4-R05,G1C-P021,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Abruf und GC müssen denselben Datenbestand der tatsächlich gewählten Registry treffen
+W4,G1C,BELEG,Q5-B07,G1C-P022,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Nach Ersatz muss der freigegebene Digest erneut lesbar sein
+W4,G1C,Befund,S1-A20-P027-F01,G1C-P089,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Nach Ersatz Digest vom gewählten Endpunkt lesen
+W4,G1C,Befund,S3-A20-P036-F02,G1C-P178,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Tatsächlichen Datenmount der gewählten Registry prüfen
+W4,G1C,ZUSATZ,A13-P004/K06,G1C-P302,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Vor neuem Push muss der alte Versuch über seinen Inhalt auffindbar sein
+W4,G1C,ZUSATZ,S1-A20-P027-F01,G1C-P313,G1C-07,VOR_ENTSCHEID,Speicher- und Retrywahl abhängig vom Wiederfinden des ursprünglichen Digests · Der aktive Speicher muss nach Podwechsel die vom Leser benötigten Bytes liefern
+W4,G2B,Nachweis,A21-P118/K06,GB-274,GB3,VOR_ENTSCHEID,"RWOP nur für den Registry-Renderer prüfen, PostgreSQL verwendet RWO. Beide brauchen S0-Rücklesung. E16 Z10 zeigt nur die Veröffentlichung."
+W4,G2B,ZUSATZ,A21-P118/K06,GB-350,GB3,VOR_ENTSCHEID,"RWOP nur für den Registry-Renderer prüfen, PostgreSQL verwendet RWO. Beide brauchen S0-Rücklesung. E16 Z10 zeigt nur die Veröffentlichung."
+W4,G3,Empfehlung,L05,G3-S7-L05,G3-43,VOR_ENTSCHEID,Overlay nur bei belegter Buildwirkung werten
+W4,G3,Empfehlung,L07,G3-S7-L07,G3-43,VOR_ENTSCHEID,Speicherwechsel nur mit Rückleseweg
+W4,G3,Empfehlung,L11,G3-S7-L11,G3-43,VOR_ENTSCHEID,Herkunft neben gerenderten Bytes sichern
+W4,G3,Empfehlung,L30,G3-S7-L30,G3-43,VOR_ENTSCHEID,Byte nach Auswahlwirkung prüfen
+W4,G3,Empfehlung,P23,G3-S7-P23,G3-44,VOR_ENTSCHEID,Historische Freigabe auf Geltung prüfen
+W4,G3,BELEG,Q3-L14,G3-E28-D-Q3-L14,G3-28,VOR_ENTSCHEID,Dateiauswahl trotz LF berücksichtigen
+W5,G1E,BELEG,Q3-P24,X-Q3-P24,G1E-05,VOR_ENTSCHEID,"Berechtigungen am installierten Empfänger verifizieren, wenn die Hostintegration übernommen wird."
+W5,G1E,BELEG,Q6-R15,X-Q6-R15,G1E-08,VOR_ENTSCHEID,Diagnose ohne Workspace begrenzen. Vor automatischer Übernahme Zugriffsentzug am Gateway mit positiver Kontrolle prüfen.
+W5,G1E,ZUSATZ,Q6/Q6-R15,X-Q6-Q6-R15,G1E-08,VOR_ENTSCHEID,Ohne belegte Verweigerung keine automatische Zweitdiagnose mit weitergehenden Rechten übernehmen.
+W5,G2A,Nachweis,A03-P003/K08,G2A-P195,G2A-06,VOR_ENTSCHEID,Gemeinsamer Stream nur bei belegter Feldtrennung. Sonst private Nutzdaten vom Betriebsstrom trennen.
+W5,G2A,Nachweis,A08-P003/K08,G2A-P265,G2A-06,VOR_ENTSCHEID,Direkter Operatorversand nur bei wirksamer Zielbindung am geladenen Adapter. Importabbruch und abgewiesener Issuer beantworten verschiedene Fragen.
+W5,G2A,Nachweis,A09-P012/K08,G2A-P272,G2A-06,VOR_ENTSCHEID,Direkter Import nur mit eingeschränktem Schreibziel am Repository. Eine Compilerwahl ist keine Berechtigung.
+W5,G2A,Nachweis,A12-P005/K08,G2A-P280,G2A-06,VOR_ENTSCHEID,Direktes Lesen nur mit erzwungener Lease und Objektgrenze. Andernfalls am Broker begrenzen.
+W5,G2A,Nachweis,A13-P014/K08,G2A-P288,G2A-06,VOR_ENTSCHEID,Direkte Providerzugriffe nur bei belegter Zielbindung je Protokoll. Andernfalls vermittelten Zugriff wählen.
+W5,G2B,Nachweis,A21-P002/K08,GB-176,GB6,VOR_ENTSCHEID,Delegierte Freigabe erst bei belegten Zielrechten wählen. E24 Z11 erreicht die Tokenstufe nicht.
+W5,G2B,ZUSATZ,A01-P001/K08,GB-343,GB5,VOR_ENTSCHEID,Fehlende Eingabe vor Tokenvergabe ist keine verweigerte Fremdfreigabe. Fremden Jobstand ausklammern.
+W5,G2B,ZUSATZ,A21-P002/K08,GB-349,GB5,VOR_ENTSCHEID,Delegierte Freigabe erst bei belegten Zielrechten wählen. E24 Z11 erreicht die Tokenstufe nicht.
+W5,G2C,BELEG,Q2-F01,G2C-P095,G2C-05,VOR_ENTSCHEID,Review muss einen unabhängigen Empfänger mit eigenem Grant belegen.
+W5,G2C,BELEG,Q4-R13,G2C-P117,G2C-05,VOR_ENTSCHEID,Forge braucht den effektiven Arbeitsbereich und Schreibumfang am Empfänger.
+W5,G2C,BELEG,Q4-R14,G2C-P118,G2C-05,VOR_ENTSCHEID,Bei Echo die ausgewählte Reviewrolle pro Slice und den unveränderten Snapshot prüfen.
+W5,G2C,BELEG,Q6-R01,G2C-P135,G2C-05,VOR_ENTSCHEID,Ein altes Workspace-Dokument kann erhalten bleiben. Die verwendete Projektion je Sitzung nachweisen.
+W5,G2C,Nachweis,A22-P004/K08,G2C-P270,G2C-05,VOR_ENTSCHEID,Rollenimage prüfen · Zugriffsgrenze · Keine Freigabe des Digests.
+W5,G2C,Nachweis,A22-P065/K08,G2C-P299,G2C-05,VOR_ENTSCHEID,Worker-Scope anwenden · Zugriffsgrenze · Kein unkontrolliertes Pool-Reuse.
+W5,G2C,Nachweis,A22-P086/K08,G2C-P305,G2C-03,VOR_ENTSCHEID,Namespace-Schreiben erfordert ein Belegpaar positiver und verweigerter Wirkung.
+W5,G2C,Nachweis,A22-P092/K08,G2C-P310,G2C-05,VOR_ENTSCHEID,Plugin-Leases und Grants · Zugriffsgrenze · Keine Plugin-Laufzeitfreigabe.
+W5,G2C,Nachweis,A22-P094/K08,G2C-P312,G2C-05,VOR_ENTSCHEID,Fehlender Kontakt allein kann auch Startabbruch bedeuten. Provider nur nach positiver Kontrolle übernehmen.
+W5,G2C,Nachweis,A22-P098/K08,G2C-P316,G2C-05,VOR_ENTSCHEID,Archviewer und AX41-Overlay · Zugriffsgrenze · Keine Annahme wirksamer Rollen aus YAML.
+W5,G2C,Nachweis,A22-P108/K08,G2C-P322,G2C-05,VOR_ENTSCHEID,Checkout an Auftrag binden · Zugriffsgrenze · Keine externe Übergabe über ungeprüften Adapter.
+W5,G2C,Nachweis,A22-P109/K08,G2C-P323,G2C-05,VOR_ENTSCHEID,URL und Run reichen nicht. Zielbindung am tatsächlichen Einstieg vor Wirkung bestätigen.
+W5,G2C,Nachweis,A22-P133/K08,G2C-P329,G2C-05,VOR_ENTSCHEID,Prism nur bei nachgewiesener Trennung der Proxy- und Direktrolle zulassen.
+W5,G2C,ZUSATZ,A12-P005/K08,G2C-P338,G2C-03,VOR_ENTSCHEID,Ohne berechtigte und abgewiesene Testidentität keine Übernahme der Schreibrechte.
+W5,G2C,ZUSATZ,A22-P086/K08,G2C-P341,G2C-03,VOR_ENTSCHEID,Fremdzugriff und erfolgreicher Eigenzugriff müssen beim selben Controller sichtbar sein.
+W5,G2C,ZUSATZ,Q4/E05,G2C-P349,G2C-05,VOR_ENTSCHEID,Die Ablehnung eines externen Adapters belegt keine wirksame Rollenwahl im finalen Image.
+W5,G2C,ZUSATZ,Q6/Q6-R01,G2C-P351,G2C-05,VOR_ENTSCHEID,Die Kopiermatrix begrenzt die Zusage zur Aktualisierung. Vor Bindung beide Rollen auf persistentem Volume vergleichen.
+W6,G1A,Befund,Q010,G1A-B004,G1A-03,VOR_ENTSCHEID,Version und Gültigkeit beim Replay sichern · Alte Graphen laden mit ursprünglicher Kodierung oder stoppen vor Dispatch.
+W6,G1A,Befund,Q011,G1A-B005,G1A-03,VOR_ENTSCHEID,Version und Gültigkeit beim Replay sichern · Altimport verlangt explizite Wahl und meldet alle verworfenen Felder.
+W6,G1A,BELEG,Q3-P04,G1A-Q026,G1A-03,VOR_ENTSCHEID,"Version und Gültigkeit beim Replay sichern · Gespeicherte Selektoren müssen reproduzierbare Manifestbytes liefern. R12 schützt gegen leere Eingabe, R22 erreicht den Vergleich nicht."
+W6,G1B,ZUSATZ,L14,G1B-P223,G1B-07,VOR_ENTSCHEID,"Wiederanlauf und Grenzen · Vor Ersatz beide CLI und Recovery mit 16-Byte-Limit, 28 und 262181 Bytes sowie Restore vergleichen"
+W6,G1C,Befund,S2-A16-P003-F01,G1C-P104,G1C-05,VOR_ENTSCHEID,Entfall der Hülle nur bei geklärten Altlesern · Erstauftrag und Reparatur mit allen Vertragsfeldern lesen
+W6,G1E,BELEG,Q4-R15,X-Q4-R15,G1E-03,VOR_ENTSCHEID,Die temporäre Umschreibung schützt im Textvergleich. Archivzugriff und Eigentümer beim Rückstart bedingen die Übernahme.
+W6,G1E,ZUSATZ,A22-P069/K08,X-A22-P069-K08,G1E-01,VOR_ENTSCHEID,"Nur vor Übernahme historischer ACP-Belege den authentischen Export mit zwei Sitzungen, falschem Pin und verändertem Inhalt fordern."
+W6,G1E,ZUSATZ,J27,X-J27,G1E-06,VOR_ENTSCHEID,"Alte Rezeptpflicht erst nach Parität der Negativfälle, Vorlage, Referenzabschnitte und Klärung externer Leser aufgeben."
+W6,G1E,ZUSATZ,L20,X-L20,G1E-06,VOR_ENTSCHEID,"Nur die Rückspeisung ersetzen, wenn zwei kalte Läufe, Driftleser und Abbruch dieselbe geprüfte Semantik bewahren."
+W6,G1E,ZUSATZ,L21,X-L21,G1E-06,VOR_ENTSCHEID,"Einzelnachweis nur bei unabhängiger Erkennung von eigenem Fehler, falschem Linktyp, leerem Soll und fremder Drift übernehmen."
+W6,G1E,ZUSATZ,L27,X-L27,G1E-09,VOR_ENTSCHEID,Navigation und Archiv getrennt entscheiden. Erst nach Leserklärung und vollständigem Rücklesen am Pin umstellen.
+W6,G2C,ZUSATZ,L02,G2C-P343,G2C-05,VOR_ENTSCHEID,Hülle nur bei nachgewiesener Parität für Erstauftrag und Reparatur sowie geklärten externen Lesern ausmustern.
+W6,G3,Empfehlung,J27,G3-S7-J27,G3-45,VOR_ENTSCHEID,Rezeptpflicht erst nach reproduzierbarem Inhalt lösen
+W6,G3,Empfehlung,L02,G3-S7-L02,G3-45,VOR_ENTSCHEID,Nur ungebundene Hülle zur Disposition stellen
+W6,G3,Empfehlung,L09,G3-S7-L09a G3-S7-L09b,G3-45,VOR_ENTSCHEID,Selektor nach Planwirkung beurteilen / Typdeklaration unabhängig bewerten
+W6,G3,Empfehlung,L13,G3-S7-L13,G3-44,VOR_ENTSCHEID,Historische Werkzeuge erst nach Nutzungsabgleich einordnen
+W6,G3,Empfehlung,L14,G3-S7-L14,G3-45,VOR_ENTSCHEID,Zweite Suche nur bei Lesegleichheit ablösen
+W6,G3,Empfehlung,L15,G3-S7-L15,G3-41,VOR_ENTSCHEID,Altjournal und Testprofile separat bewerten
+W6,G3,Empfehlung,L20,G3-S7-L20,G3-45,VOR_ENTSCHEID,Fachannotation von Ausgabe lösen
+W6,G3,Empfehlung,L26,G3-S7-L26,G3-44,VOR_ENTSCHEID,Externe Links nach Herkunft bewerten
+W6,G3,Empfehlung,L27,G3-S7-L27,G3-45,VOR_ENTSCHEID,Historischen Einstieg nur bei erreichbarem Ersatz ausblenden
+W6,G3,BELEG,Q3-R13,G3-E28-D-Q3-R13,G3-28 G3-45,VOR_ENTSCHEID,Migrationsveto und Providerwahl trennen
+W6,G3,ZUSATZ,L09,G3-E28-D-Q3-R13 G3-E28-L28-Shim,G3-28 G3-45,VOR_ENTSCHEID,Providerplan und eigenständige Typwirkung getrennt klären
+W7,G3,Empfehlung,P04,G3-S7-P04,G3-26,VOR_ENTSCHEID,Erreichbarkeit je Richtung prüfen
+W7,G3,Empfehlung,U01,G3-S7-U01,G3-26,VOR_ENTSCHEID,Zeitregel vor neuer Generation entscheiden
+W7,G3,BELEG,Q3-L03,G3-E26-T07-030 G3-E26-T07-031,G3-26,VOR_ENTSCHEID,Zeitregel gegenüber v1 entscheiden
+W7,G3,BELEG,Q3-L18,G3-E35-T07-075 G3-E35-T07-076 G3-E35-T07-077,G3-35,VOR_ENTSCHEID,PASS → FINDING · Erlaubte Treffer und Qualität getrennt abnehmen
+W7,G3,BELEG,Q5-P07,G3-E26-T07-048,G3-26,VOR_ENTSCHEID,FINDING → PASS · Historische Gewichtung erhalten und Zeitregel für neue Generation bestimmen
+W7,G3,ZUSATZ,Q3/9,G3-E35-T07-075 G3-E35-T07-101 G3-E35-T07-102,G3-35,VOR_ENTSCHEID,Gekoppelte Speicherung bei Unterbrechung klären
+W7,G3,ZUSATZ,S2-A15-P014-F01,G3-E26-T07-030 G3-E26-T07-031 G3-E26-T07-048,G3-26,VOR_ENTSCHEID,Zeitregel gegenüber v1 entscheiden
+W7,G3,ZUSATZ,S2-A20-P013-F01,G3-E26-T07-100,G3-26,VOR_ENTSCHEID,Beide Netzrichtungen vor Dispatch prüfen

@@ -1,0 +1,269 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+Empfehlung,D01,G3-S7-D01,G3-28,ABNAHME,Delegierte Reservierung statt Adaptertext prüfen
+Empfehlung,D02,G3-S7-D02,G3-28,ABNAHME,Validierung pro öffentlichem Einstieg erhalten
+Empfehlung,D03,G3-S7-D03,G3-41,ABNAHME,Nur unter Sperre verbindlich urteilen
+Empfehlung,D04,G3-S7-D04,G3-41,ABNAHME,TTL-Semantik je Sperrtyp angleichen
+Empfehlung,D05,G3-S7-D05,G3-27,ABNAHME,Eindeutigkeit auf den jeweiligen Namensraum begrenzen
+Empfehlung,D06,G3-S7-D06,G3-41,ABNAHME,Bereitschaft und Kapazität separat erhalten
+Empfehlung,D07,G3-S7-D07,G3-28,ABNAHME,"Eine Bundle-Regel ableiten, eigenständige Zitierregel lassen"
+Empfehlung,D08,G3-S7-D08,G3-28,ABNAHME,Tatsächliche Buildquellen prüfen
+Empfehlung,D09,G3-S7-D09,G3-43,ABNAHME,Rollenauswahl vor Publikation auflösen
+Empfehlung,D10,G3-S7-D10,G3-43,ABNAHME,Unabhängige Rollenerwartung behalten
+Empfehlung,D11,G3-S7-D11,G3-28,ABNAHME,SDK erst bei identischem Aktivierungsvertrag erwägen
+Empfehlung,D12,G3-S7-D12,G3-42,ABNAHME,Ablaufveto von Baselinepflege trennen
+Empfehlung,D13,G3-S7-D13,G3-43,ABNAHME,Beschlossene Versionsquelle über das finale Image prüfen
+Empfehlung,D14,G3-S7-D14,G3-43,ABNAHME,Offline-Lock mitsamt Herkunft erhalten
+Empfehlung,D15,G3-S7-D15,G3-44,ABNAHME,Zusammengehörige Seiten gemeinsam freigeben
+Empfehlung,D16,G3-S7-D16,G3-42,ABNAHME,Gesamtfrist an Elternprozess binden
+Empfehlung,J01,G3-S7-J01,G3-28,ABNAHME,"Abhängigkeitsregeln erhalten, Breite einfrieren"
+Empfehlung,J02,G3-S7-J02,G3-41,ABNAHME,Sperre bis zum letzten Schreiber halten
+Empfehlung,J03,G3-S7-J03,G3-41,ABNAHME,Speicherfehler getrennt klären
+Empfehlung,J04,G3-S7-J04,G3-41,ABNAHME,Live und Replay aus denselben Fakten ableiten
+Empfehlung,J05,G3-S7-J05,G3-41,VOR_ENTSCHEID,Workerwechsel nur mit belastbarer Bindung
+Empfehlung,J06,G3-S7-J06,G3-43,ABNAHME,Schreibbesitz vor Replikazahl festlegen
+Empfehlung,J07,G3-S7-J07,G3-41,ABNAHME,"Besitzbeleg erhalten, auch nach 503 lesen"
+Empfehlung,J08,G3-S7-J08,G3-42,ABNAHME,Fehlende Coverage separat melden
+Empfehlung,J09,G3-S7-J09,G3-41,ABNAHME,Gesamtbudget über Signalwechsel behalten
+Empfehlung,J10,G3-S7-J10,G3-28,ABNAHME,Echte Besitzkonflikte als Kanten ausdrücken
+Empfehlung,J11,G3-S7-J11,G3-27,ABNAHME,Ungeklärtes Finalziel zurückgeben
+Empfehlung,J12,G3-S7-J12,G3-41,ABNAHME,Freigabegrund mit Eingabe speichern
+Empfehlung,J13,G3-S7-J13,G3-28,ABNAHME,"Import erhalten, Graph vor Aktivierung prüfen"
+Empfehlung,J14,G3-S7-J14,G3-41,ABNAHME,Geschützte Ausgangsbytes bewahren
+Empfehlung,J15,G3-S7-J15,G3-42,ABNAHME,Cache nur bei vollständiger Auswahl nutzen
+Empfehlung,J16,G3-S7-J16,G3-42,ABNAHME,Konflikte pro Anforderung erhalten
+Empfehlung,J17,G3-S7-J17,G3-42,ABNAHME,Deterministisches Veto vor Agent erhalten
+Empfehlung,J18,G3-S7-J18,G3-41,ABNAHME,Versand und gespeicherte Arbeit trennen
+Empfehlung,J19,G3-S7-J19,G3-41,ABNAHME,Wiederfinden ohne alte Bereitschaft zu übernehmen
+Empfehlung,J20,G3-S7-J20,G3-42,ABNAHME,Modul auf fixiertem Commit prüfen
+Empfehlung,J21,G3-S7-J21,G3-28,ABNAHME,Determinismus über gespeicherte Eingaben prüfen
+Empfehlung,J22,G3-S7-J22,G3-43,ABNAHME,Besitz und Zustimmung vor Bedienaktion zeigen
+Empfehlung,J23,G3-S7-J23,G3-41,ABNAHME,Aufbewahrung an Importbeleg koppeln
+Empfehlung,J24,G3-S7-J24,G3-41,ABNAHME,Optionale Diagnose vom Pflichtversand trennen
+Empfehlung,J25,G3-S7-J25,G3-28,ABNAHME,Beispiel über tatsächliche Registrierung zeigen
+Empfehlung,J26,G3-S7-J26,G3-26,ABNAHME,Rechte am konkreten Rollenweg bewerten
+Empfehlung,J27,G3-S7-J27,G3-45,VOR_ENTSCHEID,Rezeptpflicht erst nach reproduzierbarem Inhalt lösen
+Empfehlung,J28,G3-S7-J28,G3-44,ABNAHME,Herkunft je ausgewähltem Offline-Artefakt führen
+Empfehlung,J29,G3-S7-J29,G3-44,ABNAHME,Fundstelle bis zum wirklichen Empfänger verfolgen
+Empfehlung,J30,G3-S7-J30,G3-44,ABNAHME,Lauf und Status über stabile IDs verbinden
+Empfehlung,J31,G3-S7-J31,G3-28,ABNAHME,Gespeicherte Graphversion für Altaufträge lesen
+Empfehlung,J32,G3-S7-J32,G3-29,ABNAHME,Direkte Bedienung ohne Drag erhalten
+Empfehlung,J33,G3-S7-J33,G3-29,ABNAHME,Stabile IDs beim Verschieben erhalten
+Empfehlung,J34,G3-S7-J34,G3-29,ABNAHME,Baumregeln beim Dokumentbesitzer belassen
+Empfehlung,J35,G3-S7-J35,G3-35,ABNAHME,"Vorfilter als Pflicht, Ranking als Option"
+Empfehlung,J36,G3-S7-J36,G3-36,ABNAHME,Nur eine verbindliche Auswahlsemantik übernehmen
+Empfehlung,L01,G3-S7-L01,G3-28,ABNAHME,Rolle am wirksamen Start auswählen
+Empfehlung,L02,G3-S7-L02,G3-45,VOR_ENTSCHEID,Nur ungebundene Hülle zur Disposition stellen
+Empfehlung,L03,G3-S7-L03,G3-44,ABNAHME,Rollenauftrag aus effektiver Auswahl erklären
+Empfehlung,L04,G3-S7-L04,G3-41,ABNAHME,Gemischten Bestand vollständig lesen
+Empfehlung,L05,G3-S7-L05,G3-43,VOR_ENTSCHEID,Overlay nur bei belegter Buildwirkung werten
+Empfehlung,L06,G3-S7-L06,G3-43,ABNAHME,Betriebsbesitz pro Ressource festlegen
+Empfehlung,L07,G3-S7-L07,G3-43,VOR_ENTSCHEID,Speicherwechsel nur mit Rückleseweg
+Empfehlung,L08,G3-S7-L08,G3-41,ABNAHME,ACK typisiert am Effektempfänger prüfen
+Empfehlung,L09,G3-S7-L09a G3-S7-L09b,G3-45,VOR_ENTSCHEID,Selektor nach Planwirkung beurteilen / Typdeklaration unabhängig bewerten
+Empfehlung,L10,G3-S7-L10,G3-43,ABNAHME,Historische Auswahl unveränderlich halten
+Empfehlung,L11,G3-S7-L11,G3-43,VOR_ENTSCHEID,Herkunft neben gerenderten Bytes sichern
+Empfehlung,L12,G3-S7-L12,G3-43,ABNAHME,Historische Werte nur als Vergleich behandeln
+Empfehlung,L13,G3-S7-L13,G3-44,VOR_ENTSCHEID,Historische Werkzeuge erst nach Nutzungsabgleich einordnen
+Empfehlung,L14,G3-S7-L14,G3-45,VOR_ENTSCHEID,Zweite Suche nur bei Lesegleichheit ablösen
+Empfehlung,L15,G3-S7-L15,G3-41,VOR_ENTSCHEID,Altjournal und Testprofile separat bewerten
+Empfehlung,L16,G3-S7-L16,G3-45,ABNAHME,Unabhängiges Soll vor Lauf festhalten
+Empfehlung,L17,G3-S7-L17,G3-44,ABNAHME,Pin vor Wiederverwendung klären
+Empfehlung,L18,G3-S7-L18,G3-43,ABNAHME,Versionen nach Werkzeugvertrag prüfen
+Empfehlung,L19,G3-S7-L19,G3-43,ABNAHME,Tatsächliche Konfiguration auslesen
+Empfehlung,L20,G3-S7-L20,G3-45,VOR_ENTSCHEID,Fachannotation von Ausgabe lösen
+Empfehlung,L21,G3-S7-L21,G3-45,ABNAHME,Pro benötigter Operation entscheiden
+Empfehlung,L22,G3-S7-L22,G3-28,ABNAHME,Registrierung ohne implizite Rechte erhalten
+Empfehlung,L23,G3-S7-L23,G3-43,ABNAHME,Lease-Regel am Empfänger nachweisen
+Empfehlung,L24,G3-S7-L24,G3-41,ABNAHME,Dauerhafte Quittung mit Bezug behalten
+Empfehlung,L25,G3-S7-L25,G3-27,ABNAHME,Zielmenge vor Aufteilung prüfen
+Empfehlung,L26,G3-S7-L26,G3-44,VOR_ENTSCHEID,Externe Links nach Herkunft bewerten
+Empfehlung,L27,G3-S7-L27,G3-45,VOR_ENTSCHEID,Historischen Einstieg nur bei erreichbarem Ersatz ausblenden
+Empfehlung,L28,G3-S7-L28,G3-44,ABNAHME,Teilübergabe als Fähigkeit erhalten
+Empfehlung,L29,G3-S7-L29,G3-29,ABNAHME,Spike-Prüfungen ausdrücklich auswählen
+Empfehlung,L30,G3-S7-L30,G3-43,VOR_ENTSCHEID,Byte nach Auswahlwirkung prüfen
+Empfehlung,L31,G3-S7-L31,G3-29,ABNAHME,Eigenständige Installation dokumentieren
+Empfehlung,P01,G3-S7-P01,G3-27,VOR_ENTSCHEID,Modulstand und Endstand getrennt binden
+Empfehlung,P02,G3-S7-P02,G3-28,ABNAHME,Aktivierung je Artefakt belegen
+Empfehlung,P03,G3-S7-P03,G3-41,ABNAHME,Dauerhafte Übergrösse vor Reservierung erkennen
+Empfehlung,P04,G3-S7-P04,G3-26,VOR_ENTSCHEID,Erreichbarkeit je Richtung prüfen
+Empfehlung,P05,G3-S7-P05,G3-43,ABNAHME,Effektive Kindentscheidung zeigen
+Empfehlung,P06,G3-S7-P06,G3-41,ABNAHME,Korrelationspflicht über Transporte vereinheitlichen
+Empfehlung,P07,G3-S7-P07,G3-28,ABNAHME,Pflichtabgabe unabhängig von Demo prüfen
+Empfehlung,P08,G3-S7-P08,G3-43,ABNAHME,Freigabemodi bei fachlichem Bedarf erhalten
+Empfehlung,P09,G3-S7-P09,G3-43,ABNAHME,Nach Transformation Rechte und Sync prüfen
+Empfehlung,P10,G3-S7-P10,G3-17,ABNAHME,Datenbesitz vor Wiederherstellung klären
+Empfehlung,P11,G3-S7-P11,G3-43,ABNAHME,Tatsächliche Modellbindung beobachten
+Empfehlung,P12,G3-S7-P12,G3-43,ABNAHME,Budget am gewählten Deployment messen
+Empfehlung,P13,G3-S7-P13,G3-43,ABNAHME,Änderung durch erneutes Lesen bestätigen
+Empfehlung,P14,G3-S7-P14,G3-41,ABNAHME,Freigabe nur für ursprünglichen Wait behalten
+Empfehlung,P15,G3-S7-P15,G3-42,ABNAHME,Fremde Checkpoints sperren
+Empfehlung,P16,G3-S7-P16,G3-42,ABNAHME,Ausgeführte Fälle separat zählen
+Empfehlung,P17,G3-S7-P17,G3-41,ABNAHME,Begrenzte Diagnose anteilig sichern
+Empfehlung,P18,G3-S7-P18,G3-43,ABNAHME,Überschreibungsreihenfolge offenlegen
+Empfehlung,P19,G3-S7-P19,G3-41,ABNAHME,Zielbudget neben Speicherlimit erhalten
+Empfehlung,P20,G3-S7-P20,G3-28,ABNAHME,Beide Antwortwege nur für reale Leser behalten
+Empfehlung,P21,G3-S7-P21,G3-41,ABNAHME,Unterbrechung vor neuem Versuch auflösen
+Empfehlung,P22,G3-S7-P22,G3-42,ABNAHME,Beispiele mit Fremdbelegen herausfordern
+Empfehlung,P23,G3-S7-P23,G3-44,VOR_ENTSCHEID,Historische Freigabe auf Geltung prüfen
+Empfehlung,P24,G3-S7-P24,G3-44,ABNAHME,Einstieg am verfügbaren Befehl messen
+Empfehlung,P25,G3-S7-P25,G3-42,ABNAHME,Manifest beim Gate lesen
+Empfehlung,P26,G3-S7-P26,G3-42,ABNAHME,Review-Inhalt getrennt vom Format erhalten
+Empfehlung,U01,G3-S7-U01,G3-26,VOR_ENTSCHEID,Zeitregel vor neuer Generation entscheiden
+Empfehlung,U02,G3-S7-U02,G3-43,ABNAHME,Erst endgültige Zugangsmenge beurteilen
+Empfehlung,U03,G3-S7-U03,G3-41,ABNAHME,Fristen pro Operation begrenzen
+Empfehlung,U04,G3-S7-U04,G3-41,ABNAHME,Versuchszahl nur bei gleicher Semantik teilen
+Empfehlung,U05,G3-S7-U05,G3-41,ABNAHME,Zähler am Leser verpflichtend machen
+Empfehlung,U06,G3-S7-U06,G3-43,ABNAHME,Werkzeugherkunft aus Build ableiten
+Empfehlung,U07,G3-S7-U07,G3-28,ABNAHME,Relative Referenz am Suite-Einstieg prüfen
+Empfehlung,U08,G3-S7-U08,G3-26,ABNAHME,Effektive Ingestion statt Nachbau prüfen
+Empfehlung,U09,G3-S7-U09,G3-41,ABNAHME,Fehler beim verursachenden Schritt melden
+Empfehlung,U10,G3-S7-U10,G3-43,ABNAHME,Rückkehr aus vollständiger Änderungsauswahl ableiten
+Empfehlung,U11,G3-S7-U11,G3-43,ABNAHME,Testmutation zuerst nachweisen
+Empfehlung,U12,G3-S7-U12,G3-42,ABNAHME,Unabhängiges Pflichtinventar verlangen
+Empfehlung,U13,G3-S7-U13,G3-28,ABNAHME,SDK nur am echten Import bewerten
+Empfehlung,U14,G3-S7-U14,G3-41,ABNAHME,Prozesssignal und Fachstatus trennen
+Empfehlung,U15,G3-S7-U15,G3-42,ABNAHME,Frische und Konsistenz unabhängig prüfen
+Empfehlung,U16,G3-S7-U16,G3-42,ABNAHME,Explizite Erwartung als Veto erhalten
+Empfehlung,U17,G3-S7-U17,G3-42,ABNAHME,Lokale Pflicht-IDs vollständig abgleichen
+Empfehlung,U18,G3-S7-U18,G3-41,ABNAHME,Szenario und Abbau getrennt abschliessen
+Empfehlung,U19,G3-S7-U19,G3-44,ABNAHME,Reader und unabhängige Inhaltsprüfung behalten
+Empfehlung,U20,G3-S7-U20,G3-44,ABNAHME,Fehlercode dem zuständigen Provider zuordnen
+Empfehlung,U21,G3-S7-U21,G3-43,ABNAHME,Validierung nach Auswahl ansetzen
+Empfehlung,U22,G3-S7-U22,G3-44,ABNAHME,Objektart vor Feldanreicherung prüfen
+Empfehlung,U23,G3-S7-U23,G3-44,ABNAHME,Transport am erwarteten Zielsatz messen
+Empfehlung,U24,G3-S7-U24,G3-42,ABNAHME,Modus und Versionspaar gemeinsam validieren
+Empfehlung,U25,G3-S7-U25,G3-29,ABNAHME,Jede mobile Wirkung einzeln beobachten
+Empfehlung,U26,G3-S7-U26,G3-29,ABNAHME,Persistenz getrennt von Projektion prüfen
+Empfehlung,U27,G3-S7-U27,G3-35,ABNAHME,Qualität und Kosten am gleichen Korpus vergleichen
+Empfehlung,U28,G3-S7-U28,G3-36,ABNAHME,Isolation in beiden Richtungen prüfen
+BELEG,Q1-R19,G3-E26-T07-016,G3-26,BELEGT,Abgelaufenen Claim nicht übernehmen
+BELEG,Q1-R26,G3-E26-T07-017 G3-E26-T07-018 G3-E26-T07-019 G3-E26-T07-020 G3-E26-T07-021 G3-E26-T07-022 G3-E26-T07-023,G3-26,ABNAHME,FINDING → BLOCKED · Frist und Empfänger beim Replay des Designauftrags binden
+BELEG,Q2-G18,G3-E26-T07-024 G3-E26-T07-025,G3-26,ABNAHME,Mehrdeutigkeit vor Verteilung sperren
+BELEG,Q2-G22,G3-E26-T07-026 G3-E26-T07-027,G3-26,ABNAHME,Widersprechende Suite nicht freigeben
+BELEG,Q3-L02,G3-E26-T07-028 G3-E26-T07-029 G3-E26-T07-103,G3-26,VOR_ENTSCHEID,PASS → BLOCKED · Wiederaufnahme mit derselben Freigabe vor Archivübernahme prüfen
+BELEG,Q3-L03,G3-E26-T07-030 G3-E26-T07-031,G3-26,VOR_ENTSCHEID,Zeitregel gegenüber v1 entscheiden
+BELEG,Q3-L05,G3-E29-T07-060 G3-E29-T07-061 G3-E29-T07-062,G3-29,ABNAHME,Zyklus ohne Datenverlust abweisen
+BELEG,Q3-L06,G3-E29-T07-063 G3-E29-T07-064,G3-29,ABNAHME,Ersetzen von Teiländerung unterscheiden
+BELEG,Q3-L07,G3-E29-T07-065 G3-E29-T07-095,G3-29,BELEGT,Unveränderte Projektion ohne Schreibaktion
+BELEG,Q3-L08,G3-E26-T07-032,G3-26,ABNAHME,Fehlerkörper trotz HTTP 200 erkennen
+BELEG,Q3-L09,G3-E26-T07-033,G3-26,ABNAHME,Kopien unabhängig vom Namen prüfen
+BELEG,Q3-L10,G3-E26-T07-034,G3-26,ABNAHME,"FINDING → PASS · Repository-Retry erhalten, API-Fehler separat abnehmen"
+BELEG,Q3-L11,G3-E26-T07-035,G3-26,ABNAHME,Schlüssel erst bei vollständiger Menge freigeben
+BELEG,Q3-L16,G3-E29-T07-066,G3-29,ABNAHME,Pflichtpakete vollständig nennen
+BELEG,Q3-L17,G3-E29-T07-067 G3-E29-T07-068 G3-E29-T07-069,G3-29,ABNAHME,IDs nach Reload eindeutig vergeben
+BELEG,Q3-L18,G3-E35-T07-075 G3-E35-T07-076 G3-E35-T07-077,G3-35,VOR_ENTSCHEID,PASS → FINDING · Erlaubte Treffer und Qualität getrennt abnehmen
+BELEG,Q3-L19,G3-E36-T07-084 G3-E36-T07-085 G3-E36-T07-086 G3-E36-T07-087 G3-E36-T07-088 G3-E36-T07-089 G3-E36-T07-090 G3-E36-T07-096,G3-36,ABNAHME,Reset quittieren
+BELEG,Q3-L21,G3-E17-T07-001,G3-17,ABNAHME,"FINDING → PASS · Summary-Leser erhalten, historische Erzeugung separat prüfen"
+BELEG,Q3-L22,G3-E17-T07-002,G3-17,BELEGT,Cache an Versuch binden
+BELEG,Q3-L23,G3-E26-T07-036,G3-26,BELEGT,Fehlende Releasebindung vor Fallback stoppen
+BELEG,Q3-L24,G3-E29-T07-070,G3-29,BELEGT,Unbegonnene Arbeit ohne Dokument lassen
+BELEG,Q3-L25,G3-E26-T07-037,G3-26,ABNAHME,Daten im tatsächlichen Renderer vergleichen
+BELEG,Q3-L26,G3-E26-T07-038,G3-26,ABNAHME,Blockade bis Freigabe erhalten
+BELEG,Q3-L27,G3-E17-T07-003,G3-17,ABNAHME,FINDING → PASS · Alte Einträge lesen und Pflichtspalten getrennt verifizieren
+BELEG,Q3-L28,G3-E26-T07-039 G3-E26-T07-040,G3-26,ABNAHME,Journalrechte von Reconciliation trennen
+BELEG,Q3-L29,G3-E26-T07-041,G3-26,ABNAHME,Nach Warten Stop erneut prüfen
+BELEG,Q3-L30,G3-E26-T07-042,G3-26,ABNAHME,Fachblockade und Transportfehler trennen
+BELEG,Q3-L31,G3-E35-T07-078 G3-E35-T07-079,G3-35,ABNAHME,Auch frühen DB-Fehler aufräumen
+BELEG,Q3-L33,G3-E26-T07-043,G3-26,ABNAHME,Button und Control auf gleiche Vorbedingung prüfen
+BELEG,Q3-L34,G3-E29-T07-071,G3-29,ABNAHME,Polling je Ansicht begrenzen
+BELEG,Q3-L35,G3-E26-T07-044,G3-26,BELEGT,Pflicht-Origin beim Start prüfen
+BELEG,Q3-L36,G3-E29-T07-072,G3-29,ABNAHME,Ladefehler von leerer Liste trennen
+BELEG,Q3-L38,G3-E29-T07-073,G3-29,ABNAHME,Alle schreibenden Verben beobachten
+BELEG,Q3-P20,G3-E26-T07-045 G3-E26-T07-104,G3-26,BELEGT,Wiederholung auf gleiche Richtung begrenzen
+BELEG,Q4-G10,G3-E35-T07-080,G3-35,BELEGT,Deaktivierung gegen Schema prüfen
+BELEG,Q4-G30,G3-E26-T07-046,G3-26,BELEGT,Ziel und Timer am Client vergleichen
+BELEG,Q5-E13,G3-E36-T07-091 G3-E36-T07-092 G3-E36-T07-093,G3-36,ABNAHME,"BLOCKED → FINDING · ID-Konflikt vor Anzeige sperren, echte Zustellung bleibt offen"
+BELEG,Q5-F06,G3-E26-T07-047,G3-26,BELEGT,Lokale Cachetreffer von dauerhafter Wirkung trennen
+BELEG,Q5-P01,G3-E17-T07-004 G3-E17-T07-005,G3-17,BELEGT,Falsche Objektbytes abweisen
+BELEG,Q5-P02,G3-E17-T07-006,G3-17,VOR_ENTSCHEID,Nach Antwortverlust vor Transport Wirkung lesen
+BELEG,Q5-P03,G3-E17-T07-007,G3-17,BELEGT,Veralteten Schreiber abweisen
+BELEG,Q5-P04,G3-E17-T07-008,G3-17,ABNAHME,Doppelte Publikation am Revisionszähler erkennen
+BELEG,Q5-P05,G3-E17-T07-009,G3-17,ABNAHME,Struktur zusätzlich zu Migrationsnamen prüfen
+BELEG,Q5-P06,G3-E17-T07-010 G3-E17-T07-011 G3-E17-T07-012 G3-E17-T07-013,G3-17,ABNAHME,Fehlende Quelle vor Freigabe erkennen
+BELEG,Q5-P07,G3-E26-T07-048,G3-26,VOR_ENTSCHEID,FINDING → PASS · Historische Gewichtung erhalten und Zeitregel für neue Generation bestimmen
+BELEG,Q5-P08,G3-E26-T07-049 G3-E26-T07-050,G3-26,ABNAHME,Wait-Frist beim Retry erhalten
+BELEG,Q5-P09,G3-E35-T07-081 G3-E35-T07-082,G3-35,ABNAHME,Nichtganzzahlige Grenze zurückweisen
+BELEG,Q5-P10,G3-E26-T07-051,G3-26,ABNAHME,Details als Fehler auswerten
+BELEG,Q5-P11,G3-E26-T07-052,G3-26,ABNAHME,Schlüssel generationsbezogen freigeben
+BELEG,Q6-C09,G3-E26-T07-053,G3-26,ABNAHME,Deaktivierung von erfolgreicher Arbeit unterscheiden
+BELEG,Q6-C24,G3-E17-T07-014,G3-17,ABNAHME,Effektive DB-Optionen dokumentieren
+BELEG,Q6-D04,G3-E26-T07-054,G3-26,ABNAHME,Jobbezug in Anleitung erhalten
+BELEG,Q6-D05,G3-E26-T07-055 G3-E26-T07-056,G3-26,ABNAHME,Wiederverwendung des Schlüssels erklären
+BELEG,Q6-D20,G3-E35-T07-083,G3-35,ABNAHME,Textgrenze am Tabellenende prüfen
+BELEG,Q6-D22,G3-E17-T07-015,G3-17,BELEGT,SQL-Probe um Objektleser ergänzen
+BELEG,Q6-D26,G3-E29-T07-074,G3-29,ABNAHME,Browserpfad am tatsächlichen Start prüfen
+BELEG,Q6-D27,G3-E36-T07-094,G3-36,ABNAHME,Port und Browserpfad reproduzierbar wählen
+BELEG,Q6-R20,G3-E26-T07-057,G3-26,ABNAHME,Posting begrenzen
+BELEG,Q6-R21,G3-E26-T07-058,G3-26,ABNAHME,Doppelte Promptbeiträge vermeiden
+BELEG,Q6-R22,G3-E26-T07-059 G3-E26-T07-105,G3-26,ABNAHME,Revisionsschritt im Auftrag eindeutig machen
+FALL,E17,G3-E17-T07-001 G3-E17-T07-002 G3-E17-T07-003 G3-E17-T07-004 G3-E17-T07-005 G3-E17-T07-006 G3-E17-T07-007 G3-E17-T07-008 G3-E17-T07-009 G3-E17-T07-010 G3-E17-T07-011 G3-E17-T07-012 G3-E17-T07-013 G3-E17-T07-014 G3-E17-T07-015 G3-E17-T07-097 G3-E17-T07-098 G3-E17-T07-099,G3-17,ABNAHME,Objektlesbarkeit je Freigabe sichern
+FALL,E26,G3-E26-T07-016 G3-E26-T07-017 G3-E26-T07-018 G3-E26-T07-019 G3-E26-T07-020 G3-E26-T07-021 G3-E26-T07-022 G3-E26-T07-023 G3-E26-T07-024 G3-E26-T07-025 G3-E26-T07-026 G3-E26-T07-027 G3-E26-T07-028 G3-E26-T07-029 G3-E26-T07-030 G3-E26-T07-031 G3-E26-T07-032 G3-E26-T07-033 G3-E26-T07-034 G3-E26-T07-035 G3-E26-T07-036 G3-E26-T07-037 G3-E26-T07-038 G3-E26-T07-039 G3-E26-T07-040 G3-E26-T07-041 G3-E26-T07-042 G3-E26-T07-043 G3-E26-T07-044 G3-E26-T07-045 G3-E26-T07-046 G3-E26-T07-047 G3-E26-T07-048 G3-E26-T07-049 G3-E26-T07-050 G3-E26-T07-051 G3-E26-T07-052 G3-E26-T07-053 G3-E26-T07-054 G3-E26-T07-055 G3-E26-T07-056 G3-E26-T07-057 G3-E26-T07-058 G3-E26-T07-059 G3-E26-T07-100 G3-E26-T07-103 G3-E26-T07-104 G3-E26-T07-105,G3-26,ABNAHME,Designbedarf und Wiederaufnahme getrennt prüfen
+FALL,E29,G3-E29-T07-060 G3-E29-T07-061 G3-E29-T07-062 G3-E29-T07-063 G3-E29-T07-064 G3-E29-T07-065 G3-E29-T07-066 G3-E29-T07-067 G3-E29-T07-068 G3-E29-T07-069 G3-E29-T07-070 G3-E29-T07-071 G3-E29-T07-072 G3-E29-T07-073 G3-E29-T07-074 G3-E29-T07-095,G3-29,ABNAHME,Baum und Auswahl nach Reload prüfen
+FALL,E35,G3-E35-T07-075 G3-E35-T07-076 G3-E35-T07-077 G3-E35-T07-078 G3-E35-T07-079 G3-E35-T07-080 G3-E35-T07-081 G3-E35-T07-082 G3-E35-T07-083 G3-E35-T07-101 G3-E35-T07-102,G3-35,ABNAHME,Trefferquote und Zulässigkeit getrennt prüfen
+FALL,E36,G3-E36-T07-084 G3-E36-T07-085 G3-E36-T07-086 G3-E36-T07-087 G3-E36-T07-088 G3-E36-T07-089 G3-E36-T07-090 G3-E36-T07-091 G3-E36-T07-092 G3-E36-T07-093 G3-E36-T07-094 G3-E36-T07-096,G3-36,ABNAHME,Auswahl an Frame und Generation binden
+ZUSATZ,Kontrolle-Q3-L05,G3-E29-T07-060,G3-29,BELEGT,Gültigen Zonenwechsel erhalten
+ZUSATZ,Kontrolle-Q3-L19,G3-E36-T07-084 G3-E36-T07-085 G3-E36-T07-086 G3-E36-T07-087 G3-E36-T07-088 G3-E36-T07-089,G3-36,ABNAHME,Reset quittieren
+ZUSATZ,Q2/P4-10,G3-E26-T07-024 G3-E26-T07-025 G3-E26-T07-026 G3-E26-T07-027,G3-26,ABNAHME,Mehrdeutigkeit vor Verteilung sperren
+ZUSATZ,Q3/8,G3-E26-T07-019 G3-E26-T07-024 G3-E26-T07-025 G3-E26-T07-029 G3-E26-T07-103 G3-E26-T07-104,G3-26,ABNAHME,Mehrdeutigkeit vor Verteilung sperren
+ZUSATZ,Q3/9,G3-E35-T07-075 G3-E35-T07-101 G3-E35-T07-102,G3-35,VOR_ENTSCHEID,Gekoppelte Speicherung bei Unterbrechung klären
+ZUSATZ,Q5/5,G3-E17-T07-003 G3-E17-T07-009 G3-E17-T07-010 G3-E17-T07-011 G3-E17-T07-012 G3-E17-T07-013 G3-E17-T07-097 G3-E17-T07-098 G3-E17-T07-099,G3-17,ABNAHME,Struktur zusätzlich zu Migrationsnamen prüfen
+ZUSATZ,Q6/Q6-D04,G3-E26-T07-016 G3-E26-T07-054,G3-26,ABNAHME,Jobbezug in Anleitung erhalten
+ZUSATZ,Q6/Q6-D05,G3-E26-T07-055 G3-E26-T07-056,G3-26,ABNAHME,Wiederverwendung des Schlüssels erklären
+ZUSATZ,Q6/Q6-D22,G3-E17-T07-010 G3-E17-T07-011 G3-E17-T07-015,G3-17,ABNAHME,Fehlende Quelle vor Freigabe erkennen
+ZUSATZ,S2-A15-P014-F01,G3-E26-T07-030 G3-E26-T07-031 G3-E26-T07-048,G3-26,VOR_ENTSCHEID,Zeitregel gegenüber v1 entscheiden
+ZUSATZ,S2-A20-P013-F01,G3-E26-T07-100,G3-26,VOR_ENTSCHEID,Beide Netzrichtungen vor Dispatch prüfen
+ZUSATZ,S6-R6-F01,G3-E17-T07-010 G3-E17-T07-011,G3-17,ABNAHME,Fehlende Quelle vor Freigabe erkennen
+BELEG,Q1-R31,G3-E28-D-Q1-R31,G3-28,BELEGT,Lesefehler von fehlender Deklaration unterscheiden
+BELEG,Q1-R32,G3-E28-D-Q1-R32,G3-28,ABNAHME,Dockerfile-Lesefehler blockiert statt Reparatur
+BELEG,Q1-R33,G3-E28-D-Q1-R33 G3-E28-L28-TestLint,G3-28,BELEGT,Werkzeugfehler behält Vorrang
+BELEG,Q1-R34,G3-E28-D-Q1-R34 G3-E28-L28-TestLint,G3-28,BELEGT,Reine Linttreffer an Reparatur geben
+BELEG,Q2-B01,G3-E27-D-Q2-B01,G3-27,ABNAHME,Modulanteil und Gesamtauftrag unterscheiden
+BELEG,Q2-B02,G3-E27-D-Q2-B02,G3-27,ABNAHME,Retryfähigkeit getrennt von Coverage prüfen
+BELEG,Q2-B41,G3-E27-D-Q2-B41,G3-27,BELEGT,Snapshot vor Runnerstart abgleichen
+BELEG,Q2-B44,G3-E28-D-Q2-B44 G3-E28-L28-StagePlugin G3-E28-L28-StageRoot,G3-28,ABNAHME,Aktivierung nach Root-Prüfung verlangen
+BELEG,Q2-B45,G3-E28-D-Q2-B45,G3-28,ABNAHME,Vertrauenswurzel am Host auflösen
+BELEG,Q2-B47,G3-E27-D-Q2-B47,G3-27,ABNAHME,Doppelte oder leere Ergebnisse abweisen
+BELEG,Q2-F13,G3-E27-D-Q2-F13 G3-E27-L27-Graph1 G3-E27-L27-Graph2 G3-E27-L27-Graph3,G3-27,ABNAHME,Finalfehler nach Ursache routen
+BELEG,Q2-F21,G3-E28-D-Q2-F21 G3-E28-L28-Cap,G3-28,ABNAHME,Historischen Capability-Eingang gesondert prüfen
+BELEG,Q2-G16,G3-E27-D-Q2-G16 G3-E27-L27-Graph1 G3-E27-L27-Graph2 G3-E27-L27-Graph3,G3-27,ABNAHME,Budget und Ziel getrennt prüfen
+BELEG,Q3-L04,G3-E27-D-Q3-L04 G3-E27-L27-C7 G3-E27-L27-C8 G3-E27-L27-C9 G3-E27-L27-C10 G3-E27-L27-Duplikat1 G3-E27-L27-Projekt1 G3-E27-L27-Viewport1 G3-E27-L27-Duplikat2 G3-E27-L27-Projekt2 G3-E27-L27-Viewport2 G3-E27-L27-Unbekannt,G3-27,ABNAHME,Kollision vor Map abweisen
+BELEG,Q3-L14,G3-E28-D-Q3-L14,G3-28,VOR_ENTSCHEID,Dateiauswahl trotz LF berücksichtigen
+BELEG,Q3-P01,G3-E28-D-Q3-P01 G3-E28-L28-RBasis G3-E28-L28-RWahl G3-E28-L28-RPaket G3-E28-L28-RBeide G3-E28-L28-RFremd G3-E28-L28-RReset,G3-28,BELEGT,Registrierung und Rollenwahl gemeinsam prüfen
+BELEG,Q3-P02,G3-E28-D-Q3-P02 G3-E28-L28-APsuccess G3-E28-L28-APfailure G3-E28-L28-APreplacement G3-E28-L28-AProllback G3-E28-L28-GLeer G3-E28-L28-GAktiv G3-E28-L28-GExport G3-E28-L28-GFrisch,G3-28,BELEGT,Export vor Aktivierung prüfen
+BELEG,Q3-P03,G3-E28-D-Q3-P03 G3-E28-L28-SNormal G3-E28-L28-SFehlt G3-E28-L28-SErneut G3-E28-L28-SVoll G3-E28-L28-SStage G3-E28-L28-SReopen G3-E28-L28-TestStore,G3-28,BELEGT,Pflichtnachweise vor Abgabe prüfen
+BELEG,Q3-P05,G3-E28-D-Q3-P05 G3-E28-L28-Bereinigt G3-E28-L28-BereinigtPaket G3-E28-L28-Grant G3-E28-L28-GGrant G3-E28-L28-GProvider G3-E28-L28-GReread,G3-28,BELEGT,Berechtigung explizit binden
+BELEG,Q3-P07,G3-E28-D-Q3-P07 G3-E28-L28-demo-auth-smoke1 G3-E28-L28-demo-auth-smoke2 G3-E28-L28-Import2 G3-E28-L28-Root2,G3-28,ABNAHME,Fehlbuild trotz JS erkennen
+BELEG,Q3-P08,G3-E28-D-Q3-P08 G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset,G3-28,ABNAHME,Generierte Ziele und Reader gemeinsam prüfen
+BELEG,Q3-P09,G3-E28-D-Q3-P09 G3-E28-L28-SDK,G3-28,ABNAHME,Generator vor Typvergleich laden
+BELEG,Q3-P10,G3-E27-D-Q3-P10 G3-E27-L27-Registry,G3-27,BELEGT,Registry-Digest vor Start prüfen
+BELEG,Q3-P16,G3-E28-D-Q3-P16 G3-E28-L28-IFrei G3-E28-L28-IRennen G3-E28-L28-IStop G3-E28-L28-IRetry,G3-28,ABNAHME,Installation gegen Rennen absichern
+BELEG,Q3-P17,G3-E28-D-Q3-P17,G3-28,BELEGT,Basisverhalten ohne Listener erhalten
+BELEG,Q3-R10,G3-E28-D-Q3-R10,G3-28,BELEGT,Go-Pin als Eingang prüfen
+BELEG,Q3-R13,G3-E28-D-Q3-R13,G3-28 G3-45,VOR_ENTSCHEID,Migrationsveto und Providerwahl trennen
+BELEG,Q3-R27,G3-E28-D-Q3-R27,G3-28,ABNAHME,Tatsächlich delegierte Quellen prüfen
+BELEG,Q3-R32,G3-E28-D-Q3-R32 G3-E28-L28-remote-test-gate1 G3-E28-L28-remote-test-gate2 G3-E28-L28-Import7 G3-E28-L28-Root7 G3-E28-L28-Streu,G3-28,ABNAHME,Emit-Menge neben Status prüfen
+BELEG,Q4-B10,G3-E28-D-Q4-B10,G3-28,ABNAHME,CLI-Export separat auflösen
+BELEG,Q4-G31,G3-E27-D-Q4-G31 G3-E27-L27-Config,G3-27,ABNAHME,Unbekannten Modus vor Ersatzwahl sperren
+BELEG,Q4-G32,G3-E28-D-Q4-G32,G3-28,ABNAHME,Rollennamen aus einer Auswahl ableiten
+BELEG,Q4-G33,G3-E28-D-Q4-G33 G3-E28-L28-SDK,G3-28,ABNAHME,Compilerimport im echten Lock prüfen
+BELEG,Q4-G41,G3-E28-D-Q4-G41 G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset,G3-28,ABNAHME,Unerreichte Folgeprüfung sichtbar lassen
+BELEG,Q4-G45,G3-E27-D-Q4-G45 G3-E27-L27-Tage,G3-27,ABNAHME,Importquittung vor Ablauf verlangen
+BELEG,Q5-F07,G3-E27-D-Q5-F07 G3-E27-L27-Duplikat1 G3-E27-L27-Projekt1 G3-E27-L27-Viewport1 G3-E27-L27-Duplikat2 G3-E27-L27-Projekt2 G3-E27-L27-Viewport2 G3-E27-L27-Alias,G3-27,ABNAHME,Projekt und verschachtelte Werte einfrieren
+BELEG,Q6-C12,G3-E27-D-Q6-C12 G3-E27-L27-Frist,G3-27,ABNAHME,Doppelte und übergrosse Fristen ablehnen
+BELEG,Q6-C13,G3-E27-D-Q6-C13,G3-27,ABNAHME,Abbruch bereits beim Start behandeln
+BELEG,Q6-D06,G3-E28-D-Q6-D06,G3-28,ABNAHME,Vollständige Ausnahme im Reader anzeigen
+BELEG,Q6-D10,G3-E28-D-Q6-D10,G3-28,ABNAHME,Rollenänderung ausserhalb docs erkennen
+BELEG,Q6-D21,G3-E28-D-Q6-D21 G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset G3-E28-L28-ReaderWarm G3-E28-L28-ReaderLayout G3-E28-L28-ReaderKalt G3-E28-L28-ReaderReset,G3-28,ABNAHME,Inventar und Reader aus gleicher Quelle abnehmen
+FALL,E27,G3-E27-D-Q2-B01 G3-E27-D-Q2-B02 G3-E27-D-Q2-B41 G3-E27-D-Q2-B47 G3-E27-D-Q2-F13 G3-E27-D-Q2-G16 G3-E27-D-Q3-L04 G3-E27-D-Q3-P10 G3-E27-D-Q4-G31 G3-E27-D-Q4-G45 G3-E27-D-Q5-F07 G3-E27-D-Q6-C12 G3-E27-D-Q6-C13 G3-E27-L27-C7 G3-E27-L27-C8 G3-E27-L27-C9 G3-E27-L27-C10 G3-E27-L27-Duplikat1 G3-E27-L27-Projekt1 G3-E27-L27-Viewport1 G3-E27-L27-Duplikat2 G3-E27-L27-Projekt2 G3-E27-L27-Viewport2 G3-E27-L27-Alias G3-E27-L27-Unbekannt G3-E27-L27-Registry G3-E27-L27-Config G3-E27-L27-Frist G3-E27-L27-Tage G3-E27-L27-Graph1 G3-E27-L27-Graph2 G3-E27-L27-Graph3,G3-27,ABNAHME,Zielgleichheit vor Verzweigung sichern
+FALL,E28,G3-E28-D-Q1-R31 G3-E28-D-Q1-R32 G3-E28-D-Q1-R33 G3-E28-D-Q1-R34 G3-E28-D-Q2-B44 G3-E28-D-Q2-B45 G3-E28-D-Q2-F21 G3-E28-D-Q3-L14 G3-E28-D-Q3-P01 G3-E28-D-Q3-P02 G3-E28-D-Q3-P03 G3-E28-D-Q3-P05 G3-E28-D-Q3-P07 G3-E28-D-Q3-P08 G3-E28-D-Q3-P09 G3-E28-D-Q3-P16 G3-E28-D-Q3-P17 G3-E28-D-Q3-R10 G3-E28-D-Q3-R13 G3-E28-D-Q3-R27 G3-E28-D-Q3-R32 G3-E28-D-Q4-B10 G3-E28-D-Q4-G32 G3-E28-D-Q4-G33 G3-E28-D-Q4-G41 G3-E28-D-Q6-D06 G3-E28-D-Q6-D10 G3-E28-D-Q6-D21 G3-E28-L28-Norm G3-E28-L28-OhneDemo G3-E28-L28-Review G3-E28-L28-ReviewPaket G3-E28-L28-Bereinigt G3-E28-L28-BereinigtPaket G3-E28-L28-Pflicht G3-E28-L28-Owner G3-E28-L28-Grant G3-E28-L28-Parallel G3-E28-L28-Reopen G3-E28-L28-SNormal G3-E28-L28-SFehlt G3-E28-L28-SErneut G3-E28-L28-SVoll G3-E28-L28-SStage G3-E28-L28-SReopen G3-E28-L28-TestDemo G3-E28-L28-TestStore G3-E28-L28-TestLint G3-E28-L28-APsuccess G3-E28-L28-APfailure G3-E28-L28-APreplacement G3-E28-L28-AProllback G3-E28-L28-GGrant G3-E28-L28-GProvider G3-E28-L28-GReread G3-E28-L28-GLeer G3-E28-L28-GAktiv G3-E28-L28-GExport G3-E28-L28-GFrisch G3-E28-L28-RBasis G3-E28-L28-RWahl G3-E28-L28-RPaket G3-E28-L28-RBeide G3-E28-L28-RFremd G3-E28-L28-RReset G3-E28-L28-IFrei G3-E28-L28-IRennen G3-E28-L28-IStop G3-E28-L28-IRetry G3-E28-L28-demo-auth-smoke1 G3-E28-L28-demo-auth-smoke2 G3-E28-L28-Import2 G3-E28-L28-Root2 G3-E28-L28-remote-test-gate1 G3-E28-L28-remote-test-gate2 G3-E28-L28-Import7 G3-E28-L28-Root7 G3-E28-L28-Streu G3-E28-L28-StagePlugin G3-E28-L28-StageRoot G3-E28-L28-SDK G3-E28-L28-TypOhne G3-E28-L28-TypMit G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset G3-E28-L28-ReaderWarm G3-E28-L28-ReaderLayout G3-E28-L28-ReaderKalt G3-E28-L28-ReaderReset G3-E28-L28-Cap G3-E28-L28-Apps G3-E28-L28-Shim,G3-28,ABNAHME,Aktivierung und Option getrennt abnehmen
+ZUSATZ,Kontrolle-Q3-P10,G3-E27-L27-C8 G3-E27-L27-C9,G3-27,BELEGT,Beide Ziele erhalten
+ZUSATZ,L09,G3-E28-D-Q3-R13 G3-E28-L28-Shim,G3-28 G3-45,VOR_ENTSCHEID,Providerplan und eigenständige Typwirkung getrennt klären
+ZUSATZ,Q3/5,G3-E28-L28-IFrei G3-E28-L28-IRennen G3-E28-L28-IStop G3-E28-L28-IRetry G3-E28-L28-demo-auth-smoke1 G3-E28-L28-demo-auth-smoke2 G3-E28-L28-Import2 G3-E28-L28-remote-test-gate1 G3-E28-L28-remote-test-gate2 G3-E28-L28-Import7 G3-E28-L28-Streu,G3-28,ABNAHME,Konkurrierenden Publish abgleichen
+ZUSATZ,Q3/7,G3-E28-L28-Norm G3-E28-L28-OhneDemo G3-E28-L28-Review G3-E28-L28-ReviewPaket G3-E28-L28-Bereinigt G3-E28-L28-BereinigtPaket G3-E28-L28-Pflicht G3-E28-L28-Owner G3-E28-L28-Grant G3-E28-L28-Parallel G3-E28-L28-Reopen G3-E28-L28-TestDemo G3-E28-L28-APsuccess G3-E28-L28-APfailure G3-E28-L28-APreplacement G3-E28-L28-AProllback G3-E28-L28-GGrant G3-E28-L28-GLeer G3-E28-L28-GExport G3-E28-L28-GFrisch G3-E28-L28-RBasis G3-E28-L28-RWahl G3-E28-L28-RPaket G3-E28-L28-RBeide G3-E28-L28-RFremd G3-E28-L28-RReset,G3-28,ABNAHME,Verwaisten Grant ablehnen
+ZUSATZ,Q6/Q6-D21,G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset G3-E28-L28-ReaderWarm G3-E28-L28-ReaderLayout G3-E28-L28-ReaderKalt G3-E28-L28-ReaderReset,G3-28,ABNAHME,Inventar ohne Cache reproduzieren
+ZUSATZ,S2-A12-P015-F01,G3-E28-L28-remote-test-gate1 G3-E28-L28-remote-test-gate2 G3-E28-L28-Import7 G3-E28-L28-Root7 G3-E28-L28-Streu,G3-28,ABNAHME,Remote-Emit trotz sieben Dateien sperren
+ZUSATZ,S3-A04-P005-F01,G3-E28-L28-demo-auth-smoke1 G3-E28-L28-demo-auth-smoke2 G3-E28-L28-Import2 G3-E28-L28-Root2,G3-28,ABNAHME,Demo-Emit trotz JS sperren
+ZUSATZ,S3-A04-P006-F01,G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset,G3-28,ABNAHME,Inventar ohne Cache reproduzieren
+ZUSATZ,S3-A20-P018-F01,G3-E28-L28-Apps,G3-28,ABNAHME,Automatische Kinder und direkte Regeln ausweisen
+ZUSATZ,S3-A21-P116-F01,G3-E28-L28-SDK,G3-28,ABNAHME,Import vor Typvergleich belegen
+ZUSATZ,S4-A12-P013-F01,G3-E28-L28-StagePlugin G3-E28-L28-StageRoot,G3-28,ABNAHME,Root-Grenze zusätzlich prüfen
