@@ -71,7 +71,7 @@ timeout 90s node --test tests/verification/reliability/t05q.mts · Exit 0, 4/4, 
 
 - T05-Q16-control, -lost, -lost404. skills/nova/core/test-gates/dispatch-operation.ts:18–54 (049ee22f09bddbed82e000694616e8707807d317) mit FileNovaRemotePlanStore (remote-dispatch-store.ts:16–51, aa1d7b9470a6a541cfb5254cb37fbf563b568dcb), 15 s, Poll 2 ms, Cleanup 500 ms. Transportdouble meldet anfänglich 404. submit ruft den echten FileBusterPlanJobStore.accept auf (remote-plan-service.ts:139–156), persistiert bei accepted das Fixtureergebnis über running und complete und liest aus neuer Storeinstanz completed zurück. Erst danach bei lost und lost404 einmal retryable Fehler. Nur lost404 simuliert einmal 404 trotz weiterhin vorhandener Headerdatei. Je Statusaufrufe / Submitaufrufe / Zustandsübergänge zu running / Endheader ergaben sich 1/1/1/1, 2/1/1/1 und 2/2/1/1. Job-ID und requestDigest bei jedem Submit und im Endstatus completed geprüft. Doppeltes Submit ist beobachtet, doppelte Jobwirkung in dieser Probe widerlegt. Kein Nachweis realer HTTP- oder Worker-Einmaligkeit.
 - T05-Q19 mit Artefakt aus Fixture Z48–51. Direkter Resultatabruf, synthetische Belegbytes, echter ACK nach Rücklesen des Graphen, erste Antwort danach verloren. Beleg im importierten blobs/sha256-Baum auf Bytegleichheit geprüft und umbenannt. Neuöffnung und Replay bricht mit DURABLE_BLOB_NOT_FOUND ab, weiterhin ein Resultataufruf, ein ACK, ein sichtbarer Graph. Originalbytes zurückbenannt, erneut geöffnet und Replay passed, zwei ACK-Aufrufe, ein Resultataufruf, ein Graph. readExecutionGraphs allein bestätigt daher keine aktuelle Vollständigkeit.
-- T05-QB02U mit timeout 60s node --test tests/verification/reliability/t05fullu.mts, Exit 0, 1/1, 8.526 s. Fixture wie Q19 mit durchgehend maximumRecords=2. Nach dem ersten Graphnachweis den ersten ACK-Versuch im lokalen Transport vor Buster abbrechen. Zwei weitere Jobs nacheinander abschliessen, bestätigen und sammeln, bis beide Receiptplätze belegt sind. Ein Header verbleibt. Nach Wiederöffnung liefert Replay BUSTER_DELIVERY_RECEIPT_CAPACITY_EXCEEDED, Hauptjob ohne deliveredAt. Nova completed liefert weiterhin passed, ein Graph, ein Resultatabruf, zwei ACK-Versuche für den Hauptjob, keine wirksame Bestätigung. Speicherkapazitätsfehler im Store erkennbar, HTTP-Abbildung nicht getestet. Vorprobe mit nur bei Wiederöffnung verkleinertem Limit nicht als eigene Wirkung gewertet.
+- T05-QB02U mit timeout 60s node --test tests/verification/reliability/t05fullu.mts, Exit 0, 1/1, 8.526 s. Fixture wie Q19 mit durchgehend maximumRecords=2. Nach dem ersten Graphnachweis den ersten ACK-Versuch im lokalen Transport vor Buster abbrechen. Zwei weitere Jobs nacheinander abschliessen, bestätigen und sammeln, bis beide Receiptplätze belegt sind. Ein Header verbleibt. Nach Wiederöffnung liefert Replay BUSTER_DELIVERY_RECEIPT_CAPACITY_EXCEEDED, Hauptjob ohne deliveredAt. Nova completed liefert weiterhin passed, ein Graph, ein Resultatabruf, zwei ACK-Versuche für den Hauptjob, keine wirksame Bestätigung. Speicherkapazitätsfehler im Store erkennbar, Die separate HTTP-Abbildung folgt in T05-F-14full. Vorprobe mit nur bei Wiederöffnung verkleinertem Limit nicht als eigene Wirkung gewertet.
 ### E18 · AC-Q5-R20 und Q6-D18 unter Prozess- und Antwortverlust
 
 Lokale D-Probe mit Node 24.24.0 und flock. D-Workspace-Links und 83 über die Lockdatei abgeglichene externe Abhängigkeiten (integrity), keine Änderung an Produktmodulen. Der erste Einstieg in den Bestandstest scheiterte beim Laden von Ajv, js-yaml, ws und anschliessend @axe-core/playwright. Ein zweiter Vollbaum scheiterte am freien Speicher. Die ausgewertete Probe nutzt den ersten vollständigen Produktbaum mit gezielter Installation. Der vorherige Ausschnitt des Stores ist kein Freigabebeleg.
@@ -243,7 +243,7 @@ try{console.log('B',m.acquire(r,'B',30000).fencingToken)}catch(e){console.log(e.
 
 ### E18 · Rücklesen und Journalwechsel
 
-`timeout 90 node --test restore05.mts` in tests/verification/reliability. Für die Wiederholung Zeilen 1–23 von buster-run-retention.test.mts unverändert vor den folgenden Block setzen. Nach Quittierung und Sammlung von A vollständige ruhende Wurzeln auf leeres Ziel kopiert. Ein verbleibender Job B mit passendem Ergebnisdigest und lesbarer test.log, eine separate Quittung A. Der Altbestand mit zwei abgeschlossenen Records wird beim Normalstart abgewiesen. Der explizite Verwerfungspfad wurde direkt nach erster Umbenennung unterbrochen, vor Rückkehr des Schreibaufrufs. Journal noch vorhanden, eine Quittung. Neuer Aufruf verarbeitet zwei Records (7066 Byte), danach zwei Quittungen, kein Journal. Weiterer Aufruf ohne Wirkung. Dies ist eine Verwerfung, kein Import alter Ergebnisse. Bestehende Quittung und Datenablage getrennt zählen. Konflikt mit abweichendem Altdigest bleibt separat zu prüfen.
+`timeout 90 node --test restore05.mts` in tests/verification/reliability. Für die Wiederholung Zeilen 1–23 von buster-run-retention.test.mts unverändert vor den folgenden Block setzen. Nach Quittierung und Sammlung von A vollständige ruhende Wurzeln auf leeres Ziel kopiert. Ein verbleibender Job B mit passendem Ergebnisdigest und lesbarer test.log, eine separate Quittung A. Der Altbestand mit zwei abgeschlossenen Records wird beim Normalstart abgewiesen. Der explizite Verwerfungspfad wurde direkt nach erster Umbenennung unterbrochen, vor Rückkehr des Schreibaufrufs. Journal noch vorhanden, eine Quittung. Neuer Aufruf verarbeitet zwei Records (7066 Byte), danach zwei Quittungen, kein Journal. Weiterer Aufruf ohne Wirkung. Dies ist eine Verwerfung, kein Import alter Ergebnisse. Bestehende Quittung und Datenablage getrennt zählen. Konflikt mit abweichendem Altdigest siehe Zusatzkontrolle cross05.
 
 ~~~ts
 import {FileDurableRecordStore} from '@kubeclaw/plugin-foundation/observability/durable-records'
@@ -311,6 +311,12 @@ for(const id of ['t05:a','t05_a'])try{const p=resolve(root,id);console.log(x,id,
 ~~~
 
 **Phase 6** sollte das Ergebnis und seine Zustellbestätigung getrennt speichern, Konflikte vor einem erneuten Schreibversuch auflösen und aktive Schreiber bis zum letzten Effekt verfolgen. Vor Übernahme je Vertrag die funktionierenden Negativfälle, die Wiederholung ohne zweiten Import, den Schutz aktiver Arbeit und das explizite Melden unvollständiger Diagnose erhalten. J06, J09, J23 und J24 bleiben Vorschläge. Zuerst dieselben Abnahmen am zuständigen Modul prüfen. Weitere Dienste oder Speicher erst bei nachgewiesenem Isolationsbedarf entscheiden. Kein Entfall und keine Änderung des Bestands.
+
+### E18 · Zusatzkontrolle cross05
+
+`timeout 90 node --test cross05.mts` im Verzeichnis tests/verification/reliability. Drei Tests in 6,25 s. Die erste Probe wiederholt den getrennten lokalen Restore mit zusätzlichem Konflikt nach der ersten Quittung. Vor der Wiederaufnahme nur den Requestdigest in beiden Feldern der gespeicherten Testquittung austauschen. BUSTER_DELIVERY_CONFLICT hält das Journal zurück. Erst die Wiederherstellung der Originalquittung lässt den Abschluss zu. Dies schützt vor einer widersprüchlichen Zuordnung. Es schützt nicht vor der leeren fehlerhaften Liste.
+
+Die zwei weiteren Proben verwenden je einen neuen unbestätigten Auftrag. An Tag 1, 2, 13 und 14 jeweils den Store erneut öffnen. Löschungen bei zwei Tagen 0/1/0/0, im Standard 0/0/0/1. Beide Quittungen zeigen nach der Löschung deliveredAt null. Damit ist auch die ursprüngliche Gegenprobe AC-T05-051 an den ganzen Tagen mit vollständigem D-Store erfasst. Der Anhang enthält den Treiber ab Zeile 24. Wie für restore05 die Zeilen 1–23 des Bestandstests voranstellen.
 
 ## Reproduktionsanhang
 
@@ -1016,4 +1022,52 @@ console.log('receipts final',fs.readdirSync(f.root+'/state/receipts').length)
 try{await store.acknowledge(id,{requestDigest:job.requestDigest,resultDigest:(await store.header(id)).status.result.resultDigest},clock)}catch(e){console.log('store cause',e.message)}
 })
 
+~~~
+
+### cross05.mts
+
+~~~ts
+import {FileDurableRecordStore} from '@kubeclaw/plugin-foundation/observability/durable-records'
+import {discardLegacyJournal} from '../../../skills/buster/engine/test-gates/discard-legacy-journal.ts'
+import fsp from 'node:fs/promises'
+test('T05-restore',async t=>{
+const f=fixture(t),a=await f.done('t05A'),b=await f.done('t05B')
+const old=f.root+'/old',legacy=new FileDurableRecordStore(old,f.options.recordLimits)
+for(const {job} of [a,b])await legacy.append('buster-plan-jobs',job.idempotencyKey,(await f.store.get(job.jobId)).payload)
+const file=old+'/records/store.json'
+console.log('old',JSON.parse(fs.readFileSync(file,'utf8')).records.length)
+assert.throws(()=>new FileBusterPlanJobStore(old,f.options),/LEGACY_JOURNAL_PRESENT/)
+await f.store.acknowledge(a.job.jobId,{requestDigest:a.job.requestDigest,resultDigest:a.output.result.resultDigest},now)
+await f.store.collectRetention(after(1),f.runtime,new Set())
+for(const dir of ['state','runtime'])fs.cpSync(f.root+'/'+dir,f.root+'/restored/'+dir,{recursive:true})
+const r=new FileBusterPlanJobStore(f.root+'/restored/state',f.options)
+console.log('restored',(await r.headers()).length,(await r.header(a.job.jobId)).deliveredAt, (await r.get(b.job.jobId)).payload.status.result.resultDigest===b.output.result.resultDigest,fs.readFileSync(runDirectory(f.root+'/restored/runtime',b.job.jobId)+'/test.log','utf8'))
+const orig=fsp.rename
+try{fsp.rename=async(x,y)=>{await orig(x,y);if(String(y).includes('/receipts/'))throw Error('T05-cut')}
+await assert.rejects(discardLegacyJournal(old,f.options.recordLimits,now),/T05-cut/)}finally{fsp.rename=orig}
+console.log('cut',fs.existsSync(file),fs.readdirSync(old+'/receipts').length)
+const receipt=old+'/receipts/'+fs.readdirSync(old+'/receipts')[0]
+const bytes=fs.readFileSync(receipt)
+const obj=JSON.parse(bytes)
+obj.requestDigest=obj.status.requestDigest='sha256:'+'1'.repeat(64)
+fs.writeFileSync(receipt,JSON.stringify(obj))
+await assert.rejects(discardLegacyJournal(old,f.options.recordLimits,now),/BUSTER_DELIVERY_CONFLICT/)
+assert.ok(fs.existsSync(file))
+fs.writeFileSync(receipt,bytes)
+console.log(await discardLegacyJournal(old,f.options.recordLimits,now),fs.existsSync(file),fs.readdirSync(old+'/receipts').length)
+console.log(await discardLegacyJournal(old,f.options.recordLimits,now))
+})
+
+for (const day of [2,14])test('T05-day-'+day,async t=>{
+const f=fixture(t,day===2?{mode:'retain_days',days:2}:undefined)
+const {job}=await f.done('T05-day-'+day)
+for(const n of [1,2,13,14]){
+const st=new FileBusterPlanJobStore(f.root+'/state',f.options)
+const sweep=await st.collectRetention(after(n),f.runtime,new Set())
+const h=await st.header(job.jobId)
+console.log(day,n,sweep.deleted.length,h?.deliveredAt,h?.deletedAt)
+assert.equal(sweep.deleted.length,Number(n===day))
+assert.ok(!h?.deliveredAt)
+}
+})
 ~~~
