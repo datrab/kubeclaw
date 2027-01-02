@@ -11,3 +11,20 @@ Audit f0c1c4f74045ee3a5eb5708f36b1b0ce6ff1f94a, Produkt D ffe5d1e2ba36d7430822a2
 **L02.** Die private Bibliothek hat einen Workspace-Link und Tests, keine zugewiesene Rolle in packaging/runtime/package-ownership.json:64 und keinen belegten automatischen Übersetzer für implementation.v2. Erhalten bleiben deterministische Datenprüfung, Abweisung von Accessors und UTF-8-Limits. Vor Entfall dynamische und externe Leser klären, Erst- und Reparaturauftrag samt Negativfällen gegen Ersatz prüfen und das alte Paket mit Lock rückspielbar halten. Keine Entfernung.
 
 **Wiederholung.** Skripte aus diesem Verzeichnis einzeln in eine isolierte D-Kopie legen. Node 24.24.0, npm 11.21.3, npm ci --ignore-scripts --no-audit --no-fund aus D-Lock. timeout 25 node Rolle.mjs, timeout 15 node --max-old-space-size=96 --expose-gc Kontrolle.mjs, timeout 10 node --expose-gc --max-old-space-size=64 Speicher.mjs. Nur synthetische Daten. Kontrolle enthält auch die E27-Vergleichsreihe.
+
+## E27 · Gleichheit vor der Verzweigung
+
+| Eingabe | Buster | Forge für M | Aussage |
+|---|---|---|---|
+| P, one → a | one → a | one → a | Gültiger Minimalfall |
+| two → b vor one → a, eindeutige Auswahl one two | b, a | a, b | Gleiche Paare nach Sortierung |
+| one → a und one → b | a und b | nur b | Die Map überschreibt die erste Bindung. Erneutes Lesen bleibt falsch, ursprünglicher Satz wieder a/a. |
+| Nur P durch Q ersetzt | identisch | identisch | Keine Projektkennung im Resultat |
+| Nach Übergabe Eingabepfad a zu c ändern | a | c | read-only schützt keine geteilte Referenz |
+| Erste compact-Breite überschreiben | Folgeprojekt 17 | kein Pixelobjekt | Neues Node-Verfahren beginnt wieder mit 390 |
+
+docs/understand/prism-runtime.md:965–983 weist Projekt, Dubletten, Pfade und Archiv dem Aufrufer zu. Der Mapper prüft das SHA-256-Format, reicht den gelieferten Wert unverändert weiter und berechnet keinen Archivdigest. Für die gültige Permutation ist Gleichheit der Zielmenge belegt. Keine Anforderung an einen reihenfolgeunabhängigen Archivhash ableitbar. Der separate Planvertrag in skills/buster/engine/test-gates/runner.ts:234–267,626 prüft Plan, Registry, Paketinhalt und Adapter vor Ausführung. Ein anderer Registry-Digest scheitert auch bei unverändertem Ziel. Das ist eine eigene Grenze. Weder der Plan noch der Mapper belegen eine produktive Verkettung. docs/use/prism-studio.md:3036 nennt keinen gepflegten produktiven Aufrufer.
+
+Für L25 und T03-A23-P063-F02 die Vorbedingungen im Handbuch beim Aufrufer festhalten. Q040 ist unabhängig davon ein reproduzierbarer Verlust der Isolation. Vorschlag für die Abnahme mit denselben Daten wie oben. Vor beiden Projektionen eine validierte Projekt- und Baselinebindung verlangen, mehrdeutige IDs ohne Ausgabe ablehnen, unbekannte Auswahl weiter ablehnen. Alle Werte pro Auftrag isolieren. Bei einer Teilzuweisung nur die vereinbarte Teilmenge vergleichen. Archiv und realen Empfänger in Phase 5 gesondert nachweisen.
+
+**Reproduktion.** Zweimal timeout 10 node Ziele.mjs in frischen Prozessen, timeout 15 node Gegenprobe.mjs und timeout 15 node Task.mjs aus der D-Kopie. Gegenprobe prüft auch E22 und E28. Task prüft E22 am SDK, inklusive 2048 gegenüber 2049 UTF-8-Bytes des Ergebnispfads. Keine Rohprompts speichern.
