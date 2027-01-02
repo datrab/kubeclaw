@@ -49,3 +49,62 @@ Für den Neubau den Entscheid über Vollständigkeit ersetzen. Eine unabhängige
 | Start gescheitert, Timeout oder Cleanup unklar | blockiert, Wirkung gegebenenfalls unbekannt | Runner, vor Wiederholung Zustand lesen |
 
 Nur bei einer rein lokalen, nebenwirkungsfreien Prüfung mit eindeutigem Rückgabetyp kann der separate Wirkungszähler entfallen. Diagnose mit Komponente, AC, Run, Versuch, Soll/Ist, Ursache, Auswirkung und nächster Prüfung abnehmen. Keine Rohprompts oder vertraulichen Nutzdaten. Prozesscode für Automatisierung behalten.
+
+## D4 · Was misst die Assertion?
+
+**Beobachtung.** Bei E08-covlie ergeben die DA-Zeilen 2/2, die deklarierte Summe 2/100. Der Provider besteht, obwohl der Umfang widersprüchlich ist. covlow, covempty und covdigest trennen echte Unterschreitung, fehlende Daten und falschen Digest bereits. E08-j2 akzeptiert einen positiven Fall trotz gemeldetem Fehler in der Suite. E08-a2 meldet Erfolg bei null Regeln. E08-l6 behandelt ein unerwartetes Objekt bei Exit null wie eine leere Trefferliste, l7 erkennt den Fehler bei Exit eins. Die Prüfung des Rückgabecodes ist nützlich und deckt nur einen Teil des Vertrags.
+
+**Schluss.** Drei verschiedene Fragen brauchen getrennte Antworten. Wurden alle vorgesehenen Fälle ausgewählt? Sind die Messdaten konsistent? Unterscheidet die Assertion eine fachlich relevante Abweichung? Weder 100 Prozent Zeilendeckung noch die Zahl registrierter Tests beantworten die dritte Frage. Umgekehrt ist fehlende Messung kein Beweis eines Produktfehlers.
+
+**Vorschlag und Abnahme.** Je Provider dieselben Mindestfragen stellen, die fachliche Erwartung im jeweiligen Modul belassen. Bei LCOV den vereinbarten Datei- und Zeilenumfang gegen die Details prüfen, bei JUnit Summen und Fälle vergleichen. Ungültige Form, leere Pflichtmenge, echte Verletzung und gültige Messung müssen vier unterscheidbare Resultate liefern. Ein generischer Ergebniszähler ist günstiger, übersieht aber bei unveränderter Anzahl eine vertauschte Zuordnung. Eine zusätzliche unabhängige Messung rechtfertigt sich, wenn sogar plausible Details am falschen Ziel entstehen können.
+
+Zum Beispiel genügen für P114 und P117–122 weder Texttreffer im Dockerfile noch ein Listener im Kommentar oder eine verdeckte Überschrift. Am günstigsten zunächst aktive Anweisung und Selektor strukturiert prüfen. Erst für die Zusage „erreichbar und sichtbar“ im gebauten Ziel Antwort, sichtbaren Inhalt und tatsächlich angewandte Regel beobachten. Einen Selektor bei gleichen Ports ändern und einen Text bei unverändertem DOM verdecken. Beide Varianten müssen an der passenden Grenze scheitern. Wenn eine reine Strukturzusage vereinbart ist, entfällt die Browserpflicht für diese Zusage. Browserwirkung dann ausdrücklich offen lassen.
+
+## D5 · Historische Tests, doppelte Pflege und falsche Alarme
+
+**Beobachtung.** In T08 E30-migration scheitern Prüfer und Generator. scripts/generate-suite-migration-status.mjs:8–11,43 liest selbst den fehlenden Status und erzeugt Markdown. scripts/check-suite-migration-workflow.mjs:19–20 liest vor der Moduswahl. Z. 61–141 schützen weiterhin wertvolle Phasen- und Quittungsregeln. T08 E31-P085 zeigt fünf getrennte blockierte Einstiegspunkte. Bei P092 sind zwei alte Builder-Aufrufe unbrauchbar, die v4-Kontrollen erkennen dagegen veränderte Bundles. T08-E32-P1b scheitert bereits am dritten von acht Pins. Ein ungeprüft aktualisierter Hash würde die Basisfrage verdecken.
+
+**Falsch negativ für korrekte Arbeit.** Bei T06 E24-Z10 verlangen check-plugin-system-v2-import-safety.mjs:29–32 und check-plugin-system-v2-phase12.mts:51–53 unter tests/verification/contracts jeweils 17/18 statt der ermittelten globalen 21/21. Lokale IDs ergeben bei Adaptern 18. Das ist eine Differenz der Zählweise, keine bestätigte Aktivierung. Ein umbenannter Test kann analog eine fachlich unveränderte Funktion blockieren. Umgekehrt kann der Austausch eines Eintrags bei konstanter Zahl unentdeckt bleiben.
+
+| Kandidat | Erhalten und zusammenführen | Gleichwertige Abnahme vor Ablösung |
+|---|---|---|
+| Doppelte Zähler und Matrixdeklarationen, P093/P107/P112 | Eine genehmigte Liste je Vertrag. Registrierung, Auswahl und Aktivierung separat messen. | ID bei gleicher Zahl tauschen, einen der 13 abweichenden Hooks auslassen und einen von 46 Fällen wählen. Nur korrekte Auswahl in JSON und Markdown, fehlende Aktivierung sperrt. |
+| Importierte Testmodule, P135/P140/P145 | Nur Fixture-Aufbau teilen. Registrierung beim verantwortlichen Test belassen. | Einzeln und gemeinsam exakt dieselben eindeutigen IDs, keine zusätzliche HTTP-Probe, kein Verlust des separat ausgewählten Replay. |
+| Historische Pflichtrezepte, Q002/P085/P090–092 | Heute genutzte Ablehnung, Reihenfolge, Quittung und Quellenbindung als kleine Vertragsfälle übernehmen. | Aus frischem Checkout gültige Eingabe bis zum Leser, dann falsche Reihenfolge, fehlendes Receipt und fremde Bindung einzeln ablehnen. Unerreichte Nachfolger ausweisen. |
+| Alte Journale, Snapshots und Capture-Anweisungen, P069/P149–157 | Kompatibilitätsfixture an belegter Revision mit Herkunft belassen, solange Import oder Rückweg sie braucht. | Original mit passendem Leser öffnen, falschen Commit, Hash und fehlendes Mitglied getrennt ablehnen. Ein synthetisch lesbarer Datensatz allein reicht nicht. |
+
+**Entscheidung.** Ein zweiter Test lohnt, wenn er einen anderen Fehler erkennt oder einen eigenen Verbraucher absichert. Zwei Kopien derselben Sollzahl erhöhen dagegen die Zahl manueller Änderungen und können gemeinsam falsch sein. Erst nach Vergleich der erkannten Fehler, Prüfung dynamischer und manueller Aufrufer, Builds, CI, Archive und Rollback sowie ausdrücklicher Bestätigung darf ein Altweg aus der Pflichtauswahl fallen. Bei Verlust den bisherigen gepinnten Leser parallel erhalten. Keine Löschfreigabe. Für P069 fehlt das Originalmanifest. Nur die Wahl einer historischen Importkompatibilität braucht diesen Altbeleg.
+
+## D6 · Abbruch, Wiederholung und Testkosten
+
+**Beobachtung.** T04 E14-Z20 verwechselt fehlgeschlagenes Nachsehen mit Abwesenheit. Z21 und EXTRA lassen einen weiteren Abbaufehler im erwarteten Git-Fehler untergehen. S6-R5-B02 und T02 E06 zeigen lokal zwei Commits trotz einer Zusatzbuchung. Ein Budget zählt Versuche, der Empfänger zählt Wirkungen. P106 zeigt daneben, wie fünf erfolgreiche Capture-Tests ein über zwei Chunks verteiltes Zeichen übersehen. Die Gegenprobe misst sechs statt zwei Bytes. Fehlende lokale Fristen in Paketberichten belegen für sich keinen unbeschränkten Gesamtlauf.
+
+**Abnahme.** Erst eine lokale isolierte Fixture mit eigenem Arbeitsbereich, reproduzierbaren Eingaben, Restfrist und kontrolliertem Abbruch. Nach Erfolg, Fehler und Abbruch null eigene Restprozesse, offene Ports oder Testordner und unveränderte fremde Fixtures verlangen. Ein abgewiesener Lookup lässt den Zustand unbekannt. Nach verlorener Bestätigung einmal den Empfänger lesen, dann höchstens eine dauerhafte Änderung und eine passende Quittung akzeptieren. Ausgaben über Chunk-Grenzen in Rohbytes zählen. Mehr Isolation und native Integration nur für Aussagen über Kernel, Datenbank, Browser oder externen Empfänger, die ein lokaler Ersatz nicht beobachten kann. Erreicht eine leichtere Probe dieselbe Fehlerunterscheidung und denselben Endzustand, bleibt sie im schnellen Pfad.
+
+### Beide Urteilswechsel
+
+| Beleg | Tragfähiges PASS aus Phase 3 | Grenze von BLOCKED in Phase 4 und Konsequenz |
+|---|---|---|
+| Q2-G38 | D-115 zählt im expliziten Exit-Modus genau einen Befehl. Die Existenzassertion erkennt die fehlende Datei. | E08-Q2-G38-K08 lässt die Sandbox offen. Prozessprüfung erhalten. Nur bei Übernahme dieser Laufzeit isolierten erlaubten Start, verweigerte Wirkung und bestätigtes Prozessende verlangen. |
+| Q3-L32 | skills/prism/tests/native/worker-readiness-gate.mts:9–30,39–40 verlangt einen passenden Pass ohne Skip, Todo, Abbruch oder Fehler. | E08-Q3-L32-K06/K10. postgres-suite.mts:46–58 meldet Erfolg vor Abschluss der Bereinigung. Native Query und Clientwirkung sowie Aufräumen nach Abbruch fehlen. Nur für Übernahme des Harness mit realer DB rücklesen, Fehler und Wiederholung einschliessen. |
+
+Die offenen Einzelkriterien stehen bereits neben den früheren Gesamturteilen. Beide begrenzten PASS bleiben gültig. Die Alternativen für den Neubau hängen hier nicht von einer Wiederholung des alten Systems ab.
+
+### Was vor einer Übernahme noch zählt
+
+Die 20 offenen E08-Zeilen bleiben in Gegenurteil.csv über die Varianten auffindbar. B09 betrifft Speicher, B22 Browserumfang, B30 unterbrochene Auswahl, B33 Ziel und Laufzeit, B34 Zielbindung. F18, G02, G19 und G21 lassen tatsächliche Ausführung bzw. Zugriff offen. G31 lässt externe Leser und deren Aufruf offen. Dazu kommen die drei Kriterien der beiden Wechsel und fünf fehlende Gesamtketten. follow19–22 betreffen echten Merge mit Echo, zwei Merges mit Altquittung, zwei Runs mit Callback und Werkzeugen sowie native Auswahl bis Import. E08-end ist kein F1-Abschluss. E01 scheiterte vor Dispatch am fehlenden Stage-Besitzer. Q001 in E10 ist ein separater Profilabbruch. Keine Ausnahme anpassen.
+
+Für eine direkte Übernahme der D2-Grenzen aus A22 wären eigene Belege nötig. P085 und P093 brauchen eine beobachtete Isolation, P147 die tatsächliche Ressourcengruppe und deren Ende. P086 verlangt begrenzte Schreibwirkung, P090 den Ausschluss des abgelösten Besitzers. P094 muss vor unerlaubtem Kontakt stoppen, P109 das zugelassene Ziel nachweisen und P133 die Rollentrennung beim Empfänger zeigen. Die zugehörigen K08-Nachweise liegen bei G2C. Für den vollständigen Neubau bleiben dies Abnahmen der gewählten Lösung. Die 327 Verweise enthalten keinen unbedingten Vorentscheid über einen Altbetrieb.
+
+## Wie ein neuer Agent die Strategie anwenden kann
+
+1. **Forge** legt beim Feature die versionierte Zusage, Beispielwerte, fachliche Negativkontrolle und den lokalen Test ab. Gemeinsame Fixture-Helfer dürfen keine Tests registrieren. Der Fallbesitzer dokumentiert Einstieg, Abhängigkeiten, erwartete Wirkung, Fehlercode und Rücksetzung.
+2. **Echo** prüft am selben Stand, ob die Gegenprobe die relevante Assertion überhaupt erreicht und ob Soll und Ist aus unabhängigen Quellen stammen. Ein beabsichtigter Fehler muss an genau dieser Stelle auffallen. Bei fehlender fachlicher Vorgabe bleibt die Entscheidung offen.
+3. **Buster** liest ohne Chat und ohne Übernahme des Forge-Urteils die freigegebenen Fälle. Ein zweiter Agent muss aus einem frischen Checkout dieselben IDs auswählen, die Kontrollabweichung benennen und den Endzustand aus den auftragsgebundenen Belegen rekonstruieren können. Pro Version und Versuch geplant, gestartet, beendet, übersprungen und wiederholt getrennt zählen. Ein abwesendes optionales Modul lässt den Grundfall lauffähig.
+4. **Nova** entscheidet nur anhand der gültigen Ergebnisse. Erst einen vollständigen kleinen Ablauf mit Wiederaufnahme, dann ein zweites fachlich anderes Modul prüfen. Dessen lokale Tests müssen ohne neue Falllogik im Core anschliessbar sein.
+
+**Messlatte für Phase 6.** Dem schlanken Satz und der breiten Vergleichssuite dieselben beschriebenen Fehler und gültigen Kontrollen geben. Keine verlorene Pflichtmutation, keine Freigabe bei ungeklärtem Ergebnis, kein blockierter gültiger Kontrollfall. Danach Laufzeit, CPU-Zeit, Spitzenverbrauch, Wiederholungen, wechselnde Urteile bei gleichem Stand und manuell zu ändernde Sollstellen je Vertragsänderung vergleichen. Nur bei gleicher Aussagekraft den günstigeren Satz wählen. Für jede verlorene Fehlerunterscheidung den separaten Test behalten. Eine Einsparung ist bisher eine Hypothese.
+
+## Leseschlüssel
+
+[Zuordnung](Zuordnung.csv) führt über die Prüf-ID zum [Gegenurteil](Gegenurteil.csv). D1–D6 sind Themen, keine Gleichsetzung der Ursachen. Bei sieben identischen A22-P1 und E08-Zusatzaufträgen verweist die zweite Zeile auf dieselbe Prüfung. Der Prüfcommit bezeichnet den Quellstand des Urteils, die Produktrevision stets D. Bei A22 gehören die Ziffern im Paketkontext zur jeweiligen Originalfassung gemäss [Berichte](../../phase2/Berichte.md) bzw. dem Beleglink in findings.csv. Der K03-Kontext beschreibt die Paketanschlüsse. Der Anker ist nicht zwingend der einzige Leser. Gegenproben und Abnahmen sind Prüfentwürfe, soweit die Beobachtung keinen ausgeführten Vorversuch ausweist. Das Gegenurteil betrifft die belegte Reichweite, keine Umwertung der Produktregister.
