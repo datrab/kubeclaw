@@ -1,6 +1,6 @@
 # KubeClaw · Engineering-Audit
 
-**Phase 6.1 · [Produktvision für Software und Infrastruktur](phase6/6.1.md)** ist in der Zielrichtung bestätigt. Der langfristige Betrieb umfasst automatisiertes Patchmanagement vom Alert bis zur Verifizierung in Produktion. Architektur und konkrete Freigaberegeln bleiben offen.
+**Phase 6.1 · [Produktvision 1.0](phase6/6.1.md) bestätigt.** KubeClaw soll mit einem kleinen Kern, integrierter Telemetrie, SDK und austauschbaren Plugins kontrolliert aus eigenen Läufen lernen. In 6.2 definieren wir zuerst Anwendungsfälle für Software, Infrastruktur und Patchmanagement. Danach vergleichen wir unter anderem Pi und Kestra vor der Architekturwahl. Umsetzung und Betrieb sind nicht freigegeben.
 
 **Phase 5 abgeschlossen · 02.01.2027.** [Erkenntnisse](phase5/Abschluss.md) · [Gesamtprüfung](phase5/Schlusspruefung.md) · [Entscheidungsfragen](phase5/Entscheidungsfragen.csv). Der Neubau soll Software und Infrastruktur unterstützen. Die Architekturwahl steht aus.
 
