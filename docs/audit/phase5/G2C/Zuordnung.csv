@@ -1,0 +1,362 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+Ausschluss,A19-P002/K09,G2C-P001,G2C-08,BELEGT,"package-lock.json · Die Datei hat keinen eigenen Prozess oder Timeout. du -sb im ursprünglichen Linux-Installationsbaum ergab 118’802’971 Bytes für node_modules. … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P003/K09,G2C-P002,G2C-08,BELEGT,"package-lock.json · Die Datei hat keinen eigenen Prozess oder Timeout. du -sb im ursprünglichen Linux-Installationsbaum ergab 17’102’236 Bytes für node_modules. … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P004/K09,G2C-P003,G2C-08,BELEGT,"package-lock.json · Die Datei hat keinen eigenen Prozess oder Timeout. du -sb im ursprünglichen Linux-Installationsbaum ergab 1’694’187 Bytes für node_modules. Das … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P010/K09,G2C-P004,G2C-08,BELEGT,"go.sum · Prüfsummen selbst haben keinen Prozess. Die fertige Datei belegt 9’117’040 Bytes laut ls -l. Abbruch unter Last und serieller Erfolg mit warmem … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P016/K09,G2C-P005,G2C-08,BELEGT,"go.mod · Die beiden deklarativen Dateien besitzen keine eigene Ausführungszeit. ls -l ergab für staticcheck, govulncheck und gocyclo 17’181’455, … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P026/K09,G2C-P006,G2C-08,BELEGT,"go.mod · Eine Moduldeklaration hat keinen eigenen Timeout. Das erzeugte Programm misst 10’338’464 Bytes laut ls -l. Eine zulässige Prüfdauer oder ein … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P033/K09,G2C-P007,G2C-08,BELEGT,"external-capabilities.json · Die beiden Kataloge enthalten keine Ausführungs-, Retry- oder Ressourcenvorgaben. Packkosten gehören zum aufrufenden Builder. Die Archivzählung … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A19-P034/K09,G2C-P008,G2C-08,BELEGT,"buster.json · Die drei JSON-Listen planen weder Prozesse noch Wiederholungen und setzen keine Ressourcenbudgets. Die in AC34-A gezählten Zuordnungen sind … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P003/K08,G2C-P009,G2C-05,ABNAHME,Das Schreibziel aus argv ist nur bei vertrauenswürdigem Aufrufer unkritisch. Pro Auftrag isolieren.
+Ausschluss,A22-P017/K06,G2C-P010,G2C-04,BELEGT,clusterspiffeid-selected-receiver.test.mjs · Reine Ableitung aus gelesenen Quellen ohne schreibenden Zustand oder Quittierung. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P019/K06,G2C-P011,G2C-04,BELEGT,"configuration-family-reference.test.mjs · Kein eigener persistierter Run oder übertragener Checkpoint. run erzeugt pro Versuch frische VM und Zähler, der CLI-Pfad erwartet Ablehnung vor … Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P020/K08,G2C-P012,G2C-05,BELEGT,cronjob-deferred-child-defaults.test.mjs · Kein realer API-Zugriff. Aus der textlichen no-RBAC-grant-Prüfung folgt kein Berechtigungsnachweis. Nur isolierte Dateieingaben. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung.
+Ausschluss,A22-P021/K09,G2C-P013,G2C-02,ABNAHME,Die lokale Prüfung lässt einen Quellenfall aus. Die Kosten des vollständigen Leserpfads sind offen.
+Ausschluss,A22-P028/K12,G2C-P014,G2C-08,BELEGT,"docs_cli_go_test.py · Kein publizierter Python-Aufruf in docs/extend/documentation-maintenance.md oder docs:test. L13–25 sind Prüfeingaben für den Parser, keine … Beim publizierenden Einstieg die tatsächlich dokumentierte Auswahl prüfen."
+Ausschluss,A22-P032/K08,G2C-P015,G2C-05,BELEGT,"expanded-workload-receiver.test.mjs · Reiner Offlinevergleich eigener Quellen und kopierter Werte, keine Benutzerrollen oder schreibenden Kubernetes-Aufrufe. Auch die GC-Prüfung … Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P034/K06,G2C-P016,G2C-04,BELEGT,"external-helm-inline-transport.test.mjs · Lokale Aufrufdaten je VM, keine Persistenz, externe Wiederholung oder Quittierung. Der Cache vor dem Fragment wird nicht geprüft. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P037/K06,G2C-P017,G2C-04,BELEGT,"identity-secret-selected-receiver.test.mjs · Keine persistente Operation, Helm soll lokal rendern. Die Probe B nutzt reine Objekte. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P039/K06,G2C-P018,G2C-04,BELEGT,kubernetes-workload-receiver.test.mjs · Keine persistente Quittierung oder Zustandsänderung. Modul pro Testprozess neu geladen. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P039/K08,G2C-P019,G2C-05,BELEGT,"kubernetes-workload-receiver.test.mjs · Keine Berechtigungsvergabe oder externe Eingabe, URL wird nur als Zeichenkette geprüft. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P039/K09,G2C-P020,G2C-02,BELEGT,"kubernetes-workload-receiver.test.mjs · Lokale Iteration über feste Datensätze ohne eigene Budgetvorgabe. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P039/K12,G2C-P021,G2C-08,BELEGT,kubernetes-workload-receiver.test.mjs · Keine eigene Bedienanleitung oder Prompteingabe. Fallnamen und Aufruf betreffen ausschliesslich die lokale Datenprüfung. Beim publizierenden Einstieg die tatsächlich dokumentierte Auswahl prüfen.
+Ausschluss,A22-P041/K06,G2C-P022,G2C-04,BELEGT,namespace-isolation-receiver.test.mjs · Read-only ES-Modul ohne Quittung oder Wiederanlauf. Mutation nur an getrennter Kopie. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P041/K09,G2C-P023,G2C-02,BELEGT,"namespace-isolation-receiver.test.mjs · Fünf speicherlokale Fälle ohne externe Prozesse, Zeit oder Kostenvertrag. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P043/K06,G2C-P024,G2C-04,BELEGT,node-root-metadata-receiver.test.mjs · Lesender Archiv- und Vertragsvergleich ohne persistierte Zustände. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P043/K08,G2C-P025,G2C-05,ABNAHME,Nur beim lokalen Archiv ohne fremde Eingabe. Der tar-Aufruf braucht eine eigene Laufzeitprüfung.
+Ausschluss,A22-P047/K06,G2C-P026,G2C-04,BELEGT,"prism-playwright-discovery.test.mjs · Kein persistierter Laufzustand, beide Imports sind deklarativ. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P047/K08,G2C-P027,G2C-05,BELEGT,"prism-playwright-discovery.test.mjs · Keine Berechtigungen angefordert, die Webserver-Befehle werden nur als Daten importiert. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P048/K06,G2C-P028,G2C-04,BELEGT,"prometheus-selected-receiver.test.mjs · Vorlage wird nur nach stdout gerendert, kein persistenter Commit oder Replay. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P054/K02,G2C-P029,G2C-05,BELEGT,"schema-field-drift.test.mjs · Feste root-relative Pfade, keine Konfigurationspriorität oder alternativen Quellen. Erst eine zweite wirksame Quelle verlangt eine Vorrangregel."
+Ausschluss,A22-P055/K06,G2C-P030,G2C-04,BELEGT,service-product-receiver.test.mjs · Read-only-Rendering und Textsuche führen keine Zustandsänderung am Service aus. Keine Wiederaufnahme einer Cloud-Löschung im Test. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P055/K08,G2C-P031,G2C-05,BELEGT,"service-product-receiver.test.mjs · Lokales helm template erfordert keine Betriebsrolle. Die Texte betreffen einen Provider, dessen Rechte hier nicht ausgeübt werden. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P056/K08,G2C-P032,G2C-05,BELEGT,"suite-parity-report.test.mjs · Lokaler Renderer mit selbst erzeugten Werten, keine Rollenentscheidung oder fremden Daten im Prüfumfang. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P059/K06,G2C-P033,G2C-04,BELEGT,workload-termination-defaults.test.mjs · Reine Ableitung aus lokalen Dateien ohne dauerhaften Checkpoint. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P059/K08,G2C-P034,G2C-05,BELEGT,workload-termination-defaults.test.mjs · Keine Live-Rechte oder Mandantenentscheidung. Eingaben sind versionierte Chartdaten. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung.
+Ausschluss,A22-P061/K02,G2C-P035,G2C-05,BELEGT,README.md · Keine anwendbare Konfiguration. Layout lenkt die npm-Auswahl nicht. Erst eine zweite wirksame Quelle verlangt eine Vorrangregel.
+Ausschluss,A22-P061/K06,G2C-P036,G2C-04,BELEGT,README.md · Statische Anleitung ohne persistente Laufzustände. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P061/K07,G2C-P037,G2C-07,BELEGT,README.md · Keine Fehlerausgabe oder Ergebnisverarbeitung in der Datei. Erst der aufrufende Prüfer hat einen Fehlerkanal.
+Ausschluss,A22-P061/K08,G2C-P038,G2C-05,BELEGT,README.md · Keine Berechtigungsentscheidung oder Testdaten im Layout. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung.
+Ausschluss,A22-P061/K09,G2C-P039,G2C-02,BELEGT,"README.md · Keine Prozesse oder Modellaufrufe durch Markdown. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P069/K04,G2C-P040,G2C-08,BELEGT,README.md · Keine zweite Implementierung in der einzigen Textdatei. Eine weitere konsumierte Implementierung würde den Ausschluss aufheben.
+Ausschluss,A22-P069/K06,G2C-P041,G2C-04,BELEGT,README.md · Kein persistenter Importvorgang in diesem Dokument. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P069/K09,G2C-P042,G2C-02,BELEGT,"README.md · Statischer Hinweis ohne Lauf oder Modell. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P070/K06,G2C-P043,G2C-04,BELEGT,runtime-registry.yaml · Kein Schreibvertrag für Registry oder Cluster. CI-Ausgabedatei ist kein Commit. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P070/K09,G2C-P044,G2C-02,BELEGT,"runtime-registry.yaml · Keine Schleifen, Aufrufe oder Laststeuerung im Datenprofil, keine Bewertung der CI-Laufzeit. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P072/K08,G2C-P045,G2C-05,BELEGT,"legacy-comparison.v1.json · Nur lokale Konstanten und absichtliche Assertion, keine Autorisierungsentscheidung. Adapterrechte ausserhalb. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P082/K06,G2C-P046,G2C-04,BELEGT,"familyclaw-project.test.mjs · Kein persistenter Prüfzustand in diesen Dateien. Abbruch vor Cleanup in Fast/Full, eigenständiger Familyclaw-Test liest nur YAML. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P082/K09,G2C-P047,G2C-02,ABNAHME,Früher Wrapperabbruch lässt die Kosten des tatsächlich gewählten E2E-Einstiegs offen.
+Ausschluss,A22-P113/K06,G2C-P048,G2C-04,BELEGT,"tsconfig.json · Keine eigene Zustandsübergabe, kein emit und kein inkrementelles Build-Register in beiden Konfigurationen. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P113/K08,G2C-P049,G2C-05,BELEGT,"tsconfig.json · Rein deklarative Projektoptionen ohne eigene Identität, Rechtevergabe oder Datenzugriffsdienst. Keine Aussage über die Isolation des … Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P113/K12,G2C-P050,G2C-08,BELEGT,"tsconfig.json · Kein Operatorbeispiel oder Prompt in dieser Datei. Die überprüften Root-Befehle bilden den Einstieg, das E2E-README beschreibt die Laufprüfung. Beim publizierenden Einstieg die tatsächlich dokumentierte Auswahl prüfen."
+Ausschluss,A22-P114/K12,G2C-P051,G2C-08,BELEGT,Dockerfile · Die zwei Dateien enthalten keinen beschreibenden Prompt oder Handbuchtext. Die ausführbaren Skriptbeispiele wurden in AC114-A/B geprüft. Beim publizierenden Einstieg die tatsächlich dokumentierte Auswahl prüfen.
+Ausschluss,A22-P115/K06,G2C-P052,G2C-04,BELEGT,browser-profiles.json · Eingabedatei ohne Laufzustand. Versionswechsel der Bildreferenz braucht bewusste Neuaufnahme. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P115/K09,G2C-P053,G2C-02,ABNAHME,"Das Profil plant nichts, die gewählten Browserfälle beeinflussen den Verbrauch des Runners."
+Ausschluss,A22-P116/K08,G2C-P054,G2C-05,BELEGT,"baselines.json · Statische Datei ohne Rechteentscheidung. Versionsablehnung B ist keine Mandantenprüfung, Laufzeit beim Provider. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P117/K06,G2C-P055,G2C-04,BELEGT,deployment.yaml · Statischer Sollzustand ohne eigene Quittierung oder Rollout. Keine Aussage zur Wiederherstellung eines Clusters. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P118/K06,G2C-P056,G2C-04,BELEGT,"default.conf · Statische Eingabe ohne Commit, Quittierung oder eigene persistente Fortschrittsdaten. Wiederholung aus D in AC-118-1. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P118/K09,G2C-P057,G2C-02,BELEGT,"default.conf · Kein Scheduler, Retry oder eigener Testprozess in der Konfiguration. Manifestgrenzen 100m/128Mi sind Vorgaben, kein Verbrauchsnachweis. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P119/K06,G2C-P058,G2C-04,BELEGT,"verify-fixture.mjs · Reiner Leseprozess, kein persistenter Zustand oder Quittierungsprotokoll. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A22-P119/K08,G2C-P059,G2C-05,BELEGT,"verify-fixture.mjs · Statische lokale Dateien, kein externer Auftrag und keine Rechtevergabe. Ownership-Textprüfungen sind keine Autorisierung. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P120/K06,G2C-P060,G2C-04,BELEGT,index.html · Unveränderter statischer Input ohne eigene Laufhistorie oder Schreibvorgang. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P120/K09,G2C-P061,G2C-02,BELEGT,"index.html · Seite plant keine Jobs oder Wiederholungen. Browserkosten liegen beim separaten Capture. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P121/K06,G2C-P062,G2C-04,BELEGT,branch-b.css · Das versionierte Blatt selbst quittiert keine Zustände. Der gelesene Prüfer liest bei jedem Aufruf neu und schreibt keinen Fortschritt. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P121/K08,G2C-P063,G2C-05,BELEGT,"branch-b.css · Keine Zugriffsschnittstelle, Anmeldeinformationen oder externen Ressourcen im CSS. Der lokale Strukturtest belegt keine Berechtigungen von … Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P122/K02,G2C-P064,G2C-05,BELEGT,"branch-a.html · Konstantes HTML ohne CLI, Profil oder Umgebungsauflösung. Die Server-Routenregel gehört P118. Erst eine zweite wirksame Quelle verlangt eine Vorrangregel."
+Ausschluss,A22-P122/K06,G2C-P065,G2C-04,BELEGT,branch-a.html · Kein schreibender Zustand. Der Fixture-Text wird pro Prozess neu gelesen. Versionierte Wiederholung siehe AC-122-1. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P122/K08,G2C-P066,G2C-05,BELEGT,"branch-a.html · Öffentliche statische Beispieldaten ohne authentifizierte Aktion. data-owner ist Testmetadatum, keine Autorisierungsprüfung. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P122/K09,G2C-P067,G2C-02,BELEGT,"branch-a.html · Kein eigener Timer, Zufall, Worker oder Ressourcenzuteiler. Kein Last- oder Effizienzurteil. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P123/K08,G2C-P068,G2C-05,BELEGT,module-map.json · Keine Rechteprüfung in der statischen Karte. Der lokale Leser öffnet feste Pfade und verwendet served_as nur im Vergleich. Kein HTTP- oder … Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung.
+Ausschluss,A22-P134/K12,G2C-P069,G2C-08,BELEGT,adapter-cleanup-scope.test.mts · Interne Tests und Fixtures ohne eigenen Benutzerbefehl. Registrierung und Hilfekommentare gegen CI und die drei Imports oben abgegrenzt. Beim publizierenden Einstieg die tatsächlich dokumentierte Auswahl prüfen.
+Ausschluss,A22-P149/K09,G2C-P070,G2C-02,BELEGT,"README.md · Statische drei Dreizeiler, kein eigener Prozess. Verbraucher iteriert 3×2×5 plus zwei Sonderfälle, keine zugesicherte Laufzeit. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P151/K06,G2C-P071,G2C-04,BELEGT,README.md · Das Manifest ist nur Eingabe ohne Quittierung oder Schreibprotokoll. Der tatsächliche Recovery-Vergleich ist in P153 abgegrenzt. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P151/K09,G2C-P072,G2C-02,BELEGT,"README.md · README und JSON planen keine Prozesse. Aufwandsgrenzen der aktuellen Leser siehe AC-Auswahl und P150. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P152/K08,G2C-P073,G2C-05,BELEGT,"engine-run.ts.txt · Passive .txt-Dateien erhalten keine Rechte. Overlay nur in separater Testkopie, keine Freigabe der historischen Runtime. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P153/K09,G2C-P074,G2C-02,ABNAHME,Die Textquelle ist passiv. Bei Materialisierung die Kindprozesse des historischen CLI begrenzen.
+Ausschluss,A22-P154/K06,G2C-P075,G2C-04,BELEGT,README.md · Text ohne Schreibzustand. Hardlink und fsync des externen Erzeugers nicht freigegeben. Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A22-P154/K08,G2C-P076,G2C-05,BELEGT,"README.md · Keine Berechtigungsentscheidung im README. Eingaben nur gelesen, Neuausgabe in eigener Kopie. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A22-P154/K09,G2C-P077,G2C-02,BELEGT,"README.md · Keine Lastannahme oder Runnerkonfiguration in den sieben Zeilen. Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A22-P155/K08,G2C-P078,G2C-05,BELEGT,"definition.json · Die beiden JSON-Dateien haben keine Berechtigungsoperation. Der Lesetest öffnet feste relative Pfade, kein fremdes Konto. Nur innerhalb der geprüften Vertrauensgrenze. Fremde Eingaben oder delegierte Rechte verlangen eine eigene Ablehnung."
+Ausschluss,A23-P011/K06,G2C-P079,G2C-04,BELEGT,test-gate.md · Der Reader liest hier Markdown und der Traceability-Check liest Text. Beide quittieren für diese Seite weder Gate-Entscheidungen noch Versuche. … Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen.
+Ausschluss,A23-P040/K09,G2C-P080,G2C-02,BELEGT,"glossary.md · Die Seite definiert cgroups, Fristen und Erhaltungsziele, setzt selbst kein Budget und startet keine Arbeit. Der statische Reader verarbeitet … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+Ausschluss,A23-P088/K06,G2C-P081,G2C-04,BELEGT,"project-network-policy.yaml · Rein deklarative Vorlage ohne Schreiber, Quittierung oder Wiederanlauf. Der Installer verarbeitet andere Dateien. Die drei manuellen Schritte … Temporäre Ausgaben allein sind kein fachlicher Checkpoint. Persistente Folgeoperationen separat prüfen."
+Ausschluss,A23-P088/K09,G2C-P082,G2C-02,BELEGT,"project-network-policy.yaml · Kein laufender Prozess und kein automatischer Aufruf des Manifests aus dem Installer. Dessen Helm-, CRD- und Rollout-Fristen betreffen die … Am ausführenden Verbraucher bleiben Frist, Peak und Abbruch prüfpflichtig."
+BELEG,Q1-A02,G2C-P083,G2C-05,ABNAHME,Exklusives Schreiben verhindert Überschreiben. Die gleiche Baseline muss beim Start ankommen.
+BELEG,Q1-G16,G2C-P084,G2C-06,BELEGT,Der Kontextwechsel trennt Warteschlangen. Das Budget muss über alle Auftraggeber desselben Endpunkts gelten.
+BELEG,Q1-R18,G2C-P085,G2C-05,BELEGT,Ein ergänzter Sollwert ist keine Modellbeobachtung. Terminalprüfung separat beibehalten.
+BELEG,Q2-B07,G2C-P086,G2C-03,ABNAHME,"Die Freigabe braucht den erwarteten Pod und dessen Image, auch wenn alle Pods bereit sind."
+BELEG,Q2-B08,G2C-P087,G2C-03,BELEGT,Den ersten Eintrag schützen und vor dem Schreiben dieselbe Fehlerregel wie im Runner anwenden.
+BELEG,Q2-B12,G2C-P088,G2C-01,VOR_ENTSCHEID,Byteerhalt und Linkablehnung bestätigen den Transportausschnitt. Abbruch und Import brauchen gemeinsame IDs.
+BELEG,Q2-B16,G2C-P089,G2C-04,BELEGT,Nur ein formal gültiges leeres Journal darf als leer gelten.
+BELEG,Q2-B19,G2C-P090,G2C-07,BELEGT,Erwarteter Git-Fehler darf einen separaten Clusterfehler nicht neutralisieren.
+BELEG,Q2-B29,G2C-P091,G2C-03,ABNAHME,"Bereitstellung und Freigabe getrennt bewerten, auch bei fachlicher Fehlerevidenz."
+BELEG,Q2-B36,G2C-P092,G2C-07,ABNAHME,Null Policy-Befunde und die Zahl tatsächlich geprüfter Objekte getrennt zählen.
+BELEG,Q2-B37,G2C-P093,G2C-03,ABNAHME,Digest und Alter um die beobachtete Zielmenge ergänzen.
+BELEG,Q2-B42,G2C-P094,G2C-04,ABNAHME,Nach ruhendem Schreiber bleiben sechs Ausgaben erhalten. Aktive Kinder vor dem Löschen unabhängig ausschliessen.
+BELEG,Q2-F01,G2C-P095,G2C-05,VOR_ENTSCHEID,Review muss einen unabhängigen Empfänger mit eigenem Grant belegen.
+BELEG,Q2-F17,G2C-P096,G2C-07,BELEGT,"Bei 835 statt 836 Bytes den Aufrufzähler ausserhalb des Callbacks prüfen, damit kein Assertionfehler als Ablehnung zählt."
+BELEG,Q2-G20,G2C-P097,G2C-07,ABNAHME,Fremde Fall-ID selbst bei erfolgreichem Prozess sperren.
+BELEG,Q2-G24,G2C-P098,G2C-07,BELEGT,Eine leere Matrix kann keine Pflichtfälle bestätigen.
+BELEG,Q3-P21,G2C-P099,G2C-05,BELEGT,Einfachbindung mit unveränderter Eingabe ohne Profil erhalten. Zielidentität separat feststellen.
+BELEG,Q3-R12,G2C-P100,G2C-05,BELEGT,Vor Austausch der Hülle Protokoll und Ausgabeformat durch beide Empfänger lesen lassen.
+BELEG,Q4-B12,G2C-P101,G2C-08,BELEGT,Nach einem Update die tatsächlich aufgelöste Version erneut lesen.
+BELEG,Q4-B14,G2C-P102,G2C-08,ABNAHME,Richtige Imageauswahl im synthetischen Delta bleibt belegt. Die gestartete ImageID fehlt.
+BELEG,Q4-G15,G2C-P103,G2C-05,BELEGT,Automatisierung der Access-Apps getrennt vom Runtime-Schalter prüfen.
+BELEG,Q4-G24,G2C-P104,G2C-03,ABNAHME,Der unveränderliche Manifestbezug muss bis zur beobachteten ImageID reichen.
+BELEG,Q4-G25,G2C-P105,G2C-03,ABNAHME,Egress-Inventar kennt die ProxyGroup. Tatsächliche Routenauswahl und Entfernung bleiben offen.
+BELEG,Q4-G34,G2C-P106,G2C-08,BELEGT,Den Worker im generierten Einstiegskatalog erhalten. Die Erkennung startet keinen Job.
+BELEG,Q4-G35,G2C-P107,G2C-06,BELEGT,Den rechnerischen Review-Fächer für Planung nutzen und reale Aufrufe separat zählen.
+BELEG,Q4-G36,G2C-P108,G2C-05,ABNAHME,Listener und tatsächliche Egress-Freigabe mit demselben Dispatch abgleichen.
+BELEG,Q4-G38,G2C-P109,G2C-05,BELEGT,Für JSON und SSE dieselbe Antwort-ID verlangen.
+BELEG,Q4-R03,G2C-P110,G2C-05,BELEGT,"Explizite Tokenprojektion und wirksamen Pod prüfen, ein Values-Schalter reicht nicht."
+BELEG,Q4-R07,G2C-P111,G2C-05,BELEGT,Serviceauswahl gegen alle passenden Pods einschliesslich Controller prüfen.
+BELEG,Q4-R08,G2C-P112,G2C-02,VOR_ENTSCHEID,"Das Overlay aktiviert den Brokerpfad. Nur der Abgleich mit ImageID, Lease und Austritt bestätigt den Betrieb."
+BELEG,Q4-R09,G2C-P113,G2C-01,ABNAHME,"Vor Create einen wiederauffindbaren Versuch speichern, bei fehlender UID erst den Bestand lesen."
+BELEG,Q4-R10,G2C-P114,G2C-03,VOR_ENTSCHEID,Besitzervergleich beim Abbau erhalten. Den alten Besitzer während ausstehender Bereitschaft ablösen und die Route erneut lesen.
+BELEG,Q4-R11,G2C-P115,G2C-03,VOR_ENTSCHEID,Lokalen Dienst und öffentliche TLS-Identität getrennt binden. Ein DNS-Wechsel muss die alte Route entwerten.
+BELEG,Q4-R12,G2C-P116,G2C-02,VOR_ENTSCHEID,CPU-Rate begrenzt keinen Gesamtverbrauch. Unter paralleler Last bis zum letzten Kind messen.
+BELEG,Q4-R13,G2C-P117,G2C-05,VOR_ENTSCHEID,Forge braucht den effektiven Arbeitsbereich und Schreibumfang am Empfänger.
+BELEG,Q4-R14,G2C-P118,G2C-05,VOR_ENTSCHEID,Bei Echo die ausgewählte Reviewrolle pro Slice und den unveränderten Snapshot prüfen.
+BELEG,Q4-R16,G2C-P119,G2C-05,BELEGT,Eine ungültige Rollen-ID vor der Defaultwahl ablehnen.
+BELEG,Q5-B01,G2C-P120,G2C-04,BELEGT,Nach verlorenem Submit zwischen Aufrufzahl und gespeicherter Wirkung unterscheiden.
+BELEG,Q5-B02,G2C-P121,G2C-04,BELEGT,Receipt-Kapazität getrennt vom HTTP-Eingabefehler melden. Lokale Vollständigkeit quittiert keinen Empfang.
+BELEG,Q5-B03,G2C-P122,G2C-04,BELEGT,Ohne Lieferzeitpunkt darf das Alter allein keinen noch benötigten Erstimport verhindern.
+BELEG,Q5-B04,G2C-P123,G2C-03,BELEGT,Unveränderlichkeit schützt auch falsche Zähler. Vor Persistenz die fachliche Konsistenz prüfen.
+BELEG,Q5-B05,G2C-P124,G2C-03,BELEGT,Vor Freigabe auf alle gestarteten Produzenten oder belegtes Ende warten.
+BELEG,Q5-R16,G2C-P125,G2C-04,BELEGT,Ein zwischenzeitliches absent ist kein Beleg für eine unterbliebene Wirkung. Deduplizierung am Leser prüfen.
+BELEG,Q5-R19,G2C-P126,G2C-04,BELEGT,"Blob vor erneutem ACK lesen und fehlende Bytes sperren, auch bei vollständigem Graph."
+BELEG,Q5-R20,G2C-P127,G2C-04,BELEGT,Nach gespeichertem ACK ist lokales Replay positiv. Der Erstimport vor Verlust bleibt eine eigene Grenze.
+BELEG,Q5-X01,G2C-P128,G2C-06,BELEGT,Gemeinsame Endpunkte brauchen auch über getrennte Kontextobjekte eine wirksame Lastgrenze.
+BELEG,Q5-X05,G2C-P129,G2C-05,BELEGT,Genau eine Serialisierung mit Identität und Helfer bewahren. Empfangenes Format am Ziel vergleichen.
+BELEG,Q6-C15,G2C-P130,G2C-04,BELEGT,Bedienhinweise aus Modus und effektiver Frist ableiten.
+BELEG,Q6-C16,G2C-P131,G2C-04,BELEGT,Opt-in zum Verwerfen ersetzt keine Validierung der Altstruktur.
+BELEG,Q6-C22,G2C-P132,G2C-03,BELEGT,Die aktive Diagnoseoption über den Betriebseinstieg auffindbar und am Fehler messbar machen.
+BELEG,Q6-D17,G2C-P133,G2C-04,BELEGT,"Wiederherstellung mit aktiver Sammlung, Records und Quittungen statt nur Altjournal abnehmen."
+BELEG,Q6-D18,G2C-P134,G2C-04,BELEGT,Vor Erstimport können beide Fristen enden. Die kürzere Konfiguration widerlegt eine pauschale Mindestfrist.
+BELEG,Q6-R01,G2C-P135,G2C-05,VOR_ENTSCHEID,Ein altes Workspace-Dokument kann erhalten bleiben. Die verwendete Projektion je Sitzung nachweisen.
+BELEG,Q6-R02,G2C-P136,G2C-05,BELEGT,Wiederanschluss an die Versuchsidentität binden und die tatsächliche Threadwahl prüfen.
+BELEG,Q6-R06,G2C-P137,G2C-05,BELEGT,"Beide Ausgabearten auf die nötigen Workspace-Hinweise prüfen, auch bei korrekter Aufgaben-ID."
+BELEG,Q6-R13,G2C-P138,G2C-06,BELEGT,Reservierung und tatsächlichen Transport getrennt zählen. Ein reservierter Aufruf kann null Starts ergeben.
+BELEG,Q6-R19,G2C-P139,G2C-06,BELEGT,Vor JSON die Eingabe begrenzen und null von einer absichtlich leeren Liste unterscheiden.
+FALL,E14,G2C-P140,G2C-03,ABNAHME,"Bereitstellung, aktuelle Revision und bestätigte Räumung benötigen eigene Beobachtungen."
+FALL,E18,G2C-P141,G2C-04,ABNAHME,"Erstimport, wiederholte Quittung und Speicherfreigabe haben verschiedene Ausfallgrenzen."
+FALL,E22,G2C-P142,G2C-05,ABNAHME,"Lokale Formprüfung beweist keinen Rollenempfang, selbst wenn ein Auftrag ins Bytebudget passt."
+FALL,E33,G2C-P143,G2C-01,ABNAHME,Die Job-Option erfordert dauerhafte Zuordnung schon vor Rückkehr von Create.
+FALL,E34,G2C-P144,G2C-03,ABNAHME,Eine gültige Summe belegt weder Generation noch Reihenfolge.
+Nachtraegliches_PASS,A22-P009/K08,G2C-P145,G2C-05,BELEGT,"CLI-Datei übergeben · Zugriffsgrenze · Vier Seals, unveränderte Testbytes und EPERM unter Python 3.13.5. 3.12.16 scheiterte bereits an der Konstante."
+Nachtraegliches_PASS,A22-P010/K08,G2C-P146,G2C-05,BELEGT,"Leserpfade und symbolische Feldwerte · Zugriffsgrenze · 5/5 für Links und symbolische Werte. Der separate Reader erreicht 4/5, die reale Rechtewirkung bleibt ungeprüft."
+Nachtraegliches_PASS,A22-P017/K10,G2C-P147,G2C-07,BELEGT,CRD-Archiv prüfen · unabhängige Abnahme · 7/7 mit Originalarchiv unterscheiden leere Liste und leeres Element. Keine Aussage zur aktiven CRD.
+Nachtraegliches_PASS,A22-P022/K11,G2C-P148,G2C-07,BELEGT,"Bundle-Override und Feldleser · Übergabe · 7/7 mit Lockversion, ebenso nach Feldtausch. Unabhängiger Leser zeigt den Tausch, daher nur Transport."
+Nachtraegliches_PASS,A22-P033/K06,G2C-P149,G2C-04,BELEGT,Warme Rollenklassifikation · Wiederanlauf · Warme Instanz wechselt von non-api zu unknown und zurück. Kein prozessübergreifender Cachebeleg.
+Nachtraegliches_PASS,A22-P033/K11,G2C-P150,G2C-07,BELEGT,Erkennung der Vorgängerrolle · Übergabe · Sechs geänderte Konstruktoren wurden unknown. Unbekannte Varianten dürfen keine Rolle erhalten.
+Nachtraegliches_PASS,A22-P051/K06,G2C-P151,G2C-04,BELEGT,Supervisor wiederaufnehmen · Wiederanlauf · TERM und INT im beobachteten Wait enden mit 130 ohne Recovery. Die Sperre des Nachfolgers bleibt geschützt.
+Nachtraegliches_PASS,A22-P051/K07,G2C-P152,G2C-07,BELEGT,Diagnose nach Doppelfehler · Diagnose · EISDIR und zusätzlicher EEXIST bleiben mit Diagnosecode sichtbar. Keine Aussage zur externen Logzustellung.
+Nachtraegliches_PASS,A22-P051/K08,G2C-P153,G2C-05,BELEGT,Laufenden Besitzer schützen · Zugriffsgrenze · Lebender Besitzer verhindert Übernahme. Das adoptierte Kind lebt nach Statusfehler bis zum Testabbau weiter.
+Nachtraegliches_PASS,A22-P051/K11,G2C-P154,G2C-07,BELEGT,"Endlichen Preflight bestätigen · Übergabe · Eine endliche Stufe erzeugt ein rückgelesenes Artefakt. Fehlende Plattform scheitert, kein vollständiger Reviewlauf."
+Nachtraegliches_PASS,A22-P055/K11,G2C-P155,G2C-07,BELEGT,"Service-Referenzen an Leser übergeben · Übergabe · 92 ausgewählte Einträge, null fehlende Ziele, nach Mutation eines. Kein Beleg einer Netzwerkroute."
+Nachtraegliches_PASS,A22-P065/K06,G2C-P156,G2C-04,BELEGT,"Native Aufträge wiederaufnehmen · Wiederanlauf · Zwei Unterbrechungen, drei POST, eine Reservierung und dieselbe Fehlerquittung TEST_NOT_LAUNCHED. Keine erfolgreiche Nutzarbeit."
+Nachtraegliches_PASS,A22-P066/K06,G2C-P157,G2C-04,BELEGT,Worker-Zustand nach Prozessende · Wiederanlauf · 3/3 nach SIGKILL mit stabilen Kanälen und Reservierung. Ungefilterter Vorlauf nur 16/18.
+Nachtraegliches_PASS,A22-P067/K06,G2C-P158,G2C-04,BELEGT,Adapterwechsel über Locale-Grenzen · Wiederanlauf · Wechsel en_US nach sv_SE mit einer Wirkung im aktuellen Replay. Historische Gegenkontrolle erzeugt zwei.
+Nachtraegliches_PASS,A22-P073/K08,G2C-P159,G2C-05,BELEGT,"Host-Berechtigung · Zugriffsgrenze · Falscher Issuer und Namespace verweigert, fehlender Grant vor Journal abgefangen. Nur lokaler Plugin-Host."
+Nachtraegliches_PASS,A22-P077/K11,G2C-P160,G2C-07,BELEGT,Reparaturartefakte · Übergabe · Gespeicherte Referenzen bleiben lesbar. Zwei Git-Commits bei einer Buchung widerlegen die weitergehende Wirkungsannahme.
+Nachtraegliches_PASS,A22-P078/K06,G2C-P161,G2C-04,BELEGT,"Review-Checkpoint · Wiederanlauf · Zwei Abbrüche, ein Seed und zwei Treffer über drei Versuche. Keine Aussage über andere Rollen."
+Nachtraegliches_PASS,A22-P078/K08,G2C-P162,G2C-05,BELEGT,Review-Schreibrecht · Zugriffsgrenze · Fremder Bereich liefert CAPABILITY_RESOURCE_DENIED ohne artifact.created. Erlaubte Checkpoints bleiben lesbar.
+Nachtraegliches_PASS,A22-P081/K06,G2C-P163,G2C-04,BELEGT,Atomare Projektpublikation · Wiederanlauf · Nach Abbruch bleibt der alte Zeiger erhalten und die gemischte Ausführung gesperrt. Kein verteilter Rollout.
+Nachtraegliches_PASS,A22-P092/K06,G2C-P164,G2C-04,BELEGT,Checkpoint und CLI-Fortsetzung · Wiederanlauf · Ein artifact.created bei zwei Versuchen nach CLI-Recovery. Grants bei konkurrierender Aktivierung bleiben offen.
+Nachtraegliches_PASS,A22-P131/K10,G2C-P165,G2C-07,BELEGT,Prism-Archiv übertragen · unabhängige Abnahme · Sechzehn v2-Importe liefern denselben Archivinhalt über vier Locales. Kein visuelles Urteil.
+Nachtraegliches_PASS,A22-P134/K06,G2C-P166,G2C-04,BELEGT,"Adapter und erneute Genehmigung · Wiederanlauf · 35/35 seriell und paarweise. Geänderte Freigabe erhält neue Wait-ID, alte Antwort scheitert."
+Nachtraegliches_PASS,A22-P134/K08,G2C-P167,G2C-05,BELEGT,"Cleanup- und Operatorrechte · Zugriffsgrenze · Drei verweigerte Fälle nur start, bei erlaubter Folge auch cancel. Gilt für ausgewählte lokale Grants."
+Nachtraegliches_PASS,A22-P136/K06,G2C-P168,G2C-04,BELEGT,"Jobkompaktierung und Crash-Replay · Wiederanlauf · 31/31 einschliesslich Untertests. Quittung nach Kompaktierung stabil, keine weitere Freigabe beim Replay."
+Nachtraegliches_PASS,A22-P138/K06,G2C-P169,G2C-04,BELEGT,Effekte und Git wiederaufnehmen · Wiederanlauf · 16/16 mit erhaltenem Konfliktindex und blockierter unklarer Wirkung. Keine Aussage zum kompletten Shardlauf.
+Nachtraegliches_PASS,A22-P140/K06,G2C-P170,G2C-04,BELEGT,"Zustellquittung bei Abbruch · Wiederanlauf · Gehaltener Run blockiert Projektion, spätere Zusteller werden getrennt behandelt. Kein Nachweis über externe Zustellung."
+Nachtraegliches_PASS,A22-P142/K06,G2C-P171,G2C-04,BELEGT,"Reparatur und Historienbeleg · Wiederanlauf · 64/64 seriell und paarweise. Ledger einmal belastet, generisches rejects erkennt fachfremde Fehler nicht."
+Nachtraegliches_PASS,A22-P143/K06,G2C-P172,G2C-04,BELEGT,Review-Cache über Unterbrechungen · Wiederanlauf · 25/25 ohne Skip über vier Versionen. Präfixerhalt belegt keine historische Quellherkunft.
+Nachtraegliches_PASS,A22-P148/K06,G2C-P173,G2C-04,BELEGT,Journal und verspätete Autoren · Wiederanlauf · Zwölf Schreiber liefern nach Halterverlust 600 eindeutige Paare. Keine verteilte Sperrgarantie.
+Nachtraegliches_PASS,A22-P149/K06,G2C-P174,G2C-04,BELEGT,"Replay historischer Wirkungen · Wiederanlauf · completed bleibt erhalten, accepted stoppt ohne Receipt. Historischer Erzeuger unbestätigt."
+Nachtraegliches_PASS,A22-P149/K11,G2C-P175,G2C-07,BELEGT,"Journal-Adapter-Übergang · Übergabe · Bei requested je ein invoke, bei accepted und completed null. HTTP-Kontakte der Adapter unterscheiden sich."
+Nachtraegliches_PASS,A22-P150/K06,G2C-P176,G2C-04,BELEGT,Review-Cache wieder öffnen · Wiederanlauf · 24/24 mit explizitem Kill-Marker statt Watchdog. Belegt die vorliegenden Präfixe.
+Nachtraegliches_PASS,A24-P011/K11,G2C-P177,G2C-07,BELEGT,"Mobile Editor · Übergabe · Zweimal 12/12 im Mobile-Experiment, Port 4180 danach frei. Je 15 Warnungen, keine visuelle Abnahme."
+Nachweis,A19-P001/K07,G2C-P178,G2C-08,ABNAHME,Nova · Go-Werkzeuge · Diagnose · Diagnosevertrag vor Integration ergänzen
+Nachweis,A19-P001/K09,G2C-P179,G2C-08,ABNAHME,Nova · Go-Werkzeuge · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P001/K12,G2C-P180,G2C-08,ABNAHME,Nova · Go-Werkzeuge · Bedienvertrag · Anleitung nicht unverändert übernehmen
+Nachweis,A19-P005/K09,G2C-P181,G2C-08,ABNAHME,docker/runtime-binaries/buildkit · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P006/K06,G2C-P182,G2C-08,ABNAHME,helm · Prüfsummen · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P006/K08,G2C-P183,G2C-08,ABNAHME,helm · Prüfsummen · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P006/K09,G2C-P184,G2C-08,ABNAHME,helm · Prüfsummen · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P006/K11,G2C-P185,G2C-08,ABNAHME,helm · Prüfsummen · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P007/K06,G2C-P186,G2C-08,ABNAHME,kubeconform · Prüfsummen · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P007/K08,G2C-P187,G2C-08,ABNAHME,kubeconform · Prüfsummen · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P007/K09,G2C-P188,G2C-08,ABNAHME,kubeconform · Prüfsummen · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P007/K11,G2C-P189,G2C-08,ABNAHME,kubeconform · Prüfsummen · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P008/K05,G2C-P190,G2C-08,ABNAHME,"kubectl · Versionsbindung · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A19-P008/K07,G2C-P191,G2C-08,ABNAHME,kubectl · Versionsbindung · Diagnose · Diagnosevertrag vor Integration ergänzen
+Nachweis,A19-P008/K09,G2C-P192,G2C-08,ABNAHME,kubectl · Versionsbindung · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P008/K11,G2C-P193,G2C-08,ABNAHME,kubectl · Versionsbindung · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P008/K12,G2C-P194,G2C-08,ABNAHME,Go-Build kubectl · Bedienvertrag · kubectl-Client in beiden Images nur nach Abgleich verwenden
+Nachweis,A19-P009/K09,G2C-P195,G2C-08,ABNAHME,docker/runtime-binaries/rootlesskit · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P011/K09,G2C-P196,G2C-08,ABNAHME,docker/runtime-binaries/shfmt · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P012/K09,G2C-P197,G2C-08,ABNAHME,docker/runtime-binaries/tflint · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P013/K06,G2C-P198,G2C-08,ABNAHME,Nova und Buster · Trivy-Lock · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P013/K08,G2C-P199,G2C-08,ABNAHME,Nova und Buster · Trivy-Lock · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P013/K09,G2C-P200,G2C-08,ABNAHME,Nova und Buster · Trivy-Lock · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P013/K10,G2C-P201,G2C-08,ABNAHME,Nova und Buster · Trivy-Lock · unabhängige Abnahme · Suite nur als Beispiele verwenden
+Nachweis,A19-P013/K11,G2C-P202,G2C-08,ABNAHME,Nova und Buster · Trivy-Lock · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P013/K12,G2C-P203,G2C-08,ABNAHME,Nova und Buster · Trivy-Lock · Bedienvertrag · Anleitung nicht unverändert übernehmen
+Nachweis,A19-P014/K05,G2C-P204,G2C-08,ABNAHME,"docker · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A19-P014/K06,G2C-P205,G2C-08,ABNAHME,docker · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P014/K08,G2C-P206,G2C-08,ABNAHME,docker · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P014/K09,G2C-P207,G2C-08,ABNAHME,docker · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P014/K10,G2C-P208,G2C-08,ABNAHME,docker · unabhängige Abnahme · Suite nur als Beispiele verwenden
+Nachweis,A19-P014/K11,G2C-P209,G2C-08,ABNAHME,docker · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P015/K08,G2C-P210,G2C-08,ABNAHME,docker · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P015/K09,G2C-P211,G2C-08,ABNAHME,docker · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P017/K09,G2C-P212,G2C-08,ABNAHME,docker/nova-tools · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P018/K06,G2C-P213,G2C-08,ABNAHME,Nova · Terraform · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P018/K08,G2C-P214,G2C-08,ABNAHME,Nova · Terraform · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P018/K09,G2C-P215,G2C-08,ABNAHME,Nova · Terraform · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P018/K10,G2C-P216,G2C-08,ABNAHME,Nova · Terraform · unabhängige Abnahme · Suite nur als Beispiele verwenden
+Nachweis,A19-P018/K11,G2C-P217,G2C-08,ABNAHME,Nova · Terraform · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P019/K09,G2C-P218,G2C-08,ABNAHME,Buster · npm-Toolchain · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P020/K07,G2C-P219,G2C-08,ABNAHME,Buster Gateway und Prism Agent · ioredis · Diagnose · Diagnosevertrag vor Integration ergänzen
+Nachweis,A19-P020/K08,G2C-P220,G2C-08,ABNAHME,Buster Gateway und Prism Agent · ioredis · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P020/K09,G2C-P221,G2C-08,ABNAHME,Buster Gateway und Prism Agent · ioredis · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P020/K11,G2C-P222,G2C-08,ABNAHME,Buster Gateway und Prism Agent · ioredis · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P021/K06,G2C-P223,G2C-08,ABNAHME,Python-Toolchain und Wheel-Installation · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P021/K08,G2C-P224,G2C-08,ABNAHME,Python-Toolchain und Wheel-Installation · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P021/K09,G2C-P225,G2C-08,ABNAHME,Python-Toolchain und Wheel-Installation · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P021/K11,G2C-P226,G2C-08,ABNAHME,Python-Toolchain und Wheel-Installation · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P022/K04,G2C-P227,G2C-08,ABNAHME,docker/python-tools · zweite Implementierung · Keinen Parallelbetrieb oder Wegfall unterstellen
+Nachweis,A19-P022/K05,G2C-P228,G2C-08,ABNAHME,"docker/python-tools · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A19-P022/K09,G2C-P229,G2C-08,ABNAHME,docker/python-tools · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P022/K11,G2C-P230,G2C-08,ABNAHME,docker/python-tools · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P023/K08,G2C-P231,G2C-08,ABNAHME,Laufzeitwerkzeuge aus Quellcode · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P023/K09,G2C-P232,G2C-08,ABNAHME,Laufzeitwerkzeuge aus Quellcode · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P023/K11,G2C-P233,G2C-08,ABNAHME,Laufzeitwerkzeuge aus Quellcode · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P024/K06,G2C-P234,G2C-08,ABNAHME,buildkit · Modulbindung · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P024/K08,G2C-P235,G2C-08,ABNAHME,buildkit · Modulbindung · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P024/K09,G2C-P236,G2C-08,ABNAHME,buildkit · Modulbindung · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P024/K11,G2C-P237,G2C-08,ABNAHME,buildkit · Modulbindung · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P025/K06,G2C-P238,G2C-08,ABNAHME,Nova · Helm-Build · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P025/K08,G2C-P239,G2C-08,ABNAHME,Nova · Helm-Build · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P025/K09,G2C-P240,G2C-08,ABNAHME,Nova · Helm-Build · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P025/K10,G2C-P241,G2C-08,ABNAHME,Nova · Helm-Build · unabhängige Abnahme · Suite nur als Beispiele verwenden
+Nachweis,A19-P025/K11,G2C-P242,G2C-08,ABNAHME,Nova · Helm-Build · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P025/K12,G2C-P243,G2C-08,ABNAHME,Nova · Helm-Build · Bedienvertrag · Anleitung nicht unverändert übernehmen
+Nachweis,A19-P026/K11,G2C-P244,G2C-08,ABNAHME,kubeconform-Modul · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P027/K09,G2C-P245,G2C-08,ABNAHME,docker/runtime-binaries/kubectl · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P028/K05,G2C-P246,G2C-08,ABNAHME,"rootlesskit · Versionsbindung · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A19-P028/K07,G2C-P247,G2C-08,ABNAHME,rootlesskit · Versionsbindung · Diagnose · Diagnosevertrag vor Integration ergänzen
+Nachweis,A19-P028/K09,G2C-P248,G2C-08,ABNAHME,rootlesskit · Versionsbindung · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P028/K11,G2C-P249,G2C-08,ABNAHME,rootlesskit · Versionsbindung · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P028/K12,G2C-P250,G2C-08,ABNAHME,Go-Build rootlesskit · Bedienvertrag · RootlessKit nur bei gewähltem Buster-Host neu qualifizieren
+Nachweis,A19-P029/K06,G2C-P251,G2C-08,ABNAHME,runc · Modulbindung · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P029/K08,G2C-P252,G2C-08,ABNAHME,runc · Modulbindung · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P029/K09,G2C-P253,G2C-08,ABNAHME,runc · Modulbindung · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P029/K11,G2C-P254,G2C-08,ABNAHME,runc · Modulbindung · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P030/K05,G2C-P255,G2C-08,ABNAHME,"Shell-Formatierer · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A19-P030/K09,G2C-P256,G2C-08,ABNAHME,Shell-Formatierer · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P030/K12,G2C-P257,G2C-08,ABNAHME,Go-Build shfmt · Bedienvertrag · Formatierer samt tatsächlicher CLI-Version festlegen
+Nachweis,A19-P031/K05,G2C-P258,G2C-08,ABNAHME,"tflint · Versionsbindung · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A19-P031/K06,G2C-P259,G2C-08,ABNAHME,tflint · Versionsbindung · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P031/K07,G2C-P260,G2C-08,ABNAHME,tflint · Versionsbindung · Diagnose · Diagnosevertrag vor Integration ergänzen
+Nachweis,A19-P031/K08,G2C-P261,G2C-08,ABNAHME,tflint · Versionsbindung · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P031/K09,G2C-P262,G2C-08,ABNAHME,tflint · Versionsbindung · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P031/K11,G2C-P263,G2C-08,ABNAHME,tflint · Versionsbindung · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P031/K12,G2C-P264,G2C-08,ABNAHME,Go-Build tflint · Bedienvertrag · Lint-Regeln an getestete Toolversion binden
+Nachweis,A19-P032/K06,G2C-P265,G2C-08,ABNAHME,trivy · Modulbindung · Wiederanlauf · Wiederholung nur nach Zustandsabgleich
+Nachweis,A19-P032/K08,G2C-P266,G2C-08,ABNAHME,trivy · Modulbindung · Zugriffsgrenze · Berechtigung und Isolation separat nachweisen
+Nachweis,A19-P032/K09,G2C-P267,G2C-08,ABNAHME,trivy · Modulbindung · Last und Laufzeit · Keine Zusage zu Dichte oder Laufzeit
+Nachweis,A19-P032/K11,G2C-P268,G2C-08,ABNAHME,trivy · Modulbindung · Übergabe · Übergabe erst nach Empfängertest freigeben
+Nachweis,A19-P033/K05,G2C-P269,G2C-08,ABNAHME,"packaging/runtime · lokale Änderung · Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen"
+Nachweis,A22-P004/K08,G2C-P270,G2C-05,VOR_ENTSCHEID,Rollenimage prüfen · Zugriffsgrenze · Keine Freigabe des Digests.
+Nachweis,A22-P005/K08,G2C-P271,G2C-05,ABNAHME,Vokabular auf Drift prüfen · Zugriffsgrenze · AP09-Treiber nicht als Freigabe führen.
+Nachweis,A22-P006/K08,G2C-P272,G2C-05,ABNAHME,Betriebszustand lesen · Zugriffsgrenze · Kein Zugriff aus lokaler Baumprüfung ableitbar.
+Nachweis,A22-P007/K09,G2C-P273,G2C-02,ABNAHME,Rollenimages vergleichen · Last und Laufzeit · Keine Zusage zur Gesamtdauer.
+Nachweis,A22-P009/K06,G2C-P274,G2C-04,ABNAHME,Event-Dokumente veröffentlichen · Wiederanlauf · Keine Freigabe über Einzeldateien.
+Nachweis,A22-P009/K09,G2C-P275,G2C-02,ABNAHME,Native CLI-Protokolle laden · Last und Laufzeit · Keine Aussage zur Parallelität.
+Nachweis,A22-P010/K03,G2C-P276,G2C-08,ABNAHME,Publikationsmodule laden · aktive Abhängigkeit · Keine Aussage aus blossem Dateiursprung.
+Nachweis,A22-P010/K06,G2C-P277,G2C-04,ABNAHME,Reader nach Abbruch · Wiederanlauf · Teilresultat verwerfen und Lauf getrennt kennzeichnen.
+Nachweis,A22-P011/K09,G2C-P278,G2C-02,ABNAHME,Parserkosten · Last und Laufzeit · Keine Budgetzusage.
+Nachweis,A22-P012/K10,G2C-P279,G2C-07,ABNAHME,Kubernetes-Schemaautorität · unabhängige Abnahme · Keine Freigabe der vollständigen Schemaabnahme.
+Nachweis,A22-P013/K09,G2C-P280,G2C-02,ABNAHME,Historische Argo-Profile rendern · Last und Laufzeit · Nicht als paralleles Pflichtgate einplanen.
+Nachweis,A22-P016/K10,G2C-P281,G2C-07,ABNAHME,CRD- und Konfigurationsabnahme · unabhängige Abnahme · Nur Selektortests übernehmen.
+Nachweis,A22-P019/K09,G2C-P282,G2C-02,ABNAHME,CLI-Frist · Last und Laufzeit · Hub-CLI nur mit passender Map und Gesamtfrist übernehmen
+Nachweis,A22-P021/K08,G2C-P283,G2C-05,ABNAHME,Herkunft der DaemonSet-Belege · Zugriffsgrenze · Quellenprüfung als offen anzeigen.
+Nachweis,A22-P023/K09,G2C-P284,G2C-02,ABNAHME,Konfigurationsmutanten selektieren · Last und Laufzeit · Nur gezielt messbare Regressionen einplanen.
+Nachweis,A22-P031/K09,G2C-P285,G2C-02,ABNAHME,Umgebungsleser qualifizieren · Last und Laufzeit · Keine parallele Freigabe aus Parserlimit.
+Nachweis,A22-P035/K06,G2C-P286,G2C-04,ABNAHME,Go-Parsercache · Wiederanlauf · Cache bis zur erfolgreichen Gegenprobe nicht übernehmen.
+Nachweis,A22-P037/K09,G2C-P287,G2C-02,ABNAHME,Kindprozess Helm · Last und Laufzeit · Helm-Ausgabe und Kinddauer separat begrenzen
+Nachweis,A22-P037/K11,G2C-P288,G2C-07,ABNAHME,Monitoring-Identitäten · Übergabe · Kein vollständiger Versionsnachweis.
+Nachweis,A22-P042/K03,G2C-P289,G2C-08,ABNAHME,Go-Ausgaben zuordnen · aktive Abhängigkeit · Go-Ausgaben bis dahin separat prüfen.
+Nachweis,A22-P043/K09,G2C-P290,G2C-02,ABNAHME,Kindprozess tar · Last und Laufzeit · Archivleser nur mit Prozessbereinigung übernehmen
+Nachweis,A22-P049/K10,G2C-P291,G2C-07,ABNAHME,Python-Annotationen erkennen · unabhängige Abnahme · Keine Zusage für beide Python-Semantiken.
+Nachweis,A22-P050/K06,G2C-P292,G2C-04,ABNAHME,Diagnosedaten erneut importieren · Wiederanlauf · Keine Migration ohne Zwischenkontrolle.
+Nachweis,A22-P053/K08,G2C-P293,G2C-05,ABNAHME,Historische Rollenkopie · Zugriffsgrenze · Keine Rechtezusage aus historischem Kopiertest.
+Nachweis,A22-P054/K08,G2C-P294,G2C-05,BESTAND,Altbaum Link · Zugriffsgrenze · Keine Wiederverwendung der alten Bindungsprüfung ohne physische Ablehnung
+Nachweis,A22-P054/K09,G2C-P295,G2C-02,BESTAND,Altbaum Abbruch · Last und Laufzeit · Altprüfung nur mit begrenztem Kopieraufwand betreiben
+Nachweis,A22-P059/K09,G2C-P296,G2C-02,ABNAHME,Chart-Baum · Last und Laufzeit · Keine Budgetzusage für den vollständigen Chartbaum
+Nachweis,A22-P060/K08,G2C-P297,G2C-05,ABNAHME,Cilium-Abgleich lesen · Zugriffsgrenze · Kein Einsatz mit ungeprüften Rechten.
+Nachweis,A22-P062/K06,G2C-P298,G2C-04,ABNAHME,CLI- und SDK-Seiten publizieren · Wiederanlauf · Auswahl erst nach vollständiger Prüfung freigeben.
+Nachweis,A22-P065/K08,G2C-P299,G2C-05,VOR_ENTSCHEID,Worker-Scope anwenden · Zugriffsgrenze · Kein unkontrolliertes Pool-Reuse.
+Nachweis,A22-P069/K08,G2C-P300,G2C-05,BESTAND,Nur Originalimport historisch offen. Synthetischer Leser ist keine Herkunftsbestätigung.
+Nachweis,A22-P071/K06,G2C-P301,G2C-04,ABNAHME,Datenbank-Rollback · Wiederanlauf · Migration erst nach synthetischer Wiederherstellung übernehmen.
+Nachweis,A22-P071/K08,G2C-P302,G2C-05,ABNAHME,Datenbank-Testrollen · Zugriffsgrenze · Berechtigungsmatrix vor Einsatz des Harness prüfen.
+Nachweis,A22-P084/K06,G2C-P303,G2C-04,ABNAHME,Containerbau wiederaufnehmen · Wiederanlauf · Kein blindes Wiederholen von Veröffentlichungen.
+Nachweis,A22-P085/K08,G2C-P304,G2C-02,VOR_ENTSCHEID,Ohne Prozesssicht keine Aussage zur Sandbox. Native Ausführung nur bei belegtem Ende zulassen.
+Nachweis,A22-P086/K08,G2C-P305,G2C-03,VOR_ENTSCHEID,Namespace-Schreiben erfordert ein Belegpaar positiver und verweigerter Wirkung.
+Nachweis,A22-P090/K06,G2C-P306,G2C-04,ABNAHME,Grössenbudget über Nova und Buster · Wiederanlauf · Nur lokale Grössenvorgaben übernehmen.
+Nachweis,A22-P090/K08,G2C-P307,G2C-03,VOR_ENTSCHEID,Die Freigabe einer geteilten Route setzt Schutz gegen den früheren Besitzer voraus.
+Nachweis,A22-P091/K06,G2C-P308,G2C-04,ABNAHME,Testplan und persistierter Report · Wiederanlauf · Keine Abnahme allein aus Providerstatus.
+Nachweis,A22-P091/K08,G2C-P309,G2C-05,ABNAHME,Providerberechtigungen · Zugriffsgrenze · Unbestätigte Provider auf Testrolle begrenzen.
+Nachweis,A22-P092/K08,G2C-P310,G2C-05,VOR_ENTSCHEID,Plugin-Leases und Grants · Zugriffsgrenze · Keine Plugin-Laufzeitfreigabe.
+Nachweis,A22-P093/K08,G2C-P311,G2C-02,VOR_ENTSCHEID,Ein Timeout belegt keine Isolation. Gemeinsam genutzte Worker nur mit Prozess- und Rollentrennung.
+Nachweis,A22-P094/K08,G2C-P312,G2C-05,VOR_ENTSCHEID,Fehlender Kontakt allein kann auch Startabbruch bedeuten. Provider nur nach positiver Kontrolle übernehmen.
+Nachweis,A22-P096/K08,G2C-P313,G2C-05,ABNAHME,Legacy-Importberechtigung · Zugriffsgrenze · Negativorakel um Prozessstatus und Ursache ergänzen.
+Nachweis,A22-P096/K11,G2C-P314,G2C-07,ABNAHME,Typisierte Providerübergabe · Übergabe · Typnachweis und Laufabnahme getrennt führen.
+Nachweis,A22-P098/K06,G2C-P315,G2C-04,ABNAHME,Buster-Besitz bei Neustart · Wiederanlauf · Scope-Test allein qualifiziert kein Image.
+Nachweis,A22-P098/K08,G2C-P316,G2C-05,VOR_ENTSCHEID,Archviewer und AX41-Overlay · Zugriffsgrenze · Keine Annahme wirksamer Rollen aus YAML.
+Nachweis,A22-P099/K09,G2C-P317,G2C-02,ABNAHME,Envoy-Portbelegung · Last und Laufzeit · Keine Parallelfreigabe dieses Runnerprofils.
+Nachweis,A22-P100/K09,G2C-P318,G2C-02,ABNAHME,GitOps-Bootstrap messen · Last und Laufzeit · Keine Aussage zur Runnerkapazität.
+Nachweis,A22-P101/K08,G2C-P319,G2C-05,ABNAHME,Rollen beim Wiederherstellen · Zugriffsgrenze · Keine Betriebsübernahme der Rollen.
+Nachweis,A22-P102/K08,G2C-P320,G2C-05,ABNAHME,Prism-Pool auswählen · Zugriffsgrenze · Keine Hostfreigabe aus Descriptorprobe.
+Nachweis,A22-P107/K10,G2C-P321,G2C-07,ABNAHME,E2E-Abnahme · unabhängige Abnahme · Nur Artefakt- und Konfigurationsproben separat übernehmen.
+Nachweis,A22-P108/K08,G2C-P322,G2C-05,VOR_ENTSCHEID,Checkout an Auftrag binden · Zugriffsgrenze · Keine externe Übergabe über ungeprüften Adapter.
+Nachweis,A22-P109/K08,G2C-P323,G2C-05,VOR_ENTSCHEID,URL und Run reichen nicht. Zielbindung am tatsächlichen Einstieg vor Wirkung bestätigen.
+Nachweis,A22-P110/K09,G2C-P324,G2C-02,ABNAHME,Freigabe externer Testmittel · Last und Laufzeit · Keine automatische Wiederbelegung ungeklärter Mittel.
+Nachweis,A22-P116/K09,G2C-P325,G2C-02,BESTAND,Historische Bildreferenz · Last und Laufzeit · v1 nur als erwartete Ablehnung behalten.
+Nachweis,A22-P118/K08,G2C-P326,G2C-05,ABNAHME,Image-Routen · Zugriffsgrenze · Image erst nach HTTP-Gegenprobe für beide Routen übernehmen
+Nachweis,A22-P129/K09,G2C-P327,G2C-02,ABNAHME,Providerprozesse · Last und Laufzeit · Keine direkte Wiederbelegung des Workers.
+Nachweis,A22-P130/K09,G2C-P328,G2C-02,ABNAHME,Lokale API und Registry · Last und Laufzeit · Separates Ende vor Retry verlangen.
+Nachweis,A22-P133/K08,G2C-P329,G2C-05,VOR_ENTSCHEID,Prism nur bei nachgewiesener Trennung der Proxy- und Direktrolle zulassen.
+Nachweis,A22-P138/K09,G2C-P330,G2C-02,ABNAHME,Core-Shards qualifizieren · Last und Laufzeit · Keine Hochrechnung aus Teiltests.
+Nachweis,A22-P140/K08,G2C-P331,G2C-05,ABNAHME,Prism-Aufnahme · Zugriffsgrenze · Keine Bestätigung des nativen Aufnahmeschutzes.
+Nachweis,A22-P141/K06,G2C-P332,G2C-04,ABNAHME,Lesesperre und Redis-Migration · Wiederanlauf · Keine Rücksicherungszusage aus Dateitests.
+Nachweis,A22-P143/K03,G2C-P333,G2C-08,BESTAND,Historische Review-Herkunft · aktive Abhängigkeit · Nur als unveränderte Testbytes verwenden.
+Nachweis,A22-P146/K09,G2C-P334,G2C-02,ABNAHME,Worker-Fristen bestätigen · Last und Laufzeit · Keine Betriebszusage aus grünen Kanaltests.
+Nachweis,A22-P147/K08,G2C-P335,G2C-02,VOR_ENTSCHEID,Ein abgewiesenes Verzeichnis ist kein Kernelbeleg. Workergrenze erst nach bestätigter Begrenzung und Räumung wählen.
+Nachweis,A22-P152/K06,G2C-P336,G2C-04,ABNAHME,Alter Snapshot-Erzeuger · Wiederanlauf · Keine Lesegarantie aus Archivbytes.
+Nachweis,A22-P153/K06,G2C-P337,G2C-04,ABNAHME,Pausiertes Altprojekt fortsetzen · Wiederanlauf · Kein Migrationsversprechen.
+ZUSATZ,A12-P005/K08,G2C-P338,G2C-03,VOR_ENTSCHEID,Ohne berechtigte und abgewiesene Testidentität keine Übernahme der Schreibrechte.
+ZUSATZ,A13-P015/K06,G2C-P339,G2C-03,ABNAHME,A nach B darf nur als belegte neue Generation oder als verspätet erscheinen.
+ZUSATZ,A16-P003/K09,G2C-P340,G2C-06,VOR_ENTSCHEID,Der Heap-Unterschied nach Ablehnung begründet ein Eingangsbudget. Der Parallelpeak bleibt ungemessen.
+ZUSATZ,A22-P086/K08,G2C-P341,G2C-03,VOR_ENTSCHEID,Fremdzugriff und erfolgreicher Eigenzugriff müssen beim selben Controller sichtbar sein.
+ZUSATZ,A22-P090/K08,G2C-P342,G2C-03,VOR_ENTSCHEID,Eine veraltete Freigabe darf die neue Route weder ändern noch löschen.
+ZUSATZ,L02,G2C-P343,G2C-05,VOR_ENTSCHEID,Hülle nur bei nachgewiesener Parität für Erstauftrag und Reparatur sowie geklärten externen Lesern ausmustern.
+ZUSATZ,Q2/P4-05-D,G2C-P344,G2C-03,ABNAHME,Vor Apply Besitz vermerken. Den tatsächlichen Restbestand nach Antwortverlust kennt die lokale Prüfung nicht.
+ZUSATZ,Q2/P4-05-M,G2C-P345,G2C-01,ABNAHME,Die fehlende Anlageantwort lässt den Job ausserhalb des Cleanup-Pfads. Bestand vor Wiederholung lesen.
+ZUSATZ,Q3/4,G2C-P346,G2C-04,ABNAHME,Mehrdeutige alte Identitäten bei Restore sperren. Der kombinierte Fall mit aktiver Fixture bleibt offen.
+ZUSATZ,Q4/E03,G2C-P347,G2C-01,ABNAHME,Erst gebundener Import oder bestätigter Abbruch erlaubt das Ende des Versuchs.
+ZUSATZ,Q4/E04-M,G2C-P348,G2C-03,VOR_ENTSCHEID,"Beim Besitzerwechsel DNS, Zertifikat und Entfernung der alten Route gemeinsam belegen."
+ZUSATZ,Q4/E05,G2C-P349,G2C-05,VOR_ENTSCHEID,Die Ablehnung eines externen Adapters belegt keine wirksame Rollenwahl im finalen Image.
+ZUSATZ,Q6/Q6-D18,G2C-P350,G2C-04,BELEGT,Bei verlorener Ergebnisantwort muss der Leser vor und nach der eingestellten Frist eine definierte Wiederaufnahme sehen.
+ZUSATZ,Q6/Q6-R01,G2C-P351,G2C-05,VOR_ENTSCHEID,Die Kopiermatrix begrenzt die Zusage zur Aktualisierung. Vor Bindung beide Rollen auf persistentem Volume vergleichen.
+ZUSATZ,S1-A12-P005-F01,G2C-P352,G2C-03,ABNAHME,Ready mit Image b trotz Soll a sperrt die Übernahme dieses Readiness-Kriteriums.
+ZUSATZ,S2-A12-P008-F01,G2C-P353,G2C-03,BELEGT,Aufräumstart vor Ende des zweiten Tasks erfordert eine Schranke für ausstehende Aufgaben.
+ZUSATZ,S3-A07-P001-F01,G2C-P354,G2C-04,BELEGT,Fehlgeschlagene grosse Blobs dürfen nicht die Recordplätze für kleine Ergebnisse verbrauchen.
+ZUSATZ,S4-A12-P006-F01,G2C-P355,G2C-03,BELEGT,Ein gespeichertes passed mit failed darf nach Replay keine Autorität erhalten.
+ZUSATZ,S5-A12-P004-F01,G2C-P356,G2C-04,BELEGT,Beschädigte Trennzeichen müssen die Entfernung des Altjournals verhindern.
+ZUSATZ,S5-A21-P108-F01,G2C-P357,G2C-03,BELEGT,Zwei Löschabsichten einschliesslich fremdem Claim verlangen eine Einzelbindung pro Objekt.
+ZUSATZ,T03-A22-P086-F04,G2C-P358,G2C-03,BELEGT,Forbidden und Timeout als unbekannt behandeln. Nur bestätigte Abwesenheit schliesst Cleanup ab.
+ZUSATZ,T03-A22-P111-F01,G2C-P359,G2C-07,BELEGT,Jeden Blocker unabhängig von der Branch-Nachlöschung im Gesamturteil berücksichtigen.
+ZUSATZ,T05-A23-P051-F01,G2C-P360,G2C-04,BELEGT,Zwei Tage sind eine zulässige Gegenkonfiguration. Keine allgemeine Zusage über vierzehn Tage ableiten.
+ZUSATZ,T05-A23-P064-F01,G2C-P361,G2C-04,BELEGT,Die Altanleitung führt zum falschen Store. Den aktiven Reader als Restore-Kriterium verwenden.
