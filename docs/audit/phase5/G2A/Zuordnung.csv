@@ -1,0 +1,377 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+Ausschluss,A01-P002/K12,G2A-P001,G2A-08,BELEGT,Root-Lock grenzt K12 nur für den eigenen Umfang aus. Beim Übergang an npm-Installation die Verantwortung neu prüfen.
+Ausschluss,A02-P001/K08,G2A-P002,G2A-08,BELEGT,YAML-Pfad grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an aufrufende Feldverarbeitung die Verantwortung neu prüfen.
+Ausschluss,A03-P001/K09,G2A-P003,G2A-08,BELEGT,Go-Moduldateien grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Go-Build die Verantwortung neu prüfen.
+Ausschluss,A03-P011/K06,G2A-P004,G2A-08,BELEGT,Visual-Vorlage grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Typprüfung und Evidence-Leser die Verantwortung neu prüfen.
+Ausschluss,A03-P016/K06,G2A-P005,G2A-08,BELEGT,V1-Hülle grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Telemetrie-Generator und Rollenbundle die Verantwortung neu prüfen.
+Ausschluss,A03-P016/K09,G2A-P006,G2A-08,BELEGT,V1-Hülle grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Telemetrie-Generator und Rollenbundle die Verantwortung neu prüfen.
+Ausschluss,A03-P017/K06,G2A-P007,G2A-08,BELEGT,Bundle-Schemas grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Erweiterungsprüfung und generierte Typen die Verantwortung neu prüfen.
+Ausschluss,A03-P017/K07,G2A-P008,G2A-08,BELEGT,Bundle-Schemas grenzt K07 nur für den eigenen Umfang aus. Beim Übergang an Erweiterungsprüfung und generierte Typen die Verantwortung neu prüfen.
+Ausschluss,A03-P017/K09,G2A-P009,G2A-08,BELEGT,Bundle-Schemas grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Erweiterungsprüfung und generierte Typen die Verantwortung neu prüfen.
+Ausschluss,A03-P018/K06,G2A-P010,G2A-08,BELEGT,Sollfakten und Kommandos grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Schema-Validator die Verantwortung neu prüfen.
+Ausschluss,A03-P018/K09,G2A-P011,G2A-08,BELEGT,Sollfakten und Kommandos grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Schema-Validator die Verantwortung neu prüfen.
+Ausschluss,A03-P019/K06,G2A-P012,G2A-08,BELEGT,Lebenszyklusmodell grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Projektion und Logger die Verantwortung neu prüfen.
+Ausschluss,A03-P019/K09,G2A-P013,G2A-08,BELEGT,Lebenszyklusmodell grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Projektion und Logger die Verantwortung neu prüfen.
+Ausschluss,A03-P020/K06,G2A-P014,G2A-08,BELEGT,Agentenereignis grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an V1-Validator die Verantwortung neu prüfen.
+Ausschluss,A03-P020/K08,G2A-P015,G2A-08,BELEGT,Agentenereignis grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an V1-Validator die Verantwortung neu prüfen.
+Ausschluss,A03-P020/K09,G2A-P016,G2A-08,BELEGT,Agentenereignis grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an V1-Validator die Verantwortung neu prüfen.
+Ausschluss,A03-P021/K06,G2A-P017,G2A-08,BELEGT,Entscheidungsereignis grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Kommando-Leser die Verantwortung neu prüfen.
+Ausschluss,A03-P021/K08,G2A-P018,G2A-08,BELEGT,Entscheidungsereignis grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Kommando-Leser die Verantwortung neu prüfen.
+Ausschluss,A03-P021/K09,G2A-P019,G2A-08,BELEGT,Entscheidungsereignis grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Kommando-Leser die Verantwortung neu prüfen.
+Ausschluss,A03-P022/K06,G2A-P020,G2A-08,BELEGT,Gateereignis grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Evidenzleser die Verantwortung neu prüfen.
+Ausschluss,A03-P022/K08,G2A-P021,G2A-08,BELEGT,Gateereignis grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Evidenzleser die Verantwortung neu prüfen.
+Ausschluss,A03-P022/K09,G2A-P022,G2A-08,BELEGT,Gateereignis grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Evidenzleser die Verantwortung neu prüfen.
+Ausschluss,A03-P023/K06,G2A-P023,G2A-08,BELEGT,Pipelineereignis grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Zustandsleser die Verantwortung neu prüfen.
+Ausschluss,A03-P023/K08,G2A-P024,G2A-08,BELEGT,Pipelineereignis grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Zustandsleser die Verantwortung neu prüfen.
+Ausschluss,A03-P023/K09,G2A-P025,G2A-08,BELEGT,Pipelineereignis grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Zustandsleser die Verantwortung neu prüfen.
+Ausschluss,A04-P001/K06,G2A-P026,G2A-08,BELEGT,Katalog grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an lokaler Codex-Host die Verantwortung neu prüfen.
+Ausschluss,A04-P001/K07,G2A-P027,G2A-08,BELEGT,Katalog grenzt K07 nur für den eigenen Umfang aus. Beim Übergang an lokaler Codex-Host die Verantwortung neu prüfen.
+Ausschluss,A04-P001/K09,G2A-P028,G2A-08,BELEGT,Katalog grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an lokaler Codex-Host die Verantwortung neu prüfen.
+Ausschluss,A04-P002/K06,G2A-P029,G2A-08,BELEGT,SDK-Definition grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Typgenerator die Verantwortung neu prüfen.
+Ausschluss,A04-P002/K09,G2A-P030,G2A-08,BELEGT,SDK-Definition grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Typgenerator die Verantwortung neu prüfen.
+Ausschluss,A04-P003/K06,G2A-P031,G2A-08,BELEGT,Manifest grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Werkzeugaktivierung die Verantwortung neu prüfen.
+Ausschluss,A04-P003/K09,G2A-P032,G2A-08,BELEGT,Manifest grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Werkzeugaktivierung die Verantwortung neu prüfen.
+Ausschluss,A04-P004/K06,G2A-P033,G2A-08,BELEGT,Diagnoseanleitung grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an aufrufender Bediener die Verantwortung neu prüfen.
+Ausschluss,A04-P007/K06,G2A-P034,G2A-08,BELEGT,Projektdatei grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Plugin-Typcheck die Verantwortung neu prüfen.
+Ausschluss,A04-P007/K08,G2A-P035,G2A-08,BELEGT,Projektdatei grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Plugin-Typcheck die Verantwortung neu prüfen.
+Ausschluss,A04-P008/K06,G2A-P036,G2A-08,BELEGT,Plugin-Vertrag grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Registry-Validator die Verantwortung neu prüfen.
+Ausschluss,A04-P008/K09,G2A-P037,G2A-08,BELEGT,Plugin-Vertrag grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Registry-Validator die Verantwortung neu prüfen.
+Ausschluss,A04-P009/K06,G2A-P038,G2A-08,BELEGT,Foundation-Exporte grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an importierendes Plugin die Verantwortung neu prüfen.
+Ausschluss,A04-P009/K09,G2A-P039,G2A-08,BELEGT,Foundation-Exporte grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an importierendes Plugin die Verantwortung neu prüfen.
+Ausschluss,A04-P010/K02,G2A-P040,G2A-08,BELEGT,Artefakt-README grenzt K02 nur für den eigenen Umfang aus. Beim Übergang an Artifact-Store-Adapter die Verantwortung neu prüfen.
+Ausschluss,A04-P010/K07,G2A-P041,G2A-08,BELEGT,Artefakt-README grenzt K07 nur für den eigenen Umfang aus. Beim Übergang an Artifact-Store-Adapter die Verantwortung neu prüfen.
+Ausschluss,A04-P010/K09,G2A-P042,G2A-08,BELEGT,Artefakt-README grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Artifact-Store-Adapter die Verantwortung neu prüfen.
+Ausschluss,A04-P018/K08,G2A-P043,G2A-08,BELEGT,SDK-Metadaten grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Deklarationsbuild die Verantwortung neu prüfen.
+Ausschluss,A04-P020/K02,G2A-P044,G2A-08,BELEGT,Testhelfer grenzt K02 nur für den eigenen Umfang aus. Beim Übergang an Assertion im Testprozess die Verantwortung neu prüfen.
+Ausschluss,A04-P020/K06,G2A-P045,G2A-08,BELEGT,Testhelfer grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Assertion im Testprozess die Verantwortung neu prüfen.
+Ausschluss,A04-P020/K08,G2A-P046,G2A-08,BELEGT,Testhelfer grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Assertion im Testprozess die Verantwortung neu prüfen.
+Ausschluss,A04-P020/K09,G2A-P047,G2A-08,BELEGT,Testhelfer grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Assertion im Testprozess die Verantwortung neu prüfen.
+Ausschluss,A04-P021/K06,G2A-P048,G2A-08,BELEGT,JSON-Testvektor grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Testprozess die Verantwortung neu prüfen.
+Ausschluss,A04-P022/K06,G2A-P049,G2A-08,BELEGT,Pluginleitfaden grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Rollenmanifestprüfung die Verantwortung neu prüfen.
+Ausschluss,A04-P022/K07,G2A-P050,G2A-08,BELEGT,Pluginleitfaden grenzt K07 nur für den eigenen Umfang aus. Beim Übergang an Rollenmanifestprüfung die Verantwortung neu prüfen.
+Ausschluss,A04-P022/K08,G2A-P051,G2A-08,BELEGT,Pluginleitfaden grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Rollenmanifestprüfung die Verantwortung neu prüfen.
+Ausschluss,A04-P022/K09,G2A-P052,G2A-08,BELEGT,Pluginleitfaden grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Rollenmanifestprüfung die Verantwortung neu prüfen.
+Ausschluss,A04-P028/K06,G2A-P053,G2A-08,BELEGT,Nova-Verzeichnistext grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Rolleninstallation die Verantwortung neu prüfen.
+Ausschluss,A04-P028/K09,G2A-P054,G2A-08,BELEGT,Nova-Verzeichnistext grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Rolleninstallation die Verantwortung neu prüfen.
+Ausschluss,A05-P003/K02,G2A-P055,G2A-08,BELEGT,Worker-Reexport grenzt K02 nur für den eigenen Umfang aus. Beim Übergang an Buster-Runner die Verantwortung neu prüfen.
+Ausschluss,A05-P003/K06,G2A-P056,G2A-08,BELEGT,Worker-Reexport grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Buster-Runner die Verantwortung neu prüfen.
+Ausschluss,A05-P003/K09,G2A-P057,G2A-08,BELEGT,Worker-Reexport grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Buster-Runner die Verantwortung neu prüfen.
+Ausschluss,A06-P001/K06,G2A-P058,G2A-08,BELEGT,Nova-Fassade grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Projekt-CLI die Verantwortung neu prüfen.
+Ausschluss,A06-P001/K08,G2A-P059,G2A-08,BELEGT,Nova-Fassade grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Projekt-CLI die Verantwortung neu prüfen.
+Ausschluss,A09-P002/K08,G2A-P060,G2A-08,BELEGT,Validatorprojekt grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Compiler die Verantwortung neu prüfen.
+Ausschluss,A09-P002/K09,G2A-P061,G2A-08,BELEGT,Validatorprojekt grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Compiler die Verantwortung neu prüfen.
+Ausschluss,A09-P002/K12,G2A-P062,G2A-08,BELEGT,Validatorprojekt grenzt K12 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Compiler die Verantwortung neu prüfen.
+Ausschluss,A09-P008/K12,G2A-P063,G2A-08,BELEGT,Approval-Paket grenzt K12 nur für den eigenen Umfang aus. Beim Übergang an Paketgrenzentest die Verantwortung neu prüfen.
+Ausschluss,A09-P013/K09,G2A-P064,G2A-08,BELEGT,Projektsetup grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an aufgerufener Projektcompiler die Verantwortung neu prüfen.
+Ausschluss,A09-P015/K06,G2A-P065,G2A-08,BELEGT,Node-Deklarationen grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Programm die Verantwortung neu prüfen.
+Ausschluss,A09-P015/K07,G2A-P066,G2A-08,BELEGT,Node-Deklarationen grenzt K07 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Programm die Verantwortung neu prüfen.
+Ausschluss,A09-P015/K08,G2A-P067,G2A-08,BELEGT,Node-Deklarationen grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Programm die Verantwortung neu prüfen.
+Ausschluss,A09-P015/K09,G2A-P068,G2A-08,BELEGT,Node-Deklarationen grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an TypeScript-Programm die Verantwortung neu prüfen.
+Ausschluss,A10-P004/K06,G2A-P069,G2A-08,BELEGT,Forge-Testkonfiguration grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Testprozess die Verantwortung neu prüfen.
+Ausschluss,A10-P004/K09,G2A-P070,G2A-08,BELEGT,Forge-Testkonfiguration grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Testprozess die Verantwortung neu prüfen.
+Ausschluss,A12-P001/K06,G2A-P071,G2A-08,BELEGT,Buster-Workspace grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Rollenbau die Verantwortung neu prüfen.
+Ausschluss,A12-P003/K06,G2A-P072,G2A-08,BELEGT,Engine-Exporte grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an importierender Runner die Verantwortung neu prüfen.
+Ausschluss,A12-P003/K08,G2A-P073,G2A-08,BELEGT,Engine-Exporte grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an importierender Runner die Verantwortung neu prüfen.
+Ausschluss,A12-P003/K09,G2A-P074,G2A-08,BELEGT,Engine-Exporte grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an importierender Runner die Verantwortung neu prüfen.
+Ausschluss,A12-P013/K06,G2A-P075,G2A-08,BELEGT,Quality-Typvertrag grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Compiler die Verantwortung neu prüfen.
+Ausschluss,A12-P013/K09,G2A-P076,G2A-08,BELEGT,Quality-Typvertrag grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Compiler die Verantwortung neu prüfen.
+Ausschluss,A12-P015/K06,G2A-P077,G2A-08,BELEGT,TS-Projekt grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Report-Build die Verantwortung neu prüfen.
+Ausschluss,A12-P015/K08,G2A-P078,G2A-08,BELEGT,TS-Projekt grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Report-Build die Verantwortung neu prüfen.
+Ausschluss,A12-P015/K12,G2A-P079,G2A-08,BELEGT,TS-Projekt grenzt K12 nur für den eigenen Umfang aus. Beim Übergang an Report-Build die Verantwortung neu prüfen.
+Ausschluss,A13-P001/K06,G2A-P080,G2A-08,BELEGT,Buster-Übersicht grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Paketnutzer die Verantwortung neu prüfen.
+Ausschluss,A13-P001/K07,G2A-P081,G2A-08,BELEGT,Buster-Übersicht grenzt K07 nur für den eigenen Umfang aus. Beim Übergang an Paketnutzer die Verantwortung neu prüfen.
+Ausschluss,A13-P001/K08,G2A-P082,G2A-08,BELEGT,Buster-Übersicht grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Paketnutzer die Verantwortung neu prüfen.
+Ausschluss,A13-P001/K09,G2A-P083,G2A-08,BELEGT,Buster-Übersicht grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Paketnutzer die Verantwortung neu prüfen.
+Ausschluss,A14-P004/K06,G2A-P084,G2A-08,BELEGT,Delivery-Lint-Projekt grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Compiler die Verantwortung neu prüfen.
+Ausschluss,A14-P004/K08,G2A-P085,G2A-08,BELEGT,Delivery-Lint-Projekt grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Compiler die Verantwortung neu prüfen.
+Ausschluss,A14-P010/K06,G2A-P086,G2A-08,BELEGT,Lint-Fixture grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Adaptertest die Verantwortung neu prüfen.
+Ausschluss,A14-P010/K08,G2A-P087,G2A-08,BELEGT,Lint-Fixture grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an Adaptertest die Verantwortung neu prüfen.
+Ausschluss,A14-P010/K09,G2A-P088,G2A-08,BELEGT,Lint-Fixture grenzt K09 nur für den eigenen Umfang aus. Beim Übergang an Adaptertest die Verantwortung neu prüfen.
+Ausschluss,A15-P002/K06,G2A-P089,G2A-08,BELEGT,Visueller Plan grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Prism-Ausführung die Verantwortung neu prüfen.
+Ausschluss,A15-P003/K06,G2A-P090,G2A-08,BELEGT,Konfigurationsparser grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an Prism-Dienst die Verantwortung neu prüfen.
+Ausschluss,A15-P007/K06,G2A-P091,G2A-08,BELEGT,Richtungsberechnung grenzt K06 nur für den eigenen Umfang aus. Beim Übergang an beide Projektionen die Verantwortung neu prüfen.
+Ausschluss,A15-P007/K08,G2A-P092,G2A-08,BELEGT,Richtungsberechnung grenzt K08 nur für den eigenen Umfang aus. Beim Übergang an beide Projektionen die Verantwortung neu prüfen.
+BELEG,Q1-G15,G2A-P093,G2A-06,BELEGT,Ziel je Rolle autorisieren. Eine gemeinsame Agentenliste trennt Rollen nicht.
+BELEG,Q1-R01,G2A-P094,G2A-01,BELEGT,"Snapshotbindung erhalten. Umordnung darf den Inhalt, eine neue Breite die Ausführungsgrenze nicht unbemerkt ändern."
+BELEG,Q1-R05,G2A-P095,G2A-01,BELEGT,Vor Adapter-Lookup das vorhandene Receipt lesen und die tatsächliche Reihenfolge dokumentieren.
+BELEG,Q1-R07,G2A-P096,G2A-04,BELEGT,Entwertungsstand auch bei später Erfolgsprojektion prüfen. Ein Fold allein sperrt alte Fakten nicht.
+BELEG,Q1-R16,G2A-P097,G2A-03,BELEGT,Nach Race-Verlust erst nach belegtem Abbau oder wirksamem Schreibentzug entsperren.
+BELEG,Q1-R20,G2A-P098,G2A-01,BELEGT,Den realen Control-Einstieg dokumentieren und vor Freigabe den externen Stand lesen.
+BELEG,Q1-R37,G2A-P099,G2A-01,BELEGT,"Beide Sperren erhalten. Bei Annahme ohne Receipt zuerst abgleichen, bei Receipt ohne Ende nur den Abschluss nachholen."
+BELEG,Q2-B04,G2A-P100,G2A-01,BELEGT,Status vor erneutem Versand prüfen. Annahme nach Job-ID beim lokalen Dienst begrenzt keine andere Instanz.
+BELEG,Q2-B05,G2A-P101,G2A-07,BELEGT,"Die ID-Sperre erhalten, Fehlerursache über RPC erhalten und Hostverbrauch unabhängig messen."
+BELEG,Q2-B06,G2A-P102,G2A-01,BELEGT,Vor jedem Providerretry den Store lesen. F09 und F10 haben dieselbe Closurezahl bei verschiedener Ergebniszahl.
+BELEG,Q2-B10,G2A-P103,G2A-05,BELEGT,Abnahme am rohen Pflichtfall festmachen. expected mit failed darf keinen fachlichen Erfolg begründen.
+BELEG,Q2-B11,G2A-P104,G2A-05,BELEGT,Vor Spawn abbrechen und Bericht vor Volllektüre begrenzen. CANCELLED verschweigt den Start.
+BELEG,Q2-B13,G2A-P105,G2A-02,ABNAHME,Die geprüfte Wiederquittierung erhalten. Erst die Summary desselben gültigen Auftrags schliesst die Kette.
+BELEG,Q2-B32,G2A-P106,G2A-05,BELEGT,Pflichtfall an Kandidat und echte Assertion binden. Eine stabile Fall-ID über zwei Specs beweist keine Herkunft.
+BELEG,Q2-B46,G2A-P107,G2A-06,BELEGT,Transportmodus ausdrücklich auswählen und unbekannte Werte abweisen. Andernfalls wechselt die Identitätsquelle.
+BELEG,Q2-F16,G2A-P108,G2A-05,BELEGT,Vor der Negativkontrolle den erreichten Callback belegen. Eine frühere Ablehnung prüft diesen Zweig nicht.
+BELEG,Q2-F22,G2A-P109,G2A-03,ABNAHME,Der Sandbox-Einstieg stoppt zu früh. Fachfehler und spätere technische Ablehnung separat beobachten.
+BELEG,Q3-L12,G2A-P110,G2A-06,BELEGT,Operationsmenge auch beim direkten Aufruf absichern. Der äussere Filter allein erklärt keine Publikationsberechtigung.
+BELEG,Q3-L13,G2A-P111,G2A-03,BELEGT,Für Readiness und Reservierung dieselbe Methode und Body-Regel fordern. Eine passende URL genügt nicht.
+BELEG,Q3-L37,G2A-P112,G2A-03,BELEGT,Leere und ungültige Ports vor Bindung erklären. Fehlender Port und leerer Text verhalten sich verschieden.
+BELEG,Q3-P13,G2A-P113,G2A-06,BELEGT,Am wirksamen Adapter TTL und Ziel gemeinsam prüfen. Ein passendes Muster belegt keinen verwendbaren Port.
+BELEG,Q3-P23,G2A-P114,G2A-02,BELEGT,Eine Summary-Referenz erst nach geklärter Buchung verwerten. Sonst kann ein Protokollfehler neue Arbeit auslösen.
+BELEG,Q3-R01,G2A-P115,G2A-04,ABNAHME,Runtime-Auswahl explizit halten. Plankapazität im Rollenimage separat messen.
+BELEG,Q3-R02,G2A-P116,G2A-03,ABNAHME,Die lokale Sperre als Optimierung nutzen. Der Instanzwechsel in DUP erlaubt dieselbe Wirkung erneut.
+BELEG,Q3-R03,G2A-P117,G2A-03,ABNAHME,Reserve für Abschlusszeit erhalten. Den optionalen Hook erst mit Nachweis beider Wrapper als Garantie behandeln.
+BELEG,Q3-R04,G2A-P118,G2A-03,ABNAHME,Historisches Seal zuerst lesen. Aktuelle Neuzulassung und Entzug am alten Besitzer separat prüfen.
+BELEG,Q3-R05,G2A-P119,G2A-03,ABNAHME,Den laufenden Fixture-Besitzer über die gesamte Nutzung belegen. Ein optionaler Hook liefert keinen universellen Nachweis.
+BELEG,Q3-R06,G2A-P120,G2A-07,BELEGT,Fehler der Ausgabesenke trotz Prozesssignal als Ursache weiterreichen. Capture und Prozess melden verschiedene Details.
+BELEG,Q3-R07,G2A-P121,G2A-03,BELEGT,"Platz für den Folgezustand einplanen. 484 Bytes passen, 609 bei Quote 520 nicht. Die Reservierung bleibt gültig."
+BELEG,Q3-R08,G2A-P122,G2A-06,ABNAHME,Exakten Versionssuffix erhalten. Neue Rollen erst nach gemeinsamem Test von Renderer und Host zulassen.
+BELEG,Q3-R09,G2A-P123,G2A-06,ABNAHME,Rollenlose Geschwister als Negativkontrolle nutzen. Die Auswahl einer OCI-Anpassung endet vor der Laufzeitwirkung.
+BELEG,Q3-R23,G2A-P124,G2A-08,BELEGT,Altimport nur mit positiver Datensatzanzahl bestätigen. Ein leer durchlaufener Scanner belegt keine Migration.
+BELEG,Q3-R28,G2A-P125,G2A-04,BELEGT,Obergrenze der Timer vor Übergabe prüfen. 2147483648 ms werden zu 1 ms und ändern die Abbruchentscheidung.
+BELEG,Q3-R30,G2A-P126,G2A-08,BELEGT,"Explizite Auswahl und exklusiven Zielschutz behalten, solange Altimporte benötigt werden."
+BELEG,Q3-R31,G2A-P127,G2A-04,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Ablehnung ungültiger Roots erhalten und den ersten Arbeitsmarker positiv einer Gruppe zuordnen.
+BELEG,Q4-B06,G2A-P128,G2A-05,BELEGT,Den Browserbau am tatsächlich importierten Paket abnehmen. Docker-Installation und Versionspflege können auseinanderlaufen.
+BELEG,Q4-G22,G2A-P129,G2A-04,BELEGT,Die Mengen eigener angenommener und beendeter IDs vergleichen. Ein fremdes Ende kann gleiche Kardinalität erzeugen.
+BELEG,Q4-G40,G2A-P130,G2A-06,ABNAHME,Installation vor Ablage prüfen und die wirksame Policy nach Neustart am Host lesen.
+BELEG,Q5-E16,G2A-P131,G2A-07,BELEGT,Primärfehler und verlorene Ausgabe gemeinsam diagnostizieren. Ein bereits gesetzter Fehler kann den zweiten verdecken.
+BELEG,Q5-E17,G2A-P132,G2A-02,BELEGT,Nach gespeichertem Resultat nur die Abschlusszustellung wiederholen. Ein unterdrückter Fehler lässt den Empfänger offen.
+BELEG,Q5-E18,G2A-P133,G2A-01,BELEGT,Rückgabestatus des Abgleichs auswerten. Ein erfülltes Promise allein autorisiert keine Fortsetzung.
+BELEG,Q5-E30,G2A-P134,G2A-02,BELEGT,"Header und Archiv zusammen sichern. P1 scheitert bei identischem Header, P2 lädt denselben Inhalt ohne Neuversand."
+BELEG,Q5-O04,G2A-P135,G2A-03,BELEGT,"Echte Belegung, Anlagefehler und verwaisten Claim unterscheiden. Ein Dateifehler liefert keine Besitzeridentität."
+BELEG,Q5-R01,G2A-P136,G2A-01,BELEGT,Gepinnten Graph vor Replay prüfen. Einen vorhandenen Lauf über Wiederaufnahme öffnen.
+BELEG,Q5-R02,G2A-P137,G2A-01,ABNAHME,Kalte Wiederöffnung gegen bestätigten Kopf testen. 23 lesbare Zeilen erklären den Verbleib der 24. nicht.
+BELEG,Q5-R04,G2A-P138,G2A-01,BELEGT,Pluginfehler und verlorene Append-Antwort trennen. In F02 stehen drei Enden für zwei Starts trotz Erfolg.
+BELEG,Q5-R06,G2A-P139,G2A-01,BELEGT,Rückgabefehler nach Mutation als ungeklärt behandeln. Nur gesicherte Wirkungslosigkeit rechtfertigt neuen Schreibversuch.
+BELEG,Q5-R07,G2A-P140,G2A-02,BELEGT,Index und Bytes gemeinsam abnehmen. Die direkte Produzentenprüfung ersetzt keinen Beleg der späteren Ablage.
+BELEG,Q5-R08,G2A-P141,G2A-02,BELEGT,"Versuch des Endereignisses binden. A3 projiziert Versuch zwei für Ende eins, A4 schützt nur die andere Identitätsgrenze."
+BELEG,Q5-R09,G2A-P142,G2A-01,BELEGT,"Kanonisch vergleichen. R10 trennt identische Werte nach Rehydration, R23 vermeidet die zweite Buchung im üblichen Pfad."
+BELEG,Q5-R13,G2A-P143,G2A-03,ABNAHME,Spool und Seal erhalten. Übereinstimmende Archivwerte ersetzen keine unabhängige Endmessung.
+BELEG,Q5-R15,G2A-P144,G2A-03,BELEGT,Rückbau mit eigener Frist und offenem Endzustand führen. Ein ignoriertes Signal verhindert den Abschluss.
+BELEG,Q5-R17,G2A-P145,G2A-01,BELEGT,Nachholbare Admission von unbekannter Ergebnisspeicherung unterscheiden. Nur die erste erlaubt reine Nachzustellung.
+BELEG,Q5-R18,G2A-P146,G2A-01,BELEGT,Fehlende Aktionen nach Wiederöffnung erneut bestimmen. Ein bekannter Schlüssel attestiert keine vollständige Umsetzung.
+BELEG,Q5-R22,G2A-P147,G2A-08,BELEGT,Mehrdeutigen Altbezug weiter sperren. Eindeutige Zuordnung an das verwendete Journal binden.
+BELEG,Q5-R26,G2A-P148,G2A-01,BELEGT,Leer und abwesend vor Speicherung konsistent behandeln. Der Konflikt entsteht sonst erst nach erneutem Laden.
+BELEG,Q5-W01,G2A-P149,G2A-03,ABNAHME,Reservierung nach Lockverlust beibehalten. Zwischen running und Seal fehlt der unabhängige Startzähler.
+BELEG,Q5-W02,G2A-P150,G2A-07,BELEGT,Fehler der Spülung typisiert transportieren. Eine nackte Ablehnung reicht zur Wahl zwischen Überlast und Abhängigkeit nicht.
+BELEG,Q5-W03,G2A-P151,G2A-06,ABNAHME,Unmarkierte Container unverändert lassen und die Anpassung am laufenden Ziel beobachten.
+BELEG,Q5-X02,G2A-P152,G2A-06,BELEGT,Beobachtetes Modell verlangen. Der erwartete Wert aus dem Collector kann eine fehlende Angabe verdecken.
+BELEG,Q5-X03,G2A-P153,G2A-02,BELEGT,Aktualität der Ersatzquelle vor Publikation belegen. Deduplizierung kann einen alten Erstwert konservieren.
+BELEG,Q6-D36,G2A-P154,G2A-08,BELEGT,Konfiguration beim Prozessstart belegen. Spätere Änderungen am interaktiven Kontext aktualisieren das gebaute Argument nicht.
+BELEG,Q6-R03,G2A-P155,G2A-07,BELEGT,Bedienfehler und gescheiterten Lauf mit strukturiertem Endzustand unterscheiden. Beide können Exit 1 liefern.
+FALL,E02,G2A-P156,G2A-01,BELEGT,Ohne Rücklesung nach F02 kein erneuter Versuch. Ein lokaler Import wie F04 kann dagegen gezielt quittiert werden.
+FALL,E11,G2A-P157,G2A-03,BELEGT,"Verlust vor Spawn, im Kind und nach Ablage getrennt behandeln. Ein lokaler Lock entscheidet keinen dieser Fälle allein."
+FALL,E12,G2A-P158,G2A-04,BELEGT,"Reservierung für Zulassung verwenden. Start, Verbrauch und Leere benötigen Messungen derselben Prozessgruppe."
+FALL,E13,G2A-P159,G2A-05,BELEGT,Vorabbruch vor jedem Start prüfen. Ein später fehlerfreier Kontrolllauf sagt nichts über den ersten Marker.
+Nachtraegliches_PASS,A03-P017/K05,G2A-P160,G2A-08,BELEGT,Optionale Erweiterungen in drei Schemas sind lokal möglich. Den unveränderten Go-Rundlauf wegen der fehlenden Referenz separat verlangen.
+Nachtraegliches_PASS,A04-P011/K02,G2A-P161,G2A-03,BELEGT,"Vorgabe und Default wirken bis TTL minus 1 ms, bei Ablauf sperrt der Fence. Automatische Erneuerung unter Konkurrenz separat messen."
+Nachtraegliches_PASS,A04-P011/K05,G2A-P162,G2A-08,BELEGT,"Optionale Obergrenze in Schema, Typ und Consumer lässt den Aufrufer unverändert. Unverändertes Verhalten ohne Option verlangen, keinen weiteren Dienst einführen."
+Nachtraegliches_PASS,A04-P011/K06,G2A-P163,G2A-01,BELEGT,Nach SIGKILL und konkurrierender Publikation wird lokal kein Mischstand angenommen. Bei geteiltem Dateisystem die Sperrsemantik neu belegen.
+Nachtraegliches_PASS,A04-P011/K10,G2A-P164,G2A-01,BELEGT,"Vier Originalfälle mit echten Dateisperren prüfen die Publikation. Teilpublikation gezielt als Gegenfall erhalten, keine Lastgarantie."
+Nachtraegliches_PASS,A04-P012/K05,G2A-P165,G2A-08,BELEGT,"Neuer Ereignistyp und Frame-Ablehnung über acht Prozesspaarungen. Erweiterbarkeit erhalten, Kernelisolation separat abnehmen."
+Nachtraegliches_PASS,A04-P014/K05,G2A-P166,G2A-08,BELEGT,"Vier Registrierungen über vier Modulendungen erreichbar. Discovery erhalten, konkurrierendes Rename und Staging nach Abbruch getrennt prüfen."
+Nachtraegliches_PASS,A04-P015/K10,G2A-P167,G2A-03,BELEGT,Gruppentest und Gegenfall mit fremd gehaltener Pipe erreichen die Fehlergrenze. Tod der eigenen Gruppe unabhängig von Pipe-Schluss kontrollieren.
+Nachtraegliches_PASS,A04-P015/K11,G2A-P168,G2A-03,BELEGT,"Fehlerkette nach 1546 ms bei noch aktivem Kind bleibt sichtbar. Fehlermeldung erhalten, Freigabe bis beobachtetem Ende sperren."
+Nachtraegliches_PASS,A04-P023/K05,G2A-P169,G2A-08,BELEGT,"Getrennter Decoder je Kanal korrigiert acht Varianten ohne geänderten Aufrufer. Split und überzählige Bytes testen, D selbst liefert Ersatzzeichen."
+Nachtraegliches_PASS,A07-P002/K10,G2A-P170,G2A-01,BELEGT,"Originaltests und Typprüfung decken Wiederöffnung, Sequenz und Konflikt ab. Konfliktprobe erhalten, keine Autorität über andere Hosts unterstellen."
+Nachtraegliches_PASS,A11-P012/K06,G2A-P171,G2A-02,BELEGT,"Genau ein Bundle und ein Bericht bei gleicher Attempt-ID nach Neustart. Beide Digests erneut lesen, Zwischenzustand bleibt möglich."
+Nachtraegliches_PASS,A12-P002/K03,G2A-P172,G2A-08,BELEGT,Import gelingt erst mit tiktoken und vollständigen Paketen. Fehlende Abhängigkeit im gebauten Rollenimage erneut testen.
+Nachtraegliches_PASS,A12-P002/K10,G2A-P173,G2A-03,BELEGT,"Lokaler Start und Bereitschaft prüfbar, drei von sechs frühen Signalen enden per Signal. Ready nicht als geordneten Stop werten."
+Nachtraegliches_PASS,A12-P009/K10,G2A-P174,G2A-03,BELEGT,Linux-Gruppenprobe erfasst Nachfahren und Supervisorquittung. Aussen gehaltene Pipe als unabhängigen Fehlerfall erhalten.
+Nachtraegliches_PASS,A12-P012/K06,G2A-P175,G2A-02,BELEGT,Gate holt gleiche Bewertung mit vollständigen Journalquittungen nach. Identische Schlüssel erhalten und am realen Dispatch separat zählen.
+Nachtraegliches_PASS,A13-P009/K08,G2A-P176,G2A-05,BELEGT,"Registrierter JUnit-Leser im Launcher trennt Erfolgsfall und wrong value. Leeren Snapshotordner prüfen, Speichergrenze bei Maximalbericht offen."
+Nachtraegliches_PASS,A14-P005/K09,G2A-P177,G2A-03,BELEGT,Vier Abbruchgruppen unter 2000 ms und bereinigte Kandidatenpfade. Dieselbe Endkontrolle für Kind und Eltern unter Ziellast fordern.
+Nachtraegliches_PASS,A14-P005/K12,G2A-P178,G2A-07,BELEGT,TERM vor KILL im Lint-Ablauf nachvollziehbar. Eskalation samt Frist dokumentieren und pro Gruppe beobachten.
+Nachtraegliches_PASS,A14-P007/K06,G2A-P179,G2A-03,BELEGT,Leader und Kind sowie Gruppe über Signal 0 nachgeprüft. Nächsten Versuch erst nach Close und Gruppenende zulassen.
+Nachtraegliches_PASS,A14-P007/K12,G2A-P180,G2A-07,BELEGT,Beschriebene Eskalation bei lokaler procfs-Sicht in beiden Originalfällen bestätigt. Fehlende Kernelsicht als unbestätigtes Ende melden.
+Nachtraegliches_PASS,A14-P009/K06,G2A-P181,G2A-02,BELEGT,Lint-Referenz nach unterbrochener Rückgabe erneut lesbar. Genau eine Referenz verlangen und fachliches Blockieren beibehalten.
+Nachtraegliches_PASS,A15-P001/K04,G2A-P182,G2A-08,BELEGT,"Markierte und historische Referenzen in beiden Archivprofilen unterscheidbar. Kompatibilität bis zum letzten Altleser erhalten, neue Ablaufzeit beim Replay separat testen."
+Nachtraegliches_PASS,A15-P004/K05,G2A-P183,G2A-08,BELEGT,Neue Regelversion lässt vorige Generation am SQLite-Doppel lesbar. PostgreSQL-Migration und parallele Schreiber separat testen.
+Nachtraegliches_PASS,A15-P007/K05,G2A-P184,G2A-08,BELEGT,"Ein Eintrag erweitert beide Projektionen, reiner Text bleibt wirkungslos. Projektionen gemeinsam prüfen, keine Aussage zum Lastprofil."
+Nachtraegliches_PASS,A15-P009/K03,G2A-P185,G2A-08,BELEGT,Engine nach Ergänzung der Workspace-Links erreichbar. Import am ausgelieferten Paket ohne lokale Links prüfen.
+Nachtraegliches_PASS,A15-P009/K08,G2A-P186,G2A-06,BELEGT,Lokale Capture-Probe trennt Zustände und schliesst den Browser. Mandantentrennung am Ausführer zusätzlich belegen.
+Nachtraegliches_PASS,A15-P009/K10,G2A-P187,G2A-05,BELEGT,"8+7+2 Engine-, Cache- und Abbruchfälle inklusive TLS-Headern bestehen. Abbruch mit Schliesszähler erhalten, kein Langzeitbeleg."
+Nachtraegliches_PASS,A15-P009/K12,G2A-P188,G2A-08,BELEGT,"Beschriebener Capture-Pfad mit verlinkten Abhängigkeiten nachvollzogen. Voraussetzungen mitliefern, Retentionsfenster separat abnehmen."
+Nachtraegliches_PASS,A15-P018/K06,G2A-P189,G2A-01,BELEGT,PostgreSQL und HTTPS-Testempfänger gleichen ausstehenden Bescheid nach Antwortverlust ab. Am echten Controller genau eine Wirkung und Konfliktablehnung verlangen.
+Nachtraegliches_PASS,A15-P022/K08,G2A-P190,G2A-06,BELEGT,Studio-Gegenfälle mit verweigertem Zugriff und Projektwechsel lokal beobachtet. Empfängerrechte am Datenbankpfad getrennt prüfen.
+Nachtraegliches_PASS,A15-P023/K08,G2A-P191,G2A-06,BELEGT,"Preview prüft Digest und Übergrösse, gültiges Einzelpixel lädt. Fremden Projektbezug zusätzlich am Objektspeicher verweigern."
+Nachtraegliches_PASS,A15-P023/K10,G2A-P192,G2A-05,BELEGT,"Node- und Chromium-Suiten mit positiven und negativen Vorschaufällen. Gezielt Vorschauinhalt prüfen, Gesamtzahl nicht als unabhängige Integrationen zählen."
+Nachweis,A01-P001/K08,G2A-P193,G2A-06,ABNAHME,CI-Bot nur bei Übernahme der App erneut prüfen. Fehlender Token überspringt den Schreibversuch.
+Nachweis,A03-P002/K09,G2A-P194,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism-Validatoren). Fehlerhäufung beeinflusst die Wahl zwischen synchroner Prüfung und Job. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P003/K08,G2A-P195,G2A-06,VOR_ENTSCHEID,Gemeinsamer Stream nur bei belegter Feldtrennung. Sonst private Nutzdaten vom Betriebsstrom trennen.
+Nachweis,A03-P003/K09,G2A-P196,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Agent Observability). Rohdaten und Betriebsereignisse brauchen explizite Leserrechte. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P004/K09,G2A-P197,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (contracts/delivery-manifest/v3). Die Serialisierung kann vor einer Ablehnung den Speicher des ausführenden Jobs belegen. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P005/K09,G2A-P198,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Produzentenvertrag und Go-Leser). Ein einheitlicher Vertrag ist nur bei verlustfreiem Transport wiederverwendbar. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P006/K09,G2A-P199,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (TypeScript-Prüfung). Eine zweite Prüfstelle ist nur bei identischer Annahme vertretbar. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P007/K09,G2A-P200,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (contracts/pipeline-test-gate/v1). Timeout und Byteabbruch gehören in den gemeinsamen Prüfervertrag. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P008/K09,G2A-P201,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (contracts/pipeline-test-gate/v1/examples). Ein Exit allein ersetzt keinen vollständigen Prüfbericht. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P011/K09,G2A-P202,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Visual-Vorlage und Evidence-Typgrenze). Der Belegtyp ist unabhängig vom bisherigen Browserpool nötig. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P012/K09,G2A-P203,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Worker-Protokolle, Ressourcen und Erzeugung). Gemeinsame Grenzprüfung verhindert widersprüchliche Worker-Aufträge. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A03-P014/K09,G2A-P204,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Prism-Schemas, Archiv und Eingangsgrenzen). Ein Archiv muss vor Übergabe vollständig geprüft werden. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A03-P015/K09,G2A-P205,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Öffentliche Prism-Validierung, Semantik und Katalog). Die Aufrufer sollen keine eigenen Validierungsregeln benötigen. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A03-P024/K09,G2A-P206,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Agentenereignisse und Fixtures). Feldumfang und Speicherbedarf ändern sich mit dem Ereignisvertrag. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A03-P026/K09,G2A-P207,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Kommandos, Nachweise und Snapshot). Bei Kürzung müssen Ursache und Belegbezug erhalten bleiben. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A03-P027/K09,G2A-P208,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Lebenszyklus, Pipeline und Produzentenzustand). Status und reale Ausführung dürfen nicht auseinanderlaufen. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A04-P001/K08,G2A-P209,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Lokaler Codex-Katalog). Die Katalogintegration ist vom gewählten Host abhängig. Berechtigung und Isolation separat nachweisen.
+Nachweis,A04-P003/K03,G2A-P210,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (Codex-Manifest). Der konkrete Host ist noch nicht als Ziel festgelegt. Bindung hinter einem Adapter halten.
+Nachweis,A04-P003/K05,G2A-P211,G2A-08,ABNAHME,"Erweiterung am zweiten Verbraucher prüfen (Codex-Manifest). Der konkrete Host ist noch nicht als Ziel festgelegt. Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen."
+Nachweis,A04-P003/K07,G2A-P212,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Codex-Manifest). Der konkrete Host ist noch nicht als Ziel festgelegt. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A04-P003/K08,G2A-P213,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Codex-Manifest). Der konkrete Host ist noch nicht als Ziel festgelegt. Berechtigung und Isolation separat nachweisen.
+Nachweis,A04-P003/K10,G2A-P214,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Codex-Manifest). Der konkrete Host ist noch nicht als Ziel festgelegt. Suite nur als Beispiele verwenden.
+Nachweis,A04-P003/K11,G2A-P215,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Codex-Manifest). Der konkrete Host ist noch nicht als Ziel festgelegt. Übergabe erst nach Empfängertest freigeben.
+Nachweis,A04-P004/K08,G2A-P216,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Diagnoseanleitung für Codex). Die Nutzerführung muss auch fehlende Daten kenntlich machen. Berechtigung und Isolation separat nachweisen.
+Nachweis,A04-P004/K11,G2A-P217,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Diagnoseanleitung für Codex). Die Nutzerführung muss auch fehlende Daten kenntlich machen. Übergabe erst nach Empfängertest freigeben.
+Nachweis,A04-P005/K05,G2A-P218,G2A-08,ABNAHME,"Erweiterung am zweiten Verbraucher prüfen (Plugin-Build und Abhängigkeitsberichte). Eine neue Providerregel darf keine zweite Buildwahrheit erzeugen. Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen."
+Nachweis,A04-P005/K09,G2A-P219,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Plugin-Build und Abhängigkeitsberichte). Eine neue Providerregel darf keine zweite Buildwahrheit erzeugen. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P006/K09,G2A-P220,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Statische Aufrufanalyse und Plugin-Inventar). Regel und Ladepfad können beim Neubau zusammengelegt werden. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P007/K09,G2A-P221,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (TypeScript-Prüfumfang der Plugin-Runtime). Kosten der aktuellen Workspace-Aufteilung hängen von ihrer Übernahme ab. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P011/K09,G2A-P222,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Plattform und gemeinsame JSON-Veröffentlichung). Konsistente Leser dürfen auch nach Teilabbruch kein gemischtes Paar sehen. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P012/K03,G2A-P223,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Bindung hinter einem Adapter halten.
+Nachweis,A04-P012/K04,G2A-P224,G2A-08,ABNAHME,Zweite Implementierung erst nach Abgleich der Altleser bewerten (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Keinen Parallelbetrieb oder Wegfall unterstellen.
+Nachweis,A04-P012/K06,G2A-P225,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Wiederholung nur nach Zustandsabgleich.
+Nachweis,A04-P012/K07,G2A-P226,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A04-P012/K08,G2A-P227,G2A-04,VOR_ENTSCHEID,Gemeinsame Ausführung nur mit positiver Zuordnung vor erster Operation. Sonst getrennte Ausführung.
+Nachweis,A04-P012/K09,G2A-P228,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P012/K10,G2A-P229,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Suite nur als Beispiele verwenden.
+Nachweis,A04-P012/K12,G2A-P230,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Isolierte Ausführung). Die benötigte Trennung von fremdem Code und Controller bestimmt die Laufzeitgrenze. Anleitung nicht unverändert übernehmen.
+Nachweis,A04-P014/K09,G2A-P231,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Lokale Installation externer Pakete). Dynamische Installation ist erst bei bestätigtem Bedarf relevant. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P016/K09,G2A-P232,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Registry von Discovery bis Aktivierung). Registrierung beim Build ist gegen dynamische Discovery abzuwägen. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P017/K09,G2A-P233,G2A-04,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Importprüfung, Schema-Isolation und Snapshot-Typen). Getrennte Prüfräume können unabhängig von der Hostwahl bestehen. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A04-P018/K09,G2A-P234,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (skills/common/plugin-runtime/sdk). Der bestehende SDK-Build ist nur bei Wahl dieser Paketgrenze nötig. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P019/K09,G2A-P235,G2A-04,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (SDK, Laufzeitprofile und Quellbindung). Ein gemeinsamer Leser muss Byte- und Zeichenlimits unterscheiden. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A04-P023/K02,G2A-P236,G2A-08,ABNAHME,Wirksame Vorgabe erst nach Prioritätsprobe übernehmen (Command Runner). Abbruch und Schreibberechtigung müssen an denselben Versuch gebunden sein. Vorrang vor Übernahme explizit definieren.
+Nachweis,A04-P023/K03,G2A-P237,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (Command Runner). Abbruch und Schreibberechtigung müssen an denselben Versuch gebunden sein. Bindung hinter einem Adapter halten.
+Nachweis,A04-P023/K06,G2A-P238,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (Command Runner). Abbruch und Schreibberechtigung müssen an denselben Versuch gebunden sein. Wiederholung nur nach Zustandsabgleich.
+Nachweis,A04-P023/K08,G2A-P239,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Command Runner). Abbruch und Schreibberechtigung müssen an denselben Versuch gebunden sein. Berechtigung und Isolation separat nachweisen.
+Nachweis,A04-P023/K09,G2A-P240,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Command Runner). Abbruch und Schreibberechtigung müssen an denselben Versuch gebunden sein. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A04-P027/K09,G2A-P241,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Resolver für logische Namen). Ein kleiner Resolver kann einheitliche Namensauflösung liefern. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A05-P001/K09,G2A-P242,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (NRI · Go-Prüfsummen). Die Buildkosten dieses Adapters hängen von der Workerwahl ab. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A05-P002/K09,G2A-P243,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Worker Core · Paketgrenze). Ein schlanker Einstieg kann Plattformimporte aus Fachmodulen heraushalten. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A05-P004/K08,G2A-P244,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Lokale und native Worker-Ausführung). Die Zuordnung von Identität und Versuch wird auch bei Jobs gebraucht. Berechtigung und Isolation separat nachweisen.
+Nachweis,A05-P004/K09,G2A-P245,G2A-03,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Lokale und native Worker-Ausführung). Die Zuordnung von Identität und Versuch wird auch bei Jobs gebraucht. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A05-P005/K06,G2A-P246,G2A-03,ABNAHME,Besitzerwechsel allein anhand von Frist oder Spool verwerfen. Bis zum Endnachweis gesperrt lassen.
+Nachweis,A05-P005/K08,G2A-P247,G2A-06,VOR_ENTSCHEID,"Native gemeinsame Hosts nur bei positiver Bindung von Rechner, Prozess und Versuch wählen."
+Nachweis,A05-P005/K09,G2A-P248,G2A-03,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Native Worker · Prozess und Messgrenze). Unklarer Besitz nach Abbruch entscheidet über Doppelstart und verspätete Ergebnisse. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A05-P006/K08,G2A-P249,G2A-06,ABNAHME,"Negative Rechteprobe am Empfänger verlangen (Worker Core, Prism und native Supervisoren). Wiederverwendung erfordert dieselbe Zuordnung bei verschiedenen Ausführern. Berechtigung und Isolation separat nachweisen."
+Nachweis,A05-P006/K10,G2A-P250,G2A-03,ABNAHME,"Die fehlerhafte Variante muss die Abnahme stoppen (Worker Core, Prism und native Supervisoren). Wiederverwendung erfordert dieselbe Zuordnung bei verschiedenen Ausführern. Suite nur als Beispiele verwenden."
+Nachweis,A05-P007/K05,G2A-P251,G2A-08,ABNAHME,"Erweiterung am zweiten Verbraucher prüfen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen."
+Nachweis,A05-P007/K06,G2A-P252,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Wiederholung nur nach Zustandsabgleich.
+Nachweis,A05-P007/K07,G2A-P253,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A05-P007/K08,G2A-P254,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Berechtigung und Isolation separat nachweisen.
+Nachweis,A05-P007/K09,G2A-P255,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A05-P007/K10,G2A-P256,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Suite nur als Beispiele verwenden.
+Nachweis,A05-P007/K12,G2A-P257,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Native NRI-Auswahl). Der native Anschluss ist eine mögliche Alternative zum Kubernetes-Job. Anleitung nicht unverändert übernehmen.
+Nachweis,A06-P001/K09,G2A-P258,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Nova-Einstieg in Quellbaum und Rollenbundle). Kaltstart des bisherigen Bundles ist keine Vorgabe für den Neubau. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A07-P003/K09,G2A-P259,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Persistenter Warteauftrag). Gesamtbestand darf die Kosten einer Einzelabfrage nicht unkontrolliert erhöhen. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A07-P005/K08,G2A-P260,G2A-01,ABNAHME,Issuer- und Digest-Ablehnung bewahren. Eine Budgetbuchung legitimiert keine zweite Git-Wirkung.
+Nachweis,A07-P005/K09,G2A-P261,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Replay und Reparaturfolge). Eine überholte Freigabe darf keinen neuen Schreibversuch legitimieren. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A07-P006/K09,G2A-P262,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (skills/nova/core/state). Dateijournal ist nur bei stabiler Wiederaufnahme als Speicher geeignet. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A07-P006/K10,G2A-P263,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (skills/nova/core/state). Dateijournal ist nur bei stabiler Wiederaufnahme als Speicher geeignet. Suite nur als Beispiele verwenden.
+Nachweis,A08-P002/K09,G2A-P264,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Nova Core, Auswahl und Wiederanlauf). Statische Batchgrenzen können unabhängige Nachfolger unnötig warten lassen. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A08-P003/K08,G2A-P265,G2A-06,VOR_ENTSCHEID,Direkter Operatorversand nur bei wirksamer Zielbindung am geladenen Adapter. Importabbruch und abgewiesener Issuer beantworten verschiedene Fragen.
+Nachweis,A09-P003/K09,G2A-P266,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Blueprint synchronisieren). Bis drei Git-Aufrufe je Pfad koppeln Latenz ans Volume. Bei Überzug Kopierstrategie ändern.
+Nachweis,A09-P006/K06,G2A-P267,G2A-01,ABNAHME,Bei Intent ohne POST zuerst Empfängerstatus prüfen. Vor neuem Versand späte Erstzustellung ausschliessen.
+Nachweis,A09-P006/K08,G2A-P268,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Demo-Zustellung autorisieren). Eine gültige Transportverbindung belegt keine Bindung an Lauf und Ziel. Adapter nur mit belegter Zielbindung übernehmen.
+Nachweis,A09-P007/K09,G2A-P269,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Menschliche Freigabe abwarten). Wartebestand wächst unabhängig von der Zeit pro Zustellversuch. Wartemodell nach Lastprofil wählen.
+Nachweis,A09-P008/K09,G2A-P270,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Runner Baumgrenze). Maximalen Direktbaum vor Runnerfreigabe begrenzen. Maximalen Direktbaum vor Runnerfreigabe begrenzen.
+Nachweis,A09-P010/K09,G2A-P271,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Runner Baumgrenze). Rekursiven Baum und grösste Datei im Zeitbudget berücksichtigen. Rekursiven Baum und grösste Datei im Zeitbudget berücksichtigen.
+Nachweis,A09-P012/K08,G2A-P272,G2A-06,VOR_ENTSCHEID,Direkter Import nur mit eingeschränktem Schreibziel am Repository. Eine Compilerwahl ist keine Berechtigung.
+Nachweis,A09-P012/K09,G2A-P273,G2A-04,ABNAHME,"Unabhängige Arbeiten parallel planen, gemeinsame Publikation schützen. Schedulerpeak und Compilerkette getrennt abnehmen."
+Nachweis,A11-P001/K09,G2A-P274,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Ende eines Review-Versuchs). Ein wartender Elternprozess kann einen Slot belegen. Eskalation und Slotfreigabe gemeinsam definieren.
+Nachweis,A11-P003/K09,G2A-P275,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Belegprojektion im Review). Einzelgrenzen sichern kein Gesamtbudget. Eingabegrenze an Gesamtbudget ausrichten.
+Nachweis,A12-P001/K09,G2A-P276,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Startkosten der Rollenoberfläche). Der Import kostet bei jedem Kaltstart. Browseranteil bei Budgetüberschreitung trennen.
+Nachweis,A12-P001/K11,G2A-P277,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Generierte Buster-Laufzeit). Fehlende Importe verändern die ausführbare Rolle. Rolle nur mit reproduzierbarem Bundle übernehmen.
+Nachweis,A12-P002/K09,G2A-P278,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Buster-Shutdown). Einzelzeiten addieren sich im Job. Gemeinsame Stopfrist bemessen.
+Nachweis,A12-P004/K08,G2A-P279,G2A-05,VOR_ENTSCHEID,Geteilte Browserumgebung nur mit getrennten Identitäten und belegtem Ende erwägen.
+Nachweis,A12-P005/K08,G2A-P280,G2A-06,VOR_ENTSCHEID,Direktes Lesen nur mit erzwungener Lease und Objektgrenze. Andernfalls am Broker begrenzen.
+Nachweis,A12-P005/K09,G2A-P281,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Ersatz und Diagnose). Einzelbudgets verhindern keine kumulative Überschreitung. Gesamtfrist und Reserve vor Wiederverwendung definieren.
+Nachweis,A12-P007/K12,G2A-P282,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Dokumentierter Adaptercheck). Ein einzelner Check kann den Publisher auslassen. Prüfanleitung an nachgewiesene Grenzen anpassen.
+Nachweis,A12-P008/K09,G2A-P283,G2A-04,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Kosten des gesamten Runner-Versuchs). Worker-Messung allein unterschätzt externe Last. Externe Kosten in die Jobgrenze einbeziehen.
+Nachweis,A13-P003/K12,G2A-P284,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Browser-Preflight). Ein Einzelprofil trägt keine Dreifachfreigabe. Abnahme je Engine benennen.
+Nachweis,A13-P004/K06,G2A-P285,G2A-01,ABNAHME,Tag allein genügt nicht. Vor Wiederholung den Zieldigest in der Registry abgleichen.
+Nachweis,A13-P009/K09,G2A-P286,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (JUnit-Dekodierung). Mehrere Darstellungen bestehen gleichzeitig. Eingabegrenze aus Spitzenbedarf ableiten.
+Nachweis,A13-P011/K06,G2A-P287,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (Lighthouse-Belegauswahl). Dateien allein bestimmen keine dauerhafte Auswahl. Provider nur mit bestätigter Auswahl übernehmen.
+Nachweis,A13-P014/K08,G2A-P288,G2A-06,VOR_ENTSCHEID,Direkte Providerzugriffe nur bei belegter Zielbindung je Protokoll. Andernfalls vermittelten Zugriff wählen.
+Nachweis,A13-P014/K09,G2A-P289,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Provider-Lastgrenze). Einzelgrenzen sagen nichts über das Jobbudget. Kapazität und Parallelität daran ausrichten.
+Nachweis,A13-P015/K06,G2A-P290,G2A-02,ABNAHME,Version an Beobachtung binden. A–B–A kann jeweils inhaltlich korrekt sein und trotzdem eine alte Auswahl wiederherstellen.
+Nachweis,A13-P015/K09,G2A-P291,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Ressourcen der Ergebnisprovider). Ein Zahlenvergleich bestätigt kein Prozessende. Freigabe auf gemessene Profile begrenzen.
+Nachweis,A13-P017/K09,G2A-P292,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Ingress-Bereitschaft). Ein Job darf die Frist bei Phasenwechsel nicht neu verbrauchen. Restzeit weiterreichen.
+Nachweis,A14-P001/K06,G2A-P293,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (Regelpaket auf persistentem Volume). Ein gemischter Regelstand verändert die Abnahme. Versionierte Pakete nur bei eindeutiger Auswahl übernehmen.
+Nachweis,A14-P001/K09,G2A-P294,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Gesamtaufwand der Regeln). Werkzeugfristen ergeben keine Gesamtkosten. Ausführungsprofil bei Regelübernahme bestimmen.
+Nachweis,A14-P003/K09,G2A-P295,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Delivery-Lint mit Vererbung). Synchrone Kopien belasten den gesamten Job. Grössenlimit für vererbte Ziele festlegen.
+Nachweis,A14-P004/K09,G2A-P296,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (TypeScript-Build des Lint-Plugins). Relevant bei Übernahme dieses Buildpfads. Builder erst bei Übernahme dimensionieren.
+Nachweis,A14-P007/K09,G2A-P297,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Abfragekosten der Prozessgruppe). Blockgrösse allein begrenzt die Dauer nicht. Abfrage und Stopfrist gemeinsam bemessen.
+Nachweis,A14-P009/K12,G2A-P298,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Abnahmeanleitung für Lint). Ein direkter Stage-Test lässt die Abnahme offen. Abnahme auf bestätigte Pfade begrenzen.
+Nachweis,A15-P001/K07,G2A-P299,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Nova und Prism). Stabile Auftragsidentität ist Voraussetzung für wiederholbare Freigabe. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A15-P001/K12,G2A-P300,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Nova und Prism). Stabile Auftragsidentität ist Voraussetzung für wiederholbare Freigabe. Anleitung nicht unverändert übernehmen.
+Nachweis,A15-P002/K09,G2A-P301,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism · Paket und visuelle Konventionen). Getrennte Einstiegspunkte könnten Startkosten reduzieren. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P003/K04,G2A-P302,G2A-08,ABNAHME,Zweite Implementierung erst nach Abgleich der Altleser bewerten (Prism-Konfiguration). Der native Startweg hängt von der gewählten Betriebsform ab. Keinen Parallelbetrieb oder Wegfall unterstellen.
+Nachweis,A15-P003/K11,G2A-P303,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Prism-Konfiguration). Der native Startweg hängt von der gewählten Betriebsform ab. Übergabe erst nach Empfängertest freigeben.
+Nachweis,A15-P003/K12,G2A-P304,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Prism-Konfiguration). Der native Startweg hängt von der gewählten Betriebsform ab. Anleitung nicht unverändert übernehmen.
+Nachweis,A15-P004/K09,G2A-P305,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism-Aufträge und Präferenzen). Eine Projektion muss bei wachsendem Verlauf nachvollziehbar bleiben. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P006/K04,G2A-P306,G2A-08,ABNAHME,Zweite Implementierung erst nach Abgleich der Altleser bewerten (Prism-Korpus). Doppelfilter dürfen fachlich verschiedene Ergebnisse nicht verdecken. Keinen Parallelbetrieb oder Wegfall unterstellen.
+Nachweis,A15-P006/K12,G2A-P307,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (Prism-Korpus). Doppelfilter dürfen fachlich verschiedene Ergebnisse nicht verdecken. Anleitung nicht unverändert übernehmen.
+Nachweis,A15-P007/K09,G2A-P308,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (skills/prism/directions). Fachregeln für unterschiedliche Varianten lassen sich isoliert verwenden. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P008/K09,G2A-P309,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism · Revision und Unterbaum). Eindeutige Knotenkennungen müssen auch bei Stapeländerung erhalten bleiben. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P009/K09,G2A-P310,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (skills/prism/engine). Die echte Aufnahme funktioniert, die Speicherbindung entscheidet über den Einsatz als Dauerprozess. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A15-P010/K09,G2A-P311,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism-Qualitätsbewertung). Die Qualitätsregeln sind unabhängig vom Editor prüfbar. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P011/K07,G2A-P312,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Prism native Integrationsgrenzen). Der Testaufbau nutzt einen bestimmten Launcher und Pool. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A15-P011/K08,G2A-P313,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Prism native Integrationsgrenzen). Der Testaufbau nutzt einen bestimmten Launcher und Pool. Berechtigung und Isolation separat nachweisen.
+Nachweis,A15-P011/K09,G2A-P314,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism native Integrationsgrenzen). Der Testaufbau nutzt einen bestimmten Launcher und Pool. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P011/K10,G2A-P315,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Prism native Integrationsgrenzen). Der Testaufbau nutzt einen bestimmten Launcher und Pool. Suite nur als Beispiele verwenden.
+Nachweis,A15-P011/K11,G2A-P316,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Prism native Integrationsgrenzen). Der Testaufbau nutzt einen bestimmten Launcher und Pool. Übergabe erst nach Empfängertest freigeben.
+Nachweis,A15-P012/K03,G2A-P317,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (skills/prism/openclaw-plugin). Pluginaktivierung wird nur bei gewähltem Host relevant. Bindung hinter einem Adapter halten.
+Nachweis,A15-P012/K06,G2A-P318,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (skills/prism/openclaw-plugin). Pluginaktivierung wird nur bei gewähltem Host relevant. Wiederholung nur nach Zustandsabgleich.
+Nachweis,A15-P012/K08,G2A-P319,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (skills/prism/openclaw-plugin). Pluginaktivierung wird nur bei gewähltem Host relevant. Berechtigung und Isolation separat nachweisen.
+Nachweis,A15-P014/K09,G2A-P320,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism · Präferenzprojektion). Fachliche Gewichtung muss pro Ereignis einmal gelten. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P015/K09,G2A-P321,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Gemeinsamer Renderer). Ein Renderer kann Editor und Capture konsistent halten. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P017/K03,G2A-P322,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Bindung hinter einem Adapter halten.
+Nachweis,A15-P017/K04,G2A-P323,G2A-08,ABNAHME,Zweite Implementierung erst nach Abgleich der Altleser bewerten (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Keinen Parallelbetrieb oder Wegfall unterstellen.
+Nachweis,A15-P017/K05,G2A-P324,G2A-08,ABNAHME,"Erweiterung am zweiten Verbraucher prüfen (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen."
+Nachweis,A15-P017/K08,G2A-P325,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Berechtigung und Isolation separat nachweisen.
+Nachweis,A15-P017/K09,G2A-P326,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P017/K10,G2A-P327,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Suite nur als Beispiele verwenden.
+Nachweis,A15-P017/K12,G2A-P328,G2A-08,ABNAHME,Beschriebenen Einstieg ohne Vorwissen prüfen (skills/prism/server). Persistenz und Zugriffsentscheidung müssen vor einer separaten Dienstgrenze geklärt sein. Anleitung nicht unverändert übernehmen.
+Nachweis,A15-P018/K03,G2A-P329,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (skills/prism/server). Ein unbekannter Ausgang darf keine zweite fachliche Entscheidung auslösen. Bindung hinter einem Adapter halten.
+Nachweis,A15-P018/K05,G2A-P330,G2A-08,ABNAHME,"Erweiterung am zweiten Verbraucher prüfen (skills/prism/server). Ein unbekannter Ausgang darf keine zweite fachliche Entscheidung auslösen. Vertrag neu spezifizieren, Erweiterbarkeit nicht voraussetzen."
+Nachweis,A15-P018/K09,G2A-P331,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (skills/prism/server). Ein unbekannter Ausgang darf keine zweite fachliche Entscheidung auslösen. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P018/K10,G2A-P332,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (skills/prism/server). Ein unbekannter Ausgang darf keine zweite fachliche Entscheidung auslösen. Suite nur als Beispiele verwenden.
+Nachweis,A15-P019/K08,G2A-P333,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Prism-Worker und Bereitschaft). Dienstbereitschaft allein sagt nichts über die erlaubte Rolle aus. Berechtigung und Isolation separat nachweisen.
+Nachweis,A15-P019/K10,G2A-P334,G2A-03,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Prism-Worker und Bereitschaft). Dienstbereitschaft allein sagt nichts über die erlaubte Rolle aus. Suite nur als Beispiele verwenden.
+Nachweis,A15-P020/K09,G2A-P335,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism-Speicher und Migrationen). Wiederverwendbar ist nur eine vollständig wiederherstellbare Zuordnung. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P020/K10,G2A-P336,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Prism-Speicher und Migrationen). Wiederverwendbar ist nur eine vollständig wiederherstellbare Zuordnung. Suite nur als Beispiele verwenden.
+Nachweis,A15-P021/K04,G2A-P337,G2A-08,ABNAHME,Zweite Implementierung erst nach Abgleich der Altleser bewerten (Prism Migrationen 010–019). Ohne gewählten Altbestand ist die alte Migrationsfolge keine Pflicht. Keinen Parallelbetrieb oder Wegfall unterstellen.
+Nachweis,A15-P021/K06,G2A-P338,G2A-01,ABNAHME,Nach Unterbrechung am Ziel lesen (Prism Migrationen 010–019). Ohne gewählten Altbestand ist die alte Migrationsfolge keine Pflicht. Wiederholung nur nach Zustandsabgleich.
+Nachweis,A15-P021/K07,G2A-P339,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Prism Migrationen 010–019). Ohne gewählten Altbestand ist die alte Migrationsfolge keine Pflicht. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A15-P021/K09,G2A-P340,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism Migrationen 010–019). Ohne gewählten Altbestand ist die alte Migrationsfolge keine Pflicht. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P022/K10,G2A-P341,G2A-05,ABNAHME,"Die fehlerhafte Variante muss die Abnahme stoppen (Studio · Navigation, Runden und Editor). Browsernachweis muss bis zum gespeicherten Dokument reichen. Suite nur als Beispiele verwenden."
+Nachweis,A15-P023/K09,G2A-P342,G2A-07,ABNAHME,"Keine Parallelitätsfreigabe aus Einzelmessungen (Prism Studio, Puck und isolierte Vorschau). Die Auswahl des Editors hängt vom erreichbaren Dokumentumfang ab. Keine Zusage zu Dichte oder Laufzeit."
+Nachweis,A15-P024/K09,G2A-P343,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism Studio und Browserprüfungen). Die vorhandene Ablehnung kann einen gemeinsamen Leser absichern. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P027/K09,G2A-P344,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism Regressionen und Interoperabilität). Die Prüfvektoren sind unabhängig vom alten Worker wiederverwendbar. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P027/K11,G2A-P345,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Prism Regressionen und Interoperabilität). Die Prüfvektoren sind unabhängig vom alten Worker wiederverwendbar. Übergabe erst nach Empfängertest freigeben.
+Nachweis,A15-P029/K07,G2A-P346,G2A-07,ABNAHME,Ursache am letzten Leser verlangen (Prism-Worker und native Prüfungen). Die Implementierung setzt einen konkreten Pool und native Prozesse voraus. Diagnosevertrag vor Integration ergänzen.
+Nachweis,A15-P029/K08,G2A-P347,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (Prism-Worker und native Prüfungen). Die Implementierung setzt einen konkreten Pool und native Prozesse voraus. Berechtigung und Isolation separat nachweisen.
+Nachweis,A15-P029/K09,G2A-P348,G2A-07,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (Prism-Worker und native Prüfungen). Die Implementierung setzt einen konkreten Pool und native Prozesse voraus. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P029/K10,G2A-P349,G2A-05,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (Prism-Worker und native Prüfungen). Die Implementierung setzt einen konkreten Pool und native Prozesse voraus. Suite nur als Beispiele verwenden.
+Nachweis,A15-P029/K11,G2A-P350,G2A-02,ABNAHME,Übernahme am tatsächlichen Leser belegen (Prism-Worker und native Prüfungen). Die Implementierung setzt einen konkreten Pool und native Prozesse voraus. Übergabe erst nach Empfängertest freigeben.
+Nachweis,A15-P030/K03,G2A-P351,G2A-08,ABNAHME,Bindung nur bei tatsächlich geladenem Partner voraussetzen (skills/prism/tests/native). Die Lebensdauer der alten Testumgebung hängt am gewählten Runner. Bindung hinter einem Adapter halten.
+Nachweis,A15-P030/K06,G2A-P352,G2A-03,ABNAHME,Nach Unterbrechung am Ziel lesen (skills/prism/tests/native). Die Lebensdauer der alten Testumgebung hängt am gewählten Runner. Wiederholung nur nach Zustandsabgleich.
+Nachweis,A15-P030/K08,G2A-P353,G2A-06,ABNAHME,Negative Rechteprobe am Empfänger verlangen (skills/prism/tests/native). Die Lebensdauer der alten Testumgebung hängt am gewählten Runner. Berechtigung und Isolation separat nachweisen.
+Nachweis,A15-P030/K09,G2A-P354,G2A-03,ABNAHME,Keine Parallelitätsfreigabe aus Einzelmessungen (skills/prism/tests/native). Die Lebensdauer der alten Testumgebung hängt am gewählten Runner. Keine Zusage zu Dichte oder Laufzeit.
+Nachweis,A15-P030/K10,G2A-P355,G2A-03,ABNAHME,Die fehlerhafte Variante muss die Abnahme stoppen (skills/prism/tests/native). Die Lebensdauer der alten Testumgebung hängt am gewählten Runner. Suite nur als Beispiele verwenden.
+ZUSATZ,A04-P012/K08,G2A-P356,G2A-04,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Ohne positive Zuweisung keine gemeinsame Ausführung fremder Arbeit erlauben.
+ZUSATZ,A05-P005/K06,G2A-P357,G2A-03,ABNAHME,Für die Nachfolge den alten Besitzer und das Archiv versöhnen. Direkte Kinder reichen als Messpunkt nicht.
+ZUSATZ,A05-P005/K08,G2A-P358,G2A-06,VOR_ENTSCHEID,"Vor Wahl eines gemeinsam genutzten Hosts: Prozess, Maschine und Versuch vor Zulassung gemeinsam binden. Die negative Identitätsprobe allein reicht nicht."
+ZUSATZ,A12-P004/K08,G2A-P359,G2A-05,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Zwei Identitäten mit getrennten Markern verlangen. Das Ende der lokalen Gruppe belegt keine Dateitrennung.
+ZUSATZ,A22-P085/K08,G2A-P360,G2A-03,ABNAHME,Den verweigerten Sandbox-Eintritt nicht als bestandene Prüfung der nachfolgenden Operationen werten.
+ZUSATZ,A22-P093/K08,G2A-P361,G2A-05,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Ohne getrennte Identitäten und Kindersicht keine Browserisolation zusagen.
+ZUSATZ,A22-P147/K08,G2A-P362,G2A-04,VOR_ENTSCHEID,Vor Wahl eines gemeinsam genutzten Hosts: Aus der erfolgreichen Reservierung keine Kernelmessung ableiten. Es fehlen Endzähler und Leere.
+ZUSATZ,Q1/AC-Q1-P4-01,G2A-P363,G2A-01,ABNAHME,Den Guard aus W1–3 erhalten. Eine lokale Zeile belegt keinen Git-Verlauf unter zwei Identitäten.
+ZUSATZ,Q2/P4-02,G2A-P364,G2A-05,BELEGT,Ein echter Kandidatenwechsel muss alte Fälle entwerten. Die lokale Fehlwertung genügt zur Ablehnung des grünen Signals.
+ZUSATZ,Q2/P4-04,G2A-P365,G2A-02,ABNAHME,ACK und Blobprüfung erhalten. Die Nutzung durch den letzten Leser getrennt zählen.
+ZUSATZ,Q2/P4-06,G2A-P366,G2A-06,ABNAHME,Publikation und Autorisierung am Ziel zählen. Ein lokal gestoppter Einstieg lässt beides offen.
+ZUSATZ,Q3/1,G2A-P367,G2A-01,ABNAHME,Geänderten Forge-Auftrag mit gleichem Subjekt prüfen. Zwei verschiedene Fixtures belegen keinen gemeinsamen Wiederanlauf.
+ZUSATZ,Q3/2,G2A-P368,G2A-04,VOR_ENTSCHEID,"Vor Wahl eines gemeinsam genutzten Hosts: Boot-Identität, Endzähler und Prozessleere zusammen prüfen. Die Quotenprobe erreicht keinen Hostabbruch."
+ZUSATZ,Q5/1,G2A-P369,G2A-02,BELEGT,Append und Projektion an dieselbe Attempt-ID binden. Unterbrochener Git-Commit mit diesem Artefakt bleibt offen.
+ZUSATZ,S1-A10-P001-F01,G2A-P370,G2A-03,BELEGT,EACCES bei Signalversand als ungeklärtes Ende behandeln. Nach Exit 1 schreibt das Kind noch.
+ZUSATZ,S2-A12-P008-F02,G2A-P371,G2A-01,BELEGT,F10 sperrt blinde Wiederholung am Ergebnisspeicher. Zwei gespeicherte Ergebnisse bei einer Closure separat zählen.
+ZUSATZ,S3-A08-P003-F02,G2A-P372,G2A-01,BELEGT,Bei erfolgreichem Sync und Antwortverlust nur den Journalstand abgleichen. Der zweite Pluginaufruf verletzt die Versuchsbilanz.
+ZUSATZ,S3-A10-P002-F03,G2A-P373,G2A-03,BELEGT,EPERM separat zum normalen Ausgabelimit prüfen. Der grüne Synctest erfasst den späteren Endmarker nicht.
+ZUSATZ,S4-A08-P001-F01,G2A-P374,G2A-03,BELEGT,"Bei hängendem Shutdown den Rückweg zeitlich begrenzen und die Ressource gesperrt lassen. 25 ms Signal, nach 2 s noch offen."
+ZUSATZ,S4-A16-P005-F01,G2A-P375,G2A-04,BELEGT,Startabstände über Aktivierungen hinweg messen. Neue Kontexte unterschreiten 80 ms trotz intakter lokaler Queue.
+ZUSATZ,S4-A16-P005-F02,G2A-P376,G2A-06,BELEGT,Eine fehlende Registrierung darf das gemeldete Modell nicht durch den Sollwert ersetzen.
