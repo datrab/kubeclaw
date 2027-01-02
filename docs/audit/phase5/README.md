@@ -1,6 +1,6 @@
 # Phase 5 · Unabhängige Gegenprüfung vor dem Neubau
 
-**Vorbereitung vom 02.01.2027.** Kein Startauftrag, keine neue Bewertung und keine Löschfreigabe. Geprüft werden später die Aussagen über den Bestand, ihre Grenzen und die Folgen für den Neubau. Keine Reparaturen an der bestehenden Pipeline. Phase 6 entscheidet über die künftigen Lösungen.
+**[Aufträge](Auftraege.md) und [Zuteilung](Zuteilung.csv) vom 02.01.2027.** Der jeweilige Session-Prompt beauftragt die eigene Gegenprüfung. Keine Löschfreigabe. Geprüft werden später die Aussagen über den Bestand, ihre Grenzen und die Folgen für den Neubau. Keine Reparaturen an der bestehenden Pipeline. Phase 6 entscheidet über die künftigen Lösungen.
 
 [Quellindex](Pruefsoll.csv) · [Gegenproben für Entfall und Ersatz](Gegenproben.md) · [Leere Prüfvorlage](Gegenurteil.csv)
 

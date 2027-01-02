@@ -1,6 +1,6 @@
 # Übergabe · KubeClaw
 
-**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Phase 5 ist vorbereitet.
+**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Die [neun Aufträge für Phase 5](phase5/Auftraege.md) sind vorbereitet.
 
 **Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert.
 
@@ -8,7 +8,7 @@ Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0
 
 ## Phase 5 · Vorbereitung vom 02.01.2027
 
-[Unabhängige Gegenprüfung](phase5/README.md) mit [Quellindex](phase5/Pruefsoll.csv) und [Gegenproben für Entfall und Ersatz](phase5/Gegenproben.md). Zusätzlich den [Querschnitt](phase5/Querschnitt.csv) mit 776 Zuordnungen lesen. Die 51 Urteilswechsel, offene Teilurteile und positive Kontrollen getrennt prüfen. Keine Prüfung gestartet, keine Entscheidung über Änderungen am Bestand.
+[Unabhängige Gegenprüfung](phase5/README.md) mit [Quellindex](phase5/Pruefsoll.csv) und [Gegenproben für Entfall und Ersatz](phase5/Gegenproben.md). Zusätzlich den [Querschnitt](phase5/Querschnitt.csv) mit 776 Zuordnungen lesen. Die 51 Urteilswechsel, offene Teilurteile und positive Kontrollen getrennt prüfen. Neue Sessions schreiben ausschliesslich auf den eigenen vorbereiteten Branches unter docs/audit/phase5. Keine Entscheidung über Änderungen am Bestand.
 
 ## Phase 4 · Abschluss vom 02.01.2027
 

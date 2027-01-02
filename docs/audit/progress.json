@@ -22,7 +22,7 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Phase 5 nach gesondertem Auftrag. Abweichungen und offene Teilurteile zuerst prüfen.",
+  "next_step": "Phase 5 je Session gemäss phase5/Auftraege.md. Erkenntnisse für Phase 6 bündeln, keine Reparaturen.",
   "last_completed": "Phase 4 · neun Lieferungen konsolidiert und zentral geprüft",
   "ledger": [
     "inventory.csv",
@@ -6317,5 +6317,13 @@
     "full_F1_confirmed": false,
     "operational_approval": false,
     "architecture_approved": false
+  },
+  "phase5_plan": {
+    "status": "PREPARED",
+    "sessions": 9,
+    "source_keys": 2125,
+    "cross_checks": 776,
+    "verdict_changes": 51,
+    "source_commit": "ce3a00108f8cb04bb8c577d4ba9398bc8f1f1f5e"
   }
 }
