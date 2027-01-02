@@ -5,7 +5,7 @@ import fs from 'node:fs'; import assert from 'node:assert/strict';
 const x={task:'t09qa',evidence:{z:0,a:'😀'},responseContract:{}};
 const n=Buffer.byteLength(E(x)); assert.equal(E(x,{maxBytes:n}),E({...x,evidence:{a:'😀',z:0}}));assert.throws(()=>E(x,{maxBytes:n-1}),/SIZE_EXCEEDED/);
 let calls=0;assert.throws(()=>E({...x,get guidance(){calls++;return []}}),/PROPERTY_INVALID/);assert.equal(calls,0); assert.equal(JSON.parse(E(x)).evidence.a,'😀'); console.log('E22',n,calls)
-const h={projectId:'P',baselineDigest:'sha256:'+'1'.repeat(64),targets:['two','one'].map((id,i)=>({id,path:i?'a':'b',view:'V',state:'default',viewport:'compact',fidelity:'exact'}))};const f=h=>F(h,[{moduleId:'M',targetIds:['one','two']}])[0]; 
+const h={projectId:'P',baselineDigest:'sha256:'+'1'.repeat(64),targets:['two','one'].map((id,i)=>({id,path:i?'a':'b',view:'V',state:'default',viewport:'compact',fidelity:'exact'}))};const f=h=>F(h,[{moduleId:'M',targetIds:['one','two']}])[0];
 const b=B(h),a=f(h);assert.deepEqual(a.targets.map(t=>[t.id,t.path]).sort(),b.targets.map(t=>[t.name,t.path]).sort()); assert.equal(a.baselineDigest,b.baselineDigest);assert.throws(()=>F(h,[{moduleId:'M',targetIds:['other']}]),/unknown design target/); h.targets[1].path='c'; console.log('E27',a.targets[0].path,b.targets[1].path,a.access)
 const S='kubeclaw.project-summary:summary',L='kubeclaw.lint:full',A='kubeclaw.artifact-store:artifact-store';
 function check(skip,deny,bad){
