@@ -101,3 +101,35 @@ Die Frage ist jeweils, ob ein benannter Verbraucher ohne den bisherigen Mechanis
 | L21 | T08 E32-R17/R18. Leere Auswahl null, 95 Namen scheitern am globalen Pin. sample/a hängt am Observer. docs-check-refs.mjs 19–21 wartet ohne Git-Frist. | Benötigte Operation direkt bis Leser verfolgen. Geändertes Ziel, falsche Linkart und leere Pflichtmenge sperren. Fremde Observerdrift isoliert melden. Nach Frist neu lesen. Bei unklarer Rollenmenge oder verlorener Diagnose bisherigen Graph als Referenz halten. |
 
 Die beiden REWRITE betreffen Prüfentscheidungen. Ein vollständiger Ersatz der jeweiligen Werkzeugkette würde zusätzliche Migration verlangen, ohne die fehlende unabhängige Erwartung zu liefern. Diese Einschätzung ändert sich, wenn der vorhandene Leser selbst mit separatem Soll richtige und fremde Belege nicht unterscheiden kann.
+
+## G3-41 · Was darf nach einer Störung wiederholt werden?
+
+**Beobachtung.** T02 E06-Kill zeigt zwei Commits trotz einer Zusatzbuchung. T07-034 und 105 belegen hingegen eine stabile Kopf- und Historienzahl bei gebundener Wiederholung. T05 E18 zeigt die Grenze einer Quittung, die erst nach dem Wegfall der Quelle eintreffen würde. Die einfache Gleichsetzung von Versuch und Wirkung scheitert an allen drei Übergängen.
+
+**Vorschlag.** Beim zuständigen Writer Schlüssel, Eingabestand, Ergebnis und bekannte Bestätigung zusammenhalten. Vor Wiederholung den Empfänger lesen. Lokale atomare Ablage genügt bei gemeinsamem Speicher. Getrennter Transport verlangt einen eigenen offenen Zustand und Abgleich, wenn Speicherung und Wirkung auseinanderfallen. Ein zusätzlicher zentraler Scheduler liefert diese Information nicht. Unklare Geräte- oder Workeridentität vor Vertragsübernahme klären, insbesondere die 18 D2-Fragen. Keinen Host-Pool-Ausbau ableiten.
+
+**Abnahme.** Je ein Abbruch vor Write, danach vor ACK und nach ACK. Pro Auftrag höchstens eine externe Änderung und pro begonnenem Versuch genau ein zuordenbares Ende oder sichtbar offen. Fremde Generation unverändert. Bei fehlendem Empfang am Tag 2 und 14 weiterhin lesbar. Diagnose mit Run, Attempt, Ziel, Operation, Ursache oder unbekannt, Wirkung und nächster Prüfung, ohne Rohprompt. Anzahl erneuter Aufrufe und Zeit bis zur Klärung vergleichen.
+
+## G3-42 · Welche Prüfung rechtfertigt eine Freigabe?
+
+**Beobachtung.** T03 E08–10 belegt grüne Aufrufe bei null Tests. T09 L28-TestLint weist acht ungültige Fälle ab. P0 Q001 sperrt das Standardprofil nach dem 04.11.2026 bereits beim Laden. Der separate Abbruch E01-C02 wegen fehlendem Owner liegt vor Dispatch. Keiner liefert ein Fachurteil über die ausstehende Arbeit.
+
+**Vorschlag und Abnahme.** Vorab erwartete IDs und Stand fixieren, beobachtete Ergebnisse unabhängig dagegen lesen. Zählgleichheit ist billiger, erkennt aber A,A statt A,B nicht. Pro Pflicht-ID genau ein frischer gültiger Beleg. Leere Menge, Skip, Altbericht, Werkzeugabbruch und falsches Ergebnis getrennt melden. Nur fachliche Abweichung rechtfertigt eine gezielte Reparatur. Zusätzlichen unabhängigen Prüfer bei gemeinsamem Fehler im Erzeuger und Leser einsetzen. Bei festem, unabhängig geprüftem Format genügt eine kleine Vergleichsfunktion. Zahl akzeptierter Fehlbelege muss in beiden Fällen null sein.
+
+## G3-43 · Was kostet eine zusätzliche Betriebsgrenze?
+
+**Beobachtung.** T06 E25-B02 belegt neun geplante, acht ausgewählte und sieben geänderte Pfade. Drei Befunde betreffen denselben fehlenden Eintrag für runtime-code.json. T09 L28-Apps zeigt unterschiedliche Betriebsmodi im selben Paket. Die vorhandene Entscheidung für versions.json als manuelle Versionsquelle bleibt bestehen.
+
+**Vorschlag und Abnahme.** Auswahl aus einer Quelle ableiten und das Endergebnis gegen unabhängig erwartete Rollen vergleichen. Zusätzliche manuelle Listen verursachen mehr Änderungsorte und erkennen keinen gemeinsamen Auswahlfehler. Einen Pin ändern, erneut synchronisieren ohne Diff. Plan, Index, Commit und finalen Digest für Vorwärts- und Rückweg vergleichen, auch bei entfallender Datei. Erst eine passende Antwort des gewählten Empfängers bestätigt die Auslieferung. E24 bleibt offen. Getrennte Deployments nur bei belegter Rechte-, Last- oder Fehlerisolation gegen gemeinsamen Betrieb abwägen. Unter derselben Last Wartezeit, RAM-Spitze, zusätzliche Freigaben und Wiederherstellungsdauer vergleichen.
+
+## G3-44 · Kann ein neuer Agent ohne Vorwissen handeln?
+
+**Beobachtung.** T08 E30–32 trennt den technischen Lauf vom ursprünglichen Auftrag. T09 D-Q6-D06/D10 zeigt verlorene Textteile und unerkannte Rollenänderungen. Ein erfolgreich gebauter Reader kann veraltete Quellen transportieren.
+
+**Vorschlag und Abnahme.** Je Funktion ein kurzer Einstieg mit Eigentümer, aktivem Aufruf, Eingaben, Fehlerbeispiel und Rückweg. Abgeleitete Kataloge nur bei mehreren tatsächlichen Lesern, wenn sie die Suche verkürzen und eine Änderung ausserhalb von docs erkennen. Zwei neue Agents sollen ohne Chat jeweils vom Fehler über Run, Attempt, Revision und Ergebnis zum Auftrag zurückfinden. Bei absichtlich fehlender Herkunft muss die Lücke sichtbar bleiben. Vergleichskriterien sind falsche Starts, Zeit bis zur Fundstelle und Zahl manuell geänderter Quellen. Getrennte Schreibbereiche und ein gemeinsamer Integrationstest genügen, solange kein echter Vertragskonflikt besteht.
+
+## Leseschlüssel
+
+[Zuordnung](Zuordnung.csv) bindet jeden Ursprung an die [Einzelprüfungen](Gegenurteil.csv). G3-17 bis G3-36 bezeichnen die sieben eigenen Fälle, G3-41 bis G3-45 die übergreifenden Entscheidungen. S7-Beobachtungen stammen aus [Wiederverwendung](../../phase2/Wiederverwendung.md) am jeweiligen Abschnitt und dessen D-Ankern. Die Gegenprüfung trennt diesen Ausgangsbeleg von der eigenen Empfehlung und dem künftigen Test. Die Bewertung einer Fähigkeit legitimiert keine Übernahme ihres Codes.
+
+T07 und T09 bezeichnen [Protokoll 7](../../phase4/T07/Laufprotokoll.csv) und [Protokoll 9](../../phase4/T09/Laufprotokoll.csv). Nummern ohne Präfix in den Prism-Abschnitten beziehen sich auf T07. Einzelne Gegenproben können mehrere ursprüngliche Fragen beantworten. Ein offener Anschluss sperrt nur die jeweils genannte weitergehende Aussage. Ungeprüfte Lösungen bleiben Vorschläge. Rückwege gelten für isolierten Vergleich vor einer Migration, ohne Umschaltung des Bestands.
