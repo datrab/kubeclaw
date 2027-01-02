@@ -2,7 +2,7 @@
 
 [Prüfregeln, Eingabe F1 und Legende](README.md) · [Index](Zuordnung.csv)
 
-Alle Fälle sind geplant. Die Beobachtungspunkte beschreiben, was verglichen werden soll. Erwähnte historische Resultate stammen aus den jeweiligen Phase-2-Belegen. Die Spalte Folge bezeichnet die erste Risikoprüfung oder die anschliessende Vertiefung. Die tatsächliche Startreihenfolge steht im Prüfplan.
+Alle 36 Fälle wurden ausgewertet. Die Karten dokumentieren das ursprüngliche Prüfsoll. Siehe [Fallbilanz](Fallbilanz.csv) und [offene Proben](OffeneProben.csv). Die Beobachtungspunkte beschreiben, was verglichen werden soll. Erwähnte historische Resultate stammen aus den jeweiligen Phase-2-Belegen. Die Spalte Folge bezeichnet die erste Risikoprüfung oder die anschliessende Vertiefung. Die tatsächliche Startreihenfolge steht im Prüfplan.
 
 | Fall | Folge | Bereich | Modus | Fachliche Frage |
 |---|---:|---|---|---|

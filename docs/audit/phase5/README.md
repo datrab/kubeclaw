@@ -16,14 +16,16 @@ Basis ist der [zentrale Stand 29b1401a](https://github.com/datrab/kubeclaw/tree/
 | [Nachträgliche PASS](../phase2/Entscheidungsvorlage.md) | 73 | Prüfen, ob der Nachtrag genau die beanspruchte Wirkung und Umgebung belegt. |
 | [Empfehlungen](../phase2/Empfehlungen.csv) | 137 | Erhalt, Änderung und Entfall mit identischen Massstäben prüfen. |
 
-Der [Phase-4-Index](../phase4/Zuordnung.csv) ordnet alle 87 P0/P1, 32 priorisierte S6-Fragen, A01-P001/K08 sowie sechs bedingte REMOVE und zwei REWRITE zu. Der Quellindex enthält die aktualisierten Fallverweise. Prüfergebnisse der Sessions bleiben abzuwarten.
+Der [Phase-4-Index](../phase4/Zuordnung.csv) ordnet alle 87 P0/P1, 32 priorisierte S6-Fragen, A01-P001/K08 sowie sechs bedingte REMOVE und zwei REWRITE zu. Der Quellindex enthält die aktualisierten Fallverweise. [Phase 4](../phase4/Abschluss.md) ist abgeschlossen. Der [Querschnitt](Querschnitt.csv) ergänzt den Quellindex um 36 Fallurteile, 546 Belegzuordnungen und 194 Zusatzaufträge. Offene_Teilurteile zählt innerhalb einer Zuordnung. Die Spalte wegen gemeinsam verwendeter Varianten nicht summieren. Für die 319 offenen Zeilen [OffeneProben](../phase4/OffeneProben.csv) nutzen.
+
+Zuerst die 51 Urteilswechsel aus [Phase 4](../phase4/Schlusspruefung.md) prüfen. Auch die 495 übrigen Belegbezüge behalten ihren Prüfumfang. Für jede Variante die Kombination aus Session, Fall und Varianten-ID in Laufprotokoll.csv verwenden. Prüfstand Phase 3 ae7bd5a1652eb1decae30ee05b05d96deea5d07c, Phase 4 fd2e40e761a26df7e6d335436794b5362f14fdcc. Aus dem Repository-Stamm prüft python3 docs/audit/phase4/auswertung.py die neuen Verweise.
 
 Das Feld direkte_fall_ids enthält ausschliesslich ausdrücklich aufgeführte Schlüssel. Für N/A und nachträgliche PASS hat der Phase-4-Index keine eigene Zuordnungsspalte. Ein leeres Feld belegt weder fehlende Prüfung noch Entbehrlichkeit. Eine Fall-ID belegt nur Planung. Keine automatische Ableitung aus gemeinsamem Paket oder Stichwort.
 
 ## Vor dem Start
 
 1. Zentral bestätigte Schlussstände aus [Phase 3](../phase3/README.md) und [Phase 4](../phase4/README.md) mit Commit, Prüfumgebung und offen gebliebenen Grenzen festhalten. D bleibt ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Abweichende main-Stände getrennt behandeln.
-2. Quellindex neu erzeugen und Änderungen gegen den vorbereiteten Stand abgleichen. Zusätzlich die Vereinigungsmenge aller Übergaben, abweichenden Urteile, Ausschlüsse, Entfallkandidaten, Ersatzevidenz und abgebrochenen Varianten aus Q1–Q6 und den E2E-Protokollen bilden. Der Generator liest nur die sechs bestehenden CSV-Quellen. Er kennt noch keine späteren Abschlussformate.
+2. Quellindex neu erzeugen und Änderungen gegen den vorbereiteten Stand abgleichen. Zusätzlich die Vereinigungsmenge aller Übergaben, abweichenden Urteile, Ausschlüsse, Entfallkandidaten, Ersatzevidenz und abgebrochenen Varianten aus Q1–Q6 und den E2E-Protokollen bilden. Der Generator liest nur die sechs bestehenden CSV-Quellen. Die neuen Abschlussformate liest die gesonderte Phase-4-Auswertung.
 3. Je belegter Funktion auch erfolgreiche Fälle ohne Befund aufnehmen. Von jeder Ausgabe mindestens bis zur tatsächlichen Nutzung zurückgehen. Umgekehrt vom Einstieg die Wirkung suchen. Nicht erreichte, optionale und externe Verbraucher sichtbar halten. Keine vorab festgelegte Gesamtzahl für den Abschluss.
 
 ## Empfohlene Arbeitsteilung

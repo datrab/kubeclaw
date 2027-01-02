@@ -1,10 +1,12 @@
 # Phase 4 · Was die Pipeline tatsächlich leistet
 
-**Ausführung vorbereitet · 02.01.2027.** [Session-Aufträge T01–T09](Auftraege.md) · [Belegzuordnung](Uebergaben.csv) · [Zusatzprüfungen](Varianten.csv). Noch keine Läufe. Wir prüfen die bestehende Pipeline als Grundlage für den Neubau. Keine Reparaturen.
+**Audit abgeschlossen · 02.01.2027.** [Ergebnisse](Abschluss.md) · [Gesamtprüfung](Schlusspruefung.md) · [Fallbilanz](Fallbilanz.csv) · [Offene Proben](OffeneProben.csv). Die folgenden Planunterlagen halten das ursprüngliche Soll fest.
+
+[Session-Aufträge T01–T09](Auftraege.md) · [Belegzuordnung](Uebergaben.csv) · [Zusatzprüfungen](Varianten.csv). Wir prüfen die bestehende Pipeline als Grundlage für den Neubau. Keine Reparaturen.
 
 [36 Prüffälle](Szenarien.md) · [Zuordnung zu Q1–Q6 und offenen Nachweisen](Zuordnung.csv) · [Leere Ergebnisvorlage](Laufprotokoll.csv)
 
-## Was zuerst geprüft wird
+## Ursprüngliche Priorisierung
 
 1. **E01 und E02** bilden den kleinsten vollständigen Ablauf und seine wichtigste Gegenprobe. Kann Nova ein bereits gespeichertes Ergebnis nach verlorener Bestätigung erkennen, ohne Forge, Echo oder Buster unnötig neu zu starten?
 2. **E08, E10, E06 und E18** prüfen falschen Erfolg, die abgelaufene Lint-Ausnahme, doppelte Schreibwirkung und Verlust vor Übernahme. Ein blockierter Gesamtlauf hindert unabhängige Teilproben nicht. Sie bleiben als Teilproben ausgewiesen.

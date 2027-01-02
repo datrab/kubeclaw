@@ -1,6 +1,8 @@
 # KubeClaw · Engineering-Audit
 
-**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert. Phase 4 und 5 bleiben Vorbereitung.
+**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Phase 5 ist vorbereitet.
+
+**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert.
 
 Die aktuellen Register entsprechen vollständig [D](phase2/delta.md). 3’896 Pfade, 740 Pakete und 1’068 Einheiten. Keine Überlagerung nötig. A und die damaligen Register bleiben unter Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95 erhalten.
 

@@ -1,16 +1,18 @@
 # Übergabe · KubeClaw
 
-**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert. Phase 4 und 5 bleiben Vorbereitung.
+**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Phase 5 ist vorbereitet.
+
+**Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert.
 
 Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben. Keine Live-Starts, Produktänderungen oder Eingriffe in fremde Arbeitskopien. D ist fest. Aktuelle Register direkt nutzen. Historische Angaben unten beschreiben den Stand am Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95.
 
 ## Phase 5 · Vorbereitung vom 02.01.2027
 
-[Unabhängige Gegenprüfung](phase5/README.md) mit [Quellindex](phase5/Pruefsoll.csv) und [Gegenproben für Entfall und Ersatz](phase5/Gegenproben.md). Vorläufiger Umfang bis zur Ergänzung der Schlussstände von Phase 3 und 4. Keine Prüfung gestartet, keine Entscheidung über Änderungen am Bestand.
+[Unabhängige Gegenprüfung](phase5/README.md) mit [Quellindex](phase5/Pruefsoll.csv) und [Gegenproben für Entfall und Ersatz](phase5/Gegenproben.md). Zusätzlich den [Querschnitt](phase5/Querschnitt.csv) mit 776 Zuordnungen lesen. Die 51 Urteilswechsel, offene Teilurteile und positive Kontrollen getrennt prüfen. Keine Prüfung gestartet, keine Entscheidung über Änderungen am Bestand.
 
-## Phase 4 · Vorbereitung vom 02.01.2027
+## Phase 4 · Abschluss vom 02.01.2027
 
-[Neun Session-Aufträge](phase4/Auftraege.md) zu [36 Fallkarten](phase4/Szenarien.md) vorbereitet. Der jeweilige Session-Auftrag erteilt die Prüfberechtigung auf dem eigenen Branch. Keine Reparaturen oder Live-Starts. Zentraler Abgleich erst nach den Lieferungen.
+[Neun Session-Aufträge](phase4/Auftraege.md) zu [36 Fallkarten](phase4/Szenarien.md) abgeschlossen. [Fallbilanz](phase4/Fallbilanz.csv) mit 1’555 Einzelurteilen. Keine Live-Starts oder Reparaturen. Keine automatische Freigabe für Phase 5.
 
 ## Phase 2 · 01.01.2027
 

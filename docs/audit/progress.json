@@ -22,8 +22,8 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Phase 4 je Session gemäss phase4/Auftraege.md beauftragen. Keine Live-Starts oder Reparaturen.",
-  "last_completed": "Phase 3 · Konsolidierung und unabhängige Gesamtprüfung bestanden",
+  "next_step": "Phase 5 nach gesondertem Auftrag. Abweichungen und offene Teilurteile zuerst prüfen.",
+  "last_completed": "Phase 4 · neun Lieferungen konsolidiert und zentral geprüft",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -824,7 +824,7 @@
   "existing_issues": 39,
   "classification": "3896/3896",
   "phase3": "COMPLETE",
-  "phase4": "OPEN",
+  "phase4": "COMPLETE",
   "phase5": "OPEN",
   "phase6": "OPEN",
   "phase7": "NOT_AUTHORISED",
@@ -6290,11 +6290,32 @@
     "architecture_approved": false
   },
   "phase4_plan": {
-    "status": "PREPARED",
+    "status": "ASSESSED",
     "sessions": 9,
     "cases": 36,
     "source_records": 546,
     "additional_checks": 194,
     "source_commit": "ae7bd5a1652eb1decae30ee05b05d96deea5d07c"
+  },
+  "phase4_final_review": {
+    "commit": "fd2e40e761a26df7e6d335436794b5362f14fdcc",
+    "result": "PASSED",
+    "scope": "Auditlieferungen und Nachrechnung, keine Betriebsabnahme",
+    "evidence": "phase4/Schlusspruefung.md",
+    "sessions": 9,
+    "source_files": 60,
+    "cases": 36,
+    "records": 1555,
+    "counts": {
+      "PASS": 600,
+      "FINDING": 636,
+      "BLOCKED": 319
+    },
+    "phase3_links": 546,
+    "changed_verdicts": 51,
+    "additional_checks": 194,
+    "full_F1_confirmed": false,
+    "operational_approval": false,
+    "architecture_approved": false
   }
 }
