@@ -1,14 +1,16 @@
 # Übergabe · KubeClaw
 
-**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Die [neun Aufträge für Phase 5](phase5/Auftraege.md) sind vorbereitet.
+**Phase 5 abgeschlossen · 02.01.2027.** [Erkenntnisse](phase5/Abschluss.md) · [Gesamtprüfung](phase5/Schlusspruefung.md) · [Entscheidungsfragen](phase5/Entscheidungsfragen.csv). Der Neubau soll Software und Infrastruktur unterstützen. Die gemeinsame Produktdefinition und Architekturwahl in Phase 6 stehen aus.
+
+**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Alle [neun Aufträge für Phase 5](phase5/Auftraege.md) wurden ausgewertet.
 
 **Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert.
 
 Zuerst progress.json und phase2/delta.md lesen. Nur docs/audit auf audit/phase-0-fc0d0764 fortschreiben. Keine Live-Starts, Produktänderungen oder Eingriffe in fremde Arbeitskopien. D ist fest. Aktuelle Register direkt nutzen. Historische Angaben unten beschreiben den Stand am Audit-Commit 63dc54dc725dd14c4523e59a58efec4d864e0c95.
 
-## Phase 5 · Vorbereitung vom 02.01.2027
+## Phase 5 · Abschluss vom 02.01.2027
 
-[Unabhängige Gegenprüfung](phase5/README.md) mit [Quellindex](phase5/Pruefsoll.csv) und [Gegenproben für Entfall und Ersatz](phase5/Gegenproben.md). Zusätzlich den [Querschnitt](phase5/Querschnitt.csv) mit 776 Zuordnungen lesen. Die 51 Urteilswechsel, offene Teilurteile und positive Kontrollen getrennt prüfen. Neue Sessions schreiben ausschliesslich auf den eigenen vorbereiteten Branches unter docs/audit/phase5. Keine Entscheidung über Änderungen am Bestand.
+[Unabhängige Gegenprüfung](phase5/README.md) mit [Quellindex](phase5/Pruefsoll.csv) und [Gegenproben für Entfall und Ersatz](phase5/Gegenproben.md). Zusätzlich den [Querschnitt](phase5/Querschnitt.csv) mit 776 Zuordnungen lesen. Die 51 Urteilswechsel, offene Teilurteile und positive Kontrollen getrennt prüfen. Die Lieferungen sind zentral übernommen. Keine Entscheidung über Änderungen am Bestand.
 
 ## Phase 4 · Abschluss vom 02.01.2027
 

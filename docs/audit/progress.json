@@ -22,8 +22,8 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Phase 5 je Session gemäss phase5/Auftraege.md. Erkenntnisse für Phase 6 bündeln, keine Reparaturen.",
-  "last_completed": "Phase 4 · neun Lieferungen konsolidiert und zentral geprüft",
+  "next_step": "Phase 6 gemeinsam planen. Anforderungen für Software und Infrastruktur bestimmen, bevor Rollen, Technologien und Betriebsmodell gewählt werden.",
+  "last_completed": "Phase 5 · neun Gegenprüfungen konsolidiert und zentral nachgerechnet",
   "ledger": [
     "inventory.csv",
     "packages.csv",
@@ -825,7 +825,7 @@
   "classification": "3896/3896",
   "phase3": "COMPLETE",
   "phase4": "COMPLETE",
-  "phase5": "OPEN",
+  "phase5": "COMPLETE",
   "phase6": "OPEN",
   "phase7": "NOT_AUTHORISED",
   "architecture_commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
@@ -6319,11 +6319,35 @@
     "architecture_approved": false
   },
   "phase5_plan": {
-    "status": "PREPARED",
+    "status": "ASSESSED",
     "sessions": 9,
     "source_keys": 2125,
     "cross_checks": 776,
     "verdict_changes": 51,
     "source_commit": "ce3a00108f8cb04bb8c577d4ba9398bc8f1f1f5e"
+  },
+  "phase5_final_review": {
+    "commit": "b8cbde0006b6befd4c4e1c54a03471cfae73dfe7",
+    "result": "PASSED",
+    "scope": "Auditlieferungen und Gegenurteile",
+    "evidence": "phase5/Schlusspruefung.md",
+    "sessions": 9,
+    "source_files": 36,
+    "source_keys": 2901,
+    "review_counts": {
+      "Belegt": 1766,
+      "Einzugrenzen": 605,
+      "Offen": 625,
+      "Widerlegt": 0
+    },
+    "decision_counts": {
+      "ABNAHME": 1920,
+      "BELEGT": 747,
+      "BESTAND": 127,
+      "VOR_ENTSCHEID": 107
+    },
+    "full_F1_confirmed": false,
+    "operational_approval": false,
+    "architecture_approved": false
   }
 }

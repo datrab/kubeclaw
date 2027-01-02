@@ -1,6 +1,8 @@
 # KubeClaw · Engineering-Audit
 
-**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Die [neun Aufträge für Phase 5](phase5/Auftraege.md) sind vorbereitet.
+**Phase 5 abgeschlossen · 02.01.2027.** [Erkenntnisse](phase5/Abschluss.md) · [Gesamtprüfung](phase5/Schlusspruefung.md) · [Entscheidungsfragen](phase5/Entscheidungsfragen.csv). Der Neubau soll Software und Infrastruktur unterstützen. Die gemeinsame Produktdefinition und Architekturwahl in Phase 6 stehen aus.
+
+**Phase 4 abgeschlossen · 02.01.2027.** [Ergebnisse](phase4/Abschluss.md) · [Gesamtprüfung](phase4/Schlusspruefung.md) · [Offene Proben](phase4/OffeneProben.csv). Alle neun Auditlieferungen geprüft. F1 bleibt offen. Alle [neun Aufträge für Phase 5](phase5/Auftraege.md) wurden ausgewertet.
 
 **Phase 3 zentral abgeschlossen · 02.01.2027.** [Auswertung](phase3/Abschluss.md) und [unabhängige Gesamtprüfung](phase3/Schlusspruefung.md). 740 Pakete, 531 lokale Hauptbelege, 37 blockiert.
 

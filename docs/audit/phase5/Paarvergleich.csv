@@ -1,0 +1,129 @@
+ID,Gruppe,Ursprung,Bedarf,Quelle,Zusatzteam,Zusatzbedarf,Zusatzquelle,Einordnung
+A01-P001/K08,Nachweis,G2A,ABNAHME,G2A-P193,G2B,VOR_ENTSCHEID,GB-343,Nur bei Übernahme des CI-Bots dessen reale Zielbindung nachweisen. Fehlender Start ist keine bestätigte Verweigerung.
+A03-P003/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P195,G1C,ABNAHME,G1C-P301,Gemeinsamer Ereignisstrom setzt getrennte Lesesichten voraus. Vollständigkeit je Sicht zusätzlich prüfen.
+A04-P012/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P227,G2A,VOR_ENTSCHEID,G2A-P356,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A05-P005/K06,Nachweis,G2A,ABNAHME,G2A-P246,G2A,ABNAHME,G2A-P357,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A05-P005/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P247,G2A,VOR_ENTSCHEID,G2A-P358,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A07-P005/K08,Nachweis,G2A,ABNAHME,G2A-P260,G1A,ABNAHME,G1A-Q069,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A08-P003/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P265,G1A,ABNAHME,G1A-Q041,Direkter Operatorversand setzt wirksame Zielbindung voraus. Gültige Freigabe separat testen.
+A09-P006/K06,Nachweis,G2A,ABNAHME,G2A-P267,G2B,ABNAHME,GB-344,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A09-P012/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P272,G2B,ABNAHME,GB-345,Direkter Import verlangt am Empfänger begrenztes Schreibziel. Compilerprüfung separat erhalten.
+A09-P012/K09,Nachweis,G2A,ABNAHME,G2A-P273,G1A,ABNAHME,G1A-Q042,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A12-P004/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P279,G2A,VOR_ENTSCHEID,G2A-P359,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A12-P005/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P280,G2C,VOR_ENTSCHEID,G2C-P338,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A13-P004/K06,Nachweis,G2A,ABNAHME,G2A-P285,G1C,VOR_ENTSCHEID,G1C-P302,Automatischer zweiter Push nur mit lesbarer Zielidentität. Tag allein genügt nicht.
+A13-P014/K08,Nachweis,G2A,VOR_ENTSCHEID,G2A-P288,G2B,ABNAHME,GB-346,Bei direktem Providerzugriff das gewählte Ziel je Protokoll nachweisen. Allgemeine Originprüfung reicht nicht.
+A13-P015/K06,Nachweis,G2A,ABNAHME,G2A-P290,G2C,ABNAHME,G2C-P339,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A16-P001/K08,Nachweis,G2B,ABNAHME,GB-072,G1C,ABNAHME,G1C-P303,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A16-P002/K06,Nachweis,G2B,ABNAHME,GB-074,G1C,VOR_ENTSCHEID,G1C-P304,Automatischer Zweitversand verlangt Status am Empfänger. Sonst unklaren Ausgang zur Klärung melden.
+A16-P003/K09,Nachweis,G2B,ABNAHME,GB-076,G2C,VOR_ENTSCHEID,G2C-P340,Bei gemeinsamem Ressourcenbudget vorab Eingangsgrenze festlegen. Peak und Serialisierungsgrenze getrennt messen.
+A16-P004/K08,Nachweis,G2B,ABNAHME,GB-077,G1C,ABNAHME,G1C-P305,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A17-P008/K08,Nachweis,G2B,ABNAHME,GB-090,G1C,ABNAHME,G1C-P306,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A20-P004/K08,Nachweis,G2B,VOR_ENTSCHEID,GB-129,G2B,VOR_ENTSCHEID,GB-347,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A20-P015/K11,Nachweis,G2B,ABNAHME,GB-134,G2B,ABNAHME,GB-348,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A21-P002/K08,Nachweis,G2B,VOR_ENTSCHEID,GB-176,G2B,VOR_ENTSCHEID,GB-349,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A21-P118/K06,Nachweis,G2B,VOR_ENTSCHEID,GB-274,G2B,VOR_ENTSCHEID,GB-350,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A22-P069/K08,Nachweis,G2C,BESTAND,G2C-P300,G1E,VOR_ENTSCHEID,X-A22-P069-K08,Historische ACP-Übernahme erfordert das Originalmanifest. Bei Neustart ohne Import bleibt dieser Punkt historisch.
+A22-P085/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P304,G2A,ABNAHME,G2A-P360,Native gemeinsame Ausführung nur mit beobachteter Zuordnung. Ein vorzeitig abgebrochener Start belegt diese nicht.
+A22-P086/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P305,G2C,VOR_ENTSCHEID,G2C-P341,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A22-P090/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P307,G2C,VOR_ENTSCHEID,G2C-P342,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A22-P093/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P311,G2A,VOR_ENTSCHEID,G2A-P361,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+A22-P094/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P312,G2B,ABNAHME,GB-351,Vor direktem Zugriff eine erlaubte Kontrolle und eine wirksam verweigerte Operation am Ziel belegen.
+A22-P109/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P323,G2B,ABNAHME,GB-352,Bei delegiertem Start Ziel und Versuch am Empfänger nachweisen. Vorprüfung und tatsächliche Starts getrennt zählen.
+A22-P133/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P329,G2B,ABNAHME,GB-353,Bei Prism-Proxy die Trennung beider Wege nachweisen. Gleiche Testidentität für beide Kontrollen verwenden.
+A22-P147/K08,Nachweis,G2C,VOR_ENTSCHEID,G2C-P335,G2A,VOR_ENTSCHEID,G2A-P362,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+J27,Empfehlung,G3,VOR_ENTSCHEID,G3-S7-J27,G1E,VOR_ENTSCHEID,X-J27,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+L02,Empfehlung,G3,VOR_ENTSCHEID,G3-S7-L02,G2C,VOR_ENTSCHEID,G2C-P343,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+L09,Empfehlung,G3,VOR_ENTSCHEID,G3-S7-L09a G3-S7-L09b,G3,VOR_ENTSCHEID,G3-E28-D-Q3-R13 G3-E28-L28-Shim,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+L14,Empfehlung,G3,VOR_ENTSCHEID,G3-S7-L14,G1B,VOR_ENTSCHEID,G1B-P223,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+L16,Empfehlung,G3,ABNAHME,G3-S7-L16,G1D,BELEGT,GD-L16,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+L20,Empfehlung,G3,VOR_ENTSCHEID,G3-S7-L20,G1E,VOR_ENTSCHEID,X-L20,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+L21,Empfehlung,G3,ABNAHME,G3-S7-L21,G1E,VOR_ENTSCHEID,X-L21,Für übernommenen Generator unabhängige Parität pro Operation belegen. Bei Neubau Vertrag pro Operation prüfen.
+L27,Empfehlung,G3,VOR_ENTSCHEID,G3-S7-L27,G1E,VOR_ENTSCHEID,X-L27,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+Q001,Befund,G1B,ABNAHME,G1B-P068,G1B,BELEGT,G1B-P224,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+Q002,Befund,G1D,BELEGT,GD-Q002,G1E,BELEGT,X-Q002,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+Q003,Befund,G1A,BELEGT,G1A-B001,G1D,BELEGT,GD-Q003,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+Q004,Befund,G1A,BELEGT,G1A-B002,G1A,ABNAHME,G1A-Q043,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+Q005,Befund,G1A,BELEGT,G1A-B003,G1D,BELEGT,GD-Q005,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+Q006,Befund,G1C,BELEGT,G1C-P051,G1A,BELEGT,G1A-Q070,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+Q007,Befund,G1D,ABNAHME,GD-Q007,G1A,ABNAHME,G1A-Q071,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+Q014,Befund,G1A,BELEGT,G1A-B007,G1A,ABNAHME,G1A-Q072,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+Q015,Befund,G1D,BELEGT,GD-Q015,G1A,BELEGT,G1A-Q044,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S1-A10-P001-F01,Befund,G1A,BELEGT,G1A-B043,G2A,BELEGT,G2A-P370,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S1-A12-P005-F01,Befund,G1B,ABNAHME,G1B-P073,G2C,ABNAHME,G2C-P352,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S1-A13-P005-F01,Befund,G1B,BELEGT,G1B-P079,G1D,BELEGT,GD-S1-A13-P005-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S1-A13-P007-F01,Befund,G1B,BELEGT,G1B-P081,G1D,BELEGT,GD-S1-A13-P007-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S1-A14-P001-F01,Befund,G1B,BELEGT,G1B-P091,G1B,ABNAHME,G1B-P231,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S1-A17-P014-F01,Befund,G1C,ABNAHME,G1C-P063,G1C,ABNAHME,G1C-P312,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S1-A20-P027-F01,Befund,G1C,VOR_ENTSCHEID,G1C-P089,G1C,VOR_ENTSCHEID,G1C-P313,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A03-P004-F01,Befund,G1A,BELEGT,G1A-B052,G1B,ABNAHME,G1B-P232,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A03-P009-F01,Befund,G1A,BELEGT,G1A-B054,G1D,BELEGT,GD-S2-A03-P009-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A04-P019-F01,Befund,G1A,BELEGT,G1A-B068,G1A,ABNAHME,G1A-Q076,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A10-P004-F01,Befund,G1A,BELEGT,G1A-B081,G1A,ABNAHME,G1A-Q077,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A11-P013-F01,Befund,G1A,BELEGT,G1A-B085,G1A,BELEGT,G1A-Q049,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A11-P013-F02,Befund,G1A,BELEGT,G1A-B086,G1A,BELEGT,G1A-Q050,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A12-P007-F02,Befund,G1B,BELEGT,G1B-P104,G1B,ABNAHME,G1B-P233,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A12-P008-F01,Befund,G1B,ABNAHME,G1B-P105,G2C,BELEGT,G2C-P353,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A12-P008-F02,Befund,G1B,ABNAHME,G1B-P106,G2A,BELEGT,G2A-P371,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A12-P015-F01,Befund,G1B,ABNAHME,G1B-P107,G3,ABNAHME,G3-E28-L28-remote-test-gate1 G3-E28-L28-remote-test-gate2 G3-E28-L28-Import7 G3-E28-L28-Root7 G3-E28-L28-Streu,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A13-P002-F01,Befund,G1B,BELEGT,G1B-P108,G1B,ABNAHME,G1B-P234,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A13-P003-F01,Befund,G1B,BELEGT,G1B-P110,G1D,BELEGT,GD-S2-A13-P003-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A13-P010-F01,Befund,G1B,BELEGT,G1B-P111,G1B,ABNAHME,G1B-P235,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A14-P005-F01,Befund,G1B,BELEGT,G1B-P113,G1D,BELEGT,GD-S2-A14-P005-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S2-A14-P007-F01,Befund,G1B,BELEGT,G1B-P114,G1B,ABNAHME,G1B-P236,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S2-A15-P014-F01,Befund,G1B,ABNAHME,G1B-P116,G3,VOR_ENTSCHEID,G3-E26-T07-030 G3-E26-T07-031 G3-E26-T07-048,"Bei Übernahme alter Präferenzen Zeitregel festlegen. Gewicht an Tag 0, 180 und 360 vergleichen."
+S2-A20-P013-F01,Befund,G1C,ABNAHME,G1C-P125,G3,VOR_ENTSCHEID,G3-E26-T07-100,Nur für getrennten Prism-Runner beide Kommunikationsrichtungen belegen. Ohne Runner bleibt der optionale Pfad zu testen.
+S2-A21-P110-F01,Befund,G1C,BELEGT,G1C-P138,G2B,BELEGT,GB-363,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A04-P005-F01,Befund,G1A,BELEGT,G1A-B099,G3,ABNAHME,G3-E28-L28-demo-auth-smoke1 G3-E28-L28-demo-auth-smoke2 G3-E28-L28-Import2 G3-E28-L28-Root2,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S3-A04-P006-F01,Befund,G1A,BELEGT,G1A-B102,G3,ABNAHME,G3-E28-L28-InvKalt G3-E28-L28-InvGeneriert G3-E28-L28-InvWarm G3-E28-L28-InvMD G3-E28-L28-InvReset,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S3-A07-P001-F01,Befund,G1A,BELEGT,G1A-B107,G2C,BELEGT,G2C-P354,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A08-P003-F02,Befund,G1A,BELEGT,G1A-B111,G2A,BELEGT,G2A-P372,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A08-P003-F03,Befund,G1A,BELEGT,G1A-B112,G1A,BELEGT,G1A-Q051,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A10-P002-F03,Befund,G1A,BELEGT,G1A-B120,G2A,BELEGT,G2A-P373,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A12-P010-F01,Befund,G1B,ABNAHME,G1B-P124,G1D,BELEGT,GD-S3-A12-P010-F01,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S3-A13-P009-F01,Befund,G1B,BELEGT,G1B-P132,G1D,BELEGT,GD-S3-A13-P009-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A13-P012-F01,Befund,G1B,BELEGT,G1B-P135,G1B,ABNAHME,G1B-P237,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S3-A14-P009-F01,Befund,G1B,ABNAHME,G1B-P143,G1D,BELEGT,GD-S3-A14-P009-F01,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S3-A20-P018-F01,Befund,G1C,BELEGT,G1C-P170,G3,ABNAHME,G3-E28-L28-Apps,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S3-A20-P036-F02,Befund,G1C,VOR_ENTSCHEID,G1C-P178,G2B,ABNAHME,GB-364,"Bei einziger Artefaktkopie dauerhafte Ablage verlangen. Flüchtiger Cache ist vertretbar, falls Wiederaufbau belegt ist."
+S3-A21-P003-F01,Befund,G1C,BELEGT,G1C-P179,G2B,BELEGT,GB-365,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S3-A21-P116-F01,Befund,G1C,ABNAHME,G1C-P183,G3,ABNAHME,G3-E28-L28-SDK,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S4-A04-P002-F02,Befund,G1A,BELEGT,G1A-B140,G1E,ABNAHME,X-S4-A04-P002-F02,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A04-P013-F01,Befund,G1A,BELEGT,G1A-B135,G1C,ABNAHME,G1C-P314,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A08-P001-F01,Befund,G1A,BELEGT,G1A-B147,G2A,BELEGT,G2A-P374,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S4-A12-P006-F01,Befund,G1B,ABNAHME,G1B-P152,G2C,BELEGT,G2C-P355,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A12-P013-F01,Befund,G1B,BELEGT,G1B-P158,G3,ABNAHME,G3-E28-L28-StagePlugin G3-E28-L28-StageRoot,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A14-P002-F01,Befund,G1B,BELEGT,G1B-P172,G1B,ABNAHME,G1B-P238,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A16-P005-F01,Befund,G1C,ABNAHME,G1C-P189,G2A,BELEGT,G2A-P375,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A16-P005-F02,Befund,G1C,ABNAHME,G1C-P190,G2A,BELEGT,G2A-P376,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S4-A20-P005-F02,Befund,G1C,ABNAHME,G1C-P214,G2B,ABNAHME,GB-366,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S4-A21-P010-F01,Befund,G1C,BELEGT,G1C-P233,G2B,BELEGT,GB-367,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S4-A21-P111-F01,Befund,G1C,ABNAHME,G1C-P236,G2B,ABNAHME,GB-368,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S5-A08-P002-F01,Befund,G1A,BELEGT,G1A-B192,G2B,ABNAHME,GB-369,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S5-A12-P004-F01,Befund,G1B,ABNAHME,G1B-P182,G2C,BELEGT,G2C-P356,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S5-A20-P004-F01,Befund,G1C,ABNAHME,G1C-P263,G2B,ABNAHME,GB-370,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S5-A20-P016-F01,Befund,G1C,ABNAHME,G1C-P265,G2B,ABNAHME,GB-371,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+S5-A21-P108-F01,Befund,G1C,ABNAHME,G1C-P284,G2C,BELEGT,G2C-P357,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+S6-R6-F01,Befund,G1C,ABNAHME,G1C-P297,G3,ABNAHME,G3-E17-T07-010 G3-E17-T07-011,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T01-A22-P085-F01,Befund,G1D,BELEGT,GD-T01-A22-P085-F01,G1E,ABNAHME,X-T01-A22-P085-F01,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T01-A22-P107-F01,Befund,G1D,BELEGT,GD-T01-A22-P107-F01,G1D,BELEGT,GD-T01-A22-P107-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T01-A22-P107-F02,Befund,G1D,BELEGT,GD-T01-A22-P107-F02,G1D,BELEGT,GD-T01-A22-P107-F02,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T02-A22-P112-F01,Befund,G1D,BELEGT,GD-T02-A22-P112-F01,G1D,BELEGT,GD-T02-A22-P112-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T03-A22-P086-F04,Befund,G1D,BELEGT,GD-T03-A22-P086-F04,G2C,BELEGT,G2C-P358,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T03-A22-P111-F01,Befund,G1D,BELEGT,GD-T03-A22-P111-F01,G2C,BELEGT,G2C-P359,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T03-A22-P139-F01,Befund,G1D,BELEGT,GD-T03-A22-P139-F01,G1B,ABNAHME,G1B-P239,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T04-A22-P128-F01,Befund,G1D,BELEGT,GD-T04-A22-P128-F01,G1E,ABNAHME,X-T04-A22-P128-F01,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T05-A22-P090-F01,Befund,G1D,BELEGT,GD-T05-A22-P090-F01,G1E,ABNAHME,X-T05-A22-P090-F01,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T05-A22-P092-F01,Befund,G1D,BELEGT,GD-T05-A22-P092-F01,G1E,ABNAHME,X-T05-A22-P092-F01,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T05-A22-P092-F02,Befund,G1D,BELEGT,GD-T05-A22-P092-F02,G1E,ABNAHME,X-T05-A22-P092-F02,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T05-A22-P098-F01,Befund,G1D,ABNAHME,GD-T05-A22-P098-F01,G2B,ABNAHME,GB-372,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T05-A22-P133-F01,Befund,G1D,BELEGT,GD-T05-A22-P133-F01,G1D,BELEGT,GD-T05-A22-P133-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T05-A23-P029-F03,Befund,G1E,ABNAHME,B-T05-A23-P029-F03,G1E,ABNAHME,X-T05-A23-P029-F03,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T05-A23-P051-F01,Befund,G1E,ABNAHME,B-T05-A23-P051-F01,G2C,BELEGT,G2C-P360,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T05-A23-P064-F01,Befund,G1E,ABNAHME,B-T05-A23-P064-F01,G2C,BELEGT,G2C-P361,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T06-A22-P091-F01,Befund,G1D,BELEGT,GD-T06-A22-P091-F01,G1D,BELEGT,GD-T06-A22-P091-F01,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T06-A22-P091-F02,Befund,G1D,ABNAHME,GD-T06-A22-P091-F02,G1D,ABNAHME,GD-T06-A22-P091-F02,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T07-A22-P106-F02,Befund,G1D,BELEGT,GD-T07-A22-P106-F02,G1D,BELEGT,GD-T07-A22-P106-F02,Gleiche Einordnung. Beleggrenzen getrennt erhalten.
+T07-A22-P110-F02,Befund,G1D,BELEGT,GD-T07-A22-P110-F02,G1B,ABNAHME,G1B-P240,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T08-A22-P093-F01,Befund,G1D,BELEGT,GD-T08-A22-P093-F01,G2B,ABNAHME,GB-373,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
+T08-A22-P094-F02,Befund,G1D,BELEGT,GD-T08-A22-P094-F02,G1B,ABNAHME,G1B-P241,Belegte Teilwirkung erhalten. Weitergehende Zusage im Neubau prüfen.
