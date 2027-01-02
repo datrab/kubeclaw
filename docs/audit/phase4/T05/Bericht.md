@@ -165,3 +165,116 @@ func TestT05(t *testing.T){
  }
 }
 ~~~
+
+**AC-Q5-A12-P010-B02 · Zwei unabhängige Kapazitätsgrenzen.** `timeout 90s node --test t05-capacity.mts` (20,11 s) beschränkt bei T05-C-2drop die Nova-Importablage auf einen Datensatz. Am ersten Tag geht nach Speicherung die ACK-Antwort verloren. Nach Öffnen ist completed bereits passed. Wiederholung ergibt passed, ein Graph, zwei ACK-POSTs, je ein Ergebnis- und Beleg-GET. Der zweite Auftrag scheitert nach dem Abruf an DURABLE_RECORD_STORE_FULL (skills/common/plugin-runtime/foundation/observability/durable-records.ts:93–107), sein Buster-Job bleibt erhalten, kein zweites Receipt.
+
+`timeout 90s node --test t05-full.mts` (11,00 s) belegt in T05-F-14full am ersten Tag beide Buster-Quittungsplätze durch zwei vorab bestätigte Hilfsjobs bei bereits angenommenem Prüfjob. Beide Hilfsjobs gelöscht, ihre Receipts erhalten. Nach Import und auch nach erneutem Öffnen NOVA_REMOTE_DELIVERY_HTTP_400, dabei ein Nova-Graph und completed passed. Zwei POSTs, nur je ein Ergebnis- und Beleg-GET. Die beiden Belege bleiben, kein Receipt für den Prüfjob, beide Verzeichnisse vorhanden. Gesonderte direkte ACK-Gegenprobe zeigt BUSTER_DELIVERY_RECEIPT_CAPACITY_EXCEEDED (run-retention.ts:77). HTTP 400 verliert die konkrete Ursache. Die verifizierte Übernahme muss unabhängig von offenem ACK und dessen temporärer Speicherblockade erkennbar bleiben.
+
+**Bestandstests.** Nach Installation im Wurzelverzeichnis von D `timeout 90s node --test tests/verification/reliability/buster-run-retention.test.mts` 11/11 bestanden in 32,52 s. `timeout 90s node tests/verification/contracts/check-pipeline-remote-result-import.mts` meldete sieben Entscheidungen und verified-before-import. Eine frühere Ausführung mit 12 s Fenster war nicht auswertbar. Die HTTP-Proben nutzen Loopback und eine synthetische Testidentität.
+
+## E16 · Schreibbesitz und Sicherungsgrenzen
+
+Helm v3.19.0+g3d8990f mit verifizierter Prüfsumme, abweichend vom älteren Vergleich 3.22.2. Für r in nova, prism-agent, buster und n in 1, 2, 3 jeweils `timeout 12 helm template agent-$r charts/kubeclaw -n kubeclaw -f releases/values/$r.yaml -f tests/fixtures/helm/runtime-registry.yaml --set replicaCount=$n`. Deployment und claimName verglichen. Nova und Prism-Agent jeweils 1/2/3 bei unveränderten agent-nova-{config,workspace} bzw. agent-prism-{config,workspace}. Buster nur 1, für 2/3 genau ein Writer verlangt (buster-runtime-pvc.yaml:3). **Sieben Renderings und zwei Ablehnungen, keine Pods.** J06 benötigt eine durchsetzbare Grenze auch bei Abbruch. E15 ergänzend Buster ohne replicaCount-Override mit je einem leeren `--set-string busterNamespaceBroker.controller.opsMcpAccess.namespace=` bzw. `--set-string busterNamespaceBroker.controller.opsMcpAccess.releaseName=`. Beide einzeln am erwarteten required abgewiesen.
+
+In der isolierten Kopie `timeout 40 node --test scripts/tests/recover-openclaw-audit-input.test.mjs tests/verification/deployment/registry-local-storage.test.mjs`, nach fehlendem yaml und Nachladen mit Lock-Prüfsumme 4+2 bestanden (3,36 s). Keine Zielübernahme. Für jeden folgenden Pfad gilt im K-Labor dieselbe Vorbedingung. S0 mit zwei bekannten Datensätzen samt Hash, S1 direkt nach dem ersten Teil abbrechen, konkurrierende Instanz und alten Besitzer nach Rückkehr beobachten. Nur S0 auf leeres Ziel restaurieren. Ohne belegte Isolation keinen Schreibverkehr freigeben.
+
+| Bestand | Unabhängiger Leser | Rückweg und offener Nachweis |
+|---|---|---|
+| Registry | Manifest und Inhalt über Digest vor und nach Podersatz lesen. Bootstrap Z15 wählt registry:2 ohne Volume, die alternative Vorlage Z10/88 RWOP. | Vor Umschaltung alte Quelle unverändert sichern, Digest von dort wiederherstellen. GC und Serve dürfen nie parallel schreiben. Betriebsbestand unbekannt. |
+| PostgreSQL | Getrennter SQL-Leser auf leerem Ziel zählt beide Schlüssel und vergleicht Inhalte sowie referenzierte Objekte. Versionspaar explizit prüfen, pg_attver im historischen 17.12→18.6-Versuch beachten. | .incomplete verwerfen erst nach Sicherung der Diagnose. Zur alten gesperrten Quelle oder letzten geprüften Gruppe zurück, überzählige und fehlende Objekte sperren die Umschaltung. |
+| Redis | Nach AOF-Neustart ohne RDB Schlüssel, Werte, Restlaufzeit und offene Zustellung per Stream-ID vergleichen. | Altes RDB unverändert behalten, nach Abbruch frisches Verzeichnis, Digest kontrollieren, keine parallele Publikation. |
+| OpenClaw-Archiv | Originalhash und SQLite diagnostic_events vor und nach gebundenem Doctor vergleichen. Lokaler Test bestätigt Sicherung und unveränderte SQLite vor Doctor. | .recovering und Altbestand getrennt sichern, Hash vor Rücktausch prüfen. Doctor 2026.12.17 und Rücklesen nach Abbruch offen. |
+| Prism | SQL und Objektverzeichnis gemeinsam gegen unabhängige Referenzliste prüfen. Drei Tabellen allein reichen nicht. | Unvollständige Gruppe isolieren, zusammengehörige vorige Gruppe aktivieren. |
+
+### Sperren und Grössenprüfung
+
+`timeout 15 node loop05.mjs` im D-Wurzelverzeichnis. F17 exakte Grösse 836 Byte, ein Callback, ein Record. Bei 835 Byte OBSERVABILITY_REPLAY_INVALID:snapshot-size und null Aufrufe. Danach zwei Records lesbar. Die Assertion im ursprünglichen Callback kann selbst die erwartete Ablehnung erzeugen. Das Produkt schützt hier korrekt. Den separaten Zähler erhalten.
+
+AC1 nutzt echte PipelineLoop und withRunMutationLock mit zwei synthetischen Executoren. Zweiter Eintritt zunächst PIPELINE_RUN_MUTATION_LOCKED. Nach beiden stage.started wirft a, dann erhält der nächste Besitzer die Sperre und schreibt 2. Der freigegebene alte Schreiber hängt b noch an, neuer Leser sieht 2b. Keine stage.succeeded oder run-Ende. Damit ist das Zeitfenster lokal belegt. Ein tatsächlicher Adapter kann beim Herunterfahren anders warten. Kein beobachteter Schaden an Betriebsdaten.
+
+~~~js
+import fs from 'node:fs'
+import {PipelineLoop} from './skills/nova/core/execution/pipeline-loop.ts'
+import {withRunMutationLock as lock} from './skills/nova/core/execution/run-mutation.ts'
+import {FileDurableRecordStore as Store} from '@kubeclaw/plugin-foundation/observability/durable-records'
+const root=fs.mkdtempSync('/tmp/t05-l-')
+try{
+const records=maximumBytes=>new Store(root,{maximumRecords:10,maximumRecordBytes:4096,maximumBytes})
+const r=records(65536)
+await r.append('contract','one',{retained:'x'.repeat(512)})
+const size=fs.statSync(root+'/records/store.json').size
+for(const n of [size,size-1]){
+let calls=0
+console.log(n,await records(n).withRecords('contract',async x=>{calls++;return x.length}).catch(e=>e.message),calls)
+}
+await r.append('contract','two',{retained:'new original write'})
+console.log('end', (await r.read('contract')).length)
+const stages=()=>['a','b'].map(id=>({id,config:{},execution:{maxAttempts:1}}))
+const wait=Promise.withResolvers(),end=Promise.withResolvers(),key=root+'/run'
+const loop=new PipelineLoop({graph:{stages,ready:stages,activation:()=>null},options:{},maxConcurrency:2,overrides:new Set(),append:(t,x)=>console.log(t,x.stageId),flush:async()=>{},executor:{async execute(id,x){
+if(x.stageId==='a')throw Error('T05-stop')
+await wait.promise;fs.appendFileSync(key,'b');end.resolve()
+}}})
+await lock(key,async()=>{await lock(key,async()=>{}).catch(e=>console.log(e.message.split(':')[0]));return loop.run({runId:'t05'})}).catch(e=>console.log(e.message))
+await lock(key,async()=>{console.log('second');fs.writeFileSync(key,'2');wait.resolve();await end.promise;console.log(fs.readFileSync(key,'utf8'))})
+}finally{fs.rmSync(root,{recursive:true})}
+~~~
+
+`timeout 15 node lock05.mjs`. Bei TTL 0 lassen Erwerb und Erneuerung im Speicher Token 1 zu, der Dateipfad verweigert beides. Bei 30 ms und 80 ms Pause verwerfen beide den alten Besitzer bei assertCurrent. Speicher lässt direkt B mit Token 2 zu, Datei meldet RESOURCE_LOCKED bis zur Freigabe durch A, danach Token 2. Kein Empfängernachweis über zwei Hosts.
+
+~~~js
+import {MemoryResourceLockManager as M} from './skills/nova/core/effects/memory-locks.ts'
+import {FileResourceLockManager as F} from './skills/nova/core/effects/locks.ts'
+import fs from 'node:fs'
+const root=fs.mkdtempSync('/tmp/t05-lock-')
+try{
+for(const C of [M,F]) for(const op of ['acquire','renew','move']){
+const m=new C(root+'/'+op),r={type:'pipeline.run',canonicalId:'t05'}
+try{
+let a=m.acquire(r,'A',op==='acquire'?0:op==='move'?30:30000)
+if(op==='renew')a=m.renew(a.lockId,'A',0)
+console.log(C.name,op,a.fencingToken)
+if(op==='move'){await new Promise(r=>setTimeout(r,80));try{m.assertCurrent(a.lockId,'A')}catch(e){console.log(e.message.split(':')[0])}
+try{console.log('B',m.acquire(r,'B',30000).fencingToken)}catch(e){console.log(e.message.split(':')[0]);m.release(a.lockId,'A');console.log('B2',m.acquire(r,'B',30000).fencingToken)}}
+}catch(e){console.log(C.name,op,e.message.split(':')[0])}
+}
+}finally{fs.rmSync(root,{recursive:true})}
+~~~
+
+### E18 · Rücklesen und Journalwechsel
+
+`timeout 90 node --test restore05.mts` in tests/verification/reliability. Für die Wiederholung Zeilen 1–23 von buster-run-retention.test.mts unverändert vor den folgenden Block setzen. Nach Quittierung und Sammlung von A vollständige ruhende Wurzeln auf leeres Ziel kopiert. Ein verbleibender Job B mit passendem Ergebnisdigest und lesbarer test.log, eine separate Quittung A. Der Altbestand mit zwei abgeschlossenen Records wird beim Normalstart abgewiesen. Der explizite Verwerfungspfad wurde direkt nach erster Umbenennung unterbrochen, vor Rückkehr des Schreibaufrufs. Journal noch vorhanden, eine Quittung. Neuer Aufruf verarbeitet zwei Records (7066 Byte), danach zwei Quittungen, kein Journal. Weiterer Aufruf ohne Wirkung. Dies ist eine Verwerfung, kein Import alter Ergebnisse. Bestehende Quittung und Datenablage getrennt zählen. Konflikt mit abweichendem Altdigest bleibt separat zu prüfen.
+
+~~~ts
+import {FileDurableRecordStore} from '@kubeclaw/plugin-foundation/observability/durable-records'
+import {discardLegacyJournal} from '../../../skills/buster/engine/test-gates/discard-legacy-journal.ts'
+import fsp from 'node:fs/promises'
+test('T05-restore',async t=>{
+const f=fixture(t),a=await f.done('t05A'),b=await f.done('t05B')
+const old=f.root+'/old',legacy=new FileDurableRecordStore(old,f.options.recordLimits)
+for(const {job} of [a,b])await legacy.append('buster-plan-jobs',job.idempotencyKey,(await f.store.get(job.jobId)).payload)
+const file=old+'/records/store.json'
+console.log('old',JSON.parse(fs.readFileSync(file,'utf8')).records.length)
+assert.throws(()=>new FileBusterPlanJobStore(old,f.options),/LEGACY_JOURNAL_PRESENT/)
+await f.store.acknowledge(a.job.jobId,{requestDigest:a.job.requestDigest,resultDigest:a.output.result.resultDigest},now)
+await f.store.collectRetention(after(1),f.runtime,new Set())
+for(const dir of ['state','runtime'])fs.cpSync(f.root+'/'+dir,f.root+'/restored/'+dir,{recursive:true})
+const r=new FileBusterPlanJobStore(f.root+'/restored/state',f.options)
+console.log('restored',(await r.headers()).length,(await r.header(a.job.jobId)).deliveredAt, (await r.get(b.job.jobId)).payload.status.result.resultDigest===b.output.result.resultDigest,fs.readFileSync(runDirectory(f.root+'/restored/runtime',b.job.jobId)+'/test.log','utf8'))
+const orig=fsp.rename
+try{fsp.rename=async(x,y)=>{await orig(x,y);if(String(y).includes('/receipts/'))throw Error('T05-cut')}
+await assert.rejects(discardLegacyJournal(old,f.options.recordLimits,now),/T05-cut/)}finally{fsp.rename=orig}
+console.log('cut',fs.existsSync(file),fs.readdirSync(old+'/receipts').length)
+console.log(await discardLegacyJournal(old,f.options.recordLimits,now),fs.existsSync(file),fs.readdirSync(old+'/receipts').length)
+console.log(await discardLegacyJournal(old,f.options.recordLimits,now))
+})
+~~~
+### Unabhängige Rückprüfung an D
+
+- **E18 · Q2-B42 ohne Ausgangsbefund.** Node v24.24.0, `timeout 10 node --test skills/buster/engine/test-gates/tests/terminal-workspace.test.ts` (Blob b26039a9d3d75ae096d8132041efc9ca1b4bb76c, Z. 6–17) in separater D-Kopie, 1/1 PASS. Nach zwei Aufrufen drei Eingaben weg, alle sechs Nachweise bytegleich. Zweite isolierte Teilprobe `timeout 10 node b42.mjs` schreibt bei noch lesbarem repository.tar.gz mit Inhalt in zuerst T05, dann -done in workspace/evidence/late. Nach sync und close zweimal cleanupTerminalWorkspace aufgerufen. Neuer Leser sah T05-done und ENOENT für die Eingabe, beide temporären Wurzeln entfernt. terminal-workspace.ts:4–25 (60d55b5eb2259264313a92b1986d1beb86012dfd). PASS nur für die Funktion. remote-plan-service.ts:875–885 (59168adf090e64f43ce5e52a96ff14af3c02d08b) leitet Ruhe aus Abschlusszuständen und fehlenden Cleanup-Fehlern ab. Reales Ende aller Schreiber bleibt unbewiesen.
+- **E18 · Q5-R20.** Von gelöschten Daten zurück zum Receipt. In skills/buster/engine/test-gates/ liefert run-records.ts:89–94 bei fehlender Datei null. remote-plan-service.ts:210–211,665 verwendet den Receipt-Header und ignoriert dieses null. run-retention.ts:64–74 gibt bei passenden Digests auch den alten Receipt mit deliveredAt=null unverändert zurück. Selbst ein ACK-Objekt beweist daher keinen nachgeholten Import. Beim ersten Import verlangt skills/nova/core/test-gates/remote-result-import.ts:228–260 zuerst die Ergebnisdaten, andernfalls greifen Transportfehler bzw. NOVA_REMOTE_RESULT_MISSING. Bei vorhandenem lokalen Abschluss ist der Wiederholungsweg getrennt. Statische Grenze, kein nachgewiesener Netzverlust.
+- **E15.** Die Readiness scheitert mit DEMO_READY_EXPOSURE_OPERATION_UNRESOLVED an offenem Claim (cmd/buster-namespace-controller/demo-readiness.go:233–234). Rückweg über demo-readiness-lifecycle.go:94–100,164–185 zum Status-Patch und dessen GET, vor POST oder PATCH in exposure-generation.go:34–65. Dies begrenzt falsche Freigaben. Der Claim allein unterscheidet einen fehlenden Ingress von einer verlorenen Schreibantwort nicht. Für beide Varianten fehlen gekoppelte Laborzähler.
+- **E16.** scripts/postgresql-recovery.sh:105–156 verifiziert Prüfsummen, anderen Zielserver und leere DB. Das Abschlusssignal verlangt explizit Applikationsabnahme. latest vergleicht Namen unter backup-*, die .incomplete-Stufe bleibt ausserhalb. scripts/render-registry-local.mjs:22–68 prüft Mount und RWOP vor Moduswechsel, der Registry-Leser muss weiter denselben Digest öffnen können. scripts/redis-prepare-migration.sh:90–108 belegt im Code den AOF-Neustart ohne RDB im Ziel und meldet cutover=not-performed. Ein Empfänger muss zusätzlich offene Zustellungen lesen. scripts/recover-openclaw-audit-input.mjs:42–80 liest SQLite nur lesend und sichert das Original. Erst Doctor und erneute SQLite-Lektüre belegen tatsächlich migrierte Einträge. Vier getrennte Rückwege und Endleser erforderlich.
+- **E19.** charts/kubeclaw/files/ops-mcp/client.mjs:21–25 selektiert nur bei SSE die ID 1. Im JSON-Zweig kann ein Ergebnis ohne ID übernommen und bei fehlendem Ergebnis undefined aufgelöst werden. Unabhängig davon trennt skills/buster/engine/test-gates/remote-plan-http.ts:16–29,114–126 die Authentisierungswege, verweigert bei negativer Prüfung vor Übergabe. Das ersetzt keine der fünf Autorisierungsmessungen am Ziel.
+- **E20.** In skills/nova/core/telemetry/observers.ts:28,86–106 kann ein leerer Fehlertext vom failed-Versuch zum Cursor führen. observer-delivery.ts:26–37 trennt stabile Delivery von ausführungsbezogenem Schlüssel beim Operator-Provider. In skills/common/plugin-runtime/foundation/observability/durable-delivery.ts:400–424 wird der Producer-Typ einer eingehenden Quittung geprüft. Davon getrennt verwirft compact:430–436 lokal gespeicherte wahrheitswertige acknowledged-Felder auch bei falschem Datentyp. Kein Beleg einer tatsächlichen Operatorzustellung.
+- **E21.** In skills/common/plugins/openclaw-agent-observer/src/index.ts:80–94,230–234 und redis-writer.ts:221–223,281–285 endet die Rückverfolgung an einer Warnung pro Schlüssel je Instanz. Konfiguration, Hook und Redis-Art liefern keine Lauf- oder Versuchsidentität im strukturierten Warnobjekt. Für die spätere Ursache sind zusätzliche korrelierte Eingangsbelege erforderlich. Markerfreiheit, spätes Ereignis und Zugriff nach Rollenentzug bleiben ohne Belegpaar offen.
