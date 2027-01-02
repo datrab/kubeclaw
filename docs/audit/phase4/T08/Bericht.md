@@ -1,0 +1,5 @@
+# T08 · Welche Aussage trägt der Leser?
+
+Zwischenstand vom 02.01.2027. Auftrag f0c1c4f74045ee3a5eb5708f36b1b0ce6ff1f94a, Produkt D ffe5d1e2ba36d7430822a2e35890b22dbeec3bd9. Alle 3’896 Pfade der lokalen Produktkopie vor den Proben über Git-Blob-ID gegen inventory.csv geprüft. Modus L, Linux, Node 24.24.0, getrennte temporäre Verzeichnisse. Keine Live-Aktion, kein Umbau. E31 beginnt mit F1 und dem dokumentierten Bedienweg. Q3-P24 benötigt für die tatsächliche Installation einen isolierten Host, Q6-R15 für die effektive Rolle eine autorisierte Gegenprobe. Für E32 zählen Build, Quellenprüfung und gelesene Schlüssel getrennt.
+
+Für E30 nennt tests/fixtures/clawdeck/README.md Z3–13 zwei Sitzungen, einen Commit und einen Inhaltsdigest. Im D-Inventar ist dies der einzige Pfad unter tests/fixtures/clawdeck/. Kein bundle-export.json. Die Importprüfung endet vor dem ersten Datensatz. Weder die Ablehnung eines abweichenden Commits noch die eines abweichenden Inhalts lässt sich hieraus ableiten. Die lokalen Leser werden getrennt geprüft.
