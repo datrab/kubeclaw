@@ -1,0 +1,328 @@
+quellgruppe,quellschluessel,pruefung_id,erkenntnis_id,entscheidungsbedarf,begruendung
+Befund,T08-A22-P002-F01,GD-T08-A22-P002-F01,D5,ABNAHME,Neuaufnahme als v2 freigeben und vorab lokal validieren
+Befund,T08-A22-P002-F02,GD-T08-A22-P002-F02,D2,ABNAHME,"Paar zunächst separat erzeugen, prüfen und gemeinsam übernehmen"
+Befund,T02-A22-P004-F01,GD-T02-A22-P004-F01,D5,ABNAHME,Aktuelle Vertragsquelle zuordnen
+Befund,T02-A22-P004-F02,GD-T02-A22-P004-F02,D5,ABNAHME,Stabilen Fehlercode auswerten
+Befund,T02-A22-P004-F03,GD-T02-A22-P004-F03,D6,ABNAHME,Gesamtfrist und sichere Abbruchdiagnose
+Befund,T02-A22-P004-F04,GD-T02-A22-P004-F04,D1,ABNAHME,Erwartete Mindestmenge im Pflichtprofil prüfen
+Befund,T02-A22-P004-F05,GD-T02-A22-P004-F05,D5,ABNAHME,Vertrag mit Deklaration abgleichen
+Befund,T02-A22-P004-F06,GD-T02-A22-P004-F06,D5,ABNAHME,Pins und NPM-Verweise gegen D verifizieren
+Befund,T09-A22-P005-F01,GD-T09-A22-P005-F01,D1,ABNAHME,Fallmenge vor Erfolg validieren
+Befund,T09-A22-P005-F02,GD-T09-A22-P005-F02,D3,ABNAHME,Zuweisungen binden und Werkzeugfehler getrennt melden
+Befund,T09-A22-P005-F03,GD-T09-A22-P005-F03,D6,ABNAHME,Regulär zurückkehren und Fristen setzen
+Befund,T09-A22-P005-F04,GD-T09-A22-P005-F04,D1,ABNAHME,Je Profil Mindestressourcen und Parserfehler prüfen
+Befund,T09-A22-P006-F01,GD-T09-A22-P006-F01,D5,ABNAHME,Feldidentitäten fachlich abgleichen
+Befund,T09-A22-P006-F02,GD-T09-A22-P006-F02,D2,ABNAHME,Inputs und Renderer binden
+Befund,T09-A22-P006-F03,GD-T09-A22-P006-F03,D6,ABNAHME,Lokale Zeitgrenze setzen
+Befund,T10-A22-P007-F01,GD-T10-A22-P007-F01,D5,ABNAHME,Verbleibende Leser und Aufrufer prüfen und die betroffenen Negativfälle an den zuständigen Leser übertragen
+Befund,T10-A22-P007-F02,GD-T10-A22-P007-F02,D1,ABNAHME,reportAdapters in die Vollständigkeitsprüfung und die entsprechende Regression aufnehmen
+Befund,T10-A22-P007-F03,GD-T10-A22-P007-F03,D1,ABNAHME,Leere Gruppen vor der Schleife kennzeichnen und die Zahl ausgeführter Prüfungen melden
+Befund,Q002,GD-Q002,D5,BELEGT,"Die Phasenreihenfolge samt Produktionsquittung übernehmen. Der Generator liest selbst JSON, eine Markdown-Erzeugung ersetzt keine Zustandsquelle."
+Befund,T05-A22-P008-F01,GD-T05-A22-P008-F01,D1,ABNAHME,Istlänge mit positiver Sollmenge vergleichen
+Befund,T05-A22-P008-F02,GD-T05-A22-P008-F02,D1,ABNAHME,Fehlende Auswahl kennzeichnen und Pflichtaufruf ablehnen
+Befund,T05-A22-P008-F03,GD-T05-A22-P008-F03,D1,ABNAHME,Operationen und Varianten prüfen und zählen
+Befund,S6-R5-B01,GD-S6-R5-B01,D6,ABNAHME,Frist und bestätigtes Prozessende verlangen
+Befund,T08-A22-P009-F01,GD-T08-A22-P009-F01,D1,ABNAHME,Reale Auswahl separat mit der erwarteten Menge vergleichen
+Befund,T03-A22-P010-F01,GD-T03-A22-P010-F01,D6,ABNAHME,Kindfristen und eigene Timeout-Diagnose setzen
+Befund,S6-R5-A02,GD-S6-R5-A02,D4,ABNAHME,Eingabe vor Änderung und konkrete Ablehnung belegen
+Befund,S6-R5-A03,GD-S6-R5-A03,D5,ABNAHME,Vollständige Basissätze je Leser versionieren
+Befund,T10-A22-P013-F01,GD-T10-A22-P013-F01,D5,ABNAHME,Zeugenhistorie isolieren und aktuelle Ablehnung ausdrücklich prüfen
+Befund,T10-A22-P014-F01,GD-T10-A22-P014-F01,D1,ABNAHME,Go-JSON pro gefordertem Namen auswerten und Skip getrennt ausweisen
+Befund,T01-A22-P015-F01,GD-T01-A22-P015-F01,D4,ABNAHME,Direkte Properties und Erweiterungsregeln der Spec strukturiert prüfen
+Befund,T01-A22-P015-F02,GD-T01-A22-P015-F02,D5,ABNAHME,Pins an D angleichen und Herkunft getrennt belegen
+Befund,T01-A22-P015-F03,GD-T01-A22-P015-F03,D3,ABNAHME,Startfehler vor Auswertung der Deskriptoren melden
+Befund,S6-R5-A01,GD-S6-R5-A01,D5,ABNAHME,Öffentlichen Lease-Vertrag mit Fehlerprobe testen
+Befund,T06-A22-P016-F01,GD-T06-A22-P016-F01,D6,ABNAHME,Frist und Archivdiagnose einführen
+Befund,T08-A22-P020-F01,GD-T08-A22-P020-F01,D4,ABNAHME,Gemeinsame nil-Bedingung und Ergebnis kontrollieren
+Befund,T08-A22-P020-F02,GD-T08-A22-P020-F02,D1,ABNAHME,Erforderlichen Quelllauf getrennt ausweisen
+Befund,T02-A22-P021-F01,GD-T02-A22-P021-F01,D1,ABNAHME,Pflichtprofil mit Ledger und expliziter Skip-Bilanz
+Befund,T05-A22-P022-F01,GD-T05-A22-P022-F01,D4,ABNAHME,Fünf getrennte Marker einsetzen
+Befund,Q041,GD-Q041,D6,ABNAHME,Zeitgrenze und externe Bereinigung prüfen
+Befund,T10-A22-P023-F01,GD-T10-A22-P023-F01,D5,ABNAHME,Aktuelle und historische Verwendungsfälle mit je zugehörigen Originaleingaben prüfen
+Befund,T06-A22-P024-F01,GD-T06-A22-P024-F01,D5,ABNAHME,Historische und aktuelle Autorität trennen
+Befund,T06-A22-P024-F02,GD-T06-A22-P024-F02,D1,ABNAHME,node:test und separate Soll-IDs
+Befund,T06-A22-P024-F03,GD-T06-A22-P024-F03,D6,ABNAHME,Kindprozesse mit Restfrist starten
+Befund,T04-A22-P025-F01,GD-T04-A22-P025-F01,D5,ABNAHME,Aktive Verbraucher bestimmen und passende gültige Kontrollbasis je Zweck verlangen
+Befund,T04-A22-P026-F01,GD-T04-A22-P026-F01,D5,ABNAHME,Eigentümer und Toolchain vor Erneuerung der Pins prüfen
+Befund,T04-A22-P026-F02,GD-T04-A22-P026-F02,D5,ABNAHME,Zweck an aktive Aufrufe binden und alte Fixtures explizit trennen
+Befund,T06-A22-P027-F01,GD-T06-A22-P027-F01,D5,ABNAHME,Reader-Daten als Eingabe verwenden
+Befund,T06-A22-P027-F02,GD-T06-A22-P027-F02,D1,ABNAHME,Sollseiten unabhängig vergleichen
+Befund,T06-A22-P027-F03,GD-T06-A22-P027-F03,D6,ABNAHME,Gesamtfrist mit Kindbereinigung
+Befund,T04-A22-P028-F01,GD-T04-A22-P028-F01,D4,ABNAHME,Optimierung verweigern oder explizite Prüfungen und unabhängige Sollmenge verwenden
+Befund,T04-A22-P028-F02,GD-T04-A22-P028-F02,D6,ABNAHME,Begrenzte Fristen und Abbruchdiagnose je Operation
+Befund,T10-A22-P029-F01,GD-T10-A22-P029-F01,D4,ABNAHME,Optimierung am Einstieg ausschliessen und eine Abschlusszahl aus ausgeführten Fällen bilden
+Befund,T04-A22-P030-F01,GD-T04-A22-P030-F01,D5,ABNAHME,Gültigen Ausgangsfall und konkrete Ablehnungsgründe fordern
+Befund,T04-A22-P030-F02,GD-T04-A22-P030-F02,D4,ABNAHME,Geordnete Rückgabe fachlich vergleichen
+Befund,T10-A22-P031-F01,GD-T10-A22-P031-F01,D1,ABNAHME,Den echten Launcher samt Empfängervertrag gemeinsam mit P049 in die Ausgangslage aufnehmen
+Befund,T09-A22-P032-F01,GD-T09-A22-P032-F01,D5,ABNAHME,Operation vor Aktualisierung qualifizieren
+Befund,T01-A22-P033-F01,GD-T01-A22-P033-F01,D5,ABNAHME,Eindeutigen Sink vor Zugriff mit Pfad und Trefferzahl prüfen
+Befund,T05-A22-P034-F01,GD-T05-A22-P034-F01,D5,ABNAHME,Fixture und Erwartung an denselben Pfadvertrag binden
+Befund,T03-A22-P035-F01,GD-T03-A22-P035-F01,D6,ABNAHME,Vorbereitung zentral wiederverwenden und tatsächlichen Helfer beobachten
+Befund,T06-A22-P036-F01,GD-T06-A22-P036-F01,D6,ABNAHME,Gesamtfrist und Profil im Fehlerfall
+Befund,T05-A22-P037-F01,GD-T05-A22-P037-F01,D4,ABNAHME,API-Version durchreichen und negativ prüfen
+Befund,T06-A22-P038-F01,GD-T06-A22-P038-F01,D5,ABNAHME,Rezepte unabhängig beurteilen und Vorprüfung trennen
+Befund,T06-A22-P038-F02,GD-T06-A22-P038-F02,D5,ABNAHME,fileURLToPath und os.tmpdir einsetzen
+Befund,T02-A22-P039-F01,GD-T02-A22-P039-F01,D1,ABNAHME,Nichtleere Quelle und Gegenprobe fordern
+Befund,T08-A22-P040-F01,GD-T08-A22-P040-F01,D3,ABNAHME,Einzelfehler mit sonst gültiger Hülle und erwarteter Diagnose prüfen
+Befund,T08-A22-P040-F02,GD-T08-A22-P040-F02,D4,ABNAHME,Mindestens die benötigte Struktur vor Ableitung prüfen
+Befund,T08-A22-P040-F03,GD-T08-A22-P040-F03,D6,ABNAHME,Frist mit eigener Timeoutdiagnose
+Befund,T05-A22-P041-F01,GD-T05-A22-P041-F01,D1,ABNAHME,Je Eintrag nichtleere Belege fordern
+Befund,T09-A22-P042-F01,GD-T09-A22-P042-F01,D2,ABNAHME,Operation und erwartete Identitätsmenge prüfen
+Befund,T09-A22-P042-F02,GD-T09-A22-P042-F02,D6,ABNAHME,Zeitgrenzen pro Operation festlegen
+Befund,T02-A22-P043-F01,GD-T02-A22-P043-F01,D5,ABNAHME,Rezept anhand wirksamer Quelle prüfen und Discovery wiederholen
+Befund,T04-A22-P044-F01,GD-T04-A22-P044-F01,D5,ABNAHME,Gültige Baseline nachweisen und Ablehnung je Ursache prüfen
+Befund,T07-A22-P045-F01,GD-T07-A22-P045-F01,D5,ABNAHME,Aktuellen Besitzer abbilden und Erfolg getrennt von Meldung prüfen
+Befund,T07-A22-P045-F02,GD-T07-A22-P045-F02,D6,ABNAHME,Lokales Limit und Diagnose pro Fall ergänzen
+Befund,T06-A22-P046-F01,GD-T06-A22-P046-F01,D2,ABNAHME,Revision binden und CLI-Zeitlimit setzen
+Befund,T01-A22-P047-F01,GD-T01-A22-P047-F01,D4,ABNAHME,Effektive use-Werte jedes Projekts mitprüfen und Konfigurationstest präzise benennen
+Befund,T07-A22-P048-F01,GD-T07-A22-P048-F01,D1,ABNAHME,Zahl je Kind berichten und gegen vereinbartes Profil prüfen
+Befund,T07-A22-P048-F02,GD-T07-A22-P048-F02,D6,ABNAHME,Zeitbudget und Fehler je Werkzeug setzen
+Befund,T10-A22-P049-F01,GD-T10-A22-P049-F01,D5,ABNAHME,Aktuelle versionierte Leserzuordnung getrennt von den vier Extraktionspaaren prüfen
+Befund,T09-A22-P050-F01,GD-T09-A22-P050-F01,D6,ABNAHME,Variante und Versuch ausgeben und Fixture begrenzen
+Befund,T09-A22-P051-F01,GD-T09-A22-P051-F01,D6,ABNAHME,t.after zum Löschen und Frist für IPC
+Befund,T08-A22-P055-F01,GD-T08-A22-P055-F01,D4,ABNAHME,Strukturierte Felder abgleichen
+Befund,T08-A22-P055-F02,GD-T08-A22-P055-F02,D4,ABNAHME,Aussage pro konkretem Receiver kontrollieren
+Befund,T08-A22-P055-F03,GD-T08-A22-P055-F03,D6,ABNAHME,Frist und Fehlermeldung ergänzen
+Befund,T08-A22-P056-F01,GD-T08-A22-P056-F01,D4,ABNAHME,Zulässige IDs und Ordnung spezifizieren
+Befund,T08-A22-P056-F02,GD-T08-A22-P056-F02,D6,ABNAHME,Begrenzten Aufruf verwenden
+Befund,T08-A22-P056-F03,GD-T08-A22-P056-F03,D4,ABNAHME,Separaten inhaltlichen Berichtstest ergänzen
+Befund,T06-A22-P057-F01,GD-T06-A22-P057-F01,D6,ABNAHME,Kindlauf begrenzen und Signal melden
+Befund,T10-A22-P058-F01,GD-T10-A22-P058-F01,D1,ABNAHME,Mindestens einen gültigen Kontext je Kind und eine konkrete Zuordnung je Pflichtpfad verlangen
+Befund,T02-A22-P059-F01,GD-T02-A22-P059-F01,D5,ABNAHME,Einzeldeltas verifizieren und Profiltest wiederholen
+Befund,T02-A22-P059-F02,GD-T02-A22-P059-F02,D4,ABNAHME,Feste Kind-Pfad-Menge verwenden
+Befund,T09-A22-P060-F01,GD-T09-A22-P060-F01,D1,ABNAHME,Fallstatus auswerten
+Befund,T09-A22-P060-F02,GD-T09-A22-P060-F02,D6,ABNAHME,Testverantwortung klären und Fristen setzen
+Befund,T07-A22-P061-F01,GD-T07-A22-P061-F01,D5,ABNAHME,Heute aktive Ausnahmen und Migrationsabnahme nennen
+Befund,T08-A22-P062-F01,GD-T08-A22-P062-F01,D5,ABNAHME,Test auf gültigen fachlichen Leser umstellen oder Ablösung dokumentieren
+Befund,T08-A22-P062-F02,GD-T08-A22-P062-F02,D1,ABNAHME,Gültige Zusagen zuordnen und Testauswahl prüfen
+Befund,T08-A22-P062-F03,GD-T08-A22-P062-F03,D6,ABNAHME,Begrenzte Aufrufe mit Kommando und Phase
+Befund,T10-A22-P064-F01,GD-T10-A22-P064-F01,D5,ABNAHME,"Seitenzuordnung klären, Empfänger fachlich requalifizieren und isolierten Vektorvergleich separat registrieren"
+Befund,T08-A22-P065-F01,GD-T08-A22-P065-F01,D3,ABNAHME,Modus vor Journalarbeit prüfen
+Befund,T08-A22-P065-F02,GD-T08-A22-P065-F02,D4,ABNAHME,Ready-Zeile mit Frist und Exit-Race prüfen
+Befund,T06-A22-P066-F01,GD-T06-A22-P066-F01,D4,ABNAHME,Bis LF mit Fehlergrund lesen
+Befund,T06-A22-P066-F02,GD-T06-A22-P066-F02,D6,ABNAHME,Deadline an Kind und Reader propagieren
+Befund,T07-A22-P067-F01,GD-T07-A22-P067-F01,D1,ABNAHME,Beide Pfade genau einmal vor der Materialisierung verlangen
+Befund,T07-A22-P068-F01,GD-T07-A22-P068-F01,D6,ABNAHME,Timeout und sichere Stage-/Versuchsdiagnose ergänzen
+Befund,T03-A22-P069-F01,GD-T03-A22-P069-F01,D5,ABNAHME,Bezug und Exportprüfung am README verankern
+Befund,T07-A22-P070-F01,GD-T07-A22-P070-F01,D4,ABNAHME,Ziel und beide Schlüssel im Buster-Container abgleichen
+Befund,T04-A22-P071-F01,GD-T04-A22-P071-F01,D3,ABNAHME,"Form und Operation prüfen, unerwartete Fehler getrennt zurückgeben"
+Befund,T04-A22-P071-F02,GD-T04-A22-P071-F02,D6,ABNAHME,Frist und geordneten Abbruch mit sicherer Diagnose vereinbaren
+Befund,T04-A22-P071-F03,GD-T04-A22-P071-F03,D5,ABNAHME,"Tabelle und Quellbezug aktualisieren, Test auf das direkte Profil begrenzen"
+Befund,T01-A22-P072-F01,GD-T01-A22-P072-F01,D4,ABNAHME,Explizite erwartete Altwerte prüfen und gewollte Skip-Differenz erhalten
+Befund,T01-A22-P073-F01,GD-T01-A22-P073-F01,D2,ABNAHME,C L313–324 auf geparste identity.runId und neuen Eintrag begrenzen
+Befund,T02-A22-P074-F01,GD-T02-A22-P074-F01,D3,ABNAHME,Kindursache begrenzt mit Run und Phase ausgeben
+Befund,T02-A22-P074-F02,GD-T02-A22-P074-F02,D6,ABNAHME,mkdtemp erst im Elternzweig aufrufen
+Befund,T02-A22-P075-F01,GD-T02-A22-P075-F01,D3,ABNAHME,Pfad und beide Digests melden
+Befund,T06-A22-P076-F01,GD-T06-A22-P076-F01,D1,ABNAHME,Genau drei erwartete Namen und Version vorab prüfen
+Befund,S6-R5-B02,GD-S6-R5-B02,D2,BELEGT,Persistierte Wirkung vor erneutem Versuch abgleichen
+Befund,T03-A22-P078-F01,GD-T03-A22-P078-F01,D2,ABNAHME,Genau einen Stage-Datensatz je Versuch verlangen
+Befund,T03-A22-P079-F01,GD-T03-A22-P079-F01,D1,ABNAHME,Eindeutige Sollpaare mit Manifest vergleichen
+Befund,T09-A22-P080-F01,GD-T09-A22-P080-F01,D5,ABNAHME,Fixture teilen und Soll unabhängig prüfen
+Befund,T07-A22-P081-F01,GD-T07-A22-P081-F01,D1,ABNAHME,Drei Dateien gemeinsam aufrufen und reale Fälle kontrollieren
+Befund,T07-A22-P081-F02,GD-T07-A22-P081-F02,D6,ABNAHME,Begrenzte Frist mit Kindstatus und bereinigtem Fixture vorsehen
+Befund,T01-A22-P082-F01,GD-T01-A22-P082-F01,D5,ABNAHME,Aktive Einstiegskommandos nach Verbraucherinventur vereinheitlichen
+Befund,T01-A22-P082-F02,GD-T01-A22-P082-F02,D1,ABNAHME,Auch Application aus apps/applications.yaml prüfen
+Befund,T02-A22-P083-F01,GD-T02-A22-P083-F01,D5,ABNAHME,Aktuelle Quelle anbinden und Abschnitte trennen
+Befund,T02-A22-P083-F02,GD-T02-A22-P083-F02,D5,ABNAHME,Gültige Abnahmedaten festlegen und Kette durchspielen
+Befund,T02-A22-P083-F03,GD-T02-A22-P083-F03,D1,ABNAHME,Mindestfall und unabhängige ID-Liste verlangen
+Befund,T04-A22-P084-F01,GD-T04-A22-P084-F01,D1,ABNAHME,ID-Menge und tatsächliche Sollzahl sowie Ergebnis und Revision verlangen
+Befund,T04-A22-P084-F02,GD-T04-A22-P084-F02,D2,ABNAHME,Plan- und Run-ID sowie Menge und Endversuch je Knoten prüfen
+Befund,T04-A22-P084-F03,GD-T04-A22-P084-F03,D6,ABNAHME,"Start und kompletten Ablauf mit finally absichern, Manifestabruf begrenzen"
+Befund,T01-A22-P085-F01,GD-T01-A22-P085-F01,D5,BELEGT,Alle fünf aktiven Einstiege benötigen eine erreichbare Basis und eine gezielte Fehlvariante. Ohne Start bleibt die Providerwirkung offen.
+Befund,T01-A22-P085-F02,GD-T01-A22-P085-F02,D1,ABNAHME,Pflichtfälle und IDs unabhängig abgleichen
+Befund,T01-A22-P085-F03,GD-T01-A22-P085-F03,D6,ABNAHME,Ressourcen direkt nach Anlage mit finally schützen
+Befund,T01-A22-P085-F04,GD-T01-A22-P085-F04,D4,ABNAHME,Art der Prüfung im JSON ausweisen
+Befund,T03-A22-P086-F01,GD-T03-A22-P086-F01,D1,ABNAHME,Versionierte Sollmengen und Zuordnungen an gemeinsamer Quelle prüfen
+Befund,T03-A22-P086-F02,GD-T03-A22-P086-F02,D4,ABNAHME,Widerspruch und leere Pflichtfälle bis Finalizer testen
+Befund,T03-A22-P086-F03,GD-T03-A22-P086-F03,D6,ABNAHME,Eigenen Testbaum in finally entfernen
+Befund,T03-A22-P086-F04,GD-T03-A22-P086-F04,D6,BELEGT,Nur bestätigte Abwesenheit als Abbau werten. Fehlgeschlagener Lookup lässt den Zustand unbekannt.
+Befund,T04-A22-P087-F01,GD-T04-A22-P087-F01,D5,ABNAHME,"Frühe Ablehnung und Abwesenheit separat prüfen, Fälle unabhängig aufbauen"
+Befund,T04-A22-P087-F02,GD-T04-A22-P087-F02,D1,ABNAHME,Alle Pflichttools und die Fehlersumme prüfen
+Befund,T04-A22-P087-F03,GD-T04-A22-P087-F03,D2,ABNAHME,Einen Versuch samt Evidenz positiv zuordnen und Fremdrun abweisen
+Befund,T10-A22-P088-F01,GD-T10-A22-P088-F01,D5,ABNAHME,"Aktive Nachfolger bestimmen und Verbraucher samt Eingangstest gemeinsam migrieren, historischen Check erst nach Klärung aussondern"
+Befund,T10-A22-P088-F02,GD-T10-A22-P088-F02,D4,ABNAHME,Historische Felder gegen versionierte Erwartung einschliesslich bekannter TAP-Abweichung abgleichen
+Befund,T07-A22-P089-F01,GD-T07-A22-P089-F01,D5,ABNAHME,Verbindliche Testdaten beim Test versionieren und Q002 getrennt abgleichen
+Befund,T07-A22-P089-F02,GD-T07-A22-P089-F02,D1,ABNAHME,Profile aus P070 verwenden und Wirkung prüfen
+Befund,T07-A22-P089-F03,GD-T07-A22-P089-F03,D1,ABNAHME,Aus gezählten Fall-IDs ableiten
+Befund,T07-A22-P089-F04,GD-T07-A22-P089-F04,D6,ABNAHME,Workspace in finally entfernen
+Befund,T07-A22-P089-F05,GD-T07-A22-P089-F05,D1,ABNAHME,Externe Soll-ID-Menge vergleichen
+Befund,T05-A22-P090-F01,GD-T05-A22-P090-F01,D5,BELEGT,"Aktuelle AC bis zur Assertion verfolgen. Fehlende Architekturquellen als unerreichten Start ausweisen, alte Referenzen getrennt archivieren."
+Befund,T05-A22-P090-F02,GD-T05-A22-P090-F02,D1,ABNAHME,Pflicht-ID prüfen und Summen berechnen
+Befund,T05-A22-P090-F03,GD-T05-A22-P090-F03,D6,ABNAHME,Daten in die Prüfung einbinden oder nach Verbraucherabgleich weglassen
+Befund,T06-A22-P091-F01,GD-T06-A22-P091-F01,D5,BELEGT,Jede Ausführungsart muss vom frischen Checkout bis zu ihrer ersten Assertion gelangen. Fehlende Quelle bleibt eine Startblockade.
+Befund,T06-A22-P091-F02,GD-T06-A22-P091-F02,D1,ABNAHME,Leere Gesamtmenge und leere Visual-Belege separat sperren. Unit verlangt pro vorhandenem Eintrag bereits einen Pfad.
+Befund,T06-A22-P091-F03,GD-T06-A22-P091-F03,D6,ABNAHME,finally mit eigenem Cleanup
+Befund,T05-A22-P092-F01,GD-T05-A22-P092-F01,D5,BELEGT,Für beide v4-Konsumenten gültigen Bericht und abgelehnte Fremdbindung prüfen. Ein alter Aufruf sagt nichts über die erreichte Berichtsqualität.
+Befund,T05-A22-P092-F02,GD-T05-A22-P092-F02,D5,BELEGT,Providerzuordnung und erzeugte Inventarsicht separat abnehmen. Ein reproduzierbares Inventar liefert noch keine fachliche Freigabe.
+Befund,T05-A22-P092-F03,GD-T05-A22-P092-F03,D6,ABNAHME,Temporärwurzel ausschliesslich im Elternzweig erzeugen und Kinder bei Fehler bis zum Ende begleiten
+Befund,T08-A22-P093-F01,GD-T08-A22-P093-F01,D5,BELEGT,Genehmigte globale IDs vor und nach Aktivierung vergleichen. Die Zählabweichung belegt keinen tatsächlichen Aktivierungsfehler.
+Befund,T08-A22-P093-F02,GD-T08-A22-P093-F02,D4,ABNAHME,"Status und Aktion gemeinsam prüfen, Artefakt lesen und gegen Eingabe prüfen"
+Befund,T08-A22-P093-F03,GD-T08-A22-P093-F03,D1,ABNAHME,Externe Pflichtmenge und eindeutige IDs vor Erfolg abgleichen
+Befund,T08-A22-P093-F04,GD-T08-A22-P093-F04,D6,ABNAHME,Abbau und Löschen mit gestaffeltem finally sichern
+Befund,T08-A22-P094-F01,GD-T08-A22-P094-F01,D4,ABNAHME,Design-Stage über ID suchen und öffentliche Bindung abgleichen
+Befund,T08-A22-P094-F02,GD-T08-A22-P094-F02,D3,BELEGT,Nur reguläres Ende mit erwartetem Compilerfehler und ohne Ausgabe bestätigt die Ablehnung. Timeout sperrt die Aussage.
+Befund,T08-A22-P094-F03,GD-T08-A22-P094-F03,D3,ABNAHME,Alle Ablehnungen nach zulässigem Konfliktgrund prüfen
+Befund,T08-A22-P094-F04,GD-T08-A22-P094-F04,D6,ABNAHME,"Rendezvous und Nachweis der Schreibfolge, Abbau im finally"
+Befund,T01-A22-P095-F01,GD-T01-A22-P095-F01,D1,ABNAHME,Manifesttyp und erwartete Registrierungen gegen die Rollenquelle abgleichen
+Befund,T01-A22-P095-F02,GD-T01-A22-P095-F02,D1,ABNAHME,Prism ergänzen oder Abdeckungszusage in P082 eingrenzen
+Befund,T01-A22-P095-F03,GD-T01-A22-P095-F03,D3,ABNAHME,Timeout sowie tatsächlichen Start und eindeutige Fehlerursachen prüfen
+Befund,T06-A22-P096-F01,GD-T06-A22-P096-F01,D3,ABNAHME,"IMPROVE Spawnfehler und Signal ausschliessen, Status 1 und erwartete strukturierte Validierungsursache verlangen"
+Befund,T06-A22-P096-F02,GD-T06-A22-P096-F02,D5,ABNAHME,Beide Matrixzweige prüfen und Receipt-Test abtrennen
+Befund,T04-A22-P097-F01,GD-T04-A22-P097-F01,D6,ABNAHME,"Aufbau mit Fehler-Cleanup schützen und Git-Status, Ursache und Zeitgrenze ergänzen."
+Befund,T05-A22-P098-F01,GD-T05-A22-P098-F01,D1,ABNAHME,Rendern und Schemaauswertung je versprochenem Manifest ausweisen. Ohne Werkzeug ist nur die Teilprüfung belegt.
+Befund,T05-A22-P098-F02,GD-T05-A22-P098-F02,D6,ABNAHME,Eigenen temporären Ordner in finally entfernen
+Befund,T05-A22-P099-F01,GD-T05-A22-P099-F01,D1,ABNAHME,Namen gegen Sollmenge prüfen und abgeschlossene Vergleiche zählen
+Befund,S1-A21-P008-F02,GD-S1-A21-P008-F02,D4,ABNAHME,Eine explizit abweichende Herkunft wählen
+Befund,T09-A22-P100-F01,GD-T09-A22-P100-F01,D4,ABNAHME,Erwartung vor Aufruf tief kopieren
+Befund,T06-A22-P101-F01,GD-T06-A22-P101-F01,D6,ABNAHME,IMPROVE pro Lauf eigenen Netzraum verwenden oder Port-Test serialisieren und Bindefehler im Resultat ausweisen
+Befund,S6-R6-F02,GD-S6-R6-F02,D6,ABNAHME,Konkrete Versionspaare vor Migration abnehmen
+Befund,T08-A22-P102-F01,GD-T08-A22-P102-F01,D4,ABNAHME,Beide Positionen und fehlende Ausgabe bei Abbruch prüfen
+Befund,T08-A22-P102-F02,GD-T08-A22-P102-F02,D3,ABNAHME,Fehler und Signal ausschliessen und Diagnose prüfen
+Befund,S5-A19-P021-F01,GD-S5-A19-P021-F01,D2,ABNAHME,Identische Quelle kopieren und abweichende Herkunft getrennt prüfen
+Befund,T01-A22-P103-F01,GD-T01-A22-P103-F01,D4,ABNAHME,Beide Indizes auf Existenz prüfen und Verhaltensprobe erhalten
+Befund,T01-A22-P103-F02,GD-T01-A22-P103-F02,D4,ABNAHME,Explizite Prüfungen statt assert für Abnahmeskript
+Befund,T01-A22-P103-F03,GD-T01-A22-P103-F03,D3,ABNAHME,Diagnosen im Quellmodul und Assertions differenzieren
+Befund,T01-A22-P103-F04,GD-T01-A22-P103-F04,D6,ABNAHME,Aktive Worker anhand Ereignisfolge und Referenz zählen
+Befund,T04-A22-P104-F01,GD-T04-A22-P104-F01,D1,ABNAHME,"Im zuständigen Job explizit auswählen und mit Sollmenge prüfen, vorhandene externe Abdeckung zuvor abgleichen."
+Befund,T02-A22-P105-F01,GD-T02-A22-P105-F01,D4,ABNAHME,Alle Zeilen bis ROLLBACK exakt vergleichen
+Befund,T07-A22-P106-F01,GD-T07-A22-P106-F01,D5,ABNAHME,"Operator nutzt approvalDecisionPath, unabhängiges Testorakel ergänzen"
+Befund,T07-A22-P106-F02,GD-T07-A22-P106-F02,D1,BELEGT,Erwartete Matrixzellen vorab bestimmen. Die zwei Smoke-Materialisierungen belegen keinen Pipelinefall.
+Befund,T07-A22-P106-F03,GD-T07-A22-P106-F03,D4,ABNAHME,Rohbytes zählen und streamend dekodieren
+Befund,T07-A22-P106-F04,GD-T07-A22-P106-F04,D6,ABNAHME,Nur selbst angelegte Testverzeichnisse nach Auswertung entfernen
+Befund,T01-A22-P107-F01,GD-T01-A22-P107-F01,D2,BELEGT,"Wiederverwendung an Einzelchecks und Run binden. Frische Ableitung erkennt den Fehler, die leere explizite Liste darf ihn nicht überstimmen."
+Befund,T01-A22-P107-F02,GD-T01-A22-P107-F02,D2,BELEGT,Nur eigener nichtterminaler Zwischenstand berechtigt zur Wiederaufnahme. Fehlender Architekturbeleg bleibt ein eigener Ablehnungsgrund.
+Befund,T01-A22-P107-F03,GD-T01-A22-P107-F03,D5,ABNAHME,Katalog vereinen und aktive Hooks testen
+Befund,T01-A22-P107-F04,GD-T01-A22-P107-F04,D1,ABNAHME,Auswahl und Ausführung getrennt zählen
+Befund,Q015,GD-Q015,D4,BELEGT,Für dieselbe YAML-Bedeutung in beiden Pfaden identischen Marker und Port verlangen. Eine Textprobe reicht nicht.
+Befund,T09-A22-P108-F01,GD-T09-A22-P108-F01,D2,ABNAHME,Eindeutigkeit und Entscheidung prüfen
+Befund,T09-A22-P108-F02,GD-T09-A22-P108-F02,D2,ABNAHME,Frische Wurzel pro Versuch mit Abbau
+Befund,T06-A22-P109-F01,GD-T06-A22-P109-F01,D1,ABNAHME,"REFACTOR eine gemeinsame Assertion auf Run, vollständige eindeutige Plan-IDs und Terminalzustand mit fehlenden IDs in der Diagnose"
+Befund,T07-A22-P110-F01,GD-T07-A22-P110-F01,D2,ABNAHME,Existierende abweichende Bindung ablehnen oder eindeutig als später zu binden kennzeichnen
+Befund,T07-A22-P110-F02,GD-T07-A22-P110-F02,D2,BELEGT,Run aus dem Auftrag mit Workspace und Fehlerbericht vergleichen. Ein intern konsistenter Fremdbericht muss scheitern.
+Befund,T07-A22-P110-F03,GD-T07-A22-P110-F03,D2,ABNAHME,Bei vereinbartem identischem Werkzeug Start und Ende darauf prüfen
+Befund,T03-A22-P111-F01,GD-T03-A22-P111-F01,D6,BELEGT,"Erwarteten Git-Fehler anerkennen, zusätzliche Abbaufehler sperren trotzdem. Branch und Blocker unabhängig rücklesen."
+Befund,T03-A22-P111-F02,GD-T03-A22-P111-F02,D2,ABNAHME,Run-ID und exklusive Ablage vor Kopie
+Befund,T03-A22-P111-F03,GD-T03-A22-P111-F03,D6,ABNAHME,Simulation getrennt vom tatsächlich beobachteten Signal beurteilen
+Befund,T03-A22-P111-F04,GD-T03-A22-P111-F04,D5,ABNAHME,"pathToFileURL, fileURLToPath und native Vergleiche nutzen"
+Befund,T03-A22-P111-F05,GD-T03-A22-P111-F05,D1,ABNAHME,Fehlende und leere CLI-Werte vor Auflösung ablehnen
+Befund,T03-A22-P111-F06,GD-T03-A22-P111-F06,D5,ABNAHME,Direkte Befehle und gemessene Flächen dokumentieren
+Befund,Q007,GD-Q007,D3,ABNAHME,"Bei A/B und B/A muss dasselbe fehlerhafte Modul Ziel bleiben. Die Deklaration schwankt, ein tatsächlicher Fehlversand ist offen."
+Befund,T02-A22-P112-F01,GD-T02-A22-P112-F01,D2,BELEGT,"Kindprozess und berichtete Fall-ID, Status und Exit müssen übereinstimmen. Echtes Exit null allein reicht nicht."
+Befund,T02-A22-P112-F02,GD-T02-A22-P112-F02,D1,ABNAHME,Eine gefilterte Sollmenge verwenden
+Befund,T02-A22-P112-F03,GD-T02-A22-P112-F03,D4,ABNAHME,Beide Indizes vor Vergleich prüfen
+Befund,T02-A22-P112-F04,GD-T02-A22-P112-F04,D5,ABNAHME,README an aktive Registry angleichen
+Befund,T03-A22-P114-F01,GD-T03-A22-P114-F01,D4,ABNAHME,Aktive Anweisungen und Bildinhalt prüfen
+Befund,T10-A22-P115-F01,GD-T10-A22-P115-F01,D5,ABNAHME,Kontext aus Profil lesen und v2 separat aufnehmen und genehmigen
+Befund,T10-A22-P117-F01,GD-T10-A22-P117-F01,D4,ABNAHME,Service-Selektor als Teilmenge der Pod-Labels prüfen und Negativfall behalten
+Befund,T02-A22-P118-F01,GD-T02-A22-P118-F01,D4,ABNAHME,Aktive Direktive und Antwort prüfen
+Befund,T07-A22-P119-F01,GD-T07-A22-P119-F01,D4,ABNAHME,Selektor und Pod-Labels strukturiert vergleichen
+Befund,T07-A22-P119-F02,GD-T07-A22-P119-F02,D4,ABNAHME,Strukturbericht kennzeichnen und mit Browserwirkung korrelieren
+Befund,T07-A22-P119-F03,GD-T07-A22-P119-F03,D6,ABNAHME,Daten erst beim jeweils zuständigen Check laden
+Befund,T10-A22-P120-F01,GD-T10-A22-P120-F01,D4,ABNAHME,Sichtbare Überschrift und beide Ziele in der laufgebundenen Preview prüfen
+Befund,T01-A22-P121-F01,GD-T01-A22-P121-F01,D4,ABNAHME,Aktive CSS-Regel und Anwendung am beabsichtigten Dokument prüfen
+Befund,T02-A22-P122-F01,GD-T02-A22-P122-F01,D4,ABNAHME,Sichtbaren Zielinhalt prüfen
+Befund,T09-A22-P123-F01,GD-T09-A22-P123-F01,D4,ABNAHME,Gesamtes Array strukturell prüfen
+Befund,T07-A22-P124-F01,GD-T07-A22-P124-F01,D6,ABNAHME,Lokale Vorbedingungen früher prüfen und Zwischenstand benennen
+Befund,T07-A22-P124-F02,GD-T07-A22-P124-F02,D6,ABNAHME,Frist und Diagnose je Operation vorsehen
+Befund,T02-A22-P125-F01,GD-T02-A22-P125-F01,D5,ABNAHME,Nur config.repo_root nennen
+Befund,T10-A22-P126-F01,GD-T10-A22-P126-F01,D4,ABNAHME,Effektives Profil an bestehender Vertragsgrenze typprüfen und Ausgangswerte kennzeichnen
+Befund,T02-A22-P127-F01,GD-T02-A22-P127-F01,D5,ABNAHME,Loader-Änderung fachlich prüfen und Bindung verifizieren
+Befund,T04-A22-P128-F01,GD-T04-A22-P128-F01,D5,BELEGT,Vor jeder Driftprobe den gültigen Loader qualifizieren. Geänderten Pin nur mit fachlicher Freigabe als neue Basis zulassen.
+Befund,T03-A22-P129-F01,GD-T03-A22-P129-F01,D4,ABNAHME,Beide Ausgaben aus dem Speicher gegen Sollbytes prüfen
+Befund,T03-A22-P130-F01,GD-T03-A22-P130-F01,D3,ABNAHME,Ursache bzw. Feldpfad je Mutation prüfen
+Befund,T03-A22-P132-F01,GD-T03-A22-P132-F01,D1,ABNAHME,Aufruftyp und erstes Argument einmal klassifizieren
+Befund,T03-A22-P132-F02,GD-T03-A22-P132-F02,D6,ABNAHME,Begrenzen und sicher entleeren
+Befund,T05-A22-P133-F01,GD-T05-A22-P133-F01,D2,BELEGT,Gemischte Urteile desselben Versuchs sperren. Abgeschlossene frühere Versuche dürfen als Historie erhalten bleiben.
+Befund,T05-A22-P133-F02,GD-T05-A22-P133-F02,D6,ABNAHME,Reports vor der ersten Mutation prüfen und Jobs zuordnen
+Befund,T05-A22-P133-F03,GD-T05-A22-P133-F03,D5,ABNAHME,Hilfetext auf Prism-Dienstprüfung eingrenzen
+Befund,T05-A22-P134-F01,GD-T05-A22-P134-F01,D3,ABNAHME,Fristablauf und erreichten Crashpunkt getrennt belegen
+Befund,T02-A22-P135-F01,GD-T02-A22-P135-F01,D5,ABNAHME,Hilfsfunktion ohne Testregistrierung auslagern
+Befund,T02-A22-P135-F02,GD-T02-A22-P135-F02,D1,ABNAHME,Explizite Aufnahme und Auswahltest
+Befund,S6-R5-C02,GD-S6-R5-C02,D6,ABNAHME,Server auch bei Aufbaufehler schliessen
+Befund,T07-A22-P136-F01,GD-T07-A22-P136-F01,D1,ABNAHME,Exakte ausgeführte Fallmenge und Einzelergebnisse abgleichen
+Befund,T07-A22-P136-F02,GD-T07-A22-P136-F02,D6,ABNAHME,Frist und Fehlermeldung je Phase setzen
+Befund,T10-A22-P137-F01,GD-T10-A22-P137-F01,D1,ABNAHME,Am zuständigen Reliability-Runner pro Pflichtdatei ausgeführte Fälle prüfen und erlaubte Skips getrennt ausweisen
+Befund,T01-A22-P138-F01,GD-T01-A22-P138-F01,D3,ABNAHME,Je Eingabe den erwarteten Fehlercode verlangen
+Befund,T03-A22-P139-F01,GD-T03-A22-P139-F01,D3,BELEGT,Fachcode plus null Callbackaufrufe verlangen. Geworfene Callbackfehler sind ein fehlgeschlagener Test.
+Befund,T04-A22-P140-F01,GD-T04-A22-P140-F01,D5,ABNAHME,Nur Aufbau in ein gewöhnliches Hilfsmodul auslagern und genau einen registrierten Fall behalten.
+Befund,T04-A22-P140-F02,GD-T04-A22-P140-F02,D1,ABNAHME,Einen explizit begrenzten Matrix-Test mit Sollzahlen und Zeitlimit in der bestehenden Suite registrieren.
+Befund,T07-A22-P141-F01,GD-T07-A22-P141-F01,D4,ABNAHME,Widersprüche separat prüfen und keine positive Ausführung ableiten
+Befund,T07-A22-P141-F02,GD-T07-A22-P141-F02,D6,ABNAHME,Zeitlimits an den CLI-Aufrufen setzen
+Befund,T08-A22-P142-F01,GD-T08-A22-P142-F01,D3,ABNAHME,Jedem Fall einen spezifischen Fehlercode zuordnen
+Befund,T07-A22-P143-F01,GD-T07-A22-P143-F01,D1,ABNAHME,Exakte Menge der erwarteten Pfadpaare und Eindeutigkeit prüfen
+Befund,T07-A22-P143-F02,GD-T07-A22-P143-F02,D5,ABNAHME,Verweis am Archiv in Abstimmung mit A22-P151 korrigieren
+Befund,T10-A22-P144-F01,GD-T10-A22-P144-F01,D2,ABNAHME,"Phase, reale Locale, saved.json und zugehörige Digests kontrollieren"
+Befund,T10-A22-P144-F02,GD-T10-A22-P144-F02,D6,ABNAHME,"Pro Kind Timeout mit Modus, Phase und Locale melden"
+Befund,T09-A22-P145-F01,GD-T09-A22-P145-F01,D5,ABNAHME,Reinen Fixture-Helfer extrahieren
+Befund,S6-R5-C01,GD-S6-R5-C01,D6,ABNAHME,Bereinigung ab erster Allokation absichern
+Befund,T09-A22-P146-F01,GD-T09-A22-P146-F01,D4,ABNAHME,Chunk-Grenze festlegen und fachliche Quittierung prüfen
+Befund,T02-A22-P147-F01,GD-T02-A22-P147-F01,D1,ABNAHME,Pflichtfälle nach Datei und Versuch abgleichen
+Befund,T04-A22-P148-F01,GD-T04-A22-P148-F01,D3,ABNAHME,Bekannte Modi beider Aufrufer explizit erlauben und sonst vor IPC mit Fehler abbrechen.
+Befund,T04-A22-P148-F02,GD-T04-A22-P148-F02,D6,ABNAHME,"Begrenzte IPC-Wartezeit und Abbruch bei Verbindungsverlust mit eindeutiger Meldung, Elternprozess muss Exit prüfen."
+Befund,T05-A22-P149-F01,GD-T05-A22-P149-F01,D5,ABNAHME,Versionsmanifest bei den Fixtures ablegen
+Befund,T08-A22-P150-F01,GD-T08-A22-P150-F01,D1,ABNAHME,Pfadsollmenge vor Kopie vergleichen
+Befund,T08-A22-P151-F01,GD-T08-A22-P151-F01,D5,ABNAHME,Aktiven Teilnachweis benennen und vollständige Probe versionieren
+Befund,T06-A22-P152-F01,GD-T06-A22-P152-F01,D5,ABNAHME,IMPROVE belegte Probe versionieren oder Anleitung auf verifizierten Referenzstand begrenzen und Producer explizit auswählen
+Befund,T05-A22-P154-F01,GD-T05-A22-P154-F01,D5,ABNAHME,Vorhandenes Archiv verlinken und Lauf separat belegen
+Befund,T08-A22-P155-F01,GD-T08-A22-P155-F01,D6,ABNAHME,Zeitbudget je Kind und Fallnamen im Fehler ausgeben
+Befund,T08-A22-P155-F02,GD-T08-A22-P155-F02,D5,ABNAHME,Belegrevision und vorhandenen Pfad nennen
+Befund,T09-A22-P156-F01,GD-T09-A22-P156-F01,D5,ABNAHME,Producer und reproduzierbaren Capture dokumentieren
+Befund,T03-A22-P157-F01,GD-T03-A22-P157-F01,D2,ABNAHME,Herkunftstupel und tatsächlichen Pfad prüfen
+BELEG,Q1-A12,GD-Q1-A12,D1,BELEGT,Bei gleichem Code eine AC ergänzen. Die alte Deckung muss beim kumulativen Leser scheitern.
+BELEG,Q1-G17,GD-Q1-G17,D2,BELEGT,Nach Antwortverlust die tatsächlichen Übernahmen je Auftrag unabhängig vom Remote-Limit zählen.
+BELEG,Q2-B09,GD-Q2-B09,D2,ABNAHME,Alte grüne Fälle ohne aktuelle Erzeugung sperren. Reinen Skip und gemischten Lauf gegen konkrete Soll-IDs prüfen.
+BELEG,Q2-B15,GD-Q2-B15,D2,BELEGT,Dasselbe Manifest mit abweichendem stateRoot lesen. Ein Referenztreffer ersetzt keinen Zugriff.
+BELEG,Q2-B17,GD-Q2-B17,D2,BELEGT,Ein negativer Einzelcheck muss den Matrixstart trotz leerer Fehlerliste verhindern.
+BELEG,Q2-B20,GD-Q2-B20,D2,BELEGT,"Zwei Importe umordnen. Nur die passende Job-ID darf entscheiden, Abbau separat lesen."
+BELEG,Q2-B21,GD-Q2-B21,D4,BELEGT,Dieselbe 500 muss bei erwartetem Erfolg scheitern und darf nur als ausdrücklich erwartete Fehlerantwort bestehen.
+BELEG,Q2-B22,GD-Q2-B22,D1,ABNAHME,"Je Browser eine aktive Regel verlangen. Null Regeln bedeuten ungeprüft, eine Verletzung bedeutet fachlich rot."
+BELEG,Q2-B25,GD-Q2-B25,D4,BELEGT,"DA gegen LH/LF rekonstruieren. Widerspruch sperrt die Quote, Unterdeckung bleibt unterscheidbar."
+BELEG,Q2-B26,GD-Q2-B26,D4,BELEGT,Widersprüchliche Sollwerte am selben Pointer vor dem Aufruf abweisen. Negativkontrolle vor Login erhalten.
+BELEG,Q2-B27,GD-Q2-B27,D2,BELEGT,Vorhandene Datei ohne aktuellen Schreibbeleg darf keinen Pflichtfall erfüllen. Gleiche neu erzeugte Bytes zulassen.
+BELEG,Q2-B30,GD-Q2-B30,D4,ABNAHME,Referenziertes Audit weglassen und übrige Scores erhalten. Eine fehlende Messung darf keinen guten Score begründen.
+BELEG,Q2-B31,GD-Q2-B31,D4,BELEGT,Ungültiges Datum ablehnen und ein Nicht-BMP-Zeichen nach der zugesagten Einheit zählen.
+BELEG,Q2-B33,GD-Q2-B33,D4,ABNAHME,Header ohne Vergleich vor dem Aufruf ablehnen. Gültigen Vergleich bis zur Antwort verfolgen.
+BELEG,Q2-B34,GD-Q2-B34,D1,ABNAHME,Leeren Bestand von belegtem Scope ohne Treffer trennen. Nur der zweite trägt eine Bestandsaussage.
+BELEG,Q2-B38,GD-Q2-B38,D1,BELEGT,Grösse ohne Budget als Messung ausgeben. Aktive Regel am Grenzwert und ein Byte darüber prüfen.
+BELEG,Q2-B40,GD-Q2-B40,D4,BELEGT,Negative Differenz vor dem Schwellwert ablehnen. Null und einen Wert über dem Limit unterscheiden.
+BELEG,Q2-F18,GD-Q2-F18,D5,ABNAHME,Erst Loader-Basis qualifizieren. Danach eine ausgewählte Datei variieren und Ablehnung separat belegen.
+BELEG,Q2-G01,GD-Q2-G01,D2,BELEGT,AC nur im Finalplan und dann in beiden Plänen ändern. Modulkonflikt und veraltete Policy getrennt zurückweisen.
+BELEG,Q2-G02,GD-Q2-G02,D1,ABNAHME,Bei gleichem Prozessbefehl ein Pflichtmodul weglassen. Die Existenzprüfung muss am ersten betroffenen Gate stoppen.
+BELEG,Q2-G03,GD-Q2-G03,D2,BELEGT,Gebundene Policy vertauschen und vor Dispatch sperren. Ohne vereinbarte Bindung keine entsprechende Zusicherung.
+BELEG,Q2-G10,GD-Q2-G10,D2,BELEGT,Bei konstantem Digest Pflichtfälle gegenlesen. Leere Toolliste mit Nullsummen als Lücke ausweisen.
+BELEG,Q2-G13,GD-Q2-G13,D2,BELEGT,"Gültigen Store vorlegen und Referenz mehrdeutig machen. Ein Manifestzugriff, kein Ergebniszugriff, unveränderter Store."
+BELEG,Q2-G19,GD-Q2-G19,D2,ABNAHME,Frische und wiederverwendete negative Checks müssen trotz leerer Fehlerliste denselben Startentscheid ergeben.
+BELEG,Q2-G21,GD-Q2-G21,D4,ABNAHME,YAML umordnen und Metadaten ergänzen. Marker und Port müssen in beiden Pfaden identisch bleiben.
+BELEG,Q2-G31,GD-Q2-G31,D1,ABNAHME,Fehlender Pfad und leere Proof-Liste müssen wie doppelte IDs sperren. Lesbaren Beleg zulassen.
+BELEG,Q2-G32,GD-Q2-G32,D5,BELEGT,Fehlendes Designdokument als Startblockade kennzeichnen. Aktuelle AC und aktiven Leser unabhängig verbinden.
+BELEG,Q2-G33,GD-Q2-G33,D5,BELEGT,Ohne Basis Startblockade melden. Mit gültiger Quelle leere Pflichtmenge ablehnen und eine Unit auswerten.
+BELEG,Q2-G36,GD-Q2-G36,D5,BELEGT,Beide Wrapper bis zum ersten Werkzeugstart verfolgen. Fehlende Shell darf keine Suite als ausgewertet ausweisen.
+BELEG,Q2-G38,GD-Q2-G38,D1,ABNAHME,Expliziten Prozess mit Exit null als einen Befehl werten. Keinen Frameworkfall anrechnen.
+BELEG,Q3-L32,GD-Q3-L32,D6,ABNAHME,"Genau ein aktiver Erfolg ohne Skip, Abbruch oder Todo. Nach Ende DB-Zustand und Query unabhängig prüfen."
+BELEG,Q3-R16,GD-Q3-R16,D1,BELEGT,Bei Soll eins müssen zwei leere Mengen wie einseitiger Verlust scheitern. Nur ein gültiger Beleg für A erfüllt A.
+BELEG,Q3-R33,GD-Q3-R33,D5,BELEGT,Öffentlichen Export lokal und zentral gleich behandeln. Internen Import getrennt abweisen.
+BELEG,Q6-D13,GD-Q6-D13,D5,BELEGT,Beispiel und registrierte Build-Fähigkeit vergleichen. Abweichung muss vor dem Start auffallen.
+BELEG,Q6-D24,GD-Q6-D24,D1,BELEGT,Beim Fixturelauf gestartete Dateien zählen. Reale Runner nur mit eigenem Startbeleg anrechnen.
+FALL,E08,GD-E08,D1,ABNAHME,Gleiche Prozessfarbe bei A/B und A/A. Nur A/B mit richtiger Wirkung darf beim Empfänger freigabefähig sein.
+ZUSATZ,L16,GD-L16,D1,BELEGT,"Soll A vorgeben. A mit gültiger Wirkung besteht, ohne Proof, doppelt, leer gegen leer oder ohne Quelle sperren."
+ZUSATZ,Q003,GD-Q003,D3,BELEGT,Fehlende Coverage darf keine Produktkorrektur auslösen. Bei belegtem Rot passenden Reproducer zustellen.
+ZUSATZ,Q005,GD-Q005,D3,BELEGT,Skip und Advisory getrennt projizieren. Positives Knotenflag darf Pflichtdeckung nicht ersetzen.
+ZUSATZ,Q2/P4-01,GD-Q2-P4-01,D1,ABNAHME,Echo-P1 bei null Fällen offenhalten. Erst korrigierter Stand mit ausgeführter Assertion kann schliessen.
+ZUSATZ,Q2/P4-03,GD-Q2-P4-03,D2,ABNAHME,Nach zweitem Merge alte Quittung gegen neue AC anbieten. Nur aktuelle kumulative Deckung darf fortsetzen.
+ZUSATZ,Q2/P4-09,GD-Q2-P4-09,D2,ABNAHME,"Zwischen zwei Runs Kindbericht tauschen, Callback auslassen und Tools leeren. Jeden Fall am zuständigen Leser sperren."
+ZUSATZ,Q3/6,GD-Q3-6,D1,ABNAHME,"Nach Auswahl Suite ändern. Alte Bindung und leere Auswahl sperren, frische vollständige Auswahl annehmen."
+ZUSATZ,S1-A13-P005-F01,GD-S1-A13-P005-F01,D4,BELEGT,LCOV 2/2 aus DA bei gemeldeten 2/100 zurückweisen. Unterdeckung und falschen Digest separat melden.
+ZUSATZ,S1-A13-P007-F01,GD-S1-A13-P007-F01,D2,BELEGT,Leeres Kind mit altem A1 ablehnen. Ein frischer Bericht gleicher Bytes muss bestehen.
+ZUSATZ,S2-A03-P009-F01,GD-S2-A03-P009-F01,D3,BELEGT,completed mit outcome skipped und null Fällen bis zur Stage als nicht erfüllt erhalten.
+ZUSATZ,S2-A13-P003-F01,GD-S2-A13-P003-F01,D1,BELEGT,Null aktive Regeln dürfen keine Barrierefreiheit bestätigen. Sauberen und verletzten Fall unterscheiden.
+ZUSATZ,S2-A14-P005-F01,GD-S2-A14-P005-F01,D4,BELEGT,Unerwartete Objektform bei Exit null als ungültig behandeln. Gültige leere Liste separat prüfen.
+ZUSATZ,S3-A12-P010-F01,GD-S3-A12-P010-F01,D3,BELEGT,Ohne Versuch darf ein übersprungener Pflichtknoten auch ohne v2-Policy keine positive fachliche Evidenz liefern.
+ZUSATZ,S3-A13-P009-F01,GD-S3-A13-P009-F01,D4,BELEGT,Suite mit failures eins und positivem Detail zurückweisen. Null und reine Skips bleiben gesperrt.
+ZUSATZ,S3-A14-P009-F01,GD-S3-A14-P009-F01,D1,BELEGT,Pflichtwerkzeug festhalten. Fehlendes Tool blockiert und ein tatsächlicher Fund scheitert fachlich.
+ZUSATZ,T01-A22-P107-F01,GD-T01-A22-P107-F01,D2,BELEGT,"Wiederverwendung an Einzelchecks und Run binden. Frische Ableitung erkennt den Fehler, die leere explizite Liste darf ihn nicht überstimmen."
+ZUSATZ,T01-A22-P107-F02,GD-T01-A22-P107-F02,D2,BELEGT,Nur eigener nichtterminaler Zwischenstand berechtigt zur Wiederaufnahme. Fehlender Architekturbeleg bleibt ein eigener Ablehnungsgrund.
+ZUSATZ,T02-A22-P112-F01,GD-T02-A22-P112-F01,D2,BELEGT,"Kindprozess und berichtete Fall-ID, Status und Exit müssen übereinstimmen. Echtes Exit null allein reicht nicht."
+ZUSATZ,T05-A22-P133-F01,GD-T05-A22-P133-F01,D2,BELEGT,Gemischte Urteile desselben Versuchs sperren. Abgeschlossene frühere Versuche dürfen als Historie erhalten bleiben.
+ZUSATZ,T06-A22-P091-F01,GD-T06-A22-P091-F01,D5,BELEGT,Jede Ausführungsart muss vom frischen Checkout bis zu ihrer ersten Assertion gelangen. Fehlende Quelle bleibt eine Startblockade.
+ZUSATZ,T06-A22-P091-F02,GD-T06-A22-P091-F02,D1,ABNAHME,Leere Gesamtmenge und leere Visual-Belege separat sperren. Unit verlangt pro vorhandenem Eintrag bereits einen Pfad.
+ZUSATZ,T07-A22-P106-F02,GD-T07-A22-P106-F02,D1,BELEGT,Erwartete Matrixzellen vorab bestimmen. Die zwei Smoke-Materialisierungen belegen keinen Pipelinefall.
