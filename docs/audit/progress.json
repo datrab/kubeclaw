@@ -22,7 +22,7 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "6.2 Anwendungsfälle für Software, Infrastruktur und Patchmanagement mit gestufter Autonomie gemeinsam definieren.",
+  "next_step": "6.2 Anwendungsfälle für Software, Infrastruktur und Patchmanagement mit deklarativen Workflows und gestufter Autonomie gemeinsam definieren.",
   "last_completed": "Phase 5 · neun Gegenprüfungen konsolidiert und zentral nachgerechnet",
   "ledger": [
     "inventory.csv",
@@ -827,7 +827,7 @@
   "phase4": "COMPLETE",
   "phase5": "COMPLETE",
   "phase6": "IN_PROGRESS",
-  "phase6_1": {"status": "DIRECTION_CONFIRMED", "version": "0.2", "document": "phase6/6.1.md", "architecture_approved": false},
+  "phase6_1": {"status": "DIRECTION_CONFIRMED", "version": "0.3", "document": "phase6/6.1.md", "architecture_approved": false},
   "phase7": "NOT_AUTHORISED",
   "architecture_commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
   "architecture_tree": "dc6953c84cd0df831d926edef593f40978405d4b",
