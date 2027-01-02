@@ -22,7 +22,7 @@
   "reviewed": 3896,
   "verified": 0,
   "first_package": "A01-P001",
-  "next_step": "Phase 6 gemeinsam planen. Anforderungen für Software und Infrastruktur bestimmen, bevor Rollen, Technologien und Betriebsmodell gewählt werden.",
+  "next_step": "Entwurf 6.1 gemeinsam besprechen. Erste Zielgruppe, Verantwortungsgrenze und Autonomie vor 6.2 klären.",
   "last_completed": "Phase 5 · neun Gegenprüfungen konsolidiert und zentral nachgerechnet",
   "ledger": [
     "inventory.csv",
@@ -826,7 +826,8 @@
   "phase3": "COMPLETE",
   "phase4": "COMPLETE",
   "phase5": "COMPLETE",
-  "phase6": "OPEN",
+  "phase6": "IN_PROGRESS",
+  "phase6_1": {"status": "DRAFT", "document": "phase6/6.1.md", "architecture_approved": false},
   "phase7": "NOT_AUTHORISED",
   "architecture_commit": "d976190188b6b0f7e04af690658f39ab149ceae2",
   "architecture_tree": "dc6953c84cd0df831d926edef593f40978405d4b",
