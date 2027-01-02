@@ -351,3 +351,675 @@ Nach Auflösung der D-Workspaces und Prüfung der sechs AJV-Abhängigkeiten eins
 ### C08-I · Dieselben F1-Bytes am Nova-Empfänger
 
 `timeout 45 node tests/verification/contracts/f1.mts` nutzt in einem separaten lokalen Harness die Hilfen des obigen D-Tests Z. 1–103, 121–127, 129–170 und 172. Für ctrl, old, skip, warn und recover wird jeweils ev-<Modus>/report-a.xml von C08 gelesen, child.status=0 laut Kindprotokoll, mode=blocking. Die synthetische Remote-Hülle stellt jeweils einen erfolgreich abgeschlossenen Versuch dar, die Datei und ihr Digest stammen aus C08. Der Plan kennt nur einen blockierenden JUnit-Knoten, keine einzelnen F1-Pflicht-IDs. Keine vorhandene Assertion wurde geändert. Alle fünf Importe und Stage-Abbildungen melden passed, die Dateiablage liefert nach Wiederöffnung jeweils denselben Entscheidungsdigest. Bei old bestätigt dies trotz null neuen Assertions 3/3, bei skip trotz fehlendem Pflichtfall A2 2+1 skipped. Entscheidungsdigests old 55c621c1da174c6b32888e467dc8ee0a407340d06f6bdb603f04e66daea5aea0 und skip 59fb87f9bfb470f7816d846bd0f8d0c8394132ce9f73733f10e8d5c1b1afd41c. Kein Nachweis eines nativen Remote-Laufs, einer nachgelagerten Pipeline-Summary oder einer Produktivfreigabe. Der Adaptervertrag trägt die fachliche Identität und Aktualität der erwarteten Fälle nicht bis in diese Entscheidung.
+
+## E09 · Reaktion und Nachweisgrenze
+
+Ein fehlender Sollwert geht an den Testverantwortlichen. Verbindungsausfall und fehlender Report brauchen getrennte Diagnosen für Betrieb und Evidenzablage. Bei gültigem Vertrag und bestätigter falscher Antwort ist der Service zuständig. Das ist die Zuordnung für den Neubau. Der Bestand lässt diese Unterscheidung an mehreren Stellen verloren gehen. Keine reale Reparatur oder Zuweisung ausgelöst. Die folgenden IDs bezeichnen unabhängige Versuche. C09 und h5 haben verschiedene Antworten nach dem Neustart.
+
+### T03 · Gegenproben an Provider und Leser
+
+Modus L an D. Auf einer Wegwerfkopie aus der Repositorywurzel mit Node 24.24.0 und `timeout 30s node probe.mjs`. Der unten zugehörige Versuchscode verwendet keine Installation. Für den Wiederholungslauf den Code in der temporären D-Wurzel ablegen. Messfenster bis Rückgabe oder Prozessfrist, HTTP 1 s, lokale Kindprozesse 2 s. Die erste CLI-Kalibrierung mit 250 ms lief auch für beide Kontrollen ab und wurde verworfen. Die gemeldeten drei CLI-Werte stammen gemeinsam aus dem anschliessenden Lauf mit 2 s. Keine produktiven Starts, Modelle, Cluster- oder externen Anfragen. Je Provider-ID genau ein direkter Aufruf. Keine Orchestratorversuche oder Aussage zur späten Zustellung. Testverzeichnisse nach Auslesen entfernt, lokaler Dienst gestoppt. Präfix t03fault für synthetische Providerläufe. Identische Eingabe bei Wiederholung mit separatem Messverzeichnis. Die Fragmente verwenden unveränderte Quellzeilen, ihre Umgebung ist synthetisch. Kein Schluss auf einen vollständigen installierten Runner.
+
+#### E08
+
+- **c1–c4** · coverage-budget/src/provider.js 14–40, 56–96. Mindestwert 100. LF=1/LH=1 und DA:1,1 ergibt 100 %. Nur LF auf 2 zu setzen ergibt weiterhin 100 %, obwohl LH/LF 50 % ergibt und der zweite Detailwert fehlt. Die tatsächliche Deckung ist damit unbekannt. Mit explizitem DA:2,0 misst der Leser 50 % und scheitert sogar bei Exit 0. Ohne Artefakt COVERAGE_INPUT_REQUIRED. Integrität der Datei und inhaltliche Konsistenz getrennt prüfen. Diese Zeilendeckung sagt nichts über Pflicht-AC aus.
+- **d1–d3** · direct-command/src/provider.js 139–181, junit-report-adapter/src/adapter.js 347–364 und engine/test-gates/report-finalizer.ts 4–40. Je ein realer Node-Leerprozess über lokalen Adapter, drei Starts und Enden, null aktuelle Fälle. d1 ohne Datei ENOENT. Vor d2 eine alte positive A1-Datei abgelegt. Vor d2 und d3 jeweils den Inhalt gelesen, nach Kopie digestgleich, je eine positive JUnit-Auswertung. Keine zweite fachliche Leistung. Der Runner muss die Entstehung im aktuellen Versuch belegen. Bei fehlendem Beleg ist zuerst die Ausgabe des Testprogramms zu prüfen.
+- **j1/j2** · gleicher positiver Einzelfall, unabhängig null fehlgeschlagene Fälle. Nur das Suite-Attribut failures wechselt von 0 auf 1. Beide Importe liefern 1 passed. Widerspruch an Reporter und Adapter zurückgeben. **j5/j6** schützen dagegen vor rein übersprungenen Tests im Pflichtmodus und leerem Bericht mit TEST_REPORT_NO_EXECUTED_CASES bzw. TEST_REPORT_ZERO_CASES. Das belegt keine allgemeine Skip-Sperre.
+- **a1–a3** · axe/src/provider.js 69–85, 107–119. Je ein synthetisches browser.axe-Ergebnis für dieselbe Desktop-Route. Ein gemeldeter Pass und null Regeln ergeben beide passed, total 1 bzw. 0. Ein verletzter Knoten erzeugt failed. Tatsächlich im Browser ausgeführte Regeln in diesem Versuch 0. Echte Regelauswahl und Laufwirkung bleiben BLOCKED.
+- **l5–l7** · Nova lint/src/engine/container-yaml-tools.ts 12–68, parsers.ts 4–10. Ein Dockerfile, synthetisches Toolresultat. Dasselbe X-Diagnoseobjekt in einer Liste ergibt einen Fehler, direkt als Objekt bei Exit 0 null. Bei Exit 1 wird dagegen der failParse-Zweig erreicht. Den Formatfehler dem Werkzeugadapter zuweisen. Kein Hadolint-Prozess gestartet.
+
+#### E09
+
+- **h1–h7** · api-flow/src/provider.js 63–76, 110–113, 123–149. Der unabhängige Client erfasste lokal Status 500 und Text 4. Dieselbe Antwort scheitert mit Statusforderung 200 und Text 4, ohne Erwartung besteht sie. h3 Statusforderung 700 endet mit API_FLOW_EXPECT_INVALID vor dem Transport. Testautor zuständig. h4 nach Stop des Dienstes scheitert beim Abruf. Vor h5 kein Bericht zu h4 und genau eine empfangene Anfrage seit Start. Nur den Dienst auf demselben Port wieder gestartet, gleiche fachliche Eingabe, weiterhin 500 und damit failed. Infrastrukturwiederanlauf beseitigt die Assertion nicht. h6 empfängt 500 und verwirft die Antwort vor Übergabe, LOST_BEFORE_RECEIPT ohne neuen Bericht. h7 positive Gegenkontrolle mit 200 und Text 4. Insgesamt vier am Dienst gezählte Requests einschliesslich Aufnahme, vier Ergebnisdateien h1/h2/h5/h7. Nur bestätigte Vertragsabweichungen an den verantwortlichen Service, fehlenden Transport an den Betreiber, fehlende Assertion an die Testplanung. h6 ist kein Forge-Versuch und schliesst Q6-R04 nicht.
+- **j3/j4** · Ein einzelnes error bzw. failure ergibt am Adapter errored=1/failed=0 bzw. 0/1. report-finalizer.ts 14–28 addiert beide zu einem failed, identische Summary. Rohzählung aufbewahren. Nova remote-result-authority.ts 117–120, 157–168 prüft beide Fehlerarten als Disjunktion. Bei blockierendem Check kann beides dieselbe Reaktion auslösen. Aus dem XML-Typ allein ist die Produktursache offen.
+- **o1–o4** · openapi/src/provider.js 86–89, 190–257. Synthetische JSON-Antworten bei 200. Der 28. und der unmögliche 30. Februar 2026 um Mitternacht UTC bestehen. maxLength 1 akzeptiert x und verwirft 😀 mit einem Codepunkt, zwei UTF-16-Einheiten. Gegenprüfung am Schemaprüfer vor jeder Produktreaktion.
+- **k1/k2** · kubernetes-fixture/src/provider.js 156–177. Zwei eingespeiste ok=false mit identischem Container-Exit 1, einmal Transport und einmal Assertion als Diagnose. Beide failed, readiness-Finding, Provider-Exit null. Die Summary bewahrt den Unterschied. Ohne failureEvidence führt der Quellzweig zu KUBERNETES_FIXTURE_PREPARATION_FAILED. Zuständigkeit nach Beleg, keine automatische Produktreparatur. Echte Controllerwirkung und tatsächliche Zuweisung bleiben BLOCKED.
+- **l1–l4** · Nova lint/src/engine/openapi-tool.ts 6–56, direkter Objektleser. GET {} liefert zwei Fehler, TRACE {} keinen, GET mit operationId und responses als leere Liste keinen, gültiges GET ebenfalls keinen. Schema- und Methodenprüfung an Lint zurückgeben. Kein YAML-Loader oder vollständiger Lintlauf.
+- **r1–r3** · nova-dispatch-retained-authority.test.mjs 73–83, 93, 103–104. Originalassertion Z. 83 mit synthetischem Store. Ablehnung vor Callback (0 Aufrufe) und assert.fail im unerwünschten Callback (1 Aufruf) bestehen. Normale Auflösung scheitert. Gleiche unqualifizierte Form bei Z. 93, qualifizierte Gegenprobe Z. 104. Nur Aussage zum Testorakel, kein Nachweis einer realen Autorisierung.
+- **t1–t3** · check-project-compiler.mts 174, 192–195. Originalassertionen Z. 194 nach launch bei fehlender Ausgabe. Lokale Kindprozesse mit Status 0, 1, null/ETIMEDOUT. 0 wird verworfen, beide übrigen akzeptiert. Auch 1 enthält hier keine Fachdiagnose. Testautor muss Nachricht und Prozessfehler getrennt prüfen. Tatsächlicher Compiler im Probeprozess nicht gestartet.
+
+#### E10 · statische Gegenprüfung
+
+Standardpfad lint-policy.json 3 → lint-baseline.json 9 → policy.ts 240–241 → lint-governance.ts 12–14,39. Der Vergleich expires < today lässt den 04.11.2026 zu und verweigert den Folgetag sowie 02.01.2027. engine/index.ts 85 vor 116 und 119–134 schliesst bei diesem Fehler auch die eigene Ermittlung veralteter Fingerprints aus. scripts/run-lint-report.mjs 113–125,136–143 schreibt dann keinen neuen Bericht und setzt Exit 1. Ein alter Zielbericht beweist keine neue Ausführung. Das Urteil gilt nur für die gewählte Baseline.
+
+
+## Unabhängige Prüfung vom Empfänger aus
+
+Referenz D. Die unten aufgeführten Dateien stammen aus Einzelabrufen mit festem Commit. Die Blob-IDs stimmen mit `git hash-object` überein. Prüfungen in Node v24.24.0, L. Die beiden Befehle `timeout 5 node qa.mjs` und `timeout 5 node cover.mjs` führten reine Auswertungen aus. Pro Serie ein gestarteter und beendeter Prozess, keine externen Aufrufe, Modelle, Runnerstarts oder dauerhaften Produktwirkungen. Keine Probe erzeugte eine echte Run-, Attempt- oder Trace-ID. Die lokalen Kürzel benennen Eingaben. Nach jeder Auswertung wurde der Rückgabewert vor einer weiteren Eingabe gelesen. Die Wiederholungen prüfen deterministische Auswertung, keine Prozesswiederaufnahme.
+
+**E10.** Von `lint/src/stage.ts` 25–55 und 84–101 rückwärts entsteht der Artefaktverweis erst nach Ergebnisprüfung. Der Toolfehler hat Vorrang vor blockierenden Findings. Eine ungültige Policy entsteht bereits in `engine/policy.ts` 234–264. Die Baseline geht dem Pack voraus. `engine/index.ts` 85–128 erreicht bei Ladeabbruch weder die Registry-Ausführung in 116 noch die Stale-Prüfung. Bei abgelaufener Standardbaseline kann ein zusätzlich fehlendes Pack verdeckt sein. Einen zweiten Defekt deshalb an gültigem Datum isolieren. Ein Ladefehler ist kein gemessener Stage-Rückgabewert `blocked` aus resultForReport. Dieser Zweig braucht einen gültigen Report.
+
+**E08.** Von `buster-quality-gate/src/stage.ts` 19–49 zurück führt der Agenteninput nur über native Freigabe und aktivierten Agenten. `gate-decision.ts` 85–120 verwirft widersprüchliche Coverage-Erfolge, verdichtet aber skipped und advisory_failure im Agentenfeld auf true. Die Summary bewahrt den Unterschied. `remote-result-import.ts` 237–258 prüft abgeschlossene Ergebnisse vor der Entscheidung. In `remote-result-authority.ts` 70–80, 140–189 sind state=skipped ohne Attempt und completed mit outcome=skipped verschiedene Pfade. Ersterer erzeugt den Effekt skipped, Letzterer kann ausserhalb der JUnit-Pflicht trotz fehlender Arbeit den Effekt passed erhalten. Die nachgeschaltete Coverage kann den verlorenen Unterschied nicht rekonstruieren.
+
+Gegenprobe QA1–QA6 mit der unveränderten Funktion coverageCheckStatuses in coverage.ts 98–112. Eine Anforderung A erwartet A1. Die Folge ergibt passed, skipped, advisory, missing, failed, passed. Einziger lokaler Resolver verweist auf D für canonical-json. Kein Schema- oder Remote-Importlauf. Der Leser unterscheidet fehlende und fehlgeschlagene Anforderungen. Bei nativem failed liefert gate-decision.ts 46–47 für beide request_fix. Das begründet noch keine konkrete Forge-Zustellung.
+
+**E09.** In `api-flow/src/provider.js` 116–121 hängen Findings von den gespeicherten Fehlern und der Zahl ausgeführter Hauptschritte ab. Zeilen 103–114, 139–149 prüfen einen Status nur bei Deklaration. Ein Transportfehler wird erneut geworfen, bevor der Bericht geschrieben wird. Die Prüfung eines leeren Erwartungssatzes gehört dem Testautor. Ein falscher Status gegen eine gültige Erwartung braucht eine geprüfte Zielidentität, bevor das Produktteam übernimmt. Ein fehlender Bericht gehört zunächst zum Runner, dessen Primärdiagnose erhalten bleiben muss. Die Playwright-Liveprobe verlangt in tests/live-function.test.ts 41–48 und 60–61 Fallzahlen und Nullfallablehnung. Sie enthält keinen Beleg der Erstursache eines fehlenden JSON-Berichts.
+
+**Zusätzliche positive Funktion ohne Ausgangsbefund.** Playwright prüft die Eindeutigkeit der Pflichttitel unabhängig von der Anzahl grüner Zeilen. Unveränderter Leser assessPlaywrightReport in provider.js 34–58, konsumiert 80–88. PW1 und PW5 bestehen mit zwei positiven Pflichtfällen und einem optionalen Skip. PW2 fällt mit drei positiven Zeilen durch, da A2 doppelt vorkommt. PW3 fällt wegen fehlendem A2 durch. PW4 wirft PLAYWRIGHT_ZERO_TESTS. Diese Kontrollen sollten bleiben. PW6 und PW7 zeigen die Grenze. Derselbe rohe Fehlschlag für A1 wird bei erwarteter Niederlage als passed und bei unerwarteter Niederlage als failed ausgewiesen. Für eine positive Fachanforderung muss zusätzlich die Art der Erwartung belegt sein. Kein Chromium-Lauf, keine echte F1-Implementierung, kein Rückschluss auf Modell oder Gesamt-Summary.
+
+Reproduktion ab isoliertem D-Root, Skripte in der Reihenfolge qa.mjs und cover.mjs
+
+```js
+import {assessPlaywrightReport as assess} from './skills/buster/plugins/playwright/src/provider.js';
+const specs=['A1','A2','optional'].map(title=>({title,tests:[{status:title==='optional'?'skipped':'expected',results:[{status:title==='optional'?'skipped':'passed'}]}]}));
+for(const [id,rows] of Object.entries({PW1:specs,PW2:specs.concat(specs[1]),PW3:specs.slice(0,1),PW4:[],PW5:specs})){
+try{
+let r=assess({suites:[{specs:rows}]},{requiredTests:['A1','A2']},'blocking');
+console.log(id,r.outcome,r.passed,r.skipped,r.findings.map(x=>x.message));
+}catch(e){console.log(id,e.message)}
+}
+for(const [id,status] of [['PW6','expected'],['PW7','unexpected']]){
+const rows=structuredClone(specs);
+Object.assign(rows[0].tests[0],{status,expectedStatus:status==='expected'?'failed':'passed',results:[{status:'failed'}]});
+const r=assess({suites:[{specs:rows}]},{requiredTests:['A1','A2']},'blocking');
+console.log(id,r.outcome,r.passed,r.failed,r.testCases[0]);
+}
+```
+
+```js
+import {registerHooks} from 'node:module';
+registerHooks({resolve(s,c,next){return s==='@kubeclaw/pipeline-observability-contract/canonical-json'?{shortCircuit:true,url:new URL('./contracts/pipeline-observability/v1/src/canonical-json.ts',import.meta.url).href}:next(s,c)}});
+const {coverageCheckStatuses:check}=await import('./contracts/pipeline-test-gate/v1/src/coverage.ts');
+for(const [id,mode,eff] of [['QA1','blocking','passed'],['QA2','blocking','skipped'],['QA3','advisory','advisory_failure'],['QA4',null,null],['QA5','blocking','failed'],['QA6','blocking','passed']]){
+let plan={coverage:{policy:{requiredChecks:[{checkId:'A',nodeIds:['A1']}]},excludedNodeIds:[]},nodes:mode?[{id:'A1',kind:'test',mode,variation:{},skipReason:null}]:[]};
+console.log(id,check(plan,new Map([['A1',{effect:eff}]])));
+}
+```
+
+Geprüfte Quellen
+
+```text
+skills/buster/plugins/playwright/src/provider.js 64277be006950dd097e856df55f077d842520c9d
+skills/nova/core/test-gates/production.ts c8acb53cf8493f1282d8d8374acff9050dcf4f64
+skills/nova/plugins/buster-quality-gate/src/stage.ts 18d523c5b080d4ce0aeb2f604ef9d7fbb7753486
+skills/nova/core/test-gates/remote-result-import.ts 3856e24aa2626024c78c81528bdd54946ce6a341
+skills/buster/plugins/api-flow/src/provider.js 928552783674cba37ce5732cb2d5919c9ee92f33
+skills/nova/plugins/lint/src/stage.ts f289382a58e7490a00f38557d764af77e8c74c0a
+skills/nova/core/test-gates/remote-result-authority.ts 8b3fbdb13bf746d7cec982425a4382f71b2fee38
+skills/nova/plugins/lint/src/engine/report-contract.ts 1824df15d12421469311a6334de447a39f71429b
+skills/nova/plugins/lint/src/engine/index.ts a170a941424d01b9b4639ae320336c4a90018e00
+skills/nova/plugins/lint/src/engine/policy.ts 1d96fdccf16537865f18503432c003666c5da4b7
+contracts/pipeline-test-gate/v1/src/gate-decision.ts 58be5ebba6b566ca0996afbfe3fee435aa222624
+contracts/pipeline-test-gate/v1/src/coverage.ts 3a7f85172561c015d3726cfdf7df60b6874f5d8f
+contracts/pipeline-test-gate/v1/src/digest.ts 395e6d8d9c9f641dd04bd4083d85bf4f1490178c
+contracts/pipeline-observability/v1/src/canonical-json.ts 92199ac1536600614af4b46d21a4d61fe883f443
+skills/buster/plugins/playwright/tests/live-function.test.ts 9fcdfc4ec5948f279a375247a3cc186f40730721
+```
+
+
+
+## Durchlauf bis zur Summary
+
+Aus dem Auftragscommit phase3/Q2/Abnahme.mjs neben package.json in die D-Wegwerfkopie kopiert. Node 24.24.0, Git lokal, Original-Workspace-Quellen mit AJV 8.20.0, ajv-formats 3.0.1 und yaml 2.9.1. Jeweils timeout 30 node Abnahme.mjs mit den unten benannten Optionen, Kindfrist 5 s. Zwei getrennte Läufe ohne Assertions, je drei echte Node-Aufrufe, je null Tests, je drei positive Befehlsresultate und ein Manifest in Memory. Je Gegenlauf ein gestartetes und beendetes Kind mit roter Assertion. Es wird nur test-api ausgewertet. Das kontrollierte Ende ist kein beobachteter Abbruch eines vollständigen Laufs. Alle anderen Stufen, Remote-Transport und Artefaktkontext sind synthetisch. Der kontrollierte Loop bildet keine laufende Installation ab. Die Zusammenfassung wird nicht aus den getrennten C08-I-Daten erzeugt. Ursprünglich fehlende Schema- und Fixturedateien in Teilkopien wurden aus D nachgezogen. Keine Änderung der Assertions.
+
+
+### Abnahme.mjs 
+
+```
+Absent api.mjs and ui.mjs 882c87335e83d8c996b3c0502c72d740cd2cfa59
+run.created
+run.started
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+test-api 0 ℹ tests 0
+{ total: 1, passed: 1, failed: 0, skipped: 0 } passed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+test-api passed
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+test-ui 0 ℹ tests 0
+{ total: 1, passed: 1, failed: 0, skipped: 0 } passed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+test-ui passed
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+final-test 0 ℹ tests 0
+{ total: 1, passed: 1, failed: 0, skipped: 0 } passed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+final-test passed
+stage.succeeded
+stage.started
+delivery-manifest.v3 [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+changed final requirement rejected
+stage.succeeded
+run.succeeded
+```
+
+### Abnahme.mjs --control
+
+```
+Absent api.mjs and ui.mjs a582a56804aa101c48779158d855504fcc716fd2
+test-api 1 node:internal/modules/run_main:107
+{ total: 1, passed: 0, failed: 1, skipped: 0 } failed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'failed'
+  }
+]
+test-api request_fix
+```
+
+### Abnahme.mjs --v2
+
+```
+Absent api.mjs and ui.mjs 48d5a9d91a127921a7ba90da80ad41db34a549c3
+run.created
+run.started
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+test-api 0 ℹ tests 0
+{ total: 1, passed: 1, failed: 0, skipped: 0 } passed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+test-api passed
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+test-ui 0 ℹ tests 0
+{ total: 1, passed: 1, failed: 0, skipped: 0 } passed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+test-ui passed
+stage.succeeded
+stage.started
+stage.succeeded
+stage.started
+final-test 0 ℹ tests 0
+{ total: 1, passed: 1, failed: 0, skipped: 0 } passed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+final-test passed
+stage.succeeded
+stage.started
+delivery-manifest.v2 [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'passed'
+  }
+]
+changed final requirement rejected
+stage.succeeded
+run.succeeded
+```
+
+### Abnahme.mjs --v2 --control
+
+```
+Absent api.mjs and ui.mjs 20d3150248696778152343e6295c2a03686e3586
+test-api 1 node:internal/modules/run_main:107
+{ total: 1, passed: 0, failed: 1, skipped: 0 } failed [
+  {
+    checkId: 'declared-tests',
+    declarationId: 'assertion',
+    nodeId: 'assertion',
+    state: 'failed'
+  }
+]
+test-api request_fix
+```
+
+## Reproduktion der Teilproben
+
+Je Gruppe eine neue Arbeitskopie verwenden. Ausgaben ausserhalb von Git aufbewahren. C08 benötigt f1/run.mjs in einem separaten Testrepository. Den Import erst nach dc.mjs starten. Der Zusatz f1.mts ist ein lokaler Testtreiber. Der D-Bestandstest bleibt unverändert. Die Zeitwerte in eingespeisten Providerantworten sind synthetisch. Alle Listen mit Varianten sind getrennte Beobachtungen. Gleichnamige lokale Kontroll-IDs gelten nur in der jeweiligen Gruppe.
+
+### C · f1/run.mjs
+
+```
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+const [mode]=process.argv.slice(2)
+function double(v){if(typeof v!='number')throw Error('invalid input');return 2*v}
+let cases=[]
+for(const [id,test] of [['A1',()=>assert.equal(double(2),4)],['A2',()=>assert.throws(()=>double('x'),/invalid input/)],['O1',()=>assert.ok(true)]]){
+if(['empty','old','exit'].includes(mode))continue
+if(mode==='skip'&&id==='A2'){cases.push('<testcase name="A2"><skipped/></testcase>');continue}
+if(mode==='warn'&&id==='O1'){console.log('optional warning O1');continue}
+console.log('start',id);test();console.log('end',id);cases.push('<testcase name="'+id+'"/>')
+}
+if(!['old','missing','exit'].includes(mode))fs.writeFileSync('report.xml','<testsuite tests="'+cases.length+'">'+cases.join('')+'</testsuite>')
+```
+
+### C · dc.mjs
+
+```
+import fs from 'node:fs'
+import {spawnSync} from 'node:child_process'
+import {provider} from './skills/buster/plugins/direct-command/src/provider.js'
+for(let m of ['ctrl','old','empty','skip','missing','exit','warn','recover']){
+let ev='ev-'+m
+fs.mkdirSync(ev);if(m!='old')fs.rmSync('f1/report.xml',{force:true})
+let values={executable:'node',args:['run.mjs',m],resultMode:'junit-required',reports:[{id:'a',path:'report.xml',format:'junit',mediaType:'application/xml'}]}
+if(m=='exit'){values.resultMode='exit-code';delete values.reports}
+try{let r=await provider().execute({configuration:{values},workspace:{repository:'f1',evidence:ev},limits:{artifactBytes:65536,artifactFiles:4},timeoutMs:3000},{workspaceRoot:process.cwd(),invoke(k,{payload:p}){let t=spawnSync(process.execPath,p.args,{cwd:p.workingDirectory,encoding:'utf8',timeout:3000});console.log(m,t.status,t.stdout.trim().split('\n').join(' '));return {exitCode:t.status,signal:t.signal}}})
+console.log(m,r.outcome,r.counts.total,fs.existsSync(ev+'/report-a.xml')?fs.readFileSync(ev+'/report-a.xml','utf8'):'no report')}catch(e){console.log(m,e.message)}
+}
+```
+
+### C · final.mjs
+
+```
+import fs from 'node:fs'
+import {adapt} from './skills/buster/plugins/junit-report-adapter/src/adapter.js'
+import {finalizeDirectCommandReports as finish} from './skills/buster/engine/test-gates/report-finalizer.ts'
+for(let m of ['ctrl','old','empty','skip','warn','recover','skipped','error','failure']){
+let bytes=['error','failure','skipped'].includes(m)?Buffer.from('<testsuite><testcase name="A1"><'+m+' message="probe"/></testcase></testsuite>'):fs.readFileSync('ev-'+m+'/report-a.xml')
+try{let r=adapt({bytes,mediaType:'application/xml',limits:{maximumCases:100,maximumFindings:100,maximumCaseFindings:10}})
+let t=finish({outcome:'passed',findings:[]},[r],true)
+console.log(m,r.counts,t.outcome,t.summary)}catch(e){console.log(m,e.message)}
+}
+```
+
+### C · tests/verification/contracts/f1.mts
+
+```
+// These are explicit remote contract vectors, not claims of a native Buster execution.
+import { spawnSync } from 'node:child_process';
+import http from 'node:http';
+import { once } from 'node:events';
+import { pathToFileURL } from 'node:url';
+import { adapt } from '../../../skills/buster/plugins/junit-report-adapter/src/adapter.js';
+import { finalizeDirectCommandReports } from '../../../skills/buster/engine/test-gates/report-finalizer.ts';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {
+  attemptResultDigest, nodeResultDigest, remotePlanDigest, remotePlanResultDigest,
+  remotePlanResultReceipt, resolvedTestPlanDigest,
+  stableTestIdentity,
+  attestSourceSnapshot,
+  type ArtifactRefV1, type AttemptResultV1, type NodeResultV1, type ProviderResultV1, type ReportAdapterResultV1,
+  type RemotePlanJobV1, type RemotePlanResultV1, type RemotePlanStatusV1, type ResolvedTestPlanV1,
+} from '../../../contracts/pipeline-test-gate/v1/src/index.ts';
+import { createRemotePlanJob, HttpRemotePlanTransport } from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {
+  FileNovaGateImportStore, NovaRemoteGateImporter, gateDecisionStageResult,
+} from '../../../skills/nova/core/test-gates/remote-result-import.ts';
+
+const digest = `sha256:${'a'.repeat(64)}`;
+const provider = { packageId: 'provider', packageVersion: '1.0.0', contentDigest: digest,
+  registrationId: 'provider.test', contractId: 'kubeclaw.direct-command@1' };
+const limits = { cpuMillis: 1000, memoryBytes: 1024, logBytes: 1024,
+  artifactBytes: 1024 * 1024, artifactFiles: 10, processes: 2 };
+
+function plan(mode: 'blocking' | 'advisory', reviewAgent: string | null): ResolvedTestPlanV1 {
+  const unsigned = { schemaVersion: 'resolved-test-plan.v1' as const, planId: 'plan:import', runId: 'run:import',
+    project: 'project', scope: { moduleId: 'module', gateId: null }, registrySnapshotDigest: digest,
+    createdAt: '2026-08-10T03:00:00.000Z', suites: [], nodes: [{ id: 'test', executionId: 'execution:test',
+      testIdentity: stableTestIdentity({ project: 'project', moduleId: 'module', gateId: null,
+        suiteInstanceId: null, nodeId: 'test', variation: {} }),
+      suiteInstanceId: null, kind: 'test' as const, provider, reportAdapters: [], mode, reviewAgent,
+      configuration: { schemaVersion: 'provider-configuration.v1' as const, contractId: provider.contractId,
+        schemaDigest: digest, values: { resultMode: 'junit-required' } }, dependencies: [], timeoutMs: 1000, limits, retryCount: 0,
+      concurrencyGroup: null, parentNodeId: null, variation: {},
+      evidence: { onPass: ['log'], onFail: ['log'], onError: ['log'] }, skipReason: null }],
+    links: [], concurrencyLimits: { default: 1 } };
+  return { ...unsigned, planDigest: resolvedTestPlanDigest(unsigned) };
+}
+
+function authorityReceipt(planDigest: string, resultDigest: string, suffix: string) {
+  const receiptId = `receipt:${suffix}`;
+  return { receiptId, receiptDigest: remotePlanDigest({ authorityId: `test-runner:${planDigest}`, receiptId, resultDigest }) };
+}
+
+function completed(job: RemotePlanJobV1, options: {
+  outcome: 'passed' | 'failed'; state?: 'completed' | 'errored'; artifact?: ArtifactRefV1;
+  reportFailure?: boolean; cleanup?: boolean; reports: ReportAdapterResultV1[]; counts: ProviderResultV1['counts'];
+}): { status: RemotePlanStatusV1; result: RemotePlanResultV1 } {
+  const node = job.plan.nodes[0]!;
+  const attemptUnsigned = { schemaVersion: 'attempt-result.v1' as const, planId: job.plan.planId,
+    runId: job.plan.runId, moduleId: job.plan.scope.moduleId, gateId: job.plan.scope.gateId,
+    suiteInstanceId: null, nodeId: node.id, executionId: node.executionId, testIdentity: node.testIdentity, nodeKind: node.kind,
+    attemptId: 'attempt:test:1', attemptNumber: 1, provider: node.provider, mode: node.mode,
+    executionState: options.state ?? 'completed', outcome: options.state === 'errored' ? null : options.outcome,
+    startedAt: '2026-08-10T03:00:01.000Z', completedAt: '2026-08-10T03:00:02.000Z', durationMs: 1000,
+    summary: options.outcome, counts: options.counts, findings: [], metrics: [],
+    reports: options.reports,
+    evidence: options.artifact ? [{ evidenceId: 'junit', type: options.artifact.type, artifact: options.artifact }] : [],
+    outputs: [], resources: { logBytes: 0, artifactBytes: options.artifact?.sizeBytes ?? 0 },
+    exitCode: options.state === 'errored' ? null : options.outcome === 'passed' ? 0 : 1,
+    signal: null, providerDetails: null };
+  const attemptDigest = attemptResultDigest(attemptUnsigned);
+  const attempt: AttemptResultV1 = { ...attemptUnsigned, resultDigest: attemptDigest,
+    receipt: authorityReceipt(job.plan.planDigest, attemptDigest, 'attempt') };
+  const nodeUnsigned = { schemaVersion: 'node-result.v1' as const, planId: job.plan.planId, runId: job.plan.runId,
+    moduleId: job.plan.scope.moduleId, gateId: job.plan.scope.gateId, suiteInstanceId: null,
+    nodeId: node.id, executionId: node.executionId, testIdentity: node.testIdentity, nodeKind: node.kind, mode: node.mode,
+    state: options.state ?? 'completed', outcome: options.state === 'errored' ? null : options.outcome,
+    attemptIds: [attempt.attemptId], finalAttemptId: attempt.attemptId, unstable: false, skipReason: null };
+  const nodeDigest = nodeResultDigest(nodeUnsigned);
+  const resultNode: NodeResultV1 = { ...nodeUnsigned, resultDigest: nodeDigest,
+    receipt: authorityReceipt(job.plan.planDigest, nodeDigest, 'node') };
+  const resultUnsigned = { schemaVersion: 'buster-plan-result.v1' as const,
+    workerRevision: 'a'.repeat(40), jobId: job.jobId,
+    planId: job.plan.planId, planDigest: job.plan.planDigest, runId: job.plan.runId,
+    attempts: [attempt], nodes: [resultNode], cleanupErrors: options.cleanup ? [{ nodeId: node.id, message: 'cleanup' }] : [],
+    completedAt: '2026-08-10T03:00:03.000Z' };
+  const resultDigest = remotePlanResultDigest(resultUnsigned);
+  const result: RemotePlanResultV1 = { ...resultUnsigned, resultDigest, receipt: remotePlanResultReceipt(job.jobId, resultDigest) };
+  const bytes = Buffer.from(JSON.stringify(result));
+  const contentDigest = `sha256:${crypto.createHash('sha256').update(bytes).digest('hex')}`;
+  return { result, status: { schemaVersion: 'buster-plan-status.v1', jobId: job.jobId, requestDigest: job.requestDigest,
+    state: 'completed', submittedAt: job.submittedAt, updatedAt: result.completedAt,
+    result: { schemaVersion: 'buster-plan-result-ref.v1', resultDigest, contentDigest, sizeBytes: bytes.byteLength }, error: null } };
+}
+
+const archive = Buffer.from('archive');
+const sourceSnapshotPrivateKey = crypto.generateKeyPairSync('ed25519').privateKey.export({ type: 'pkcs8', format: 'pem' });
+const sourceSnapshot = attestSourceSnapshot({ schemaVersion: 'source-snapshot.v1' as const, sourceType: 'git-commit' as const,
+  pipelineStageId: 'stage:test-gate',
+  repositoryId: 'repository:import', revision: `git:${'a'.repeat(40)}`, tree: `git:${'b'.repeat(40)}`,
+  archiveContentDigest: `sha256:${crypto.createHash('sha256').update(archive).digest('hex')}`,
+  archiveSizeBytes: archive.byteLength, creatorAuthority: 'nova:test' }, sourceSnapshotPrivateKey);
+
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'junit-execution-required-'));
+const recordLimits = { maximumRecords: 100, maximumBytes: 8 * 1024 * 1024, maximumRecordBytes: 2 * 1024 * 1024 };
+try { for(let name of ['ctrl','old','skip','warn','recover']) { const scenario={name,executed:true,failed:false},child={status:0},reportFile=path.resolve('ev-'+name,'report-a.xml')
+    const bytes = fs.readFileSync(reportFile);
+    const artifact: ArtifactRefV1 = { artifactId: `artifact:${scenario.name}`, type: 'test-report', mediaType: 'application/junit+xml',
+      contentDigest: `sha256:${crypto.createHash('sha256').update(bytes).digest('hex')}`, sizeBytes: bytes.length, storageUrl: pathToFileURL(reportFile).href };
+    const parsed = adapt({bytes, mediaType: artifact.mediaType, limits: {maximumCases: 100, maximumFindings: 100, maximumCaseFindings: 10}});
+    const report: ReportAdapterResultV1 = { schemaVersion: 'report-adapter-result.v1',
+      adapter: {adapterId:'junit',format:'junit',contractVersion:1,package:{packageId:'kubeclaw.junit-report',packageVersion:'1.0.0',contentDigest:digest}},
+      sourceArtifact: artifact, ...parsed };
+{ const mode='blocking'
+      const base: ProviderResultV1 = {schemaVersion:'provider-result.v1',outcome:scenario.failed?'failed':'passed',summary:'actual Node exit',
+        counts:{total:1,passed:scenario.failed?0:1,failed:scenario.failed?1:0,skipped:0},
+        findings:[],metrics:[],evidenceFiles:[],reports:[{evidenceId:'junit',format:'junit'}],outputs:[],exitCode:child.status,signal:null,providerDetails:null};
+      const zero = scenario.name === 'zero';
+      if (zero) assert.throws(()=>finalizeDirectCommandReports(base,[report],mode==='blocking'), /TEST_REPORT_ZERO_CASES/u);
+      // A zero-case terminal is a defensive Nova input vector; Buster rejects it above.
+      const finalized = zero ? {...base, counts:{total:0,passed:0,failed:0,skipped:0}}
+        : finalizeDirectCommandReports(base,[report],mode==='blocking');
+      const missing = !scenario.executed && mode==='blocking';
+      if (!zero) assert.equal(finalized.outcome, missing||scenario.failed?'failed':'passed');
+      assert.equal(finalized.counts.failed, parsed.counts.failed + parsed.counts.errored);
+      if (missing && !zero) assert.match(finalized.summary,/TEST_REPORT_NO_EXECUTED_CASES/u);
+      if (scenario.name==='mixed') assert.match(finalized.summary,/1 JUnit case\(s\) passed; 1 skipped/u);
+      // A forged/old passed outcome must also fail Nova's independent report check.
+      for (const remoteOutcome of new Set([finalized.outcome, 'passed'] as const)) {
+        const key = `${scenario.name}:${mode}:${remoteOutcome}`;
+        const job = createRemotePlanJob({idempotencyKey:key,pipelineStageId:'stage:test-gate',plan:plan(mode,'buster'),
+          sourceSnapshot,repositoryArchive:archive,grants:new Map([['test',[]]]),maximumConcurrency:1,submittedAt:'2026-08-10T03:00:00.000Z'});
+        const terminal = completed(job,{outcome:remoteOutcome,artifact,reports:[report],counts:finalized.counts});
+        const server = http.createServer((request,response)=>{
+          if (request.url?.includes('/evidence/')) response.end(bytes);
+          else if(request.url?.includes('/results/')) response.end(JSON.stringify(terminal.result));
+          else {response.statusCode=404;response.end();}
+        });
+        server.listen(0,'127.0.0.1'); await once(server,'listening');
+        try {
+          const address=server.address(); assert(address&&typeof address!=='string');
+          const transport=new HttpRemotePlanTransport({endpoint:`http://127.0.0.1:${address.port}`,authentication:'spiffe-proxy',maximumResponseBytes:2*1024*1024});
+          const storePath=path.join(root,key);
+          const store=new FileNovaGateImportStore(storePath,{recordLimits,maximumEvidenceStoreBytes:2*1024*1024});
+          const importer=new NovaRemoteGateImporter({store,evidence:transport,results:transport,maximumEvidenceBytes:2*1024*1024,maximumResultBytes:2*1024*1024});
+          const decision=await importer.import(job,terminal.status);
+          assert.equal(decision.state,mode==='blocking'&&(missing||scenario.failed)?'failed':'passed');
+          assert.equal(decision.reviews.length,0);
+          if(missing) assert.match(decision.nodes[0]!.reason,/TEST_REPORT_NO_EXECUTED_CASES/u);
+          assert.equal(gateDecisionStageResult(decision).outcome,decision.state==='failed'?'request_fix':'passed');
+          const reopened=new FileNovaGateImportStore(storePath,{recordLimits,maximumEvidenceStoreBytes:2*1024*1024});
+          assert.equal((await reopened.readExecutionGraphs())[0]!.decisionDigest,decision.decisionDigest);
+console.log(name,artifact.contentDigest,parsed.counts,decision.state,gateDecisionStageResult(decision).outcome,decision.decisionDigest)
+        } finally {server.close();await once(server,'close');}
+      }
+    }
+  }
+} finally {fs.rmSync(root,{recursive:true,force:true});}
+```
+
+### C · api.mjs
+
+```
+import fs from 'node:fs'
+import http from 'node:http'
+import {provider} from './skills/buster/plugins/api-flow/src/provider.js'
+let status=200,hits=0
+let s=http.createServer((q,r)=>{hits++;r.writeHead(status,{'Connection':'close'});r.end('4')})
+let listen=port=>new Promise(resolve=>s.listen(port,'127.0.0.1',resolve))
+let stop=()=>new Promise(resolve=>s.close(resolve))
+await listen(0)
+let port=s.address().port,url='http://127.0.0.1:'+port
+for(let m of ['ctrl','500','bare','invalid','down','restore','lost','missing-report']){
+hits=0;status=['500','bare'].includes(m)?500:200
+if(m=='down')await stop()
+if(m=='restore')await listen(port)
+let step={id:'a1',path:'/double/2',expect:{status:200,bodyContains:'4'}}
+if(m=='bare')delete step.expect
+if(m=='invalid')step.expect.status=700
+let d='api-'+m
+fs.mkdirSync(d);fs.writeFileSync(d+'/flow.json',JSON.stringify({schemaVersion:'kubeclaw.api-flow.v1',steps:[step]}))
+if(m!='down')await new Promise((resolve,reject)=>http.get(url+step.path,r=>{let b='';r.on('data',t=>b+=t);r.on('end',()=>{console.log(m,'reader',r.statusCode,b);resolve()})}).on('error',reject))
+hits=0
+try{let r=await provider().execute({configuration:{values:{flowFile:'flow.json',url}},inputs:[],workspace:{repository:d,evidence:m=='missing-report'?'absent':d},timeoutMs:2000,testIdentity:'T03-'+m},{workspaceRoot:process.cwd(),signal:AbortSignal.timeout(3000),async invoke(k,q){let t=await fetch(q.resource.canonicalId,{signal:AbortSignal.timeout(2000)});let body=await t.text();if(m=='lost')throw Error('response lost');return {status:t.status,body}}});console.log(m,hits,r.outcome,r.summary,JSON.parse(fs.readFileSync(d+'/api-flow-result.json')).records)}catch(e){console.log(m,hits,e.cause?.code||e.message,fs.existsSync(d+'/api-flow-result.json'))}
+}
+await stop()
+```
+
+### C · cov.mjs
+
+```
+import fs from 'node:fs'
+import {createHash} from 'node:crypto'
+import {provider} from './skills/buster/plugins/coverage-budget/src/provider.js'
+for(let m of ['ctrl','lie','low','none','empty','digest','recover']){
+let text=m=='empty'?'':['SF:A.js','DA:1,1','DA:2,'+(m=='low'?0:1),'LF:'+(m=='lie'?100:2),'LH:'+(m=='low'?1:2),'end_of_record',''].join('\n')
+let file=new URL(m+'.lcov',import.meta.url)
+fs.writeFileSync(file,text)
+let artifact={mediaType:'text/lcov',storageUrl:file.href,sizeBytes:text.length,contentDigest:'sha256:'+createHash('sha256').update(m=='digest'?'bad':text).digest('hex')}
+try{let r=await provider().execute({configuration:{values:{minimumLinePercent:90}},inputs:m=='none'?[]:[{name:'a',kind:'artifact',artifact}]});console.log(m,r.outcome,r.metrics.map(t=>t.value),r.exitCode)}catch(e){console.log(m,e.message)}
+}
+```
+
+### C · oa2.mjs
+
+```
+import {openapiContractTool} from './skills/nova/plugins/lint/src/engine/openapi-tool.ts'
+import fs from 'node:fs'
+let policy=JSON.parse(fs.readFileSync('charts/kubeclaw/files/config/lint-policy.json'))
+for(let [method,op] of [['get',{operationId:'ok',responses:{200:{description:'yes'}}}],['get',{}],['trace',{}],['get',null],['get',{operationId:'',responses:[]}]]){
+let spec={openapi:'3.0.3',info:{title:'probe',version:'1'},paths:{'/a':{[method]:op}}}
+fs.writeFileSync('f1/openapi.json',JSON.stringify(spec))
+console.log(method,op,openapiContractTool().run({repoRoot:process.cwd(),policy,tool:policy.tools.find(t=>t.id=='openapi-contract'),changedFilesRequested:true,changedFiles:['f1/openapi.json']}))
+}
+```
+
+### Gegenproben · probe.mjs
+
+```
+import fs from 'node:fs';
+import http from 'node:http';
+import crypto from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
+import {adapt} from './skills/buster/plugins/junit-report-adapter/src/adapter.js';
+import {finalizeDirectCommandReports as finish} from './skills/buster/engine/test-gates/report-finalizer.ts';
+const root=fs.mkdtempSync('/tmp/t03fault-'), repo=root+'/repo/';
+fs.mkdirSync(repo);
+const xml=(tag='',fail=0)=>'<testsuite tests="1" failures="'+fail+'"><testcase name="A1">'+tag+'</testcase></testsuite>';
+const junit=bytes=>adapt({bytes:Buffer.from(bytes),mediaType:'application/xml',limits:{maximumCases:10,maximumCaseFindings:10}});
+const digest=s=>'sha256:'+crypto.createHash('sha256').update(s).digest('hex');
+function artifact(name,mediaType,s){
+ fs.writeFileSync(repo+name,s);
+ return {name,kind:'artifact',artifact:{mediaType,sizeBytes:Buffer.byteLength(s),contentDigest:digest(s),storageUrl:pathToFileURL(repo+name).href}};
+}
+async function run(id,name,values,invoke,inputs=[]){
+ const p=(await import('./skills/buster/plugins/'+name+'/src/provider.js')).provider();
+ const evidence='t03fault-'+id;
+ fs.mkdirSync(root+'/'+evidence,{recursive:true});
+ let calls=0;
+ try{
+ const result=await p.execute({runId:evidence,nodeId:'a',attemptId:'one',testIdentity:'A1',configuration:{values},workspace:{repository:'repo',evidence},timeoutMs:1000,limits:{artifactFiles:5,artifactBytes:100000,processes:2,logBytes:1000},inputs},
+ {workspaceRoot:root,signal:AbortSignal.timeout(2000),invoke:async(...a)=>{calls++;return invoke(...a)}});
+ console.log(id,calls,result.outcome,result.counts,result.summary,result.exitCode);
+ return result;
+ }catch(e){console.log(id,calls,e.message)}
+}
+try{
+for(const [id,n,da] of [['c1',1,''],['c2',2,''],['c3',2,'DA:2,0\n'],['c4',0,'']])
+ await run(id,'coverage-budget',{minimumLinePercent:100},null,n?[artifact('lcov','text/lcov','SF:a\nDA:1,1\n'+da+'LF:'+n+'\nLH:1\nend_of_record\n')]:[]);
+for(const [id,axe] of [['a1',{passes:[{id:'lang'}]}],['a2',{passes:[]}],['a3',{violations:[{id:'lang',nodes:[{target:['html']}]}]}]])
+ await run(id,'axe',{url:'http://127.0.0.1',routes:['/'],profiles:['desktop']},()=>({schemaVersion:'browser-axe-result.v1',results:[{route:'/',profile:'desktop',axe}]}));
+for(const [id,body] of [['j1',xml()],['j2',xml('',1)],['j3',xml('<error/>')],['j4',xml('<failure/>',1)],['j5',xml('<skipped/>')],['j6','<testsuite/>']]){
+ try{const j=junit(body);console.log(id,j.counts,finish({outcome:'passed',findings:[]},[j],true).summary)}catch(e){console.log(id,e.message)}
+}
+for(const id of ['d1','d2','d3']){
+ if(id==='d2')fs.writeFileSync(repo+'out.xml',xml());
+ const before=fs.existsSync(repo+'out.xml')?digest(fs.readFileSync(repo+'out.xml')):null;
+ const res=await run(id,'direct-command',{executable:'node',args:['-e',''],resultMode:'junit-required',reports:[{id:'a',path:'out.xml',format:'junit',mediaType:'application/xml'}]},(_,r)=>{
+ const cmd=spawnSync(process.execPath,r.payload.args,{cwd:r.payload.workingDirectory,timeout:2000});return {exitCode:cmd.status,signal:cmd.signal}});
+ if(res){const b=fs.readFileSync(root+'/t03fault-'+id+'/'+res.evidenceFiles[0].file);console.log(id,before===digest(b),finish(res,[junit(b)],true).summary)}
+}
+const url='http://127.0.0.1';
+for(const [id,schema,value] of [['o1',{format:'date-time'},'2026-02-28T00:00:00Z'],['o2',{format:'date-time'},'2026-02-30T00:00:00Z'],['o3',{maxLength:1},'x'],['o4',{maxLength:1},'😀']]){
+ const op={operationId:'read',responses:{200:{description:'ok',content:{'application/json':{schema:{type:'string',...schema}}}}}};
+ fs.writeFileSync(repo+'spec',JSON.stringify({openapi:'3.1.0',paths:{'/':{get:op}}}));
+ await run(id,'openapi',{url,specFile:'spec',operations:[{operationId:'read'}]},()=>({status:200,body:JSON.stringify(value),headers:{'content-type':'application/json'}}));
+}
+const image={digest:digest('demo'),reference:'local.invalid/demo@'+digest('demo')};
+for(const [id,cause] of [['k1','transport'],['k2','assertion']])
+ await run(id,'kubernetes-fixture',{image,serviceName:'demo',servicePort:80},()=>({ok:false,namespace:'demo',errorCode:'TEST',failureEvidence:{diagnosis:{cause},pods:[{containerStatuses:[{state:{terminated:{exitCode:1}}}]}]}}),[artifact('checked-manifest','application/vnd.kubeclaw.checked-kubernetes-yaml','kind: Service')]);
+let code=500,requests=0;
+const server=http.createServer((req,res)=>{requests++;res.writeHead(code,{'Connection':'close'});res.end('4')});
+const start=port=>new Promise(resolve=>server.listen(port,'127.0.0.1',resolve)),stop=()=>new Promise(resolve=>server.close(resolve));
+await start(0);const port=server.address().port;
+const local=url+':'+port;
+async function request(u){const r=await fetch(u,{signal:AbortSignal.timeout(1000)});return {status:r.status,body:await r.text()}}
+try{
+ const captured=await request(local+'/');console.log('captured',captured);
+ const expect={status:200,bodyContains:'4'};
+ for(const [id,exp] of [['h1',expect],['h2',undefined],['h3',{status:700}],['h4',expect],['h5',expect],['h6',expect],['h7',expect]]){
+ if(id==='h4')await stop();
+ if(id==='h5')await start(port);
+ if(id==='h7')code=200;
+ const file=root+'/t03fault-'+(id==='h5'?'h4':id)+'/api-flow-result.json';
+ if(id==='h5')console.log('before replay',fs.existsSync(file),requests);
+ fs.writeFileSync(repo+'flow',JSON.stringify({schemaVersion:'kubeclaw.api-flow.v1',steps:[{id:'a',path:'/',expect:exp}]}));
+ await run(id,'api-flow',{url:local,flowFile:'flow'},async(_,r)=>{
+ const response=['h1','h2'].includes(id)?captured:await request(r.resource.canonicalId);
+ if(id==='h6'){console.log('lost',response);throw Error('LOST_BEFORE_RECEIPT')}
+ return response});
+ console.log('requests',requests,'artifact',fs.existsSync(root+'/t03fault-'+id+'/api-flow-result.json'));
+ }
+}finally{if(server.listening)await stop()}
+}finally{fs.rmSync(root,{recursive:true});console.log('remaining',fs.existsSync(root))}
+import {stripTypeScriptTypes} from 'node:module';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+const span=(p,a,b)=>fs.readFileSync(new URL('./'+p,import.meta.url),'utf8').split('\n').slice(a-1,b).join('\n');
+const lint='skills/nova/plugins/lint/src/engine/';
+const specFindings=Function(stripTypeScriptTypes(span(lint+'openapi-tool.ts',6,56))+'\nreturn specFindings')();
+for(const [id,item] of [['l1',{get:{}}],['l2',{trace:{}}],['l3',{get:{operationId:'a',responses:[]}}],['l4',{get:{operationId:'a',responses:{200:{description:'ok'}}}}]])
+ console.log(id,specFindings('openapi.json',{openapi:'3.1.0',paths:{'/':item}}).map(x=>x.code));
+const hadolint=Function('fs','path','configuredTargetFilesForScope','requireToolExecution','safeExec','failParse',
+ stripTypeScriptTypes(span(lint+'parsers.ts',4,10)+'\n'+span(lint+'container-yaml-tools.ts',12,68))+'\nreturn hadolintTool()');
+const tmp=fs.mkdtempSync('/tmp/t03parser-'),file=tmp+'/Dockerfile';
+try{
+ fs.writeFileSync(file,'FROM scratch');
+ const item={code:'X',level:'error',line:1,message:'demo'};
+ for(const [id,form,exitCode] of [['l5',[item],0],['l6',item,0],['l7',item,1]]){
+ const tool=hadolint(fs,path,()=>[file],x=>x,async()=>({stdout:JSON.stringify(form),exitCode}),()=>({errors:'failParse'}));
+ console.log(id,(await tool.run({repoRoot:tmp,tool:{timeout_ms:1000}})).errors);
+ }
+ const statement=span('tests/verification/contracts/check-project-compiler.mts',194,194).split('launch(); ')[1];
+ const check=Function('assert','fs','rejected','output',statement);
+ for(const [id,cmd] of [['t1',''],['t2','process.exit(1)'],['t3','setTimeout(()=>{},5000)']]){
+ const r=spawnSync(process.execPath,['-e',cmd],{timeout:2000});
+ try{check(assert,fs,r,tmp+'/absent');console.log(id,r.status,r.error?.code,'accepted')}catch{console.log(id,r.status,'refused')}
+ }
+ for(const [id,mode] of [['r1','deny'],['r2','call'],['r3','resolve']]){
+ let calls=0;
+ const f={store:{withRetainedImport:async(a,b,cb)=>{if(mode==='deny')throw Error('DENIED');if(mode==='call'){calls++;await cb()}}}};
+ const test=Function('assert','f','current','return (async()=>{'+span('tests/verification/reliability/nova-dispatch-retained-authority.test.mjs',83,83)+'})()');
+ try{await test(assert,f,{});console.log(id,calls,'accepted')}catch{console.log(id,calls,'refused')}
+ }
+}finally{fs.rmSync(tmp,{recursive:true})}
+```
+
+### HTTP-Textregel · node text.mjs
+
+```
+import {provider} from './skills/buster/plugins/http/src/provider.js'
+for(let body of ['healthy','unhealthy','down','timeout','healthy']){
+let z=await provider().execute({configuration:{values:{url:'http://127.0.0.1:8080',expectedText:'healthy',expectedStatuses:[200]}},timeoutMs:1000,inputs:[]},{log(){},invoke(){if(body==='timeout')throw Error('HTTP_REQUEST_TIMEOUT');return {status:200,body,sizeBytes:body.length,durationMs:1,bodyDigest:'sha256:'+'1'.repeat(64)}}})
+console.log(body,z.outcome,z.findings.map(x=>x.rule))}
+```
+
+### HTTP-Textregel · Rückgabe
+
+```
+healthy passed []
+unhealthy passed []
+down failed [ 'http.response-text' ]
+timeout failed [ 'http.timeout' ]
+healthy passed []
+```
