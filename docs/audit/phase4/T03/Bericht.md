@@ -1033,3 +1033,78 @@ healthy passed []
 **Abnahmereihenfolge.** Vor dem ersten Versuch die versionierte Liste der Pflicht-IDs, Quelle, Scope und erwartete Antwort sichern. Die Provider müssen einzeln ausweisen, was sie messen. Ein Befehl, eine geprüfte Zeile, ein Browserfall und ein unabhängiges Abnahmekriterium haben verschiedene Bedeutungen. Das native Veto vor dem optionalen Testagenten, explizite JUnit-Mindestprüfung, Eindeutigkeit der Titel, Digestbindung und Wiederlesen erhalten. Mit und ohne optionalen Agenten muss derselbe fehlende Pflichtfall sperren. Fehlende, alte und widersprüchliche Belege getrennt diagnostizieren. Vor Wiederholung zuerst am Empfänger lesen. Der zweite Anlauf darf ohne erneute Ausführung keine neue Leistung zählen.
 
 **Offene Entscheidungen.** Phase 5 prüft die statischen Providergrenzen mit echten, getrennt freigegebenen Laufpaaren, den unbekannten externen Gebrauch der Paritätsskripte, den Zeitpunkt der Testplanänderung, die Wiederaufnahme nach verlorener Forge-Antwort und das Profil auf frischem Volume. Weder ein neuer Genehmigungsstand noch ein echter Modelllauf wurden hergestellt. Phase 6 soll pro Anbieter Mindestmenge, Gültigkeitsbereich, Ablaufdiagnose und Empfänger festlegen. J08 und J17 gemeinsam gegen eine fehlende Pflicht-ID und gegen einen echten fachlichen Fehler testen. D12 braucht eine prüfbare Trennung von Ablaufdiagnose und fachlicher Abnahme. Für L16 ist der Wechsel erst nach Vergleich mit einer unabhängigen Sollmenge bewertbar. Keine Architekturentscheidung oder Freigabe.
+
+## Nachprüfung über lokale Nova- und Buster-Stores
+
+`timeout 35 node tests/verification/reliability/coverage-remote.test.mts` auf D mit unverändertem Test, Node 24.24.0, Git, tar und lokal verlinkten Workspaces. Nach Ergänzung fehlender Registry-Schemata aus D lief der Test mit einem PASS in 3,237 s. Beide Stores, Git-Kandidat und der Buster-Dienst auf Loopback waren real. Kein produktiver Start. Die drei Pläne von run:coverage erreichen completed. Die Pfadbedingung verhindert jeweils die Ausführung des Testknotens. Ohne Coverage bleibt die Entscheidung passed, mit Pflicht für denselben Knoten failed/skipped und bei fehlender Deklaration failed/missing. Die Assertions prüfen Kandidat und Plandigest bei beiden Pflichten. Der Test beendet den Dienst und entfernt den temporären Baum.
+
+Dies grenzt die Befunde aus gate.mjs ein. Ein vom Plan vorgesehener Skip ist von einem unvorhergesehenen Skip ohne Versuch und von einem abgeschlossenen Versuch mit übersprungenem Ergebnis zu unterscheiden. Die zuletzt genannte Hülle verlor diese Information auf dem Weg zur Coverage. Die nachgelagerte Speicherung eines solchen echten Providerlaufs ist weiterhin offen.
+
+**Weitere Gegenproben.** Bei Abnahme.mjs Z. 80–90 scheitert die geänderte finale Anforderung bei beiden Manifestversionen mit DELIVERY_CUMULATIVE_MODULES_MISMATCH. Nach zusätzlicher Änderung des Modulsolls scheitert die frühere Entscheidung mit COVERAGE_EXPECTED_POLICY_MISMATCH. Das sind zwei Leseprüfungen innerhalb jedes bestehenden Laufs. Ein Wiederanlauf nach zwei echten Merges bleibt offen. Verweise über die Fallgrenze dienen der Einordnung, die Zuständigkeit bleibt bei der ursprünglichen Belegzeile.
+
+Der separate Visual-Leser akzeptiert 0/0, verwirft doppelte IDs und eine Unterschreitung der deklarierten Zahl. Die synthetischen Eingaben liegen in frischen Verzeichnissen ausserhalb von D. Beim erneuten Packvergleich beanstandet der direkte Leser für Job und Deployment dieselben fünf Eigenschaften. Die Ressourcengrenzen sind für beide sinnvoll. Ob der Batch-Job Dienstproben braucht, muss separat begründet werden.
+
+### visual.py
+
+```
+import os,json,subprocess,tempfile
+script=os.path.abspath('D/tests/verification/contracts/check-pipeline-visual-baseline.mjs')
+with tempfile.TemporaryDirectory() as d:
+ os.makedirs(d+'/docs/architecture')
+ for n,ids in [(None,[]),(1,['A']),(2,['A','A']),(1,[]),(0,[])]:
+  if n!=None:
+   with open(d+'/docs/architecture/pipeline-test-gate-visual-baseline.json','w') as f:json.dump(dict(schemaVersion='suite-baseline.v1',legacySuite='visual-reg',successor='kubeclaw.visual@1',expectedItemCount=n,items=[dict(id=i) for i in ids]),f)
+  p=subprocess.run(['node',script],cwd=d,timeout=8,capture_output=True,text=True)
+  print(n,ids,p.returncode,p.stdout.strip() or ('ENOENT' if 'ENOENT' in p.stderr else 'Assertion' if 'AssertionError' in p.stderr else 'unknown'))
+
+```
+
+### visual.log
+
+```
+None [] 1 ENOENT
+1 ['A'] 0 {"ok":true,"phase":"visual-baseline","items":1}
+2 ['A', 'A'] 1 Assertion
+1 [] 1 Assertion
+0 [] 0 {"ok":true,"phase":"visual-baseline","items":0}
+
+```
+
+### D/workload.mjs
+
+```
+import fs from 'node:fs'
+import {registerKubernetesPolicyTools} from './skills/nova/plugins/lint/src/engine/kubernetes-policy-tools.ts'
+import {validateLintPolicy} from './skills/nova/plugins/lint/src/engine/policy.ts'
+let p=process.cwd()+'/state/lint-config/lint-policy.json',policy=validateLintPolicy(JSON.parse(fs.readFileSync(p)),p,{today:'2027-01-02'}),tool;registerKubernetesPolicyTools(t=>tool=t)
+let root=fs.mkdtempSync('../workload-')
+try{
+for(let kind of ['Job','Deployment']){
+let value={kind,apiVersion:kind==='Job'?'batch/v1':'apps/v1',metadata:{name:'demo'},spec:{template:{metadata:{labels:{app:'demo'}},spec:{containers:[{name:'app',image:'example.invalid/a:1'}]}}}}
+if(kind==='Job')value.spec.template.spec.restartPolicy='Never'
+else value.spec.selector={matchLabels:{app:'demo'}}
+fs.writeFileSync(root+'/http.yaml',JSON.stringify(value))
+let r=await tool.run({repoRoot:root,policy,policyProject:policy.projects[0]});console.log(kind,r.evidence[0].sha256,r.findings.map(x=>x.message))}
+}finally{fs.rmSync(root,{recursive:true})}
+
+```
+
+### workload.log
+
+```
+Job edc80bfdabb43bdec5e2d28f8859850237a0ca35f203cb2cdfa6fc8c3675cc51 [
+  "Job/demo container 'app' does not declare required environment variable REDIS_HOST.",
+  "Job/demo container 'app' has no readinessProbe.",
+  "Job/demo container 'app' has no livenessProbe.",
+  "Job/demo container 'app' has no CPU limit.",
+  "Job/demo container 'app' has no memory limit."
+]
+Deployment 7dc6443d3108fb346486066dced16f242b862364dc5767f265b1ccc501c0e541 [
+  "Deployment/demo container 'app' does not declare required environment variable REDIS_HOST.",
+  "Deployment/demo container 'app' has no readinessProbe.",
+  "Deployment/demo container 'app' has no livenessProbe.",
+  "Deployment/demo container 'app' has no CPU limit.",
+  "Deployment/demo container 'app' has no memory limit."
+]
+
+```
