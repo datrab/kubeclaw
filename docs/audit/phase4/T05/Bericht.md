@@ -278,3 +278,742 @@ console.log(await discardLegacyJournal(old,f.options.recordLimits,now))
 - **E19.** charts/kubeclaw/files/ops-mcp/client.mjs:21–25 selektiert nur bei SSE die ID 1. Im JSON-Zweig kann ein Ergebnis ohne ID übernommen und bei fehlendem Ergebnis undefined aufgelöst werden. Unabhängig davon trennt skills/buster/engine/test-gates/remote-plan-http.ts:16–29,114–126 die Authentisierungswege, verweigert bei negativer Prüfung vor Übergabe. Das ersetzt keine der fünf Autorisierungsmessungen am Ziel.
 - **E20.** In skills/nova/core/telemetry/observers.ts:28,86–106 kann ein leerer Fehlertext vom failed-Versuch zum Cursor führen. observer-delivery.ts:26–37 trennt stabile Delivery von ausführungsbezogenem Schlüssel beim Operator-Provider. In skills/common/plugin-runtime/foundation/observability/durable-delivery.ts:400–424 wird der Producer-Typ einer eingehenden Quittung geprüft. Davon getrennt verwirft compact:430–436 lokal gespeicherte wahrheitswertige acknowledged-Felder auch bei falschem Datentyp. Kein Beleg einer tatsächlichen Operatorzustellung.
 - **E21.** In skills/common/plugins/openclaw-agent-observer/src/index.ts:80–94,230–234 und redis-writer.ts:221–223,281–285 endet die Rückverfolgung an einer Warnung pro Schlüssel je Instanz. Konfiguration, Hook und Redis-Art liefern keine Lauf- oder Versuchsidentität im strukturierten Warnobjekt. Für die spätere Ursache sind zusätzliche korrelierte Eingangsbelege erforderlich. Markerfreiheit, spätes Ereignis und Zugriff nach Rollenentzug bleiben ohne Belegpaar offen.
+
+## E19 bis E21 · Grenze vorhandener Belege
+
+Für diese drei Fälle gilt B. Sämtliche nachfolgenden Zahlen aus Vorprüfungen beschreiben deren Testdaten. Kein Provider, Zielrepository, Gateway oder Diagnoseziel wurde angesprochen. Bei fehlender Empfängerseite bleibt der anschliessende Versuch blockiert. Die Z-Nummern folgen hier der T05-Reihenfolge der Varianten.
+
+**E19.** AC2005-R aus A20-P005 vergleicht JSON und SSE bei Antwort-ID 1 bzw. 2 sowie fehlendem Ergebnis. Für eine gänzlich fehlende ID liegt nur die Codegegenprobe vor. Bei JSON entfällt der ID-Vergleich, bei SSE wird ID 1 gesucht. Beide können bei passender ID ohne result auf undefined enden. Der Timer meldet nach 130 s ungeklärte externe Wirkung. Das ist keine Quittung. Z20–24 verlangen getrennt Repo-Mutation, Brokerfreigabe, lokalen Kontakt, autorisierten Start und Clusterentscheidung. Ein vorbereiteter Auftrag mit korrekter URL kann an jeder dieser Grenzen noch scheitern. Nach Ablehnung denselben Auftrag lesen und den Empfängerzähler vor Wiederholung vergleichen.
+
+**E20.** AC17-14-C erfasst drei Checkpoints, die Q5-E02-Probe zwei bei zehn fehlgeschlagenen Versuchen. Verschiedene Fixtures mit derselben Verzweigung in observers.ts:87. Das Journal enthält failed, der leere Text lässt den Cursor trotzdem vorlaufen. Für AC13-O bleibt bei Boolean false ein Eintrag mit leerem Cursor. Mit Text "false" nach Wiederöffnung null pending und ein entfernter Eintrag. Der alte Plattformversuch nutzte ersetzte Sperren und Verzeichnissynchronisation. Das Filterprädikat im D-Code bestätigt die Ursache. Ablehnung eines fremden Producer-Typs am Eingang bleibt erhaltenswert. Für JSON, Discord und Transport-Publisher jeweils Request, Übernahme, Rückantwort und sichtbare Nachricht getrennt lesen. Ein 202, eine Zustell-ID und eine dauerhafte Empfangsquittung haben verschiedene Aussagekraft. Q3/3 und Q5/2 bleiben für die tatsächlichen Empfänger offen. Zwei Senken, je Run einen eigenen Cursor, zwei Pflichtmeldungen und die 20 bekannten Abschlüsse mit Generation und Digest vergleichen. Fehlende Einträge einzeln ausweisen.
+
+**E21.** Rückwärts vom Endstatus zuerst den passenden Attempt und seine Frist, dann das Ergebnis samt Digest, Observer-Versuch, dauerhaften Cursor und Empfang suchen. Bei fehlender Run-ID ist die Zuordnung unbekannt. S6-L01 wird durch den Schlüssel aus Fehlerklasse und Ereignisart gestützt. Eine gemeinsame Warnung für zwei Runs reicht nicht zur Ursachenzuordnung. Die D-Konfiguration verbindet CRI, Alloy, Loki und die Datenquelle, belegt aber weder einen vollständigen Trace noch die Leserechte. Q4/E09 zusätzlich zwei Runner vor und nach Frist mit unveränderter ID vergleichen. Aus E19 keine Messung übertragen. Q5/6 verlangt einen weiteren Versuch mit Entzug, Rotation, unterbrochener Sammlung und fehlendem Modellfeld. Je Testlauf zwei Versuche, zuerst verspätetes und dann doppeltes Ereignis. Genau eine Wirkung, beide Versuche sichtbar, privater Marker nur beim berechtigten Leser. Bei Verlust sichere Referenz, Komponente, Operation, Fehlercode, beobachtete Ursache oder unbekannt, Auswirkung und nächsten Abgleich nennen. Keine privaten Rohdaten protokollieren.
+
+## Übergabe und Zählweise
+
+65 Zuordnungen gegen Belege.csv, Original-JSON, D-Blob und AC sowie alle zwölf bisherigen K-Urteile geprüft. Die 159 unterschiedlichen D-Dateien der direkten Originalverweise wurden gegen inventory.csv gehasht. Die K-Felder im Belegverweis geben den historischen Stand wieder. Weiter offene Einzelkriterien bleiben am zugehörigen AC erhalten. Die drei zusätzlichen Q5-R-Verweise R16, R19 und R20 werden über ihre Haupt-IDs mit Abnahme.csv verbunden. Keine Umwertung zentraler Register. 11 offene Ausgangszeilen, davon R20 lokal für die tatsächlich unterbrochene HTTP-Antwort beantwortet. D01, D02, M01, M02, R03, E11, E25, E24, E26 und O07 benötigen weitere Nachweise.
+
+Laufprotokoll und Abgleich unterscheiden einzelne Prüfgrenzen von unabhängigen Wirkungen. D-Zeilen vergleichen Quellen, Offen-Zeilen begrenzen die Aussage, Z-Zeilen ordnen Originalaufträge zu. Fünf Controller-Serien, neun Rollenrenderings und zwei Ablehnungen unvollständiger Ops-Paare sind getrennt. Keine Modellaufrufe und keine gestarteten Pipeline-Jobs. Einzige synthetische Loop-Probe mit zwei Stufen ohne terminalen Eintrag. Versuche zählen die jeweiligen Operationen, einschliesslich Wiederöffnung. Die lokalen Laufkennungen dienen der Zuordnung, sie ersetzen keine Produkt-Trace-ID. Bei gleicher Kennung nicht aufsummieren. Fristangaben in Befehlen sind Testlimits. Zeiten im Bericht sind gemessene Einzelwerte und überlappen bei paralleler Ausführung. Keine Hochrechnung auf Betriebskosten.
+
+**Phase 5** sollte die generische 400-Diagnose gegen Speicherknappheit und unterbrochenen Abbau prüfen, die beiden Aufbewahrungsmodi gegen das verbindliche Soll entscheiden und die fehlenden Gegenpaare aus K und B einfordern. Für Q3/4 getrennt die native Fixture vor Abschlussquittung mit gesichertem Besitzer prüfen. native-fixture-lifetime.ts:42 bricht bei offenem Teardown ab, der Executor muss Prozessende und Journal vor seal zusammenführen. Der folgende zusätzliche Resolverlauf verwendet nur das alte Journal. `timeout 15 node legacy05.mjs` zeigte bei fehlender Datei zweimal LEGACY_UNVERIFIED, bei gültiger ID nur für die passende ID den Altpfad. Eine beschädigte Zeile wählt für beide IDs ein leeres v2. Der Auto-Modus könnte dort start wählen. Kein Start ausgeführt.
+
+~~~js
+import fs from 'node:fs'
+import {repositoryReviewRunRoot as resolve} from './scripts/lib/repository-review-run-root.mjs'
+const root=fs.mkdtempSync('/tmp/t05-old-'),d=root+'/runs/t05_a'
+try{
+fs.mkdirSync(d,{recursive:true})
+for(const x of [undefined,'t05:a','t05_a','{']){
+if(x)fs.writeFileSync(d+'/events.jsonl',x==='{'?x:JSON.stringify({identity:{runId:x}}))
+for(const id of ['t05:a','t05_a'])try{const p=resolve(root,id);console.log(x,id,p===d,fs.existsSync(p+'/events.jsonl'))}catch(e){console.log(e.message)}
+}
+}finally{fs.rmSync(root,{recursive:true})}
+~~~
+
+**Phase 6** sollte das Ergebnis und seine Zustellbestätigung getrennt speichern, Konflikte vor einem erneuten Schreibversuch auflösen und aktive Schreiber bis zum letzten Effekt verfolgen. Vor Übernahme je Vertrag die funktionierenden Negativfälle, die Wiederholung ohne zweiten Import, den Schutz aktiver Arbeit und das explizite Melden unvollständiger Diagnose erhalten. J06, J09, J23 und J24 bleiben Vorschläge. Zuerst dieselben Abnahmen am zuständigen Modul prüfen. Weitere Dienste oder Speicher erst bei nachgewiesenem Isolationsbedarf entscheiden. Kein Entfall und keine Änderung des Bestands.
+
+## Reproduktionsanhang
+
+Nur für die isolierte D-Kopie. Die folgenden zusätzlichen Beobachter als Dateien unter tests/verification/reliability ablegen, b42.mjs im Wurzelverzeichnis. Für t05l, t05q und t05fullu die oben dokumentierte Store-Extraktion verwenden. Die Loopback-Tests verwenden ausschliesslich synthetische Daten. t05-replay enthält die zwei bewusst im ursprünglichen Zustand belassenen fehlgeschlagenen Erwartungen.
+
+### b42.mjs
+
+~~~ts
+import fs from 'node:fs/promises'
+import assert from 'node:assert/strict'
+import {cleanupTerminalWorkspace as clean} from './skills/buster/engine/test-gates/terminal-workspace.ts'
+const root=await fs.mkdtemp('./q05-')
+try{
+await fs.mkdir(root+'/workspace/evidence',{recursive:true})
+const fd=await fs.open(root+'/workspace/evidence/late','w')
+await fs.writeFile(root+'/repository.tar.gz','in')
+await fd.write('T05')
+assert.equal(await fs.readFile(root+'/repository.tar.gz','utf8'),'in')
+await fd.write('-done');await fd.sync();await fd.close()
+await clean(root);await clean(root)
+assert.equal(await fs.readFile(root+'/workspace/evidence/late','utf8'),'T05-done')
+await assert.rejects(fs.stat(root+'/repository.tar.gz'),{code:'ENOENT'})
+console.log('readback T05-done, input gone')
+}finally{await fs.rm(root,{recursive:true,force:true})}
+
+~~~
+
+### t05l.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/t05-store.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const output=completed(job,{outcome:'passed'});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts';
+for(const days of [2,14])test('E18-T05-L'+days,async t=>{
+const f=fixture(t,days===2?{mode:'retain_days',days}:undefined);
+const ids=[];for(const k of 'abc')ids.push((await f.done('T05-L'+days+k)).job);
+let clock=now,reads=0,acks=0;
+const open=()=>new FileBusterPlanJobStore(f.root+'/state',f.options), openN=()=>new FileNovaGateImportStore(f.root+'/nova',{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576});
+const transport={async result(...args){reads++;return JSON.parse((await open().result(...args)).toString())},async evidence(){throw Error('unexpected')},async acknowledge(jobId,requestDigest,resultDigest){acks++;return open().acknowledge(jobId,{requestDigest,resultDigest},clock)}};
+const imp=async j=>new NovaRemoteGateImporter({store:openN(),results:transport,evidence:transport,maximumEvidenceBytes:1048576,maximumResultBytes:1048576}).import(j,(await open().header(j.jobId)).status)
+assert.equal((await imp(ids[0])).state,'passed')
+const D=86400000
+for(const x of [1,2*D-1,2*D,2*D+1,14*D-1,14*D,14*D+1]){
+clock=new Date(Date.parse(now)+x).toISOString()
+const q=await open().collectRetention(clock,f.runtime,new Set([ids[2].jobId]))
+const states=[]
+for(const {jobId:id} of ids){const h=await open().header(id); const statestring=[fs.existsSync(runDirectory(f.runtime,id)),fs.existsSync(runDirectory(f.root+'/state/jobs',id)),!!h?.deliveredAt,!!h?.deletedAt].map(Number).join('');states.push(statestring)}
+console.log(days,x,q.deleted.length,q.held.length,states)
+if(x===days*D){await assert.rejects(imp(ids[1]),/BUSTER_REMOTE_DATA_EXPIRED/);assert.equal((await imp(ids[0])).state,"passed")}
+}
+console.log('end',days,reads,acks,(await openN().readExecutionGraphs()).length)
+})
+
+~~~
+
+### t05q.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/t05-store.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const output=completed(job,{outcome:'passed'});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {FileNovaRemotePlanStore} from '../../../skills/nova/core/test-gates/remote-dispatch-store.ts';
+import {dispatchOperation} from '../../../skills/nova/core/test-gates/dispatch-operation.ts';
+import {RemotePlanTransportError} from '../../../skills/nova/core/test-gates/transport-error.ts';
+for(const mode of ['control','lost','lost404'])test('T05-Q16-'+mode,async t=>{
+const f=fixture(t),job=f.make('T05-Q16-'+mode),open=()=>new FileBusterPlanJobStore(f.root+'/state',f.options)
+const store=new FileNovaRemotePlanStore(f.root+'/dispatch',{...f.options,maximumArchiveStoreBytes:1048576})
+let reads=0,posts=0,effects=0
+const transport={async status(id){reads++;const h=await open().header(id);if(!h||mode==='lost404'&&reads===2)throw new RemotePlanTransportError('NOVA_REMOTE_PLAN_HTTP_404:absent',false);return h.status},
+async submit(j){posts++;assert.equal(j.jobId,job.jobId);assert.equal(j.requestDigest,job.requestDigest);const r=await open().accept(j,now)
+if(r.state==='accepted'){effects++;await open().transition(j.jobId,['accepted'],'running',now);await open().complete(j.jobId,completed(j,{outcome:'passed'}).result,now)}
+const stored=await open().header(j.jobId)
+assert.equal(stored.status.state,'completed');if(posts===1&&mode!=='control')throw new RemotePlanTransportError('lost',true)
+return stored.status}}
+const response=await dispatchOperation({store,transport,pollMilliseconds:2,cleanupMilliseconds:500},job,{timeoutMs:15000})
+assert.equal(response.jobId,job.jobId);assert.equal(response.requestDigest,job.requestDigest)
+console.log(mode,reads,posts,effects,response.state,(await open().headers()).length)
+})
+test('T05-Q19',async t=>{
+ const {FileNovaGateImportStore,NovaRemoteGateImporter}=await import('../../../skills/nova/core/test-gates/remote-result-import.ts');
+ const f=fixture(t),job=f.make('T05-Q19');const body=Buffer.from('actual synthetic test evidence'),digest='sha256:'+crypto.createHash('sha256').update(body).digest('hex');
+ const artifact={type:'log' as const,artifactId:'artifact:test',contentDigest:digest,sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file:///synthetic.log'};
+ const output=completed(job,{outcome:'passed',artifact});await f.store.accept(job,now);await f.store.transition(job.jobId,['accepted'],'running',now);const status=await f.store.complete(job.jobId,output.result,now);
+const root=f.root+'/nova',open=()=>new FileNovaGateImportStore(root,{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576});let acks=0,reads=0;
+const transport={async result(){reads++;return JSON.parse((await f.store.result(job.jobId,status.result.contentDigest,1048576)).toString())},async evidence(){return body},async acknowledge(){acks++;assert.equal((await open().readExecutionGraphs()).length,1);await f.store.acknowledge(job.jobId,{requestDigest:job.requestDigest,resultDigest:status.result.resultDigest},now);if(acks===1)throw Error('lost')}}
+const replay=()=>new NovaRemoteGateImporter({store:open(),evidence:transport,results:transport,maximumEvidenceBytes:1048576,maximumResultBytes:1048576}).import(job,status)
+await assert.rejects(replay(),/lost/);const h=digest.slice(7),file=path.join(root,'blobs','sha256',h.slice(0,2),h.slice(2))
+assert.deepEqual(fs.readFileSync(file),body);fs.renameSync(file,file+'.held')
+try{await replay();assert.fail()}catch(e){console.log('missing',e.code,e.message.split(':')[0],acks,reads,(await open().readExecutionGraphs()).length);assert.equal(acks,1)}
+fs.renameSync(file+'.held',file);console.log('restored',(await replay()).state,acks,reads,(await open().readExecutionGraphs()).length)
+})
+
+~~~
+
+### t05fullu.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/t05-store.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:2,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const output=completed(job,{outcome:'passed'});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+test('T05-QB02U',async t=>{
+ const {FileNovaGateImportStore,NovaRemoteGateImporter}=await import('../../../skills/nova/core/test-gates/remote-result-import.ts');
+ const f=fixture(t),job=f.make('T05-QB02U');const body=Buffer.from('actual synthetic test evidence'),digest='sha256:'+crypto.createHash('sha256').update(body).digest('hex');
+ const artifact={type:'log' as const,artifactId:'artifact:test',contentDigest:digest,sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file:///synthetic.log'};
+ const output=completed(job,{outcome:'passed',artifact});await f.store.accept(job,now);await f.store.transition(job.jobId,['accepted'],'running',now);const status=await f.store.complete(job.jobId,output.result,now);
+const root=f.root+'/nova',open=()=>new FileNovaGateImportStore(root,{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576});let acks=0,reads=0;
+const opts={...f.options,recordLimits:{...f.options.recordLimits,maximumRecords:2}}
+const reopen=()=>new FileBusterPlanJobStore(f.root+'/state',opts)
+const transport={async result(){reads++;return JSON.parse((await f.store.result(job.jobId,status.result.contentDigest,1048576)).toString())},async evidence(){return body},async acknowledge(){acks++;assert.equal((await open().readExecutionGraphs()).length,1);if(acks===1)throw Error('lost-before-ACK');await reopen().acknowledge(job.jobId,{requestDigest:job.requestDigest,resultDigest:status.result.resultDigest},now)}}
+const replay=()=>new NovaRemoteGateImporter({store:open(),evidence:transport,results:transport,maximumEvidenceBytes:1048576,maximumResultBytes:1048576}).import(job,status)
+await assert.rejects(replay(),/lost-before-ACK/)
+for(const index of [1,2]){
+const sibling=await f.done('T05-QB02U-sibling'+index)
+await f.store.acknowledge(sibling.job.jobId,{requestDigest:sibling.job.requestDigest,resultDigest:sibling.output.result.resultDigest},now)
+await f.store.collectRetention(now,f.runtime,new Set())
+}
+assert.equal((await reopen().headers()).length,1)
+await assert.rejects(replay(),/BUSTER_DELIVERY_RECEIPT_CAPACITY_EXCEEDED/)
+console.log('full',acks,reads,(await open().readExecutionGraphs()).length,(await open().completed(job,status)).state,!!(await reopen().header(job.jobId)).deliveredAt)
+})
+
+~~~
+
+### t05-blob.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const body=Buffer.from('synthetic evidence')
+ const artifact={type:'log',artifactId:'artifact:test',contentDigest:'sha256:'+crypto.createHash('sha256').update(body).digest('hex'),sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file://'+runDirectory(runtime,job.jobId)+'/test.log'}
+ const output=completed(job,{outcome:'passed',artifact});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {BusterRemotePlanService} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts'
+import {createBusterRemotePlanHttpServer} from '../../../skills/buster/engine/test-gates/remote-plan-http.ts'
+import {HttpRemotePlanTransport} from '../../../skills/nova/core/test-gates/remote-dispatch.ts'
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts'
+import fsp from 'node:fs/promises'
+for(const d of [2,14])for(const mode of ['pre','drop','first'])test('T05-B-'+d+mode, async t=>{
+const f=fixture(t,d===2?{mode:'retain_days',days:d}:undefined),{job}=await f.done('T05-B-'+d+mode),id=job.jobId
+const stamp=m=>new Date(Date.parse(now)+d*86400000+m).toISOString()
+const jobdir=runDirectory(f.root+'/state/jobs',id),rt=runDirectory(f.runtime,id)
+const file=runDirectory(f.root+'/state/receipts',id)+'.json', receipt=()=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null
+let store=f.store, clock=stamp(-1),posts=0,reads=0,blobs=0,drop=mode==='drop',lost=false,server,watch
+const open=async()=>{
+store=new FileBusterPlanJobStore(f.root+'/state',f.options)
+let service=new BusterRemotePlanService({store,runtimeRoot:f.runtime,workerRevision:'a'.repeat(40),tarExecutable:'/usr/bin/tar',maximumExtractedBytes:1048576,allowedCapabilities:new Set(),now:()=>new Date(clock)})
+const token='synthetic-local-test-token-00000000'
+server=createBusterRemotePlanHttpServer({service,token,maximumRequestBytes:1048576,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+server.prependListener('request',(req,res)=>{
+ if(req.url.includes('/evidence/'))blobs++
+ if(req.url.includes('/results/')){
+ reads++
+ if(mode==='pre'&&!lost){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt(),null);lost=true;req.socket.destroy();return res};res.end=()=>res}
+ }
+ if(req.url.endsWith('/delivered')){
+ posts++
+ if(drop){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt().deliveredAt,clock);lost=true;drop=false;req.socket.destroy();return res};res.end=()=>res}
+ }
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const tx=new HttpRemotePlanTransport({endpoint:'http://127.0.0.1:'+server.address().port,token,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+let imports=new FileNovaGateImportStore(f.root+'/nova-import',{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576})
+return {imports,tx,importer:new NovaRemoteGateImporter({store:imports,evidence:tx,results:tx,maximumEvidenceBytes:1048576,maximumResultBytes:1048576})}
+}
+const close=async()=>{server.closeAllConnections();await new Promise(r=>server.close(r))}
+t.after(close)
+let a=await open()
+const snap=async label=>console.log(d,mode,label,JSON.stringify({job:fs.existsSync(jobdir),runtime:fs.existsSync(rt),ack:receipt()?.deliveredAt,deleted:receipt()?.deletedAt,graphs:(await a.imports.readExecutionGraphs()).length,posts,reads,blobs,lost}))
+const run=async()=>{try{return (await a.importer.import(job,await a.tx.status(id),AbortSignal.timeout(6000))).state}catch(e){return e.message}}
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,0)
+console.log('first',await run());if(mode!=='first')assert.ok(lost);await snap('first')
+clock=stamp(0)
+await store.collectRetention(clock,f.runtime,new Set())
+await close();clock=stamp(1);a=await open()
+await snap('reopened')
+console.log('removed',(await store.collectRetention(clock,f.runtime,new Set())).deleted.length)
+const resumed=await run(); console.log('resume',resumed); assert.equal(resumed,mode==='pre'?'NOVA_REMOTE_RESULT_HTTP_410':'passed');assert.equal(blobs,mode==='pre'?0:1);assert.equal(posts,mode==='pre'?0:2);assert.equal((await a.imports.readExecutionGraphs()).length,mode==='pre'?0:1);assert.equal(reads,mode==='pre'?2:1)
+await snap('final')
+console.log('again',(await store.collectRetention(stamp(2),f.runtime,new Set())).deleted.length)
+})
+
+~~~
+
+### t05-replay.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const body=Buffer.from('synthetic evidence')
+ const artifact={type:'log',artifactId:'artifact:test',contentDigest:'sha256:'+crypto.createHash('sha256').update(body).digest('hex'),sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file://'+runDirectory(runtime,job.jobId)+'/test.log'}
+ const output=completed(job,{outcome:'passed',artifact});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {BusterRemotePlanService} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts'
+import {createBusterRemotePlanHttpServer} from '../../../skills/buster/engine/test-gates/remote-plan-http.ts'
+import {HttpRemotePlanTransport} from '../../../skills/nova/core/test-gates/remote-dispatch.ts'
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts'
+import fsp from 'node:fs/promises'
+for(const [d,mode] of [[2,'drop'],[2,'mid'],[14,'mid']])test('T05-R-'+d+mode, async t=>{
+const f=fixture(t,d===2?{mode:'retain_days',days:d}:undefined),{job}=await f.done('T05-R-'+d+mode),id=job.jobId
+const stamp=m=>new Date(Date.parse(now)+d*86400000+m).toISOString()
+const jobdir=runDirectory(f.root+'/state/jobs',id),rt=runDirectory(f.runtime,id)
+const file=runDirectory(f.root+'/state/receipts',id)+'.json', receipt=()=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null
+let store=f.store, clock=stamp(-1),posts=0,reads=0,blobs=0,drop=mode==='drop',lost=false,server,watch
+const open=async()=>{
+store=new FileBusterPlanJobStore(f.root+'/state',f.options)
+let service=new BusterRemotePlanService({store,runtimeRoot:f.runtime,workerRevision:'a'.repeat(40),tarExecutable:'/usr/bin/tar',maximumExtractedBytes:1048576,allowedCapabilities:new Set(),now:()=>new Date(clock)})
+const token='synthetic-local-test-token-00000000'
+server=createBusterRemotePlanHttpServer({service,token,maximumRequestBytes:1048576,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+server.prependListener('request',(req,res)=>{
+ if(req.url.includes('/evidence/'))blobs++
+ if(req.url.includes('/results/')){
+ reads++
+ if(mode==='pre'&&!lost){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt(),null);lost=true;req.socket.destroy();return res};res.end=()=>res}
+ }
+ if(req.url.endsWith('/delivered')){
+ posts++
+ if(drop){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt().deliveredAt,clock);lost=true;drop=false;req.socket.destroy();return res};res.end=()=>res}
+ }
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const tx=new HttpRemotePlanTransport({endpoint:'http://127.0.0.1:'+server.address().port,token,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+let imports=new FileNovaGateImportStore(f.root+'/nova-import',{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576})
+return {imports,tx,importer:new NovaRemoteGateImporter({store:imports,evidence:tx,results:tx,maximumEvidenceBytes:1048576,maximumResultBytes:1048576})}
+}
+const close=async()=>{server.closeAllConnections();await new Promise(r=>server.close(r))}
+t.after(close)
+let a=await open()
+const snap=async label=>console.log(d,mode,label,JSON.stringify({job:fs.existsSync(jobdir),runtime:fs.existsSync(rt),ack:receipt()?.deliveredAt,deleted:receipt()?.deletedAt,graphs:(await a.imports.readExecutionGraphs()).length,posts,reads,blobs,lost}))
+const run=async()=>{try{return (await a.importer.import(job,await a.tx.status(id),AbortSignal.timeout(6000))).state}catch(e){return e.message}}
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,0)
+if(mode==='drop'){
+assert.equal(await run(),'NOVA_REMOTE_DELIVERY_NETWORK_ERROR')
+await close();a=await open();await snap('first-reopen')
+assert.equal(receipt().deletedAt,null);assert.equal((await a.imports.readExecutionGraphs()).length,1)
+assert.equal(await run(),'passed');await snap('before-expiry')
+assert.equal(receipt().deletedAt,null)
+clock=stamp(0)
+assert.equal((await store.collectRetention(clock,f.runtime,new Set([id]))).deleted.length,0)
+await snap('protected')
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,1)
+}else{
+clock=stamp(0)
+const orig=fsp.rm
+try{fsp.rm=async(file,opts)=>{if(file===rt)return orig(file,opts);assert.equal(file,jobdir);assert.equal(receipt().purgeRequestedAt,clock);assert.equal(fs.existsSync(rt),false);throw new Error('T05_MID')};await assert.rejects(store.collectRetention(clock,f.runtime,new Set()),/T05_MID/)}finally{fsp.rm=orig}
+}
+await close();clock=stamp(1);a=await open()
+await snap('reopened')
+if(mode==='mid'){
+assert.equal(fs.existsSync(jobdir),true)
+assert.equal(fs.existsSync(rt),false)
+assert.equal(receipt().deletedAt,null)
+assert.equal(await run(),'NOVA_REMOTE_EVIDENCE_HTTP_500')
+await snap('mid-import')
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,1)
+}
+const resumed=await run(); console.log('resume',resumed)
+await snap('final')
+assert.equal(resumed,mode==='mid'?'NOVA_REMOTE_RESULT_HTTP_410':'passed')
+assert.equal(posts,mode==='mid'?0:3);assert.equal((await a.imports.readExecutionGraphs()).length,mode==='mid'?0:1);assert.equal(reads,mode==='mid'?2:1)
+console.log('again',(await store.collectRetention(stamp(2),f.runtime,new Set())).deleted.length)
+})
+
+~~~
+
+### t05-recover.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const body=Buffer.from('synthetic evidence')
+ const artifact={type:'log',artifactId:'artifact:test',contentDigest:'sha256:'+crypto.createHash('sha256').update(body).digest('hex'),sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file://'+runDirectory(runtime,job.jobId)+'/test.log'}
+ const output=completed(job,{outcome:'passed',artifact});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {BusterRemotePlanService} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts'
+import {createBusterRemotePlanHttpServer} from '../../../skills/buster/engine/test-gates/remote-plan-http.ts'
+import {HttpRemotePlanTransport} from '../../../skills/nova/core/test-gates/remote-dispatch.ts'
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts'
+import fsp from 'node:fs/promises'
+for(const [d,mode] of [[2,'mid'],[14,'mid']])test('T05-W-'+d+mode, async t=>{
+const f=fixture(t,d===2?{mode:'retain_days',days:d}:undefined),{job}=await f.done('T05-W-'+d+mode),id=job.jobId
+const stamp=m=>new Date(Date.parse(now)+d*86400000+m).toISOString()
+const jobdir=runDirectory(f.root+'/state/jobs',id),rt=runDirectory(f.runtime,id)
+const file=runDirectory(f.root+'/state/receipts',id)+'.json', receipt=()=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null
+let store=f.store, clock=stamp(-1),posts=0,reads=0,blobs=0,drop=mode==='drop',lost=false,server,watch
+const open=async()=>{
+store=new FileBusterPlanJobStore(f.root+'/state',f.options)
+let service=new BusterRemotePlanService({store,runtimeRoot:f.runtime,workerRevision:'a'.repeat(40),tarExecutable:'/usr/bin/tar',maximumExtractedBytes:1048576,allowedCapabilities:new Set(),now:()=>new Date(clock)})
+const token='synthetic-local-test-token-00000000'
+server=createBusterRemotePlanHttpServer({service,token,maximumRequestBytes:1048576,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+server.prependListener('request',(req,res)=>{
+ if(req.url.includes('/evidence/'))blobs++
+ if(req.url.includes('/results/')){
+ reads++
+ if(mode==='pre'&&!lost){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt(),null);lost=true;req.socket.destroy();return res};res.end=()=>res}
+ }
+ if(req.url.endsWith('/delivered')){
+ posts++
+ if(drop){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt().deliveredAt,clock);lost=true;drop=false;req.socket.destroy();return res};res.end=()=>res}
+ }
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const tx=new HttpRemotePlanTransport({endpoint:'http://127.0.0.1:'+server.address().port,token,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+let imports=new FileNovaGateImportStore(f.root+'/nova-import',{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576})
+return {imports,tx,importer:new NovaRemoteGateImporter({store:imports,evidence:tx,results:tx,maximumEvidenceBytes:1048576,maximumResultBytes:1048576})}
+}
+const close=async()=>{server.closeAllConnections();await new Promise(r=>server.close(r))}
+t.after(close)
+let a=await open()
+const snap=async label=>console.log(d,mode,label,JSON.stringify({job:fs.existsSync(jobdir),runtime:fs.existsSync(rt),ack:receipt()?.deliveredAt,deleted:receipt()?.deletedAt,graphs:(await a.imports.readExecutionGraphs()).length,posts,reads,blobs,lost}))
+const run=async()=>{try{return (await a.importer.import(job,await a.tx.status(id),AbortSignal.timeout(6000))).state}catch(e){return e.message}}
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,0)
+if(mode==='drop'){
+assert.equal(await run(),'NOVA_REMOTE_DELIVERY_NETWORK_ERROR')
+await close();a=await open();await snap('first-reopen')
+assert.equal(receipt().deletedAt,null);assert.equal((await a.imports.readExecutionGraphs()).length,1)
+assert.equal(await run(),'passed');await snap('before-expiry')
+assert.equal(receipt().deletedAt,null)
+clock=stamp(0)
+assert.equal((await store.collectRetention(clock,f.runtime,new Set([id]))).deleted.length,0)
+await snap('protected')
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,1)
+}else{
+clock=stamp(0)
+const orig=fsp.rm
+try{fsp.rm=async(file,opts)=>{if(file===rt)return orig(file,opts);assert.equal(file,jobdir);assert.equal(receipt().purgeRequestedAt,clock);assert.equal(fs.existsSync(rt),false);throw new Error('T05_MID')};await assert.rejects(store.collectRetention(clock,f.runtime,new Set()),/T05_MID/)}finally{fsp.rm=orig}
+}
+await close();clock=stamp(1);a=await open()
+await snap('reopened')
+if(mode==='mid'){
+assert.equal(fs.existsSync(jobdir),true)
+assert.equal(fs.existsSync(rt),false)
+assert.equal(receipt().deletedAt,null)
+assert.equal(receipt().deliveredAt,null)
+assert.equal((await a.imports.readExecutionGraphs()).length,0)
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,1)
+}
+const result=await run(); console.log('after GC',result)
+await snap('after')
+assert.equal(result,'NOVA_REMOTE_RESULT_HTTP_410')
+assert.equal(receipt().deliveredAt,null)
+assert.equal(reads,1);assert.equal(blobs,0);assert.equal(posts,0)
+assert.equal((await a.imports.readExecutionGraphs()).length,0)
+assert.equal((await store.collectRetention(stamp(2),f.runtime,new Set())).deleted.length,0)
+})
+
+~~~
+
+### t05-final.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const output=completed(job,{outcome:'passed'});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {BusterRemotePlanService} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts'
+import {createBusterRemotePlanHttpServer} from '../../../skills/buster/engine/test-gates/remote-plan-http.ts'
+import {HttpRemotePlanTransport} from '../../../skills/nova/core/test-gates/remote-dispatch.ts'
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts'
+import fsp from 'node:fs/promises'
+for(const d of [2,14])for(const mode of ['unconfirmed','drop','first'])test('T05-S-'+d+mode, async t=>{
+const f=fixture(t,d===2?{mode:'retain_days',days:d}:undefined),{job}=await f.done('T05-S-'+d+mode),id=job.jobId
+const stamp=m=>new Date(Date.parse(now)+d*86400000+m).toISOString()
+const jobdir=runDirectory(f.root+'/state/jobs',id),rt=runDirectory(f.runtime,id)
+const file=runDirectory(f.root+'/state/receipts',id)+'.json', receipt=()=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null
+let store=f.store, clock=stamp(-1),posts=0,reads=0,drop=mode==='drop',lost=false,server,watch
+const open=async()=>{
+store=new FileBusterPlanJobStore(f.root+'/state',f.options)
+let service=new BusterRemotePlanService({store,runtimeRoot:f.runtime,workerRevision:'a'.repeat(40),tarExecutable:'/usr/bin/tar',maximumExtractedBytes:1048576,allowedCapabilities:new Set(),now:()=>new Date(clock)})
+const token='synthetic-local-test-token-00000000'
+server=createBusterRemotePlanHttpServer({service,token,maximumRequestBytes:1048576,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+server.prependListener('request',(req,res)=>{
+ if(req.url.includes('/results/'))reads++
+ if(req.url.endsWith('/delivered')){
+ posts++
+ if(drop){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt().deliveredAt,clock);lost=true;drop=false;req.socket.destroy();return res};res.end=()=>res}
+ }
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const tx=new HttpRemotePlanTransport({endpoint:'http://127.0.0.1:'+server.address().port,token,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+let imports=new FileNovaGateImportStore(f.root+'/nova-import',{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576})
+return {imports,tx,importer:new NovaRemoteGateImporter({store:imports,evidence:tx,results:tx,maximumEvidenceBytes:1048576,maximumResultBytes:1048576})}
+}
+const close=async()=>{server.closeAllConnections();await new Promise(r=>server.close(r))}
+t.after(close)
+let a=await open()
+const snap=async label=>console.log(d,mode,label,JSON.stringify({job:fs.existsSync(jobdir),runtime:fs.existsSync(rt),ack:receipt()?.deliveredAt,deleted:receipt()?.deletedAt,graphs:(await a.imports.readExecutionGraphs()).length,posts,reads,lost}))
+const run=async()=>{try{return (await a.importer.import(job,await a.tx.status(id),AbortSignal.timeout(6000))).state}catch(e){return e.message}}
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,0)
+if(mode!=='unconfirmed'){console.log('first',await run());if(mode==='drop')assert.ok(lost)}
+clock=stamp(0)
+if(mode==='unconfirmed'){
+const orig=fsp.rm
+try{fsp.rm=async file=>{assert.equal(file,rt);assert.equal(receipt().purgeRequestedAt,clock);throw new Error('T05_STOP')};await assert.rejects(store.collectRetention(clock,f.runtime,new Set()),/T05_STOP/)}finally{fsp.rm=orig}
+}else await store.collectRetention(clock,f.runtime,new Set())
+await close();clock=stamp(1);a=await open()
+await snap('reopened')
+console.log('removed',(await store.collectRetention(clock,f.runtime,new Set())).deleted.length)
+console.log('resume',await run())
+await snap('final')
+console.log('again',(await store.collectRetention(stamp(2),f.runtime,new Set())).deleted.length)
+})
+
+~~~
+
+### t05-capacity.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:100,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const body=Buffer.from('synthetic evidence')
+ const artifact={type:'log',artifactId:'artifact:test',contentDigest:'sha256:'+crypto.createHash('sha256').update(body).digest('hex'),sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file://'+runDirectory(runtime,job.jobId)+'/test.log'}
+ const output=completed(job,{outcome:'passed',artifact});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {BusterRemotePlanService} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts'
+import {createBusterRemotePlanHttpServer} from '../../../skills/buster/engine/test-gates/remote-plan-http.ts'
+import {HttpRemotePlanTransport} from '../../../skills/nova/core/test-gates/remote-dispatch.ts'
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts'
+import fsp from 'node:fs/promises'
+for(const d of [2])for(const mode of ['drop'])test('T05-C-'+d+mode, async t=>{
+const f=fixture(t,d===2?{mode:'retain_days',days:d}:undefined),{job}=await f.done('T05-C-'+d+mode),id=job.jobId
+const stamp=m=>new Date(Date.parse(now)+d*86400000+m).toISOString()
+const jobdir=runDirectory(f.root+'/state/jobs',id),rt=runDirectory(f.runtime,id)
+const file=runDirectory(f.root+'/state/receipts',id)+'.json', receipt=()=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null
+let store=f.store, clock=stamp(-1),posts=0,reads=0,blobs=0,drop=mode==='drop',lost=false,server,watch
+const open=async()=>{
+store=new FileBusterPlanJobStore(f.root+'/state',f.options)
+let service=new BusterRemotePlanService({store,runtimeRoot:f.runtime,workerRevision:'a'.repeat(40),tarExecutable:'/usr/bin/tar',maximumExtractedBytes:1048576,allowedCapabilities:new Set(),now:()=>new Date(clock)})
+const token='synthetic-local-test-token-00000000'
+server=createBusterRemotePlanHttpServer({service,token,maximumRequestBytes:1048576,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+server.prependListener('request',(req,res)=>{
+ if(req.url.includes('/evidence/'))blobs++
+ if(req.url.includes('/results/')){
+ reads++
+ if(mode==='pre'&&!lost){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt(),null);lost=true;req.socket.destroy();return res};res.end=()=>res}
+ }
+ if(req.url.endsWith('/delivered')){
+ posts++
+ if(drop){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt().deliveredAt,clock);lost=true;drop=false;req.socket.destroy();return res};res.end=()=>res}
+ }
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const tx=new HttpRemotePlanTransport({endpoint:'http://127.0.0.1:'+server.address().port,token,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+let imports=new FileNovaGateImportStore(f.root+'/nova-import',{recordLimits:{...f.options.recordLimits,maximumRecords:1},maximumEvidenceStoreBytes:1048576})
+return {imports,tx,importer:new NovaRemoteGateImporter({store:imports,evidence:tx,results:tx,maximumEvidenceBytes:1048576,maximumResultBytes:1048576})}
+}
+const close=async()=>{server.closeAllConnections();await new Promise(r=>server.close(r))}
+t.after(close)
+let a=await open()
+const snap=async label=>console.log(d,mode,label,JSON.stringify({job:fs.existsSync(jobdir),runtime:fs.existsSync(rt),ack:receipt()?.deliveredAt,deleted:receipt()?.deletedAt,graphs:(await a.imports.readExecutionGraphs()).length,posts,reads,blobs,lost}))
+const run=async()=>{try{return (await a.importer.import(job,await a.tx.status(id),AbortSignal.timeout(6000))).state}catch(e){return e.message}}
+clock=after(1)
+let second=await f.done('T05-C-second')
+assert.equal(await run(),'NOVA_REMOTE_DELIVERY_NETWORK_ERROR')
+await close();a=await open()
+await snap('before')
+console.log('read completed', (await a.imports.completed(job,await a.tx.status(id)))?.state)
+assert.equal(await run(),'passed')
+await snap('recovered')
+const secondId=second.job.jobId
+try{console.log('second',await a.importer.import(second.job,await a.tx.status(secondId),AbortSignal.timeout(6000)))}catch(e){console.log('second error',e.message)}
+await snap('second')
+console.log('second ACK',fs.existsSync(runDirectory(f.root+'/state/receipts',secondId)+'.json'))
+console.log('second job',fs.existsSync(runDirectory(f.root+'/state/jobs',secondId)))
+})
+
+~~~
+
+### t05-full.mts
+
+~~~ts
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import crypto from 'node:crypto';
+import {createRemotePlanJob} from '../../../skills/nova/core/test-gates/remote-dispatch.ts';
+import {attestSourceSnapshot} from '@kubeclaw/pipeline-test-gate-contract';
+import {plan,completed} from '../../fixtures/test-gate/remote-plan.mts';
+import {FileBusterPlanJobStore} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts';
+import {runDirectory} from '../../../skills/buster/engine/test-gates/run-records.ts';
+import {retentionPolicy} from '../../../skills/buster/engine/test-gates/run-retention.ts';
+const now='2026-11-10T00:00:00.000Z';const after=(days:number)=>new Date(Date.parse(now)+days*86400000).toISOString();
+function fixture(t:test.TestContext,retention?:{mode:'retain_days';days:number},archiveBytes=22){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'buster-run-retention-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const keys=crypto.generateKeyPairSync('ed25519'),archive=crypto.randomBytes(archiveBytes);const definition=plan('blocking',null);
+ const snapshot=attestSourceSnapshot({schemaVersion:'source-snapshot.v1',sourceType:'git-commit',pipelineStageId:'stage:test',repositoryId:'repository:test',revision:'git:'+'a'.repeat(40),tree:'git:'+'b'.repeat(40),archiveContentDigest:'sha256:'+crypto.createHash('sha256').update(archive).digest('hex'),archiveSizeBytes:archive.length,creatorAuthority:'nova:test'},keys.privateKey.export({type:'pkcs8',format:'pem'}));
+ const make=(id:string)=>createRemotePlanJob({idempotencyKey:id,pipelineStageId:'stage:test',plan:definition,sourceSnapshot:snapshot,repositoryArchive:archive,grants:new Map(),maximumConcurrency:1,submittedAt:now});
+ const options={recordLimits:{maximumRecords:2,maximumBytes:16777216,maximumRecordBytes:1048576},maximumArchiveBytes:1048576,maximumResultBytes:1048576,maximumResultStoreBytes:16777216,trustedSourceAuthority:'nova:test',sourceAttestationPublicKey:keys.publicKey.export({type:'spki',format:'pem'}),...(retention?{retention}:{})};
+ const store=new FileBusterPlanJobStore(root+'/state',options),runtime=root+'/runtime';
+ const done=async(id:string)=>{const job=make(id);await store.accept(job,now);await store.transition(job.jobId,['accepted'],'running',now);const body=Buffer.from('synthetic evidence')
+ const artifact={type:'log',artifactId:'artifact:test',contentDigest:'sha256:'+crypto.createHash('sha256').update(body).digest('hex'),sizeBytes:body.length,mediaType:'text/plain',storageUrl:'file://'+runDirectory(runtime,job.jobId)+'/test.log'}
+ const output=completed(job,{outcome:'passed',artifact});await store.complete(job.jobId,output.result,now);fs.mkdirSync(runDirectory(runtime,job.jobId),{recursive:true});fs.writeFileSync(path.join(runDirectory(runtime,job.jobId),'test.log'),'synthetic evidence');return {job,output};};
+ return {root,store,runtime,make,done,options};
+}
+import {BusterRemotePlanService} from '../../../skills/buster/engine/test-gates/remote-plan-service.ts'
+import {createBusterRemotePlanHttpServer} from '../../../skills/buster/engine/test-gates/remote-plan-http.ts'
+import {HttpRemotePlanTransport} from '../../../skills/nova/core/test-gates/remote-dispatch.ts'
+import {FileNovaGateImportStore,NovaRemoteGateImporter} from '../../../skills/nova/core/test-gates/remote-result-import.ts'
+import fsp from 'node:fs/promises'
+for(const d of [14])for(const mode of ['full'])test('T05-F-'+d+mode, async t=>{
+const f=fixture(t,d===2?{mode:'retain_days',days:d}:undefined),{job}=await f.done('T05-F-'+d+mode),id=job.jobId
+const stamp=m=>new Date(Date.parse(now)+d*86400000+m).toISOString()
+const jobdir=runDirectory(f.root+'/state/jobs',id),rt=runDirectory(f.runtime,id)
+const file=runDirectory(f.root+'/state/receipts',id)+'.json', receipt=()=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null
+let store=f.store, clock=stamp(-1),posts=0,reads=0,blobs=0,drop=mode==='drop',lost=false,server,watch
+const open=async()=>{
+store=new FileBusterPlanJobStore(f.root+'/state',f.options)
+let service=new BusterRemotePlanService({store,runtimeRoot:f.runtime,workerRevision:'a'.repeat(40),tarExecutable:'/usr/bin/tar',maximumExtractedBytes:1048576,allowedCapabilities:new Set(),now:()=>new Date(clock)})
+const token='synthetic-local-test-token-00000000'
+server=createBusterRemotePlanHttpServer({service,token,maximumRequestBytes:1048576,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+server.prependListener('request',(req,res)=>{
+ if(req.url.includes('/evidence/'))blobs++
+ if(req.url.includes('/results/')){
+ reads++
+ if(mode==='pre'&&!lost){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt(),null);lost=true;req.socket.destroy();return res};res.end=()=>res}
+ }
+ if(req.url.endsWith('/delivered')){
+ posts++
+ if(drop){res.writeHead=(status)=>{assert.equal(status,200);assert.equal(receipt().deliveredAt,clock);lost=true;drop=false;req.socket.destroy();return res};res.end=()=>res}
+ }
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const tx=new HttpRemotePlanTransport({endpoint:'http://127.0.0.1:'+server.address().port,token,maximumResponseBytes:1048576,maximumResultBytes:1048576})
+let imports=new FileNovaGateImportStore(f.root+'/nova-import',{recordLimits:f.options.recordLimits,maximumEvidenceStoreBytes:1048576})
+return {imports,tx,importer:new NovaRemoteGateImporter({store:imports,evidence:tx,results:tx,maximumEvidenceBytes:1048576,maximumResultBytes:1048576})}
+}
+const close=async()=>{server.closeAllConnections();await new Promise(r=>server.close(r))}
+t.after(close)
+let a=await open()
+const snap=async label=>console.log(d,mode,label,JSON.stringify({job:fs.existsSync(jobdir),runtime:fs.existsSync(rt),ack:receipt()?.deliveredAt,deleted:receipt()?.deletedAt,graphs:(await a.imports.readExecutionGraphs()).length,posts,reads,blobs,lost}))
+const run=async()=>{try{return (await a.importer.import(job,await a.tx.status(id),AbortSignal.timeout(6000))).state}catch(e){return e.message}}
+clock=after(1)
+for(const name of ['T05-F-a','T05-F-b']){
+const {job:j,output:o}=await f.done(name)
+await store.acknowledge(j.jobId,{requestDigest:j.requestDigest,resultDigest:o.result.resultDigest},clock)
+assert.equal((await store.collectRetention(clock,f.runtime,new Set())).deleted.length,1)
+}
+console.log('receipts',fs.readdirSync(f.root+'/state/receipts').length)
+console.log('first',await run())
+await close();a=await open()
+await snap('before')
+console.log('read completed', (await a.imports.completed(job,await a.tx.status(id)))?.state)
+console.log('second',await run())
+await snap('after')
+console.log('receipts final',fs.readdirSync(f.root+'/state/receipts').length)
+try{await store.acknowledge(id,{requestDigest:job.requestDigest,resultDigest:(await store.header(id)).status.result.resultDigest},clock)}catch(e){console.log('store cause',e.message)}
+})
+
+~~~
