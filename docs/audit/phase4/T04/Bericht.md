@@ -25,7 +25,7 @@ Der Journal-Leser prüft die Bindung und den Spool. Für archivierte Versuche fo
 
 ### Ergänzende Rückprüfung E11
 
-- T04-C11-L3 · TMPDIR="$PWD/tmp" timeout 60s node --test tests/verification/reliability/worker-native-journal.test.mts. 6/6 in 37803.825713 ms. Test cfa5d6850458b25aa3abeb9cc4017c3d323bc0fb, Writer 895c3ddf8f81903606f67be6a5030575f7008aa9. Nach accepted bzw. sealed, geschlossenem Spool und durable-Signal je ein SIGKILL. Zweiter Eintritt nach 100 ms ausgeblieben. Reopen mit newlyAccepted false, stderr identisch, einmal ohne und einmal mit ursprünglicher Quittung. Abweichendes Seal und geändertes Archiv erkannt. Die synthetische Endmessung ersetzt keinen Hostzähler.
+- T04-C11-L3 · TMPDIR="$PWD/tmp" timeout 120s node --test tests/verification/reliability/worker-native-journal.test.mts. 6/6 in 32913.575472 ms. Test cfa5d6850458b25aa3abeb9cc4017c3d323bc0fb, Writer 895c3ddf8f81903606f67be6a5030575f7008aa9. Nach accepted bzw. sealed, geschlossenem Spool und durable-Signal je ein SIGKILL. Zweiter Eintritt nach 100 ms ausgeblieben. Reopen mit newlyAccepted false, stderr identisch, einmal ohne und einmal mit ursprünglicher Quittung. Abweichendes Seal und geändertes Archiv erkannt. Die synthetische Endmessung ersetzt keinen Hostzähler.
 - T04-C11-IO · timeout 15s node io.mjs. Echte Kinder mit stdout ok bei vier Bytes Budget, 3000/20/1000 ms, Testlease und gemeinsamer Promise für append und flush. Kontrolle Exit 0. Bei Ablehnung meldet der direkte Capture WORKER_NATIVE_OUTPUT_PERSISTENCE_FAILED vor Flush. Der Prozesspfad sieht SIGKILL und liefert nur T04-CIO ohne Ursache. Vorabbruch T04-CANCEL ohne weiteren Start. HTTP-Status nur aus Quellvergleich.
 
 ## E13 · D mit Host-Pool
@@ -42,3 +42,31 @@ Der Journal-Leser prüft die Bindung und den Spool. Für archivierte Versuche fo
 - T04-PVC · timeout 3s bash pvc.sh mit cleanup_leftover_pvcs und ausschliesslich lokaler Shellfunktion für kubectl. Auf Liste own und foreign zwei Delete-Absichten im synthetischen Namespace t04-s. Keine Löschung.
 - T04-CHECK · timeout 3s node check.mjs. Originalabschnitte check-pipeline-kubernetes-fixture-live.mts 133–135 und 154–156 mit simuliertem execFileSync. Lease und Namespace jeweils bei NotFound, Forbidden und Timeout als abwesend gewertet. Existenz jeweils abgewiesen. buildCleanupResult aus run-real-pipeline-e2e.mjs 202–296 bei gescheitertem Git-Delete und erfolgreicher Nacharbeit. Im erwarteten Fehlerzweig mit und ohne zusätzlichen Kubernetes-Fehler ok true, obwohl verification.ok bei Zusatzfehler false ist. Im Normalmodus beide cleanup_failed. Keine realen Restobjekte messbar.
 - T04-MATRIX · timeout 4 node matrix.mjs. Ausschnitte run-real-pipeline-failure-matrix.mjs 680–693 und audit-failure-matrix-contracts.mjs 294–346. Soll a, Exit 0 und ok true mit a und b akzeptiert, Lesefehler abgewiesen. suites [] mit rootDir . liefert ok true und null Fälle. Keine Aussage über die CLI-Standardauswahl.
+
+## Ergänzende Prozesskontrollen D
+
+T04-ENGINE · TMPDIR="$PWD/tmp" timeout 30 node --test skills/buster/engine/test-gates/tests/*.ts und separat timeout 40 mit --test-concurrency=1. Nach Ergänzung des Foundation-Workspace und der vierten Datei beide Male 3/4. ProcessInput, ProviderCapabilities und TerminalWorkspace bestanden. process-input-lifecycle.test.ts brach mit LIFETIME_TIMEOUT ab. Die interne 2-s-Vorgabe blieb unverändert. Keine vollständige Bestätigung für 24 Nachkommen und Supervisor-ACK. Testverzeichnis leer. Die Ursache des Zeitüberschreitens ist offen.
+
+T04-C12-L3 · TMPDIR="$PWD/tmp" timeout 50s node --test --test-concurrency=1 tests/verification/reliability/{native-process-cancellation,worker-native-launcher,worker-native-contract,worker-control-channel}.test.mts. 11/13 in 17402.514457 ms. Bei 300 ms kooperativ Exit 0 mit Cleanupmarker, unkooperativ SIGKILL ohne Marker. FD3 Ready → teardown → completed, Tod nach Ready ohne Ergebnis. Persistenzfehler WORKER_NATIVE_CONTROL_FAILED, drei ungültige Frames verworfen. cgroup.events fehlt. Der mit cc 14.2.0 gebaute Launcher scheitert vor exec bei UID 1000 mit WORKER_NATIVE_LAUNCHER_NOT_TRUSTED. Keine Rechteerhöhung. C11-L3 und C12-L3 nach Ergänzung eines fehlenden Zeilenendes in der Prism-Arbeitskopie erneut ausgeführt, 90/90 D-Blobs abgeglichen. Zusatzpins fast-deep-equal 3.1.3 und json-schema-traverse 1.0.0. Über C11-L1 bis L3 und C12-L1 bis L3 einmalig 38/42 bestanden, vier Umgebungsabbrüche. Kein Summieren mit Teilproben.
+
+## E34 · Ein Digest identifiziert einen Inhalt
+
+T04-S34 · timeout 8s node probe.mjs. T04-R34 · timeout 12 node replay.mjs als eigenständige Wiederholung mit archivierten Dateien. Deployment t04-s, UID t04-s, gleicher Name und Namespace, unveränderte Beobachtungszeit je Reihe, Manifest List mit items [], strict-v1, Frist 1 s, Alter 60 s, 8192 Bytes. Der lokale Leser gibt per cat die jeweils geschriebene lease.json aus. Je Aufruf neuer KubernetesRuntimeSecurityCapabilityInvoker, echtes provider().execute. Der Test hält Original und Resultate separat fest. Die zurückgelesenen Resultate passieren in R34 die Originalfunktion validateCounts aus runner.ts 325–331. Kein laufendes Gate.
+
+| Übergabe | Pods / Services | Digest des Inhalts | Ergebnis am Leser |
+|---|---|---|---|
+| O1 | 1 / 1 | bc787283…a9c7 | passed 1/1 |
+| Wiederholung | 1 / 1 | bc787283…a9c7 | gleich |
+| O2 | 2 / 1 | 40694424…5437 | passed 1/1 ohne Versionshinweis |
+| spätes O1 | 1 / 1 | bc787283…a9c7 | gleich dem Ursprung |
+| Kontrollfehler | 3 / 1 mit O1-Digest | abgewiesen | KUBERNETES_RUNTIME_SECURITY_RESULT_DIGEST_MISMATCH |
+
+Inhaltsdigests jeweils aus den leeren Findings, omittedFindingCount 0, podCount, serviceCount 1, totalFindingCount 0 unabhängig gebildet. SHA256 der gespeicherten Providerantworten in R34 per sha256sum für Position 1, 2 und 4 identisch 1717be2732f3e024d7d5be2af2ad03fa5764db4b718dca35a2901f65d9561acc, Position 3 abweichend 6ee0e652214d0ac40ca567c7e0b5d428311e0b472e037f9296552130885bbb19. cmp für erste und letzte Eingabe sowie Ausgabe gleich. Nur die Testablage bewahrt die Folge. Der Provider liefert keinen Versionsentscheid und übergibt die Podzahl nicht. Ob ein nachgelagerter Import zweimal zählt, bleibt offen. Q5-B04 betrifft separat die Immutable-Regel für Ready im Dateijournal, siehe T04-J.
+
+## E33 · Ausschliesslich M
+
+QA-M-1 · timeout 15 node --test tests/verification/reliability/playwright-job.test.mts, 3/3 in 305.423413 ms. Test a24fe793835b3b365bc299dc4365a7ca1eda303b, Job b034fbf11b3a110bf4d7f04a99ff4c8f16c37b52. Auswahl genau einer Fixture, Manifest ohne Tokenmontage, Binärfolge 0/10/255 erhalten und Link abgewiesen. Keine Suite im Cluster.
+
+Chart values.yaml 573 false, buster-ax41.yaml 3 true. charts/kubeclaw/templates/deployment.yaml 1630–1637 (d51baea1cec95e197e8e8043e2d815d83429fc7a) verlangt genau einen Runtime-Container. _registry-clients.tpl 55–59 (502c201a6f30e02d0c1c7e8e9fb4db171885bb89) bindet Broker und gepinntes Image. Entrypoint 327–329 → production.ts 207–210,387–388 → browser-playwright-runtime.ts 109–119. Der Job prüft eine interne HTTP-Origin. Separat verwendet der HTTP-Leser für Preview das lokale Dienstziel mit öffentlicher TLS-Identität. Keine durchgehende Gleichsetzung beider Wege.
+
+playwright-job.ts 87–106 erzeugt einen neuen Namen und prüft Ready, Origin und Create-Antwort vor dem try. Bei verlorener Antwort erreicht der Aufruf das finally nicht. Nach UID prüft der Leser Podbesitz und Ergebnis, wartet bis 30 s auf Complete und fordert Delete per Name mit 20 s an. Fehler beim Delete kann das ursprüngliche Ergebnis verdecken. Eine TTL nach Ende bestätigt keinen Abbau. Die Preview-Route hat eine eigene Eigentümerprüfung. Weder Routenauslauf noch Ende vor Import, doppelte Bereinigung oder das kumulierte CPU-Budget sind im Labor nachgewiesen.
